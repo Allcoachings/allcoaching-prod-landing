@@ -10,7 +10,7 @@ os.chdir(ROOT)
 VER = '45'
 HDR = open('assets/x/header.html', encoding='utf-8').read().strip()
 FTR = open('assets/x/footer.html', encoding='utf-8').read().strip()
-REG = open('assets/x/footer-reg.html', encoding='utf-8').read().strip()
+REG = ''  # registered address lives on /contact only (owner 2026-11-28); no footer snippet
 FCUR = re.compile(r'<!-- X FOOTER.*?<!-- /X FOOTER -->', re.S)
 FOLD = re.compile(r'<footer[^>]*>.*?</footer>', re.S)
 MODAL = ('<div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>\n'

@@ -10,8 +10,7 @@ idx = open('index.html', encoding='utf-8').read()
 foot = idx[idx.index('<footer'):idx.index('</footer>') + 9]
 soc = re.search(r'<div class="foot-soc">.*?</div>', foot, re.S).group(0).replace('class="foot-soc"', 'class="xft-soc"')
 reg = re.search(r'<div class="foot-reg".*?</div>', foot, re.S)
-if reg and not os.path.exists('assets/x/footer-reg.html'):
-    open('assets/x/footer-reg.html', 'w', encoding='utf-8').write(reg.group(0).replace('class="foot-reg"', 'class="xft-reg"').replace(' style="margin-top:14px;font-size:12px;line-height:1.6;color:rgba(255,255,255,.45)"', '') + '\n')
+# No registered-address snippet: the address is shown on /contact only (owner 2026-11-28).
 
 FOOTER = '''<!-- X FOOTER (source: assets/x/footer.html) -->
 <footer class="xft">
