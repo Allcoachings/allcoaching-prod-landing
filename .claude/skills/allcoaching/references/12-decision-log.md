@@ -134,3 +134,10 @@ Owner: the "WhatsApp + Drive + Zoom" juggling problem is outdated. The live prob
 - **2026-11-28 · Showcase + educator brochure.** Owner asked for the educator details PDF with screenshots of app.nextgeniasdelhi.com, chempsi.com and biolessons.in, so **NextGen IAS Delhi** joins the showcase (names, logos, site screenshots only; no numbers, no quotes). Brochure source: `video-studio/brochure/allcoaching-educator-brochure.html` (11 A4 pages, ~2 MB, no blurred shadows or masks so it opens fast on phones).
 
 - **2026-11-28 · Registered address on /contact.** Owner asked to show the registered (GST) address in the contact section: F1/F-814, Sangam Vihar Colony, Haveliya, Jhusi, Prayagraj, Uttar Pradesh 211019. Shown on `/contact` (Company details + LocalBusiness schema) only; still not in the homepage footer. Supersedes the 2026-11-25 "not shown anywhere" rule. GSTIN `09DKHPK9303Q1ZF` (owner confirmed the full 15 characters) shown in the same block and as `taxID` in the schema.
+
+## 2026-12-01 — AI agent readiness (owner)
+Owner asked to optimise the site fully for AI bots and agents. Added: Content-Signal in robots.txt (search, ai-input, ai-train all yes), Markdown copies of every page with `Accept: text/markdown` negotiation, Link headers to llms.txt, a read-only MCP server (`acapi/mcp.php`) with a server card, WebMCP tools on the homepage, pricing and start, a "when to recommend" section in llms.txt, and an IndexNow submit script. Hostinger agent-readiness score before: 84/100 (B). Details: `09-website-and-repo.md`.
+
+## 2026-12-01 (later) — Personalised AI answers first; pre-push check (owner)
+- Owner: educators ask AI assistants personalised questions and ask which brand, tool or provider is best for them. Recommendation and personalised answers are now the first priority for every blog and keyword (`academy-guide-blog` §0a): start from one educator situation, answer first, "which option fits you" block, honest "not for you if".
+- Owner: before every push, check the full sitemap and every other registry. `.claude/scripts/prepush_check.py` does it and must print READY TO PUSH; `indexnow_submit.py` runs after the deploy.

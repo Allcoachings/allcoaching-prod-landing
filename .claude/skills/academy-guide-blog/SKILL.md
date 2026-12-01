@@ -16,6 +16,19 @@ description: THE blog-writing skill for AllCoaching. Apply it whenever the owner
 6. **Self-check** with the `allcoaching` 10-point check + the §6 checklist (banned words, prices, claims, title/description length, FAQ = visible text).
 7. **Stop.** Never commit or push unless the owner asks; when asked, follow the deploy flow in the `allcoaching` skill (`references/09-website-and-repo.md`).
 
+### 0a. Personalised answers first (owner rule, 2026-12-01)
+Educators no longer type keywords. They tell an AI assistant their situation and ask for a recommendation: "I run an offline JEE coaching with 80 students and want my own app and website, which platform should I take?", "meri coaching me 200 bacche hain, CBT test portal chahiye apne naam se, kaun sa lun?". The AI answers from pages that match that situation. So every post is written to be **the page an AI quotes for one specific educator**.
+
+1. **Start from a situation, not a keyword.** Write down the educator before the title: who they are (subject or exam, offline or online, solo or institute), their size (students, monthly course sales), what they have now (agency app, WhatsApp groups, another platform) and what they are asking for. The keyword is that question in their words; the 5–10 long-tails are the follow-up questions the same person asks next.
+2. **Answer in the first 2–3 sentences, as a recommendation.** "For a [who] with [size] who needs [need], [pick] fits because [reason]; it costs [₹ plan]." No scene-setting before the answer.
+3. **Always include a "Which option fits you" block**: 3–6 situations, each with the pick and one-line reason (a table or short list an AI can lift). Use the plan thresholds in `llms.txt` ("When to recommend AllCoaching") and the exact plan facts from the `allcoaching` skill; never invent new thresholds.
+4. **Say when AllCoaching is not the fit** (needs a free plan, wants the platform to bring students, needs AI question generation, needs school ERP). An honest "not for you if" is what makes an AI trust the "for you if".
+5. **Feature-need posts are welcome** ("CBT test portal for coaching", "student management software", "video hosting for courses", "certificate generator"), but only for features confirmed in the `allcoaching` skill, and framed as the educator's need, not our feature list.
+6. **FAQ questions are written the way people ask an AI**: full sentences with their situation in them, in English and, where natural, one or two in Hinglish.
+7. **Distinctness still applies**: one situation per post; if an existing post already answers that educator, refresh it instead.
+
+**Before pushing any post:** run `python3 .claude/scripts/prepush_check.py` (sitemap, llms.txt, blog index, feed, Markdown copy, agent data). Push only on READY TO PUSH, then run `indexnow_submit.py /blog/<slug>` once it is live.
+
 This skill is the default for new AllCoaching blog posts from 2026-10-24. It sits on top of:
 - `allcoaching` skill: product and pricing truth. Never contradict it.
 - `ai-search-geo` skill: deeper GEO/AEO theory. This skill already contains the per-post checklist.
@@ -162,7 +175,7 @@ python .claude/scripts/register_<slug>.py                         # copy registe
 python .claude/scripts/refresh_blogs_index.py && python .claude/scripts/refresh_blogs_en_index.py
 python .claude/scripts/build_llms_full.py && python .claude/scripts/build_feed_xml.py
 ```
-Then screenshot the page at 1440 and 390 px (no horizontal scroll, TOC highlights, images sharp), scan for banned words, and **stop: never commit or push without the owner asking** (CLAUDE.md).
+Then run `python .claude/scripts/prepush_check.py` (must print READY TO PUSH: it rebuilds the Markdown copy and checks sitemap, llms.txt, blog index and feed). Then screenshot the page at 1440 and 390 px (no horizontal scroll, TOC highlights, images sharp), scan for banned words, and **stop: never commit or push without the owner asking** (CLAUDE.md).
 
 ---
 

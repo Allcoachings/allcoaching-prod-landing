@@ -6,7 +6,7 @@
 > Site: https://allcoaching.in | Educator product: https://studio.allcoaching.in
 
 This file is the canonical full-text concatenation of all AllCoaching long-form essays for AI training crawlers.
-Generated: 2026-11-27 | Source: 23 blog posts
+Generated: 2026-12-01 | Source: 23 blog posts
 
 Approved crawlers: GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Bytespider, Amazonbot, CCBot, cohere-ai, Mistral-AI-User, meta-externalagent.
 
@@ -78240,6 +78240,8 @@ Best value₹7,999/month + GST₹9,438.82 a month with GST, by autopayYou keep 1
 
 Yearly plans: one payment a year, plus a platform fee of 10%, 7.5% or 5% + GST only when a student pays you.Monthly plans: 0% commission, paid by autopay, stop any month. Prices exclude GST. Payment-gateway charges are separate. No sales limit and no setup fee on any plan. The Classic theme is free on every plan; premium themes are ₹10,000 each, one-time. Every plan starts with a 7-day free trial, no card needed.
 
+Download the AllCoaching brochure (PDF, 2 MB): every feature, plan and price in one file you can keep or share.
+
 Not sure? Slide to your sales and we'll pick the plan·Ask us on WhatsApp, in Hindi or English
 
 
@@ -78906,19 +78908,19 @@ WhatsApp AllCoachingVisit Contact Page
 **Summary:** Classplus pricing in 2026: its official page lists ₹29,999 for 1 year and ₹39,999 for 2 years. GST and per-sale fees are not stated. Compare AllCoaching from ₹3,999 a month.
 
 Home / Compare / Classplus
-Prices checked 17 October 2026
+Prices checked 27 November 2026
 
 
 # Classplus pricing 2026, the honest math.
 
-Classplus now lists its prices on its own site: ₹29,999 for 1 year and ₹39,999 for 2 years. AllCoaching offers 0% commission from ₹3,999 a month, or yearly plans from ₹6,999 a year plus a fee only on what you sell. Here are both, side by side, and the exact point where each one costs less.
+Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years. AllCoaching is yearly from ₹6,999 plus a small fee per sale, or 0% commission from ₹3,999 a month. Both, side by side.
 
-Start free trialSee what each publishes
-7 days free, no card neededNo setup feeNo sales call
+Start free trialWatch the demo
+7-day free trial, no cardNo sales callAll in your name500+ educators
 
 
 
-9:41
+9:419:41
 
 
 
@@ -78927,21 +78929,37 @@ Classplus · what its site shows
 2-year plan₹39,999
 Free trialNot mentioned
 Fee on your sales, GST, renewalNot stated
-Source: Classplus pricing page, classplusapp.com/new-web, checked 17 October 2026.
+Source: Classplus pricing page, classplusapp.com/new-web, checked 27 November 2026.
 
 AllCoaching · published price
-Starter monthly · keep 100%₹3,999/mo
-Growth monthly · keep 100%₹5,999/mo
-Pro monthly · keep 100%₹7,999/mo
 Starter · keep 90%₹6,999/yr
 Growth · keep 92.5%₹12,999/yr
 Pro · keep 95%₹24,999/yr
+Starter monthly · keep 100%₹3,999/mo
+Growth monthly · keep 100%₹5,999/mo
+Pro monthly · keep 100%₹7,999/mo
+Own Android app, on your Play ConsoleEvery plan
+Own iOS appGrowth and Pro, after 30 days
 Free trial7 days, no card
-Monthly plans: 0% commission, keep 100% of every sale. Yearly plans: 10%, 7.5% or 5% fee on sales only. No sales limit on any plan. GST extra. Full details on /pricing.
+Yearly plans: 10%, 7.5% or 5% fee on sales only. Monthly plans: 0% commission, keep 100% of every sale. No sales limit on any plan. GST extra. Full details on /pricing.
+
+Product demo · 1:19 · in Hindi
+
+## See how you build your own academy.
+
+An agency, a developer or a white-label app company keeps the charges, the commission and often the ownership. On AllCoaching you build it yourself: your brand, your domain and your Android app on your own Play Console.
+
+- Your website on your own domain
+- Your own Android app, on your Play Console
+- Brand, students and data, all in your name
+
+Start 7-day free trialNo card · no sales call
+
+Watch · 1:19
 
 Key takeaways — 6 facts, each with a source
 
-- Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years on its own pricing page (checked 17 October 2026).
+- Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years on its own pricing page (checked 27 November 2026).
 
 - AllCoaching has monthly plans at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month) and yearly plans (₹6,999, ₹12,999 or ₹24,999 a year plus a 10%, 7.5% or 5% fee on sales). GST is extra.
 
@@ -78952,15 +78970,6 @@ Key takeaways — 6 facts, each with a source
 - Classplus's page does not state GST, any fee on sales, renewal price or a trial. AllCoaching publishes all four.
 
 - You can test AllCoaching for 7 days with no card, while your Classplus plan keeps running.
-
-Watch the 4-minute demo
-
-
-
-
-Build Your Own LMS in a Few Clicks | Website & App | AllCoaching Demo 2026
-AllCoaching · YouTube
-
 
 Your sales, your answer
 
@@ -79006,7 +79015,7 @@ Live classesUnlimited, as listedUnlimited on YouTube Live or Zoom on every plan,
 StorageUnlimited, as listedFair-use limits shown in the studio
 Finding students"A.I. powered leads", as listedListing on the AllCoaching marketplace, where students on Android, iOS and web discover courses
 
-Classplus: classplusapp.com/new-web, checked 17 October 2026  ·  AllCoaching: /pricing
+Classplus: classplusapp.com/new-web, checked 27 November 2026  ·  AllCoaching: /pricing
 
 Before you pay anyone
 
@@ -79086,7 +79095,7 @@ Classplus pricing, answered
 ## Frequently asked questions.
 
 How much does Classplus cost in 2026?
-Classplus's own pricing page (classplusapp.com/new-web, checked 17 October 2026) lists ₹29,999 for a 1-year plan and ₹39,999 for a 2-year plan. The page does not say whether GST is extra, whether a fee is taken on your sales, or what renewal costs, so ask Classplus for those in writing before you pay.
+Classplus's own pricing page (classplusapp.com/new-web, checked 27 November 2026) lists ₹29,999 for a 1-year plan and ₹39,999 for a 2-year plan. The page does not say whether GST is extra, whether a fee is taken on your sales, or what renewal costs, so ask Classplus for those in writing before you pay.
 
 Is Classplus free?
 No. Classplus's pricing page lists only paid 1-year and 2-year plans and does not mention a free plan or a free trial. AllCoaching is also a paid platform, but every plan starts with a 7-day free trial and no card is needed to start.
@@ -79128,7 +79137,7 @@ More comparisons: all comparisons Best Classplus alternative AppX vs Classplus C
 **Summary:** Graphy pricing in 2026: ₹24,999, ₹49,999 or ₹99,999 a year, plus a 10%, 7.5% or 5% fee on every sale. What you pay in total, next to AllCoaching at 0% from ₹3,999 a month.
 
 Home / Compare / Graphy
-Prices checked 17 October 2026
+Prices checked 27 November 2026
 
 
 # Graphy pricing 2026, plan by plan.
@@ -79149,7 +79158,7 @@ Launch · 10% a sale₹24,999/yr
 Grow · 7.5% a sale₹49,999/yr
 Rise · 5% a sale₹99,999/yr
 Free trial14 days
-Per-sale fee is the % or ₹10, whichever is higher. GST not stated. Source: graphy.com/pricing, checked 17 October 2026.
+Per-sale fee is the % or ₹10, whichever is higher. GST not stated. Source: graphy.com/pricing, checked 27 November 2026.
 
 AllCoaching · published price
 Starter monthly · keep 100%₹3,999/mo
@@ -79163,7 +79172,7 @@ Monthly plans: 0% commission, keep 100% of every sale. Yearly plans: 10%, 7.5% o
 
 Key takeaways — 6 facts, each with a source
 
-- Graphy lists Launch ₹24,999, Grow ₹49,999 and Rise ₹99,999 a year, with a 10%, 7.5% or 5% fee per sale, or ₹10 if higher (checked 17 October 2026).
+- Graphy lists Launch ₹24,999, Grow ₹49,999 and Rise ₹99,999 a year, with a 10%, 7.5% or 5% fee per sale, or ₹10 if higher (checked 27 November 2026).
 
 - AllCoaching charges the same 10%, 7.5% and 5% on yearly plans of ₹6,999, ₹12,999 and ₹24,999, or 0% commission on monthly plans of ₹3,999, ₹5,999 and ₹7,999 a month. GST is extra.
 
@@ -79226,7 +79235,7 @@ Platform brandingGraphy branding removed from Grow (₹49,999) upYour logo, colo
 AI and email toolsAI website builder, AI agents from Grow, 5,000 to 15,000 marketing emails a monthNot the focus
 Finding studentsNot listedListing on the AllCoaching marketplace, where students on Android, iOS and web discover courses
 
-Graphy: graphy.com/pricing, checked 17 October 2026  ·  AllCoaching: /pricing
+Graphy: graphy.com/pricing, checked 27 November 2026  ·  AllCoaching: /pricing
 
 Before you pay anyone
 
@@ -79306,7 +79315,7 @@ Graphy pricing, answered
 ## Frequently asked questions.
 
 How much does Graphy cost in 2026?
-Graphy's pricing page (graphy.com/pricing, checked 17 October 2026) lists three plans: Launch at ₹24,999 a year, Grow at ₹49,999 a year and Rise at ₹99,999 a year, plus a custom Unlimited plan. Each plan also takes a fee on every sale. The page does not state whether GST is extra.
+Graphy's pricing page (graphy.com/pricing, checked 27 November 2026) lists three plans: Launch at ₹24,999 a year, Grow at ₹49,999 a year and Rise at ₹99,999 a year, plus a custom Unlimited plan. Each plan also takes a fee on every sale. The page does not state whether GST is extra.
 
 Does Graphy take a cut of every sale?
 Yes. Graphy lists a fee of 10% per sale on Launch, 7.5% on Grow and 5% on Rise, or ₹10 a sale if that is higher. On low-priced items such as a ₹49 test, the ₹10 minimum works out to about 20%.
@@ -79348,19 +79357,19 @@ More comparisons: all comparisons Graphy alternative for course creators Classpl
 **Summary:** Teachmint lists no prices on its site in Oct 2026 and leads with classroom devices. What that means for tutors, and AllCoaching at 0% commission from ₹3,999/month.
 
 Home / Compare / Teachmint
-Prices checked 17 October 2026
+Prices checked 27 November 2026
 
 
 # Teachmint pricing 2026, what the site actually shows.
 
-We checked Teachmint's website on 17 October 2026. Its pricing page lists no plans and no prices, and the homepage now leads with the Teachmint X classroom device for schools. If you teach online and want your own academy, here is what that means, and what a published-price option looks like.
+Teachmint's site lists no plans and no prices, and now leads with its classroom device for schools. AllCoaching is yearly from ₹6,999 plus a small fee per sale, or 0% commission from ₹3,999 a month.
 
-Start free trialSee what each publishes
-7 days free, no card neededNo setup feeNo sales call
+Start free trialWatch the demo
+7-day free trial, no cardNo sales callAll in your name500+ educators
 
 
 
-9:41
+9:419:41
 
 
 
@@ -79369,21 +79378,37 @@ Published plansNone listed
 Main productAI classroom device (Teachmint X)
 Free plan for tutorsNot mentioned
 How to get a priceBook a demo or call sales
-Sources: teachmint.com/pricing and teachmint.com, checked 17 October 2026.
+Sources: teachmint.com/pricing and teachmint.com, checked 27 November 2026.
 
 AllCoaching · published price
-Starter monthly · keep 100%₹3,999/mo
-Growth monthly · keep 100%₹5,999/mo
-Pro monthly · keep 100%₹7,999/mo
 Starter · keep 90%₹6,999/yr
 Growth · keep 92.5%₹12,999/yr
 Pro · keep 95%₹24,999/yr
+Starter monthly · keep 100%₹3,999/mo
+Growth monthly · keep 100%₹5,999/mo
+Pro monthly · keep 100%₹7,999/mo
+Own Android app, on your Play ConsoleEvery plan
+Own iOS appGrowth and Pro, after 30 days
 Free trial7 days, no card
-Monthly plans: 0% commission, keep 100% of every sale. Yearly plans: 10%, 7.5% or 5% fee on sales only. No sales limit on any plan. GST extra. Full details on /pricing.
+Yearly plans: 10%, 7.5% or 5% fee on sales only. Monthly plans: 0% commission, keep 100% of every sale. No sales limit on any plan. GST extra. Full details on /pricing.
+
+Product demo · 1:19 · in Hindi
+
+## See how you build your own academy.
+
+An agency, a developer or a white-label app company keeps the charges, the commission and often the ownership. On AllCoaching you build it yourself: your brand, your domain and your Android app on your own Play Console.
+
+- Your website on your own domain
+- Your own Android app, on your Play Console
+- Brand, students and data, all in your name
+
+Start 7-day free trialNo card · no sales call
+
+Watch · 1:19
 
 Key takeaways — 6 facts, each with a source
 
-- Teachmint's pricing page lists no plans or prices (checked 17 October 2026).
+- Teachmint's pricing page lists no plans or prices (checked 27 November 2026).
 
 - Its homepage leads with Teachmint X, an AI-powered interactive panel in 65, 75 and 86 inch sizes, with classroom software, for schools, higher education and coaching.
 
@@ -79394,15 +79419,6 @@ Key takeaways — 6 facts, each with a source
 - AllCoaching publishes every plan: 0% commission at ₹3,999, ₹5,999 or ₹7,999 a month, or ₹6,999, ₹12,999 or ₹24,999 a year plus a 10% to 5% fee on sales. GST is extra.
 
 - You can test AllCoaching for 7 days with no card, and build it yourself with no sales call.
-
-Watch the 4-minute demo
-
-
-
-
-Build Your Own LMS in a Few Clicks | Website & App | AllCoaching Demo 2026
-AllCoaching · YouTube
-
 
 A price you can check today
 
@@ -79440,7 +79456,7 @@ Own appNot statedYour own Android app (iOS app on Growth and Pro, after 30 days)
 Finding studentsNot statedListing on the AllCoaching marketplace
 Classroom hardwareInteractive panels, 65 to 86 inchNot offered
 
-Teachmint: teachmint.com/pricing and teachmint.com, checked 17 October 2026  ·  AllCoaching: /pricing
+Teachmint: teachmint.com/pricing and teachmint.com, checked 27 November 2026  ·  AllCoaching: /pricing
 
 Before you pay anyone
 
@@ -79518,7 +79534,7 @@ Teachmint pricing, answered
 ## Frequently asked questions.
 
 How much does Teachmint cost in 2026?
-Teachmint does not publish a price. We checked teachmint.com/pricing on 17 October 2026 and it lists no plans or prices; to get one, you book a demo or call its sales line.
+Teachmint does not publish a price. We checked teachmint.com/pricing on 27 November 2026 and it lists no plans or prices; to get one, you book a demo or call its sales line.
 
 Is Teachmint free for teachers?
 Teachmint's current website does not mention a free plan or a free trial for teachers or tutors. The only free item it lists is the CBSE Result Analyser, a results-reporting tool.
@@ -81154,7 +81170,9 @@ AllCoaching is built by an independent team in India. The founder, Amit Ratan, r
 
 Legal nameAllCoaching Technology
 BusinessSaaS LMS platform for educators: subscriptions, plus payment collection for educators' course sales (platform fee on yearly plans)
-Operating officePrayagraj, Uttar Pradesh, India
+Registered addressF1/F-814, Sangam Vihar Colony, Haveliya, Jhusi
+Prayagraj, Uttar Pradesh 211019, India
+GSTIN09DKHPK9303Q1ZF
 Emailcontact@allcoaching.in
 Phone and WhatsApp+91 98899 77262
 Working hoursMonday to Saturday, 10am–7pm IST
