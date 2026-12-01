@@ -177,16 +177,17 @@ ErrorDocument 500 /404.html
   # HTML — never cache aggressively (must-revalidate)
   <FilesMatch "\.(html|htm)$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
-    # Tell AI agents where the machine-readable index and the MCP server card are (RFC 8288)
-    Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
-    Header add Link "</.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+    # Tell AI agents where the machine-readable index and the MCP server card are (RFC 8288).
+    # No quoted parameters: this server passes backslash-escaped quotes through literally.
+    Header add Link "</llms.txt>; rel=describedby"
+    Header add Link "</.well-known/mcp/server-card.json>; rel=service-desc"
     Header append Vary "Accept"
   </FilesMatch>
 
   # Markdown copies of pages (served to agents that ask for text/markdown)
   <FilesMatch "\.md$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
-    Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header add Link "</llms.txt>; rel=describedby"
     Header append Vary "Accept"
   </FilesMatch>
 
