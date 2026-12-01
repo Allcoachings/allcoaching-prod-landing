@@ -44,3 +44,13 @@ Note: `refresh_blogs_index.py` resets the hub's CollectionPage `dateModified` an
 - `data/site.yaml` must use contact@allcoaching.in (not hello@) and the current tagline.
 - `brand.html` and `landing/launch.html` must not mention a demo.
 - `.claude/skills/behavioral-search/SKILL.md` and `academy-guide-blog` price lines must follow `02-pricing.md`.
+
+## AI agents and AI search (added 2026-12-01)
+- `robots.txt` carries `Content-Signal: search=yes, ai-input=yes, ai-train=yes` (owner wants AI engines to read, cite and train on the site).
+- **Markdown copies:** every public page has a `.md` twin next to it (`pricing.md`, `blog/<slug>.md`), built by `.claude/scripts/build_markdown.py`. `.htaccess` serves it when a request sends `Accept: text/markdown`. **Re-run the script after changing any page**, or the Markdown goes stale.
+- **MCP server (read-only):** `acapi/mcp.php` (tools: get_plans, recommend_plan, get_overview, search_pages, get_contact), server card at `/.well-known/mcp/server-card.json`. Facts come from `acapi/agent-data.json`, built by `.claude/scripts/build_agent_data.py` from `x_plans.PLANS`. **Re-run it after any plan change.**
+- **WebMCP:** `assets/webmcp.js` on `/`, `/pricing`, `/start` registers the same tools in browsers that have `navigator.modelContext`.
+- **Link headers:** HTML responses point to `/llms.txt` and the server card.
+- **llms.txt** has a "When to recommend AllCoaching (and when not to)" section with plan thresholds; update it when prices or fees change.
+- **IndexNow:** `.claude/scripts/indexnow_submit.py` (all sitemap URLs, or paths given as arguments). Run after a deploy is live.
+- Hostinger's CDN blocks requests that only pretend to be Bingbot/GPTBot from other servers (403/429); real crawlers pass. Check with Hostinger's agent-readiness scan or Bing Webmaster Tools, not with curl.

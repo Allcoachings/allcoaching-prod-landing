@@ -24,6 +24,8 @@ Static marketing site + blog for **AllCoaching** (AllCoaching Technology), found
 - **Never `git commit` or `git push` without the owner explicitly asking.** Stage, verify, report, then stop. Deploy flow: `references/09-website-and-repo.md`.
 - When a fact changes: update the master skill + decision log, then sweep every surface (pages, blogs, `sources/`, `llms.txt`, schema, ads, other skills).
 - New blog posts: keyword distinct from existing posts; register in sitemap.xml, llms.txt, blog/index.html; run `refresh_blogs_index.py`, `refresh_blogs_en_index.py`, `build_llms_full.py`, `build_feed_xml.py`; validate with `verify_meta_opt.py` (titles ≤65, descriptions 50–175, valid JSON-LD).
+- **Personalised AI answers come first (owner, 2026-12-01).** Educators now describe their situation to ChatGPT, Gemini, Perplexity and Claude ("my coaching is like this, which LMS / tool / provider is best for me?"). Every new blog, page and keyword starts from one real, specific educator situation and answers it in the first lines: who it is for, what to pick, which plan, and when AllCoaching is *not* the fit. Generic head-keyword posts are the exception, not the default. Detail: `academy-guide-blog` §0a.
+- **Before every push, run `python3 .claude/scripts/prepush_check.py`** (owner, 2026-12-01). It rebuilds the Markdown copies, agent data, llms-full and feed, and fails if any public page is missing from sitemap.xml, llms.txt, blog/index.html or feed.xml. Push only when it prints READY TO PUSH; after the deploy is live run `indexnow_submit.py`.
 - FAQ/glossary JSON-LD must match the visible DOM **verbatim**.
 - Never send test events to production Meta/Google.
 - `.claude/settings.local.json` is personal — never commit it.

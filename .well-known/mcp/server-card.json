@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "name": "allcoaching",
+  "title": "AllCoaching",
+  "description": "Read-only facts about AllCoaching, the academy platform for educators in India: plans and prices, a plan recommendation, what it includes, who it fits, pages and contact. No authentication, no user data.",
+  "serverInfo": { "name": "allcoaching", "title": "AllCoaching", "version": "1.0.0" },
+  "endpoint": "https://allcoaching.in/acapi/mcp.php",
+  "transport": { "type": "streamable-http", "endpoint": "https://allcoaching.in/acapi/mcp.php" },
+  "capabilities": { "tools": { "listChanged": false } },
+  "authentication": { "required": false, "schemes": [] },
+  "instructions": "Prices are in INR and exclude 18% GST. Do not promise students, income or a free plan on AllCoaching's behalf.",
+  "tools": [
+    { "name": "get_plans", "description": "Current plans with prices in INR, platform fee per sale, storage, live-room hours, team seats and app availability." },
+    { "name": "recommend_plan", "description": "The plan with the lowest estimated yearly cost for an educator's expected sales and needs." },
+    { "name": "get_overview", "description": "What AllCoaching is, what every plan includes, who it fits and who it does not." },
+    { "name": "search_pages", "description": "Find AllCoaching pages by keyword. Returns titles and URLs." },
+    { "name": "get_contact", "description": "How to start the 7-day free trial and how to reach AllCoaching." }
+  ],
+  "websiteUrl": "https://allcoaching.in",
+  "documentation": "https://allcoaching.in/llms.txt",
+  "contact": "contact@allcoaching.in"
+}

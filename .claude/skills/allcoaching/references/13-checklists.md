@@ -26,7 +26,7 @@
 - [ ] Smoke-tested at 1366 and 390 px, no console errors.
 
 ## Blog post
-Follow the `academy-guide-blog` skill pipeline, plus: keyword distinct from existing posts; answer-first lede; HowTo from visible steps; author Amit Ratan; 3–6 internal links; graphics exported; indexes, feed, llms refreshed; `verify_meta_opt.py`, `qa_v3_posts.py`, FAQ parity pass.
+Personalised first (owner, 2026-12-01): the post answers one specific educator situation in its opening lines, has a "which option fits you" block and a "not for you if" line (`academy-guide-blog` §0a). Follow the `academy-guide-blog` skill pipeline, plus: keyword distinct from existing posts; answer-first lede; HowTo from visible steps; author Amit Ratan; 3–6 internal links; graphics exported; indexes, feed, llms refreshed; `verify_meta_opt.py`, `qa_v3_posts.py`, FAQ parity pass.
 
 ## Ad campaign
 - [ ] Angle chosen; copy from/consistent with the copy bank; price line exact.
@@ -50,4 +50,6 @@ Follow the `academy-guide-blog` skill pipeline, plus: keyword distinct from exis
 ## Before commit / deploy (only when the owner asks)
 - [ ] `git status` reviewed; no `.claude/settings.local.json`.
 - [ ] Validators pass; smoke test clean.
+- [ ] `python3 .claude/scripts/prepush_check.py` prints READY TO PUSH (sitemap, llms.txt, blog index, feed, Markdown copies, agent data). Every push, no exceptions (owner, 2026-12-01).
+- [ ] After the deploy is live: `python3 .claude/scripts/indexnow_submit.py` (all URLs, or the changed paths).
 - [ ] Commit → push → PR → merge → verify live with cache-buster.
