@@ -305,7 +305,7 @@ Yes. On AllCoaching you can bulk-import students from Excel or a Google Sheet, s
 
 **Which AllCoaching plan fits a growing coaching academy?**
 
-Choose by needs first, then cost. Yearly Starter at ₹6,999 plus 10% per sale usually costs least below about ₹4 lakh of yearly sales. Above that, a monthly plan at 0% commission from ₹3,999 a month usually leaves more. Pro adds 7 seats and 4K. Prices exclude GST and every plan starts with a 7-day free trial, no card needed.
+Choose by needs first, then cost. Yearly Starter at ₹6,999 plus 10% per sale usually costs least below about ₹4 lakh of yearly sales. Above that, a monthly plan at 0% commission from ₹3,999 a month usually leaves more. Monthly Pro adds 20 team seats and 4K. Prices exclude GST and every plan starts with a 7-day free trial, no card needed.
 
 ## Sources
 

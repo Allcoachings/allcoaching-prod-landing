@@ -50,6 +50,6 @@ Personalised first (owner, 2026-12-01): the post answers one specific educator s
 ## Before commit / deploy (only when the owner asks)
 - [ ] `git status` reviewed; no `.claude/settings.local.json`.
 - [ ] Validators pass; smoke test clean.
-- [ ] `python3 .claude/scripts/prepush_check.py` prints READY TO PUSH (sitemap, llms.txt, blog index, feed, Markdown copies, agent data). Every push, no exceptions (owner, 2026-12-01).
+- [ ] `python3 .claude/scripts/prepush_check.py` prints READY TO PUSH (sitemap, llms.txt, blog index, feed, Markdown copies, agent data, and facts_check.py: 0 wrong facts on every public page). Every push, no exceptions (owner, 2026-12-01).
 - [ ] After the deploy is live: `python3 .claude/scripts/indexnow_submit.py` (all URLs, or the changed paths).
 - [ ] Commit → push → PR → merge → verify live with cache-buster.

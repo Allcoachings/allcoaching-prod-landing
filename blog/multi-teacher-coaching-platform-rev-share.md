@@ -57,11 +57,11 @@ For a faculty, check seats too: monthly or yearly Starter includes 3 seats, Grow
 
 ₹3,999
 
-A month at 0% commission (Starter, 3 seats)
+A month at 0% commission (Starter, 5 seats)
 
-7
+20
 
-Team seats on Pro (you + 6 teachers)
+Team seats on monthly Pro (you + 19 people)
 
 7 days
 
@@ -143,7 +143,7 @@ The hidden tax
 
 The sharpest edge of per-seat pricing shows up when an institute does the right thing: hires a promising new teacher. That seat is billed from day one, while the first batch is still being built — so the institute pays for capacity before it earns from it.
 
-On AllCoaching the plan price covers the plan's seats, so **adding a teacher within your seats does not raise the bill**; moving beyond them means moving up a plan (5 seats on Growth, 7 on Pro). Running fee collection across a growing faculty is its own workload, covered in [automated fee management software for teachers](https://allcoaching.in/blog/automated-fee-management-software-for-teachers).
+On AllCoaching the plan price covers the plan's seats, so **adding a teacher within your seats does not raise the bill**; moving beyond them means moving up a plan (on monthly plans, 10 seats on Growth and 20 on Pro). Running fee collection across a growing faculty is its own workload, covered in [automated fee management software for teachers](https://allcoaching.in/blog/automated-fee-management-software-for-teachers).
 
 Question Often Asked
 
@@ -168,7 +168,7 @@ The verdict
 So what is the best multi-teacher coaching platform on revenue share? **It is the one whose cost tracks your sales rather than your headcount** — on AllCoaching, a monthly plan at 0% commission or a yearly plan with a fee per sale, team seats included by plan, and a marketplace listing as an extra. The feature lists look similar across platforms; the economics do not.
 
 - **Pay on sales, not per seat** — choose monthly 0% or yearly fee-per-sale by your sales level.
-- **Count your seats** — 3, 5 or 7 by plan; move up a plan as the faculty grows.
+- **Count your seats** — 1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly; move up a plan as the faculty grows.
 - **Keep faculty economics in-house** — payouts reach the institute; the institute pays teachers on its own terms.
 - **Build discovery per teacher** — course pages, teacher content and a marketplace listing.
 

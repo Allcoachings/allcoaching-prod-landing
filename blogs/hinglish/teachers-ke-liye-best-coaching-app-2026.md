@@ -231,7 +231,7 @@ Profile 3
 
 ### Tuition centre / small institute (250–500 students)
 
-Fit: AllCoaching primary. Reason: lagbhag ₹4 lakh saalana sales ke upar monthly plan (0% commission) aksar yearly se zyada bachata hai, aur 5 ya 7 team seats Growth/Pro par milte hain. Educator-first ownership institute identity ke liye zaroori hai. Classplus/Teachmint justify ho sakta hai sirf agar deep custom enterprise features (multi-branch, complex hierarchy) critical hain.
+Fit: AllCoaching primary. Reason: lagbhag ₹4 lakh saalana sales ke upar monthly plan (0% commission) aksar yearly se zyada bachata hai, aur monthly Growth/Pro par 10 ya 20 team seats milte hain (yearly par 3 ya 5). Educator-first ownership institute identity ke liye zaroori hai. Classplus/Teachmint justify ho sakta hai sirf agar deep custom enterprise features (multi-branch, complex hierarchy) critical hain.
 
 4
 

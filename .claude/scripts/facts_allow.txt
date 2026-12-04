@@ -1,0 +1,6 @@
+# Reviewed exceptions for facts_check.py:  <path or *>|<rule id>|<text in the sentence>
+# Add a line only after reading the sentence and confirming it is not a claim about AllCoaching.
+*|free-plan|free plan elsewhere
+*|free-plan|some platforms advertise a free plan
+*|rank-one|cheapest lms for early-stage educators
+*|ai-generation|does allcoaching generate questions with ai

@@ -25,6 +25,15 @@ def run(script):
 for s in ('build_agent_data.py', 'build_llms_full.py', 'build_feed_xml.py', 'build_markdown.py'):
     run(s)
 
+# Facts: every public page must agree with the master skill (prices, seats, iOS, trial, FALSE list).
+fc = subprocess.run([sys.executable, '.claude/scripts/facts_check.py'], capture_output=True, text=True)
+fc_lines = fc.stdout.strip().splitlines()
+if fc.returncode:
+    errs = [l for l in fc_lines if l.startswith('ERROR') or l.startswith('  ')][:12]
+    problems.append('facts_check found wrong facts (fix or add a reviewed line to facts_allow.txt):\n    ' + '\n    '.join(errs))
+else:
+    notes.append('facts_check.py: ' + (fc_lines[-1] if fc_lines else 'ok'))
+
 def url_of(f):
     u = '/' + f[:-5]
     return SITE + (u[:-5] if u.endswith('/index') else u)
