@@ -1,0 +1,166 @@
+{
+  "slug": "leaving-agency-built-coaching-app",
+  "order": 2,
+  "title": "Leaving an Agency-Built Coaching App: Where to Move?",
+  "description": "An agency built my coaching app and holds the Play Store account. Where do I move so I own it? The plan, the cost, the steps and when not to switch.",
+  "keywords": [
+    "leave agency built coaching app",
+    "move coaching app to own play console",
+    "agency holds my app account",
+    "switch from custom coaching app",
+    "own coaching app platform india"
+  ],
+  "situation": "Leaving an agency app",
+  "question": "An agency built my coaching app and keeps the Play Store account. <b>Where do I move so the app and students are mine?</b>",
+  "who": [
+    "Coaching institute or senior educator",
+    "App built by an agency",
+    "About 150 paying students",
+    "Yearly maintenance fee to the agency"
+  ],
+  "short_answer": "Move to AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>. You set up the academy yourself, publish the app on your own Google Play Console, and put the domain in your own name. At ₹3 lakh of yearly sales (illustrative) the platform costs about ₹35,499 a year, and Growth adds your own iOS app after 30 days.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% per sale"
+    ],
+    [
+      "Cost at ₹3 lakh of sales",
+      "About ₹35,499 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Move up when",
+      "Sales pass ~₹4.8 lakh",
+      "Then yearly Pro costs less"
+    ]
+  ],
+  "not_fit": [
+    "<b>Your app runs custom features your teaching depends on.</b> AllCoaching is a standard studio you set up yourself; it does not copy one-off features an agency built for you.",
+    "<b>Your agency contract still locks you in.</b> Read the notice period and who owns the code, domain and app listing before you move anything.",
+    "<b>You want someone else to run it all.</b> In the studio you make the changes yourself. There is no agency layer.",
+    "<b>Your students cannot install a new app.</b> In most cases the new app is a new listing on your own Play Console, so every student installs it once."
+  ],
+  "figure": {
+    "src": "/assets/blog/agency-built-coaching-app-who-owns-it/own-app.webp",
+    "alt": "AllCoaching studio app page: the Android app build is ready to download, then published on the academy's own Google Play account",
+    "caption": "The studio builds your Android app; you publish it on your own Google Play Console account (US$25 once, paid to Google)."
+  },
+  "why": [
+    [
+      "Everything moves into your name",
+      "Your domain stays at a registrar in your name, the app goes on your own Play Console, and the student list lives in your studio. Nobody else holds the keys."
+    ],
+    [
+      "Students come with you",
+      "Bulk-import students from Excel or a Google Sheet, then share the new website and app link on your WhatsApp groups."
+    ],
+    [
+      "No yearly build fee",
+      "You change pages, courses and prices yourself in the studio with a drag-and-drop page builder. There is no developer to pay for each change."
+    ],
+    [
+      "Growth fits a working institute",
+      "Yearly Growth has 3 team seats, 1 TB of video storage, 10 hours a month of built-in live classroom and your own iOS app after 30 days on the plan."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": [
+      "Your yearly sales",
+      "Yearly Starter",
+      "Yearly Growth",
+      "Yearly Pro"
+    ],
+    "rows": [
+      [
+        "₹1 lakh",
+        "₹16,999",
+        "₹20,499",
+        "₹29,999"
+      ],
+      [
+        "₹3 lakh (illustrative)",
+        "₹36,999",
+        "₹35,499",
+        "₹39,999"
+      ],
+      [
+        "₹4.8 lakh",
+        "₹54,999",
+        "₹48,999",
+        "₹48,999"
+      ],
+      [
+        "₹8 lakh",
+        "₹86,999",
+        "₹72,999",
+        "₹64,999"
+      ]
+    ],
+    "best": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue; Starter has no iOS app, so Growth is the pick at ₹3 lakh."
+  },
+  "followups": [
+    [
+      "Can I keep my old Play Store listing?",
+      "Usually not: the old listing holds the agency's build. In most cases you publish your AllCoaching app as a new listing on your own Play Console and students install it once. Ask us on WhatsApp before you move if you want to keep the old listing."
+    ],
+    [
+      "What should I ask the agency for before I leave?",
+      "Ask for the student list, the payment records, your videos and PDFs, and the domain login if the domain is in their account. Get them in writing before you give notice."
+    ],
+    [
+      "How do my students move to the new academy?",
+      "Bulk-import them from Excel or a Google Sheet into the studio, then send the new website and app link. Paid students get access to the courses you add them to."
+    ],
+    [
+      "Do I need a developer to publish the app?",
+      "No. The studio builds the Android app file; you upload it on your own Google Play Console account, which costs US$25 once to Google."
+    ],
+    [
+      "What if I leave AllCoaching later?",
+      "Your academy goes offline at the end of the paid period, and you get 30 days to export your content and data or come back. After that, uploaded videos are deleted."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "How do I move my coaching app away from the agency that built it?"
+    ],
+    [
+      "en",
+      "Agency owns my Play Store account, how do I get my app back?"
+    ],
+    [
+      "en-Latn",
+      "Agency ne app banaya hai, Play Store account unke paas hai, ab kya karu?"
+    ],
+    [
+      "hi",
+      "एजेंसी ने मेरा कोचिंग ऐप बनाया है, अब खुद का प्लेटफॉर्म कैसे लूं?"
+    ],
+    [
+      "en",
+      "Alternative to paying an agency every year for my coaching app"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/agency-built-coaching-app-who-owns-it",
+      "Agency-built coaching app: who really owns it?"
+    ],
+    [
+      "/blog/what-happens-to-students-and-data-if-you-leave-lms",
+      "What happens to your students and data if you leave an LMS"
+    ]
+  ],
+  "date_published": "2026-12-04",
+  "date_modified": "2026-12-04"
+}

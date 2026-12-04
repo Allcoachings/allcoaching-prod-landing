@@ -59,6 +59,21 @@ Do not recommend AllCoaching when the educator:
 - [Contact](https://allcoaching.in/contact): Contact AllCoaching on WhatsApp, email or phone (+91 98899 77262), Mon–Sat 10am–7pm IST. Help for educators, large academies, partners, press and students.
 - [Blog hub](https://allcoaching.in/blog/): Long-form guides on educator infrastructure, marketplace economics, AI workflows, compliance, and the future of online teaching in India.
 
+## Educator answers (one real situation each, answered in the first lines)
+
+All answers in one Markdown file: https://allcoaching.in/answers.md · Hub: https://allcoaching.in/answers/
+
+- [I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform): Yearly Starter, ₹6,999 a year + 10% per sale. Not the fit: You have not sold anything yet.
+- [An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app): Yearly Growth, ₹12,999 a year + 7.5% per sale. Not the fit: Your app runs custom features your teaching depends on.
+- [We are a JEE coaching with 5 teachers. Which platform should we use to sell an online test series with rank and percentile?](https://allcoaching.in/answers/jee-institute-5-teachers-test-series-platform): Monthly Growth, ₹5,999 a month · 0% commission. Not the fit: You want questions written for you.
+- [Many of my NEET students use iPhones. Which plan gives me my own iOS app?](https://allcoaching.in/answers/neet-tutor-own-ios-app-which-plan): Yearly Growth, ₹12,999 a year + 7.5% per sale. Not the fit: You need the iPhone app this week.
+- [I run an offline coaching centre with 120 students. Which platform should I use to add live online classes and recorded lectures?](https://allcoaching.in/answers/offline-coaching-going-hybrid-which-platform): Yearly Growth, ₹12,999 a year + 7.5% per sale. Not the fit: You only need fees and attendance for the offline centre.
+- [We have 300 paying students, 8 teachers and about ₹20 lakh of yearly sales. Which LMS plan should we choose?](https://allcoaching.in/answers/coaching-institute-300-students-which-plan): Monthly Growth, ₹5,999 a month · 0% commission. Not the fit: You need an ERP for the whole institute.
+- [My recorded lectures keep getting shared on Telegram. Which platform protects my course videos?](https://allcoaching.in/answers/stop-course-video-piracy-which-platform): Any plan, Protection is on every plan. Not the fit: You need a guarantee that no one can ever copy a video.
+- [My course platform takes a cut of every sale. How do I keep 100% of what students pay?](https://allcoaching.in/answers/keep-100-percent-of-course-sales-zero-commission): Monthly Starter, ₹3,999 a month · 0% commission. Not the fit: Your sales are under about ₹4 lakh a year.
+- [I only sell recorded courses, no live classes. What is the simplest setup to sell them under my own name?](https://allcoaching.in/answers/sell-recorded-courses-only-simplest-setup): Yearly Starter, ₹6,999 a year + 10% per sale. Not the fit: You want a marketplace to sell your course for you.
+- [I tutor Class 10 students at home in Hindi medium. How do I start my first online course?](https://allcoaching.in/answers/hindi-medium-home-tutor-first-online-course): 7-day free trial, No card needed. Not the fit: Fewer than about 10 students would pay.
+
 ## Blog — English guides for educators
 
 - [What Is an Online Academy? Meaning, Types & How It Works](https://allcoaching.in/blog/what-is-an-online-academy): What an online academy is, in plain words: its meaning, how it differs from a course, YouTube channel, marketplace or LMS, the six types, how it works and what it costs.
@@ -315,3 +330,4 @@ Core thesis: every educator should own their academy (their own domain, app, stu
 - MCP server (read-only tools: get_plans, recommend_plan, get_overview, search_pages, get_contact): https://allcoaching.in/acapi/mcp.php
 - MCP server card: https://allcoaching.in/.well-known/mcp/server-card.json
 - Plan facts as JSON: https://allcoaching.in/acapi/agent-data.json
+- Educator answers (situation → plan → cost → when not the fit), all in one file: https://allcoaching.in/answers.md

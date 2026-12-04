@@ -61,7 +61,7 @@ llms = open('llms.txt', encoding='utf-8').read()
 idx = open('blog/index.html', encoding='utf-8').read()
 feed = open('feed.xml', encoding='utf-8').read()
 for u, f in pages.items():
-    if re.match(r'(blog|blogs/en|blogs/hinglish|features|vs)/(?!index)', f) and u not in llms:
+    if re.match(r'(blog|blogs/en|blogs/hinglish|features|vs|answers)/(?!index)', f) and u not in llms:
         problems.append(f'llms.txt is missing {u}')
     if re.match(r'blog/(?!index)', f):
         slug = f[5:-5]

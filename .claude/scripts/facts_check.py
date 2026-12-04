@@ -86,7 +86,8 @@ def text_of(path):
 
 
 def sentences(t):
-    return re.split(r'(?<=[.!?;|])\s+(?=[A-Z₹0-9"*#(\[])|\s[-•·]\s', t)
+    # also split right after a quoted question (JSON-LD "name":"...?" and quoted variants), so it reads as a question
+    return re.split(r'(?<=[.!?;|])\s+(?=[A-Z₹0-9"*#(\[])|\s[-•·]\s|(?<=\?)"', t)
 
 
 def load_allow():

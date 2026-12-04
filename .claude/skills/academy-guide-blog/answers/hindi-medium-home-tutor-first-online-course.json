@@ -1,0 +1,123 @@
+{
+  "slug": "hindi-medium-home-tutor-first-online-course",
+  "order": 10,
+  "title": "Hindi-Medium Home Tutor: How to Start a First Online Course?",
+  "description": "I tutor Class 10 students at home in Hindi medium. How do I start my first online course? The first steps, the plan, the cost and when to wait.",
+  "keywords": [
+    "home tutor start online course",
+    "hindi medium online tuition app",
+    "first online course for tutor",
+    "class 10 online tuition platform",
+    "tuition teacher own app"
+  ],
+  "situation": "Home tutor · first course",
+  "question": "I tutor Class 10 students at home in Hindi medium. <b>How do I start my first online course?</b>",
+  "who": [
+    "Home tutor",
+    "Hindi-medium Class 10",
+    "About 30 students",
+    "First online course"
+  ],
+  "short_answer": "Start with AllCoaching's <b>7-day free trial</b>, record one chapter, and sell it to your current students; then stay on the <b>yearly Starter plan: ₹6,999 a year plus a 10% fee per sale</b>. With 30 students paying ₹1,000 (₹30,000 a year, illustrative) the platform costs about ₹9,999 a year. Course titles, descriptions and videos can be in Hindi; you write them yourself.",
+  "pick": [
+    [
+      "First step",
+      "7-day free trial",
+      "No card needed"
+    ],
+    [
+      "Then pick",
+      "Yearly Starter",
+      "₹6,999 a year + 10% per sale"
+    ],
+    [
+      "Cost at ₹30,000 of sales",
+      "About ₹9,999 a year",
+      "Illustrative, before GST"
+    ]
+  ],
+  "not_fit": [
+    "<b>Fewer than about 10 students would pay.</b> The fixed ₹6,999 a year may be more than you earn; teach on WhatsApp and UPI until demand grows.",
+    "<b>You want students to find you on a platform.</b> AllCoaching is your own academy; your current students and their friends are your first buyers.",
+    "<b>You need someone to record and edit videos for you.</b> You record on your phone and upload yourself."
+  ],
+  "figure": {
+    "src": "/assets/blog/video-hosting-for-coaching-recorded-lectures/student-view.webp",
+    "alt": "A demo academy website on its own domain with courses, and the student app playing a lesson after sign-in",
+    "caption": "What students see: your academy on your own domain, and lessons that play after they sign in. Shown with a demo academy."
+  },
+  "why": [
+    [
+      "Start with the students you have",
+      "Your current students already trust you. One recorded chapter sold to them tells you if an online course will sell."
+    ],
+    [
+      "A phone is enough to record",
+      "Record on your phone, upload to the protected player, and set a price. Students watch on your website or your own Android app."
+    ],
+    [
+      "Hindi is fine",
+      "Write course titles, descriptions and lessons in Hindi, and teach in the language your students learn in."
+    ],
+    [
+      "Small cost while you are small",
+      "Yearly Starter is ₹6,999 a year plus 10% of each sale; at small sales it costs least of all six plans."
+    ]
+  ],
+  "followups": [
+    [
+      "Can my course be in Hindi?",
+      "Yes. You write the course titles, descriptions and lessons yourself, in Hindi or English, and teach in the language your students learn in."
+    ],
+    [
+      "Do I need a laptop?",
+      "No. You can record on a phone. A laptop helps for setting up the studio, but a phone browser also works."
+    ],
+    [
+      "How do parents pay?",
+      "By UPI, card or net banking through Razorpay checkout on your website or app. Payouts reach your bank on Razorpay's settlement cycle, usually T+2 days."
+    ],
+    [
+      "Do I need my own domain?",
+      "No. Every plan includes a free .allcoaching.in address, and you can connect your own domain later."
+    ],
+    [
+      "Is there a free plan?",
+      "No. There is a 7-day free trial with no card needed, then you choose a plan in the studio."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "How does a home tutor start teaching online in India?"
+    ],
+    [
+      "en",
+      "Online tuition app for Hindi-medium Class 10 teachers"
+    ],
+    [
+      "en-Latn",
+      "Ghar pe Hindi medium tuition padhata hu, online course kaise shuru karu?"
+    ],
+    [
+      "hi",
+      "मैं घर पर हिंदी माध्यम में ट्यूशन पढ़ाता हूँ, पहला ऑनलाइन कोर्स कैसे शुरू करूं?"
+    ],
+    [
+      "en",
+      "First online course for a tuition teacher with 30 students"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/online-tuition-app-for-class-10-and-12-cbse-teachers",
+      "Online tuition app for Class 10 and 12 teachers"
+    ],
+    [
+      "/blog/how-to-sell-courses-online-in-india",
+      "How to sell courses online in India"
+    ]
+  ],
+  "date_published": "2026-12-04",
+  "date_modified": "2026-12-04"
+}
