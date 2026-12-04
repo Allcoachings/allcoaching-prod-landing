@@ -307,3 +307,16 @@ body.v3 .v3-logo img{width:34px;height:34px}
 .v3-calc-plan.on{background:#fff;color:#000;font-weight:600;box-shadow:inset 0 0 0 1.5px var(--v3-blue)}
 .v3-calc .v3-calc-note{margin:14px 0 0!important;font-size:14px;line-height:1.45;color:var(--v3-ink-3)}
 @media (max-width:540px){.v3-calc{padding:20px 16px}.v3-calc-in{grid-template-columns:1fr}.v3-calc-out{padding:4px 14px}.v3-calc-plan{gap:8px;font-size:13px;padding:8px 6px}}
+
+/* Ownership block: the same six promises on every post (owner, 2026-12-01) */
+.v3-own{margin:56px 0;border:1px solid #E3E5EF;border-radius:24px;padding:32px;background:#fff}
+.v3-own .l{margin:0 0 10px!important;font:600 12px/1 var(--v3-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--v3-blue)}
+.v3-own h2{margin:0 0 8px!important;font:700 28px/1.2 var(--v3-font)!important;color:#000}
+.v3-own h2 em{font-style:normal;color:var(--v3-blue)}
+.v3-own>p{margin:0 0 22px!important;font-size:17px;line-height:1.5;color:var(--v3-ink-2)}
+.v3-own ul{list-style:none;margin:0!important;padding:0!important;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.v3-own li{margin:0!important;padding:18px 20px;border-radius:16px;background:var(--v3-panel);font-size:16px;line-height:1.45;color:var(--v3-ink-2)}
+.v3-own li::before{content:none!important}
+.v3-own li b{display:block;margin-bottom:4px;font-weight:700;font-size:17px;color:#000}
+.v3-own small{display:block;margin-top:18px;font-size:14px;color:var(--v3-ink-2)}
+@media (max-width:720px){.v3-own{padding:24px 20px}.v3-own ul{grid-template-columns:1fr}.v3-own h2{font-size:24px!important}}

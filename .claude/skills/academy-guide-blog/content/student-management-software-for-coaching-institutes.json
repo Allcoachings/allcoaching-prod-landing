@@ -1,0 +1,295 @@
+{
+ "slug": "student-management-software-for-coaching-institutes",
+ "dir": "blog",
+ "lang": "en-IN",
+ "title": "Which Student Management Software for My Coaching Institute?",
+ "description": "For a coaching institute with 150 to 500 students and 2 or 3 teachers: what student management software must cover, ERP vs LMS, the plan to pick and moving Excel in.",
+ "og_description": "An institute owner's buying guide to student management software: the six parts that matter when you sell courses (student list, access, batches, payments, team roles, analytics), what a school ERP covers versus an LMS, eight questions to judge any option, real AllCoaching studio screens, the plan pick by team size and seven steps to move an Excel list in.",
+ "keywords": [
+  "student management software for coaching institutes",
+  "student management software for coaching classes",
+  "coaching institute management software",
+  "batch management software for coaching",
+  "school erp vs lms for coaching",
+  "teacher login for coaching institute software",
+  "who paid which course coaching software",
+  "import students from excel to lms",
+  "attendance software for coaching batches",
+  "coaching student database software india"
+ ],
+ "h1": "Which student management software should I use for my coaching institute?",
+ "dek": "You have 150 to 500 students, several batches, two or three teachers, and the records live in Excel sheets and WhatsApp groups. Here is what to pick, what it costs, and what it will not do.",
+ "category": "Platforms & tools",
+ "date_published": "2026-12-01",
+ "date_modified": "2026-12-01",
+ "checked": "1 Dec 2026",
+ "cover_alt": "Student management software for coaching institutes: an attendance register for a batch in the AllCoaching studio, with batches, team roles and payments",
+ "audience": "Owners of Indian coaching institutes with 150 to 500 students, several batches and two or three teachers, who keep student records in Excel and WhatsApp and are choosing student management software",
+ "author_note": "We build the Batches, Team and Analytics screens of the AllCoaching studio, and the screenshots here are from that studio with sample data. Where AllCoaching does not do something an institute may need, such as fee instalments, payroll or transport, this guide says so. External facts link to their official pages, checked 1 December 2026.",
+ "intro": [
+  "<strong>For a coaching institute with 150 to 500 students, several batches and two or three teachers, pick software that ties each student to the course they paid for and the batch they sit in, with a separate login for every teacher. On AllCoaching that is Growth yearly (₹12,999 a year + 7.5% per sale, 3 team seats) for an owner and two teachers, or Starter monthly (₹3,999 a month, 0% commission, 5 team seats) if you need up to five logins or your online course sales are above about ₹39,000 a month.</strong> Prices exclude 18% GST, students are unlimited on every plan, and there is a 7-day free trial with no card.",
+  "That answer holds if your institute sells courses: recorded lessons, notes, tests or live classes that a student pays for and then opens. If you only run classroom teaching and mainly need fee instalments, ID cards, transport or payroll, a school or institute ERP is the better fit, and this guide says where that line sits.",
+  "Below: what student management really means for a coaching institute, what an ERP covers versus an LMS, a table of which option fits which situation, eight questions to judge any software, how the studio handles batches, payments and teacher logins, and seven steps to move your Excel list in."
+ ],
+ "takeaways": [
+  "<strong>Student management has six parts for an institute that sells courses:</strong> the student list, enrolment and access per course, batches and timetable, payments linked to students, team roles and analytics.",
+  "<strong>A school ERP runs the campus; an LMS sells and delivers the course.</strong> ERPs are strong on fee instalments, transport and payroll. They rarely open course access when a student pays.",
+  "<strong>Team seats decide the plan for an institute.</strong> On AllCoaching, yearly plans have 1, 3 and 5 seats and monthly plans have 5, 10 and 20 seats, with you, the Owner, counted in.",
+  "<strong>Owner plus two teachers:</strong> Growth yearly, ₹12,999 a year + 7.5% per sale. <strong>Up to five logins, or online sales above about ₹39,000 a month:</strong> Starter monthly, ₹3,999 a month at 0% commission. Prices + 18% GST.",
+  "<strong>Teachers get their own logins with limits:</strong> an Editor creates and edits content, an Analyst only views, and plan, billing and payouts stay with the Owner.",
+  "<strong>Batches carry the timetable and the attendance register;</strong> students buy the course, not the batch, and one course can run morning, evening and weekend batches.",
+  "<strong>AllCoaching's feature list does not include fee instalments, automatic fee reminders, a parent app, ID cards, transport or payroll.</strong> An institute that needs those keeps a separate ERP or ledger."
+ ],
+ "sections": [
+  {
+   "id": "what-it-means",
+   "h2": "What does student management mean for a coaching institute that sells courses?",
+   "toc": "What it means",
+   "html": "<p><strong>For a coaching institute that sells courses, student management means six connected records: who the student is, which course they are enrolled in and can open, which batch they study in, what they paid, which staff member can see or change what, and reports that sum it all up.</strong> If any one of the six lives in a different file, somebody has to match them by hand.</p>\n      {{fig:six-parts|Six parts of student management software for a coaching institute: student list, enrolment and access, batches and timetable, payments linked to students, team roles and analytics|The six parts. Enrolment and payment are the two an Excel sheet cannot do on its own.}}\n      <ul>\n        <li><strong>Student list.</strong> One row per student: name, phone, email, and the courses they hold.</li>\n        <li><strong>Enrolment and access per course.</strong> A student is enrolled in a course, and only then can open its videos, notes and tests.</li>\n        <li><strong>Batches and schedules.</strong> A group of one course's students on one timetable, with attendance.</li>\n        <li><strong>Payments linked to students.</strong> Every order shows the student, the course, the amount and whether access was given.</li>\n        <li><strong>Team roles.</strong> Each teacher and staff member signs in as themselves, with limits.</li>\n        <li><strong>Analytics.</strong> Sales by course, enrolments, who started and who finished.</li>\n      </ul>\n      <p>The word \"management\" hides the real question an owner asks at 9 pm: has this student paid, and should they be in this class. Good software answers that from one screen.</p>"
+  },
+  {
+   "id": "excel-whatsapp",
+   "h2": "Why do Excel sheets and WhatsApp groups stop working at 150 students?",
+   "toc": "Why Excel stops working",
+   "html": "<p><strong>Excel and WhatsApp stop working because neither one knows about the other: the sheet says who paid, the group decides who gets the class link, and nothing connects the two.</strong> At 30 students you remember. At 150 students across five batches, you do not.</p>\n      {{fig:excel-vs-one-record|Student records in Excel sheets and WhatsApp groups compared with one student record in student management software for a coaching institute|What breaks first, and what one record replaces.}}\n      <p>The usual signs:</p>\n      <ul>\n        <li>A student whose course ended three months ago is still in the WhatsApp group, still getting notes.</li>\n        <li>Two teachers each keep a copy of the sheet, and the copies disagree on who paid.</li>\n        <li>A parent says the fee was paid by UPI, and you scroll through a bank statement to check.</li>\n        <li>A teacher leaves, and the student phone numbers leave on their phone.</li>\n      </ul>\n      <p>None of this is carelessness. A spreadsheet stores rows; it cannot open or close a course. That one missing link is what you are buying software for. If you teach alone with a few dozen students, the problem looks different, and our guide to an <a href=\"/blog/best-app-for-home-tutors-to-manage-students-and-fees\">app for home tutors to manage students and fees</a> covers that case.</p>"
+  },
+  {
+   "id": "erp-vs-lms",
+   "h2": "School ERP or LMS: which one covers what?",
+   "toc": "School ERP or LMS",
+   "html": "<p><strong>A school ERP manages the institution: admissions, fee instalments and dues, attendance, timetable, transport, hostel and payroll. An LMS, or academy platform, manages the course: selling it, opening access after payment, delivering video, notes, tests and live classes, and showing who is studying.</strong> A coaching institute sits between the two, so check which half hurts more.</p>\n      <div class=\"v3-table\">\n        <table>\n          <thead><tr><th>What you need</th><th>School or institute ERP (typical)</th><th>LMS / academy platform (typical)</th></tr></thead>\n          <tbody>\n            <tr><td>Student list and contact details</td><td>Yes</td><td>Yes</td></tr>\n            <tr><td>Sell a course online, with checkout</td><td>Rarely</td><td>Yes</td></tr>\n            <tr><td>Course access opens after payment</td><td>No</td><td>Yes</td></tr>\n            <tr><td>Video, notes, online tests, live classes</td><td>Add-on or none</td><td>Yes</td></tr>\n            <tr><td>Batches and class timetable</td><td>Yes</td><td>Often</td></tr>\n            <tr><td>Attendance register</td><td>Yes</td><td>Often</td></tr>\n            <tr><td>Teacher logins and roles</td><td>Yes</td><td>Yes</td></tr>\n            <tr><td>Fee instalments, dues and reminders</td><td>Yes</td><td>Varies</td></tr>\n            <tr><td>Transport, hostel, payroll, ID cards</td><td>Yes</td><td>No</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <p><em>Typical coverage by category, illustrative. Products differ, so read each one's own feature list.</em></p>\n      {{fig:erp-vs-lms|School ERP versus LMS for a coaching institute: student list, selling courses online, access after payment, batches, attendance, teacher logins, fee instalments, transport and payroll|The same comparison as a picture. Typical by category, illustrative.}}\n      <p>Read the table by your own pain. If the problem is \"who paid for which course and who has access\", you need the LMS half. If it is \"who owes the third instalment and which bus route\", you need the ERP half. Some institutes need both, and running an academy platform for courses next to a simple ERP or accounts ledger for the campus is a normal set-up.</p>\n      <p>For the fee side on its own, see our guide to <a href=\"/blog/automated-fee-management-software-for-teachers\">fee collection and receipt software for coaching institutes</a>.</p>"
+  },
+  {
+   "id": "which-fits",
+   "h2": "Which option fits you?",
+   "toc": "Which option fits you",
+   "html": "<p><strong>Pick by two things: whether you sell courses that students open online, and how many people need a login.</strong> The sales levels below are approximate, before 18% GST and payment-gateway charges.</p>\n      <div class=\"v3-table\">\n        <table>\n          <thead><tr><th>Your situation</th><th>Pick</th><th>Why</th></tr></thead>\n          <tbody>\n            <tr><td>Institute with 150 to 500 students, owner plus two teachers, online course sales under about ₹39,000 a month, no iOS app needed</td><td>AllCoaching Growth yearly: ₹12,999 a year + 7.5% per sale</td><td>3 team seats cover you and two teachers, with the lowest fixed fee that does.</td></tr>\n            <tr><td>Same institute, but four or five people need logins, or online sales are above about ₹39,000 a month</td><td>AllCoaching Starter monthly: ₹3,999 a month, 0% commission</td><td>5 team seats, and above that sales level a flat fee costs less than a fee per sale.</td></tr>\n            <tr><td>Six to ten logins: several teachers, a front desk and an accountant</td><td>AllCoaching Growth monthly: ₹5,999 a month, 0% commission</td><td>10 team seats. Pro monthly, ₹7,999 a month, has 20.</td></tr>\n            <tr><td>Parents and students on iPhones ask for your own iOS app</td><td>Growth yearly under about ₹40,000 a month of sales; Pro yearly (₹24,999 a year + 5%) from about ₹40,000 to ₹78,000; Growth monthly above that</td><td>The iOS app comes on Growth and Pro, after 30 days on the plan. Starter does not include it.</td></tr>\n            <tr><td>You teach alone, sales under about ₹20,000 a month</td><td>AllCoaching Starter yearly: ₹6,999 a year + 10% per sale</td><td>1 seat is enough when the only login is yours.</td></tr>\n            <tr><td>Classroom-only institute, nothing sold online, and you need fee instalments, dues, ID cards, transport or payroll</td><td>A school or institute ERP</td><td>That is campus administration, which is not what AllCoaching is built for.</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <p><em>AllCoaching prices exclude 18% GST; the yearly fee per sale is plus GST. Team seats include the Owner. Checked 1 December 2026.</em></p>\n      <p>One more case sits between the first two rows: four or five logins but low online sales. Illustrative maths, before GST and gateway charges: Pro yearly (₹24,999 + 5% per sale, 5 seats) costs less than twelve months of Starter monthly (₹47,988) until your course sales pass about ₹4.6 lakh a year.</p>"
+  },
+  {
+   "id": "how-to-judge",
+   "h2": "How do you judge student management software? Eight questions",
+   "toc": "Eight questions to ask",
+   "html": "<p><strong>Ask every option the same eight questions, and ask for the answer on a screen, not in a brochure.</strong> A trial with ten of your real students tells you more than any feature list.</p>\n      <ol>\n        <li><strong>Does payment open access by itself?</strong> If someone on your team still has to add the student after a UPI payment, you have bought a nicer spreadsheet.</li>\n        <li><strong>Can one course run several batches?</strong> Morning, evening and weekend groups of the same course should not need three copies of the course.</li>\n        <li><strong>What exactly can a teacher see?</strong> Ask to see the role screen. Billing and payouts should stay with the owner.</li>\n        <li><strong>How many logins are included, and what does the next one cost?</strong> Per-seat pricing changes the bill as you hire.</li>\n        <li><strong>Can I import my Excel list in one go?</strong> Typing 400 students again is where most moves stall.</li>\n        <li><strong>Can I export my students and orders?</strong> The list is yours. You should be able to take it out as a file.</li>\n        <li><strong>Is there a student limit or a per-student fee?</strong> A price that rises with every admission punishes growth.</li>\n        <li><strong>What does it not do?</strong> A vendor that cannot name its gaps has not looked.</li>\n      </ol>\n      <p>Student records are personal data, often of school-age children, so the software's care with them is now your responsibility too. India's Digital Personal Data Protection Act, 2023 puts it this way:</p>\n      <div class=\"v3-quote\">\n        <p>\"A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data breach.\"</p>\n        <cite>Digital Personal Data Protection Act, 2023, section 8(5)<sup><a href=\"#ref-1\">1</a></sup></cite>\n      </div>\n      <p>In plain words: a student list passed around as a WhatsApp attachment is a risk you carry. Fewer copies, named logins and the ability to remove a person's access are the practical fixes. This is general information, not legal advice.</p>\n      <p>If you are comparing whole platforms and not only the student side, our list of the <a href=\"/blog/best-lms-for-coaching-institutes-india\">best LMS options for coaching institutes in India</a> is the wider view.</p>"
+  },
+  {
+   "id": "batches",
+   "h2": "How does AllCoaching handle batches, timetable and attendance?",
+   "toc": "Batches and attendance",
+   "html": "<p><strong>In the AllCoaching studio, a course is what you sell and a batch is a group of that course's students on one timetable; you create a batch by picking its course, class days and time, add enrolled students to it, and take attendance for each class.</strong> Students buy the course, not the batch, so one course can run many batches.</p>\n      {{fig:create-batch|Create batch in the AllCoaching studio: step 1 picks the course, batch name, start date and where it runs; step 2 sets the timetable with subject, class days, time and length|The first two steps of Create batch: the course, then the timetable. Studio preview · sample data}}\n      <p>The <a href=\"/features/batches\">Students and batches</a> page describes the form, which has three steps: Course, Timetable and Seats. You pick the course, name the batch, set the first and last class and say whether it runs online, in a classroom or both. Then you add one timetable row per subject with its class days, time, length and teacher, and each ticked day becomes a class every week. Only students already enrolled in that course can be added, which is the check Excel never gave you.</p>\n      {{fig:attendance-register|Attendance register for a coaching batch in the AllCoaching studio: present, late or absent for each student, Mark all present, Download register and minutes spent in the live class|The Attendance tab of a batch, for one class. Studio preview · sample data}}\n      <p>On class day you mark everyone present in one click, change whoever was late or absent, and save the register. When the class ran as a live class in the studio, the register marks itself from each student's time in class, and you can still change any mark. You can download the register as a CSV file, and the batch's earlier classes are listed beside it. Removing a student from a batch does not remove them from the course; only that batch's attendance stops counting.</p>\n      {{q:Can I run a morning and an evening batch of the same course?|Yes. Create two batches of the same course, such as Morning and Evening, and add that course's enrolled students to each. Each batch has its own timetable and its own attendance register.}}\n      <p>This is attendance for the batches of a course you sell. The feature page does not describe biometric devices or room and substitute planning for a whole campus, so do not buy it for those.</p>"
+  },
+  {
+   "id": "payments-access",
+   "h2": "How do you see who paid and who has access?",
+   "toc": "Who paid, who has access",
+   "html": "<p><strong>When a student pays for a course through your academy's checkout, access to that course opens automatically, and the order appears in Transactions with the student, the course, how they paid and whether access was given.</strong> The payment and the access are one record, so there is nothing to match by hand.</p>\n      <p>Checkout runs on Razorpay with UPI, card and net banking, as described on the <a href=\"/features/payments\">payments page</a>. In Transactions you can filter orders by Paid, Pending, Failed or Refunded, open one to see what the student paid and what reached you, and export the list. Payouts follow Razorpay's settlement cycle, usually T+2 days, and Razorpay itself notes that the cycle \"is subject to bank approval and can vary based on your business vertical, risk factors and so on\".<sup><a href=\"#ref-2\">2</a></sup> Payment-gateway charges are separate from the plan price.</p>\n      {{fig:transactions|Transactions in the AllCoaching studio: each order with student, course, payment method, total, payment status paid, pending or failed, access granted or not, and net to you, with filter tabs and Export|Transactions: payment status and access sit side by side on every order. Studio preview · sample data}}\n      {{fig:analytics-money|Analytics in the AllCoaching studio: total sales breakdown from gross sales through refunds, platform fee, GST on fees and payment gateway to your earnings, with total sales over time|Analytics, Money: gross sales down to your earnings. Studio preview · sample data}}\n      <p>One honest limit: this covers payments made through the checkout. The feature pages describe orders that go through the checkout, not cash or a direct bank transfer taken at your desk, and fee instalment tracking and automatic fee reminders are not on the studio's feature list. If most of your fees are monthly cash with dues to chase, keep that ledger in fee software or an ERP.</p>\n      {{fig:analytics-growth|Students tab of a course in the AllCoaching studio: each student with progress and live classes attended, and an opened row showing lessons done, live class attendance, joined date and amount paid|The Students tab of a course, with one student's row opened. Studio preview · sample data}}\n      <p>The next question is whether the students who paid are studying. Each course has a Students tab with one row per student: progress, live classes attended, last active, amount paid and status. Open a row to see lessons done and when the student joined. <a href=\"/features/analytics\">Analytics</a> then sums it up across courses: how many enrolled, started and completed, students by course and by city, the most watched videos and the most attempted tests, plus 29 ready-made reports. For a deeper look at reading such numbers, see <a href=\"/blog/student-progress-tracking-analytics-tools-coaching-india\">student progress tracking tools for coaching</a>.</p>\n      {{cta}}"
+  },
+  {
+   "id": "teacher-logins",
+   "h2": "How do teachers get their own logins without seeing billing?",
+   "toc": "Teacher logins and roles",
+   "html": "<p><strong>Each teacher or staff member is added in Settings, then Team, with one of two roles: an Editor can create and edit courses, videos, PDFs and tests, post in the community and see analytics; an Analyst can see analytics, sales and content and change nothing. Plan, billing, payouts and adding people stay with you as the Owner.</strong></p>\n      {{fig:team-roles|Teacher logins in the AllCoaching studio: Owner, Editor and Analyst roles, and team seats by plan: 1, 3 and 5 on yearly plans and 5, 10 and 20 on monthly plans|The role cards in Team, with team seats by plan. Studio preview · sample data}}\n      <p>Adding a person takes a phone number. They sign in with that same number, with no link to click and no password, or you can add them by email with a join link. The moment you remove someone, their access to your studio ends, which matters on the day a teacher leaves.</p>\n      {{fig:add-teacher|Add a person in the AllCoaching studio: enter a phone number or email and choose a role, can create and edit (Editor) or can only view (Analyst)|Add a person in Team. Studio preview · sample data}}\n      <p>Two things to know before you plan around it, both from the <a href=\"/features/team\">Team page</a>:</p>\n      <ul>\n        <li><strong>Roles apply to the whole studio.</strong> The page describes Owner, Editor and Analyst, not a role limited to one batch or one subject. If you need a teacher to see only their own batch, test that in the trial before you commit.</li>\n        <li><strong>To change a role, remove the person and add them again</strong> with the other role.</li>\n      </ul>\n      <p>Paying teachers is yours to handle. The studio does not split revenue between teachers or run payroll. If you pay faculty a share of sales, our guide to a <a href=\"/blog/multi-teacher-coaching-platform-rev-share\">multi-teacher coaching platform on revenue share</a> explains the models.</p>"
+  },
+  {
+   "id": "plan-pick",
+   "h2": "Which AllCoaching plan suits an institute with two or three teachers?",
+   "toc": "Plan by team size",
+   "html": "<p><strong>Count the logins first: you plus two teachers is 3 seats, which is Growth yearly at ₹12,999 a year + 7.5% per sale; you plus three or four people is up to 5 seats, which is Starter monthly at ₹3,999 a month with 0% commission, or Pro yearly at ₹24,999 a year + 5% per sale.</strong> Team seats include you, the Owner.</p>\n      {{fig:plans-by-team-size|AllCoaching plans for a coaching institute by team size: price, fee per sale, team seats and iOS app for Starter, Growth and Pro on yearly and monthly billing, excluding GST|Team seats, price and fee per sale on all six plans. Prices exclude 18% GST.}}\n      <p>Then check sales. Under about ₹39,000 a month of online course sales, a yearly plan with a fee per sale usually costs less overall; above it, a monthly plan at 0% commission usually leaves more. Students, courses and tests are unlimited on every plan, there is no sales limit and no setup fee, and storage can be extended on any plan.</p>\n      <p>Every plan also includes what sits around the student records: a website on your own domain, your own Android app published on your own Play Console account, test series with rank and percentile, and live classes. Your own iOS app comes on Growth and Pro, after 30 days on the plan. There is no free plan after the 7-day trial, and paid plans are not refunded, so use the trial to check the eight questions above. Full details are on the <a href=\"/pricing\">pricing page</a>.</p>"
+  },
+  {
+   "id": "move-excel",
+   "h2": "How do you move your Excel list into the software? Seven steps",
+   "toc": "Move your Excel list in",
+   "html": "<p><strong>Clean the sheet, decide your courses and batches, create the courses, bulk-import the students, create the batches, add your teachers, then send every new admission through the checkout.</strong> Move one batch first and the rest follows the same path.</p>\n      {{fig:excel-to-studio|How to move a coaching institute's student list from Excel into student management software in seven steps|Seven steps from scattered sheets to one student list.}}\n      {{steps}}\n      <p>If your list lives in Google Sheets, File then Download gives you a copy in the file type you choose;<sup><a href=\"#ref-3\">3</a></sup> in Excel, File then Save As lets you save a worksheet as CSV (Comma delimited).<sup><a href=\"#ref-4\">4</a></sup> AllCoaching's bulk import takes a list from Excel or a Google Sheet; follow the column layout the import screen asks for.</p>\n      <p>Tell students once, clearly: where to log in, which course they will see, and the date the old WhatsApp group goes quiet. Our guide on how to <a href=\"/blog/automate-student-onboarding-for-coaching-app\">automate student onboarding for a coaching app</a> covers that message and the first week, and <a href=\"/blog/whatsapp-group-to-online-academy\">moving from WhatsApp groups to an online academy</a> covers the group itself.</p>"
+  },
+  {
+   "id": "not-for-you",
+   "h2": "When is AllCoaching not the right fit?",
+   "toc": "Not for you if",
+   "html": "<p><strong>AllCoaching is not the right student management software if your institute needs campus administration more than course delivery.</strong> It is an academy platform, so say no to it when any of these is your main need:</p>\n      <div class=\"v3-pair\">\n        <div class=\"yes\"><h4>A fit if</h4><p>You sell courses, notes, tests or live classes that students open online; you want payment and access tied together; you need batches with attendance; your teachers need their own logins; and you want it under your own brand and domain.</p></div>\n        <div class=\"no\"><h4>Not for you if</h4><p>You need fee instalments, dues and automatic fee reminders; a parent app or parent login; ID cards; transport, hostel or payroll; SMS alerts; a permanently free plan; AI-generated questions; or a platform that promises to bring you students. AllCoaching has a 7-day free trial and no free plan, and does not generate questions with AI.</p></div>\n      </div>\n      <p>None of the items on the right are on AllCoaching's feature list today. An institute that needs school-ERP items such as fee instalment ledgers, transport or payroll needs a separate ERP for them, and can still run its courses and online students on an academy platform alongside.</p>"
+  }
+ ],
+ "steps": {
+  "name": "How to move a coaching institute's student list from Excel into student management software",
+  "description": "Seven steps to take student records out of Excel sheets and WhatsApp groups and into one student list with courses, batches, payments and teacher logins.",
+  "total_time": "P7D",
+  "items": [
+   [
+    "Clean the sheet",
+    "Merge every copy into one sheet with one row per student: name, phone, email, course and batch. Remove students whose course has ended and fix duplicate phone numbers."
+   ],
+   [
+    "List your courses and batches",
+    "Write down what you sell as courses and which groups study together as batches. A course is what a student pays for; a batch is a timetable for some of that course's students."
+   ],
+   [
+    "Start a trial and create the courses",
+    "Start the 7-day free trial, set your academy name and create each course with its price. A course page with checkout is made when you save a course."
+   ],
+   [
+    "Bulk-import your students",
+    "Import the cleaned list from Excel or a Google Sheet so existing students are in one list, then check ten names against your old sheet."
+   ],
+   [
+    "Create the batches",
+    "For each course, create its batches with class days and time, and add the enrolled students who study in each one."
+   ],
+   [
+    "Add your teachers",
+    "In Settings, then Team, add each teacher by phone number as an Editor, and anyone who only needs the numbers as an Analyst."
+   ],
+   [
+    "Send new admissions through checkout",
+    "Share the course link for every new admission so payment opens access by itself, and stop adding students to the old sheet."
+   ]
+  ]
+ },
+ "faq": [
+  [
+   "I run a coaching institute with 300 students and three teachers. Which student management software should I use?",
+   "If you sell courses that students open online, use an academy platform that ties payment to course access and gives each teacher a login. On AllCoaching, you plus three teachers need 4 seats, so pick Starter monthly at ₹3,999 a month with 0% commission and 5 team seats, or Pro yearly at ₹24,999 a year plus 5% per sale if your online sales are low. Prices exclude 18% GST."
+  ],
+  [
+   "Do I need a school ERP or an LMS for my coaching institute?",
+   "An ERP manages the campus: fee instalments and dues, transport, hostel, payroll and ID cards. An LMS or academy platform manages the course: selling it, opening access after payment, video, notes, tests and live classes. If your problem is who paid for which course and who has access, you need the LMS side. Some institutes run both."
+  ],
+  [
+   "How do I know which student has paid for which course and who has access?",
+   "Use software where payment and access are one record. On AllCoaching, a student who pays through your academy's checkout gets course access automatically, and Transactions lists every order with the student, the course, how they paid and whether access was given. You can filter by Paid, Pending, Failed or Refunded and export the list."
+  ],
+  [
+   "Can each of my teachers have their own login without seeing my billing and payouts?",
+   "Yes. In the AllCoaching studio you add each person in Settings, then Team, by phone number. An Editor can create and edit courses, videos, PDFs and tests and see analytics. An Analyst can only view. Neither role can see plan, billing or payouts or add people; those stay with the Owner."
+  ],
+  [
+   "How many teacher logins do I get on each AllCoaching plan?",
+   "Team seats include you, the Owner. Yearly plans have 1 seat on Starter, 3 on Growth and 5 on Pro. Monthly plans have 5 seats on Starter, 10 on Growth and 20 on Pro."
+  ],
+  [
+   "I have 400 students in Excel sheets. How do I move them into software without typing each one?",
+   "Merge your sheets into one list with one row per student, then use bulk import. AllCoaching imports students from Excel or a Google Sheet. After that, create your batches and add each course's enrolled students to them. Move one batch first to check the list, then the rest."
+  ],
+  [
+   "Can I run morning and evening batches of one course and take attendance online?",
+   "Yes on AllCoaching. One course can have many batches. Each batch has its own class days, time and timetable. On class day you mark everyone present in one click, change who was late or absent, save the register and download it."
+  ],
+  [
+   "Meri coaching me 250 bacche aur 3 teacher hain, sabka data Excel aur WhatsApp me hai. Kaun sa software lun?",
+   "Agar aap course online bechte hain, to aisa software lijiye jisme payment hote hi course ka access khul jaye aur har teacher ka apna login ho. AllCoaching par aap aur 3 teacher ke liye 4 seat chahiye, to Starter monthly (₹3,999 mahina, 0% commission, 5 team seats) theek hai. Price me 18% GST alag hai, aur 7 din ka free trial hai, card nahi chahiye."
+  ],
+  [
+   "Kya AllCoaching me fees ki instalment, automatic fee reminder ya parent app milta hai?",
+   "Nahi, ye AllCoaching ki feature list me nahi hain: fee instalment tracking, automatic fee reminder, parent app, ID card, transport aur payroll. Student jab checkout se course kharidta hai to payment aur access apne aap jud jaate hain. Instalment aur dues ke liye alag fee software ya ERP rakhiye."
+  ],
+  [
+   "Is there a limit on the number of students, and does the price go up as my institute grows?",
+   "No. Every AllCoaching plan has unlimited students, courses and tests, with no sales limit and no setup fee. The plan price does not change with the number of students. Yearly plans add a fee per sale of 10%, 7.5% or 5%; monthly plans take 0% commission."
+  ]
+ ],
+ "glossary": [
+  [
+   "student-management-software",
+   "Student management software",
+   "Software that keeps a coaching institute's student list together with each student's courses, batch, payments and access, and controls which staff member can see or change them."
+  ],
+  [
+   "school-erp",
+   "School ERP",
+   "Enterprise resource planning software for an educational institution. It manages campus administration such as admissions, fee instalments, attendance, transport, hostel and payroll."
+  ],
+  [
+   "lms",
+   "LMS",
+   "A learning management system: software that sells and delivers courses, opens access to enrolled students, and tracks their learning."
+  ],
+  [
+   "course",
+   "Course",
+   "What a student pays for: a set of videos, notes, tests and live classes. Access belongs to the course."
+  ],
+  [
+   "batch",
+   "Batch",
+   "A group of one course's students who study together on one timetable, with attendance taken for each class."
+  ],
+  [
+   "enrolment",
+   "Enrolment",
+   "The record that a student holds a course. Enrolment is what gives access to the course content."
+  ],
+  [
+   "team-seat",
+   "Team seat",
+   "One login to the studio. The number of seats depends on the plan and includes the Owner."
+  ],
+  [
+   "role",
+   "Role",
+   "The set of things a team member can do. In the AllCoaching studio the roles are Owner, Editor and Analyst."
+  ],
+  [
+   "bulk-import",
+   "Bulk import",
+   "Adding many students at once from an Excel file or a Google Sheet, without typing each one."
+  ],
+  [
+   "attendance-register",
+   "Attendance register",
+   "The list for one class of a batch showing each student as present, late or absent."
+  ]
+ ],
+ "references": [
+  "Ministry of Electronics and Information Technology, Government of India, \"The Digital Personal Data Protection Act, 2023\", section 8(5). <a href=\"https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf\" target=\"_blank\" rel=\"noopener nofollow\">meity.gov.in (PDF)</a>, checked 1 December 2026.",
+  "Razorpay Docs, \"Settlements\" (Settlement Cycle). <a href=\"https://razorpay.com/docs/payments/settlements/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com</a>, checked 1 December 2026.",
+  "Google Docs Editors Help, \"Create, view, or download a file\" (Download a copy of a file). <a href=\"https://support.google.com/docs/answer/49114?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com</a>, checked 1 December 2026.",
+  "Microsoft Support, \"Import or export text (.txt or .csv) files\" (Export data to a text file by saving it). <a href=\"https://support.microsoft.com/en-us/office/import-or-export-text-txt-or-csv-files-5250ac4c-663c-47ce-937b-339e391393ba\" target=\"_blank\" rel=\"noopener nofollow\">support.microsoft.com</a>, checked 1 December 2026."
+ ],
+ "citations": [
+  "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+  "https://razorpay.com/docs/payments/settlements/",
+  "https://support.google.com/docs/answer/49114?hl=en",
+  "https://support.microsoft.com/en-us/office/import-or-export-text-txt-or-csv-files-5250ac4c-663c-47ce-937b-339e391393ba"
+ ],
+ "about": [
+  {
+   "name": "Student information system",
+   "sameAs": "https://en.wikipedia.org/wiki/Student_information_system"
+  },
+  {
+   "name": "Learning management system",
+   "sameAs": "https://en.wikipedia.org/wiki/Learning_management_system"
+  },
+  {
+   "name": "Enterprise resource planning",
+   "sameAs": "https://en.wikipedia.org/wiki/Enterprise_resource_planning"
+  }
+ ],
+ "mentions": [
+  {
+   "name": "Microsoft Excel",
+   "url": "https://www.microsoft.com/microsoft-365/excel"
+  },
+  {
+   "name": "Google Sheets",
+   "url": "https://workspace.google.com/products/sheets/"
+  },
+  {
+   "name": "WhatsApp",
+   "url": "https://www.whatsapp.com/"
+  },
+  {
+   "name": "Razorpay",
+   "url": "https://razorpay.com/"
+  },
+  {
+   "name": "AllCoaching",
+   "url": "https://allcoaching.in",
+   "type": "SoftwareApplication"
+  }
+ ],
+ "related": [
+  "/blog/best-lms-for-coaching-institutes-india",
+  "/blog/automate-student-onboarding-for-coaching-app",
+  "/blog/student-progress-tracking-analytics-tools-coaching-india",
+  "/blog/multi-teacher-coaching-platform-rev-share"
+ ]
+}
