@@ -1,0 +1,278 @@
+{
+ "slug": "separate-teacher-logins-for-coaching-institute",
+ "dir": "blog",
+ "lang": "en-IN",
+ "title": "Separate Teacher Logins for My Coaching Institute: Which Plan?",
+ "description": "For an institute with 4 to 8 teachers: a separate studio login for each teacher, what an Editor can and cannot see, team seats on each plan and which plan to pick.",
+ "og_description": "An institute owner's guide to separate teacher logins: why one shared password fails, the Owner, Editor and Analyst roles in the AllCoaching studio, what stays with the owner (plan, billing, payouts, adding people), what the roles do not do, team seats on all six plans, the plan for each team size, and how to add and remove a teacher.",
+ "keywords": [
+  "separate teacher logins for coaching institute",
+  "teacher login for coaching app",
+  "staff roles and permissions in lms",
+  "multiple teacher login lms india",
+  "give teachers access without billing",
+  "add teacher to coaching app",
+  "coaching institute staff access control",
+  "lms team seats",
+  "editor and analyst roles",
+  "remove teacher access coaching app"
+ ],
+ "h1": "How do I give each teacher a separate login in my coaching institute, without showing them payments?",
+ "dek": "You have 4 to 8 teachers. Each should upload their own classes and tests, and none of them should open your plan, billing or payouts. Here is what to pick, what it costs, and the one thing the roles do not do.",
+ "category": "Platforms & tools",
+ "date_published": "2026-12-01",
+ "date_modified": "2026-12-01",
+ "checked": "1 Dec 2026",
+ "cover_alt": "Separate teacher logins for a coaching institute: the Owner, Editor and Analyst role cards in the AllCoaching studio",
+ "audience": "Owners of Indian coaching institutes with 4 to 8 teachers who want each teacher to have a separate login to upload classes and tests, without access to payments, billing or payouts",
+ "author_note": "We build the Team screen of the AllCoaching studio, and the screenshots here are from that studio with sample data. Where the roles do not do something an institute may want, such as limiting a teacher to one course, this guide says so. External facts link to their official pages, checked 1 December 2026.",
+ "intro": [
+  "<strong>For a coaching institute with 4 to 8 teachers, give each teacher their own Editor login in the AllCoaching studio: an Editor can create and edit courses, videos, PDFs and tests, and cannot open your plan, billing or payouts, or add people. You plus 4 teachers is 5 team seats, which is Starter monthly at ₹3,999 a month with 0% commission; you plus 5 to 8 teachers needs Growth monthly at ₹5,999 a month, which has 10 seats.</strong> Prices exclude 18% GST, and every plan starts with a 7-day free trial with no card.",
+  "One part of your question has a plain no. The studio has three roles, Owner, Editor and Analyst, and none of them is limited to one course or one subject. An Editor can open and edit the content other teachers uploaded. Money stays private; teaching material is shared inside the team. If that is a deal-breaker, the section on other teachers' work below gives you the options.",
+  "Below: why a shared password fails, exactly what each role can do, what stays with you, the plan for each team size, how to add and remove a teacher, and when AllCoaching is not the right fit."
+ ],
+ "takeaways": [
+  "<strong>Three roles, one owner:</strong> the Owner can do everything, an Editor can create and edit courses, videos, PDFs and tests, and an Analyst can only view.",
+  "<strong>Money stays with the Owner:</strong> neither an Editor nor an Analyst can see plan, billing or payouts, and only the Owner can add or remove people.",
+  "<strong>Roles cover the whole studio:</strong> there is no role limited to one course, so an Editor can open other teachers' content.",
+  "<strong>Team seats include you:</strong> yearly plans have 1, 3 and 5 seats; monthly plans have 5, 10 and 20.",
+  "<strong>You plus 4 teachers:</strong> Starter monthly, ₹3,999 a month, 0% commission, 5 seats. Pro yearly, ₹24,999 a year + 5% per sale, also has 5.",
+  "<strong>You plus 5 to 8 teachers:</strong> Growth monthly, ₹5,999 a month, 0% commission, 10 seats.",
+  "<strong>Adding takes a phone number; removing ends access straight away.</strong> To change a role, remove the person and add them again."
+ ],
+ "sections": [
+  {
+   "id": "why-separate",
+   "h2": "Why should each teacher have their own login instead of one shared password?",
+   "toc": "Why not one shared password",
+   "html": "<p><strong>A shared password gives every teacher everything the owner has, including payouts and billing, and gives you no way to take access back from one person without changing it for all.</strong> A separate login per person fixes both problems at once.</p>\n      {{fig:shared-password-vs-logins|One shared password for all teachers compared with separate teacher logins and roles for each person in a coaching institute|What goes wrong with one login, and what a login per person changes.}}\n      <p>Most institutes start with one login because it is quick. The physics teacher needs to upload a lecture, so the owner sends the password on WhatsApp. Six months later that password sits on eight phones, and these are the usual results:</p>\n      <ul>\n        <li><strong>Everyone can see the money.</strong> Whoever signs in as you sees what you see: sales, payouts and your plan.</li>\n        <li><strong>Nobody is accountable.</strong> When a test is changed or a video is deleted, every person signed in as the same user.</li>\n        <li><strong>Leaving is messy.</strong> When one teacher leaves, you change the password and then send the new one to everybody else.</li>\n        <li><strong>Sign-in codes come to you.</strong> If the login is tied to your phone number, every teacher who signs in needs a code from your phone.</li>\n      </ul>\n      <p>Security people call the fix least privilege. The US National Institute of Standards and Technology defines it as restricting each user's access \"to the minimum necessary to accomplish assigned tasks\".<sup><a href=\"#ref-1\">1</a></sup> For an institute that means a teacher can reach the lessons and tests, and cannot reach the bank details.</p>"
+  },
+  {
+   "id": "roles",
+   "h2": "What can a teacher see and do with their own login?",
+   "toc": "What a teacher can do",
+   "html": "<p><strong>In the AllCoaching studio a teacher gets the Editor role: they can create and edit courses, videos, PDFs and tests, post in the community and see analytics. They cannot see plan, billing or payouts, and cannot add or remove people.</strong> There are three roles in total, and you pick one when you add the person.</p>\n      {{fig:team-roles|Teacher roles and permissions in the AllCoaching studio: Owner can do everything, Editor can create and edit, Analyst can only view|The three role cards in Settings, then Team. Studio preview · sample data}}\n      <div class=\"v3-table\">\n        <table>\n          <thead><tr><th>What</th><th>Owner</th><th>Editor</th><th>Analyst</th></tr></thead>\n          <tbody>\n            <tr><td>Create and edit courses, videos, PDFs and tests</td><td>Yes</td><td>Yes</td><td>No, view only</td></tr>\n            <tr><td>Post in the community</td><td>Yes</td><td>Yes</td><td>No</td></tr>\n            <tr><td>See analytics</td><td>Yes</td><td>Yes</td><td>Yes, with sales</td></tr>\n            <tr><td>Plan, billing and payouts</td><td>Yes</td><td>No</td><td>No</td></tr>\n            <tr><td>Add or remove people</td><td>Yes</td><td>No</td><td>No</td></tr>\n            <tr><td>How many</td><td>One</td><td>As many as your seats allow</td><td>As many as your seats allow</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <p><em>From the role cards on the Team screen and the <a href=\"/features/team\">Team page</a>, checked 1 December 2026.</em></p>\n      <p>In daily work an Editor does what a teacher needs to do: build a <a href=\"/features/courses\">course</a>, upload the week's lectures and notes, and set up a mock in the <a href=\"/features/test-series\">test series</a>. The screens are the same ones you use as the Owner.</p>\n      {{fig:editor-work|What a teacher with an Editor login works on in the AllCoaching studio: course content with modules of videos, documents and tests, and the test editor with its question list|A course's content and the test editor, the two screens a teacher uses most. Studio preview · sample data}}\n      <p>The role cards list courses, videos, PDFs, tests, community posts and analytics. If a teacher's job depends on something not on that list, such as running live classes or marking batch attendance, sign in with an Editor login during the trial and check it before you plan around it.</p>"
+  },
+  {
+   "id": "owner-keeps",
+   "h2": "What stays with the owner?",
+   "toc": "What the owner keeps",
+   "html": "<p><strong>Four things stay with the Owner account and nobody else: your plan, your billing, your payouts and the right to add or remove people. There is one Owner per studio.</strong> The Add a person screen says it in one line: neither role can see billing or payouts, or add people.</p>\n      {{fig:owner-keeps|What the owner of a coaching institute keeps in the AllCoaching studio: plan, billing, payouts and adding or removing people|The Payout screen in Settings, which only the Owner can open; amounts are sample figures. Studio preview · sample data}}\n      <ul>\n        <li><strong>Plan:</strong> which plan the institute is on, and changing it.</li>\n        <li><strong>Billing:</strong> what you pay AllCoaching and the invoices for it.</li>\n        <li><strong>Payouts:</strong> the Razorpay account or bank account that student payments go to, described on the <a href=\"/features/payments\">payments page</a>.</li>\n        <li><strong>People:</strong> who has a login and with which role.</li>\n      </ul>\n      <p>So keep the Owner account on a phone number and email that belong to you personally, not to the office or to a senior teacher. We build this screen, and my advice is the same to every institute: the Owner login is the one login you never hand over.</p>\n      <p>One detail to check if it matters to you. The Editor card lists \"See analytics\", while the Analyst card lists \"See analytics and sales\". If your teachers must not see sales figures at all, sign in as an Editor on a second number during the trial and look at exactly what the Analytics screen shows that role.</p>"
+  },
+  {
+   "id": "other-teachers",
+   "h2": "Can a teacher see other teachers' work?",
+   "toc": "Other teachers' work",
+   "html": "<p><strong>Yes. The roles apply to the whole studio, and there is no role limited to one course, batch or subject, so an Editor can open and edit content that another teacher uploaded.</strong> What the roles separate is money and control from content, not one teacher's content from another's.</p>\n      <p>For most institutes this is workable, because the teachers are colleagues building one academy and the academic head needs to see everything anyway. Three habits keep it tidy:</p>\n      <ol>\n        <li><strong>One course or one section per teacher.</strong> Put the teacher's name or subject in the title of every video, PDF and test they upload, so nobody edits the wrong file by mistake.</li>\n        <li><strong>One person publishes.</strong> Teachers prepare; the academic head or you make a course or test live.</li>\n        <li><strong>View-only where you can.</strong> A person who only needs to look, such as a partner or an accountant, gets the Analyst role, which cannot change any content.</li>\n      </ol>\n      <p>If a teacher truly must not see the others' material, you have two choices. Either that teacher sends files to you or a coordinator, who uploads them, and the teacher gets no login. Or, where the teachers are really separate businesses sharing a building, each runs their own studio on their own plan, with their own website, app and students.</p>\n      {{q:Can I make a role of my own, such as an Editor who cannot see analytics?|The Team screen offers Owner, Editor and Analyst. It does not show a way to build custom roles, so plan with those three.}}"
+  },
+  {
+   "id": "which-fits",
+   "h2": "Which option fits you?",
+   "toc": "Which option fits you",
+   "html": "<p><strong>Count the people who need a login, yourself included, then look at your online course sales.</strong> The sales levels below are approximate, before 18% GST and payment-gateway charges.</p>\n      <div class=\"v3-table\">\n        <table>\n          <thead><tr><th>Your situation</th><th>Pick</th><th>Why</th></tr></thead>\n          <tbody>\n            <tr><td>You and 4 teachers, online course sales above about ₹39,000 a month</td><td>AllCoaching Starter monthly: ₹3,999 a month, 0% commission</td><td>5 team seats cover all of you, and at that sales level a flat fee costs less than a fee per sale.</td></tr>\n            <tr><td>You and 4 teachers, online sales still small, or you want your own iOS app</td><td>AllCoaching Pro yearly: ₹24,999 a year + 5% per sale</td><td>Also 5 seats, with a lower fixed cost for the year. The iOS app comes after 30 days on the plan.</td></tr>\n            <tr><td>You and 5 to 8 teachers, or 4 teachers plus an accountant</td><td>AllCoaching Growth monthly: ₹5,999 a month, 0% commission</td><td>10 team seats. It is the smallest plan with more than 5.</td></tr>\n            <tr><td>You and 2 teachers, online sales under about ₹39,000 a month</td><td>AllCoaching Growth yearly: ₹12,999 a year + 7.5% per sale</td><td>3 seats, the lowest fixed fee that covers three logins.</td></tr>\n            <tr><td>More than 9 teachers and staff besides you</td><td>AllCoaching Pro monthly: ₹7,999 a month, 0% commission</td><td>20 team seats, the most on any plan.</td></tr>\n            <tr><td>Each teacher must be locked to their own course, or you need teacher payroll and an automatic revenue split</td><td>Not AllCoaching's roles as they are today</td><td>The roles cover the whole studio, and the studio does not pay or split money between teachers.</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <p><em>AllCoaching prices exclude 18% GST; the yearly fee per sale is plus GST. Team seats include the Owner. Checked 1 December 2026.</em></p>"
+  },
+  {
+   "id": "plan-pick",
+   "h2": "Which plan fits which team size?",
+   "toc": "Plan by team size",
+   "html": "<p><strong>Team seats are 1, 3 and 5 on the yearly Starter, Growth and Pro plans, and 5, 10 and 20 on the monthly ones, and the count includes you. An institute with 4 to 8 teachers therefore needs 5 to 9 seats: Starter monthly or Pro yearly for 5, Growth monthly for 6 to 10.</strong></p>\n      {{fig:seats-by-team-size|AllCoaching plan for separate teacher logins by team size: team seats 1, 3 and 5 on yearly plans and 5, 10 and 20 on monthly plans, prices excluding GST|Seats needed, the plan that fits and its price. Prices exclude 18% GST.}}\n      <div class=\"v3-table\">\n        <table>\n          <thead><tr><th>Plan</th><th>Price</th><th>Fee per sale</th><th>Team seats</th><th>Teachers besides you</th></tr></thead>\n          <tbody>\n            <tr><td>Starter yearly</td><td>₹6,999 a year</td><td>10%</td><td>1</td><td>None</td></tr>\n            <tr><td>Growth yearly</td><td>₹12,999 a year</td><td>7.5%</td><td>3</td><td>Up to 2</td></tr>\n            <tr><td>Pro yearly</td><td>₹24,999 a year</td><td>5%</td><td>5</td><td>Up to 4</td></tr>\n            <tr><td>Starter monthly</td><td>₹3,999 a month</td><td>0%</td><td>5</td><td>Up to 4</td></tr>\n            <tr><td>Growth monthly</td><td>₹5,999 a month</td><td>0%</td><td>10</td><td>Up to 9</td></tr>\n            <tr><td>Pro monthly</td><td>₹7,999 a month</td><td>0%</td><td>20</td><td>Up to 19</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <p>Three things decide between the plans that fit your headcount:</p>\n      <ul>\n        <li><strong>Sales.</strong> Illustrative maths for 5 seats, before GST and gateway charges: twelve months of Starter monthly is ₹47,988. Pro yearly is ₹24,999 plus 5% of sales, so it costs less until your online course sales pass about ₹4.6 lakh a year. Our guide to <a href=\"/blog/yearly-vs-monthly-lms-plan-for-coaching\">yearly versus monthly plans</a> works through the other cases.</li>\n        <li><strong>iOS.</strong> Your own Android app is on every plan. Your own iOS app comes on Growth and Pro, after 30 days on the plan, and Starter does not include it.</li>\n        <li><strong>Who else needs a seat.</strong> An accountant or a partner with an Analyst login uses a seat just like a teacher. The Team screen shows how many of your plan's seats are in use, and so does the Usage panel under Settings, then Plan.</li>\n      </ul>\n      {{fig:seats-in-use|Team seats in use in the AllCoaching studio: the Usage panel shows 2 of 3 team seats used on a sample Growth yearly plan|The Usage panel under Settings, then Plan, with the Team seats tile. Studio preview · sample data}}\n      <p>Seats are the only part that changes with team size. Students, courses and tests are not limited by plan, and there is no sales limit and no setup fee. There is no free plan after the 7-day trial and paid plans are not refunded, so add two teachers during the trial and watch them work before you pay. You can move to a bigger plan when the team grows. Full details are on the <a href=\"/pricing\">pricing page</a>.</p>\n      {{cta}}"
+  },
+  {
+   "id": "who-gets-role",
+   "h2": "Which role should each person in the institute get?",
+   "toc": "Who gets which role",
+   "html": "<p><strong>Give Editor to anyone who has to create or change teaching material, and Analyst to anyone who only needs to look at numbers or content. Keep Owner for yourself.</strong> Decide by what the person does in a normal week, not by seniority.</p>\n      {{fig:who-gets-which-role|Which role each person in a coaching institute gets: the owner is Owner, teachers and content staff are Editors, the accountant and partner are Analysts|An illustrative institute of eight logins.}}\n      <ul>\n        <li><strong>Subject teachers:</strong> Editor. They upload lectures, notes and tests for their subject.</li>\n        <li><strong>Academic head or coordinator:</strong> Editor. They review and correct what the teachers upload.</li>\n        <li><strong>Typing or content staff:</strong> Editor, if they upload question papers and PDFs for the teachers. One such person can save you several teacher seats.</li>\n        <li><strong>Accountant:</strong> Analyst. They see analytics and sales and cannot change anything.</li>\n        <li><strong>Partner or investor:</strong> Analyst, for the same reason.</li>\n      </ul>\n      <p>A teacher who only takes classes and never uploads may not need a login at all. Every login you do not create is a seat saved and one less account to look after. If your students and batches are still in Excel, the guide to student management software for coaching institutes covers that side.</p>"
+  },
+  {
+   "id": "add-teacher",
+   "h2": "How do you add a teacher? Seven steps",
+   "toc": "Add a teacher",
+   "html": "<p><strong>Open Settings, then Team, press Add a person, enter the teacher's phone number and pick \"Can create and edit\". They sign in with that same number; there is no link to click and no password to send.</strong> You can also add someone by email, which sends them a join link.</p>\n      {{fig:add-teacher|Add a teacher to the AllCoaching studio by phone number and pick a role: can create and edit, or can only view|Add a person in Settings, then Team. Studio preview · sample data}}\n      {{steps}}\n      <p>Start with two teachers, not all eight. Watch one week of uploads, settle your naming rule, then add the rest.</p>"
+  },
+  {
+   "id": "remove-teacher",
+   "h2": "What happens when a teacher leaves?",
+   "toc": "When a teacher leaves",
+   "html": "<p><strong>Open Team, press Remove next to the teacher's name and confirm. Their access to your studio ends straight away, and nobody else's login changes.</strong> This is the day a login per person pays for itself.</p>\n      {{fig:remove-teacher|Remove a teacher from the AllCoaching studio: the Remove button next to an Editor in the People list on the Team screen|The People list in Team, with Remove next to the teacher's row. Studio preview · sample data}}\n      <p>Three things to do on the same day:</p>\n      <ul>\n        <li><strong>Remove them from Team first,</strong> before the farewell, not a week after.</li>\n        <li><strong>Look through the courses and tests they worked on,</strong> so you know what is published and what is half-finished.</li>\n        <li><strong>Check the accounts outside the studio:</strong> the YouTube channel, the Zoom account and any WhatsApp groups they manage for you. The studio cannot remove them from those.</li>\n      </ul>\n      <p>The same button changes a role. There is no edit option for roles: remove the person and add them again with the other role, for example when a teacher becomes a view-only adviser.</p>\n      <p>Teachers ask the mirror question too: what happens to the institute's content and students if the institute itself stops. That is covered in <a href=\"/blog/what-happens-to-students-and-data-if-you-leave-lms\">what happens to your students and data if you leave an LMS</a>.</p>"
+  },
+  {
+   "id": "other-accounts",
+   "h2": "Do teachers need your Play Console or Razorpay logins?",
+   "toc": "Play Console and Razorpay",
+   "html": "<p><strong>No. A teacher's studio login is enough to upload classes and tests. Your Google Play Console account, where your Android app is published, and your Razorpay account, where money arrives, are separate accounts with their own user settings, and teachers do not need either.</strong></p>\n      <p>On AllCoaching your app is published on your own Play Console account, so that account is yours to guard. Google's own guidance is to give team members limited access: <cite>\"Controlling access levels ensures that team members see only the data and controls necessary for their roles while protecting sensitive settings like payment profiles and app publishing capabilities.\"<sup><a href=\"#ref-2\">2</a></sup></cite> If a developer or designer helps with the listing, add them there as a user with limited permissions. Do not share the account owner's password.</p>\n      <p>The same applies if you connect your own Razorpay account for payouts. Razorpay's Dashboard has its own team roles, Owner, Admin, Manager, Operations, Finance and Support, and only the Owner can manage the team.<sup><a href=\"#ref-3\">3</a></sup> Your accountant can get a role there without ever holding your login.</p>\n      <p>If an agency set up your current app and holds these accounts, sort that out first. Our guide on <a href=\"/blog/agency-built-coaching-app-who-owns-it\">who owns an agency-built coaching app</a> explains what to ask for.</p>"
+  },
+  {
+   "id": "not-for-you",
+   "h2": "When is AllCoaching not the right fit for teacher logins?",
+   "toc": "Not for you if",
+   "html": "<p><strong>AllCoaching is not the right fit if you need each teacher walled off from the others, or if you want the software to pay your teachers.</strong> It gives you three clear roles, and that is all it gives.</p>\n      <div class=\"v3-pair\">\n        <div class=\"yes\"><h4>A fit if</h4><p>You want every teacher on their own login; you want plan, billing and payouts closed to everyone but you; your teachers work as one team on shared courses; you need up to 20 logins; and you want the academy under your own brand, domain and app.</p></div>\n        <div class=\"no\"><h4>Not for you if</h4><p>You need a teacher to see only their own course or batch; you need custom roles beyond Owner, Editor and Analyst; you need more than 20 logins on one studio; you want teacher payroll or an automatic revenue split; you need a permanently free plan; you need AI-generated questions; or you expect the platform to bring you students.</p></div>\n      </div>\n      <p>On paying teachers: the studio does not split course revenue between teachers or run salaries, so that stays in your own books. If you pay faculty a share of sales, the guide to a <a href=\"/blog/multi-teacher-coaching-platform-rev-share\">multi-teacher coaching platform on revenue share</a> explains the models. And if your main need is a branded exam portal that several teachers feed with questions, see the <a href=\"/blog/cbt-test-portal-for-coaching-institutes\">CBT test portal guide</a>.</p>"
+  }
+ ],
+ "steps": {
+  "name": "How to give each teacher a separate login in a coaching institute",
+  "description": "Seven steps to add teachers to the AllCoaching studio with their own logins and the right role, while plan, billing and payouts stay with the owner.",
+  "total_time": "PT30M",
+  "items": [
+   [
+    "List who needs a login",
+    "Write down every person who has to upload or view something: teachers, the academic head, content staff, the accountant. Leave out anyone who only takes classes."
+   ],
+   [
+    "Count the seats and pick the plan",
+    "Add yourself to the list. Five people fit Starter monthly or Pro yearly; six to ten need Growth monthly; eleven to twenty need Pro monthly."
+   ],
+   [
+    "Keep the Owner account yours",
+    "Make sure the studio is registered on your own phone number and email. There is only one Owner, and plan, billing and payouts sit with it."
+   ],
+   [
+    "Open Team and press Add a person",
+    "In the studio go to Settings, then Team. Enter the teacher's phone number, or choose Email to send a join link."
+   ],
+   [
+    "Pick the role",
+    "Choose Can create and edit (Editor) for a teacher, or Can only view (Analyst) for an accountant or partner, then add them."
+   ],
+   [
+    "Ask the teacher to sign in",
+    "The teacher signs in to the studio with the same phone number. Check together that they can open Courses and Test series and cannot open billing."
+   ],
+   [
+    "Agree the working rules",
+    "Decide one course or section per teacher, a naming rule for uploads, and who makes a course or test live. Then add the remaining teachers."
+   ]
+  ]
+ },
+ "faq": [
+  [
+   "My institute has 6 teachers. How do I give each one a separate login without showing them my payments?",
+   "Add each teacher in the AllCoaching studio under Settings, then Team, with the Editor role. An Editor can create and edit courses, videos, PDFs and tests but cannot see plan, billing or payouts. You plus 6 teachers is 7 seats, so you need Growth monthly at ₹5,999 a month plus GST, which has 10 seats."
+  ],
+  [
+   "I run a coaching with 4 teachers. Which AllCoaching plan do I need for 5 logins?",
+   "Starter monthly at ₹3,999 a month with 0% commission has 5 team seats, which covers you and 4 teachers. Pro yearly at ₹24,999 a year plus 5% per sale also has 5 seats and includes your own iOS app after 30 days. Prices exclude 18% GST."
+  ],
+  [
+   "Can a teacher with an Editor login see other teachers' courses and tests?",
+   "Yes. The roles apply to the whole studio and there is no role limited to one course or subject, so an Editor can open and edit content other teachers uploaded. Billing and payouts stay hidden. If a teacher must not see others' material, have a coordinator upload for them, or do not give that teacher a login."
+  ],
+  [
+   "Can my teachers see how much money the institute earns?",
+   "Editors and Analysts cannot see plan, billing or payouts. The Analyst role is described as seeing analytics and sales, and the Editor role as seeing analytics. If teachers must not see any sales figures, sign in as an Editor during the 7-day trial and check what the Analytics screen shows."
+  ],
+  [
+   "How do I add a teacher to my coaching app's studio?",
+   "In the studio open Settings, then Team, and press Add a person. Enter the teacher's phone number and choose Can create and edit. The teacher signs in with that same number, with no link to click. You can also add a person by email, which sends a join link."
+  ],
+  [
+   "A teacher has left my institute. How do I stop their access?",
+   "Open Team, press Remove next to their name and confirm. They lose access to your studio straight away, and no other login changes. Also remove them from accounts outside the studio, such as your YouTube channel, Zoom account and WhatsApp groups."
+  ],
+  [
+   "Mere institute me 8 teachers hain, sabko alag login dena hai par billing nahi dikhani. Kaun sa plan lun?",
+   "Aap aur 8 teachers milakar 9 seats chahiye, to AllCoaching ka Growth monthly plan lijiye: ₹5,999 a month plus GST, 0% commission, 10 team seats. Har teacher ko Editor role dijiye. Editor courses, videos, PDFs aur tests bana sakta hai, par plan, billing aur payouts sirf Owner ko dikhte hain."
+  ],
+  [
+   "Kya main ek hi login sab teachers ko de sakta hoon?",
+   "De sakte hain, par mat dijiye. Ek shared login se har teacher ko wahi dikhta hai jo aapko dikhta hai, payouts bhi, aur koi teacher chhod de to sabka password badalna padta hai. Har teacher ko apna Editor login dijiye, jo unke phone number se chalta hai aur jise aap Team me Remove dabakar band kar sakte hain."
+  ],
+  [
+   "Can I change a teacher from Editor to view-only later?",
+   "Yes, but not by editing the role. Remove the person in Team and add them again with the other role. Removing ends their access straight away, and adding them back with the Analyst role lets them view analytics, sales and content without changing anything."
+  ],
+  [
+   "Does an accountant or business partner need a team seat?",
+   "Yes. Every login other than students uses one team seat, whatever the role. Give an accountant or partner the Analyst role, which can see analytics, sales and content and cannot change anything, and count them when you pick the plan."
+  ]
+ ],
+ "glossary": [
+  [
+   "owner-role",
+   "Owner",
+   "The one account in an AllCoaching studio that can do everything, including plan, billing, payouts and adding or removing people. There is only one Owner."
+  ],
+  [
+   "editor-role",
+   "Editor",
+   "A team role that can create and edit courses, videos, PDFs and tests, post in the community and see analytics, but cannot see plan, billing or payouts or add people."
+  ],
+  [
+   "analyst-role",
+   "Analyst",
+   "A view-only team role that can see analytics, sales and content and cannot change anything."
+  ],
+  [
+   "team-seat",
+   "Team seat",
+   "One login to the studio for the owner or a team member. AllCoaching yearly plans have 1, 3 and 5 seats and monthly plans have 5, 10 and 20, the Owner included."
+  ],
+  [
+   "role-based-access",
+   "Role-based access",
+   "A way of controlling software where each person is given a role, and the role decides what they can see and change."
+  ],
+  [
+   "least-privilege",
+   "Least privilege",
+   "The security principle that each user gets only the access needed for their work and nothing more."
+  ],
+  [
+   "shared-login",
+   "Shared login",
+   "One username and password used by several people, which gives all of them the same access and makes it impossible to remove one person alone."
+  ],
+  [
+   "join-link",
+   "Join link",
+   "A link sent by email that lets an invited team member join a studio. Team members added by phone number sign in with that number and need no link."
+  ]
+ ],
+ "references": [
+  "NIST Computer Security Resource Center, Glossary, \"least privilege\". <a href=\"https://csrc.nist.gov/glossary/term/least_privilege\" target=\"_blank\" rel=\"noopener nofollow\">csrc.nist.gov</a>, checked 1 December 2026.",
+  "Google Play Console Help, \"Add developer account users and manage permissions\". <a href=\"https://support.google.com/googleplay/android-developer/answer/9844686?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com</a>, checked 1 December 2026.",
+  "Razorpay Docs, \"Manage Team\" (Standard User Roles). <a href=\"https://razorpay.com/docs/payments/dashboard/account-settings/manage-team/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com</a>, checked 1 December 2026."
+ ],
+ "citations": [
+  "https://csrc.nist.gov/glossary/term/least_privilege",
+  "https://support.google.com/googleplay/android-developer/answer/9844686?hl=en",
+  "https://razorpay.com/docs/payments/dashboard/account-settings/manage-team/"
+ ],
+ "about": [
+  {
+   "name": "Role-based access control",
+   "sameAs": "https://en.wikipedia.org/wiki/Role-based_access_control"
+  },
+  {
+   "name": "Principle of least privilege",
+   "sameAs": "https://en.wikipedia.org/wiki/Principle_of_least_privilege"
+  },
+  {
+   "name": "Learning management system",
+   "sameAs": "https://en.wikipedia.org/wiki/Learning_management_system"
+  }
+ ],
+ "mentions": [
+  {
+   "name": "Google Play Console",
+   "url": "https://play.google.com/console/about/"
+  },
+  {
+   "name": "Razorpay",
+   "url": "https://razorpay.com/"
+  },
+  {
+   "name": "WhatsApp",
+   "url": "https://www.whatsapp.com/"
+  },
+  {
+   "name": "AllCoaching",
+   "url": "https://allcoaching.in",
+   "type": "SoftwareApplication"
+  }
+ ],
+ "related": [
+  "/blog/multi-teacher-coaching-platform-rev-share",
+  "/blog/yearly-vs-monthly-lms-plan-for-coaching",
+  "/blog/agency-built-coaching-app-who-owns-it"
+ ]
+}

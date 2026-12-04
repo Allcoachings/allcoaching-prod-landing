@@ -12,6 +12,86 @@ Newest first
 
 ## English guides.
 
+Sell courses · 2026
+
+### Yearly LMS Plan With a Fee or Monthly at 0%: Which Costs Less?
+
+Selling about ₹30,000 of courses a month? A yearly LMS plan at ₹12,999 + 7.5% costs about ₹39,999 a year, less than monthly at 0%. The break-even maths, worked out.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Start an academy · 2026
+
+### What Happens to Your Students and Data If You Leave an LMS?
+
+Before you put 400 students on an LMS, ask 8 exit questions: student list, payment records, domain, app listing, videos, grace period, lock-in and refunds.
+
+By Amit Ratan 23 min read
+
+Read guide
+
+Courses & content · 2026
+
+### Which Video Hosting for My Coaching's Recorded Lectures?
+
+200+ hours of recorded lectures on a hard disk and Drive? Which video hosting keeps them for paid students only, how much storage you need and which plan fits.
+
+By Amit Ratan 24 min read
+
+Read guide
+
+Platforms & tools · 2026
+
+### Which Student Management Software for My Coaching Institute?
+
+For a coaching institute with 150 to 500 students and 2 or 3 teachers: what student management software must cover, ERP vs LMS, the plan to pick and moving Excel in.
+
+By Amit Ratan 21 min read
+
+Read guide
+
+Platforms & tools · 2026
+
+### Separate Teacher Logins for My Coaching Institute: Which Plan?
+
+For an institute with 4 to 8 teachers: a separate studio login for each teacher, what an Editor can and cannot see, team seats on each plan and which plan to pick.
+
+By Amit Ratan 19 min read
+
+Read guide
+
+Start an academy · 2026
+
+### Is an LMS Worth It With 30 to 50 Students, or Too Early?
+
+With 30 to 50 students, your own LMS is worth it if you already take fees online or sell a course or test series. The pick: Starter yearly, ₹6,999 + 10% a sale.
+
+By Amit Ratan 22 min read
+
+Read guide
+
+Tests & assessments · 2026
+
+### Which CBT Test Portal for My Coaching Institute? Cost (2026)
+
+Run a coaching institute with 100 to 300 students? What a CBT test portal must have, how to judge the options, what it costs and which plan fits your situation.
+
+By Amit Ratan 26 min read
+
+Read guide
+
+Brand & website · 2026
+
+### Agency Built My Coaching App: How Do I Get Control Back?
+
+Your coaching app sits in an agency's Play account and domain. An ownership checklist, how to ask for a domain transfer and student export, and what to move to.
+
+By Amit Ratan 23 min read
+
+Read guide
+
 Payments & selling · 2026
 
 ### Classplus DIY: Login Link, Price and What You Get (2026)

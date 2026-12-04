@@ -39,6 +39,9 @@ Reference implementation (read it before writing a new post):
 
 ---
 
+
+**Ownership block on every post (owner, 2026-12-01).** Every post carries the same trust block, "Build it yourself. Own it fully.": no developer and no agency (self-serve), drag and drop, ready fast, built like the big platforms (own website, app, tests, live, checkout), protected (DRM player, student-name watermark, Razorpay checkout), 100% yours (brand, domain, own Play Console / App Store Connect, students, data), and free to leave (export any time; 30 days after stopping). `build_v3_post.py` adds it before the glossary automatically (`OWN_BLOCK`; set `"own_block": false` in the content JSON only for a post where it truly does not belong). Echo these points in the body where they fit the reader's situation. Do not write "no other LMS is self-serve" or "nobody else gives this freedom" as a fact: say "many platforms keep the domain, app account or student list in their own name", which we can stand behind.
+
 ## 1. Positioning (what every post must make obvious)
 
 **AllCoaching is Shopify for educators.** Shopify gave a seller their own store, not a stall in someone's marketplace; AllCoaching gives an educator their own academy.

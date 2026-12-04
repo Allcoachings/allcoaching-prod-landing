@@ -96,7 +96,7 @@ def expand(htm, c):
     htm = re.sub(r'\{\{fig:(.*?)\}\}', fig, htm)
     htm = re.sub(r'\{\{q:(.*?)\}\}', q, htm, flags=re.S)
     cta = ('<div class="v3-cta">\n        <p class="t">Build your own academy. <em>Try it free for 7 days.</em></p>\n'
-           '        <p class="s">Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 (excl. GST).</p>\n'
+           '        <p class="s">Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).</p>\n'
            '        <div class="row"><a href="https://studio.allcoaching.in/" class="v3-btn">Start free trial</a><a href="/pricing" class="v3-btn ghost">See plans</a></div>\n'
            '        <small>No card needed · Cancel anytime in the trial · Export your data any time</small>\n      </div>')
     htm = htm.replace('{{cta}}', cta)
@@ -131,6 +131,23 @@ def cost_table(slug):
     return (f'<div class="v3-table"><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody>'
             f'<caption>Plan price + published fee on sales, lowest-cost plan per row, before GST. {H.escape(notes)}</caption></table></div>')
 
+
+OWN_BLOCK = """
+    <section class="v3-own" id="own-it">
+      <p class="l">Why educators choose AllCoaching</p>
+      <h2>Build it yourself. <em>Own it fully.</em></h2>
+      <p>Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.</p>
+      <ul>
+        <li><b>No developer, no agency</b>You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.</li>
+        <li><b>Drag and drop</b>Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.</li>
+        <li><b>Ready fast</b>Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.</li>
+        <li><b>Built like the big platforms</b>Your own website, your own app, test series with rank, live classes and checkout, under your brand.</li>
+        <li><b>Protected</b>A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.</li>
+        <li><b>100% yours</b>Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.</li>
+      </ul>
+      <small>Free to leave: export your data any time. If you stop, you get 30 days to export or come back. <a href="/blog/what-happens-to-students-and-data-if-you-leave-lms">What happens if you leave</a></small>
+    </section>
+"""
 
 def build(cpath):
     c = json.load(open(cpath, encoding='utf-8'))
@@ -192,7 +209,7 @@ def build(cpath):
                 "description": "AllCoaching works like Shopify for coaching: sign up, choose a plan, upload a course, connect your own domain and start selling, with payments, student access, apps and hosting handled automatically.",
                 "offers": {"@type": "AggregateOffer", "priceCurrency": "INR", "lowPrice": "3999", "highPrice": "24999", "offerCount": "6",
                            "description": "7-day free trial with no card needed. Monthly plans at 0% commission: Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month. Yearly plans: Starter ₹6,999 (10% per sale), Growth ₹12,999 (7.5%), Pro ₹24,999 (5%). Prices excl. GST; no sales limit."},
-                "featureList": ["Academy website on your own connected domain", "Own white-label Android app (iOS app on Pro monthly and every yearly plan)", "0% commission on every monthly plan, from ₹3,999 a month", "Unlimited live classes via YouTube Live or Zoom, plus built-in live classroom hours",
+                "featureList": ["Academy website on your own connected domain", "Own white-label Android app (iOS app on Growth and Pro, after 30 days)", "0% commission on every monthly plan, from ₹3,999 a month", "Unlimited live classes via YouTube Live or Zoom, plus built-in live classroom hours",
                                 "Unlimited videos via YouTube", "Courses, PDF notes and test series", "UPI and card checkout with automatic Razorpay payouts",
                                 "Meta Pixel and Google Tag Manager", "Free customizable themes and templates", "Student data export"],
                 "provider": {"@id": "https://allcoaching.in/#organization"}, "countriesSupported": "IN"}
@@ -242,9 +259,9 @@ def build(cpath):
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="image" href="/assets/blog/{slug}/cover.webp" fetchpriority="high" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261027b" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261201" />
 
   <!-- Schema 1/6: Article -->
 {ld(article)}
@@ -310,7 +327,7 @@ def build(cpath):
       </ul>
     </div>
 {secs}
-
+{'' if c.get('own_block') is False else OWN_BLOCK}
     <section id="glossary" class="v3-gloss">
       <h2>{c.get('glossary_title', 'Glossary')}</h2>
       <dl>{gl}
@@ -360,6 +377,11 @@ def build(cpath):
     out = os.path.join(ROOT, d, slug + '.html')
     open(out, 'w', encoding='utf-8').write(head + body)
     subprocess.run([sys.executable, os.path.join(ROOT, '.claude', 'scripts', 'v3_sync_schema.py'), out], check=True)
+    # Shared X header/footer plus its stylesheet and script (without these the header renders unstyled)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import apply_x_header
+    os.chdir(ROOT)
+    print('x header:', apply_x_header.process(os.path.relpath(out, ROOT)))
 
 
 def fmt(iso):

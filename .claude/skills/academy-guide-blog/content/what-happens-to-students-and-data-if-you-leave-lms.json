@@ -1,0 +1,292 @@
+{
+ "slug": "what-happens-to-students-and-data-if-you-leave-lms",
+ "dir": "blog",
+ "lang": "en-IN",
+ "title": "What Happens to Your Students and Data If You Leave an LMS?",
+ "description": "Before you put 400 students on an LMS, ask 8 exit questions: student list, payment records, domain, app listing, videos, grace period, lock-in and refunds.",
+ "og_description": "What happens to your students, videos and data if you stop paying an LMS or coaching app platform: the 8 exit questions to ask before signing up, what you can take with you, how to keep your own copies from day one, and AllCoaching's own answers, limits included.",
+ "keywords": [
+  "what happens to my students if i leave lms",
+  "lms exit terms",
+  "lms data export student list",
+  "lms lock-in coaching app",
+  "what to ask before signing up for an lms",
+  "who owns app listing lms",
+  "who owns domain coaching platform",
+  "what happens to videos if i stop paying lms",
+  "lms grace period after cancellation",
+  "coaching app platform contract and refund terms"
+ ],
+ "h1": "What happens to my students, videos and data if I stop paying or leave an LMS?",
+ "dek": "You are about to put your courses and 400 students on a platform. Here are the eight exit questions to ask first, what you can normally take with you, how to keep your own copies from day one, and AllCoaching's own answer to each question, limits included.",
+ "category": "Start an academy",
+ "date_published": "2026-12-01",
+ "date_modified": "2026-12-01",
+ "checked": "1 Dec 2026",
+ "cover_alt": "What happens to your students and data if you leave an LMS: four exit checks beside the AllCoaching studio's Transactions screen on a laptop",
+ "audience": "Indian educators, tutors and coaching institute owners who are choosing an LMS or coaching app platform, or are unhappy with their current one, and want to know the exit terms before they sign up",
+ "author_note": "We run AllCoaching, so we are one of the platforms these questions apply to. We have answered each one from our own terms and refund policy, including the parts that do not flatter us, and every Google, Apple, ICANN and DPDP Act fact here links to its own page, checked 1 December 2026.",
+ "intro": [
+  "<strong>If you stop paying an LMS, your academy normally goes offline to students, you get a limited window to export your student list, payment records and content, and after that the platform deletes what it was storing for you. So for an educator with about 400 students, pick a platform where the domain and the app listing are in your own name, the student list and sales records export to a spreadsheet, and the grace period is written in the terms.</strong> On AllCoaching that means: offline at the end of the paid period, 30 days to export or come back, then uploaded videos are deleted; monthly plans from ₹3,999 a month + GST can be stopped any month, and there are no refunds on paid plans.",
+  "Maybe you teach SSC maths to 400 students across two offline batches and a WhatsApp group, or you run a NEET biology test series and your current app is in someone else's name. You are comparing platforms, every one of them shows you how to get in, and none of them shows you the way out. The time to ask is now, before your courses and students are inside.",
+  "This guide gives you the eight exit questions to send to any platform, what you can normally take with you and what you cannot, a seven-step routine for keeping your own copies, and our own answers. If you have already decided to move, the how-to is in our guide on <a href=\"/blog/switch-coaching-apps-without-losing-students\">switching coaching apps without losing your students</a>; this one is about what to check before you sign."
+ ],
+ "takeaways": [
+  "<strong>Ask before you upload:</strong> a platform's exit terms are easiest to get in writing before you sign up, and hardest after 400 students are inside.",
+  "<strong>Eight questions cover it:</strong> student list export, payment records, who holds the domain, who holds the app listing, what happens to uploaded videos, notice and grace period, contract length and lock-in, and refund terms.",
+  "<strong>Two answers decide ownership:</strong> the domain should be registered in your name at a registrar, and the app should be published on your own Google Play Console and App Store Connect accounts.",
+  "<strong>Some things never move:</strong> the platform's software, student passwords, a free sub-address and the protected video copies stay behind on every platform, so keep your own master files.",
+  "<strong>On AllCoaching, if you stop:</strong> the academy goes offline at the end of the paid period, you have 30 days to export your content and data or renew, and then the videos you uploaded are deleted.",
+  "<strong>Our limits, stated plainly:</strong> no refunds on paid plans (a 7-day free trial comes first, no card needed), a yearly plan is not refunded for unused months, and the app built in the studio only works with AllCoaching.",
+  "<strong>Lowest commitment:</strong> a monthly plan (₹3,999, ₹5,999 or ₹7,999 a month + GST, 0% commission) runs on autopay and can be stopped any month."
+ ],
+ "sections": [
+  {
+   "id": "short-answer",
+   "h2": "What happens to your students, videos and data if you leave an LMS?",
+   "toc": "The short answer",
+   "html": "<p><strong>When you leave an LMS, your students stay your students, but their logins, their progress and your uploaded videos live on the platform's servers, so they stop being available once your paid period and any grace period end.</strong> What you take with you is whatever you exported, plus whatever was in your own name all along: your domain, your app listing and your direct channels.</p>\n      {{fig:what-goes-with-you|What you can take when you leave an LMS and what stays behind: student list, payment records, original files, domain and app listing go with you; platform software, student logins and protected video copies stay|What normally leaves with you, and what normally stays. The details differ by platform, which is why you ask.}}\n      <p>Three things usually happen, in this order:</p>\n      <ol>\n        <li><strong>Your academy goes offline to students.</strong> The website, the app and the course player stop working for them at the end of the period you paid for.</li>\n        <li><strong>An export window opens.</strong> Most platforms give you a fixed number of days to download your data or to come back. The number of days is the thing to get in writing.</li>\n        <li><strong>Stored content is deleted.</strong> After the window, the platform removes what it was hosting for you, starting with the heaviest item: uploaded video.</li>\n      </ol>\n      <p>Deletion is not a platform being difficult. India's Digital Personal Data Protection Act, 2023 asks an organisation that holds personal data to erase it once the purpose is no longer being served, unless a law requires it to be kept.<sup><a href=\"#ref-4\">4</a></sup> So do not expect any platform to store your students' data indefinitely after you stop. Plan to carry your own copy.</p>"
+  },
+  {
+   "id": "why-ask-first",
+   "h2": "Why should you ask about leaving before you sign up?",
+   "toc": "Why ask first",
+   "html": "<p><strong>Ask about the exit before you sign up because that is the only moment you can still walk away at no cost: once 400 students have logins, your videos are uploaded and your app is on their phones, every unclear term becomes expensive to argue about.</strong></p>\n      <p>Lock-in is rarely one big clause. It is a set of small defaults that nobody mentioned:</p>\n      <ul>\n        <li><strong>The domain was registered for you</strong>, in the vendor's account, as a favour.</li>\n        <li><strong>The app was published on the vendor's developer account</strong>, so the listing, its reviews and its installs sit with them.</li>\n        <li><strong>The student list can be seen but not downloaded</strong>, or it downloads without phone numbers.</li>\n        <li><strong>The contract is for two or three years</strong>, paid in advance, with no refund for the unused part.</li>\n        <li><strong>Your only copy of the lectures</strong> is the one you uploaded.</li>\n      </ul>\n      <p>None of these is a problem on the day you join. All of them matter on the day you want to leave. The costly case is an educator with a full batch and no export of it: the first weeks on any new platform then go into rebuilding a student sheet from WhatsApp groups. If your worry is specifically an app that someone else built and controls, our comparison of <a href=\"/blog/personal-coaching-app-alternative\">alternatives to a personal coaching app</a> covers the options; for the wider reasons educators change platforms, see <a href=\"/blogs/en/why-educators-are-leaving-subscription-platforms\">why educators are leaving subscription platforms</a>.</p>"
+  },
+  {
+   "id": "eight-questions",
+   "h2": "What 8 exit questions should you ask any LMS before signing up?",
+   "toc": "The 8 exit questions",
+   "html": "<p><strong>Ask the platform these eight questions and ask for each answer in writing, with a link to its terms page: can I export my student list, can I download my payment records, who holds the domain, who holds the app listing, what happens to my uploaded videos, how much notice and grace do I get, how long is the contract, and what is refunded if I leave.</strong></p>\n      {{fig:eight-exit-questions|Eight exit questions to ask an LMS or coaching app platform before signing up: student list, payment records, domain, app listing, uploaded videos, notice and grace, contract length and refund terms|The eight questions. Send them as one message and keep the reply.}}\n      <ol>\n        <li><strong>Student list.</strong> Ask the platform: \"Can I export every student with name, phone number, email and the courses they bought, at any time, without raising a ticket?\" A good answer names the format (a spreadsheet) and does not depend on your plan.</li>\n        <li><strong>Payment records.</strong> \"Can I download every order, invoice and payout for any period?\" You need this for your CA and for GST whether or not you ever leave.</li>\n        <li><strong>Domain.</strong> \"Whose name is the domain registered in, and at which registrar?\" The right answer is yours, in a registrar account you log in to yourself.</li>\n        <li><strong>App listing.</strong> \"Whose Google Play Console and Apple developer account publishes my app?\" If it is not yours, ask how a transfer would work and what it would cost.</li>\n        <li><strong>Uploaded videos.</strong> \"If I stop, what happens to the videos I uploaded, and after how many days?\" Also ask whether you can download them again, or whether you should keep your originals. Keep them either way.</li>\n        <li><strong>Notice and grace period.</strong> \"After my paid period ends, how many days do I have to export or renew before anything is deleted?\" Look for a number, written in the terms.</li>\n        <li><strong>Contract length and lock-in.</strong> \"Is this month to month, or a fixed term? Can I stop any month?\" A longer term is fine if the price reflects it and you chose it knowingly.</li>\n        <li><strong>Refund terms.</strong> \"If I leave part-way through a paid period, is any of it refunded?\" A no-refund answer is acceptable if it is stated before you pay and there is a trial to test with.</li>\n      </ol>\n      {{q:What does a weak answer sound like?|<p>\"Don't worry, we will help you with that when the time comes\", \"our team handles the domain and the app for you\", or a link to a sales deck where a terms page should be. A platform that is comfortable with its exit terms can point to the clause.</p>}}"
+  },
+  {
+   "id": "take-with-you",
+   "h2": "What data can you take with you, and what can you not?",
+   "toc": "What you can take",
+   "html": "<p><strong>You can normally take your student list, your payment and payout records, your original course files, a domain registered in your name and an app listing on your own developer account; you cannot take the platform's software, your students' passwords, a free sub-address on the platform's domain, or the protected copies of your videos.</strong></p>\n      <div class=\"v3-table\">\n        <table>\n          <thead><tr><th>Item</th><th>Can you take it?</th><th>What to check</th></tr></thead>\n          <tbody>\n            <tr><td>Student list</td><td>Usually, by export</td><td>That phone numbers and emails are included, and that export is open on your plan</td></tr>\n            <tr><td>Payment and payout records</td><td>Usually, by export</td><td>Order-level detail with invoice numbers, not just a monthly total</td></tr>\n            <tr><td>Course videos, PDFs, question papers</td><td>Your originals, yes</td><td>Whether uploaded copies can be downloaded again. Do not rely on it</td></tr>\n            <tr><td>Domain</td><td>Yes, if it is in your name</td><td>The registrar account and its login email are yours</td></tr>\n            <tr><td>App listing, reviews and installs</td><td>Yes, if it is on your own developer account</td><td>Who is shown as the developer on the store page</td></tr>\n            <tr><td>The app itself</td><td>No</td><td>It is built on the platform's software and works only with it</td></tr>\n            <tr><td>Student logins and passwords</td><td>No</td><td>Students create a new login wherever you go next</td></tr>\n            <tr><td>Watch history, test attempts, ranks</td><td>Only what you export</td><td>Which reports can be downloaded before you leave</td></tr>\n            <tr><td>Free sub-address (yourname.platform.in)</td><td>No</td><td>It belongs to the platform, so print your own domain on banners</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <p>The store rules explain why the developer account matters so much. Google Play does let an app move between developer accounts, and when it does, \"Google Play transfers your apps' users, download statistics, ratings and reviews, content ratings, and store listing information to your new account\".<sup><a href=\"#ref-1\">1</a></sup> Apple says the same about its store: during and after a transfer, \"the app retains its reviews and ratings, and users continue to receive updates\".<sup><a href=\"#ref-2\">2</a></sup> But in both stores the transfer is started from the account that holds the app today. If that account is a vendor's, the move depends on the vendor agreeing to it.</p>\n      <p>Domains work the same way. ICANN, the body that coordinates domain names, tells registrants: \"it is your right to transfer your domain name registrations between registrars\".<sup><a href=\"#ref-3\">3</a></sup> That right belongs to the registrant, the person in whose name the domain is registered. Make sure that person is you.</p>"
+  },
+  {
+   "id": "domain-and-app",
+   "h2": "Who should hold the domain and the app listing?",
+   "toc": "Domain and app listing",
+   "html": "<p><strong>You should hold both: the domain in your own registrar account and the app on your own Google Play Console and App Store Connect accounts, with the platform only connected to them.</strong> A platform needs permission to serve your site and publish your build. It does not need to own the address or the listing.</p>\n      {{fig:domain-in-your-name|AllCoaching studio Domains screen showing the educator's own domain as primary, the free allcoaching.in address under it, and a Connect existing domain button|The studio's Domains screen: your own domain as the primary address, the free address under it, and \"Connect existing domain\". Studio preview · sample data}}\n      <p><strong>The domain.</strong> Buy it yourself from any registrar, with your own email and phone number on the account. Then connect it to the platform. If you leave, you point the same address at your next website and your students, your printed banners and your Google results keep working. A free address on the platform's own domain is useful on day one, but it is the platform's, and it does not move. The step-by-step is in our guide to an <a href=\"/blog/lms-with-custom-domain-for-coaching-india\">LMS with a custom domain</a>, and choosing the name is covered in <a href=\"/blog/domain-name-for-coaching-institute\">domain name for a coaching institute</a>.</p>\n      {{fig:app-listing-account|AllCoaching studio app screen, step 3, Your Google Play account: the app is created in the educator's own Play Console with a fixed package name; the listing, reviews and installs stay in that account while the app itself runs on the platform|Step 3 of the studio's App screen: the Google Play account is in your academy's name. The listing belongs to that account; the app's software belongs to the platform. Studio preview · sample data}}\n      <p><strong>The app listing.</strong> Create the Google Play developer account, and the Apple one if you need iOS, in your own name. An app published there shows you as the developer, and the listing with its reviews and install history stays in your account whatever happens to the platform underneath. Be clear about the limit, though: the app itself is built on the platform's software. Leave the platform and that build stops working with your academy. Whether your next platform can ship an update into the same listing depends on technical details such as the package name and signing key, so ask both platforms; otherwise you publish a new app from the same account. Our guide to an <a href=\"/blog/lms-with-mobile-app\">LMS with a mobile app</a> explains the three kinds of app a platform may mean.</p>"
+  },
+  {
+   "id": "own-copies",
+   "h2": "How do you keep your own copies from day one?",
+   "toc": "Keep your own copies",
+   "html": "<p><strong>Keep your own copies by saving every master file outside the platform, exporting your student list and sales statement once a month, holding the domain and store accounts in your own name, and keeping one direct channel to your students that no platform controls.</strong> It is a small monthly habit, and it turns leaving any platform from a rescue into a routine.</p>\n      {{fig:day-one-backup-kit|Day-one backup kit for an educator on any LMS: master files, student sheet, money records, domain login, store accounts and a direct channel to students|Six things to keep outside any platform.}}\n      {{steps}}\n      <p>On AllCoaching, the files for that monthly routine sit in one place: Analytics, then Reports, lists the monthly sales statement, the sales register, refunds and the student reports, and each one opens as a table you can export.</p>\n      {{fig:reports-to-export|AllCoaching studio Reports list showing Monthly sales statement, Sales register, Refunds, Students overview, Students by course and Students by city|Part of the studio's Reports list: the tax and accounts reports and the student reports. Studio preview · sample data}}\n      <p>The monthly export is the step educators skip, and the one that matters most. A student sheet that is four weeks old is an inconvenience. No student sheet is a restart.</p>"
+  },
+  {
+   "id": "allcoaching-answers",
+   "h2": "What is AllCoaching's own answer to each exit question?",
+   "toc": "AllCoaching's answers",
+   "html": "<p><strong>On AllCoaching your student list, payment records and content are exportable, the domain is one you buy yourself from any registrar, the app is published on your own Play Console and App Store Connect accounts, and if you stop, the academy goes offline at the end of the paid period, you have 30 days to export or renew, and then the videos you uploaded are deleted.</strong> These answers come from our <a href=\"/terms\">terms of service</a> (clause 5A) and our <a href=\"/refund-policy\">refund policy</a>.</p>\n      <div class=\"v3-table\">\n        <table>\n          <thead><tr><th>Exit question</th><th>AllCoaching's answer</th></tr></thead>\n          <tbody>\n            <tr><td>1. Student list</td><td>Exportable through reports, not one student-list button. Student names and emails come out in the Transactions export, the Sales register and the student reports; each order also shows the student's phone number.</td></tr>\n            <tr><td>2. Payment records</td><td>Exportable. The monthly sales statement, the sales register and refunds each export to a spreadsheet; every order carries a payment ID and an invoice number; statements download as a PDF for your CA.</td></tr>\n            <tr><td>3. Domain</td><td>Yours. You buy it from any registrar (about ₹600 to ₹1,200 a year) and connect it; connecting is free on every plan. The free <em>yourname</em>.allcoaching.in address is ours and does not move with you.</td></tr>\n            <tr><td>4. App listing</td><td>Yours. Apps are published only on your own Google Play Console and App Store Connect accounts. You pay the store fees to Google and Apple.</td></tr>\n            <tr><td>5. Uploaded videos</td><td>Deleted 30 days after your paid period ends, unless you renew. Keep your originals.</td></tr>\n            <tr><td>6. Notice and grace period</td><td>The academy goes offline to students at the end of the paid period. You then have 30 days to export your content and data, or to renew, which brings the academy back online.</td></tr>\n            <tr><td>7. Contract length</td><td>Monthly plans run on autopay with no lock-in: stop any month and the plan runs to the end of the month you paid for. A yearly plan runs to the end of its year.</td></tr>\n            <tr><td>8. Refund terms</td><td>No refunds on paid plans. Every plan starts with a 7-day free trial, no card needed. Only duplicate or failed payments are refunded.</td></tr>\n          </tbody>\n        </table>\n      </div>\n      {{fig:exit-timeline|What happens if you stop paying AllCoaching: the academy goes offline at the end of the paid period, 30 days to export or renew, then uploaded videos are deleted|The AllCoaching exit timeline, from clause 5A(e) of our terms.}}\n      <p>Payment records are worth a closer look, because you need them long after you leave any platform. In the studio, Analytics shows gross sales, refunds, the platform fee, GST on the fee, the gateway charge and your earnings as separate lines, and each order in Transactions shows the same split, with the student's contact, the payment ID and the invoice number beside it. The <a href=\"/features/analytics\">analytics</a> and <a href=\"/features/payments\">payments</a> pages list every report.</p>\n      {{fig:payment-records|AllCoaching studio payment records: the total sales breakdown in Analytics and one order with subtotal, platform fee, GST on the fee, gateway charge, net amount, student contact, payment ID and invoice number|The sales breakdown in Analytics and a single order in Transactions, line by line. Studio preview · sample data}}\n      <p>For your books, the Sales register report lists every order in a period with its invoice number, order ID, student, email, course and fees, and its Export button downloads the table as shown.</p>\n      {{fig:sales-register-export|AllCoaching studio Sales register report with date, invoice number, order ID, student, email and course columns, and its Export button|The Sales register report and its Export button. Studio preview · sample data}}\n      <p>There is one more choice that affects your records. In the studio's payment set-up you can connect your own Razorpay account, so students pay straight into it, or add a bank account and let AllCoaching collect and pay you out. With your own Razorpay connected, the payment history also sits in an account that is yours.</p>\n      {{cta}}"
+  },
+  {
+   "id": "limits",
+   "h2": "Where are AllCoaching's own limits if you leave?",
+   "toc": "Our limits, plainly",
+   "html": "<p><strong>AllCoaching has four limits you should know before you sign up: uploaded videos are deleted 30 days after your paid period ends, paid plans are not refunded, a yearly plan is not refunded for unused months, and the app built in the studio works only with AllCoaching.</strong></p>\n      <ul>\n        <li><strong>Videos are deleted after the 30 days.</strong> We do not keep your uploads indefinitely, and we do not say data stays for ever. If the only copy of a lecture is the one in the studio, treat the 30 days as a hard deadline, and better still, keep the original from the day you record it.</li>\n        <li><strong>No refund on paid plans.</strong> The 7-day free trial is where you evaluate. After you pay, a monthly plan can be stopped but the month already paid is not returned.</li>\n        <li><strong>A yearly plan is a one-year commitment.</strong> You can choose not to renew, and cancelling during the year does not create a refund for the remaining months. Yearly Starter is ₹6,999 a year + GST with a 10% fee per sale, so that is the amount you commit.</li>\n        <li><strong>The app is tied to the platform.</strong> The listing is in your Play Console and stays yours. The app build is made by the studio and connects to your AllCoaching academy; it will not run on another platform. The software itself, the studio, the player and the app code, remains ours.</li>\n        <li><strong>The free address is ours.</strong> <em>yourname</em>.allcoaching.in stops with the academy. Your own domain does not.</li>\n      </ul>\n      <p>We would rather you read this here than discover it in month eleven. If any of these is a deal-breaker, it is better to know before your students are inside.</p>"
+  },
+  {
+   "id": "which-fits",
+   "h2": "Which option fits you?",
+   "toc": "Which option fits you",
+   "html": "<p><strong>If your main fear is being locked in, a monthly plan you can stop any month is the safest pick; if your course sales are still small, a yearly Starter plan costs less overall but commits you for the year.</strong> The plan thresholds below are approximate, before 18% GST and payment-gateway charges.</p>\n      <div class=\"v3-table\">\n        <table>\n          <thead><tr><th>Your situation</th><th>Pick</th><th>Why</th></tr></thead>\n          <tbody>\n            <tr><td>You have not signed up anywhere and want to test the exit first</td><td>The 7-day free trial, no card needed</td><td>Add a test student and try the exports before you pay anything</td></tr>\n            <tr><td>You want the shortest commitment, whatever your sales</td><td>A monthly plan: Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 a month, 0% commission</td><td>Autopay, no lock-in; stop any month and it runs to the end of the paid month</td></tr>\n            <tr><td>Course sales under about ₹20,000 a month, no iOS app needed</td><td>Starter yearly: ₹6,999 a year + 10% per sale</td><td>Lowest fixed fee; the commitment is one year and it is not refunded</td></tr>\n            <tr><td>Course sales above about ₹39,000 a month, no iOS app needed</td><td>Starter monthly: ₹3,999 a month, 0% commission</td><td>Costs less overall at that level, and it is also the low lock-in option</td></tr>\n            <tr><td>You need your own iOS app and sales are under about ₹40,000 a month</td><td>Growth yearly: ₹12,999 a year + 7.5% per sale</td><td>iOS comes on Growth and Pro, after 30 days on the plan</td></tr>\n            <tr><td>Your current platform holds your domain or app listing</td><td>Get both into your own name first, then choose</td><td>Until the address and listing are yours, every platform decision is made under pressure</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <p>For 400 students the plan is decided by your monthly course sales, not by the head count: every plan allows unlimited students. Full plan details, including storage and built-in live-room hours, are on the <a href=\"/pricing\">pricing page</a>.</p>"
+  },
+  {
+   "id": "not-for-you",
+   "h2": "When is AllCoaching not for you?",
+   "toc": "Not for you if",
+   "html": "<p><strong>AllCoaching is not the right fit if you need a permanently free plan, a refund guarantee after you pay, a platform that brings you students, AI-generated questions, or school ERP features such as transport and payroll.</strong></p>\n      <ul>\n        <li><strong>You need a free plan.</strong> There is a 7-day free trial, then paid plans. There is no free tier.</li>\n        <li><strong>You want a money-back period after paying.</strong> We do not offer one. The trial comes before payment, not after.</li>\n        <li><strong>You want your uploaded videos stored after you stop.</strong> They are deleted 30 days after the paid period ends.</li>\n        <li><strong>You expect the platform to bring students or guarantee income.</strong> Your courses are also listed on the AllCoaching app, but that is a supporting extra, not a promise.</li>\n        <li><strong>You need AI-generated questions or tests.</strong> Not offered.</li>\n        <li><strong>You need school ERP.</strong> Modules such as transport and payroll are not part of the product.</li>\n      </ul>\n      <p>If none of those applies, the practical next step is the same for any platform you shortlist: send the eight questions, read the answers against the terms page, and run the exports during the trial.</p>"
+  }
+ ],
+ "steps": {
+  "name": "How to keep your own copies of students, content and records on any LMS",
+  "description": "Seven steps to make sure your student list, course files, payment records, domain and app listing stay in your hands from the first day on any LMS or coaching app platform.",
+  "total_time": "P7D",
+  "items": [
+   [
+    "Send the eight exit questions before you sign up",
+    "Message each shortlisted platform the eight questions and ask for written answers with a link to the terms page. Save the reply."
+   ],
+   [
+    "Register the domain in your own name",
+    "Buy the domain yourself at any registrar using your own email and phone number, then connect it to the platform. Never let a vendor register it for you."
+   ],
+   [
+    "Create your own store accounts",
+    "Open the Google Play developer account, and the Apple one if you need iOS, in your own or your institute's name, and publish the app from there."
+   ],
+   [
+    "Keep every master file outside the platform",
+    "Store the original video, PDF and question sheet for every lesson on a drive you control, in folders named by course and chapter, before you upload."
+   ],
+   [
+    "Test the exports during the trial",
+    "Add a test student, then export the student list and open the file to check that phone numbers and emails are there. Look at where the sales statement and order records download from."
+   ],
+   [
+    "Export on a fixed date every month",
+    "On the first of each month, download the student list and the monthly sales statement and file them with your accounts. Share the statement with your CA."
+   ],
+   [
+    "Keep one direct channel to your students",
+    "Maintain a WhatsApp community, Telegram channel or email list that you run yourself, so you can tell every student where to go if anything changes."
+   ]
+  ]
+ },
+ "faq": [
+  [
+   "I have 400 students on a coaching app. If I stop paying, do I lose them?",
+   "You do not lose the students, but you lose the place where they log in. On most platforms the academy goes offline when the paid period ends, and you get a limited window to export the student list. If you have exported names, phone numbers and emails, and you have a direct channel such as a WhatsApp community, you can move them. If you have neither, you rebuild the list by hand."
+  ],
+  [
+   "What should I ask an LMS company before I sign up, so I am not locked in later?",
+   "Ask eight things in writing: can I export my student list, can I download my payment records, whose name is the domain in, whose developer account publishes the app, what happens to my uploaded videos, how many days of grace do I get, how long is the contract, and what is refunded if I leave. Ask for a link to the terms page for each answer."
+  ],
+  [
+   "If my LMS built my Android app, who owns it when I leave?",
+   "The developer account that published the app owns the store listing, with its reviews and installs. If that is your own Google Play Console account, the listing stays with you. The app software itself is built on the platform and stops working with your academy when you leave, so you would publish a new build or a new app from your account."
+  ],
+  [
+   "Will I get my uploaded lecture videos back if I cancel my LMS plan?",
+   "Do not count on it. Platforms delete stored video some time after you stop, and the copies they hold are often protected streams, not your master files. On AllCoaching, uploaded videos are deleted 30 days after the paid period ends unless you renew. Keep the original of every lecture on your own drive."
+  ],
+  [
+   "Agar main AllCoaching band kar dun to mere students aur videos ka kya hoga?",
+   "Paid period khatam hote hi aapki academy students ke liye offline ho jaati hai. Uske baad 30 din milte hain apna content aur data export karne ke liye, ya renew karke wapas aane ke liye. 30 din ke baad upload kiye hue videos delete ho jaate hain. Domain aapke registrar account me aur app listing aapke apne Play Console me rehti hai."
+  ],
+  [
+   "Does AllCoaching give a refund if I leave in the middle of my plan?",
+   "No. There are no refunds on paid plans, because every plan starts with a 7-day free trial with no card needed. A monthly plan can be stopped any month and runs to the end of the month you paid for. A yearly plan runs to the end of its year and is not refunded for unused months. Only duplicate or failed payments are refunded."
+  ],
+  [
+   "Can I export my student list and payment history from AllCoaching?",
+   "Yes. Student contacts, payment history, course content and engagement analytics are exportable in standard formats. In the studio, the monthly sales statement, the sales register and refunds each export to a spreadsheet, and every order has a payment ID and an invoice number."
+  ],
+  [
+   "Is there a lock-in or minimum contract on AllCoaching?",
+   "Monthly plans have no lock-in. They run on autopay at ₹3,999, ₹5,999 or ₹7,999 a month plus GST with 0% commission, and you can stop any month. Yearly plans cost ₹6,999, ₹12,999 or ₹24,999 a year plus GST with a 10%, 7.5% or 5% fee per sale, and run for the full year."
+  ],
+  [
+   "Mera domain purane platform ke account me hai, naya platform lene se pehle kya karun?",
+   "Sabse pehle domain apne naam par transfer karwaiye. Purane platform se kahiye ki domain aapke apne registrar account me move kare, jisme aapka email aur phone number ho. Jab tak domain aapke naam par nahi hai, kisi bhi naye platform par jaane se aapka address aapke control me nahi aayega."
+  ],
+  [
+   "I run a small batch with sales under ₹20,000 a month and I am worried about commitment. Which AllCoaching plan should I take?",
+   "Start with the 7-day free trial. After it, Starter yearly at ₹6,999 a year plus GST with a 10% fee per sale has the lowest fixed fee at that sales level, but it is a one-year commitment with no refund. If being able to stop any month matters more to you than cost, take Starter monthly at ₹3,999 a month plus GST with 0% commission."
+  ]
+ ],
+ "glossary": [
+  [
+   "exit-terms",
+   "Exit terms",
+   "The parts of a platform's terms that say what happens when you stop: when the academy goes offline, how long you have to export, what is deleted and what is refunded."
+  ],
+  [
+   "data-export",
+   "Data export",
+   "Downloading your records from a platform in a standard file, usually a spreadsheet or PDF, so you can keep or reuse them elsewhere."
+  ],
+  [
+   "grace-period",
+   "Grace period",
+   "The fixed number of days after a paid period ends during which you can still export your data or renew before anything is deleted."
+  ],
+  [
+   "lock-in",
+   "Lock-in",
+   "Anything that makes leaving a platform costly: a long prepaid contract, a domain or app in the vendor's name, or data that cannot be exported."
+  ],
+  [
+   "registrar",
+   "Registrar",
+   "A company that sells and manages domain names. The domain belongs to the registrant named in the registrar account."
+  ],
+  [
+   "registrant",
+   "Registrant",
+   "The person or organisation in whose name a domain is registered, and who has the right to transfer it to another registrar."
+  ],
+  [
+   "play-console",
+   "Play Console",
+   "Google's tool for publishing and managing Android apps. The account that publishes an app is shown as its developer and controls the listing."
+  ],
+  [
+   "app-store-connect",
+   "App Store Connect",
+   "Apple's tool for submitting and managing iOS apps on the App Store, used with an Apple Developer Program membership."
+  ],
+  [
+   "autopay",
+   "Autopay",
+   "A standing instruction that lets a plan fee be charged automatically each month until you stop it."
+  ],
+  [
+   "master-file",
+   "Master file",
+   "The original video, PDF or question sheet you created, kept on your own drive, as opposed to the copy uploaded to a platform."
+  ]
+ ],
+ "references": [
+  "Google, \"Transfer apps to a different developer account\", Play Console Help. <a href=\"https://support.google.com/googleplay/android-developer/answer/6230247?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com</a>, checked 1 December 2026.",
+  "Apple, \"Overview of app transfer\", App Store Connect Help. <a href=\"https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer/\" target=\"_blank\" rel=\"noopener nofollow\">developer.apple.com</a>, checked 1 December 2026.",
+  "ICANN, \"FAQs for Registrants: Transferring Your Domain Name\". <a href=\"https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en\" target=\"_blank\" rel=\"noopener nofollow\">icann.org</a>, checked 1 December 2026.",
+  "Government of India, The Digital Personal Data Protection Act, 2023 (No. 22 of 2023), section 8(7). <a href=\"https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf\" target=\"_blank\" rel=\"noopener nofollow\">meity.gov.in (PDF)</a>, checked 1 December 2026.",
+  "AllCoaching, Terms of Service, clause 5A(e), and Refund &amp; Cancellation Policy, clause 4. <a href=\"/terms\">allcoaching.in/terms</a> and <a href=\"/refund-policy\">allcoaching.in/refund-policy</a>, checked 1 December 2026."
+ ],
+ "citations": [
+  "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en",
+  "https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer/",
+  "https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en",
+  "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+  "https://allcoaching.in/terms",
+  "https://allcoaching.in/refund-policy"
+ ],
+ "about": [
+  {
+   "name": "Learning management system",
+   "sameAs": "https://en.wikipedia.org/wiki/Learning_management_system"
+  },
+  {
+   "name": "Vendor lock-in",
+   "sameAs": "https://en.wikipedia.org/wiki/Vendor_lock-in"
+  },
+  {
+   "name": "Data portability",
+   "sameAs": "https://en.wikipedia.org/wiki/Data_portability"
+  }
+ ],
+ "mentions": [
+  {
+   "name": "Google Play",
+   "url": "https://play.google.com/"
+  },
+  {
+   "name": "App Store",
+   "url": "https://www.apple.com/app-store/"
+  },
+  {
+   "name": "ICANN",
+   "url": "https://www.icann.org/"
+  },
+  {
+   "name": "Razorpay",
+   "url": "https://razorpay.com/"
+  },
+  {
+   "name": "AllCoaching",
+   "url": "https://allcoaching.in",
+   "type": "SoftwareApplication"
+  }
+ ],
+ "related": [
+  "/blog/switch-coaching-apps-without-losing-students",
+  "/blog/personal-coaching-app-alternative",
+  "/blog/lms-with-custom-domain-for-coaching-india",
+  "/blog/lms-with-mobile-app"
+ ]
+}
