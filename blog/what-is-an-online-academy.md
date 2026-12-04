@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/what-is-an-online-academy · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 29 Oct 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 17 min read
 
 **On this page**
 

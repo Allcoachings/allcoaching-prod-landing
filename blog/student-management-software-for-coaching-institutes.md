@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/student-management-software-for-coaching-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 1 Dec 2026 · 21 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 21 min read
 
 **On this page**
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/separate-teacher-logins-for-coaching-institute · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 1 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
 
 **On this page**
 

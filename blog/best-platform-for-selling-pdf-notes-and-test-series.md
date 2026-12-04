@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 24 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 24 min read
 
 **On this page**
 

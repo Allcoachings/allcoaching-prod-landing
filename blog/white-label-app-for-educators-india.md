@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/white-label-app-for-educators-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 6 Nov 2026 · 21 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 21 min read
 
 **On this page**
 
