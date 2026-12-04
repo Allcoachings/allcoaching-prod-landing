@@ -47,7 +47,7 @@
    "id": "market",
    "h2": "Why a sectional specialist wins.",
    "toc": "The market — and why a sectional specialist wins",
-   "html": "<p>The bank-exam aspirant pool is one of the largest and most repeat-heavy in Indian competitive exams: <a href=\"https://www.ibps.in/\" rel=\"noopener nofollow\" target=\"_blank\">IBPS</a> and <a href=\"https://sbi.co.in/\" rel=\"noopener nofollow\" target=\"_blank\">SBI</a> recruitment cycles draw applicants in the tens of lakhs each year, across PO, clerk and specialist posts, with RRB adding regional volume on top. Crucially, these aspirants attempt multiple exams in a season and re-attempt across years — which means a coach who earns their trust once has a relationship that recurs, not a one-time sale. <strong>The demand is not the problem; it never was. Distribution and a sellable product are.</strong></p>\n      <p>Against that demand, the large aggregators compete on breadth — thousands of tests across every exam. That is precisely the opening for an independent coach: <strong>an aspirant struggling with reasoning speed does not want a catalogue of ten thousand tests; they want the coach whose reasoning shortcuts actually work for them.</strong> Depth and identity beat breadth and anonymity in a market where selection turns on a few marks and trust runs person-to-person. A sectional specialist — the coach known for cracking quantitative aptitude, or for banking-awareness accuracy — is a sharper purchase for a serious aspirant than a generic pass. The general form of this niche-depth argument is in <a href=\"https://allcoaching.in/blog/best-app-for-state-psc-coaching-educators\">the best app for state-PSC coaching educators</a>.</p>\n      <blockquote class=\"v3-quote\"><p>Aggregators sell breadth; independent coaches sell depth and a face. In an exam decided by a handful of marks, an aspirant trusts the coach whose method fixed their weakest section — not the catalogue with the most tests.</p></blockquote>"
+   "html": "<p>The bank-exam aspirant pool is one of the largest and most repeat-heavy in Indian competitive exams: <a href=\"https://www.ibps.in/\" rel=\"noopener nofollow\" target=\"_blank\">IBPS</a> and <a href=\"https://sbi.co.in/\" rel=\"noopener nofollow\" target=\"_blank\">SBI</a> recruitment cycles draw very large applicant pools each year, across PO, clerk and specialist posts, with RRB adding regional volume on top. Crucially, these aspirants attempt multiple exams in a season and re-attempt across years — which means a coach who earns their trust once has a relationship that recurs, not a one-time sale. <strong>The demand is not the problem; it never was. Distribution and a sellable product are.</strong></p>\n      <p>Against that demand, the large aggregators compete on breadth — thousands of tests across every exam. That is precisely the opening for an independent coach: <strong>an aspirant struggling with reasoning speed does not want a catalogue of ten thousand tests; they want the coach whose reasoning shortcuts actually work for them.</strong> Depth and identity beat breadth and anonymity in a market where selection turns on a few marks and trust runs person-to-person. A sectional specialist — the coach known for cracking quantitative aptitude, or for banking-awareness accuracy — is a sharper purchase for a serious aspirant than a generic pass. The general form of this niche-depth argument is in <a href=\"https://allcoaching.in/blog/best-app-for-state-psc-coaching-educators\">the best app for state-PSC coaching educators</a>.</p>\n      <blockquote class=\"v3-quote\"><p>Aggregators sell breadth; independent coaches sell depth and a face. In an exam decided by a handful of marks, an aspirant trusts the coach whose method fixed their weakest section — not the catalogue with the most tests.</p></blockquote>"
   },
   {
    "id": "product",
@@ -166,8 +166,18 @@
    "Platform pricing that takes a percentage of each sale, alone or on top of a fixed plan fee. <strong>On AllCoaching it is 0% commission on every monthly plan or a 10% fee per sale on yearly Starter</strong>, with the coach keeping 90% or 100%."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Institute of Banking Personnel Selection, CRP PO/MT-XVI detailed notification: separately timed tests, cut-off in each test, 0.25 penalty for wrong answers and a descriptive paper, <a href=\"https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf\" target=\"_blank\" rel=\"noopener nofollow\">ibps.in/wp-content/uploads</a>, checked 4 Dec 2026.",
+  "Institute of Banking Personnel Selection, official site for the common recruitment processes (PO/MT, clerks, RRBs), <a href=\"https://www.ibps.in/\" target=\"_blank\" rel=\"noopener nofollow\">ibps.in</a>, checked 4 Dec 2026.",
+  "State Bank of India, Probationary Officers careers page: main exam with objective tests and an online descriptive test, <a href=\"https://sbi.bank.in/web/careers/probationary-officers\" target=\"_blank\" rel=\"noopener nofollow\">sbi.bank.in/web/careers</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+  "https://www.ibps.in/",
+  "https://sbi.bank.in/web/careers/probationary-officers",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Test (assessment)",

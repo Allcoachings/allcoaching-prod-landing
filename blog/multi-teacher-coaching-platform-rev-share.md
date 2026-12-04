@@ -221,6 +221,11 @@ Because at five or more teachers the platform cost is multiplied by headcount an
 
 ## Sources
 
+1. Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), [razorpay.com/docs/payments/settlements/faqs](https://razorpay.com/docs/payments/settlements/faqs/), checked 4 Dec 2026.
+2. Google, Play Console Help, "Get started with Play Console" (your own developer account, US$25 one-time registration fee), [support.google.com/googleplay/android-developer](https://support.google.com/googleplay/android-developer/answer/6112435), checked 4 Dec 2026.
+3. Apple, Apple Developer Program (US$99 annual membership to distribute apps on Apple platforms), [developer.apple.com/programs](https://developer.apple.com/programs/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

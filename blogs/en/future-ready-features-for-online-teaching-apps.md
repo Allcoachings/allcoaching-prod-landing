@@ -177,6 +177,12 @@ In a trial, upload one chapter, run one live class, make one test purchase and o
 
 ## Sources
 
+1. Play Console Help, "Get started with Play Console" (US$25 one-time registration fee), [support.google.com/googleplay](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en), checked 4 Dec 2026.
+2. Apple Developer, "Enrollment" (Apple Developer Program, 99 USD per membership year), [developer.apple.com/programs/enroll](https://developer.apple.com/programs/enroll/), checked 4 Dec 2026.
+3. YouTube Help, "Get started with live streaming", [support.google.com/youtube](https://support.google.com/youtube/answer/2474026?hl=en), checked 4 Dec 2026.
+4. Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), [razorpay.com/pricing](https://razorpay.com/pricing/), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

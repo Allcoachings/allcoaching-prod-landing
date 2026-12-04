@@ -222,6 +222,11 @@ Nahi, alag se website aur app dono banane ki zaroorat nahi. AllCoaching ek brand
 
 ## Sources
 
+1. Press Information Bureau, "Cabinet Approves National Education Policy 2020" (teaching up to at least Grade 5 in mother tongue or regional language), [pib.gov.in](https://pib.gov.in/PressReleasePage.aspx?PRID=1642049), checked 4 Dec 2026.
+2. Office of the Registrar General and Census Commissioner, Census of India 2011, Language Atlas of India, [censusindia.gov.in](https://censusindia.gov.in/nada/index.php/catalog/42561), checked 4 Dec 2026.
+3. Telecom Regulatory Authority of India, Performance Indicators Reports (internet and broadband subscribers), [trai.gov.in](https://www.trai.gov.in/release-publication/reports/performance-indicators-reports), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

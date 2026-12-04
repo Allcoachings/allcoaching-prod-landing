@@ -172,8 +172,20 @@
    "A stored, topic-tagged pool of reusable questions that a test can draw from. <strong>An AI generator grows an item bank quickly, and educator review keeps the bank's quality high over time.</strong>"
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "National Testing Agency, NEET (UG) 2026 Information Bulletin (180 compulsory four-option multiple-choice questions in 180 minutes), <a href=\"https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf\" target=\"_blank\" rel=\"noopener nofollow\">cdnbbsr.s3waas.gov.in (NTA PDF)</a>, checked 4 Dec 2026.",
+  "National Testing Agency, JEE (Main) 2027 Information Bulletin (objective multiple-choice papers), <a href=\"https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf\" target=\"_blank\" rel=\"noopener nofollow\">cdnbbsr.s3waas.gov.in (NTA PDF)</a>, checked 4 Dec 2026.",
+  "Central Board of Secondary Education, CTET February 2026 Information Bulletin (Paper I for classes I to V, Paper II for classes VI to VIII, compulsory Child Development and Pedagogy, four-option MCQs), <a href=\"https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2025/11/202511271651651092.pdf\" target=\"_blank\" rel=\"noopener nofollow\">cdnbbsr.s3waas.gov.in (CBSE PDF)</a>, checked 4 Dec 2026.",
+  "Union Public Service Commission, 74th Annual Report 2023-24 (Civil Services Examination 2022: 11,35,697 applicants and 1,020 candidates recommended; the preliminary stage is two objective multiple-choice papers), <a href=\"https://www.upsc.gov.in/uploads/2026/06/74th-Annual-Report.pdf\" target=\"_blank\" rel=\"noopener nofollow\">upsc.gov.in (PDF)</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2025/11/202511271651651092.pdf",
+  "https://www.upsc.gov.in/uploads/2026/06/74th-Annual-Report.pdf",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Educational technology",

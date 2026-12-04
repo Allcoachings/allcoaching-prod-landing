@@ -240,6 +240,11 @@ Signup aur studio setup kuch clicks me ho jaata hai. Paid content ko course ki t
 
 ## Sources
 
+1. WhatsApp Blog, "Communities Now Available!" (3 Nov 2022): "groups with up to 1024 users", [blog.whatsapp.com](https://blog.whatsapp.com/communities-now-available), checked 4 Dec 2026.
+2. WhatsApp Help Center, "How to use broadcast lists" (up to 256 contacts per list), [faq.whatsapp.com](https://faq.whatsapp.com/861663048350950/), checked 4 Dec 2026.
+3. Razorpay Docs, "About Payment Methods": checkout accepts UPI, cards, netbanking and EMI, [razorpay.com/docs/payments/payment-methods](https://razorpay.com/docs/payments/payment-methods/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

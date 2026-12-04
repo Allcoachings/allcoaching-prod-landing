@@ -178,8 +178,20 @@
    "The share of each sale the educator keeps after the platform fee. <strong>On AllCoaching the keep-rate is 90% on yearly Starter or 100% on monthly plans</strong>, with the 10% yearly-Starter platform fee charged only on paid sales — the same whether you show your face or not."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "YouTube Help, \"YouTube Partner Program overview &amp; eligibility\" (1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days), <a href=\"https://support.google.com/youtube/answer/72851\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/youtube/answer/72851</a>, checked 4 Dec 2026.",
+  "YouTube Help, \"YouTube partner earnings overview\" (creators receive 55% of net revenue from Watch Page ads), <a href=\"https://support.google.com/youtube/answer/72902\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/youtube/answer/72902</a>, checked 4 Dec 2026.",
+  "Press Information Bureau, \"UPI: Transforming India's Payment Landscape\" factsheet, 24 Aug 2026, <a href=\"https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962\" target=\"_blank\" rel=\"noopener nofollow\">pib.gov.in</a>, checked 4 Dec 2026.",
+  "Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), <a href=\"https://razorpay.com/docs/payments/settlements/faqs/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/docs/payments/settlements/faqs</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://support.google.com/youtube/answer/72851",
+  "https://support.google.com/youtube/answer/72902",
+  "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962",
+  "https://razorpay.com/docs/payments/settlements/faqs/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Online tutoring",

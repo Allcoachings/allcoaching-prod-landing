@@ -16,7 +16,7 @@ Generative AI · MCQ Authoring · Bloom Calibration · Hallucination Safeguards
 
 ## Key takeaways
 
-- **₹30,000–₹2,00,000 per subject per year** is the hand-authoring cost of a serious 500-question competitive-exam bank at market rates of ₹150–₹400 per published NEET/JEE/UPSC-grade MCQ — plus 60–120 hours of senior-expert time per subject.
+- **₹30,000–₹2,00,000 per subject per year** is the hand-authoring cost of a serious 500-question competitive-exam bank at estimated rates of ₹150–₹400 per published NEET/JEE/UPSC-grade MCQ — plus 60–120 hours of senior-expert time per subject.
 - **Generative AI compresses raw drafting from 6–12 questions per hour to 200–400 per hour** and reduces the per-item authoring cost to ₹20–₹60 (mostly review time) — provided the prompting stack, source grounding, and faculty review gate are wired correctly.
 - **The 10 mandatory capabilities** of a credible AI quiz engine in 2026 are exam-pattern templates, Bloom-distribution control, IRT difficulty calibration, source-grounded RAG, distractor plausibility rules, multi-LLM routing, hallucination citations, multi-language output, step-by-step solutions, and a one-click faculty review grid.
 - **Hallucination drops sharply compared with naive prompting** when three safeguards stack: retrieval-augmented generation against verified source PDFs, structured per-item source citations, and a mandatory faculty review gate before publish.
@@ -56,7 +56,7 @@ The test as a student sees it: countdown timer, question palette and marks for e
 5. **Distractor generation with plausibility rules.** Each distractor must be plausibly true if the student misapplied a specific concept. Numerical distractors must be calculator-reachable from realistic wrong steps. No absurdly-wrong options.
 6. **Multi-LLM routing by item type.** Claude 4.x for long-form reasoning. GPT-5 for numerical. Gemini 2.x for multimodal. Selected open-weights for Hindi/regional output. The educator does not see which model ran — the routing is invisible.
 7. **Per-item source citation as a hallucination safeguard.** Chapter, page, proof-sentence. No item ships without an anchor. The reviewer scans the anchor in 5 seconds before approving.
-8. **Multi-language output** — English (Indian variant), Hindi (Devanagari), Hinglish (Latin-script Hindi), and 12+ regional Indian languages. Critical for the 47% of NEET candidates writing in Hindi and the regional-language UPSC Mains aspirants.
+8. **Multi-language output** — English (Indian variant), Hindi (Devanagari), Hinglish (Latin-script Hindi), and 12+ regional Indian languages. Critical for the many NEET candidates writing in Hindi and the regional-language UPSC Mains aspirants.
 9. **Step-by-step solution + concept tag + common-mistake annotation per item.** The student gets the working, the principle, and the trap. The institute gets a structured per-question metadata layer for analytics.
 10. **One-click faculty review grid with edit/approve/reject per item.** The educator scans the grid, fixes the few items that need fixing, approves the bank, publishes to a live mock test — in a single session, in a single login.
 
@@ -66,7 +66,7 @@ The test as a student sees it: countdown timer, question palette and marks for e
 
 Most institutes who ask whether AI quiz generation is "worth it" are comparing it against an imaginary baseline of free question-writing. The actual baseline is a market-rate cost line item that nobody at the institute has named out loud. Name it now.
 
-Hand-authoring NEET/JEE/UPSC-grade MCQs in India in 2026 runs at a market rate of **₹150–₹400 per published question** when commissioned to a freelance subject expert with a verified track record. Mid-tier exam coaching pays the lower end. Top-tier institutes that need their bank to discriminate within the top 1% of aspirants pay the upper end — sometimes ₹600+ per item for JEE Advanced-grade multi-step numericals or UPSC GS multi-statement analytical items. A serious chapter test runs 30–60 items; a serious full-length mock runs 90–180 items; a serious topic-specific bank for a single chapter at a single Bloom level runs 50–80 items.
+Hand-authoring NEET/JEE/UPSC-grade MCQs in India in 2026 runs, by our estimate, at a market rate of **₹150–₹400 per published question** when commissioned to a freelance subject expert with a verified track record. Mid-tier exam coaching pays the lower end. Top-tier institutes that need their bank to discriminate within the top 1% of aspirants pay the upper end — sometimes ₹600+ per item for JEE Advanced-grade multi-step numericals or UPSC GS multi-statement analytical items. A serious chapter test runs 30–60 items; a serious full-length mock runs 90–180 items; a serious topic-specific bank for a single chapter at a single Bloom level runs 50–80 items.
 
 The arithmetic compounds quickly. A coaching institute running four subjects with refreshed banks per semester at 500 items per subject is commissioning 2,000 items per year — at ₹150–₹400 per item, that is **₹3 lakh to ₹8 lakh per year in raw authoring cost alone**. Add the senior-faculty review time at ₹400–₹800 per hour across 80–160 hours of quality control, and the total cost of the authored bank crosses ₹4–10 lakh per year for a ₹50 lakh revenue institute — 8–20% of revenue going to a layer that the institute would never directly bill the student for.
 
@@ -90,7 +90,7 @@ Question Often Asked
 
 ### Can I do AI quiz generation without paying for a platform?
 
-Technically yes — a single educator with a ChatGPT or Claude Pro subscription (₹1,700–₹2,000/month) can draft questions in a chat window and paste them into Google Forms or Microsoft Forms for student attempts. Practically no for any institute operating above 80 students. The integration overhead — copying items, re-tagging chapters, manually anchoring to sources, building per-student analytics, handling payment-locked access to specific tests — typically adds 8–14 hours per week of operational drag. Keeping tests, access and payments in one academy is mainly about removing that integration overhead.
+Technically yes — a single educator with a ChatGPT or Claude Pro subscription (about US$20 a month) can draft questions in a chat window and paste them into Google Forms or Microsoft Forms for student attempts. Practically no for any institute operating above 80 students. The integration overhead — copying items, re-tagging chapters, manually anchoring to sources, building per-student analytics, handling payment-locked access to specific tests — typically adds 8–14 hours per week of operational drag. Keeping tests, access and payments in one academy is mainly about removing that integration overhead.
 
 ## The 7-step prompt stack that actually works.
 
@@ -281,7 +281,7 @@ Automated quiz creation using generative AI is the workflow in which a large lan
 
 **How much time and money does generative AI quiz creation save for an Indian coaching institute?**
 
-A subject expert hand-writes credible MCQs at 6–12 questions per hour for entry-level Bloom levels and 2–4 per hour at application/analysis level. At a market rate of ₹150–₹400 per published question for NEET/JEE-grade work, a 500-question subject bank costs ₹75,000–₹2,00,000 per subject per year in authoring alone, plus 60–120 hours of expert time. Generative AI compresses raw drafting to 200–400 questions per hour and reduces authoring cost to ₹20–₹60 per published question (mostly review and edit time). The realistic per-subject saving for a ₹50 lakh revenue institute running four subjects is ₹1.2–6.4 lakh per year plus 240–480 hours of senior expert time redirected from drafting to teaching.
+A subject expert hand-writes credible MCQs at 6–12 questions per hour for entry-level Bloom levels and 2–4 per hour at application/analysis level. At an estimated market rate of ₹150–₹400 per published question for NEET/JEE-grade work, a 500-question subject bank costs ₹75,000–₹2,00,000 per subject per year in authoring alone, plus 60–120 hours of expert time. Generative AI compresses raw drafting to 200–400 questions per hour and reduces authoring cost to ₹20–₹60 per published question (mostly review and edit time). The realistic per-subject saving for a ₹50 lakh revenue institute running four subjects is ₹1.2–6.4 lakh per year plus 240–480 hours of senior expert time redirected from drafting to teaching.
 
 **Can ChatGPT really write NEET, JEE, or UPSC-grade questions?**
 
@@ -316,6 +316,13 @@ Yes. Modern LLMs produce step-by-step solutions for JEE Physics, JEE Chemistry, 
 Drafting a first 50-item bank and reviewing it can take an afternoon; publishing it as a test in your academy is quick once the studio is set up. A typical institute moves from manual hand-authoring to AI-assisted authoring as the dominant workflow in 7 working days using the playbook in this article: Day 1 inventory, Day 2 source library, Day 3 prompt templates, Day 4 first generated bank, Day 5 calibration pass, Day 6 parallel run with traditional authoring, Day 7 cutover. Timelines vary with your source material and review capacity.
 
 ## Sources
+
+1. National Testing Agency, official NEET (UG) website: information bulletin and syllabus, [neet.nta.nic.in](https://neet.nta.nic.in/), checked 4 Dec 2026.
+2. JEE (Advanced) official website, conducted by the IITs, [jeeadv.ac.in](https://jeeadv.ac.in/), checked 4 Dec 2026.
+3. Union Public Service Commission, official website (Civil Services examination notices), [upsc.gov.in](https://upsc.gov.in/), checked 4 Dec 2026.
+4. Anthropic, Claude plans: Free, and Pro at US$20 a month billed monthly, [claude.com/pricing](https://claude.com/pricing), checked 4 Dec 2026.
+5. OpenAI Help Center, "What is ChatGPT Plus?" (US$20 a month), [help.openai.com](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus), checked 4 Dec 2026.
+6. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

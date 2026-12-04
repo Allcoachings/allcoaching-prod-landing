@@ -202,6 +202,11 @@ The studio is set up in a few clicks; a sellable start is realistically a weeken
 
 ## Sources
 
+1. Union Public Service Commission, NDA and NA Examination (I), 2027 notice: Mathematics and General Ability Test papers, negative marking, and the two-stage SSB Intelligence and Personality Test assessing Officer Like Qualities, [upsc.gov.in/uploads](https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf), checked 4 Dec 2026.
+2. Union Public Service Commission, Combined Defence Services Examination (I), 2027 notice: English, General Knowledge and Elementary Mathematics papers, negative marking, [upsc.gov.in/uploads](https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf), checked 4 Dec 2026.
+3. Union Public Service Commission, active examinations (NDA and CDS 2027 cycles), [upsc.gov.in/active-examinations](https://upsc.gov.in/active-examinations/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

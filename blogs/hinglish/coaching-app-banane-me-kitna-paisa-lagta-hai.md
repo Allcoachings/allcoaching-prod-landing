@@ -155,6 +155,10 @@ Paid period khatam hone par academy offline ho jaati hai. Uske baad 30 din tak a
 
 ## Sources
 
+1. Google Play Console Help, developer account registration (US$25 one-time fee), [support.google.com/googleplay](https://support.google.com/googleplay/android-developer/answer/6112435), checked 4 Dec 2026.
+2. Apple, Apple Developer Program (US$99 annual membership), [developer.apple.com/programs](https://developer.apple.com/programs/), checked 4 Dec 2026.
+3. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

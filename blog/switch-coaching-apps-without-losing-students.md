@@ -212,6 +212,9 @@ A few may lag, and a smaller few may drop — be honest about that, and notice w
 
 ## Sources
 
+1. Razorpay Docs, "About Payment Methods": checkout accepts UPI, cards, netbanking and EMI, [razorpay.com/docs/payments/payment-methods](https://razorpay.com/docs/payments/payment-methods/), checked 4 Dec 2026.
+2. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

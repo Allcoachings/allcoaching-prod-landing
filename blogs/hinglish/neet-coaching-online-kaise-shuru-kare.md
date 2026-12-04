@@ -242,6 +242,12 @@ Signup aur studio setup kuch clicks me ho jaata hai; app store par app Google/Ap
 
 ## Sources
 
+1. National Testing Agency, official NEET (UG) website: information bulletin and syllabus, [neet.nta.nic.in](https://neet.nta.nic.in/), checked 4 Dec 2026.
+2. YouTube Help, "YouTube Partner Program overview and eligibility" (ad revenue sharing), [support.google.com/youtube](https://support.google.com/youtube/answer/72851), checked 4 Dec 2026.
+3. Google Play Console Help, "Publish your app" (app review before release), [support.google.com/googleplay](https://support.google.com/googleplay/android-developer/answer/9859751), checked 4 Dec 2026.
+4. Apple, App Review (apps are reviewed before they appear on the App Store), [developer.apple.com/app-store/review](https://developer.apple.com/app-store/review/), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

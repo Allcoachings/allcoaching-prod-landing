@@ -179,8 +179,18 @@
    "AllCoaching ka marketplace app jaha students exam, subject ya language search karke educators ko dhoondh sakte hain, <strong>educator ko WhatsApp contacts ke alawa ek extra jagah dikhata hai</strong> aur naye students tak pahunchne ka ek extra raasta deta hai, guarantee nahi."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "WhatsApp Blog, \"Communities Now Available!\" (3 Nov 2022): \"groups with up to 1024 users\", <a href=\"https://blog.whatsapp.com/communities-now-available\" target=\"_blank\" rel=\"noopener nofollow\">blog.whatsapp.com</a>, checked 4 Dec 2026.",
+  "WhatsApp Help Center, \"How to use broadcast lists\" (up to 256 contacts per list), <a href=\"https://faq.whatsapp.com/861663048350950/\" target=\"_blank\" rel=\"noopener nofollow\">faq.whatsapp.com</a>, checked 4 Dec 2026.",
+  "Razorpay Docs, \"About Payment Methods\": checkout accepts UPI, cards, netbanking and EMI, <a href=\"https://razorpay.com/docs/payments/payment-methods/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/docs/payments/payment-methods</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://blog.whatsapp.com/communities-now-available",
+  "https://faq.whatsapp.com/861663048350950/",
+  "https://razorpay.com/docs/payments/payment-methods/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "WhatsApp",

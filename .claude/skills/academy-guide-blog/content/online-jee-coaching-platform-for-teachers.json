@@ -178,8 +178,18 @@
    "An optional listing of your courses on the AllCoaching marketplace app, where students can browse by exam, subject or language. For a JEE teacher it is an extra on top of your own channels, not a promise of students or sales.<strong></strong>"
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "National Testing Agency, official JEE (Main) website: information bulletin and syllabus, <a href=\"https://jeemain.nta.nic.in/\" target=\"_blank\" rel=\"noopener nofollow\">jeemain.nta.nic.in</a>, checked 4 Dec 2026.",
+  "JEE (Advanced) official website, conducted by the IITs, <a href=\"https://jeeadv.ac.in/\" target=\"_blank\" rel=\"noopener nofollow\">jeeadv.ac.in</a>, checked 4 Dec 2026.",
+  "YouTube, \"How YouTube search works\", <a href=\"https://www.youtube.com/howyoutubeworks/product-features/search/\" target=\"_blank\" rel=\"noopener nofollow\">youtube.com/howyoutubeworks</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://jeemain.nta.nic.in/",
+  "https://jeeadv.ac.in/",
+  "https://www.youtube.com/howyoutubeworks/product-features/search/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Joint Entrance Examination",

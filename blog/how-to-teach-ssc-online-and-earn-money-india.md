@@ -225,6 +225,10 @@ Yes. Even on the Starter plan the studio is white-labeled — your name, logo, a
 
 ## Sources
 
+1. Staff Selection Commission, official site with exam notices and the tentative calendar of examinations (CGL, CHSL, MTS, GD Constable), [ssc.gov.in](https://ssc.gov.in/), checked 4 Dec 2026.
+2. Razorpay Docs, "About Settlements" (settlement schedules such as T+2), [razorpay.com/docs/payments/settlements](https://razorpay.com/docs/payments/settlements/), checked 4 Dec 2026.
+3. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

@@ -163,8 +163,20 @@
    "An optional listing of an educator's courses on the AllCoaching marketplace app. <strong>An extra on top of your own channels, not a guarantee of students.</strong>"
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "WhatsApp Help Center, \"About WhatsApp Channels\", <a href=\"https://faq.whatsapp.com/549900560675125\" target=\"_blank\" rel=\"noopener nofollow\">faq.whatsapp.com</a>, checked 4 Dec 2026.",
+  "WhatsApp, WhatsApp Business app, <a href=\"https://business.whatsapp.com/products/business-app\" target=\"_blank\" rel=\"noopener nofollow\">business.whatsapp.com</a>, checked 4 Dec 2026.",
+  "Razorpay Docs, \"About Payment Links\" (share a payment link with customers), <a href=\"https://razorpay.com/docs/payments/payment-links/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/docs</a>, checked 4 Dec 2026.",
+  "Razorpay, payment gateway pricing (standard 2% per domestic transaction), <a href=\"https://razorpay.com/pricing/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/pricing</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://faq.whatsapp.com/549900560675125",
+  "https://business.whatsapp.com/products/business-app",
+  "https://razorpay.com/docs/payments/payment-links/",
+  "https://razorpay.com/pricing/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "WhatsApp",

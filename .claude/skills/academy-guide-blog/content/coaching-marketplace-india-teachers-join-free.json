@@ -159,8 +159,18 @@
    "Har sale ka woh percentage jo platform rakhta hai. AllCoaching par monthly plans par 0%, yearly Starter, Growth ya Pro par 10%, 7.5% ya 5%."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Google, Play Console Help, \"Get started with Play Console\": \"There is a US$25 one-time registration fee\", <a href=\"https://support.google.com/googleplay/android-developer/answer/6112435?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/googleplay</a>, checked 4 Dec 2026.",
+  "Apple Developer, \"Program enrollment\": \"The Apple Developer Program annual fee is 99 USD\", <a href=\"https://developer.apple.com/support/enrollment/\" target=\"_blank\" rel=\"noopener nofollow\">developer.apple.com/support/enrollment</a>, checked 4 Dec 2026.",
+  "Razorpay, \"Payment Gateway Pricing\": standard per-transaction payment gateway fees, <a href=\"https://razorpay.com/pricing/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/pricing</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en",
+  "https://developer.apple.com/support/enrollment/",
+  "https://razorpay.com/pricing/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [],
  "mentions": [],
  "related": [

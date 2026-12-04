@@ -226,6 +226,11 @@ No. This article is general, plain-English information to help an online tutor u
 
 ## Sources
 
+1. GST Council, "Registration under GST Law" (threshold of Rs 20 lakh for services, Rs 10 lakh in Manipur, Mizoram, Nagaland and Tripura), [gstcouncil.gov.in](https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf), checked 4 Dec 2026.
+2. GST Council, "GST on Education Services" (exemptions for education up to higher secondary and recognised qualifications; other services at the standard 18%), [gstcouncil.gov.in](https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/GST_Education_Services.pdf), checked 4 Dec 2026.
+3. Income Tax Department, "Individual: business or profession" (tax slabs, ITR forms, presumptive income under section 44ADA), [incometax.gov.in](https://www.incometax.gov.in/iec/foportal/help/individual-business-profession), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

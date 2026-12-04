@@ -246,6 +246,10 @@ No. A decent smartphone or laptop, a quiet room, basic lighting and a clip mic a
 
 ## Sources
 
+1. Central Board of Secondary Education, CTET official website (the Ministry of Education has entrusted CBSE with conducting CTET for teachers of classes I to VIII), [ctet.nic.in](https://ctet.nic.in/), checked 4 Dec 2026.
+2. Central Board of Secondary Education, CTET February 2026 Information Bulletin (Paper I for classes I to V, Paper II for classes VI to VIII, compulsory Child Development and Pedagogy, four-option MCQs), [cdnbbsr.s3waas.gov.in (CBSE PDF)](https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2025/11/202511271651651092.pdf), checked 4 Dec 2026.
+3. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

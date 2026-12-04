@@ -235,6 +235,11 @@ Yes. Test series, problem-set bundles and PYQ packs can each be sold as their ow
 
 ## Sources
 
+1. National Testing Agency, official JEE (Main) website: information bulletin and syllabus, [jeemain.nta.nic.in](https://jeemain.nta.nic.in/), checked 4 Dec 2026.
+2. JEE (Advanced) official website, conducted by the IITs, [jeeadv.ac.in](https://jeeadv.ac.in/), checked 4 Dec 2026.
+3. YouTube, "How YouTube search works", [youtube.com/howyoutubeworks](https://www.youtube.com/howyoutubeworks/product-features/search/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

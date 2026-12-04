@@ -160,6 +160,13 @@ Creating the studio and a course takes a few clicks; how long the rest takes dep
 
 ## Sources
 
+1. Zoom Developer Docs, "Zoom Meeting SDK", [developers.zoom.us/docs/meeting-sdk](https://developers.zoom.us/docs/meeting-sdk/), checked 4 Dec 2026.
+2. Zoom Developer Docs, "OAuth 2.0" for apps that call the Zoom API, [developers.zoom.us/docs/integrations/oauth](https://developers.zoom.us/docs/integrations/oauth/), checked 4 Dec 2026.
+3. Zoom Developer Docs, "Using webhooks" (meeting and recording events), [developers.zoom.us/docs/api/webhooks](https://developers.zoom.us/docs/api/webhooks/), checked 4 Dec 2026.
+4. Zoom Developer Docs, "App Review Process" for Zoom App Marketplace apps, [developers.zoom.us/docs/distribute](https://developers.zoom.us/docs/distribute/app-review-process/), checked 4 Dec 2026.
+5. Zoom, "Zoom Workplace Pricing": plans and their meeting participant and duration limits, [zoom.us/pricing](https://zoom.us/pricing), checked 4 Dec 2026.
+6. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

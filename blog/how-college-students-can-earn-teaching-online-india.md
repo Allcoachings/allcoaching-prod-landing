@@ -204,6 +204,11 @@ For many college students, teaching online is one of the best ways to earn in 20
 
 ## Sources
 
+1. Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), [razorpay.com/docs/payments/settlements/faqs](https://razorpay.com/docs/payments/settlements/faqs/), checked 4 Dec 2026.
+2. Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, [pib.gov.in](https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962), checked 4 Dec 2026.
+3. Google, Play Console Help, "Get started with Play Console" (your own developer account, US$25 one-time registration fee), [support.google.com/googleplay/android-developer](https://support.google.com/googleplay/android-developer/answer/6112435), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

@@ -185,6 +185,11 @@ Paid period khatam hone par academy offline ho jaati hai. Uske baad 30 din tak a
 
 ## Sources
 
+1. Union Public Service Commission, official website: notices and rules for the Civil Services Examination (Prelims, Mains, Interview), [upsc.gov.in](https://upsc.gov.in/), checked 4 Dec 2026.
+2. YouTube Help, "Get started with live streaming", [support.google.com/youtube](https://support.google.com/youtube/answer/2474026?hl=en), checked 4 Dec 2026.
+3. Razorpay Docs, "About Payment Methods": checkout accepts UPI, cards, netbanking and EMI, [razorpay.com/docs/payments/payment-methods](https://razorpay.com/docs/payments/payment-methods/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

@@ -221,6 +221,12 @@ Yes — online yoga in particular travels well, and Indian instructors regularly
 
 ## Sources
 
+1. Yoga Certification Board, established by the Ministry of Ayush, Government of India, [yogacertificationboard.nic.in](https://www.yogacertificationboard.nic.in/), checked 4 Dec 2026.
+2. Yoga Alliance, credentials for teachers and schools (RYS 200 and RYS 500; graduates register as RYT), [yogaalliance.org](https://www.yogaalliance.org/Credentialing/Credentials_for_Teachers), checked 4 Dec 2026.
+3. Google Business Profile Help, "Get started with Google Business Profile", [support.google.com/business](https://support.google.com/business/answer/3038063), checked 4 Dec 2026.
+4. YouTube, "How YouTube search works", [youtube.com/howyoutubeworks](https://www.youtube.com/howyoutubeworks/product-features/search/), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

@@ -51,7 +51,7 @@ Question Often Asked
 
 ### I'm one trainer — how do I cover VARC, DILR and QA all at premium depth?
 
-You almost certainly should not, and the cap is your permission slip. The honest premium play for a solo trainer is to **anchor the cohort in your strongest section and structure the rest** — your DILR mastery live and personal, with the other sections carried by the mock series, recorded content and disciplined analysis frameworks. Aspirants buying mentorship are buying your judgement about their preparation as a whole, not three parallel subject lectures; a mock-analysis session naturally spans all sections because an attempt does. Alternatively, two trainers with complementary strengths can run one branded cohort together — the multi-teacher structure is free-tier included, and the split between colleagues stays your own arrangement. **What kills premium positioning is pretending to mass-produce depth everywhere; what sustains it is visible honesty about where yours lies.**
+You almost certainly should not, and the cap is your permission slip. The honest premium play for a solo trainer is to **anchor the cohort in your strongest section and structure the rest** — your DILR mastery live and personal, with the other sections carried by the mock series, recorded content and disciplined analysis frameworks. Aspirants buying mentorship are buying your judgement about their preparation as a whole, not three parallel subject lectures; a mock-analysis session naturally spans all sections because an attempt does. Alternatively, two trainers with complementary strengths can run one branded cohort together — team seats come on every plan (1, 3 or 5 on yearly, 5, 10 or 20 on monthly), and the split between colleagues stays your own arrangement. **What kills premium positioning is pretending to mass-produce depth everywhere; what sustains it is visible honesty about where yours lies.**
 
 ## Percentile feedback: the number that sells.
 
@@ -203,6 +203,10 @@ Yes — the same studio sells the flagship cohort, a standalone mock series and 
 The studio is set up in a few clicks; a launch-ready flagship cohort is realistically a weekend of assembly — defining the cohort structure, pricing and schedule, loading your first sectional mocks with solutions, and publishing the free diagnostic mock that serves as the application funnel. The full mock series can be built out across the season as the cohort runs. Because every plan starts with a 7-day free trial, you can build and publish before paying anything, and enrolments can open the same week.
 
 ## Sources
+
+1. Indian Institute of Management Ahmedabad, PGP admission procedure (shortlisting on CAT 2026 total and VARC, DILR and QA sectional percentiles, then an Analytical Writing Test and Personal Interview), [iima.ac.in (PDF)](https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf), checked 4 Dec 2026.
+2. Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), [razorpay.com/docs/payments/settlements/faqs](https://razorpay.com/docs/payments/settlements/faqs/), checked 4 Dec 2026.
+3. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

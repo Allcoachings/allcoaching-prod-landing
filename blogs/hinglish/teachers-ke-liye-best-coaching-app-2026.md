@@ -327,6 +327,11 @@ Ek hi line me — AllCoaching me aap apni academy khud banate ho aur saath me ma
 
 ## Sources
 
+1. Classplus, pricing page (Classplus Plan ₹29,999 for 1 year, ₹39,999 for 2 years), [classplusapp.com/new-web](https://www.classplusapp.com/new-web), checked 4 Dec 2026.
+2. Teachmint, website (no published price; leads with Teachmint X), [teachmint.com](https://www.teachmint.com/), checked 4 Dec 2026.
+3. Graphy, pricing page (plans shown by country), [graphy.com/pricing](https://graphy.com/pricing), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

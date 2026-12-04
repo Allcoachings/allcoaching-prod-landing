@@ -275,6 +275,11 @@ Reels bring followers to your app through your own effort; a marketplace listing
 
 ## Sources
 
+1. Instagram, "Instagram Ranking Explained": in Reels "the majority of what you see is from accounts you don't follow", [about.instagram.com](https://about.instagram.com/blog/announcements/instagram-ranking-explained), checked 4 Dec 2026.
+2. Instagram for Creators, "Improving how reels are ranked and recommended" (26 Feb 2025): a reel "is shown to both followers and non-followers", [creators.instagram.com](https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through), checked 4 Dec 2026.
+3. Instagram Terms of Use, section on content removal and disabling or terminating your account, [facebook.com/help/instagram](https://www.facebook.com/help/instagram/581066165581870), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

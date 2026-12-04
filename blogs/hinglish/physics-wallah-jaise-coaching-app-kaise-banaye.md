@@ -25,7 +25,7 @@ Bade edtech brands ki technology — live streaming, test engine, app — yeh gu
 
 ## Asli sawal — tech nahi, audience.
 
-"PhysicsWallah jaise coaching app kaise banaye" — 2026 me iska honest jawab thoda surprising hai: **app ki technology ab asli rukavat nahi hai, kyunki woh poora stack ab commoditized aur free ho chuka hai**. Live classes, test series, branded app — yeh sab ek akela educator ek annual plan me chala sakta hai. To agar tech itni accessible hai, to PW jaisa banna itna mushkil kyun lagta hai? Kyunki asli sawal app nahi, audience aur trust hai.
+"PhysicsWallah jaise coaching app kaise banaye" — 2026 me iska honest jawab thoda surprising hai: **app ki technology ab asli rukavat nahi hai, kyunki woh poora stack ab commoditized aur affordable ho chuka hai**. Live classes, test series, branded app — yeh sab ek akela educator ek annual plan me chala sakta hai. To agar tech itni accessible hai, to PW jaisa banna itna mushkil kyun lagta hai? Kyunki asli sawal app nahi, audience aur trust hai.
 
 Yeh reframe sabse zaroori hai. Bahut se educators sochte hain ki bas ek PW-jaisa app ban jaaye to students aa jaayenge — par yeh ulta hai. **PhysicsWallah pehle ek teacher tha jiska YouTube par bada bharosemand audience bana, phir app aaya us audience ko serve karne ke liye.** App ne trust ko scale aur monetize kiya, par trust app ne nahi banaya — saalon ki consistent, samajh me aane wali teaching ne banaya. To "PW jaisa app" ka asli matlab hai PW jaisi teaching aur audience, sirf software nahi.
 
@@ -105,7 +105,7 @@ To "PhysicsWallah jaise coaching app kaise banaye" ka honest jawab: **PW jaisa a
 
 Jo educators bade bante hain, woh app ke peeche nahi bhaagte — woh teaching aur audience ke peeche bhaagte hain, aur tech ko ek free tool ki tarah use karte hain. Pattern saaf hai:
 
-- **Tech ko free maano** — usme crore mat lagao, woh ab ek annual plan me milti hai.
+- **Tech ko commodity maano** — usme crore mat lagao, woh ab ek annual plan me milti hai.
 - **Pehle teaching aur audience** — app baad me amplify karega, banayega nahi.
 - **Niche me jeeto** — ek subject/exam me giant se zyada relevant bano.
 - **YouTube + WhatsApp** — audience ke do levers, bina ad budget; marketplace listing extra.
@@ -225,6 +225,11 @@ Nahi. PhysicsWallah ek respected, inspiring success story hai jisne India me aff
 Bilkul, aur yeh ek strong path hai. YouTube par free lessons se audience aur trust banayein (jaise PW ne kiya), aur us audience ko apne owned app/studio par laayein jahan paid courses, live classes aur test series ho. Free YouTube discovery, owned app par depth aur revenue — yahi shorts-to-app funnel hai.
 
 ## Sources
+
+1. PhysicsWallah, About us (grew from a single YouTube channel), [pw.live/about-us](https://www.pw.live/about-us), checked 4 Dec 2026.
+2. Google Play Console Help, developer account registration (US$25 one-time fee), [support.google.com/googleplay](https://support.google.com/googleplay/android-developer/answer/6112435), checked 4 Dec 2026.
+3. Apple, Apple Developer Program (US$99 annual membership), [developer.apple.com/programs](https://developer.apple.com/programs/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

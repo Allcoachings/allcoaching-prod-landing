@@ -235,6 +235,11 @@ Yes. Test series, problem-practice bundles and revision packs can each be sold a
 
 ## Sources
 
+1. The Institute of Chartered Accountants of India (ICAI), official website: the CA course and its examinations, [icai.org](https://www.icai.org/), checked 4 Dec 2026.
+2. The Institute of Company Secretaries of India (ICSI), official website: the CS course and its examinations, [icsi.edu](https://www.icsi.edu/home/), checked 4 Dec 2026.
+3. Razorpay Docs, "About Payment Methods": checkout accepts UPI, cards, netbanking and EMI, [razorpay.com/docs/payments/payment-methods](https://razorpay.com/docs/payments/payment-methods/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

@@ -180,8 +180,18 @@
    "Earnings from work that fits around family responsibilities and can be done from home at chosen hours. <strong>Online teaching is a leading example, paying for existing knowledge with no fixed schedule.</strong>"
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "YouTube Help, \"Get started with live streaming\", <a href=\"https://support.google.com/youtube/answer/2474026?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/youtube</a>, checked 4 Dec 2026.",
+  "Razorpay Docs, \"About Settlements\" (settlement schedules such as T+2), <a href=\"https://razorpay.com/docs/payments/settlements/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/docs/payments/settlements</a>, checked 4 Dec 2026.",
+  "Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), <a href=\"https://razorpay.com/pricing/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/pricing</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://support.google.com/youtube/answer/2474026?hl=en",
+  "https://razorpay.com/docs/payments/settlements/",
+  "https://razorpay.com/pricing/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Online tutoring",

@@ -232,6 +232,11 @@ Post often enough to stay top-of-mind but not so often that followers mute you â
 
 ## Sources
 
+1. WhatsApp Blog, "Introducing WhatsApp Channels" (Channels are a one-way broadcast tool), [blog.whatsapp.com](https://blog.whatsapp.com/introducing-whatsapp-channels-a-private-way-to-follow-what-matters), checked 4 Dec 2026.
+2. WhatsApp Help Center, "About WhatsApp Channels", [faq.whatsapp.com](https://faq.whatsapp.com/549900560675125), checked 4 Dec 2026.
+3. WhatsApp, Channels Guidelines (WhatsApp can suspend updates, remove content or revoke a channel), [whatsapp.com/legal](https://www.whatsapp.com/legal/channels-guidelines), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

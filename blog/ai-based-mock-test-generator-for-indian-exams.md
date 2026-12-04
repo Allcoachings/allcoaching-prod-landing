@@ -227,6 +227,12 @@ Generating great mocks is only half the problem; students still have to find the
 
 ## Sources
 
+1. National Testing Agency, NEET (UG) 2026 Information Bulletin (180 compulsory four-option multiple-choice questions in 180 minutes), [cdnbbsr.s3waas.gov.in (NTA PDF)](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf), checked 4 Dec 2026.
+2. National Testing Agency, JEE (Main) 2027 Information Bulletin (objective multiple-choice papers), [cdnbbsr.s3waas.gov.in (NTA PDF)](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf), checked 4 Dec 2026.
+3. Central Board of Secondary Education, CTET February 2026 Information Bulletin (Paper I for classes I to V, Paper II for classes VI to VIII, compulsory Child Development and Pedagogy, four-option MCQs), [cdnbbsr.s3waas.gov.in (CBSE PDF)](https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2025/11/202511271651651092.pdf), checked 4 Dec 2026.
+4. Union Public Service Commission, 74th Annual Report 2023-24 (Civil Services Examination 2022: 11,35,697 applicants and 1,020 candidates recommended; the preliminary stage is two objective multiple-choice papers), [upsc.gov.in (PDF)](https://www.upsc.gov.in/uploads/2026/06/74th-Annual-Report.pdf), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

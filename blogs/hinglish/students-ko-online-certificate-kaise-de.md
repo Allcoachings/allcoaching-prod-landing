@@ -249,6 +249,9 @@ AllCoaching par aap apne course ke liye ek branded completion certificate set ka
 
 ## Sources
 
+1. University Grants Commission Act, 1956, section 22 (only a university, a deemed university or an institution empowered by an Act of Parliament may confer or grant degrees), [ugc.gov.in (PDF)](https://www.ugc.gov.in/oldpdf/ugc_act.pdf), checked 4 Dec 2026.
+2. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

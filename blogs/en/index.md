@@ -696,7 +696,7 @@ Exam Verticals · 2026
 
 ### Online UGC-NET Coaching for Educators
 
-~83 NET subjects; structured coaching for barely a dozen. If you hold a JRF or PhD, you are the missing coach — start with a 7-day free trial, keep 90–100%.
+85 NET subjects; structured coaching for barely a dozen. If you hold a JRF or PhD, you are the missing coach — start with a 7-day free trial, keep 90–100%.
 
 By Amit Ratan 18 min read
 

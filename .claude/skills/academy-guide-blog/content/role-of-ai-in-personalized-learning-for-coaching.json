@@ -142,8 +142,16 @@
    "A teacher checking AI-drafted questions, answers or explanations before students see them."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Ministry of Electronics and Information Technology, Digital Personal Data Protection Act, 2023 (verifiable parental consent for children's data), <a href=\"https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf\" target=\"_blank\" rel=\"noopener nofollow\">meity.gov.in</a>, checked 4 Dec 2026.",
+  "UNESCO, \"Guidance for generative AI in education and research\" (2023), <a href=\"https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research\" target=\"_blank\" rel=\"noopener nofollow\">unesco.org</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+  "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [],
  "mentions": [],
  "related": [

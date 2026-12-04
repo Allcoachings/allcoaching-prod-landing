@@ -178,8 +178,18 @@
    "Aisa platform jo pehle mobile ke liye design hota hai, kyunki <strong>Hindi-heartland ke zyadatar teachers aur students budget Android phones par hain</strong>. Mobile-first design ensure karta hai ki padhaai aur payments phone par smoothly chalein."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Press Information Bureau, \"Cabinet Approves National Education Policy 2020\" (teaching up to at least Grade 5 in mother tongue or regional language), <a href=\"https://pib.gov.in/PressReleasePage.aspx?PRID=1642049\" target=\"_blank\" rel=\"noopener nofollow\">pib.gov.in</a>, checked 4 Dec 2026.",
+  "Office of the Registrar General and Census Commissioner, Census of India 2011, Language Atlas of India, <a href=\"https://censusindia.gov.in/nada/index.php/catalog/42561\" target=\"_blank\" rel=\"noopener nofollow\">censusindia.gov.in</a>, checked 4 Dec 2026.",
+  "Telecom Regulatory Authority of India, Performance Indicators Reports (internet and broadband subscribers), <a href=\"https://www.trai.gov.in/release-publication/reports/performance-indicators-reports\" target=\"_blank\" rel=\"noopener nofollow\">trai.gov.in</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=1642049",
+  "https://censusindia.gov.in/nada/index.php/catalog/42561",
+  "https://www.trai.gov.in/release-publication/reports/performance-indicators-reports",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Hindi",

@@ -232,6 +232,11 @@ Haan. Har plan par website white-labeled hai, aapka naam, logo aur colors studen
 
 ## Sources
 
+1. Google Business Profile Help, "Get started with Google Business Profile", [support.google.com/business](https://support.google.com/business/answer/3038063), checked 4 Dec 2026.
+2. Google Search Central, "SEO Starter Guide", [developers.google.com/search](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), checked 4 Dec 2026.
+3. Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, [pib.gov.in](https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

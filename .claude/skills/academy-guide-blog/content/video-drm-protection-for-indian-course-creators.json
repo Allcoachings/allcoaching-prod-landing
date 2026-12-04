@@ -188,8 +188,22 @@
    "A formal notice asking a platform to remove infringing content. <strong>Most platforms comply with valid notices; fast takedowns limit how far a leak spreads</strong>, making them a core part of a practical anti-piracy workflow."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Google Widevine, DRM overview (supported platforms including Android and Chrome), <a href=\"https://developers.google.com/widevine/drm/overview\" target=\"_blank\" rel=\"noopener nofollow\">developers.google.com/widevine</a>, checked 4 Dec 2026.",
+  "Apple Developer, FairPlay Streaming, <a href=\"https://developer.apple.com/streaming/fps/\" target=\"_blank\" rel=\"noopener nofollow\">developer.apple.com/streaming/fps</a>, checked 4 Dec 2026.",
+  "Android Developers, WindowManager.LayoutParams FLAG_SECURE (keeps window content out of screenshots and non-secure displays), <a href=\"https://developer.android.com/reference/android/view/WindowManager.LayoutParams#FLAG_SECURE\" target=\"_blank\" rel=\"noopener nofollow\">developer.android.com</a>, checked 4 Dec 2026.",
+  "Apple Developer Documentation, UIScreen isCaptured (tells an app when the screen is being recorded or mirrored), <a href=\"https://developer.apple.com/documentation/uikit/uiscreen/iscaptured\" target=\"_blank\" rel=\"noopener nofollow\">developer.apple.com/documentation/uikit</a>, checked 4 Dec 2026.",
+  "Telegram FAQ (copyright complaints about public channels, bots and files go to dmca@telegram.org), <a href=\"https://telegram.org/faq\" target=\"_blank\" rel=\"noopener nofollow\">telegram.org/faq</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://developers.google.com/widevine/drm/overview",
+  "https://developer.apple.com/streaming/fps/",
+  "https://developer.android.com/reference/android/view/WindowManager.LayoutParams#FLAG_SECURE",
+  "https://developer.apple.com/documentation/uikit/uiscreen/iscaptured",
+  "https://telegram.org/faq",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Digital rights management",

@@ -177,8 +177,18 @@
    "AllCoaching ka marketplace app jaha students subject ya language search karke educators ko dhoondh sakte hain. Spoken English learners tak pahunchne ka yeh ek extra channel hai, guarantee nahi."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Razorpay Docs, \"About Payment Methods\": checkout accepts UPI, cards, netbanking and EMI, <a href=\"https://razorpay.com/docs/payments/payment-methods/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/docs/payments/payment-methods</a>, checked 4 Dec 2026.",
+  "Google, Play Console Help, \"Get started with Play Console\": \"There is a US$25 one-time registration fee\", <a href=\"https://support.google.com/googleplay/android-developer/answer/6112435?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/googleplay</a>, checked 4 Dec 2026.",
+  "Apple Developer, \"App Review Guidelines\" (apps are reviewed before release on the App Store), <a href=\"https://developer.apple.com/app-store/review/guidelines/\" target=\"_blank\" rel=\"noopener nofollow\">developer.apple.com/app-store/review/guidelines</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://razorpay.com/docs/payments/payment-methods/",
+  "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en",
+  "https://developer.apple.com/app-store/review/guidelines/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "English language",

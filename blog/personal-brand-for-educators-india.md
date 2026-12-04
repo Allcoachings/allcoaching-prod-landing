@@ -268,6 +268,11 @@ Yes — pricing power is one of the clearest returns on a personal brand. When s
 
 ## Sources
 
+1. High Court of Delhi, Telegram FZ LLC v. Union of India, W.P.(C) 8259/2026, judgment of 19 June 2026 on the MeitY order blocking Telegram in India under Section 69A of the IT Act (copy hosted by LiveLaw), [livelaw.in](https://www.livelaw.in/pdf_upload/2026/06/19/telegram-681140.pdf), checked 4 Dec 2026.
+2. YouTube, "How YouTube search works", [youtube.com/howyoutubeworks](https://www.youtube.com/howyoutubeworks/product-features/search/), checked 4 Dec 2026.
+3. Google Search Central, "Creating helpful, reliable, people-first content", [developers.google.com/search](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

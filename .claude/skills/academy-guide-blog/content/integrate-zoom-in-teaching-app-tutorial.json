@@ -154,8 +154,22 @@
    "Protection that makes recorded lectures harder to copy or share."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Zoom Developer Docs, \"Zoom Meeting SDK\", <a href=\"https://developers.zoom.us/docs/meeting-sdk/\" target=\"_blank\" rel=\"noopener nofollow\">developers.zoom.us/docs/meeting-sdk</a>, checked 4 Dec 2026.",
+  "Zoom Developer Docs, \"OAuth 2.0\" for apps that call the Zoom API, <a href=\"https://developers.zoom.us/docs/integrations/oauth/\" target=\"_blank\" rel=\"noopener nofollow\">developers.zoom.us/docs/integrations/oauth</a>, checked 4 Dec 2026.",
+  "Zoom Developer Docs, \"Using webhooks\" (meeting and recording events), <a href=\"https://developers.zoom.us/docs/api/webhooks/\" target=\"_blank\" rel=\"noopener nofollow\">developers.zoom.us/docs/api/webhooks</a>, checked 4 Dec 2026.",
+  "Zoom Developer Docs, \"App Review Process\" for Zoom App Marketplace apps, <a href=\"https://developers.zoom.us/docs/distribute/app-review-process/\" target=\"_blank\" rel=\"noopener nofollow\">developers.zoom.us/docs/distribute</a>, checked 4 Dec 2026.",
+  "Zoom, \"Zoom Workplace Pricing\": plans and their meeting participant and duration limits, <a href=\"https://zoom.us/pricing\" target=\"_blank\" rel=\"noopener nofollow\">zoom.us/pricing</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://developers.zoom.us/docs/meeting-sdk/",
+  "https://developers.zoom.us/docs/integrations/oauth/",
+  "https://developers.zoom.us/docs/api/webhooks/",
+  "https://developers.zoom.us/docs/distribute/app-review-process/",
+  "https://zoom.us/pricing",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [],
  "mentions": [],
  "related": [

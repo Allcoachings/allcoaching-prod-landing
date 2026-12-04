@@ -202,6 +202,11 @@ The studio is created in a few clicks; a sellable start is realistically a weeke
 
 ## Sources
 
+1. Press Information Bureau (Ministry of Railways), "Frequently Asked Questions (FAQs) on Recruitment Process", 27 Jan 2022: 21 RRBs under the Ministry of Railways; CBTs for about 4 crore candidates in three and a half years; two-stage CBT for NTPC, [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1793028), checked 4 Dec 2026.
+2. Press Information Bureau (Ministry of Railways), RRB recruitment review, 12 Jun 2026: Level-1 CEN 08/2024 with 32,438 vacancies and its CBT schedule, [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272308), checked 4 Dec 2026.
+3. Press Information Bureau (Ministry of Railways), NTPC (Graduate) CEN 06/2026, 11 Oct 2026: posts and a selection process of first-stage CBT, second-stage CBT and document verification, [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321873), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

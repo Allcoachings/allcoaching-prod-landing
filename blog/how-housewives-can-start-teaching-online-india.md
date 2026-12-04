@@ -210,6 +210,11 @@ For many women, especially homemakers, online teaching is one of the best home-b
 
 ## Sources
 
+1. YouTube Help, "Get started with live streaming", [support.google.com/youtube](https://support.google.com/youtube/answer/2474026?hl=en), checked 4 Dec 2026.
+2. Razorpay Docs, "About Settlements" (settlement schedules such as T+2), [razorpay.com/docs/payments/settlements](https://razorpay.com/docs/payments/settlements/), checked 4 Dec 2026.
+3. Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), [razorpay.com/pricing](https://razorpay.com/pricing/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

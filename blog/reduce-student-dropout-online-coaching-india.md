@@ -236,6 +236,10 @@ It is far more useful to treat drop-off as the educator's design problem than th
 
 ## Sources
 
+1. Katy Jordan, "Massive open online course completion rates revisited: Assessment, length and attrition", International Review of Research in Open and Distributed Learning 16(3), 2015 (median completion 12.6% across 221 MOOCs; longer courses complete less), [irrodl.org](https://www.irrodl.org/index.php/irrodl/article/view/2112), checked 4 Dec 2026.
+2. Justin Reich and José A. Ruipérez-Valiente, "The MOOC pivot", Science 363(6423), 2019 (HarvardX and MITx data: low completion rates have not improved over six years), author manuscript, [dspace.mit.edu](https://dspace.mit.edu/handle/1721.1/136215), checked 4 Dec 2026.
+3. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching
