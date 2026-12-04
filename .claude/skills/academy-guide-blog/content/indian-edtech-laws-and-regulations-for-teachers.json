@@ -1,0 +1,278 @@
+{
+ "slug": "indian-edtech-laws-and-regulations-for-teachers",
+ "dir": "blog",
+ "lang": "en-IN",
+ "title": "Laws for Online Teachers in India: 2026 Compliance Guide",
+ "description": "Laws for online teachers in India in 2026: DPDP Act, GST, refunds, ASCI ad rules, POCSO and IT Rules explained in plain English. Not legal advice.",
+ "og_description": "Laws for online teachers in India in 2026: DPDP Act, GST, refunds, ASCI ad rules, POCSO and IT Rules explained in plain English. Not legal advice., with penalties and a printable compliance checklist.",
+ "keywords": [
+  "indian edtech laws and regulations for teachers",
+  "edtech compliance India",
+  "GST on online courses India",
+  "DPDP Act for teachers",
+  "IT Act online education",
+  "consumer protection ecommerce rules",
+  "copyright for course creators India",
+  "POCSO online teaching",
+  "ASCI guidelines edtech",
+  "refund rules online courses India",
+  "grievance officer edtech",
+  "NEP 2020 online education"
+ ],
+ "h1": "Indian EdTech Laws<br/>\n      and Regulations for<br/>\n<em>Teachers.</em>",
+ "dek": "Laws for online teachers in India in 2026: DPDP Act, GST, refunds, ASCI ad rules, POCSO and IT Rules explained in plain English. Not legal advice.",
+ "category": "EdTech Compliance",
+ "date_published": "2026-05-13",
+ "date_modified": "2026-10-30",
+ "cover_alt": "Editorial visual: a scannable compliance dashboard showing the 11 Indian laws regulating online teachers in 2026 — DPDP Act, GST, IT Rules, Consumer Protection, Copyright Act, POCSO, ASCI guidelines — with status indicators and penalty markers.",
+ "audience": "Indian online teachers, coaching institute owners, and EdTech operators navigating DPDP Act, GST compliance, IT Rules, Consumer Protection, Copyright, POCSO, and ASCI advertising regulations in 2026",
+ "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
+ "intro": [
+  "A <strong class=\"text-[#14161F]\">scannable, plain-English reference</strong> to the 11 most important Indian laws every online teacher must know in 2026 — what each one requires, what happens if you ignore it, and which obligations a marketplace handles on your behalf."
+ ],
+ "takeaways": [
+  "Laws for online teachers in India in 2026: DPDP Act, GST, refunds, ASCI ad rules, POCSO and IT Rules explained in plain English. Not legal advice."
+ ],
+ "sections": [
+  {
+   "id": "at-a-glance",
+   "h2": "The 11 laws — at a glance.",
+   "toc": "The 11 laws — at a glance table",
+   "html": "<p>Use this table as your reference card. Each row tells you the law, what it controls, and the worst-case penalty for ignoring it. The rest of the guide expands each one in plain English.</p>\n      <div class=\"v3-table\"><table>\n<thead>\n\n<div class=\"v3-table\"><table><tbody></tbody></table></div></thead>\n<tbody>\n\n\n\n\n\n\n\n\n\n\n\n<div class=\"v3-table\"><table><tbody><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr></tbody></table></div></tbody>\n</table></div>\n      <div>\n<strong>The strategic reframe.</strong> Most of these laws apply to <em>the platform you publish on</em> more than to you as an individual teacher. Choose the platform carefully — a well-built marketplace absorbs the bulk of the compliance burden so your job stays focused on teaching, not legal infrastructure.\n    </div>"
+  },
+  {
+   "id": "data-privacy",
+   "h2": "Bucket 01 — Data & Privacy.",
+   "toc": "Bucket 01 — Data & Privacy",
+   "html": "<p>You collect student data the moment a learner signs up — name, phone, email, exam category, payments, attendance, watch-time, possibly even location and device IDs. Two Indian laws govern how you handle that data.</p>\n      <ol class=\"v3-steps\" id=\"howto-steps\" data-total-time=\"P7D\"><li><b>Law 01 — DPDP Act 2023. Digital Personal Data Protection Act</b><span>Get <strong>explicit consent</strong> before collecting any student data. Show a clear privacy notice. Let students access, correct, or delete their data on request. For students under 18, <strong>verifiable parental consent is mandatory</strong> — and you cannot run behavioural tracking or targeted ads at minors. Max penalty for breach: <strong>up to ₹250 crore</strong><sup><a href=\"#ref-3\">[3]</a></sup> for a failure to take reasonable security safeguards — and this is the cap the Data Protection Board can levy even where no actual harm is proven, which is why student-data hygiene cannot be an afterthought.</span></li><li><b>Law 02 — IT Act 2000. Information Technology Act + Intermediary Rules 2021</b><span>If you run your own platform or app, you are an <em>intermediary</em>. You must <strong>appoint a grievance officer</strong>, publish their contact details, take down illegal content within 36 hours of notice, and retain user records for the prescribed period. Failing this <strong>loses safe-harbour protection</strong> — which means you become directly liable for everything on your platform, including user-generated content.</span></li></ol>"
+  },
+  {
+   "id": "tax-money",
+   "h2": "Bucket 02 — Tax & Money.",
+   "toc": "Bucket 02 — Tax & Money",
+   "html": "<p>Online education is taxable in India, and the rules become real once your revenue crosses simple thresholds. Two laws drive everything here.</p>\n      <ol class=\"v3-steps\"><li><b>Law 03 — GST Act 2017. Goods and Services Tax on online courses</b><span>Most online courses, exam-prep content, recorded lectures, and live coaching attract <strong>18% GST</strong><sup><a href=\"#ref-1\">[1]</a></sup> in India — and even after the 2025 GST reform, JEE/NEET and private competitive-exam coaching remained squarely inside the 18% slab with no fresh exemption. The narrow exemptions are typically limited to specific recognised school education and certain government-led programs. <strong>GSTIN registration becomes mandatory above ₹20 lakh annual turnover</strong><sup><a href=\"#ref-2\">[2]</a></sup> (₹10 lakh in special category states). After that, you must issue tax invoices, file <em>GSTR-1</em> and <em>GSTR-3B</em> monthly, and remit collected GST to the government — the same discipline you would apply when choosing a <a href=\"/blog/best-upi-payment-gateway-for-online-courses\">best UPI payment gateway for online courses</a> that reconciles cleanly against your tax invoices.</span></li><li><b>Law 04 — Income Tax Act. Educator income, TDS, and annual returns</b><span>Income from teaching is business or professional income. You must file ITR yearly, maintain books of accounts if turnover crosses prescribed thresholds, and apply TDS on payments to contractors and team members. Platforms paying you may deduct TDS (commonly <strong>1% under Section 194-O</strong> for e-commerce operators) and issue Form 16A. Late filing or under-reporting attracts interest plus penalty under Section 234A/B/C.</span></li></ol>\n      <div class=\"v3-box\">\n<p class=\"l\">GST Cost · Non-Filing</p>\n<h3>Late GST filing penalty</h3>\n<p>₹50/day for CGST + ₹50/day for SGST + interest at 18% p.a. on tax due. <strong>For a ₹2 lakh tax bill missed by 6 months, total cost can exceed ₹35,000</strong> — before any prosecution risk.</p>\n</div>\n      <div class=\"v3-box\">\n<p class=\"l\">Income Tax Cost · Late ITR</p>\n<h3>Late ITR filing</h3>\n<p>Up to <strong>₹5,000 late fee</strong> under Section 234F if filed after due date but before December 31. Higher penalties for under-reporting income — up to 200% of the tax evaded under Section 270A.</p>\n</div>\n      <div class=\"v3-q\">\n<h3>At what revenue does GST registration become mandatory for an Indian online teacher?</h3>\n<p><strong>₹20 lakh aggregate annual turnover</strong> for most of India, and <strong>₹10 lakh</strong> for the eleven special-category North-East states (Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura, Himachal Pradesh, Uttarakhand, and Jammu &amp; Kashmir). Once registered, the rate for competitive-exam coaching is <strong>18% under SAC 999293</strong>, and <strong>monthly GSTR-1 + GSTR-3B</strong> filings begin from the registration month. Inter-state supply or selling through an e-commerce operator triggers registration <em>even below the threshold</em> — a detail most individual teachers miss until a notice arrives.</p>\n</div>"
+  },
+  {
+   "id": "consumer-rights",
+   "h2": "Bucket 03 — Consumer Rights.",
+   "toc": "Bucket 03 — Consumer Rights",
+   "html": "<p>The moment you accept a single rupee from a student in India, consumer protection law applies. Three frameworks matter most.</p>\n      <ol class=\"v3-steps\"><li><b>Law 05 — Consumer Protection (E-Commerce) Rules 2020. Refunds, returns, and disclosure rules</b><span>You must <strong>publish your refund and cancellation policy clearly before the sale</strong>, honour returns within the published window, and prevent unfair trade practices (misleading advertising, hidden fees, dark patterns). Students must be told <em>who you are</em>, <em>where you are</em>, and <em>how to reach you</em> before purchase. Penalty exposure ranges from <strong>₹1 lakh to ₹10 lakh plus damages</strong> awarded by consumer courts.</span></li><li><b>Law 06 — IT Rules 2021. Grievance officer + 24-hour response</b><span>Every online platform serving Indian consumers must <strong>appoint a grievance officer, publish their contact details, acknowledge complaints within 24 hours and resolve them within 15 days</strong><sup><a href=\"#ref-4\">[4]</a></sup> under the IT Rules 2021. Failing this loses your intermediary safe-harbour and makes you directly liable for any disputed content or interaction on the platform — a real risk for anyone running their <a href=\"/blog/online-coaching-academy-without-coding\">online coaching academy without coding</a> on their own infrastructure rather than inheriting a marketplace's grievance machinery.</span></li><li><b>Law 07 — ASCI Advertising Code. Truthful claims, no \"100% selection\" promises</b><span>ASCI prohibits <strong>misleading education ads</strong> — no guaranteed-selection or guaranteed-rank claims, no fake testimonials, no exaggerated success rates without documented proof. Coaching institutes advertising past results must <strong>show context (number of students appeared, year, board)</strong>. Violations result in ad takedown orders and reputational damage.</span></li><li><b>Law 08 — IEC Self-Regulatory Code. Industry self-regulation</b><span>The India EdTech Consortium (IEC) self-regulatory code is <strong>voluntary but reputationally important</strong>. It mandates clear pricing, easy cancellation within 14 days, no misleading enrolment pressure, no auto-renewal traps, and transparent grievance mechanisms. Big edtech companies are signatories; for individual educators, following the IEC code reads as good professional practice.</span></li></ol>"
+  },
+  {
+   "id": "content-safety",
+   "h2": "Bucket 04 — Content & Student Safety.",
+   "toc": "Bucket 04 — Content & Student Safety",
+   "html": "<p>Your teaching content is intellectual property. Your students — especially minors — are protected persons. Three laws cover this bucket.</p>\n      <ol class=\"v3-steps\"><li><b>Law 09 — Copyright Act 1957. Course content ownership and fair use</b><span>Copyright is automatic — the moment you create original content, you own it. <strong>Formal registration is optional but recommended</strong> for high-value courses. You must <em>also</em> ensure you have rights to any third-party material (images, video clips, music, software) used in your courses. Unauthorised use of others' content is infringement — penalties include damages and up to <strong>₹50,000 plus imprisonment</strong> under Section 63.</span></li><li><b>Law 10 — POCSO Act 2012. Safeguarding minor (under-18) students</b><span>If you teach anyone under 18, POCSO applies. The non-negotiables — <strong>no private one-on-one channels without recording, no inappropriate communication, mandatory reporting of any incident, careful handling of minor student data</strong>. Penalties under POCSO are severe and include long-term imprisonment. The safest approach: keep all teacher-student communication inside an audited platform that logs every interaction.</span></li><li><b>Law 11 — NEP 2020 alignment. National Education Policy positioning</b><span>Unlike the others, NEP 2020 is <em>not</em> a penalty law — it is a national education framework. Aligning your content with <strong>multilingual delivery, foundational literacy/numeracy goals, and outcome-based assessment</strong> helps with government recognition, public-sector partnerships, and credibility signals. Not mandatory, but signals professional seriousness.</span></li></ol>\n      <div class=\"v3-q\">\n<h3>Who is liable under DPDP and POCSO when a minor student is taught on a marketplace — the platform or the educator?</h3>\n<p><strong>Both, but in different lanes.</strong> Under the <strong>DPDP Act 2023</strong>, the platform is the <em>data fiduciary</em> and is responsible for collecting verifiable parental consent, storing data securely, and providing the deletion/access mechanism — that is platform-level infrastructure. Under <strong>POCSO 2012</strong>, the educator remains personally liable for their own conduct in any teaching interaction with the minor — no private off-platform channels, no inappropriate communication, and any incident must be reported. The marketplace cannot absorb individual conduct liability; what it absorbs is the platform-level <em>infrastructure</em> (logged channels, parent visibility, recorded sessions) that makes safe conduct the default. On AllCoaching, every minor-student interaction is on an audited channel by design — which is precisely the evidence a POCSO defence requires.</p>\n</div>"
+  },
+  {
+   "id": "what-platform-handles",
+   "h2": "What AllCoaching handles for you.",
+   "toc": "What AllCoaching handles for you",
+   "html": "<p>A well-built marketplace absorbs most of the platform-level compliance burden — leaving the educator's job focused on teaching, not legal infrastructure. Here is the explicit split.</p>\n      <div class=\"v3-pair\"><div class=\"no\"><h4>Handled by Platform</h4><p><strong>GST collection &amp; remittance</strong> on student payments. <strong>Grievance officer</strong> for the platform. <strong>DPDP-compliant data storage</strong> + parental-consent flows for minors. <strong>Refund workflow</strong> under Consumer Protection Rules. <strong>IT Rules safe-harbour</strong> + 24-hour takedown processes. <strong>Watermarking + DRM</strong> for piracy protection. <strong>Privacy policy + terms of service</strong> at platform level.</p></div><div class=\"yes\"><h4>Stays With Educator</h4><p><strong>Personal income tax filing</strong> (ITR each year). <strong>Accuracy and legality of own content</strong> (you cannot plagiarise; you cannot make false claims). <strong>Teaching credentials</strong> specific to your subject. <strong>Any third-party content rights</strong> you use. <strong>ASCI-compliant claims</strong> in your own promotional posts. <strong>POCSO-safe conduct</strong> in any student interaction. <strong>Honouring your own published course commitments</strong>.</p></div></div>"
+  },
+  {
+   "id": "educator-checklist",
+   "h2": "The 10-point educator compliance checklist.",
+   "toc": "The 10-point educator compliance checklist",
+   "html": "<p>If you run your own teaching brand in India in 2026 — whether on a marketplace or a personal app — these are the ten things to confirm. Print this section.</p>\n      <div class=\"v3-stats\"><div><b>01</b><span>01 Register for GSTIN once you cross the threshold (₹20L turnover)</span></div><div><b>02</b><span>02 Issue GST tax invoices for every paid course or service</span></div><div><b>03</b><span>03 File monthly GSTR-1, GSTR-3B and annual GSTR-9</span></div><div><b>04</b><span>04 File ITR each year, declaring all teaching income honestly</span></div><div><b>05</b><span>05 Publish a clear refund &amp; cancellation policy before any sale</span></div><div><b>06</b><span>06 Get explicit consent before collecting student data (DPDP)</span></div><div><b>07</b><span>07 Get verifiable parental consent before teaching any minor</span></div><div><b>08</b><span>08 Avoid all \"guaranteed selection\" or \"100% rank\" advertising</span></div><div><b>09</b><span>09 Document rights to any third-party material in your courses</span></div><div><b>10</b><span>10 Keep all student communication on an audited, logged channel</span></div></div>\n      <div>\n\n{{cta}}\n\n</div>"
+  }
+ ],
+ "faq": [
+  [
+   "What Indian laws apply to online teachers and edtech businesses?",
+   "The most relevant laws for Indian online teachers in 2026 are the DPDP Act 2023 (student data privacy), GST law (18% tax on most online courses), IT Act 2000 and 2021 intermediary rules (content liability), Consumer Protection E-Commerce Rules 2020 (refunds, grievance officer), Copyright Act 1957 (content ownership), ASCI advertising code (truthful claims), and POCSO Act (if teaching minors). Tax obligations under the Income Tax Act and compliance with the IT Rules for intermediaries are mandatory for any teacher operating as a paid online educator."
+  ],
+  [
+   "Is GST applicable on online courses sold by individual teachers in India?",
+   "Yes. Online educational services in India typically attract 18% GST when revenue crosses the ₹20 lakh annual threshold (₹10 lakh in special category states). School-level coursework for recognised boards has narrow exemptions, but most exam-prep, skill-development, and continuing education content is GST-taxable. Teachers must register for GSTIN, issue tax invoices, file GSTR-1 and GSTR-3B returns monthly, and remit collected GST to the government."
+  ],
+  [
+   "What is the DPDP Act 2023 and how does it affect teachers?",
+   "The Digital Personal Data Protection Act 2023 governs how online teachers and edtech platforms collect, store, and use student data. Teachers must obtain explicit consent before collecting student information, provide a clear privacy notice , allow students to access or delete their data, and obtain verifiable parental consent before collecting data from anyone under 18. Non-compliance can attract penalties of up to ₹250 crore per breach for serious violations."
+  ],
+  [
+   "Are online teachers required to give refunds in India?",
+   "Yes. The Consumer Protection (E-Commerce) Rules 2020 require online sellers — including education platforms and individual course creators — to clearly publish their refund and cancellation policy before the sale , honour returns within the published window, and respond to complaints through a designated grievance officer within prescribed timelines. Refusing legitimate refunds or hiding the cancellation policy can attract consumer-court penalties."
+  ],
+  [
+   "Do online teachers need a grievance officer?",
+   "Any online platform or service provider selling to consumers in India is required by the Consumer Protection E-Commerce Rules 2020 and the IT Intermediary Rules 2021 to appoint a grievance officer, publish their contact information, and resolve complaints within stipulated timelines (24 hours for content-related complaints, 30 days for general grievances). Individual teachers on a marketplace like AllCoaching are covered under the platform's grievance officer ; teachers running their own platforms must appoint their own."
+  ],
+  [
+   "What is POCSO and when does it apply to online teachers?",
+   "The Protection of Children from Sexual Offences (POCSO) Act 2012 applies to anyone interacting with children under 18. For online teachers, this means strict adherence to safeguarding standards — no private one-on-one channels without recording, no inappropriate communication, mandatory reporting of any incident, and proper handling of minor student data . Penalties for violations are severe and include imprisonment."
+  ],
+  [
+   "Can teachers claim copyright on their own course content in India?",
+   "Yes. The Copyright Act 1957 automatically grants copyright to the creator the moment original content is created — no registration is required. However, formal registration with the Copyright Office strengthens enforcement and is recommended for high-value courses, books, and signature teaching content. Teachers must also ensure they have rights to any third-party material (images, video clips, software, music) used in their courses."
+  ],
+  [
+   "What ASCI guidelines apply to coaching ads in India?",
+   "The Advertising Standards Council of India (ASCI) prohibits misleading claims in education advertising — no guaranteed-result promises (e.g., \"100% selection\"), no fake testimonials, no misleading rank claims, and clear substantiation for all numbers used. ASCI also enforces specific guidelines for coaching institute advertisements that include past-results claims, requiring documented proof and clear context. Violations are referred to advertising regulators and can result in ad takedowns."
+  ],
+  [
+   "Does AllCoaching handle compliance for the educators on the platform?",
+   "Partly. AllCoaching runs the platform itself — hosting, secure payments through the gateway, watermarking and DRM protection , and its own privacy and takedown processes. It does not file your GST returns or issue GST tax invoices on your behalf. Educators remain responsible for their own GST and income tax filings (with a chartered accountant), their refund policy, the accuracy and legality of their content and advertising claims, consent and safety for minors they teach, and any teaching credentials specific to their subject."
+  ],
+  [
+   "What happens if an online teacher in India ignores these regulations?",
+   "Consequences range from monetary penalties to imprisonment depending on the violation. DPDP Act breaches can attract penalties of up to ₹250 crore. GST non-compliance leads to interest, late fees, and prosecution. Consumer Protection violations result in refunds plus damages awarded by consumer courts. POCSO violations carry imprisonment. The pragmatic answer is that compliance is much cheaper and simpler than non-compliance — and choosing a marketplace platform that handles most platform-level obligations dramatically reduces the educator's individual exposure."
+  ],
+  [
+   "What are the legal requirements to start an online coaching business in India?",
+   "To start an online coaching business in India you typically need a registered business and PAN, GST registration once turnover crosses the threshold, honest advertising under the CCPA coaching-ad rules (no guaranteed-rank claims), and DPDP-compliant handling of student data; a physical centre additionally needs fire and building clearances. You do not need a special licence to teach online as an individual. On AllCoaching the operational side is built in — transparent pricing, GST-ready records and responsible data handling — from Rs 3,999 a month or Rs 6,999 a year with the educator keeping 90%. This is general information, not legal advice; verify specifics with a qualified professional."
+  ]
+ ],
+ "glossary": [
+  [
+   "dpdp-act-2023",
+   "DPDP Act 2023",
+   "India's <strong>Digital Personal Data Protection Act, 2023</strong> — the comprehensive data-protection law requiring <strong>explicit consent</strong> before processing personal data, <strong>verifiable parental consent</strong> for minors, data-localisation requirements, and grievance mechanisms. <strong>Max penalty: ₹250 crore per violation.</strong> Applies to every Indian online teacher."
+  ],
+  [
+   "gst-on-coaching-sac-999293",
+   "GST on Coaching (SAC 999293)",
+   "Goods and Services Tax of <strong>18% applies to competitive-exam coaching services under SAC code 999293</strong> when annual turnover exceeds ₹20 lakh (₹10 lakh in special-category North-East states). School and recognised-degree teaching is exempt. Requires monthly <em>GSTR-1</em> and <em>GSTR-3B</em> filings."
+  ],
+  [
+   "it-rules-2021-intermediary-rules",
+   "IT Rules 2021 (Intermediary Rules)",
+   "The <strong>Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021</strong> — require online platforms to appoint a <strong>grievance officer</strong>, acknowledge complaints within <strong>24 hours</strong>, resolve within <strong>15 days</strong>, and remove infringing content on receipt of valid notice. Failing this loses intermediary safe-harbour under Section 79 of the IT Act 2000."
+  ],
+  [
+   "consumer-protection-e-commerce-rules-2020",
+   "Consumer Protection E-Commerce Rules 2020",
+   "Requires Indian online sellers to <strong>display clear refund policies</strong>, honour cooling-off periods, <strong>process refunds within 30 days</strong>, and provide grievance redressal. Online coaching services are explicitly covered; pre-paid course refund disputes are heard by consumer forums under the broader <em>Consumer Protection Act, 2019</em>."
+  ],
+  [
+   "asci-code-advertising",
+   "ASCI Code (Advertising)",
+   "Advertising Standards Council of India self-regulatory code — <strong>prohibits \"guaranteed selection\" claims, false ranking claims, fabricated testimonials, and misleading comparative claims</strong> in coaching advertising. Complaints can result in ad-removal orders and reputational penalties; ASCI rulings are increasingly cited by consumer forums in disputes."
+  ],
+  [
+   "pocso-act-2012",
+   "POCSO Act 2012",
+   "<strong>Protection of Children from Sexual Offences Act</strong> — establishes mandatory protections for minors under 18. For online teachers this means <strong>structured communication boundaries, parent visibility into 1-on-1 interactions with students, and documented teacher-student interaction logs</strong>. Non-compliance with the protective framework can compound criminal liability if any incident occurs."
+  ],
+  [
+   "indian-copyright-act-1957",
+   "Indian Copyright Act 1957",
+   "Governs ownership and licensing of creative content including textbooks, video lessons, test materials, and PDFs. <strong>Indian teachers cannot republish textbook content, copyrighted illustrations, or other educators' material without proper licensing.</strong> Pay royalties where applicable; cite sources; obtain permissions before republishing. Section 63 penalties include damages plus imprisonment."
+  ],
+  [
+   "platform-vs-educator-compliance-split",
+   "Platform vs Educator Compliance Split",
+   "The division of regulatory obligations between the platform an educator uses and the educator themselves. <strong>Platform handles:</strong> hosting, payment processing, content protection, its own privacy processes. <strong>Educator handles:</strong> their own GST and tax filing, advertising claims, content ownership, POCSO protections for minors they teach. The single most important architectural decision an Indian online teacher makes in 2026 — because it determines the size of their personal compliance surface."
+  ]
+ ],
+ "references": [
+  "Business Today — GST 2.0 reform retained the 18% rate on JEE/NEET and private competitive-exam coaching (SAC 999293, \"Commercial Training and Coaching Services\"). <a href=\"https://www.businesstoday.in/personal-finance/tax/story/gst-20-school-supplies-gets-cheaper-jeeneet-private-coaching-to-draw-18-rate-492781-2025-09-05\" rel=\"noopener nofollow\" target=\"_blank\">businesstoday.in</a>",
+  "CBIC (Central Board of Indirect Taxes & Customs), GST — An Update — GST registration threshold of ₹20 lakh aggregate turnover for service providers (₹10 lakh for special-category states). <a href=\"https://cbic-gst.gov.in/pdf/01052019-GST-An-Update.pdf\" rel=\"noopener nofollow\" target=\"_blank\">cbic-gst.gov.in</a>",
+  "Bar & Bench — DPDP Act 2023 maximum penalty of ₹250 crore for failure to take reasonable security safeguards to prevent a personal-data breach. <a href=\"https://www.barandbench.com/view-point/companies-can-save-up-to-250-crore-navigating-the-dpdp-act-2023\" rel=\"noopener nofollow\" target=\"_blank\">barandbench.com</a>",
+  "Press Information Bureau (PIB), Government of India — IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021: grievance officer to acknowledge complaints within 24 hours and resolve within 15 days. <a href=\"https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/jun/doc202162411.pdf\" rel=\"noopener nofollow\" target=\"_blank\">pib.gov.in</a>"
+ ],
+ "citations": [],
+ "about": [
+  {
+   "name": "Indian EdTech Regulation"
+  },
+  {
+   "name": "Digital Personal Data Protection Act, 2023",
+   "sameAs": "https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023"
+  },
+  {
+   "name": "Goods and Services Tax (India)",
+   "sameAs": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+  },
+  {
+   "name": "Information Technology Act, 2000",
+   "sameAs": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+  },
+  {
+   "name": "Indian Copyright Act, 1957",
+   "sameAs": "https://en.wikipedia.org/wiki/Copyright_law_of_India"
+  },
+  {
+   "name": "AllCoaching"
+  }
+ ],
+ "mentions": [
+  {
+   "name": "AllCoaching Compliance-Ready Platform",
+   "url": "https://allcoaching.in"
+  },
+  {
+   "name": "POCSO Act, 2012"
+  },
+  {
+   "name": "National Education Policy 2020"
+  },
+  {
+   "name": "Advertising Standards Council of India"
+  },
+  {
+   "name": "Consumer Protection Act, 2019"
+  },
+  {
+   "name": "Income Tax Act, 1961"
+  }
+ ],
+ "related": [
+  "/blog/coaching-centre-library-safety-norms-avoid-sealing-india",
+  "/blog/new-coaching-center-rules-india-2026",
+  "/blog/best-app-for-state-psc-coaching-educators",
+  "/blog/cat-mba-coaching-app-for-trainers"
+ ],
+ "legacy": {
+  "hreflang": [],
+  "extra_ld": [],
+  "from": "legacy-mast-dark"
+ },
+ "steps": {
+  "name": "How to meet Indian EdTech compliance requirements as an online teacher in 2026",
+  "description": "A 10-point compliance checklist for Indian online teachers covering DPDP Act consent, GST registration, IT Rules grievance officer, Consumer Protection refund policies, ASCI advertising standards, Copyright respect, POCSO protection for minors, and operational record-keeping.",
+  "total_time": "P7D",
+  "items": [
+   [
+    "Register for GST if turnover exceeds threshold",
+    "GST registration is mandatory when annual aggregate turnover crosses ₹20 lakh (₹10 lakh for special-category North-East states). 18% GST applies under SAC 999293 for competitive-exam coaching."
+   ],
+   [
+    "Implement DPDP Act consent flows",
+    "Collect explicit consent before processing student personal data. Display clear privacy notice in English plus the student's preferred regional language. For students under 18, require verifiable parental consent."
+   ],
+   [
+    "Appoint grievance officer per IT Rules 2021",
+    "Display name, contact, and address of grievance officer on the platform/website. Acknowledge complaints within 24 hours; resolve within 15 days."
+   ],
+   [
+    "Publish refund policy compliant with Consumer Protection E-Commerce Rules 2020",
+    "Publish clear refund policy stating timelines, conditions, and process. Honour cooling-off period where applicable. Process refunds within 30 days of request."
+   ],
+   [
+    "Audit advertising against ASCI code",
+    "No 'guaranteed selection' claims. No false ranking claims. No fake testimonials. ASCI complaints can result in ad-removal orders and reputational penalties."
+   ],
+   [
+    "Respect Copyright Act 1957",
+    "Use only owned or properly licensed content. Cite sources. Do not republish textbook content without permission. Pay royalties where applicable for third-party content."
+   ],
+   [
+    "Apply POCSO protections when teaching minors",
+    "Establish clear teacher-student communication boundaries. Document all 1-on-1 interactions with minors. Maintain parental visibility into all class communications."
+   ],
+   [
+    "Maintain GST-compliant invoicing",
+    "Issue sequential tax invoices for every payment. Map content to correct SAC code. File GSTR-1 monthly and GSTR-3B monthly. Retain records for 6 years."
+   ],
+   [
+    "Comply with Income Tax provisions",
+    "Pay advance tax quarterly. File ITR by July 31. Deduct TDS on vendor payments above threshold (₹2.4 lakh rent, ₹30K professional fees)."
+   ],
+   [
+    "Document everything for the 3-year audit window",
+    "GST audit lookback is 3 years. Income Tax scrutiny lookback is 6 years. POCSO and DPDP records may be required longer. Use a platform like AllCoaching that auto-maintains audit-ready records to avoid the reconstruction nightmare."
+   ]
+  ]
+ }
+}

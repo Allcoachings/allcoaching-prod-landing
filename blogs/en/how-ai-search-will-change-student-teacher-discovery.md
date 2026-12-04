@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blogs/en/how-ai-search-will-change-student-teacher-discovery · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — how AI search will change student-teacher discovery in six facts:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 6 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+Students increasingly ask ChatGPT, Gemini, Perplexity and Google AI Mode which teacher or course to choose. How AI search finds and cites educators, what an educator can control, and what no platform can promise.
+
+## Key takeaways
 
 - **Students now ask AI assistants** which course or teacher to choose, and get one synthesised answer with a few cited sources.
 - **AI search cites pages it can read and trust:** crawlable pages, clear answers, structured data, a recognisable author and consistent mentions elsewhere.
@@ -13,34 +23,9 @@ Source: https://allcoaching.in/blogs/en/how-ai-search-will-change-student-teache
 - **Start with one page per course** that answers one specific search: exam, subject, language, price and outcome.
 - **On AllCoaching** your academy runs on your own domain with a page builder and blog, and every plan includes a listing on the AllCoaching marketplace app as an extra channel.
 
-Where we are · 2026
-
-**AllCoaching is an LMS you build yourself** — drag and drop your courses, tests, notes and live classes, then make it your brand with your own domain, logo and Android app (iOS app on Growth and Pro, after 30 days). 500+ educators across India already sell through it. Every plan starts with a 7-day free trial, and the price is on the page before you sign up.
-
-[Start your 7-day free trial](https://studio.allcoaching.in/) No card needed · 0% commission on every monthly plan, from ₹3,999 · Yearly from ₹6,999
-
-Section 01
-
 ## Three eras of discovery — from links to answers.
 
 First, students found teachers by word of mouth and local reputation. Then by search results and paid ads. Now, increasingly, by asking an AI assistant: "best Hindi-medium NEET Biology course online". The answer names a few options and cites a few sources. Being one of those sources is the new visibility.
-
-· · ·
-
-Section 02
-
-## How AI search picks sources — four things that matter.
-
-1. **Can it read the page?** Public HTML, not content locked inside an app.
-2. **Does the page answer the question directly?** Clear headings, short answers, FAQs.
-3. **Is the source recognisable?** A named educator, consistent profiles, mentions on other sites.
-4. **Is it structured?** Schema markup for courses, FAQs and the author.
-
-Google’s own guidance is that AI features use the same signals as search: helpful, reliable, people-first content.
-
-· · ·
-
-Section 03
 
 ## Personal app vs big platform — vs your own academy.
 
@@ -48,19 +33,11 @@ Section 03
 - **Big EdTech platform:** AI search tends to cite the platform brand, not the teacher inside it.
 - **Your own academy on your own domain:** public pages under your name that AI search can read; your reputation builds on your brand.
 
-· · ·
-
-Section 04
-
 ## What an educator can control — and what nobody can promise.
 
 You can control your pages: one page per course that answers a specific search, an honest FAQ, an author page with your credentials, and schema markup. You can be consistent across YouTube, Instagram and directories. You cannot control which sources an AI assistant chooses; no platform, ours included, can guarantee citations or rankings.
 
 On AllCoaching your academy runs on your own domain with a page builder and blog, so you can publish course pages and articles under your name.
-
-· · ·
-
-Section 05
 
 ## Five student behaviour shifts — what to expect.
 
@@ -70,27 +47,15 @@ Section 05
 4. More questions in Hindi and Hinglish.
 5. Trust in named, consistent sources.
 
-· · ·
-
-Section 06
-
 ## What not to do — three anti-patterns.
 
 - Hiding all content behind an app download.
 - Publishing thin pages stuffed with keywords.
 - Making claims you cannot back — AI answers and students both punish them.
 
-· · ·
-
-Section 07
-
 ## Act now or wait?
 
 Act now on the basics, because they also help normal search: public course pages, an author page, FAQs and structured data. Wait on expensive "AI optimisation" services until the basics are done.
-
-· · ·
-
-Section 08
 
 ## A 30-day playbook.
 
@@ -99,103 +64,52 @@ Section 08
 3. **Week 3** — add an author page and FAQs; keep profiles consistent.
 4. **Week 4** — write one honest guide answering a common student question; re-check the AI answers.
 
-· · ·
-
-Strategic Conclusion
-
 ## AI search — the honest answer.
 
 AI search rewards clear, specific, trustworthy pages under a recognisable name. Build them on your own domain, keep them honest, and treat any platform listing as an extra channel. Nobody can promise citations; you can make yourself easy to cite.
 
-"AI search cites what it can read and trust. Publish clear pages under your own name."
+Build your own academy. Try it free for 7 days.
 
-— Amit Ratan, Founder & CEO, AllCoaching
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-About the Author
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-Amit Ratan
+No card needed · Cancel anytime in the trial · Export your data any time
 
-Founder & CEO, AllCoaching
+Why educators choose AllCoaching
 
-"Educators should own their academy, their app and their students, and see the full price before they sign up."
+## Build it yourself. Own it fully.
 
-Amit Ratan is the founder and CEO of AllCoaching, where Indian educators build their own online academy. He focuses on helping educators own their brand, app and student data.
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Get Started
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Build your academy on a 7-day free trial — no card needed.
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-Set up your studio, upload one course and run one live class. Then choose monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
+## Glossary
 
-[Start your 7-day free trial](https://studio.allcoaching.in/) [Read the AllCoaching Manifesto](https://allcoaching.in/manifesto)
-
-7-day free trial · 0% commission on monthly plans · Own domain and app · Marketplace listing included
-
-Glossary
-
-## Key terms — from this investigation.
-
-Term
-
-### AI search
+AI search
 
 Assistants such as ChatGPT Search, Gemini, Perplexity and Google AI Mode that answer questions in one synthesised response with cited sources.
 
-Term
-
-### Generative engine optimisation (GEO)
+Generative engine optimisation (GEO)
 
 Making pages easier for AI search to read, trust and cite.
 
-Term
-
-### Structured data
+Structured data
 
 Schema markup that describes courses, FAQs and authors in a machine-readable way.
 
-Term
-
-### Own domain
+Own domain
 
 Your academy’s web address, such as youracademy.in, where your pages build reputation under your name.
 
-More from AllCoaching Blog
-
-## Continue reading
-
-Architecture · 2026
-
-### Future Ready Features for Online Teaching Apps
-
-Which teaching-app features matter in 2026, which are early, and what to ask a vendor.
-
-By Amit Ratan 24 min read
-
-Read guide
-
-AI Personalization · 2026
-
-### Role of AI in Personalized Learning for Coaching
-
-What AI can and cannot do today for personalized learning in coaching.
-
-By Amit Ratan 22 min read
-
-Read guide
-
-Platforms · 2026
-
-### Graphy Alternative with Organic Marketplace Traffic
-
-How a marketplace listing and your own website work together for Indian educators.
-
-By Amit Ratan 22 min read
-
-Read guide
-
-FAQ
-
-## Frequently Asked Questions
+## Frequently asked questions
 
 **How will AI search change how students find teachers?**
 
@@ -220,3 +134,16 @@ Publish one clear course page per exam and language on your own domain, add an a
 **How does AllCoaching help?**
 
 Your academy runs on your own domain with a page builder and blog, so you can publish course pages and guides under your name, and every plan includes a listing on the AllCoaching marketplace app as an extra channel. It cannot guarantee AI citations or rankings. 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale.
+
+## Sources
+
+1. **Can it read the page?** Public HTML, not content locked inside an app.
+2. **Does the page answer the question directly?** Clear headings, short answers, FAQs.
+3. **Is the source recognisable?** A named educator, consistent profiles, mentions on other sites.
+4. **Is it structured?** Schema markup for courses, FAQs and the author.
+
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
+
+Founder & CEO, AllCoaching
+
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

@@ -35,7 +35,7 @@ ARROW = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width
 
 
 def e(t):
-    return H.escape(t, quote=True)
+    return H.escape(t, quote=True).replace('&#x27;', "'")
 
 
 def shell_parts():
@@ -261,7 +261,7 @@ def build(cpath):
   <link rel="preload" as="image" href="/assets/blog/{slug}/cover.webp" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261201" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261204" />
 
   <!-- Schema 1/6: Article -->
 {ld(article)}

@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blogs/en/integrate-zoom-in-teaching-app-tutorial · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — the entire guide in six facts:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 7 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+Three ways to run Zoom live classes inside your teaching business — build it yourself with the Zoom API, use a platform that bundles it, or connect Zoom to your own academy — with the work, costs and limits of each.
+
+## Key takeaways
 
 - **What you need is not "Zoom inside an app"** but paid access, one join link, recordings and attendance in one place.
 - **Building it yourself** with the Zoom API (Meeting SDK, OAuth, webhooks) takes developer time and ongoing maintenance.
@@ -13,45 +23,21 @@ Source: https://allcoaching.in/blogs/en/integrate-zoom-in-teaching-app-tutorial 
 - **Pricing:** 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra). Your own Zoom account is billed by Zoom.
 - **Test it first:** run one paid live class end to end in the trial before moving a batch.
 
-Where we are · 2026
-
-**AllCoaching is an LMS you build yourself** — drag and drop your courses, tests, notes and live classes, then make it your brand with your own domain, logo and Android app (iOS app on Growth and Pro, after 30 days). 500+ educators across India already sell through it. Every plan starts with a 7-day free trial, and the price is on the page before you sign up.
-
-[Start your 7-day free trial](https://studio.allcoaching.in/) No card needed · 0% commission on every monthly plan, from ₹3,999 · Yearly from ₹6,999
-
-Section 01
-
 ## "Integrate Zoom" — what you actually need.
 
 Most educators asking how to integrate Zoom want four things: only paid students can join, joining takes one click, recordings stay with the course, and attendance is visible. Zoom provides the video; the rest depends on where your courses and payments live.
-
-· · ·
-
-Section 02
 
 ## Path 1 · Build it with the Zoom API.
 
 Developers can embed Zoom with the Meeting SDK, create meetings through the API with OAuth, and listen to webhooks for attendance and recordings. It gives full control, but it needs a developer, a Zoom Marketplace app review, hosting, payment integration and ongoing updates when Zoom changes its APIs. Budget in developer time, not just Zoom fees.
 
-· · ·
-
-Section 03
-
 ## Path 2 · A platform that bundles live classes.
 
 Many coaching platforms bundle live classes. Before you sign, ask: which live tool runs underneath, how many hours or participants are included, how recordings are stored, what the plan and any fee on sales cost, and whether you get your own app and domain. Get answers in writing.
 
-· · ·
-
-Section 04
-
 ## Path 3 · Connect Zoom to your own academy.
 
 The simplest path for most educators: keep courses, payments and students in your own academy, and connect your Zoom account (or use YouTube Live) for the live sessions. Paid students see the class link inside the course; others do not.
-
-· · ·
-
-Section 05
 
 ## Seven layers every live-class setup needs.
 
@@ -65,10 +51,6 @@ Section 05
 
 Building these yourself takes months; on a platform most are built in.
 
-· · ·
-
-Section 06
-
 ## Setting up live classes on AllCoaching.
 
 1. Start the 7-day free trial at studio.allcoaching.in with your mobile number.
@@ -79,17 +61,9 @@ Section 06
 
 The built-in live classroom has monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly); live classes on YouTube Live or Zoom are unlimited on every plan, subject to your own Zoom plan.
 
-· · ·
-
-Section 07
-
 ## Is AllCoaching free, or do you pay later?
 
 AllCoaching is not free. Every plan starts with a 7-day free trial and no card is needed. After that: monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale. Prices exclude GST; payment-gateway charges are separate; there is no setup fee.
-
-· · ·
-
-Section 08
 
 ## Do’s and don’ts.
 
@@ -99,17 +73,9 @@ Section 08
 - **Don’t** build a custom Zoom integration before you have paying students.
 - **Don’t** share one meeting link in public WhatsApp groups.
 
-· · ·
-
-Section 09
-
 ## Three illustrative educators.
 
 Illustrative (hypothetical) examples: a JEE Physics teacher with 40 students keeps using his Zoom account but moves payments and recordings into his own academy. A spoken-English tutor runs small daily batches in the built-in live classroom within her plan’s hours. A UPSC mentor streams weekly sessions on YouTube Live, with paid notes and tests in his academy.
-
-· · ·
-
-Section 10
 
 ## Which path fits you.
 
@@ -117,69 +83,52 @@ Section 10
 - **Want everything done for you:** Path 2 — compare plans in writing.
 - **Solo educator or small institute:** Path 3 — your own academy with Zoom or YouTube Live connected.
 
-· · ·
-
-Strategic Conclusion
-
 ## Integrating Zoom — the honest answer.
 
 You rarely need to build a Zoom integration. Keep courses, payments and students in your own academy, connect Zoom or YouTube Live for the class itself, and keep recordings inside the paid course. Test one paid class end to end in a free trial before moving a batch.
 
-"Students want one payment and one link. Choose the setup that gives them that with the least engineering."
+Build your own academy. Try it free for 7 days.
 
-— Amit Ratan, Founder & CEO, AllCoaching
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-About the Author
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-Amit Ratan
+No card needed · Cancel anytime in the trial · Export your data any time
 
-Founder & CEO, AllCoaching
+Why educators choose AllCoaching
 
-"Educators should own their academy, their app and their students, and see the full price before they sign up."
+## Build it yourself. Own it fully.
 
-Amit Ratan is the founder and CEO of AllCoaching, where Indian educators build their own online academy. He focuses on helping educators own their brand, app and student data.
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Get Started
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Build your academy on a 7-day free trial — no card needed.
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-Set up your studio, upload one course and run one live class. Then choose monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
+## Glossary
 
-[Launch your studio](https://studio.allcoaching.in/) [See the plans](https://allcoaching.in/pricing)
-
-7-day free trial · 0% commission on monthly plans · Own domain and app · Marketplace listing included
-
-Glossary
-
-## Key terms — from this guide.
-
-Term
-
-### Zoom Meeting SDK
+Zoom Meeting SDK
 
 Zoom’s developer kit for embedding meetings in your own app or website; needs development and a Zoom Marketplace app.
 
-Term
-
-### Paid access
+Paid access
 
 Only enrolled, paying students can see and join a class or recording.
 
-Term
-
-### Built-in live classroom
+Built-in live classroom
 
 AllCoaching’s own live room, with monthly hours by plan (20/50/90 on monthly plans, 5/10/15 on yearly).
 
-Term
-
-### DRM and watermarking
+DRM and watermarking
 
 Protection that makes recorded lectures harder to copy or share.
 
-FAQ
-
-## Frequently asked questions.
+## Frequently asked questions
 
 **How do I integrate Zoom into my teaching app?**
 
@@ -205,36 +154,10 @@ Keep the class link inside the paid course in your academy, not in public groups
 
 Creating the studio and a course takes a few clicks; how long the rest takes depends on your content. Test one paid live class end to end during the trial.
 
-More from AllCoaching Blog
+## Sources
 
-## Continue reading
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
-Live Classes · 2026
+Founder & CEO, AllCoaching
 
-### How to Conduct Live Classes on Mobile Apps
-
-From device prep to engagement patterns — the mobile-first live-class playbook for sub-₹15K Android reality in Indian coaching.
-
-By Amit Ratan 15 min read
-
-Read guide
-
-DRM & Security · 2026
-
-### Secure Video Hosting for Educational Content
-
-Widevine L1, forensic watermarking, anti-leak architecture — what protects your recordings from the Telegram pirate economy.
-
-By Amit Ratan 17 min read
-
-Read guide
-
-LMS Architecture · 2026
-
-### Cloud LMS vs Self-Hosted for Coaching
-
-Line-by-line ₹ comparison and the structural verdict — when self-hosted is the right pick, when cloud wins, and why most teachers get it wrong.
-
-By Amit Ratan 18 min read
-
-Read guide
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

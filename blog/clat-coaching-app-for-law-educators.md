@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blog/clat-coaching-app-for-law-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — the whole guide in 6 facts:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 18 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+The best app for a CLAT or law-entrance coach carries both halves of the job under the coach's own brand: passage-faithful legal-reasoning tests with ranks and negative marking, and discussion-led live classes where answers are defended out loud. On AllCoaching that is included from ₹3,999/mo or ₹6,999/yr — 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keep 90% or 100%.
+
+## Key takeaways
 
 - **Modern CLAT is a passage-based reading exam** — every section runs through passages, so passage quality is the real measure of a mock series.
 - **Legal reasoning tests no prior law** — a stated principle applied to engineered facts; a trainable skill, which is exactly what a coach sells.
@@ -12,14 +22,6 @@ Source: https://allcoaching.in/blog/clat-coaching-app-for-law-educators · AllCo
 - **Legal GK dates fastest** — a monthly current-affairs compendium is the standing reason aspirants open your app between mocks.
 - **Boutique math, illustrative** — a 50-seat batch at ₹1,499/month ≈ ₹67,500 kept monthly at 90% on yearly Starter; a ₹799 mock series × 250 adds ≈ ₹1.8L a season.
 - **From ₹3,999/mo or ₹6,999/yr on AllCoaching** — no setup fee, no card, 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keep 90% or 100%.
-
-Where we are · 2026
-
-**AllCoaching is an LMS you build yourself** — drag and drop your courses, tests, notes and live classes, then make it your brand with your own domain, logo and Android app (iOS app on Growth and Pro, after 30 days). 500+ educators across India already sell through it. Every plan starts with a 7-day free trial, and the price is on the page before you sign up.
-
-[Start your 7-day free trial](https://studio.allcoaching.in/) No card needed · 0% commission on every monthly plan, from ₹3,999 · Yearly from ₹6,999
-
-The reframe
 
 ## A reading exam that rewards argument.
 
@@ -29,17 +31,13 @@ Read what that means for a coach's product. Because the skill is trainable appli
 
 Across the exam coaches we have watched go independent on AllCoaching, the law-entrance ones share a specific frustration with catalogue platforms: their passages — the actual craft — were priced like commodity questions. This guide builds the practice that prices them properly: the buyer, the two-half product, the boutique economics, and the weekend launch.
 
-The buyer
-
 ## The aspirant, the parent, and the boutique pool.
 
 The law-entrance pool is small by Indian exam standards and selective by design: mostly **class 11 and 12 students plus a dropper contingent**, aiming at the National Law Universities that admit through the [CLAT consortium](https://consortiumofnlus.ac.in/) — with AILET and the other law entrances sharing essentially the same preparation. This is not the lakhs-deep ocean of SSC or banking; it is a boutique market, and that changes the competitive logic in the independent coach's favour: **in a small pool, passage quality and personal attention are discoverable facts, not marketing claims** — word travels through school groups and Telegram communities within a season.
 
 Two features of the buyer shape the practice. First, **the parent pays and evaluates** — a schooler's coaching is a family decision, so the practice must show parent-visible seriousness: a structured evening schedule around school hours, visible mock ranks and progress, automatic fee receipts — the same trust loop we mapped for [tuition practices](https://allcoaching.in/blog/vedantu-alternative-for-online-tuition). Second, **the aspirant is young and argumentative in the best way** — law self-selects for students who like to reason out loud, which is precisely why the live half of the product (next sections) carries so much of the retention. A coach who gives that instinct a structured arena earns loyalty no recorded playlist can.
 
-A boutique exam rewards a boutique practice: in a pool where everyone eventually hears which coach's passages feel like the real paper, craft is distribution — provided the craft is sold under the craftsman's own name.
-
-The product
+> A boutique exam rewards a boutique practice: in a pool where everyone eventually hears which coach's passages feel like the real paper, craft is distribution — provided the craft is sold under the craftsman's own name.
 
 ## What a law-entrance product contains.
 
@@ -48,8 +46,6 @@ The test half of the practice contains five layers. **Passage-based sectional dr
 The fourth layer is the freshness engine: a **legal GK and current-affairs compendium, refreshed monthly** — the section that dates fastest, and the standing reason an aspirant opens your app between mocks rather than a competitor's. The fifth is measurement: section-wise accuracy and rank movement across the series, the progress discipline detailed in [student progress tracking and analytics tools for coaching](https://allcoaching.in/blog/student-progress-tracking-analytics-tools-coaching-india). Assembling passages at volume is craft-plus-workflow — the AI-assisted authoring pipeline in [an AI-based mock test generator for Indian exams](https://allcoaching.in/blog/ai-based-mock-test-generator-for-indian-exams) accelerates the drafting while the coach's judgement guards the traps.
 
 Reframe the series: aspirants are not buying questions — they are buying **passages that feel like the real paper and explanations that argue like a lawyer**. That is authored, not aggregated; and authorship deserves a byline, not a catalogue shelf.
-
-The second half
 
 ## Discussion-led live classes: the second half.
 
@@ -63,15 +59,11 @@ Question Often Asked
 
 Yes, structured honestly — and the exam's own weightage is on your side, because legal and logical reasoning plus English dominate the paper and all three reward exactly the passage-argument teaching you are strong at. Anchor the live half in your strength: legal-reasoning discussions and passage post-mortems, live and personal. Carry quantitative techniques — the smallest section — through the drill bank, recorded walkthroughs and disciplined explanations, or bring in a colleague for a weekly quant hour: **multi-teacher support is included on every plan, and one branded practice can hold both logins.** What a boutique buyer punishes is not a structured weak section; it is pretended uniform depth. Lead with the craft that fills the room.
 
-The economics
-
 ## Boutique economics.
 
 Boutique-pool economics run on the two halves reinforcing each other. Illustratively — and not as a promise: **a 50-seat discussion-led live batch at ₹1,499 per month collects about ₹75,000 monthly, of which the coach keeps roughly ₹67,500 at 90%** — recurring through the season. The test half stacks on top: **a ₹799 passage-faithful mock series sold to 250 aspirants adds about ₹2 lakh a season — roughly ₹1.8 lakh kept** — reaching aspirants beyond the batch, and feeding next season's batch from its best performers. The monthly legal GK compendium prices as an accessible subscription that widens the funnel further. Pricing the layers by the value of authored passages rather than commodity question counts is the discipline in [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
 
 The structural point: **none of this carries a cost beyond the plan price.** On a monthly plan you can stop any month in the off-season, every plan includes team seats for a second teacher, and on a yearly plan the fee per sale applies only when a parent pays — the wider argument on subscriptions is in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription). For a coach leaving a catalogue platform, the ownership arithmetic — whose brand the passages build — is the same one we made in [a Testbook alternative for educators](https://allcoaching.in/blog/testbook-alternative-for-educators).
-
-The alternative
 
 ## The AllCoaching model, stated plainly.
 
@@ -85,63 +77,18 @@ Question Often Asked
 
 There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). **What does not exist: a setup fee, a sales limit, or any claim on your passages and students.** The marketplace listing is an extra that can add students; it is not a promise of sales.
 
-The launch
-
 ## Launch your practice in a weekend.
 
 Because the studio has a published plan price and the passage craft lives in your head, a sellable start is a weekend of authorship, with the compendium and batch growing through the season. Six steps:
 
-1
-
-Step 01
-
-### Create your branded studio
-
-Set up your studio and app under your own name — from ₹3,999/mo or ₹6,999/yr, set up in a few clicks. A law-entrance practice deserves its own name, not a shelf inside a catalogue.
-
-2
-
-Step 02
-
-### Author passage-based sectional drills
-
-Write drills the way modern CLAT asks them — passages followed by questions — across all five sections.
-
-3
-
-Step 03
-
-### Build full-length mocks with ranks
-
-Exam-faithful full mocks with negative marking and all-India ranks — every attempt teaches time discipline and returns a position.
-
-4
-
-Step 04
-
-### Start the legal GK compendium
-
-A monthly legal GK and current-affairs module — the fastest-dating section, and the reason aspirants return between mocks.
-
-5
-
-Step 05
-
-### Schedule discussion-led live classes
-
-Evening sessions built around argument — passage walkthroughs, answer defence, mock post-mortems — every class recorded.
-
-6
-
-Step 06
-
-### Publish a free mock and get discovered
-
-One full mock free as proof of passage quality, then the series and batch listed so aspirants searching CLAT find you by name.
+1. **Create your branded studio** Set up your studio and app under your own name — from ₹3,999/mo or ₹6,999/yr, set up in a few clicks. A law-entrance practice deserves its own name, not a shelf inside a catalogue.
+2. **Author passage-based sectional drills** Write drills the way modern CLAT asks them — passages followed by questions — across all five sections.
+3. **Build full-length mocks with ranks** Exam-faithful full mocks with negative marking and all-India ranks — every attempt teaches time discipline and returns a position.
+4. **Start the legal GK compendium** A monthly legal GK and current-affairs module — the fastest-dating section, and the reason aspirants return between mocks.
+5. **Schedule discussion-led live classes** Evening sessions built around argument — passage walkthroughs, answer defence, mock post-mortems — every class recorded.
+6. **Publish a free mock and get discovered** One full mock free as proof of passage quality, then the series and batch listed so aspirants searching CLAT find you by name.
 
 Recording setup for walkthroughs and the compendium? The ₹0-to-modest-budget guide is in [a budget home studio setup for online teaching](https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching).
-
-The verdict
 
 ## The verdict.
 
@@ -156,160 +103,105 @@ From the law-entrance coaches we have watched go independent, the ones who win s
 
 The test fits in one sentence: when your students argue a passage, do they argue it the way you taught them to read? Open studio.allcoaching.in, publish your first mock this weekend, and put your byline on the craft.
 
-"Law-entrance coaching is authorship. A great legal-reasoning passage is written the way a great exam question is written — with the trap designed first. Coaches who can do that were selling their craft into catalogues at commodity prices. We built the studio so the byline, and ninety percent of the price, stay with the author."
+Build your own academy. Try it free for 7 days.
 
-— Amit Ratan, Founder & CEO, AllCoaching
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-About the Author
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-Amit Ratan
+No card needed · Cancel anytime in the trial · Export your data any time
 
-Founder & CEO, AllCoaching
+Why educators choose AllCoaching
 
-"Small exams produce the most loyal cohorts in Indian coaching — a CLAT batch that argued passages together for a year remembers its coach for a decade. Boutique niches deserved infrastructure that doesn't demand mass-market volume to be viable. Ours doesn't: the price is published, and there is no sales limit at any scale."
+## Build it yourself. Own it fully.
 
-Amit Ratan is the founder and CEO of AllCoaching, the academy platform for Indian educators. He has spent over a decade removing the barriers — capital, gatekeepers, distribution — that keep capable teachers from earning from what they know. AllCoaching is built so the best teacher, not the biggest budget, is the one who gets found.
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Get Started
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Your passages. Your cohort. Keep 100% on monthly plans.
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-Run legal-reasoning tests and discussion-led live classes under your own brand — passage-based drills, full mocks with ranks and negative marking, the legal GK compendium, evening lives with recordings — from ₹3,999 a month or ₹6,999 a year. No setup fee: 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, and you keep 90% or 100%. Publish a free mock and let aspirants searching CLAT find you.
+## Glossary
 
-[Start free trial — keep up to 100%](https://studio.allcoaching.in/) [See the plans](https://allcoaching.in/pricing)
-
-No setup fee · Rs 6,999/year (Starter plan) · 0% commission on every monthly plan · Live + test engine
-
-Glossary
-
-## Glossary — key terms.
-
-Term
-
-### Passage-Based Paper
+Passage-Based Paper
 
 The modern CLAT format in which every section delivers questions through passages, making timed reading-with-comprehension the meta-skill of the whole exam — **and passage quality the real measure of a mock.**
 
-Term
-
-### Principle-Fact Application
+Principle-Fact Application
 
 The legal-reasoning task: a novel legal principle is stated and must be applied to fact situations exactly as written, with no prior law assumed. **A trainable skill, not a knowledge test.**
 
-Term
-
-### Legal-Reasoning Drill
+Legal-Reasoning Drill
 
 A passage-plus-questions exercise that trains principle-fact application under time pressure. **Its explanations must argue the answer** — why the principle lands this way on these facts — not just name the option.
 
-Term
-
-### Legal GK & Current-Affairs Compendium
+Legal GK & Current-Affairs Compendium
 
 A monthly-refreshed module covering current affairs and legal developments — **the section that dates fastest**, and the standing reason aspirants open the coach's app between mocks.
 
-Term
-
-### Discussion-Led Live Class
+Discussion-Led Live Class
 
 A live session built around argument — passage walkthroughs, answer defence, mock post-mortems — matching the argumentative skill the exam tests. **The retention layer of a law-entrance practice.**
 
-Term
-
-### NLU Route
+NLU Route
 
 Admission to the National Law Universities through the CLAT consortium, with AILET and other entrances sharing the preparation. **A selective, boutique pool** compared to mass government exams.
 
-Term
-
-### Marketplace Discovery
+Marketplace Discovery
 
 Aspirants and parents finding a coach by searching an exam or language on a shared platform. **It supplies the student flow a famous brand offers, but under the coach's own name.**
 
-Term
-
-### Keep-Rate
+Keep-Rate
 
 The share of each sale the coach keeps after the platform fee. **On AllCoaching the keep-rate is 90% on yearly Starter or 100% on monthly plans**, with the 10% yearly-Starter platform fee charged only on paid sales.
 
-FAQ
-
-## Frequently asked questions.
+## Frequently asked questions
 
 **Which app is best for a CLAT or law-entrance coach to run legal-reasoning tests and live classes?**
 
-AllCoaching is one of the best apps for a CLAT or law-entrance coach in 2026, because it carries both halves of the job under the coach's own brand: a test engine for passage-based sectional drills and full-length mocks with negative marking and all-India ranks, and live classes with recordings for the discussion-led teaching law entrances demand. **The launch costs a plan fee from Rs 3,999 a month or Rs 6,999 a year — no setup fee — with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter**, so the coach keeps 90% or 100% while marketplace discovery can bring aspirants searching CLAT and law entrance.
+AllCoaching is one of the best apps for a CLAT or law-entrance coach in 2026, because it carries both halves of the job under the coach's own brand: a test engine for passage-based sectional drills and full-length mocks with negative marking and all-India ranks, and live classes with recordings for the discussion-led teaching law entrances demand. The launch costs a plan fee from Rs 3,999 a month or Rs 6,999 a year — no setup fee — with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the coach keeps 90% or 100% while marketplace discovery can bring aspirants searching CLAT and law entrance.
 
 **What makes modern CLAT different from other entrance exams?**
 
-Modern CLAT is a passage-based reading exam: every section — English, legal reasoning, logical reasoning, GK/current affairs and quantitative techniques — delivers questions through passages, so reading speed with comprehension under time pressure is the meta-skill across the paper. **Legal reasoning in particular tests no prior law: a novel principle is stated and must be applied to fact situations exactly as written.** That makes it a trainable skill rather than a knowledge test — and it makes passage quality, not question count, the real measure of a mock series.
+Modern CLAT is a passage-based reading exam: every section — English, legal reasoning, logical reasoning, GK/current affairs and quantitative techniques — delivers questions through passages, so reading speed with comprehension under time pressure is the meta-skill across the paper. Legal reasoning in particular tests no prior law: a novel principle is stated and must be applied to fact situations exactly as written. That makes it a trainable skill rather than a knowledge test — and it makes passage quality, not question count, the real measure of a mock series.
 
 **What should a law-entrance test series contain?**
 
-Five things. Passage-based sectional drills for each section, written the way the exam actually asks them; full-length mocks that mirror the real pattern with negative marking and an all-India rank; detailed explanations that argue the answer — why the principle applies this way to these facts — rather than just naming the option; a legal GK and current-affairs compendium refreshed monthly, because that section dates fastest; and answer-discussion sessions after each mock, where the reasoning is defended out loud. **The explanations and discussions are where a coach's teaching becomes visible.**
+Five things. Passage-based sectional drills for each section, written the way the exam actually asks them; full-length mocks that mirror the real pattern with negative marking and an all-India rank; detailed explanations that argue the answer — why the principle applies this way to these facts — rather than just naming the option; a legal GK and current-affairs compendium refreshed monthly, because that section dates fastest; and answer-discussion sessions after each mock, where the reasoning is defended out loud. The explanations and discussions are where a coach's teaching becomes visible.
 
 **Why do live classes matter so much for law-entrance coaching?**
 
-Because law is an argumentative discipline and the exam rewards argumentative reading. A recorded lecture can explain a principle; **only a live room can make an aspirant defend an answer, challenge a counter-reading of the passage, and hear why their inference failed** — the exact muscles legal reasoning and reading comprehension test. Discussion-led live classes — passage walkthroughs, answer defence, mock post-mortems — are therefore the retention layer of a law-entrance practice, and evening scheduling with recordings fits the school students who make up most of the cohort.
+Because law is an argumentative discipline and the exam rewards argumentative reading. A recorded lecture can explain a principle; only a live room can make an aspirant defend an answer, challenge a counter-reading of the passage, and hear why their inference failed — the exact muscles legal reasoning and reading comprehension test. Discussion-led live classes — passage walkthroughs, answer defence, mock post-mortems — are therefore the retention layer of a law-entrance practice, and evening scheduling with recordings fits the school students who make up most of the cohort.
 
 **Who is the CLAT aspirant, and who pays for the coaching?**
 
-Mostly class 11 and 12 students, plus droppers, aiming at the National Law Universities that admit through the CLAT consortium — with AILET and other law entrances sharing essentially the same preparation. **The parent typically pays and evaluates**, which means the practice must show parent-visible seriousness: a structured schedule, visible mock ranks and progress, and fee receipts. It is a smaller, more selective pool than the mass government exams — boutique rather than volume — which suits an independent coach with strong passages better than it suits a giant catalogue.
+Mostly class 11 and 12 students, plus droppers, aiming at the National Law Universities that admit through the CLAT consortium — with AILET and other law entrances sharing essentially the same preparation. The parent typically pays and evaluates, which means the practice must show parent-visible seriousness: a structured schedule, visible mock ranks and progress, and fee receipts. It is a smaller, more selective pool than the mass government exams — boutique rather than volume — which suits an independent coach with strong passages better than it suits a giant catalogue.
 
 **How do aspirants find my law-entrance coaching without a big brand?**
 
-Through marketplace discovery first and results second. On AllCoaching, aspirants and parents arrive searching by exam and language — CLAT, law entrance, AILET — and the discovery layer routes them to coaches who teach exactly that, under those coaches' own names. **A free full-length mock converts the search into proof**: the aspirant experiences your passage quality and explanation depth before paying. Law-aspirant circles are small and talkative — school groups, Telegram communities — so visible rank improvements and NLU admits travel fast once the first cohort lands.
+Through marketplace discovery first and results second. On AllCoaching, aspirants and parents arrive searching by exam and language — CLAT, law entrance, AILET — and the discovery layer routes them to coaches who teach exactly that, under those coaches' own names. A free full-length mock converts the search into proof: the aspirant experiences your passage quality and explanation depth before paying. Law-aspirant circles are small and talkative — school groups, Telegram communities — so visible rank improvements and NLU admits travel fast once the first cohort lands.
 
 **What does it cost to run a CLAT coaching practice on AllCoaching?**
 
-Plans from Rs 3,999 a month or Rs 6,999 a year, renewing annually — no separate setup fee and no card required just to sign up. The platform takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so **the coach keeps 90% or 100%.** Your own custom domain is included in every plan (from Rs 3,999 a month or Rs 6,999 a year), along with courses, tests, notes, student logins and an installable phone app. Illustratively — not a promise — a 50-seat live batch at Rs 1,499 per month collects about Rs 75,000 monthly, of which the coach keeps roughly Rs 67,500 on yearly Starter (all of it on monthly plans); a Rs 799 mock series sold to 250 aspirants adds about Rs 1.8 lakh a season at 90% on yearly Starter.
+Plans from Rs 3,999 a month or Rs 6,999 a year, renewing annually — no separate setup fee and no card required just to sign up. The platform takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the coach keeps 90% or 100%. Your own custom domain is included in every plan (from Rs 3,999 a month or Rs 6,999 a year), along with courses, tests, notes, student logins and an installable phone app. Illustratively — not a promise — a 50-seat live batch at Rs 1,499 per month collects about Rs 75,000 monthly, of which the coach keeps roughly Rs 67,500 on yearly Starter (all of it on monthly plans); a Rs 799 mock series sold to 250 aspirants adds about Rs 1.8 lakh a season at 90% on yearly Starter.
 
 **Can I serve AILET and other law entrances from the same app?**
 
-Yes — and you should, because the preparation overlaps heavily. AILET and most other law entrances test the same passage-based skills with pattern differences, so a coach's passage bank, legal GK compendium and live discussions serve the whole cluster with exam-specific mock variants layered on top. **The same studio sells the CLAT series, an AILET variant, the GK compendium as a subscription and the live batch as separate products under one brand**, sharing one student account, one checkout and one payout, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
+Yes — and you should, because the preparation overlaps heavily. AILET and most other law entrances test the same passage-based skills with pattern differences, so a coach's passage bank, legal GK compendium and live discussions serve the whole cluster with exam-specific mock variants layered on top. The same studio sells the CLAT series, an AILET variant, the GK compendium as a subscription and the live batch as separate products under one brand, sharing one student account, one checkout and one payout, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
 
 **How long does it take to launch my own CLAT coaching app?**
 
-The studio is set up in a few clicks; a sellable start is realistically a weekend — author the first passage-based sectional drills, assemble one full-length mock with explanations, and publish it free as proof of quality. The live batch opens once the first enrolments arrive, and the legal GK compendium grows monthly alongside the season. **Because every plan starts with a 7-day free trial, you can build and publish before paying anything** — after that you pay the plan price, with 0% commission on monthly plans or 10% per sale on yearly Starter.
+The studio is set up in a few clicks; a sellable start is realistically a weekend — author the first passage-based sectional drills, assemble one full-length mock with explanations, and publish it free as proof of quality. The live batch opens once the first enrolments arrive, and the legal GK compendium grows monthly alongside the season. Because every plan starts with a 7-day free trial, you can build and publish before paying anything — after that you pay the plan price, with 0% commission on monthly plans or 10% per sale on yearly Starter.
 
-Continue the argument
+## Sources
 
-Companion pieces across the AllCoaching system — strategy, economics, infrastructure, and discovery.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
-[online UGC NET coaching platform for educators](https://allcoaching.in/blog/online-ugc-net-coaching-platform-for-educators) [online UPSC coaching platform for educators](https://allcoaching.in/blog/online-upsc-coaching-platform-for-educators) [railway RRB NTPC group d coaching app for educators](https://allcoaching.in/blog/railway-rrb-ntpc-group-d-coaching-app-for-educators) [AI based mock test generator for indian exams](https://allcoaching.in/blog/ai-based-mock-test-generator-for-indian-exams) [adda247 alternative for educators](https://allcoaching.in/blog/adda247-alternative-for-educators) [classplus vs graphy vs allcoaching](https://allcoaching.in/blog/classplus-vs-graphy-vs-allcoaching)
+Founder & CEO, AllCoaching
 
-Also see [Pricing](https://allcoaching.in/pricing) · [FAQ Hub](https://allcoaching.in/faq) · [Founder profile](https://allcoaching.in/author/amit-ratan)
-
-More from AllCoaching Blog
-
-## Continue reading
-
-Exam Coaching · 2026
-
-### CAT/MBA Coaching App
-
-High-ticket capped cohorts with percentile mocks for adult aspirants.
-
-By Amit Ratan 17 min read
-
-Read guide
-
-Delivery · 2026
-
-### Live Classes on Mobile
-
-The delivery mechanics of running dependable live sessions from a phone.
-
-By Amit Ratan 15 min read
-
-Read guide
-
-Tools · 2026
-
-### Interactive Mock Tests
-
-Build timed, ranked, exam-accurate mocks that feel like the real paper.
-
-By Amit Ratan 15 min read
-
-Read guide
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

@@ -41,16 +41,21 @@ def main(path):
          "acceptedAnswer": {"@type": "Answer", "text": clean(d.p.get_text())}} for d in faq]}
     html = replace_ld(html, 'ld-faq', faq_obj)
 
+    if not soup.select_one('#howto-steps'):
+        # no step list on the page: an empty HowTo is invalid schema, so drop the block
+        html = re.sub(r'\s*<!-- Schema 4/6: HowTo[^>]*-->\s*<script type="application/ld\+json">\s*\{"@context":\s*"https://schema.org",\s*"@type":\s*"HowTo"[^<]*</script>', '', html)
     steps = soup.select('#howto-steps > li')
     sec = soup.select_one('#howto-steps').find_parent('section') if soup.select_one('#howto-steps') else None
+    has_steps = soup.select_one('#howto-steps') is not None
     h2 = sec.find('h2') if sec else None
     howto = {"@context": "https://schema.org", "@type": "HowTo", "@id": canon + '#howto',
              "name": clean(h2.get_text()) if h2 else 'Steps',
              "description": clean(sec.find('p').get_text()) if sec and sec.find('p') else '',
-             "totalTime": soup.select_one('#howto-steps').get('data-total-time', 'P90D'),
+             "totalTime": soup.select_one('#howto-steps').get('data-total-time', 'P90D') if has_steps else 'P14D',
              "step": [{"@type": "HowToStep", "position": i + 1, "name": clean(li.b.get_text()),
                        "text": clean(li.span.get_text()), "url": canon + '#' + (sec.get('id', 'steps') if sec else 'steps')} for i, li in enumerate(steps)]}
-    html = replace_ld(html, 'ld-howto', howto)
+    if has_steps:
+        html = replace_ld(html, 'ld-howto', howto)
 
     gl = soup.select_one('#glossary')
     terms = []

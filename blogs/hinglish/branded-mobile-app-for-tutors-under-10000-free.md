@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blogs/hinglish/branded-mobile-app-for-tutors-under-10000-free · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — branded mobile app under ₹10,000 ka decision 6 facts me:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 13 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+Haan, fixed fee ₹10,000 se kam me apna branded app mil sakta hai — par sales par fee, GST aur store accounts bhi jodiye. Published prices ke saath honest 2026 Hinglish guide.
+
+## Key takeaways
 
 - **Fixed fee ₹10,000 se kam me branded app mil sakta hai.** AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, aur usme apna Android app included hai (iOS app Growth aur Pro par, 30 din ke baad).
 - **Headline price poora kharcha nahi batata.** Sales par fee, GST, renewal price, Google Play ($25 ek baar) aur Apple ($99 saal) developer accounts, aur domain (lagbhag ₹600–1,200 saal) bhi jodiye.
@@ -12,14 +22,6 @@ Source: https://allcoaching.in/blogs/hinglish/branded-mobile-app-for-tutors-unde
 - **Sales badhe to monthly plan dekhiye.** Monthly plans ₹3,999, ₹5,999 aur ₹7,999 mahina par 0% commission hain; lagbhag ₹4 lakh saalana sales ke upar monthly plan aksar yearly Starter se zyada bachata hai (illustrative, GST se pehle).
 - **App students nahi laata.** Students aapke YouTube, WhatsApp, Instagram aur offline batch se aate hain; AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.
 - **Monthly plan kabhi bhi band kar sakte hain.** Plan band karne par academy paid period ke end me offline hoti hai, aur 30 din tak content aur data export kar sakte hain (ya wapas aa sakte hain).
-
-Hum abhi kahan hain · 2026
-
-**AllCoaching ek LMS hai jo aap khud banate hain** — courses, tests, notes aur live classes drag-and-drop karein, phir apne domain, logo aur Android app (iOS app Growth aur Pro par, 30 din ke baad) ke saath ise apna brand banayein. India bhar me 500+ educators already isse courses bech rahe hain. Har plan 7 din ke free trial se shuru hota hai, aur price signup se pehle page par likha hai.
-
-[7 din free try karein](https://studio.allcoaching.in/) Card nahi chahiye · Har monthly plan par 0% commission, ₹3,999 se · Yearly ₹6,999/saal se
-
-Section 01
 
 ## "₹10,000 ke under branded app" — asli question yeh hai.
 
@@ -33,11 +35,7 @@ Strategic Definition
 
 "Under ₹10,000" ka asli matlab hona chahiye: **saal ka fixed fee ₹10,000 se kam, aur uske upar ke kharche saaf likhe hon**. AllCoaching ka yearly Starter ₹6,999/saal (GST alag) + sales par 10% fee hai, apna Android aur iOS app included. Iske upar Google Play ($25 ek baar) aur Apple ($99 saal) developer account educator ka hota hai, aur apna domain chahiye to registrar se lagbhag ₹600–1,200 saal. Payment-gateway charges alag hote hain.
 
-Sasta headline price dhundne se zyada zaroori hai poora kharcha dekhna — aur yeh ki app, students aur data aapke rahein.
-
-· · ·
-
-Section 02
+> Sasta headline price dhundne se zyada zaroori hai poora kharcha dekhna — aur yeh ki app, students aur data aapke rahein.
 
 ## Hidden costs — signup se pehle kya poochhein.
 
@@ -54,33 +52,20 @@ Branded app vendors ka headline price aksar plan ka sirf ek hissa hota hai. Isme
 
 Marketing alag kharcha hai har route par — app students nahi laata. Apna YouTube, WhatsApp aur Instagram hi main raaste rehte hain.
 
-· · ·
-
-Section 03
-
 ## Side-by-side — published prices.
 
 Published facts ek saath. "Nahi likha" ka matlab hai official page ne nahi bataya, yeh nahi ki fee hai hi nahi.
 
-Dimension Classplus ★ AllCoaching Teachmint
-
-Published price ₹29,999 (1 saal), ₹39,999 (2 saal) Yearly ₹6,999 · ₹12,999 · ₹24,999; monthly ₹3,999 · ₹5,999 · ₹7,999 Website par listed nahi (demo)
-
-Sales par fee Nahi likha Yearly 10% / 7.5% / 5%; monthly 0% Nahi likha
-
-GST Nahi likha 18% alag Nahi likha
-
-Apna app Android listed; iOS listed nahi Android har plan; iOS Growth aur Pro, 30 din ke baad Nahi likha
-
-Free trial Zikr nahi 7 din, card nahi Zikr nahi
-
-Shuruaat Pricing page se Khud signup, bina sales call Demo book karein
+| Dimension | Classplus | ★ AllCoaching | Teachmint |
+| --- | --- | --- | --- |
+| Published price | ₹29,999 (1 saal), ₹39,999 (2 saal) | Yearly ₹6,999 · ₹12,999 · ₹24,999; monthly ₹3,999 · ₹5,999 · ₹7,999 | Website par listed nahi (demo) |
+| Sales par fee | Nahi likha | Yearly 10% / 7.5% / 5%; monthly 0% | Nahi likha |
+| GST | Nahi likha | 18% alag | Nahi likha |
+| Apna app | Android listed; iOS listed nahi | Android har plan; iOS Growth aur Pro, 30 din ke baad | Nahi likha |
+| Free trial | Zikr nahi | 7 din, card nahi | Zikr nahi |
+| Shuruaat | Pricing page se | Khud signup, bina sales call | Demo book karein |
 
 Sources: classplusapp.com/new-web, teachmint.com, allcoaching.in/pricing, 24 Oct 2026 ko check. Graphy ke rupee prices hum confirm nahi kar paaye, isliye table me nahi hain. Plan-by-plan comparison [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus) par hai.
-
-· · ·
-
-Section 04
 
 ## AllCoaching Starter plan — kya milta hai, kya nahi (honest disclosure).
 
@@ -106,29 +91,18 @@ Agar ₹6,999 me itna kuch milta hai, catch kya hai?
 
 Catch nahi, trade-off hai: yearly Starter par har sale par 10% fee lagti hai. Kam sales par yeh sabse kam kharcha hai; sales badhe to monthly plan (0% commission) zyada bachata hai. Lagbhag ₹4 lakh saalana sales is crossover ka rough point hai (illustrative, GST se pehle).
 
-· · ·
-
-Section 05
-
 ## Yearly ya monthly — kab kaunsa plan?
 
 AllCoaching par do billing hain, same teen plans. Monthly plans fixed fee par 0% commission dete hain (har sale ka 100% aapka); yearly plans ka fixed fee kam hai par har sale par chhoti fee lagti hai.
 
-Saalana sales (illustrative) Yearly Starter (₹6,999 + 10%) Starter monthly (₹3,999 × 12, 0%) Kam kharcha
-
-₹1 lakh ₹16,999 ₹47,988 Yearly
-
-₹3 lakh ₹36,999 ₹47,988 Yearly
-
-₹5 lakh ₹56,999 ₹47,988 Monthly
-
-₹10 lakh ₹1,06,999 ₹47,988 Monthly
+| Saalana sales (illustrative) | Yearly Starter (₹6,999 + 10%) | Starter monthly (₹3,999 × 12, 0%) | Kam kharcha |
+| --- | --- | --- | --- |
+| ₹1 lakh | ₹16,999 | ₹47,988 | Yearly |
+| ₹3 lakh | ₹36,999 | ₹47,988 | Yearly |
+| ₹5 lakh | ₹56,999 | ₹47,988 | Monthly |
+| ₹10 lakh | ₹1,06,999 | ₹47,988 | Monthly |
 
 GST aur payment-gateway charges se pehle. ₹10 lakh par yearly Growth (₹12,999 + 7.5%) ₹87,999 aur yearly Pro (₹24,999 + 5%) ₹74,999 padta hai. Zyada storage, 4K ya iOS chahiye to Growth/Pro dekhiye. Apne numbers ke liye [plan finder](https://allcoaching.in/pricing#finder) chalaiye.
-
-· · ·
-
-Section 06
 
 ## Decision framework — kis tutor ke liye kya fit hai?
 
@@ -154,41 +128,13 @@ Apni situation ke hisaab se chuniye. Honest answers, fast answers nahi:
 
 **Current platform par rahiye — agar contract beech me hai**Renewal date note kariye; aakhri mahino me AllCoaching par trial chala kar term-end par shift kariye.
 
-· · ·
-
-Section 07
-
 ## Migration playbook — existing platform se AllCoaching tak.
 
 Safe tareeka hai dono platform saath chalana: current students apne batch ke end tak wahin rahein, naye admissions nayi academy me jaayein. Time aapke content aur students par depend karta hai.
 
-1
-
-Week 1 · Trial
-
-### AllCoaching par academy banaiye.
-
-studio.allcoaching.in par signup kariye (7 din free, card nahi). Logo, colors aur ek poora course demo lesson ke saath upload kariye. Payout ke liye bank details jodiye.
-
-2
-
-Week 2-4 · Parallel run
-
-### Dono platform saath chalaiye.
-
-Current students purane platform par rahein. Naye admissions ko apni website aur app ka link WhatsApp, YouTube aur Instagram par bhejiye. Apna Android app aapke Google Play Console se publish hota hai; store review Google karta hai.
-
-3
-
-Term-end · Shift
-
-### Records export kariye aur purana plan band kariye.
-
-Purane platform se student aur payment records download kariye, students ko pehle se inform kariye, aur purana plan renewal par khatam hone dijiye.
-
-· · ·
-
-Strategic Conclusion
+1. **Week 1 · Trial. AllCoaching par academy banaiye.** studio.allcoaching.in par signup kariye (7 din free, card nahi). Logo, colors aur ek poora course demo lesson ke saath upload kariye. Payout ke liye bank details jodiye.
+2. **Week 2: Dono platform saath chalaiye.** Current students purane platform par rahein. Naye admissions ko apni website aur app ka link WhatsApp, YouTube aur Instagram par bhejiye. Apna Android app aapke Google Play Console se publish hota hai; store review Google karta hai.
+3. **Term-end · Shift. Records export kariye aur purana plan band kariye.** Purane platform se student aur payment records download kariye, students ko pehle se inform kariye, aur purana plan renewal par khatam hone dijiye.
 
 ## "Branded app under ₹10,000" — seedha jawab.
 
@@ -198,107 +144,56 @@ Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata ha
 
 Shuru karne ka sabse kam-risk tareeka: 7 din ke free trial me ek course bana kar apne existing students ko dikhaiye, phir plan chuniye.
 
-"₹10,000 ke under branded app dhundne wale tutor ke liye sabse zaroori sawal hai poora kharcha aur ownership. App, students aur data aapke rahne chahiye — aur price signup se pehle page par hona chahiye."
+Build your own academy. Try it free for 7 days.
 
-— Amit Ratan, Founder & CEO, AllCoaching
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-About the Author
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-Amit Ratan
+No card needed · Cancel anytime in the trial · Export your data any time
 
-Founder & CEO, AllCoaching
+Why educators choose AllCoaching
 
-"Hum chahte hain ki ek tutor apni academy khud bana sake, apne naam se, aur poora price signup se pehle dekh sake. Isliye pricing published hai: monthly plans par 0% commission, ya yearly plan chhoti fee per sale ke saath."
+## Build it yourself. Own it fully.
 
-Amit Ratan AllCoaching ke founder aur CEO hain — wo LMS jo Indian educators khud banate hain. Unka focus hai ki har educator apni branded academy, apna app aur apne students ka data apne paas rakhe.
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Get Started
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-7 din free me apna branded studio banaiye — no credit card.
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-studio.allcoaching.in par signup kariye, apna logo aur colors set kariye, ek course upload kariye aur apne students ko dikhaiye. Trial ke baad plan chuniye: yearly Starter ₹6,999/saal + 10% + GST (Android app ke saath), ya monthly ₹3,999 se 0% commission.
+## Glossary
 
-[7 din free me studio launch karein](https://studio.allcoaching.in/) [Full pricing dekhein](https://allcoaching.in/#pricing)
-
-Yearly ₹6,999 + 10% · 0% commission on monthly plans · Monthly: stop any month · Automatic payouts
-
-Glossary
-
-## Key terms — iss guide ke.
-
-Term
-
-### Branded Mobile App (Tutor)
+Branded Mobile App (Tutor)
 
 Android ya iOS app jis par tutor ka naam aur logo hota hai, kisi platform ki technology par bana. AllCoaching par Android app har plan me, iOS app Growth aur Pro me, 30 din ke baad, educator ke apne developer account par.
 
-Term
-
-### Headline Price vs Year-1 Real Cost
+Headline Price vs Year-1 Real Cost
 
 Headline price ke upar setup fee, sales par fee, GST, renewal, store accounts aur domain jud sakte hain. Har offer ka Year-1 total same sales level par jod kar compare kariye.
 
-Term
-
-### Platform Fee
+Platform Fee
 
 Har sale ka woh percentage jo platform rakhta hai. AllCoaching par monthly plans par 0%, yearly Starter, Growth ya Pro par 10%, 7.5% ya 5%.
 
-Term
-
-### Developer Account
+Developer Account
 
 Google Play Console ($25 ek baar) ya Apple Developer ($99 saal) account, jis par educator ka apna app publish hota hai. Store review Google aur Apple karte hain.
 
-Term
-
-### Free Trial
+Free Trial
 
 7 din jisme aap bina card ke AllCoaching par academy bana sakte ho. Yeh free plan nahi hai; trial ke baad plan chunna hota hai.
 
-Term
-
-### Exit aur Data Export
+Exit aur Data Export
 
 AllCoaching par plan chalte hue content aur data kabhi bhi export kar sakte ho. Plan band karne par academy paid period ke end me offline hoti hai, aur 30 din tak export ya wapas aane ka mauka hota hai; uske baad uploaded videos delete hote hain.
 
-More from AllCoaching Blog
-
-## Aage padhein
-
-Comparison · 2026
-
-### Teachers Ke Liye Best Coaching App 2026
-
-5 dominant coaching apps ka architectural comparison — Classplus, Teachmint, Graphy, Unacademy, AllCoaching.
-
-By Amit Ratan 20 min read
-
-Read guide
-
-How-To · 2026
-
-### Apna Coaching App Kaise Banaye Free
-
-Solo tutor ke liye step-by-step Hinglish guide — kam kharche me apna branded coaching app kaise launch karein.
-
-By Amit Ratan 16 min read
-
-Read guide
-
-Platforms · 2026
-
-### Graphy Alternative with Organic Marketplace Traffic
-
-Distribution-first marketplace vs website-builder LMS for distribution-bottlenecked Indian creators.
-
-By Amit Ratan 22 min read
-
-Read guide
-
-FAQ
-
-## Frequently Asked Questions
+## Frequently asked questions
 
 **Kya AllCoaching par sach me ₹10,000 se kam me branded mobile app milta hai?**
 
@@ -339,3 +234,11 @@ Haan. Aapka apna Android app aapke Google Play Console account par publish hota 
 **Classplus ya Teachmint se migrate kaise karoon?**
 
 Contract ke aakhri mahino me AllCoaching par trial shuru kariye, ek course upload kariye, aur naye admissions nayi academy par bhejiye. Current students ko batch end tak purane platform par rehne dijiye, records export kariye, aur purana plan renewal par khatam hone dijiye. Renewal ki notice date pehle se note kariye.
+
+## Sources
+
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
+
+Founder & CEO, AllCoaching
+
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

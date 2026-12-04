@@ -320,3 +320,17 @@ body.v3 .v3-logo img{width:34px;height:34px}
 .v3-own li b{display:block;margin-bottom:4px;font-weight:700;font-size:17px;color:#000}
 .v3-own small{display:block;margin-top:18px;font-size:14px;color:var(--v3-ink-2)}
 @media (max-width:720px){.v3-own{padding:24px 20px}.v3-own ul{grid-template-columns:1fr}.v3-own h2{font-size:24px!important}}
+/* components carried over from legacy posts (legacy_to_v3.py, 2026-12-04) */
+.v3-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:32px 0}
+.v3-stats > div{border:1px solid var(--v3-line);border-radius:16px;padding:20px 22px;background:#fff}
+.v3-stats b{display:block;font:650 28px/1.15 var(--v3-font);color:#000;letter-spacing:-.01em}
+.v3-stats span{display:block;margin-top:8px;font-size:15px;line-height:1.45;color:var(--v3-ink-2)}
+.v3-box{margin:20px 0;border:1px solid var(--v3-line);border-radius:16px;padding:22px 24px;background:#fff}
+.v3-box .l{margin:0 0 8px!important;font:600 12px/1.2 var(--v3-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--v3-blue)}
+.v3-box h3,.v3-box h4{margin:0 0 8px!important;font:600 20px/1.3 var(--v3-font)!important;color:#000}
+.v3-box p{font-size:17px;line-height:1.5}
+.v3-box p + p{margin-top:10px}
+.v3-box ul,.v3-box ol{margin:10px 0 0}
+blockquote.v3-quote{margin-left:0;margin-right:0}
+.v3-vid{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
+.v3-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
