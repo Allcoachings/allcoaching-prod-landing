@@ -48,7 +48,7 @@ Results show attempts, the average score and the top score, with a graph of the 
 
 - All-India rank and percentile on the leaderboard
 - Filter by 24 hours, 7 days or all time, and export ranks
-- Full-screen anti-cheat lock while the test is running
+- Anti-cheat screen lock in the app while the test is running
 - Questions in random order for each student
 
 How it works
@@ -85,7 +85,7 @@ Yes. The leaderboard shows each student's rank, score, accuracy, time and percen
 
 **Can students cheat during a test?**
 
-Tests run with a full-screen anti-cheat lock and can show questions in random order, which makes copying much harder.
+Tests run with an anti-cheat screen lock in the app and can show questions in random order, which makes copying much harder.
 
 Keep exploring
 

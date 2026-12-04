@@ -21,7 +21,7 @@ Every modern video security stack has the same seven layers — **HLS encryption
 - **Widevine L1 vs L3 is the most-misrepresented vendor claim** — L1 is hardware-backed and defeats software screen recording; L3 is software-only and leaves the decoded frames in normal memory. Many vendors ship L3 and call it DRM. Always ask which level is supported.
 - **Forensic invisible watermarking is the only protocol that survives the analog hole** — embedded statistically into the video frames, it survives re-encoding, screen recording, and second-camera capture, enabling identification of the originating student account from a leaked file.
 - **DIY security stack costs ₹3–12 lakh per year**; white-label LMS security add-on tiers cost ₹1–5 lakh per year; AllCoaching includes access-controlled streaming, DRM and watermarking in every plan, with no separate security tier, setup fee or per-DRM billing.
-- **Marketplace-pooled enforcement detects 80–95% of redistribution** with 24–48 hour takedown SLAs — versus 10–20% manual detection rate that individual institutes can sustain alone. The operational enforcement layer is where marketplace architecture structurally beats DIY and small-LMS-vendor monitoring.
+- **Pooled monitoring and takedowns at large platform scale can catch more redistribution** than one institute can sustain alone. AllCoaching does not claim a monitoring or takedown service; its protection is DRM, watermarking and login-controlled access on every plan.
 
 ## The Five Threats Educational Video Actually Faces
 
@@ -248,7 +248,7 @@ Below is the structured comparison every Indian institute should run before comm
 
 ### Table 1: Security Stack Implementation by Architecture
 
-| Security Layer | DIY Stack (AWS + VdoCipher) | White-Label LMS | AllCoaching Marketplace |
+| Security Layer | DIY Stack (AWS + VdoCipher) | White-Label LMS | AllCoaching |
 | --- | --- | --- | --- |
 | HLS + AES-128 Encryption | Yes (with setup) | Yes (mostly) | Streamed behind login |
 | Sub-30s Token URL Refresh | Possible (custom) | Hour-scale typical | Not specified |

@@ -136,7 +136,7 @@ Your own domain: add the DNS records shown at your registrar and the academy goe
 | General website builders | Wix, Squarespace, Hostinger site builders | Entitlements, assessment and progress — the layers that make it a school rather than a brochure | A landing page, not a course business |
 | Global course platforms | Thinkific, Teachable, Kajabi, Podia | Billing in foreign currency, India-specific payment and support expectations, and all student acquisition | Educators selling internationally in English |
 | Indian LMS and app SaaS | Learnyst, Spayee, Classplus, Graphy, Teachmint, Winuall | A fixed subscription due whether or not you sell, and all student acquisition | Established institutes with predictable annual revenue |
-| Marketplace-backed studio | AllCoaching | Only the teaching — the platform carries infrastructure and adds discovery | Educators not yet at scale, or unwilling to pay before earning |
+| Your own academy on a studio | AllCoaching | A plan fee (yearly plus a fee per sale, or monthly at 0%) — the platform carries the infrastructure | Educators who want their own domain and app without building them |
 
 ### What a custom domain actually costs, platform by platform
 
@@ -176,7 +176,7 @@ Route C · Indian LMS and app SaaS
 
 Published Indian plans start around ₹3,499 a month and rise steeply once you want platform branding removed; listed annual plans elsewhere in this bracket run ₹19,999 to ₹31,999. **Ask three questions before signing**: is there a setup fee, is there a share of sales on top of the subscription, and what is the renewal escalation. All three are common and none of them lead the pricing page.
 
-Route D · Marketplace-backed studio
+Route D · Your own academy on AllCoaching
 
 ### From ₹3,999 a month or ₹6,999 a year to be live and selling on your own name — after a 7-day free trial
 
@@ -184,7 +184,7 @@ Route D · Marketplace-backed studio
 
 ### What every plan actually covers
 
-One thing worth stating plainly, because burying it would be the dishonest move: **every plan covers the whole academy.** Starter at ₹6,999 a year and the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) all cover the studio, your academy website, the student app on your own domain, recorded courses, PDF notes, test series, live classes, checkout, payouts and the marketplace listing. There is no per-hour meter on live video and no tier that unlocks the custom domain later; Growth and Pro add more video storage and streaming, and Growth and Pro add the iOS app after 30 days.
+One thing worth stating plainly, because burying it would be the dishonest move: **every plan covers the whole academy.** Starter at ₹6,999 a year and the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) all cover the studio, your academy website, the student app on your own domain, recorded courses, PDF notes, test series, live classes, checkout, payouts and the marketplace listing. There is no per-hour meter on live video and no tier that unlocks the custom domain later; Growth and Pro add more video storage, streaming and the iOS app (after 30 days).
 
 **On Starter, the only other money that moves is a share of what you actually sell** — a 10% platform fee, so you keep 90%. **On monthly plans the commission is 0%**, so you keep 100% of every sale, settled to your bank automatically. That is the whole commercial model, and it fits in two sentences, which is not something most platforms in this category can say.
 
@@ -287,11 +287,11 @@ The first person to discover the checkout is broken should not be a paying stude
 
 Everything above is true and none of it produces a student. A domain, an LMS, a certificate, a template and a checkout together give you a shop that works perfectly. What they do not give you is anyone walking past it. This is the constraint that survives every technology decision an educator makes, and it is the reason so many well-built coaching sites sit at a handful of visits a month while their owners conclude that online teaching does not work.
 
-The reason is structural rather than personal. **A standalone website has no network effect.** Every visitor must be brought to it individually, by you, at your cost — a reel, an ad, a WhatsApp forward, a hoarding. Nothing about another educator succeeding makes your site easier to find, and nothing about your hundredth student makes your hundred-and-first cheaper to acquire. The cost of attention rises with competition and never falls with scale, which is precisely backwards from how a business should behave.
+The reason is structural rather than personal. **No website, standalone or hosted, brings visitors by itself.** Every visitor must be brought to it individually, by you, at your cost — a reel, an ad, a WhatsApp forward, a hoarding. What does get cheaper over time is attention you own: subscribers, a WhatsApp list, referrals from students you taught well. Paid attention rises in price with competition; owned attention compounds.
 
-A marketplace inverts that arithmetic, and it is the only structure that does. When students arrive to browse rather than to visit one known name, every educator on the platform is discoverable by people who did not come looking for them — and each additional educator makes the destination more worth visiting, which makes discovery cheaper for everyone already there. **That is a compounding asset; an advertising budget is a consumable.** This is why AllCoaching pairs the branded academy on your own domain with a shared student marketplace instead of selling only the software: the domain answers who owns this, and the marketplace answers how does anyone find it.
+A marketplace listing adds a little to that, and only a little. Students browsing the AllCoaching marketplace app by exam, subject or language may come across an educator they did not know, but that is an extra route, not a traffic source to plan around. **Your own audience is the compounding asset; an advertising budget is a consumable.** This is why AllCoaching leads with the branded academy on your own domain and treats the marketplace listing as an extra: the domain answers who owns this, and your own channels answer how does anyone find it.
 
-It is worth being exact about what this does and does not mean, because overpromising here is the standard industry move. A marketplace listing is not a guarantee of students, and it does not make a weak course sell. What it changes is the source of attention: instead of every visitor being one you paid for, some fraction arrives because the destination itself has traffic. For an educator with no existing audience that fraction is the entire difference between a live site and a business. The longer form of this argument sits in [the EdTech marketplace answer to app fatigue in India](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) and [the four real alternatives to a personal coaching app](https://allcoaching.in/blog/personal-coaching-app-alternative).
+It is worth being exact about what this does and does not mean, because overpromising here is the standard industry move. A marketplace listing is not a guarantee of students, and it does not make a weak course sell. At most it adds an occasional visitor who was browsing anyway; for an educator with no existing audience, building one through YouTube, WhatsApp and referrals is still the difference between a live site and a business. The longer form of this argument sits in [what app fatigue means for educators in India](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) and [the four real alternatives to a personal coaching app](https://allcoaching.in/blog/personal-coaching-app-alternative).
 
 The test
 

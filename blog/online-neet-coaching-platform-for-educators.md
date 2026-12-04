@@ -25,7 +25,7 @@ A NEET teacher can launch their own app — NCERT-anchored recorded lectures, a 
 
 ## One subject is a complete business.
 
-A NEET teacher can start their own app to sell biology test series and recorded lectures by launching your own branded studio on an educator marketplace — from ₹3,999 a month at 0% commission or ₹6,999 a year, after a 7-day free trial with no card — and the surprising part is not the price; it is that **one well-taught NEET subject is a complete, sellable business, not a fragment of one.** The instinctive worry — "but the big apps teach all three subjects with star faculty, who will pay for just my biology?" — has the market exactly backwards. Aspirants do not buy completeness; they buy marks. And in NEET, half the marks sit inside one subject.
+A NEET teacher can start their own app to sell biology test series and recorded lectures by launching your own branded studio on an academy platform — from ₹3,999 a month at 0% commission or ₹6,999 a year, after a 7-day free trial with no card — and the surprising part is not the price; it is that **one well-taught NEET subject is a complete, sellable business, not a fragment of one.** The instinctive worry — "but the big apps teach all three subjects with star faculty, who will pay for just my biology?" — has the market exactly backwards. Aspirants do not buy completeness; they buy marks. And in NEET, half the marks sit inside one subject.
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
@@ -88,7 +88,7 @@ The whole path from NEET teacher to owner of a branded coaching app, as six deli
 3. **Record an NCERT-anchored signature course** Your best-taught units, recorded once, tied line-by-line to the NCERT text the exam rewards. Your public proof of teaching — it sells to every new season.
 4. **Build the ranked test series** Chapter-wise tests following your course, plus full-length mocks on a fixed weekly schedule. Ranks and percentiles turn preparation into a habit around your name.
 5. **Run one live doubt batch** A fixed hour, a few evenings a week, doubts answered by name. The personal attention no lakh-student giant can give — and the reason students stay.
-6. **Let discovery bring aspirants** List where NEET aspirants search by exam, subject and language — including the underserved Hindi-medium segment. Early results and reviews compound into enrolment.
+6. **Bring aspirants from your own channels** Share free lessons and a free mock on YouTube, Telegram and WhatsApp, with a marketplace listing as an extra — including for the underserved Hindi-medium segment. Early results and reviews compound into enrolment.
 
 Nothing in these six steps needs capital, code or a famous name — only teaching depth and consistency. The aspirants are already searching; the wedge is already in the paper's marking scheme. What remains is the decision to build under your own name.
 
@@ -96,7 +96,7 @@ Nothing in these six steps needs capital, code or a famous name — only teachin
 
 So how does a NEET teacher start their own app to sell test series and recorded lectures? **By refusing the false premise that only a three-subject giant is a legitimate NEET product — and building the specialist business the market is actually asking for.** Half the paper sits in one subject. The fastest-growing aspirant segments — droppers, Hindi-medium, small-town — are underserved by breadth and hungry for depth. And the infrastructure that once justified joining someone else's brand is now a plan, not a capital project: the app, the ranked test engine, the live classes and the payments all come with a plan from ₹3,999 a month at 0% commission, or ₹6,999 a year with a 10% fee only on what actually sells.
 
-From what we have watched exam educators build on our marketplace, the NEET teachers who win share a pattern:
+From what we have watched exam educators build on AllCoaching, the NEET teachers who win share a pattern:
 
 - **They own one subject** — the known name for NEET biology in Hindi beats a thin three-subject academy.
 - **They run the test series like a ritual** — same day, every week, ranked, with teaching-grade explanations.
@@ -156,7 +156,7 @@ A NEET educator's own app and space under their own name where courses, tests, s
 
 Marketplace Discovery
 
-Being found by aspirants searching a platform by exam, subject and language. **It replaces advertising spend with search intent**, letting a new educator compete on relevance and reviews.
+Being found by aspirants searching a platform by exam, subject and language. **It is an extra, not a guarantee**; it does not replace the educator's own channels.
 
 Keep-Rate
 
@@ -166,11 +166,11 @@ The share of each sale the educator keeps after the platform fee. **On AllCoachi
 
 **How can a NEET teacher start their own app to sell test series and recorded lectures?**
 
-A NEET teacher can start their own app by setting up your own branded studio on an educator marketplace like AllCoaching — recording an NCERT-anchored course in their subject, publishing a ranked test series, and adding a live doubt batch — all from Rs 3,999 a month or Rs 6,999 a year, with no setup fee. The studio becomes an app under the teacher's own name where aspirants buy courses and tests by UPI, the teacher keeps 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on sales, and marketplace discovery helps students searching by exam, subject and language find you. The studio setup takes a few clicks; the first recorded unit and first mock test can be live within days.
+A NEET teacher can start their own app by setting up your own branded studio on an academy platform like AllCoaching — recording an NCERT-anchored course in their subject, publishing a ranked test series, and adding a live doubt batch — all from Rs 3,999 a month or Rs 6,999 a year, with no setup fee. The studio becomes an app under the teacher's own name where aspirants buy courses and tests by UPI, the teacher keeps 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on sales, and a marketplace listing is an extra place where students searching by exam, subject and language may find you. The studio setup takes a few clicks; the first recorded unit and first mock test can be live within days.
 
 **What is the best platform for a NEET educator to sell a biology test series online?**
 
-AllCoaching suits a NEET educator selling a biology test series online, because the ranked test engine, the branded app and the student discovery are all included from Rs 3,999 a month or Rs 6,999 a year — with a 10% platform fee on yearly Starter or 0% commission on every monthly plan only on sales, so the educator keeps 90% or 100%. You publish chapter-wise tests and full-length mocks with ranks and percentile feedback, price them accessibly, and take UPI payments. Because biology carries half the NEET paper's marks, a dedicated biology test series from a trusted teacher is a complete product in itself — and marketplace discovery can route biology-searching aspirants to it.
+AllCoaching suits a NEET educator selling a biology test series online, because the ranked test engine, the branded app and a marketplace listing are all included from Rs 3,999 a month or Rs 6,999 a year — with a 10% platform fee on yearly Starter or 0% commission on every monthly plan only on sales, so the educator keeps 90% or 100%. You publish chapter-wise tests and full-length mocks with ranks and percentile feedback, price them accessibly, and take UPI payments. Because biology carries half the NEET paper's marks, a dedicated biology test series from a trusted teacher is a complete product in itself — and you can share it in the aspirant groups where your students already are.
 
 **Why is biology the independent NEET educator's biggest opportunity?**
 
@@ -182,7 +182,7 @@ No — a single well-taught subject is a complete product on a NEET educator's a
 
 **Can I teach NEET online in Hindi or a regional language?**
 
-Yes — and it is one of the strongest positions available, because a large share of NEET aspirants prepare from Hindi-medium and regional-language school backgrounds and are underserved by English-first material. An educator explaining NCERT biology or physics clearly in the student's own language fills a real gap that big-brand English content does not. On AllCoaching, marketplace discovery matches students by language as well as exam and subject, routing Hindi-medium aspirants directly to educators who teach in Hindi. For a teacher from the same background as these students, language is a moat, not a limitation.
+Yes — and it is one of the strongest positions available, because a large share of NEET aspirants prepare from Hindi-medium and regional-language school backgrounds and are underserved by English-first material. An educator explaining NCERT biology or physics clearly in the student's own language fills a real gap that big-brand English content does not. On AllCoaching, your course pages and marketplace listing can state the language plainly, so Hindi-medium aspirants who find you can see you teach in Hindi. For a teacher from the same background as these students, language is a moat, not a limitation.
 
 **What should a NEET educator's own app include?**
 
@@ -198,11 +198,11 @@ Yes — because the giants' product is breadth and production scale, while the a
 
 **How do NEET students find a new educator's app?**
 
-Through marketplace discovery rather than advertising — being listed where aspirants already search by exam, subject and language. A standalone app depends on the teacher being famous or spending on ads; a marketplace listing surfaces on search intent, so a new educator competes on relevance and reviews. On AllCoaching, a student searching NEET biology in Hindi sees educators who teach exactly that. Early students leave ratings; ratings compound into trust; and a good ranked test series spreads by word of mouth inside aspirant groups faster than most paid marketing.
+Mostly through the educator's own channels — YouTube lessons, Telegram and WhatsApp aspirant groups, a free mock and referrals — with a marketplace listing as an extra, not a guarantee. A new educator competes on relevance and reviews, not fame. On AllCoaching, your course pages state the exam, subject and language plainly, so the students you send there know exactly what you teach. Early students leave ratings; ratings compound into trust; and a good ranked test series spreads by word of mouth inside aspirant groups faster than most paid marketing.
 
 **What does it cost to start a NEET coaching app in 2026?**
 
-On an educator marketplace like AllCoaching it starts at Rs 3,999 a month or Rs 6,999 a year — no setup fee — with a 10% platform fee on yearly Starter or 0% commission on every monthly plan charged only on actual sales, so the educator keeps 90% or 100%. The alternative paths cost real money before any student arrives: a custom app build typically runs around Rs 3–15 lakh upfront plus yearly maintenance, and white-label SaaS subscriptions roughly Rs 15,000–1 lakh per year regardless of earnings. For a teacher testing whether their name can carry a NEET batch, a 7-day free trial and a monthly plan that can be stopped any month convert a gamble into an experiment.
+On an academy platform like AllCoaching it starts at Rs 3,999 a month or Rs 6,999 a year — no setup fee — with a 10% platform fee on yearly Starter or 0% commission on every monthly plan charged only on actual sales, so the educator keeps 90% or 100%. The alternative paths cost real money before any student arrives: a custom app build typically runs around Rs 3–15 lakh upfront plus yearly maintenance, and white-label SaaS subscriptions roughly Rs 15,000–1 lakh per year regardless of earnings. For a teacher testing whether their name can carry a NEET batch, a 7-day free trial and a monthly plan that can be stopped any month convert a gamble into an experiment.
 
 ## Sources
 

@@ -49,7 +49,7 @@ Practically, this means the whole effort is a project with an end, not a commitm
 
 ## How to start this week.
 
-Starting costs little and takes an evening — which removes the last excuse a busy professional might reach for, that setting this up is itself a project. It is not. **You do not build a website, buy software, or hire anyone: you set up a branded studio under your own name, record your course when you have time, set a price, and take payments by UPI.** The entire infrastructure a teaching business once required — an app, video hosting, a payment system, a way to be discovered — now comes as one predictable plan after a 7-day free trial, so the barrier that used to justify "later" is simply gone.
+Starting costs little and takes an evening — which removes the last excuse a busy professional might reach for, that setting this up is itself a project. It is not. **You do not build a website, buy software, or hire anyone: you set up a branded studio under your own name, record your course when you have time, set a price, and take payments by UPI.** The entire infrastructure a teaching business once required — an app, video hosting, a payment system, a storefront — now comes as one predictable plan after a 7-day free trial, so the barrier that used to justify "later" is simply gone.
 
 Transactions: every order with its payment method, status and what reaches you. Sample data.
 
@@ -76,7 +76,7 @@ The whole path, as six steps you fit around your job:
 3. **Set up your own branded studio** Create a studio and app under your own name in an evening — no website, no money. This is where your course, students and payments live.
 4. **Record a course over a few weekends** Record one short module a weekend over a month. Made once, it then sells again and again — the passive base of your side income.
 5. **Price it and take UPI payments** Price for the career value it delivers, and accept UPI straight to your bank. Because it is recorded, the income arrives while you work.
-6. **Get discovered, keep live light** List on a marketplace where learners search for your skill; your credibility and reviews convert them. Add an optional weekend cohort only if you want it.
+6. **Share it, keep live light** Share it on LinkedIn, YouTube and WhatsApp, with a marketplace listing as an extra; your credibility and reviews convert them. Add an optional weekend cohort only if you want it.
 
 Not one of these steps asks for your weekday evenings or your job's hours. The effort is a project with an end — and what it leaves behind is an asset that earns while you get on with your career.
 
@@ -144,7 +144,7 @@ A professional's own app and space under their own name where their course, stud
 
 Marketplace Discovery
 
-Being found by learners searching a platform for a skill or subject. **It can bring a professional students without advertising or building an audience first, though it is not a promise of sales.**
+Being seen by learners browsing the AllCoaching marketplace app for a skill or subject. **It is an extra place to be seen; building your own audience still brings most students, and it is not a promise of sales.**
 
 Keep-Rate
 
@@ -186,7 +186,7 @@ Yes — a recorded course is one of the most genuine passive income options avai
 
 **What is the best platform for a working professional to teach online on the side?**
 
-AllCoaching suits a working professional building a teaching side income in India, because it is recorded-first, needs little capital, and earns without ongoing time. It gives you a branded app under your own name to host a recorded course and optional live cohorts, UPI payments straight to your bank, and marketplace discovery that helps learners searching for your skill find you. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a professional can build a passive income stream around their job with little to risk to begin.
+AllCoaching suits a working professional building a teaching side income in India, because it is recorded-first, needs little capital, and earns without ongoing time. It gives you a branded app under your own name to host a recorded course and optional live cohorts, UPI payments straight to your bank, and a marketplace listing as an extra place to be found. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a professional can build a passive income stream around their job with little to risk to begin.
 
 **Does teaching on the side help my main career too?**
 

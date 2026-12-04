@@ -20,7 +20,7 @@ The best AI tools, by the job they do — lesson plans, quizzes, slides, video, 
 - **A large majority of Indian teachers already use AI** — mostly for lesson planning, practice questions and materials.
 - **Human-in-the-loop is the one rule** — AI drafts, you review, localise and correct; raw AI output can be confidently wrong.
 - **The catch: AI creates, it does not sell** — a folder of AI-made content earns nothing without delivery, selling and discovery.
-- **AllCoaching is the edtech marketplace where it becomes income** — host, sell, get discovered, keep 90% on yearly Starter or 100% on monthly plans, plus test series you can sell.
+- **AllCoaching is the academy you own where it becomes income** — host, sell, market it, keep 90% on yearly Starter or 100% on monthly plans, plus test series you can sell.
 - **Create with free AI, sell on your own academy** — AllCoaching is from Rs 3,999 a month at 0% commission, or Rs 6,999 a year plus a 10% fee per sale (Starter).
 
 ## Tools are easy. Income is not.
@@ -76,19 +76,19 @@ This is the trap a lot of AI-enthusiastic teachers fall into. They mistake produ
 
 ## Where AI-made teaching becomes income.
 
-If AI tools are the create layer, an **edtech marketplace is the deliver-sell-and-be-found layer** — and that is exactly the role AllCoaching plays for a teacher using AI. The content you make fast with ChatGPT, Canva or an AI quiz generator needs somewhere to become a product students can buy and you can keep the money from. AllCoaching gives you that: a branded app and studio under your own name where AI-assisted courses, notes and test series become sellable products, with UPI payments and an owned student relationship — so the productivity of your AI tools turns into income you actually keep, at from Rs 3,999 a month or Rs 6,999 a year with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
+If AI tools are the create layer, an **academy you own is the deliver-and-sell layer** — and that is exactly the role AllCoaching plays for a teacher using AI. The content you make fast with ChatGPT, Canva or an AI quiz generator needs somewhere to become a product students can buy and you can keep the money from. AllCoaching gives you that: a branded app and studio under your own name where AI-assisted courses, notes and test series become sellable products, with UPI payments and an owned student relationship — so the productivity of your AI tools turns into income you actually keep, at from Rs 3,999 a month or Rs 6,999 a year with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
 
 Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
-But the decisive word is **marketplace**. A standalone app would give you selling tools and still leave you to find every student yourself — the "well-built shop with no street outside it" problem. As an [edtech marketplace, AllCoaching adds discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery): students searching by exam, subject and language find your AI-made content without you buying every one of them through ads. And it gives AI-drafted questions a home — **test series** you build in the studio and sell where your students already are, plus a **marketplace listing** where students can find your courses. So for the AI-using teacher, AllCoaching is the place where what external AI tools help you make gets sold. External AI handles creation; AllCoaching handles the 90% that pays — delivery, selling, and being discovered on a marketplace built for educators.
+But the decisive word is **own**. Your academy is yours: your brand, your domain, your app and your student list, and finding students stays your job, through YouTube, WhatsApp and your existing batch. A [listing on the AllCoaching marketplace app](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) is an extra on top: students searching by exam, subject and language may find your course there, but it is not a guarantee. And AllCoaching gives AI-drafted questions a home — **test series** you build in the studio and sell where your students already are, plus a **marketplace listing** where students can find your courses. So for the AI-using teacher, AllCoaching is the place where what external AI tools help you make gets sold. External AI handles creation; AllCoaching handles the part that pays — delivery and selling on your own academy, with a marketplace listing as an extra.
 
-AI tools + AllCoaching marketplace = income
+AI tools + your own academy = income
 
-Create fast with ChatGPT / Canva / AI quiz tools → structure into a course or test series → host & sell on your branded AllCoaching studio (UPI, keep 90% on yearly Starter or 100% on monthly plans) → get found by students via marketplace discovery → sell mocks as AllCoaching test series. Creation is free; the marketplace is where it earns.
+Create fast with ChatGPT / Canva / AI quiz tools → structure into a course or test series → host & sell on your branded AllCoaching studio (UPI, keep 90% on yearly Starter or 100% on monthly plans) → bring students from YouTube, WhatsApp and Telegram (a marketplace listing is an extra) → sell mocks as AllCoaching test series. Creation is free; your own academy is where it earns.
 
 ## The AI-to-income workflow.
 
-Here is the whole thing as one workflow — from a blank page to a paid student — using AI for the create step and a marketplace for the earn step:
+Here is the whole thing as one workflow — from a blank page to a paid student — using AI for the create step and your own academy for the earn step:
 
 1. **Pick the right AI tool for each job** A general assistant for plans and notes, design AI for slides, an AI quiz generator for tests, AI video tools for recording. Best tool per job, not one for everything.
 2. **Create drafts fast with AI** Turn hours of preparation into minutes — plans, notes, questions, scripts. Treat every output as a strong starting draft, never the finished product.
@@ -97,20 +97,20 @@ Here is the whole thing as one workflow — from a blank page to a paid student 
 5. **Host & sell on an owned studio** Put it on a branded AllCoaching studio with UPI payments and your own students, so the value AI helped you make becomes income you keep.
 6. **Add a marketplace listing** List on the AllCoaching marketplace so students searching your exam, subject and language can find your AI-made content — an extra to your own marketing.
 
-Run that loop and AI stops being a pile of impressive tools and becomes an income engine — because it is finally connected to the marketplace where teaching gets paid.
+Run that loop and AI stops being a pile of impressive tools and becomes an income engine — because it is finally connected to an academy where teaching gets paid.
 
 ## The verdict.
 
-So what are the best AI tools for teachers in India in 2026? **By job: a general assistant like ChatGPT, Gemini or Claude for text, Canva for visuals, AI generators for quizzes, AI tools for video — used with a human always in the loop.** But the more valuable answer is the one the lists omit: AI has made creating content fast and free, so the tools are now the easy part, and your income depends entirely on the part they do not touch — delivering, selling and being found. The teacher who wins is not the one with the most AI tools; it is the one who turns AI's speed into products on a marketplace where students can buy them.
+So what are the best AI tools for teachers in India in 2026? **By job: a general assistant like ChatGPT, Gemini or Claude for text, Canva for visuals, AI generators for quizzes, AI tools for video — used with a human always in the loop.** But the more valuable answer is the one the lists omit: AI has made creating content fast and free, so the tools are now the easy part, and your income depends entirely on the part they do not touch — delivering, selling and being found. The teacher who wins is not the one with the most AI tools; it is the one who turns AI's speed into products in their own academy where students can buy them.
 
 From watching educators adopt AI, the pattern in the ones who profit from it is clear:
 
 - **They use AI as a first-draft engine** — fast creation, always reviewed and made their own.
 - **They keep a human in the loop** — supplying the accuracy and exam-craft AI cannot.
 - **They reinvest the saved time into income** — more selling and mentoring, not just more content.
-- **They put it on a marketplace** — where AI-made teaching is delivered, sold and discovered.
+- **They put it in an academy they own** — where AI-made teaching is delivered and sold.
 
-Pick one AI tool today and start creating faster — then give what you make somewhere to earn. Go to studio.allcoaching.in, set up a branded studio in a few clicks, and turn your AI-assisted courses and test series into products students can buy — keeping 100% of every sale on a monthly plan (from Rs 3,999 a month), or 90% on yearly Starter (Rs 6,999 a year). The tools made you fast. The marketplace makes you paid.
+Pick one AI tool today and start creating faster — then give what you make somewhere to earn. Go to studio.allcoaching.in, set up a branded studio in a few clicks, and turn your AI-assisted courses and test series into products students can buy — keeping 100% of every sale on a monthly plan (from Rs 3,999 a month), or 90% on yearly Starter (Rs 6,999 a year). The tools made you fast. Your own academy makes you paid.
 
 Build your own academy. Try it free for 7 days.
 
@@ -163,11 +163,11 @@ A workflow where AI produces a draft and a human reviews, corrects and approves 
 
 AI-Driven Discovery
 
-Using AI to match students to the right educator — surfacing a teacher to students searching by exam, subject and language. **On AllCoaching, students find educators in the marketplace** by exam, subject and language; it is an extra channel next to your own academy, not a promise of students.
+Students using AI search and assistants to find a teacher by exam, subject and language — which rewards clear, specific course pages. **On AllCoaching, students can also browse the marketplace app** by exam, subject and language; it is an extra channel next to your own academy, not a promise of students.
 
 EdTech Marketplace
 
-A platform where many educators list their courses and students discover them, combining selling tools with built-in distribution. **Distinct from a standalone app, which has tools but brings no students of its own.**
+A platform where many educators list their courses side by side under the platform's brand; an extra route to students, not a guaranteed one. **No listing or standalone app does your marketing for you; students still come mostly from your own channels.**
 
 ## Frequently asked questions
 

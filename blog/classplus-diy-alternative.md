@@ -175,7 +175,7 @@ The sales register: every order with invoice number and amount, ready to export 
 - **Your domain from day one.** Every plan connects your own domain, with a course page, SEO and checkout created when you save a course.
 - **A known exit.** If you stop, your academy goes offline at the end of the paid period and you get 30 days to export your content and data.
 
-Test series with all-India rank and percentile, an anti-cheat full-screen lock, branded certificates and bulk student import from Excel or Google Sheet are on every plan. More than 500 educators already sell on AllCoaching, and every plan starts with a 7-day free trial, no card needed. Full plan details are on the [pricing page](https://allcoaching.in/pricing).
+Test series with all-India rank and percentile, an anti-cheat screen lock in the app, branded certificates and bulk student import from Excel or Google Sheet are on every plan. More than 500 educators already sell on AllCoaching, and every plan starts with a 7-day free trial, no card needed. Full plan details are on the [pricing page](https://allcoaching.in/pricing).
 
 Build your own academy. Try it free for 7 days.
 

@@ -19,15 +19,15 @@ If you made your own coaching app and no students are downloading it, the fix is
 - **"No downloads" is two problems** — a discovery problem (nobody knows) and an adoption problem (nobody wants another install); each needs a different move.
 - **Stop leading with a download ask** — an app install is the highest-friction thing you can request from a student who hasn't seen you teach yet.
 - **Promotion has a ceiling** — it only reaches people who already follow you, and still routes them through the same install wall.
-- **Remove the install wall** — let students buy on the web or one shared app they already have, and willing students stop stalling.
-- **Add discovery** — a marketplace routes students who never heard of you, the one thing a private app can never do.
-- **From ₹3,999/mo or ₹6,999/yr on AllCoaching** — a branded studio inside a student marketplace, no setup fee, 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keep 90% or 100%.
+- **Remove the install wall** — let students buy on your academy website, with no install, and willing students stop stalling.
+- **Add discovery** — post on YouTube, WhatsApp and Instagram, set up your Google Business Profile and ask for referrals; a listing on the AllCoaching marketplace app is an optional extra, not a promise.
+- **From ₹3,999/mo or ₹6,999/yr on AllCoaching** — your own academy on your own domain with your own Android app, no setup fee, 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keep 90% or 100%.
 
 ## What to do first: separate the two problems.
 
 If you made your own coaching app and no students are downloading it, the first thing to do is stop treating "no downloads" as one problem — because it is two, and they have different fixes. **One is a discovery problem: almost nobody knows your app exists. The other is an adoption problem: the few who do know will not install yet another app.** Most newly launched coaching apps have both at once, which is why pouring effort into a single fix — more posting, a nicer design, one more reminder message — changes nothing. You are treating half a problem, and usually the wrong half.
 
-Here is the action that addresses both at the same time, stated up front so you have it before the reasoning: **stop asking students to download a standalone app, and instead put your teaching where students already are** — a marketplace that can bring students who never heard of you, reached through the web or one shared app so there is no separate install to climb. That single shift removes the discovery gap and the download barrier together. Across the educators who came to AllCoaching in 2026 with a freshly built, empty app, this reframe — from "how do I get downloads" to "how do I stop needing them" — is what turned the corner.
+Here is the action that addresses both at the same time, stated up front so you have it before the reasoning: **stop asking students to download a standalone app, and instead put your teaching where students already are** — your own academy website, which opens in the browser without an install, linked from the channels where your students already spend time. That shift removes the download barrier, and it gives every YouTube video, WhatsApp message and Instagram post a link a student can buy from. The reframe that matters is from "how do I get downloads" to "how do I stop needing them".
 
 The rest of this guide is a plan, not a lecture. It shows you how to tell which of the two problems is bigger, why the usual "just promote it more" advice runs into a wall, why the download step itself quietly kills your enrolments, and exactly what to do this week instead. If you also want the deeper structural diagnosis of why isolated apps stay empty, it is in [why is my coaching app not getting new students](https://allcoaching.in/blog/why-coaching-app-not-getting-students) — this guide is the action companion to that one.
 
@@ -37,53 +37,53 @@ Discovery and adoption are the two separate reasons no one downloads your app, a
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
-Almost every private coaching app has both, because a standalone app is structurally short on each. It has **no traffic of its own to solve discovery, and no low-friction front door to solve adoption** — every student must find the exact app and install it fresh. This is the same storage-without-a-street shape we unpack in [the EdTech marketplace and app-fatigue essay](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue); the difference here is that we are going to fix both with one move rather than diagnose them.
+Almost every private coaching app has both, because a standalone app is structurally short on each. It has **no traffic of its own to solve discovery, and no low-friction front door to solve adoption** — every student must find the exact app and install it fresh. This is the same storage-without-a-street shape we unpack in [the EdTech marketplace and app-fatigue essay](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue); the difference here is that we are going to give each half its own fix rather than only diagnose them.
 
-Write this down before you do anything else: **are more people not-knowing, or not-installing?** If it is not-knowing, you need discovery. If it is not-installing, you need to remove the install. A marketplace-backed studio gives you both — which is why it is the single fix for a two-part problem.
+Write this down before you do anything else: **are more people not-knowing, or not-installing?** If it is not-knowing, you need discovery. If it is not-installing, you need to remove the install. Discovery is work you do on your own channels; the install is something your platform can remove. Keep the two jobs separate and each gets easier.
 
 ## Why "just tell more people" runs out fast.
 
 The most common advice for an empty app — promote it harder, post more, message your contacts — runs into a hard ceiling, because promotion only reaches people who already follow you. **Your existing network is a fixed, finite pool: your current students, past students, and the people who already know your name.** You can work that pool harder and convert a few more, but you cannot promote your way to strangers who have never heard of you, because they are not on the receiving end of anything you post. Louder marketing to a small audience is still a small audience — this is the existing-network ceiling, and every app owner hits it within a few weeks.
 
-This is why "be more active on Instagram" or "make more reels" so often disappoints an app owner: content amplifies the reach you already have, it does not manufacture reach you do not. **To get students beyond your own network, something outside your network has to be sending them** — and a standalone app has no such thing attached to it. The owned-versus-rented and organic-versus-network-effect logic behind this is laid out in full in [digital marketing strategies to grow coaching enrolment](https://allcoaching.in/blog/digital-marketing-strategies-for-coaching-institutes-india).
+This is why "be more active on Instagram" or "make more reels" so often disappoints an app owner: content amplifies the reach you already have, it does not manufacture reach you do not. **To get students beyond your own network, you need channels that reach strangers** — YouTube and Google search, your Google Business Profile, referrals from current students and SEO pages on your own academy site — and each of them needs a link a stranger can act on without an install. The owned-versus-rented reach logic behind this is laid out in full in [digital marketing strategies to grow coaching enrolment](https://allcoaching.in/blog/digital-marketing-strategies-for-coaching-institutes-india).
 
 Question Often Asked
 
 ### I have a decent following on Instagram and YouTube — why aren't they downloading my app either?
 
-Because a follower and a downloader are separated by a wall most followers will not climb. A person watching your reel is one tap from more of your free content and many taps from your paid course inside a separate app they must find, install, and sign up for. **Followers are warm, but the install ask cools them fast**, and social platforms are built to keep them scrolling, not to hand them off to your app. A following helps — but only once the thing you are sending them to does not require a fresh download to enter. Point that same following at a web studio or one shared app, and the same people who ignored the install convert, because you have removed the step that was stopping them.
+Because a follower and a downloader are separated by a wall most followers will not climb. A person watching your reel is one tap from more of your free content and many taps from your paid course inside a separate app they must find, install, and sign up for. **Followers are warm, but the install ask cools them fast**, and social platforms are built to keep them scrolling, not to hand them off to your app. A following helps — but only once the thing you are sending them to does not require a fresh download to enter. Point that same following at your academy website, which opens with no install, and the same people who ignored the install convert, because you have removed the step that was stopping them.
 
 ## Why the download itself is the barrier.
 
 The download is not the goal you are failing to reach — it is the barrier that is failing you, and asking students to cross it is the mistake. **Installing a specific private app is the single highest-friction action in an educator's funnel**: a student has to want it enough to find the exact app among many similar names, spare the phone storage, tolerate another login, and do all of this before they have experienced a single minute of your teaching. Interest, which is fragile and time-sensitive, rarely survives that much friction. The student who told you "yes, I'll join" meant it — at the moment of interest, which passed before the install got done.
 
-The fix is not to make the wall easier to climb; it is to remove the wall. **When a student can reach your course on the web or through one shared app they already have, the install stops being a decision they have to make** — and the willing students who kept saying "later" convert, because there is no longer a "later" step to postpone. Removing the separate-install requirement is, for most app owners with a download problem, the single biggest jump in enrolments they make, the same friction-removal principle we apply to channel selling in [WhatsApp Channels for coaching educators](https://allcoaching.in/blog/whatsapp-channels-for-coaching-educators-india).
+The fix is not to make the wall easier to climb; it is to remove the wall. **When a student can reach your course on your academy website in the browser, the install stops being a decision they have to make** — and the willing students who kept saying "later" convert, because there is no longer a "later" step to postpone. Removing the separate-install requirement is, for most app owners with a download problem, the single biggest jump in enrolments they make, the same friction-removal principle we apply to channel selling in [WhatsApp Channels for coaching educators](https://allcoaching.in/blog/whatsapp-channels-for-coaching-educators-india).
 
 > Every extra step between a willing student and your teaching is a place to lose them, and a separate app install is the tallest step of all. You do not win by pushing more students up it — you win by taking it out of their way.
 
 ## The shift: sell where students already are.
 
-The move that fixes both problems is to sell where students already are, instead of asking them to come to an app only you know about. **That means two things at once: being discoverable on a platform that carries its own student traffic, and letting students buy without a fresh install** — through a web studio or one shared student app that many students already have on their phones. This is not abandoning your app; it is giving your teaching a front door with a street outside it and no lock on it, which a standalone private app has never had.
+The move that fixes both problems is to sell where students already are, instead of asking them to come to an app only you know about. **That means two things at once: being findable on the channels students already use, and letting students buy without a fresh install** — through your academy website in the browser, with no install, and your own app for students who want it. This is not abandoning your app; it is giving your teaching a front door with no lock on it, linked from the places your students already spend time, which a standalone private app has never had.
 
-Crucially, you keep everything that made you want your own app in the first place. **Your brand, your name, your students and your content stay yours** — the change is only the address, from a private app nobody can find or wants to install, to a branded studio that lives inside a marketplace and opens on the web. You get ownership and discovery together, rather than trading one for the other, the both-halves argument we make in [is it better to build your own app or join a marketplace](https://allcoaching.in/blogs/en/is-it-better-to-build-own-app-or-join-marketplace).
+Crucially, you keep everything that made you want your own app in the first place. **Your brand, your name, your students and your content stay yours** — the change is only the address, from a private app nobody can find or wants to install, to your own academy on your own domain that opens on the web, with your app still there for students who want it. You keep ownership and lose the install wall, the trade-off we weigh in [is it better to build your own app or join a marketplace](https://allcoaching.in/blogs/en/is-it-better-to-build-own-app-or-join-marketplace).
 
 Question Often Asked
 
-### If students buy through a shared app or the web, do I still get my own branded presence?
+### If students buy on the web instead of an app, do I still get my own branded presence?
 
-Yes — the shared app and web checkout are how students reach you with low friction, but what they reach is still your own branded studio, under your name, with your courses and your identity. A student searching a subject discovers you by name, enrols under your brand, and becomes your student, not the platform's. **The shared front door removes the install barrier; it does not remove your brand.** This is the difference between a marketplace that gives every educator their own branded home behind a common, low-friction entrance, and a big platform where students only ever see the platform's brand — a distinction we draw in [a personal brand for educators in India](https://allcoaching.in/blog/personal-brand-for-educators-india).
+Yes — web checkout is how students reach you with low friction, and what they reach is your own branded academy, under your name, with your courses and your identity. A student who finds you through your YouTube, WhatsApp or Google listing reaches you by name, enrols under your brand, and becomes your student, not the platform's. **The browser front door removes the install barrier; it does not remove your brand.** This is the difference between a platform that gives every educator their own branded academy on their own domain, and a big platform where students only ever see the platform's brand — a distinction we draw in [a personal brand for educators in India](https://allcoaching.in/blog/personal-brand-for-educators-india).
 
-## The fix: a studio inside a marketplace.
+## The fix: your own academy, no install needed.
 
-AllCoaching is built to make the download optional. You get an academy website on your own domain, where students can buy and study in any browser without installing anything, your own branded app for students who want one, and a listing in the AllCoaching student app, which students install once and use across many educators — so a willing student never has to install your app before buying, and the marketplace listing can add students who never heard of you. It does not remove the need to market; it removes the install step that was stopping the students you already reach. The economics behind why this beats a paid or "zero-commission" tool are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
+AllCoaching is built to make the download optional. **You get an academy website on your own domain, where students can buy and study in any browser without installing anything, and your own branded Android app for students who want one** (an iOS app too on Growth and Pro, after 30 days on the plan) — so a willing student never has to install your app before buying. A listing on the AllCoaching marketplace app is an optional extra that may help some searchers find you; it is not a promise of students. It does not remove the need to market; it removes the install step that was stopping the students you already reach. The economics behind why this beats a paid or "zero-commission" tool are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
 
-The model, stated plainly: **0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale**. On Starter the platform is paid **a 10% platform fee on paid sales only, so you keep 90%; on monthly plans the commission is 0%, so you keep 100%.** If your current app also charges you while getting no downloads, this removes that fixed cost at the same time it removes the download problem — you stop paying to keep an app no one is installing. Your own custom domain is included in every plan (from ₹3,999 a month or ₹6,999 a year), along with courses, tests, notes, student logins and an installable phone app; the Starter plan is the product, and both the marketplace discovery and the no-install front door are included in it.
+The model, stated plainly: **0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale**. On Starter the platform is paid **a 10% platform fee on paid sales only, so you keep 90%; on monthly plans the commission is 0%, so you keep 100%.** If your current app also charges you while getting no downloads, this removes that fixed cost at the same time it removes the download problem — you stop paying to keep an app no one is installing. Your own custom domain is included in every plan (from ₹3,999 a month or ₹6,999 a year), along with courses, tests, notes, student logins and an installable phone app; the no-install front door is part of every plan, Starter included.
 
 Question Often Asked
 
 ### What's the catch — how does the platform make money?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). **What does not exist: a setup fee, a sales limit, or any claim on your students and content.** The marketplace listing is an extra that can add students; it is not a promise of sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). **What does not exist: a setup fee, a sales limit, or any claim on your students and content.** The marketplace listing is an optional extra; it is not a promise of students or sales.
 
 ## Your this-week action plan.
 
@@ -93,23 +93,23 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 
 1. **Separate the two problems** Decide which is bigger: nobody knows your app exists (discovery) or people know but will not install it (adoption). Most new apps have both.
 2. **Stop leading with a download ask** An install request is the highest-friction thing you can ask; lead with the teaching and the result, and make reaching it not require a fresh install.
-3. **Move your teaching onto a marketplace-backed studio** Rebuild your courses on a branded studio that carries a shared student marketplace, so students can find you and buy without hunting for a private app.
-4. **Remove the install wall** Let students reach your courses on the web or through one shared student app they already have, so the sale no longer depends on a separate download.
+3. **Move your teaching onto your own academy website** Rebuild your courses in your own academy on your own domain, so every link you share opens a page where students can buy without hunting for and installing a private app.
+4. **Remove the install wall** Let students reach your courses on your academy website in the browser, with no install, so the sale no longer depends on a separate download.
 5. **Publish a free demo as the first thing a student sees** Release one free class, chapter or mock so a student experiences your teaching before any commitment — turning interest into enrolment instead of losing it at an install prompt.
-6. **Convert your existing contacts first, then let discovery add the rest** Move your current students and warm contacts across in the first week for early momentum, then add marketplace discovery, which can bring students you could not reach alone.
+6. **Convert your existing contacts first, then build discovery** Move your current students and warm contacts across in the first week for early momentum, then build discovery on your own channels: YouTube, Instagram, your Google Business Profile and referrals, with the marketplace listing as an optional extra.
 
 For the full cold-start sequence once your studio is live, the step-by-step is in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app). And if your app cost you lakhs to build, the honest accounting of what that bought is in [the white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
 
 ## The verdict.
 
-So — you made your own coaching app and no students are downloading it; what do you do? **Stop trying to win the download, and remove the need for it.** "No downloads" is a discovery problem and an adoption problem wearing one face, and the move that fixes both is to sell where students already are: a branded studio inside a marketplace, reached on the web or one shared app, so students who never heard of you find you and willing students never stall at an install. On AllCoaching that comes from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, keeps your brand, and pays you 100% of every sale on a monthly plan or 90% on yearly Starter. The app you built was never wrong — asking strangers to install it before they trusted you was. Give your teaching a front door people will actually walk through.
+So — you made your own coaching app and no students are downloading it; what do you do? **Stop trying to win the download, and remove the need for it.** "No downloads" is a discovery problem and an adoption problem wearing one face, and the move that fixes both is to sell where students already are: your own branded academy website, which opens without an install, so willing students never stall at an install, and you send people to it from YouTube, WhatsApp, Instagram and referrals. On AllCoaching that comes from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, keeps your brand, and pays you 100% of every sale on a monthly plan or 90% on yearly Starter. The app you built was never wrong — asking strangers to install it before they trusted you was. Give your teaching a front door people will actually walk through.
 
 From the educators who fixed an empty, un-downloaded app, the pattern is consistent:
 
 - **They stopped chasing downloads** — and removed the install from the path to their course.
-- **They stopped relying on their own network alone** — and let a marketplace add the strangers.
+- **They stopped relying on their own network alone** — and built search-led channels (YouTube, Google Business Profile, referrals) that reach strangers.
 - **They led with a free demo** — letting the teaching earn the commitment, in that order.
-- **They kept their brand** — gaining traffic and a low-friction door without giving up their name.
+- **They kept their brand** — gaining a low-friction door without giving up their name.
 
 The test fits in one sentence: can a willing student reach your course without installing anything new? If not, that is exactly what to fix first. Open studio.allcoaching.in, re-home one course this weekend, and give your students a door that opens.
 
@@ -140,7 +140,7 @@ Free to leave: export your data any time. If you stop, you get 30 days to export
 
 Discovery Problem
 
-The half of "no downloads" where new students never learn the app exists, because a standalone coaching app has no traffic of its own. **Fixed by being listed where students already search.**
+The half of "no downloads" where new students never learn the app exists, because a standalone coaching app has no traffic of its own. **Fixed by showing up where students already search: YouTube, Google, WhatsApp groups and referrals.**
 
 Adoption Problem
 
@@ -154,17 +154,17 @@ Existing-Network Ceiling
 
 The natural limit of promoting a standalone app: it can only reach people who already follow the educator, so **louder promotion cannot manufacture an audience the educator does not have.**
 
-One Shared App
+No-Install Checkout
 
-A single student app used across many educators on a marketplace, so a student installs once and reaches any educator — **removing the per-educator download a private app requires.**
+Buying and studying on an educator's own academy website in the browser, with no app to find or install first — **removing the per-educator download a private app requires; the educator's own app stays available for students who want it.**
 
-Marketplace Discovery
+Owned Reach
 
-Students finding an educator by searching an exam, subject or language on a shared platform that carries its own audience — **the source of new students a private app cannot generate.**
+Channels the educator controls and can point at their own academy — a YouTube channel, WhatsApp groups, Instagram, a Google Business Profile, referrals and SEO pages — **the main source of new students; a marketplace listing can add to it but does not replace it.**
 
 Owned Studio
 
-An educator's own branded app and web presence, holding their courses, students and brand. It provides identity and ownership but, on its own, no traffic — **which is why it is paired with a marketplace.**
+An educator's own branded app and web presence, holding their courses, students and brand. It provides identity and ownership but, on its own, no traffic — **which is why the educator pairs it with their own channels.**
 
 Keep-Rate
 
@@ -174,7 +174,7 @@ The share of each sale an educator keeps after the platform fee. **On AllCoachin
 
 **I made my own coaching app but no students are downloading it, what do I do?**
 
-Start by separating the two problems hiding inside "no downloads": a discovery problem, where students do not know your app exists, and an adoption problem, where students who do know will not install yet another app. The action that fixes both is to stop asking students to download a standalone app and instead place your teaching where students already are — on a marketplace-backed studio, so students discover you by subject and reach your courses on the web or through one shared app they already have. Your app was never the mistake; leading with a download request, and relying only on your own network to make it, was.
+Start by separating the two problems hiding inside "no downloads": a discovery problem, where students do not know your app exists, and an adoption problem, where students who do know will not install yet another app. The action that fixes both is to stop asking students to download a standalone app and instead place your teaching where students already are — on your own academy website, which opens without an install, linked from the channels you already use. Your app was never the mistake; leading with a download request, and relying only on your own network to make it, was.
 
 **Why is no one downloading my coaching app?**
 
@@ -182,31 +182,31 @@ No one downloads a private coaching app for two reasons, and usually both at onc
 
 **Is my coaching app a discovery problem or a download problem?**
 
-It is almost always both, and naming which is bigger tells you what to fix first. A discovery problem means new students never learn you exist — fixed by being listed where students search, which a marketplace supplies. An adoption problem means people who know about you will not install a separate app — fixed by removing the install step, letting them buy on the web or one shared app. A private coaching app suffers from both because it has neither its own traffic nor a low-friction way in.
+It is almost always both, and naming which is bigger tells you what to fix first. A discovery problem means new students never learn you exist — fixed by showing up where students search: YouTube, Google, Instagram, WhatsApp groups and referrals. An adoption problem means people who know about you will not install a separate app — fixed by removing the install step, letting them buy on your academy website, with no install. A private coaching app suffers from both because it has neither its own traffic nor a low-friction way in.
 
 **How do I get students to download my coaching app?**
 
-The more useful question is how to get students, not how to get downloads — because the download is a barrier you are better off removing than pushing people through. Every step between interest and access loses students, and a fresh app install is the biggest of those steps. Instead of spending effort convincing students to cross that barrier, sell where the barrier does not exist: a studio students reach on the web or through one shared app, so the download stops being the thing standing between a willing student and your course.
+The more useful question is how to get students, not how to get downloads — because the download is a barrier you are better off removing than pushing people through. Every step between interest and access loses students, and a fresh app install is the biggest of those steps. Instead of spending effort convincing students to cross that barrier, sell where the barrier does not exist: an academy website students open in the browser, so the download stops being the thing standing between a willing student and your course.
 
 **Can I sell my courses without making students download an app?**
 
-Yes — and for most educators with a download problem, this is the single biggest fix. A student can reach your courses through a web studio or one shared student app that many students already have, so buying does not depend on installing your specific private app. Removing that separate-install requirement can recover some of the willing students who said they would join and then never got around to downloading, because there is no longer anything to get around to.
+Yes — and for most educators with a download problem, this is the single biggest fix. A student can reach your courses through your academy website in the browser, with no install, so buying does not depend on installing your specific private app. Removing that separate-install requirement can recover some of the willing students who said they would join and then never got around to downloading, because there is no longer anything to get around to.
 
-**Should I promote my coaching app more, or move to a marketplace?**
+**Should I promote my coaching app more, or remove the install step first?**
 
-Promoting a standalone app harder rarely works, because promotion only reaches people who already follow you and still routes them through the same install wall. Moving to a marketplace fixes the two things promotion cannot: it gives you discovery among students who never heard of you, and it removes the download step that stalls the ones who did. Promotion is worth doing on top of a channel that already converts — it is an expensive substitute for one that does not, which is what a private app with no downloads is.
+Promoting a standalone app harder rarely works, because promotion only reaches people who already follow you and still routes them through the same install wall. Removing the install step fixes what promotion cannot: when your posts link to your own academy website, interested students can buy in the browser instead of stalling at a download. Then add search-led channels (YouTube, Google Business Profile, referrals) to reach students who never heard of you. Promotion is worth doing on top of a channel that already converts — it is an expensive substitute for one that does not, which is what a private app with no downloads is.
 
-**Will I lose my own app or brand if I move to a marketplace platform?**
+**Will I lose my own app or brand if I move to a platform like AllCoaching?**
 
-No — on an educator-first marketplace you keep your own branded studio, your name, your students and your content; the marketplace adds discovery and removes the install wall without replacing your identity. Students still enrol under your brand and the relationship stays yours. You are not giving up the app you wanted — you are giving it the traffic and the low-friction front door it never had on its own.
+No — on AllCoaching you keep your own branded academy, your own domain, your own Android app, your name, your students and your content; the browser front door removes the install wall without replacing your identity. Students still enrol under your brand and the relationship stays yours. You are not giving up the app you wanted — you are giving it the low-friction front door it never had on its own.
 
 **What does it cost to switch to a platform like AllCoaching?**
 
-Plans from Rs 3,999 a month or Rs 6,999 a year, renewing annually — no separate setup fee and no card required just to sign up. The platform takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the educator keeps 90% or 100%. If your current app also charges you a monthly or annual fee while getting no downloads, moving to a marketplace-backed studio replaces that bill at the same time it removes the download problem, so you stop paying to keep an app no one is installing.
+Plans from Rs 3,999 a month or Rs 6,999 a year, renewing annually — no separate setup fee and no card required just to sign up. The platform takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the educator keeps 90% or 100%. If your current app also charges you a monthly or annual fee while getting no downloads, moving to your own academy on AllCoaching replaces that bill at the same time it removes the download problem, so you stop paying to keep an app no one is installing.
 
 **How do I get my first students this week?**
 
-Move your existing contacts across first, then let discovery add the rest. In the first week, rebuild one course on a marketplace-backed studio, publish a free demo, and invite your current students and warm contacts to a front door that needs no separate install — that converts the people already inclined to join. Then marketplace discovery can add students who searched your subject and never knew your name, which is the flow a standalone app could never produce. Early momentum comes from your network; durable growth comes from discovery.
+Move your existing contacts across first, then build discovery. In the first week, rebuild one course on your own academy website, publish a free demo, and invite your current students and warm contacts to a front door that needs no separate install — that converts the people already inclined to join. Then build discovery on your own channels — YouTube, Instagram, your Google Business Profile and referrals — with the AllCoaching marketplace listing as an optional extra, not a promise. Early momentum comes from your network; durable growth comes from channels you own.
 
 ## Sources
 

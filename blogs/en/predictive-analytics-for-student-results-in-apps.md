@@ -231,7 +231,7 @@ Eight diagnostic prompts. If most of your answers point to "use a platform that 
 
 +
 
-**Either — but first, fix discovery**Prediction lifts the students you already have; it does not find new ones. [Being discoverable on a platform with traffic and in AI search](https://allcoaching.in/blogs/en/how-to-optimize-coaching-website-for-ai-agents) decides whether you have a cohort worth analysing at all.
+**Either — but first, fix discovery**Prediction lifts the students you already have; it does not find new ones. [Being discoverable on your own channels and in AI search](https://allcoaching.in/blogs/en/how-to-optimize-coaching-website-for-ai-agents) decides whether you have a cohort worth analysing at all.
 
 ## Playbook — pilot an early-warning system in 30 days.
 

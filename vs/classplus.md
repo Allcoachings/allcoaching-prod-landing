@@ -119,7 +119,7 @@ Classplus column: only what its own website lists. AllCoaching column: what ever
 | **Own app** | Android app, as listed | Your own white-label Android app (iOS app on Growth and Pro, after 30 days), every plan |
 | **Live classes** | Unlimited, as listed | Unlimited on YouTube Live or Zoom on every plan, plus built-in live classroom hours (20–90 a month monthly, 5–15 yearly) |
 | **Storage** | Unlimited, as listed | Fair-use limits shown in the studio |
-| **Finding students** | "A.I. powered leads", as listed | Listing on the AllCoaching marketplace, where students on Android, iOS and web discover courses |
+| **Finding students** | "A.I. powered leads", as listed | Your own marketing (YouTube, WhatsApp, Instagram, referrals), plus an optional AllCoaching marketplace listing as an extra |
 
 Classplus: [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 27 November 2026 · AllCoaching: [/pricing](https://allcoaching.in/pricing)
 
@@ -155,7 +155,7 @@ AllCoaching suits you when
 
 - You are **starting or growing** and don't want to pay ₹29,999 before you earn.
 - You want to **try it free for 7 days** and build it yourself, with no sales call.
-- You want your academy **on your own domain** plus a marketplace where students can find you.
+- You want your academy **on your own domain** plus an optional marketplace listing as an extra.
 - You want to **keep 100% of each sale** on a monthly plan with no lock-in, or a low yearly price while you start.
 - You want **every fee published** before you pay anything.
 
@@ -217,7 +217,7 @@ On published prices, once your sales pass about ₹2.3 lakh a year. At that poin
 
 **What does AllCoaching include that the Classplus price does not mention?**
 
-Every AllCoaching plan includes your own connected domain, a 7-day free trial, and a listing on the AllCoaching marketplace, where students on the AllCoaching app can find your courses. To be fair, Classplus lists unlimited storage, while AllCoaching storage is 512 GB to 3 TB by plan. Both offer unlimited live classes, AllCoaching through YouTube Live, and AllCoaching adds your own iOS app on Growth (from ₹5,999 a month) and Pro, after 30 days.
+Every AllCoaching plan includes your own connected domain, a 7-day free trial, and an optional listing on the AllCoaching marketplace app, an extra on top of your own marketing, not a guarantee of students. To be fair, Classplus lists unlimited storage, while AllCoaching storage is 512 GB to 3 TB by plan. Both offer unlimited live classes, AllCoaching through YouTube Live, and AllCoaching adds your own iOS app on Growth (from ₹5,999 a month) and Pro, after 30 days.
 
 **What should I ask Classplus before paying?**
 

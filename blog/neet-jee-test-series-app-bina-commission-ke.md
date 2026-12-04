@@ -69,7 +69,7 @@ Structural point yeh hai: **aapka kharcha published hai — yearly plan par chho
 
 AllCoaching ka model, bina kisi adornment ke: **published plan price, do tareeke.** Monthly plans (₹3,999, ₹5,999 ya ₹7,999 mahina) par 0% commission — har sale ka 100% aapka, koi lock-in nahi. Ya yearly plans (₹6,999, ₹12,999 ya ₹24,999 saal) jisme har sale par 10%, 7.5% ya 5% fee lagti hai. Saare prices GST ke bina hain, aur shuru me 7 din ka free trial hai, card ki zaroorat nahi. Aapka branded test-series app — sectional tests, full mocks, PYQ bank, detailed solutions, UPI checkout, student CRM — har plan me included hai, saath me apna custom domain, koi setup fee nahi. Live classes YouTube Live ya Zoom par unlimited hain; built-in live classroom ke har plan me monthly ghante hain.
 
-Do cheezein hamesha aapke side rehti hain. **Ownership:** aapke questions, aapke solutions, aapke students ka data aapka hi rehta hai — platform sirf engine aur discovery deta hai, kabhi craft par claim nahi karta. **Discovery:** jo students aapko YouTube, search ya marketplace listing se dhoondhte hain, woh aapke naam se aapko jaante hain, aggregator ke naam se nahi. Pehla batch build karne ka cold-start method [pehle 500 students laane ke guide](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) me hai.
+Do cheezein hamesha aapke side rehti hain. **Ownership:** aapke questions, aapke solutions, aapke students ka data aapka hi rehta hai — platform sirf engine deta hai, kabhi craft par claim nahi karta. **Discovery:** jo students aapko YouTube, search ya marketplace listing se dhoondhte hain, woh aapke naam se aapko jaante hain, aggregator ke naam se nahi. Pehla batch build karne ka cold-start method [pehle 500 students laane ke guide](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) me hai.
 
 Question Often Asked
 
@@ -88,7 +88,7 @@ In the student app: the timed test, the result with rank and percentile, and the
 3. **Full-length mocks with All India rank banayein** Exam-pattern ke full mocks with negative marking aur rank, taaki har attempt real exam jaisa lage.
 4. **PYQ bank add karein** Pichle saalon ke actual questions ko organize karein — students isse sabse zyada value dete hain.
 5. **Detailed solutions likhein** Har question ka step-by-step solution — yahi aapki teaching ka asli proof hai.
-6. **UPI on karein, discovery se students laayein** Payment on karke automatic payouts set karein, aur marketplace listing se NEET/JEE search karne wale students tak pahunchein.
+6. **UPI on karein, apne channels se students laayein** Payment on karke automatic payouts set karein, aur YouTube, Telegram aur WhatsApp par free test share karke students tak pahunchein.
 
 Recording ya explanation-video setup ke liye budget guide [ghar se online teaching ke liye budget studio setup](https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching) me hai.
 
@@ -154,9 +154,9 @@ Branded Test Series
 
 Ek test series jo educator ke apne naam aur brand ke saath bikti hai, na ki kisi aggregator ya marketplace ke naam se — **student seedha educator ko trust karta hai.**
 
-Marketplace Discovery
+Marketplace Listing
 
-AllCoaching ka system jisse NEET ya JEE search karne wale students educator ko organically dhoondte hain, **unke apne naam se, bina paid ads ke.**
+AllCoaching marketplace app par aapki test series ki optional listing, **aapke apne naam se; yeh ek extra hai, students ki guarantee nahi.**
 
 Keep-Rate
 
@@ -178,7 +178,7 @@ Haan. Dono exams alag subjects test karte hain (NEET: Biology/Physics/Chemistry,
 
 **All India rank kaise kaam karta hai ek independent teacher ke test series me?**
 
-Jab aapke test series ke sabhi students ek hi full-length mock attempt karte hain, system unki marks ke hisaab se ek rank list generate karta hai — jaise ek real exam me hota hai. Yeh rank sirf aapke apne enrolled students ke beech hoti hai, lekin agar aapka series enough students tak pahunchta hai (jaise marketplace discovery se), yeh ek meaningful comparative signal banta hai jo students ko apni exam-readiness samajhne me madad karta hai.
+Jab aapke test series ke sabhi students ek hi full-length mock attempt karte hain, system unki marks ke hisaab se ek rank list generate karta hai — jaise ek real exam me hota hai. Yeh rank sirf aapke apne enrolled students ke beech hoti hai, lekin agar aapka series enough students tak pahunchta hai (jaise YouTube, Telegram aur referrals se), yeh ek meaningful comparative signal banta hai jo students ko apni exam-readiness samajhne me madad karta hai.
 
 **Kya mujhe naya content banana padega ya purane questions use kar sakta hu?**
 
@@ -188,9 +188,9 @@ Aapke apne banaye hue sectional tests, mock papers aur solutions poori tarah aap
 
 Rs 3,999/mahina (monthly Starter, 0% commission) ya Rs 6,999/saal (yearly Starter, har sale par 10%) se shuru, GST alag; koi setup fee nahi, 7 din ka free trial, card ki zaroorat nahi. Aap 90–100% rakhte hain. Illustratively — promise nahi — Rs 499 ka test series 300 students ko becha jaaye to lagbhag Rs 1.5 lakh collect hote hain: yearly Starter par 10% fee aur Rs 6,999 plan ke baad lagbhag Rs 1.28 lakh aapka rehta hai.
 
-**Marketplace discovery se NEET/JEE students kaise milte hain?**
+**NEET/JEE test series ke liye students kaise milte hain?**
 
-Jab students NEET ya JEE test series apni language ya exam ke hisaab se search karte hain, AllCoaching ka marketplace unhe aapke jaisi series padhane wale teachers tak route karta hai — aapke naam se, kisi aggregator ke naam se nahi. Ek free sectional test proof ki tarah kaam karta hai: student pehle aapke solutions ki quality dekhta hai, phir full series ke liye pay karta hai.
+Students aapke apne channels se aate hain — YouTube par solved PYQs, Telegram aur WhatsApp groups, aur purane students ke referrals; AllCoaching marketplace app par listing sirf ek extra hai, guarantee nahi. Ek free sectional test proof ki tarah kaam karta hai: student pehle aapke solutions ki quality dekhta hai, phir full series ke liye pay karta hai.
 
 **Kya main sirf test series bech sakta hu, live classes ke bina?**
 

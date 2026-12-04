@@ -142,7 +142,7 @@ AllCoaching suits you when
 - You **teach online** and want your own academy: website, app, courses and tests.
 - You want to **see every price before you talk to anyone**.
 - You want to **try it free for 7 days** and build it yourself.
-- You want a **marketplace where students can find you**.
+- You want a **marketplace listing as an extra** on top of your own channels.
 
 Switching, step by step
 

@@ -86,7 +86,7 @@ The cleanest way to make this concrete is to compare what each layer can and can
 | Access control / login | ✕ | ✓ | Paid content must be gated |
 | Native UPI / card checkout | ✕ | ✓ | DM-and-UPI does not scale |
 | You keep student data | ✕ | ✓ | Repeat sales need an owned list |
-| Discovery to non-followers | ✓ | Marketplace | Reels reach + marketplace buyers |
+| Discovery to non-followers | ✓ | Listing (extra) | Reels reach; a listing is only an extra |
 | Survives an account ban | ✕ | ✓ | Your asset must outlive the feed |
 
 Two cards make the trade obvious — what Instagram quietly costs you, and what an owned app gives back:
@@ -107,7 +107,7 @@ Reels into an owned app
 - Content gated behind a student login
 - An owned list that survives any algorithm
 
-Crucially, the owned app does not give up discovery either. It adds a second reach engine alongside Reels — **marketplace discovery, where aspirants already searching for your subject are matched to your studio** — so your income stops depending on going viral every week. That structural advantage is explained in [how the AllCoaching marketplace model solves discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+The owned app does not replace Reels for reach. It can add a small extra alongside them — **a marketplace listing, where students browsing your subject may come across your studio** — but your income still depends on your own posting, so build a steady habit rather than chasing virality. Why a listing helps but never replaces your own reach is explained in [how the AllCoaching marketplace listing fits in](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
 
 ## The Reels-to-sale funnel.
 
@@ -269,9 +269,9 @@ If your audience lives only on Instagram, yes — a ban or a quiet shadowban can
 
 On AllCoaching a branded app and course hosting start at ₹3,999 a month or ₹6,999 a year — no setup fee. The platform cost is the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the educator keeps 90% or 100% of what Reels viewers pay. That removes the usual reason educators delay leaving Instagram for an owned platform.
 
-**How do Reels and a marketplace work together to drive sales?**
+**How do Reels and a marketplace listing work together?**
 
-Reels create discovery from your own effort, while a marketplace creates discovery from the platform's effort — and the two compound. Reels bring followers to your app, and marketplace discovery can bring extra buyers who are already searching for your subject, so your income does not depend on going viral every week. Owning the app is what lets both engines feed the same student list.
+Reels bring followers to your app through your own effort; a marketplace listing is a small extra place where students browsing your subject may come across you, never a guaranteed source of buyers. Most sales will still come from your Reels, link in bio and WhatsApp follow-up. Owning the app is what lets every route feed the same student list.
 
 ## Sources
 

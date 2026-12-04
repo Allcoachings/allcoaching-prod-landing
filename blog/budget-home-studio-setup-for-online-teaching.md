@@ -21,7 +21,7 @@ The **exact ₹15,000 home studio** Indian teachers actually need to start teach
 - **3-tier upgrade path** — Tier 1 Starter (₹15K), Tier 2 Growth (₹35K with upgraded mic + larger pen tablet + LED panel), Tier 3 Pro (₹1L with broadcast mic + DSLR + soundproofing). **Most educators stay at Tier 1 successfully for 2–3 years**.
 - **The free software stack covers everything** — OBS Studio (recording + live), Audacity (audio editing), Zoom or Google Meet (live classes), Canva (slides), DaVinci Resolve (video editing). Zero software cost in Year 1.
 - **5 common mistakes drain ₹40,000–₹1,50,000 of budget** — buying a DSLR before a good mic, splurging on a green screen, over-investing in pen tablet upgrades, paying for premium video editing software, buying studio-grade backdrops instead of plain walls.
-- **The harder problem is finding students, not building a studio** — once the ₹15K kit is in place, AllCoaching's marketplace can show the content to relevant students without further capital. Studio readiness + marketplace listing = the minimum viable launch in 2026.
+- **The harder problem is finding students, not building a studio** — once the ₹15K kit is in place, sharing on YouTube, WhatsApp and community groups is what puts the content in front of students. Studio readiness + a sharing plan = the minimum viable launch in 2026.
 
 ## Why most teachers overspend on equipment.
 
@@ -98,7 +98,7 @@ Yes — and this is the path we recommend most often to first-time educators on 
 
 ## The free software stack.
 
-Your entire production workflow can run on free, professional-grade software. Spend the saved money on a better microphone or a marketplace listing.
+Your entire production workflow can run on free, professional-grade software. Spend the saved money on a better microphone or your first month's plan.
 
 1. **For recording & streaming. OBS Studio (free, all platforms)** The industry standard for live streaming and high-quality recording. Configure scenes for your slide view, camera view, and writing tablet view — switch between them mid-class with one keypress. Outputs MP4 directly; no separate encoder required.
 2. **For audio cleanup. Audacity (free)** Remove background hum, equalise voice, normalise loudness, and trim silences. Five minutes of Audacity post-processing turns a Tier 1 mic into a Tier 2 mic.
@@ -108,7 +108,7 @@ Your entire production workflow can run on free, professional-grade software. Sp
 
 ## From studio ready to student ready.
 
-A ₹15,000 studio means nothing if no student ever sees what you record. The harder half of online teaching is not the equipment — it is the discovery. India has **over 250 million school-going students and roughly 580 million people in the 5–24 age bracket, the largest such cohort of any country in the world**[2] — the audience exists in overwhelming numbers, yet most Indian teachers spend years building a perfect setup and never solve student acquisition because they are publishing into an isolated personal app where no learner is searching. If your acquisition plan still leans on ads, the breakdown of why marketplace discovery beats paid acquisition lives in the guide on how to [get the first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
+A ₹15,000 studio means nothing if no student ever sees what you record. The harder half of online teaching is not the equipment — it is the discovery. India has **over 250 million school-going students and roughly 580 million people in the 5–24 age bracket, the largest such cohort of any country in the world**[2] — the audience exists in overwhelming numbers, yet most Indian teachers spend years building a perfect setup and never solve student acquisition because they publish without a plan to bring learners to what they record. If your acquisition plan still leans on ads, the breakdown of what brings students without ads lives in the guide on how to [get the first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
 
 Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
@@ -124,7 +124,7 @@ Question Often Asked
 
 ### How quickly does the ₹15,000 studio setup actually pay back for an Indian educator in 2026?
 
-As a structural pattern, the ₹15,000 starter studio is built to pay back within the first weeks of marketplace listing for educators who follow the 10-posts-plus-10-videos launch sequence. **The math: ₹15,000 equipment / ₹2,000 average course ticket = 7.5 paying students to break even on equipment alone.** Cross 7–10 paying students — a realistic first-month target on the marketplace path — and the equipment cost is recovered before the first month's WhatsApp messaging credits are billed. The studio investment is the smallest financial commitment in the launch sequence; the harder commitment is the operational discipline to actually publish 10 posts + 10 videos in the first 7 days. **Educators who recover the ₹15,000 fastest are the ones who published before perfecting** — launched-imperfect outperforms unlaunched-perfect by an infinite margin.
+As a structural pattern, the ₹15,000 starter studio is built to pay back within the first weeks of launch for educators who follow the 10-posts-plus-10-videos launch sequence. **The math: ₹15,000 equipment / ₹2,000 average course ticket = 7.5 paying students to break even on equipment alone.** Cross 7–10 paying students — an illustrative first-month target if you already have an audience — and the equipment cost is recovered before the first month's WhatsApp messaging credits are billed. The studio investment is the smallest financial commitment in the launch sequence; the harder commitment is the operational discipline to actually publish 10 posts + 10 videos in the first 7 days. **Educators who recover the ₹15,000 fastest are the ones who published before perfecting** — launched-imperfect outperforms unlaunched-perfect by an infinite margin.
 
 Build your own academy. Try it free for 7 days.
 

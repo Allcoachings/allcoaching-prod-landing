@@ -100,7 +100,7 @@ for i, (t, you, auto, ic) in enumerate(blocks):
     b += f'<line x1="{x + 30}" y1="{y + 260}" x2="{x + 320}" y2="{y + 260}" stroke="{LINE}" stroke-width="2"/>'
     b += eyebrow(x + 30, y + 296, 'Runs on its own', MUTED)
     b += text(x + 30, y + 328, auto, 19, INK, 500)
-b += text(60, H - 28, 'On AllCoaching the iOS app is included on Pro monthly and every yearly plan.', 16, MUTED)
+b += text(60, H - 28, 'On AllCoaching the iOS app is included on Growth and Pro, after 30 days.', 16, MUTED)
 b += signature(W, H)
 save('building-blocks', svg(W, H, b, 'Six no-code building blocks of an online academy: template, brand, course builder, payments, domain and app'))
 
@@ -158,7 +158,7 @@ for i, (t, fix) in enumerate(nope):
     b += arrow(f'M598 {y + 48} H 652', BLUE, 3)
     b += white_panel(670, y, 490, 96, 22)
     b += check_row(702, y + 56, fix, 22)
-b += text(60, H - 28, 'iOS app on AllCoaching Pro or yearly. Payment gateway verification still needs your PAN and bank details.', 16, MUTED)
+b += text(60, H - 28, 'iOS app on AllCoaching Growth and Pro, after 30 days. Payment gateway verification still needs your PAN and bank details.', 16, MUTED)
 b += signature(W, H)
 save('dont-need', svg(W, H, b, 'What you do not need to create an online academy: a developer, a server, WordPress plugins, payment code, a separate video host or app code'))
 

@@ -35,7 +35,7 @@ The best zero-commission platform depends on your sales. A 0% plan suits an educ
 | If you | Pick | Why |
 | --- | --- | --- |
 | Your academy is mostly DRM-protected test series | **Learnyst Professional** | 0% fees; ₹8,099/month billed annually (₹97,188/yr), taxes extra |
-| You want 0% with your own website and apps | **AllCoaching monthly** | 0% commission from ₹3,999/month + GST; iOS app on Pro (₹7,999) |
+| You want 0% with your own website and apps | **AllCoaching monthly** | 0% commission from ₹3,999/month + GST; iOS app on Growth and Pro, after 30 days |
 | You sell to students abroad in dollars | **Kajabi, Thinkific, Teachable** | 0% platform fee plans in US dollars; processing fees apply |
 | You sell less than about ₹4 lakh a year | **AllCoaching Starter** | ₹6,999/yr + 10%; costs less than any 0% plan |
 
@@ -296,7 +296,7 @@ Compare totals, not percentages. On published prices, AllCoaching Starter monthl
 
 ### Large academy (above ₹18 lakh a year)
 
-A 0% plan now costs less than a percentage. Compare the fixed price and what it includes: AllCoaching's monthly plans (₹3,999 or ₹5,999 a month) include your own website and Android app, and Pro (₹7,999 a month) adds the iOS app, on your own developer accounts, with no lock-in on monthly billing; Learnyst Professional (₹97,188 a year billed annually) suits DRM test series. Weigh whose developer account publishes your app.
+A 0% plan now costs less than a percentage. Compare the fixed price and what it includes: AllCoaching's monthly plans (₹3,999 or ₹5,999 a month) include your own website and Android app, Growth and Pro add the iOS app after 30 days, on your own developer accounts, with no lock-in on monthly billing; Learnyst Professional (₹97,188 a year billed annually) suits DRM test series. Weigh whose developer account publishes your app.
 
 ### Educator selling internationally
 

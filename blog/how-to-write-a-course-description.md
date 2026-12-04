@@ -106,7 +106,7 @@ Replace adjectives with counts. Numbers shown are illustrative.
 
 ### For exam courses
 
-Exam students compare syllabus, tests and validity first. Write the syllabus as plain-text chapters, not an image, and say how many tests there are, whether they are timed and what students see after each. On AllCoaching, test series include auto-grading, all-India rank and percentile, a full-screen anti-cheat lock and random question order, so those are fair to list when your course uses them.
+Exam students compare syllabus, tests and validity first. Write the syllabus as plain-text chapters, not an image, and say how many tests there are, whether they are timed and what students see after each. On AllCoaching, test series include auto-grading, all-India rank and percentile, an anti-cheat screen lock in the app and random question order, so those are fair to list when your course uses them.
 
 ### For skill courses
 

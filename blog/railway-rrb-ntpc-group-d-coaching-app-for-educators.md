@@ -71,7 +71,7 @@ AllCoaching's model, without adornment: the base is one predictable plan. Your b
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
-Two things stay on your side of the line. **Ownership:** your question bank, your explanations and your student relationships remain yours — the platform supplies the engine and the discovery, never a claim on the craft. **Discovery:** aspirants searching RRB, NTPC, Group-D and their language are routed to you by name, and because this pool is so large, discovery volume here can meaningfully exceed what a boutique exam niche ever generates. The cold-start mechanics of a first cohort are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
+Two things stay on your side of the line. **Ownership:** your question bank, your explanations and your student relationships remain yours — the platform supplies the engine and the tools, never a claim on the craft. **Discovery:** bringing aspirants searching RRB, NTPC, Group-D in their language is your job, through free mocks, YouTube and Telegram, with a marketplace listing as an extra; because this pool is so large, that effort can reach more aspirants than a boutique exam niche ever offers. The cold-start mechanics of a first cohort are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
 
 Question Often Asked
 
@@ -88,7 +88,7 @@ Because the studio costs one predictable annual fee and the question craft alrea
 3. **Build full-length mocks with ranks** CBT-pattern full mocks with negative marking and all-India ranks, mirroring the real exam's multi-stage structure.
 4. **Add a PYQ bank** Organise previous-year questions from past RRB cycles — the section aspirants search for first.
 5. **Price for volume, in Hindi and regional languages** Set an accessible price point and offer content in the language your aspirants actually study in.
-6. **Publish a free mock and get discovered** One full mock free as proof of quality, then the series listed so aspirants searching RRB, NTPC or Group-D find you by name.
+6. **Publish a free mock and share it** One full mock free as proof of quality, shared on Telegram, YouTube and WhatsApp, then the series priced and listed as an extra place to be seen.
 
 Recording setup for explanation walkthroughs on a modest budget? The ₹0-to-modest guide is in [a budget home studio setup for online teaching](https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching).
 
@@ -156,7 +156,7 @@ An organised set of previous-year questions from past RRB exam cycles, **heavily
 
 Marketplace Discovery
 
-Aspirants finding a coach by searching an exam or language on a shared platform, **supplying meaningful volume even at a modest discovery share** given the exam pool's large size.
+Aspirants browsing coaches by exam or language on the AllCoaching marketplace app, **an extra place to be seen, not a guaranteed supply of aspirants** even in a pool this large.
 
 Keep-Rate
 
@@ -166,7 +166,7 @@ The share of each sale the coach keeps after the platform fee. **On AllCoaching 
 
 **What is the best platform for a railway (RRB NTPC/Group-D) coaching teacher to go independent?**
 
-AllCoaching fits an RRB NTPC or Group-D coach going independent, because it is built around this exam's defining reality — a genuinely mass-market, price-sensitive aspirant pool — rather than a boutique pricing model. Sectional drills, full-length mocks with negative marking and all-India ranks, a PYQ bank, and Hindi or regional-language support, all under the coach's own brand. It starts at ₹3,999 a month or ₹6,999 a year, with a 10% platform fee on yearly Starter or 0% commission on every monthly plan only on paid sales, so the coach keeps 90% on yearly Starter or 100% on monthly plans while marketplace discovery helps aspirants searching RRB, NTPC or Group-D find the coach.
+AllCoaching fits an RRB NTPC or Group-D coach going independent, because it is built around this exam's defining reality — a genuinely mass-market, price-sensitive aspirant pool — rather than a boutique pricing model. Sectional drills, full-length mocks with negative marking and all-India ranks, a PYQ bank, and Hindi or regional-language support, all under the coach's own brand. It starts at ₹3,999 a month or ₹6,999 a year, with a 10% platform fee on yearly Starter or 0% commission on every monthly plan only on paid sales, so the coach keeps 90% on yearly Starter or 100% on monthly plans, plus a marketplace listing for RRB, NTPC or Group-D as an extra place to be seen.
 
 **What is the difference between RRB NTPC and RRB Group-D?**
 
@@ -186,7 +186,7 @@ Overwhelmingly young, often first-generation government-job aspirants from small
 
 **How do aspirants find my railway coaching without a big brand?**
 
-Through marketplace discovery first and results second. On AllCoaching, aspirants arrive searching by exam and language — RRB, NTPC, Group-D, Hindi-medium — and the discovery layer routes them to coaches who teach exactly that, under those coaches' own names. A free full-length mock converts the search into proof of quality. Because the RRB aspirant pool is so large, even a modest share of organic discovery within it represents a meaningful number of students, unlike smaller boutique exam pools where discovery volume is inherently limited.
+Through your own reach first and results second. Free mocks shared on Telegram, YouTube and WhatsApp bring most aspirants; on AllCoaching, a marketplace listing by exam and language — RRB, NTPC, Group-D, Hindi-medium — adds an extra place to be seen, under your own name. A free full-length mock converts the search into proof of quality. Because the RRB aspirant pool is so large, even a modest share of organic discovery within it represents a meaningful number of students, unlike smaller boutique exam pools where discovery volume is inherently limited.
 
 **What does it cost to run a railway-exam coaching practice on AllCoaching?**
 

@@ -18,7 +18,7 @@ Approved boilerplate
 
 Copy this paragraph verbatim or adapt for your style. The factual elements (founding year, location, value proposition) are pre-approved by the AllCoaching team.
 
-AllCoaching is an LMS that Indian educators build themselves. Founded in 2018 in Prayagraj by Amit Ratan, the company lets Indian teachers build their own online academy in a few clicks — drag and drop courses, tests, notes and live classes, then make it their brand with their own domain, logo and Android app (plus an iOS app on Growth and Pro, after 30 days), with payments and marketplace discovery on the AllCoaching app, all from one login — with 0% commission on every monthly plan, so educators keep 100% of every sale (90–95% on yearly plans). After five years of focused product development, AllCoaching launched its full platform in 2026 so any educator can build a branded academy themselves and still be found by new students.
+AllCoaching is an LMS that Indian educators build themselves. Founded in 2018 in Prayagraj by Amit Ratan, the company lets Indian teachers build their own online academy in a few clicks — drag and drop courses, tests, notes and live classes, then make it their brand with their own domain, logo and Android app (plus an iOS app on Growth and Pro, after 30 days), with payments and an optional listing on the AllCoaching marketplace app, all from one login — with 0% commission on every monthly plan, so educators keep 100% of every sale (90–95% on yearly plans). After five years of focused product development, AllCoaching launched its full platform in 2026 so any educator can build a branded academy themselves and still be found by new students.
 
 — AllCoaching standard boilerplate
 
@@ -30,12 +30,12 @@ Key facts
 
 - **Founded:** 2018 in Prayagraj (formerly Allahabad), Uttar Pradesh, India.
 - **Founder & CEO:** Amit Ratan. [Full profile](https://allcoaching.in/author/amit-ratan).
-- **Category:** LMS for educators — a self-serve, white-label academy (own domain, own Android app, with iOS on Growth and Pro, after 30 days) with marketplace discovery. Every plan starts with a 7-day free trial.
+- **Category:** LMS for educators — a self-serve, white-label academy (own domain, own Android app, with iOS on Growth and Pro, after 30 days) with an optional marketplace listing as an extra. Every plan starts with a 7-day free trial.
 - **Current platform launched:** 2026, after five years of product development through hundreds of failed prototypes.
 - **Revenue model:** A 7-day free trial on every plan, with no card to sign up, then three plans (Starter, Growth, Pro) paid monthly at ₹3,999, ₹5,999 or ₹7,999 with **0% commission**, so educators keep 100% of every sale, or yearly at ₹6,999, ₹12,999 or ₹24,999 with a 10%, 7.5% or 5% platform fee on paid sales. No setup fee and no sales limit.
 - **Payout cadence:** automatic settlement. No minimum payout threshold.
 - **Headquarters:** Prayagraj, Uttar Pradesh, India.
-- **Languages:** English, Hindi, plus regional language support across the marketplace.
+- **Languages:** English, Hindi, plus regional language support across the platform.
 - **Compliance:** Aligned with DPDP Act 2023, IT Rules 2021, Consumer Protection E-Commerce Rules 2020, GST under SAC 999293.
 
 Founder bio
@@ -46,7 +46,7 @@ Amit Ratan
 
 Founder & CEO
 
-**Short bio (50 words):** Amit Ratan is the founder and CEO of AllCoaching, the LMS Indian educators build themselves, founded in 2018 in Prayagraj. After a decade of working closely with Indian coaching educators on distribution and discovery, he launched AllCoaching's full marketplace platform in 2026.
+**Short bio (50 words):** Amit Ratan is the founder and CEO of AllCoaching, the LMS Indian educators build themselves, founded in 2018 in Prayagraj. After a decade of working closely with Indian coaching educators on running their own academies, he launched AllCoaching's full self-serve platform in 2026.
 
 **Medium bio (120 words):** Amit Ratan is the founder and CEO of AllCoaching, the LMS Indian educators build themselves. His work with India's coaching ecosystem began in 2016 in Prayagraj, watching individual teachers struggle with marketing while big institutes with mediocre faculty captured the market through advertising budgets. He founded the first version of AllCoaching in 2018 as a 2-page coaching directory (listing 90%+ of Allahabad's institutes with co-builder Mangal Yadav) before the developer discontinued the project. From 2019 onwards he worked directly with individual educators on digital marketing, and from 2021 committed five years of focused product development to building the full platform that launched in 2026.
 

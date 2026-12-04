@@ -103,7 +103,7 @@ AppX column: only what its own website lists. AllCoaching column: what every pla
 | **Setup** | Done for you: "under 48 hours" or "3-5 days", as stated | Built by you, in a few clicks |
 | **Website and app** | Custom website and app, as described | Website on your own domain and your own Android app (iOS app on Growth and Pro, after 30 days) |
 | **Maintenance** | Included as "ongoing support", as described | Included in every plan |
-| **Finding students** | Not stated | Listing on the AllCoaching marketplace |
+| **Finding students** | Not stated | Your own channels, plus a marketplace listing as an extra |
 
 AppX: [appx.co.in](https://appx.co.in/), checked 27 November 2026 · AllCoaching: [/pricing](https://allcoaching.in/pricing)
 
@@ -139,7 +139,7 @@ AllCoaching suits you when
 - You want to **see the price before any call**.
 - You want to **build and change it yourself**, without waiting on a vendor.
 - You want to **try it free for 7 days** with no card.
-- You want a **marketplace where students can find you**.
+- You want **an academy of your own**, with a marketplace listing as an extra.
 
 Switching, step by step
 

@@ -157,7 +157,7 @@ What a board teacher gets from ₹3,999 a month or ₹6,999 a year
 - **Notes and test series sold behind a paywall**, not forwarded as loose files.
 - **Student records** holding batch, attendance and fee history together.
 - **Fee collection** by UPI and card.
-- **Marketplace discovery** — students searching your subject and language matched to you.
+- **Marketplace listing** — an optional extra listing in the AllCoaching app, not a guarantee of students.
 
 The economics matter for a category where teachers have usually just spent money on hardware. **Plans have a published price**; the platform charges 0% commission on every monthly plan or a 10% fee per sale on yearly Starter. A teacher running live batches and giving board notes to enrolled students is using the system free; the share applies only when notes, courses or test series are sold. Connecting your own custom domain is **included in the annual plan starting at ₹6,999**, with courses, tests, notes and an installable phone app included, and nothing described here requires it.
 

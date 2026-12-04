@@ -21,7 +21,7 @@ A scannable guide to the **six AI tools every Indian educator should know in 202
 - **The 5-step curriculum workflow** — Claude defines learning outcomes → ChatGPT generates outline and quizzes → Perplexity verifies citation-grade facts → NotebookLM synthesises private syllabus PDFs → AllCoaching publishes and distributes.
 - **Hallucination is the single largest risk** in AI-assisted curriculum design — LLMs generate fluent, confident, factually-wrong content that mid-confidence reviewers miss. The 5-point verification checklist is the structural mitigation, not an optional polish step.
 - **In our experience in 2026**, educators using the AI-curriculum workflow publish 4–6 new courses per year versus 1–2 on manual workflows — without sacrificing factual quality, because the saved time gets reinvested into verification and pedagogical refinement.
-- **The publish-and-grow layer matters as much as the design layer** — AllCoaching's marketplace surfaces AI-designed curriculum to relevant students through marketplace discovery, closing the loop from AI-curriculum-creation to AI-driven-distribution in one educator login.
+- **The publish-and-grow layer matters as much as the design layer** — AllCoaching puts the finished course on your own academy, with a marketplace listing as an extra, so design, selling and delivery sit in one educator login.
 
 ## Why AI changed curriculum design in 2026.
 
@@ -60,7 +60,7 @@ This is the full workflow most efficient educators converge on. Each step uses t
 2. **Step 2: ChatGPT: expand into module structure** Hand the outcomes to ChatGPT. Ask it to expand each outcome into a module with topics, subtopics, time estimates, and prerequisites. **Output a complete course-level structural map in under an hour.**
 3. **Step 3: Perplexity: fact-check and source-ground** For every numerical claim, formula, date, or exam-pattern detail in the draft, run a Perplexity query. **Save the cited source for every check.** This is the single highest-leverage step — it is where AI hallucinations are caught before students see them.
 4. **Step 4: NotebookLM: combine your own sources** Upload your existing notes, the official syllabus PDF, previous-year papers, and your textbook references into NotebookLM. Ask it to **generate a unified curriculum draft using only your sources** — this eliminates hallucination risk because the model is grounded to documents you trust.
-5. **Step 5: AllCoaching: distribute the finished course** Upload the verified curriculum to your AllCoaching educator profile. The marketplace AI handles distribution — surfacing your course to relevant students through exam category, language, and engagement signals. **You designed it with AI. The marketplace's AI delivers it.**
+5. **Step 5: AllCoaching: distribute the finished course** Upload the verified curriculum to your own AllCoaching academy, and share it on YouTube, WhatsApp and your other channels; it can also appear in the marketplace app as an extra. **You designed it with AI. Finding students is still your work.**
 
 ## What AI gets wrong — 5-point verification.
 
@@ -100,7 +100,7 @@ Two reliable tests. **First, run the same factual claim through Perplexity AI** 
 
 ## From AI curriculum to AllCoaching distribution.
 
-A great curriculum reaches zero students if it sits on a hard drive. The same AI shift that compressed curriculum design also created a shift in distribution — students search for content through AI surfaces (ChatGPT, Perplexity, Gemini, Google AI Overviews) and through marketplaces. **The educator who designs with AI and distributes through an AI marketplace compounds two AI advantages in the same workflow** — which is exactly the playbook in our guide on [how to get first 500 students for coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
+A great curriculum reaches zero students if it sits on a hard drive. The same AI shift that compressed curriculum design also created a shift in distribution — students search for content through AI surfaces (ChatGPT, Perplexity, Gemini, Google AI Overviews) and through marketplaces. **The educator who designs with AI and publishes clear, structured course pages on their own academy is easier for AI surfaces to cite** — which is exactly the playbook in our guide on [how to get first 500 students for coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
 
 #### Old workflow (pre-2024)
 

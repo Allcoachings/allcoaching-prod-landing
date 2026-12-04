@@ -1586,7 +1586,7 @@ Operations · 2026
 
 ### Coaching Institute Fee Collection & Receipt App
 
-Manual fee tracking costs Indian coaching institutes ₹1.8–4.8 lakh per year in wasted hours, late collections, and reconciliation errors. The honest 2026 founder's guide to automated fee management software — capabilities, real ₹ costs, GST compliance, and the integrated marketplace alternative.
+Manual fee tracking has a real cost in wasted hours, late collections and reconciliation errors; a worked example shows how to put a number on yours. The honest 2026 founder's guide to automated fee management software — capabilities, real ₹ costs, GST compliance, and the integrated marketplace alternative.
 
 By Amit Ratan 23 min read
 
@@ -1734,7 +1734,7 @@ Read guide
 
 Getting Started · 2026
 
-### How to Migrate Offline Coaching to Online at Zero Cost — A Practical 2026 Guide for Indian Educators
+### How to Migrate Offline Coaching to Online at Low Cost — A Practical 2026 Guide for Indian Educators
 
 Move your offline coaching online without spending a rupee on apps, LMS, or marketing. A step-by-step zero-cost transition playbook for Indian coaching teachers using AI-driven marketplace platforms.
 

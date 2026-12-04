@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A **scannable, plain-English reference** to the 11 most important Indian laws every online teacher must know in 2026 — what each one requires, what happens if you ignore it, and which obligations a marketplace handles on your behalf.
+A **scannable, plain-English reference** to the 11 most important Indian laws every online teacher must know in 2026 — what each one requires, what happens if you ignore it, and which obligations a platform handles on your behalf.
 
 ## Key takeaways
 
@@ -22,7 +22,7 @@ A **scannable, plain-English reference** to the 11 most important Indian laws ev
 
 Use this table as your reference card. Each row tells you the law, what it controls, and the worst-case penalty for ignoring it. The rest of the guide expands each one in plain English.
 
-**The strategic reframe.** Most of these laws apply to the platform you publish on more than to you as an individual teacher. Choose the platform carefully — a well-built marketplace absorbs the bulk of the compliance burden so your job stays focused on teaching, not legal infrastructure.
+**The strategic reframe.** Most of these laws apply to the platform you publish on more than to you as an individual teacher. Choose the platform carefully — a well-built platform absorbs the bulk of the compliance burden so your job stays focused on teaching, not legal infrastructure.
 
 ## Bucket 01 — Data & Privacy.
 
@@ -61,7 +61,7 @@ Up to **₹5,000 late fee** under Section 234F if filed after due date but befor
 The moment you accept a single rupee from a student in India, consumer protection law applies. Three frameworks matter most.
 
 1. **Law 05 — Consumer Protection (E-Commerce) Rules 2020. Refunds, returns, and disclosure rules** You must **publish your refund and cancellation policy clearly before the sale**, honour returns within the published window, and prevent unfair trade practices (misleading advertising, hidden fees, dark patterns). Students must be told who you are, where you are, and how to reach you before purchase. Penalty exposure ranges from **₹1 lakh to ₹10 lakh plus damages** awarded by consumer courts.
-2. **Law 06 — IT Rules 2021. Grievance officer + 24-hour response** Every online platform serving Indian consumers must **appoint a grievance officer, publish their contact details, acknowledge complaints within 24 hours and resolve them within 15 days**[4] under the IT Rules 2021. Failing this loses your intermediary safe-harbour and makes you directly liable for any disputed content or interaction on the platform — a real risk for anyone running their [online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding) on their own infrastructure rather than inheriting a marketplace's grievance machinery.
+2. **Law 06 — IT Rules 2021. Grievance officer + 24-hour response** Every online platform serving Indian consumers must **appoint a grievance officer, publish their contact details, acknowledge complaints within 24 hours and resolve them within 15 days**[4] under the IT Rules 2021. Failing this loses your intermediary safe-harbour and makes you directly liable for any disputed content or interaction on the platform — a real risk for anyone running their [online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding) on their own infrastructure rather than inheriting a platform's grievance machinery.
 3. **Law 07 — ASCI Advertising Code. Truthful claims, no "100% selection" promises** ASCI prohibits **misleading education ads** — no guaranteed-selection or guaranteed-rank claims, no fake testimonials, no exaggerated success rates without documented proof. Coaching institutes advertising past results must **show context (number of students appeared, year, board)**. Violations result in ad takedown orders and reputational damage.
 4. **Law 08 — IEC Self-Regulatory Code. Industry self-regulation** The India EdTech Consortium (IEC) self-regulatory code is **voluntary but reputationally important**. It mandates clear pricing, easy cancellation within 14 days, no misleading enrolment pressure, no auto-renewal traps, and transparent grievance mechanisms. Big edtech companies are signatories; for individual educators, following the IEC code reads as good professional practice.
 
@@ -75,13 +75,13 @@ Course content: modules hold videos, PDFs, tests and live classes, in the order 
 2. **Law 10 — POCSO Act 2012. Safeguarding minor (under-18) students** If you teach anyone under 18, POCSO applies. The non-negotiables — **no private one-on-one channels without recording, no inappropriate communication, mandatory reporting of any incident, careful handling of minor student data**. Penalties under POCSO are severe and include long-term imprisonment. The safest approach: keep all teacher-student communication inside an audited platform that logs every interaction.
 3. **Law 11 — NEP 2020 alignment. National Education Policy positioning** Unlike the others, NEP 2020 is not a penalty law — it is a national education framework. Aligning your content with **multilingual delivery, foundational literacy/numeracy goals, and outcome-based assessment** helps with government recognition, public-sector partnerships, and credibility signals. Not mandatory, but signals professional seriousness.
 
-### Who is liable under DPDP and POCSO when a minor student is taught on a marketplace — the platform or the educator?
+### Who is liable under DPDP and POCSO when a minor student is taught on a platform — the platform or the educator?
 
-**Both, but in different lanes.** Under the **DPDP Act 2023**, the platform is the data fiduciary and is responsible for collecting verifiable parental consent, storing data securely, and providing the deletion/access mechanism — that is platform-level infrastructure. Under **POCSO 2012**, the educator remains personally liable for their own conduct in any teaching interaction with the minor — no private off-platform channels, no inappropriate communication, and any incident must be reported. The marketplace cannot absorb individual conduct liability; what it absorbs is the platform-level infrastructure (logged channels, parent visibility, recorded sessions) that makes safe conduct the default. On AllCoaching, every minor-student interaction is on an audited channel by design — which is precisely the evidence a POCSO defence requires.
+**Both, but in different lanes.** Under the **DPDP Act 2023**, the platform is the data fiduciary and is responsible for collecting verifiable parental consent, storing data securely, and providing the deletion/access mechanism — that is platform-level infrastructure. Under **POCSO 2012**, the educator remains personally liable for their own conduct in any teaching interaction with the minor — no private off-platform channels, no inappropriate communication, and any incident must be reported. The platform cannot absorb individual conduct liability; what it absorbs is the platform-level infrastructure (logged channels, parent visibility, recorded sessions) that makes safe conduct the default. On AllCoaching, every minor-student interaction is on an audited channel by design — which is precisely the evidence a POCSO defence requires.
 
 ## What AllCoaching handles for you.
 
-A well-built marketplace absorbs most of the platform-level compliance burden — leaving the educator's job focused on teaching, not legal infrastructure. Here is the explicit split.
+A well-built platform absorbs most of the platform-level compliance burden — leaving the educator's job focused on teaching, not legal infrastructure. Here is the explicit split.
 
 #### Handled by Platform
 
@@ -93,7 +93,7 @@ A well-built marketplace absorbs most of the platform-level compliance burden �
 
 ## The 10-point educator compliance checklist.
 
-If you run your own teaching brand in India in 2026 — whether on a marketplace or a personal app — these are the ten things to confirm. Print this section.
+If you run your own teaching brand in India in 2026 — whether on a ready platform or a personal app — these are the ten things to confirm. Print this section.
 
 **01** 01 Register for GSTIN once you cross the threshold (₹20L turnover)
 
@@ -192,7 +192,7 @@ Yes. The Consumer Protection (E-Commerce) Rules 2020 require online sellers — 
 
 **Do online teachers need a grievance officer?**
 
-Any online platform or service provider selling to consumers in India is required by the Consumer Protection E-Commerce Rules 2020 and the IT Intermediary Rules 2021 to appoint a grievance officer, publish their contact information, and resolve complaints within stipulated timelines (24 hours for content-related complaints, 30 days for general grievances). Individual teachers on a marketplace like AllCoaching are covered under the platform's grievance officer; teachers running their own platforms must appoint their own.
+Any online platform or service provider selling to consumers in India is required by the Consumer Protection E-Commerce Rules 2020 and the IT Intermediary Rules 2021 to appoint a grievance officer, publish their contact information, and resolve complaints within stipulated timelines (24 hours for content-related complaints, 30 days for general grievances). Individual teachers on a platform like AllCoaching are covered under the platform's grievance officer; teachers running their own platforms must appoint their own.
 
 **What is POCSO and when does it apply to online teachers?**
 
@@ -212,7 +212,7 @@ Partly. AllCoaching runs the platform itself — hosting, secure payments throug
 
 **What happens if an online teacher in India ignores these regulations?**
 
-Consequences range from monetary penalties to imprisonment depending on the violation. DPDP Act breaches can attract penalties of up to ₹250 crore. GST non-compliance leads to interest, late fees, and prosecution. Consumer Protection violations result in refunds plus damages awarded by consumer courts. POCSO violations carry imprisonment. The pragmatic answer is that compliance is much cheaper and simpler than non-compliance — and choosing a marketplace platform that handles most platform-level obligations dramatically reduces the educator's individual exposure.
+Consequences range from monetary penalties to imprisonment depending on the violation. DPDP Act breaches can attract penalties of up to ₹250 crore. GST non-compliance leads to interest, late fees, and prosecution. Consumer Protection violations result in refunds plus damages awarded by consumer courts. POCSO violations carry imprisonment. The pragmatic answer is that compliance is much cheaper and simpler than non-compliance — and choosing a platform that handles most platform-level obligations dramatically reduces the educator's individual exposure.
 
 **What are the legal requirements to start an online coaching business in India?**
 

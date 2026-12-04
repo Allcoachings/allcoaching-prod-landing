@@ -87,7 +87,7 @@ Talk to the team, in Hindi or English, when you need help.
 
 **Listed in the AllCoaching app**
 
-Your courses also appear in the AllCoaching student app, as extra discovery.
+Your courses can also be listed in the AllCoaching student app, as an extra, not a guarantee.
 
 Who is behind AllCoaching
 

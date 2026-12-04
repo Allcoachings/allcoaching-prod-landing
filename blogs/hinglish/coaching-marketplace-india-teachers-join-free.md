@@ -85,9 +85,9 @@ Bade EdTech platforms par teacher banne ka matlab hai unke brand ke neeche padha
 
 Agar aap yeh raasta lete hain, agreement padhiye: kya aap saath me apni academy chala sakte ho, recordings kiske hain, aur revenue share kya hai. Kai educators dono karte hain — platform par padhate hain aur apni academy bhi banate hain.
 
-## Network effects — kya madad karta hai, kya nahi.
+## Marketplace listing — kya madad karta hai, kya nahi.
 
-Ek shared marketplace me jitne zyada achhe educators hote hain, utne zyada students wahan browse karne aate hain — yeh network effect hai. Par isse har educator ko automatically students nahi milte. Jo madad karta hai: specific niche, saaf course page, honest reviews, aur aapka apna content (YouTube, notes) jo trust banata hai.
+Ek shared marketplace me bahut se educators list hote hain aur students wahan compare kar sakte hain. Par isse kisi bhi educator ko automatically students nahi milte. Jo madad karta hai: specific niche, saaf course page, honest reviews, aur aapka apna content (YouTube, notes) jo trust banata hai.
 
 ## AllCoaching — apni academy plus marketplace listing.
 

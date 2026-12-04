@@ -295,7 +295,7 @@ b += lines(64, 430, ['Sign up, choose a plan, upload your', 'course, connect you
 b += laptop(600, 130, 500, 'studio-desktop.jpg')
 b += phone(1030, 230, 160, 'studio-mobile.jpg')
 for k, (lab, ic, sub) in enumerate([('Own domain', 'globe', 'Every plan'), ('UPI checkout', 'card', 'Razorpay'), ('Live classes', 'video', 'Unlimited'),
-                                     ('Meta Pixel', 'chart', 'Plus GTM'), ('Your app', 'phone', 'iOS: Pro or yearly')]):
+                                     ('Meta Pixel', 'chart', 'Plus GTM'), ('Your app', 'phone', 'iOS: Growth and Pro')]):
     b += feature_tile(150 + k * 230, 600, lab, ic, sub, 88)
 b += button(60, 850, 540, 'Start your academy', 92, 36)
 b += text(640, 890, '0% commission from ₹3,999/month', 28, INK, 800, font=F_HEAD, ls=-0.8) + text(640, 926, '7 days free · no card needed', 21, MUTED)

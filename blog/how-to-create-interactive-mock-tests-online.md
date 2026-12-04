@@ -79,7 +79,7 @@ Seven stages, ideally compressed into a single educator session of 20–45 minut
 1. **Blueprint. Decide What the Test Is Measuring** Before the first MCQ is written, decide exam category (NEET / JEE / UPSC / SSC / banking / CAT / state-board), total marks, duration, sections, negative marking pattern, and difficulty mix. **The blueprint is the test's contract with the student** — it determines whether the test feels like real exam preparation or a generic quiz.
 2. **Authoring. Drag-to-Build MCQs with Explanations** Each question needs four options, exactly one correct answer marked, an explanation visible after submission, and a chapter / topic tag. A modern test portal does this with inline form fields rather than spreadsheets. **The presence of the explanation field is the single largest determinant of whether the test teaches anything** — and most educators still skip it under time pressure.
 3. **Scoring & Marking. Per-Question Marks, Negative Marking, Section Weights** Configure marks per question, negative marks (typically 1/4 for NEET, 1/3 for JEE, 1/3 for UPSC Prelims, 1/4 for SSC), and section-wise weighting if applicable. Mismatching the target exam's marking scheme is the most common reason a mock "feels off" to students even when the questions are excellent.
-4. **Access Rules. Free / Paid / Batch-Locked & Attempt Window** Decide whether the test is free (for top-of-funnel lead capture), paid (sold standalone), or batch-locked (included with a course). Configure the time window during which students can attempt, multi-attempt rules, randomized question order, and anti-cheat options like full-screen lock. **Access architecture decides who attempts the test; access defaults decide how the engagement loop is shaped.**
+4. **Access Rules. Free / Paid / Batch-Locked & Attempt Window** Decide whether the test is free (for top-of-funnel lead capture), paid (sold standalone), or batch-locked (included with a course). Configure the time window during which students can attempt, multi-attempt rules, randomized question order, and an anti-cheat screen lock in the app. **Access architecture decides who attempts the test; access defaults decide how the engagement loop is shaped.**
 5. **Publish & Notify. One-Tap Publish with Multi-Channel Reminders** Publishing should be a single action that triggers downstream notifications automatically — WhatsApp, push, email — with reminders scheduled at 24 hours, 1 hour, and 10 minutes before the test window opens. **A test no one knows about is content the educator paid to produce and the student paid to never see.**
 6. **Live Attempt. Mobile-First UX with Auto-Grading** Students attempt on mobile or web with a persistent timer, swipeable question navigation, and a final submit confirmation. The instant the student submits, server-side auto-grading produces a score, a rank against everyone else who has attempted so far, and the per-question explanation breakdown. **This step is the entire reason interactive tests exist** — and it is the step that PDF mocks fundamentally cannot replicate.
 7. **Analytics & Remediation. Topic-Wise Breakdown for Educator and Student** The educator sees aggregate analytics — section-wise difficulty, question-wise drop-off, all-India rank distribution, batch-vs-batch comparison. The student sees their personal topic-wise weakness map and the topics to practise next. **This is the loop-closer** — without it, the test is an evaluation; with it, the test is a curriculum.
@@ -120,7 +120,7 @@ Delivery
 
 ### Mobile-First Attempt UX with Persistent Timer
 
-Large touch targets, swipeable question navigation, persistent visible timer, save-and-resume on poor networks, full-screen lock for anti-cheat, final submit confirmation. **Over 90% of Indian mock attempts happen on mobile; a desktop-first interface fails the median student.**
+Large touch targets, swipeable question navigation, persistent visible timer, save-and-resume on poor networks, anti-cheat screen lock in the app, final submit confirmation. **Most Indian students attempt mocks on a phone; a desktop-first interface fails most of them.**
 
 Auto-Grading
 
@@ -166,7 +166,7 @@ The educators who treat AI as "something to figure out next year" are the educat
 
 ## The Biggest Mistakes Educators Make
 
-After working with educators across the marketplace across NEET, JEE, UPSC, SSC, banking, CAT, and state-board categories, the same mock-test mistakes repeat with remarkable consistency. None of them are exotic. All of them are fixable. And every one of them is silently costing engagement that the underlying questions deserve.
+After working with educators on AllCoaching across NEET, JEE, UPSC, SSC, banking, CAT, and state-board categories, the same mock-test mistakes repeat with remarkable consistency. None of them are exotic. All of them are fixable. And every one of them is silently costing engagement that the underlying questions deserve.
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
@@ -266,7 +266,7 @@ Delivery
 
 ### Mobile-First Attempt UX on Android, iOS, and Web
 
-Persistent timer, swipeable navigation, save-and-resume on poor networks, full-screen lock for anti-cheat, randomized question order, final submit confirmation. The same test that the educator authors on desktop is automatically optimized for an entry-level Android phone.
+Persistent timer, swipeable navigation, save-and-resume on poor networks, anti-cheat screen lock in the app, randomized question order, final submit confirmation. The same test that the educator authors on desktop is automatically optimized for an entry-level Android phone.
 
 Auto-Grading
 
@@ -296,7 +296,7 @@ And critically, the test portal is not a standalone product — it sits inside t
 
 ## The Mobile-First Mock Test Experience
 
-Over 90% of Indian mock test attempts in 2026 happen on a smartphone — and that is not an accident of preference but of infrastructure, because **96% of Indian internet users access the web via a mobile phone**[1], with a meaningful share of those attempts happening on entry-level Android devices with intermittent network, modest RAM, and small screens. A test portal that treats mobile as an afterthought silently fails the median Indian student before they have answered the first question. **Mobile-first is not a feature category; it is the default surface, and everything else is the exception.**
+Most Indian mock test attempts happen on a smartphone — and that is not an accident of preference but of infrastructure, because **96% of Indian internet users access the web via a mobile phone**[1], with a meaningful share of those attempts happening on entry-level Android devices with intermittent network, modest RAM, and small screens. A test portal that treats mobile as an afterthought silently fails many Indian students before they have answered the first question. **Mobile-first is not a feature category; it is the default surface, and everything else is the exception.**
 
 The mobile-first checklist for an interactive mock test:
 
@@ -304,7 +304,7 @@ The mobile-first checklist for an interactive mock test:
 - **Persistent timer.** Always visible without obscuring the question. Students should never have to scroll or tap to know how much time is left.
 - **Swipeable question navigation.** Next / previous via swipe gesture, with a tap-to-jump question grid. Mirrors the gesture vocabulary students already know from Instagram and WhatsApp.
 - **Save-and-resume on poor networks.** A dropped connection mid-attempt should not lose progress. The student should be able to resume from the last answered question.
-- **Lightweight rendering.** The attempt page should load and run smoothly on an entry-level Android device with 2–3 GB of RAM. Heavy JavaScript frameworks that depend on flagship devices fail the median student.
+- **Lightweight rendering.** The attempt page should load and run smoothly on an entry-level Android device with 2–3 GB of RAM. Heavy JavaScript frameworks that depend on flagship devices fail many students.
 - **Final submit confirmation.** An accidental tap should not submit the test. A confirmation dialog with a clear "are you sure" prevents lost attempts.
 - **Offline tolerance for solutions.** Once the test is graded, the per-question explanations should be reviewable offline — students often revisit solutions in train commutes or low-network environments.
 
@@ -334,7 +334,7 @@ The coaching businesses we see compounding mock-test engagement in 2026 share a 
 - **Adopted AI-assisted drafting** with general AI assistants, reviewed question by question, lifting test-output frequency from quarterly to weekly without sacrificing question quality.
 - **Matched negative marking and section weighting to the target exam** exactly, so mocks feel like real exam preparation rather than generic quizzes.
 - **Wired in topic-wise analytics and planned next-test sequencing**, turning a static test series into an adaptive practice path for each student.
-- **Treated mobile as the default surface**, not the secondary one — so the median Indian student on an entry-level Android device gets the full experience, not a degraded one.
+- **Treated mobile as the default surface**, not the secondary one — so a student on an entry-level Android device gets the full experience, not a degraded one.
 - **Adopted integrated coaching platforms** over stitched form-and-spreadsheet workflows, recognizing that the integration layer is where engagement quietly dies.
 
 The future of coaching test series in India belongs to educators who treat mock testing as the primary engagement layer of their business rather than a content artifact attached to it. Interactive online mocks are not a nice-to-have or a futuristic upgrade — they are the operational baseline of any coaching test series that wants to drive renewal, referrals, and actual exam outcomes in 2026 and beyond. **Every PDF mock you ship is a test that will be attempted half as often, learned from a third as much, and remembered a quarter as long as the interactive version of the same content.**
@@ -414,7 +414,7 @@ With a modern test portal and a general AI assistant for drafting, a 30-question
 
 **What features should an interactive mock test platform have?**
 
-At minimum: MCQ authoring with four options and an explanation field, topic and chapter tagging, configurable marks and negative marking, time-windowed scheduling, mobile-first attempt UX, server-side auto-grading, instant rank on a live leaderboard, topic-wise analytics for both educator and student, anti-cheat full-screen lock, and integrated notifications across WhatsApp, push, and email. The goal is a connected workflow from authoring to remediation — not a collection of isolated tools.
+At minimum: MCQ authoring with four options and an explanation field, topic and chapter tagging, configurable marks and negative marking, time-windowed scheduling, mobile-first attempt UX, server-side auto-grading, instant rank on a live leaderboard, topic-wise analytics for both educator and student, anti-cheat screen lock in the app, and integrated notifications across WhatsApp, push, and email. The goal is a connected workflow from authoring to remediation — not a collection of isolated tools.
 
 **How does AI improve interactive mock tests?**
 
@@ -434,7 +434,7 @@ Interactive mock tests close the feedback loop in seconds rather than days. The 
 
 **How do interactive mock tests work on mobile?**
 
-A well-built interactive mock test runs natively in a coaching app's mobile interface — large touch targets, swipeable question navigation, persistent timer, lightweight rendering for entry-level Android devices, offline tolerance for poor networks, and a final submit confirmation. Over 90% of Indian mock test attempts happen on mobile, so mobile-first is not optional. AllCoaching's test portal is built mobile-first by default; the same test that an educator authors on desktop is automatically optimized for an entry-level smartphone.
+A well-built interactive mock test runs natively in a coaching app's mobile interface — large touch targets, swipeable question navigation, persistent timer, lightweight rendering for entry-level Android devices, offline tolerance for poor networks, and a final submit confirmation. Most Indian mock test attempts happen on a phone, so mobile-first is not optional. AllCoaching's test portal is built mobile-first by default; the same test that an educator authors on desktop is automatically optimized for an entry-level smartphone.
 
 **What is the future of interactive mock tests in the AI era?**
 

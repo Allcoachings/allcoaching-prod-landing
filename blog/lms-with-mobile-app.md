@@ -183,7 +183,7 @@ Then plan the installs, because a good app still sits unused if students never h
 
 On AllCoaching, every plan includes your own white-label Android app, and your iOS app comes on Growth and Pro, after 30 days; the studio builds them from the brand you set in Own branding, and they are published on your own Google Play Console and App Store accounts. There is no shared app standing between you and your students, and no separate app project to buy.
 
-The app runs on the same academy as your website, so a student who buys on your site finds the course in the app with one account, with your test series (all-India rank and percentile, full-screen anti-cheat lock, random question order), live classes and notes. You change the name, icon or colours in the studio; the Google Play Console and App Store Connect plugins connect your developer accounts, and you pay the store fees directly to Google and Apple. Google and Apple review each app, so we never promise an approval date.
+The app runs on the same academy as your website, so a student who buys on your site finds the course in the app with one account, with your test series (all-India rank and percentile, anti-cheat screen lock in the app, random question order), live classes and notes. You change the name, icon or colours in the studio; the Google Play Console and App Store Connect plugins connect your developer accounts, and you pay the store fees directly to Google and Apple. Google and Apple review each app, so we never promise an approval date.
 
 Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 

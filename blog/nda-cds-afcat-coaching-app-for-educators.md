@@ -71,7 +71,7 @@ AllCoaching's model, without adornment: **0% commission on monthly plans (₹3,9
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
-Two things stay on your side of the line. **Ownership:** your question bank, your explanations, your SSB feedback and your student relationships remain yours — the platform supplies the engine and the discovery, never a claim on the craft. **Discovery:** aspirants and parents searching NDA, CDS, AFCAT and SSB are routed to you by name, with a free full mock converting the search into experienced proof. The cold-start mechanics of a first cohort are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
+Two things stay on your side of the line. **Ownership:** your question bank, your explanations, your SSB feedback and your student relationships remain yours — the platform supplies the engine, never a claim on the craft. **Reach:** finding aspirants and parents stays your job, through YouTube, Telegram and referrals, with a free full mock converting interest into experienced proof. The cold-start mechanics of a first cohort are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
 
 Question Often Asked
 
@@ -88,7 +88,7 @@ Because the studio has a published plan price and the question craft already liv
 3. **Build full-length mocks with ranks** Exam-pattern full mocks with negative marking and all-India ranks — every attempt returns a comparative position.
 4. **Start a psychological-test practice module** TAT, WAT and SRT practice sets with guidance on structured, honest responses — the written half of SSB preparation.
 5. **Schedule live SSB mock interviews and GD sessions** The interactive half of SSB preparation that cannot be pre-recorded — real-time reaction under observation, with feedback.
-6. **Publish a free mock and get discovered** One full written mock free as proof of quality, then the series and SSB batch listed so aspirants searching NDA, CDS or AFCAT find you by name.
+6. **Publish a free mock and share it** One full written mock free as proof of quality, shared on your YouTube, Telegram and WhatsApp, then the series and SSB batch on your own academy.
 
 Recording setup for explanations and psych-test walkthroughs? The ₹0-to-modest-budget guide is in [a budget home studio setup for online teaching](https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching).
 
@@ -154,9 +154,9 @@ All India Rank
 
 A comparative rank generated when a coach's test-series students attempt the same full-length mock, **showing where each aspirant stands relative to peers.**
 
-Marketplace Discovery
+Marketplace Listing
 
-Aspirants and parents finding a coach by searching an exam or language on a shared platform, **supplying the student flow a bigger, more established brand would otherwise provide.**
+An optional listing of a coach's courses on the AllCoaching marketplace app, **an extra on top of the coach's own channels, not a guarantee of aspirants.**
 
 Keep-Rate
 
@@ -166,7 +166,7 @@ The share of each sale the coach keeps after the platform fee. **On AllCoaching 
 
 **How can a defence exam (NDA/CDS/AFCAT) coach start selling their own courses online in India?**
 
-A defence exam coach starts by building a practice for both halves of the exam under their own brand: a written test engine — sectional drills and full-length mocks with negative marking and all-India ranks — and a live SSB-preparation layer — psychological-test practice plus mock interviews and group-discussion sessions. On AllCoaching this starts at ₹3,999 a month or ₹6,999 a year, with 0% commission on monthly plans or 10% per sale on yearly Starter, so the coach keeps 90% on yearly Starter or 100% on monthly plans while marketplace discovery can bring aspirants searching NDA, CDS or AFCAT.
+A defence exam coach starts by building a practice for both halves of the exam under their own brand: a written test engine — sectional drills and full-length mocks with negative marking and all-India ranks — and a live SSB-preparation layer — psychological-test practice plus mock interviews and group-discussion sessions. On AllCoaching this starts at ₹3,999 a month or ₹6,999 a year, with 0% commission on monthly plans or 10% per sale on yearly Starter, so the coach keeps 90% on yearly Starter or 100% on monthly plans while finding aspirants stays the coach's job, with a marketplace listing only as an extra.
 
 **What is the difference between the written stage and the SSB stage of a defence exam?**
 
@@ -186,7 +186,7 @@ NDA aspirants are typically 16 to 19 years old, appearing straight after class 1
 
 **How do aspirants find my defence coaching without a big brand?**
 
-Through marketplace discovery first and results second. On AllCoaching, aspirants and parents arrive searching by exam and language — NDA, CDS, AFCAT, SSB — and the discovery layer routes them to coaches who teach exactly that, under those coaches' own names. A free full-length written mock converts the search into proof: the aspirant experiences your question quality and explanation depth before paying. Defence-aspirant circles are tight-knit and word travels fast through coaching hubs and alumni networks once a coach's SSB recommendations start showing results.
+Through your own channels first and results second. A YouTube channel on NDA, CDS and AFCAT questions, Telegram and WhatsApp groups and referrals from past aspirants bring the first enquiries; a listing on the AllCoaching marketplace app is only an extra. A free full-length written mock converts that interest into proof: the aspirant experiences your question quality and explanation depth before paying. Defence-aspirant circles are tight-knit and word travels fast through coaching hubs and alumni networks once a coach's SSB recommendations start showing results.
 
 **What does it cost to run a defence-exam coaching practice on AllCoaching?**
 

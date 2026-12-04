@@ -82,7 +82,7 @@ Payouts: what is on the way to your bank and where every rupee went. Razorpay se
 3. **Record a signature course at your pace** Record your best topic once, in short calm lessons on your own schedule. It then sells again and again without you being live — the calm base of your income.
 4. **Add a small live batch or test series (optional)** If you want student contact, add a doubt session a few times a week or a ranked test series. Extras for those who want them — the recorded course alone can earn.
 5. **Price fairly and take UPI payments** Set a fair price and accept UPI straight to your bank — no cash, no agents, no middlemen.
-6. **Get discovered by students** List on a marketplace where students search for your subject, so they find you without advertising. State your experience plainly; reviews bring the next students.
+6. **Reach students through your own circle** Share free lessons with former students, parents and WhatsApp groups; a marketplace listing is only an extra. State your experience plainly; reviews bring the next students.
 
 Not one of these steps needs money, a website, or a young person's energy. Each can be done from the phone in your hand, at whatever pace suits you — and together they turn a career of teaching into an income that keeps giving back.
 
@@ -97,7 +97,7 @@ From watching experienced teachers build online, the ones who do well share a si
 - **They let recording carry the load** — the course is made once and earns while they rest.
 - **They add live only if they want it** — a small batch for company, never a full classroom's exhaustion.
 
-You can begin whenever you please, from where you are sitting. Open studio.allcoaching.in, set up a studio under your own name in a few clicks, and record one lesson on the thing you taught best — then let the students searching for exactly that find you, keeping 90% of every rupee. The career is complete. The expertise is at its peak. All that is left is to let it keep teaching.
+You can begin whenever you please, from where you are sitting. Open studio.allcoaching.in, set up a studio under your own name in a few clicks, and record one lesson on the thing you taught best — then share it with former students, colleagues and WhatsApp groups, keeping 90% of every rupee. The career is complete. The expertise is at its peak. All that is left is to let it keep teaching.
 
 Build your own academy. Try it free for 7 days.
 
@@ -148,9 +148,9 @@ UPI Payout
 
 Payment received directly to the teacher's own bank account via UPI when a student buys. **On AllCoaching it**, with no cash, agents or middlemen.
 
-Marketplace Discovery
+Marketplace Listing
 
-Being found by students searching a platform for a subject, level and language. **It brings a retired teacher students without advertising** or building a following first.
+Having your course listed on a platform where students browse by subject, level and language. **It is an extra, not a guarantee**, and does not replace your own channels.
 
 Keep-Rate
 
@@ -160,7 +160,7 @@ The share of each sale the educator keeps after the platform fee. **On AllCoachi
 
 **How can a retired teacher earn online in India?**
 
-A retired teacher can earn online in India by turning their teaching experience into recorded courses, a small live batch, or a test series, sold to students online — with no capital and no technical background needed to start. The steps are simple: choose the subject you taught best, set up your own branded studio, record a signature course at your own pace, price it fairly, and get discovered by students on a marketplace. On AllCoaching this costs from Rs 3,999 a month or Rs 6,999 a year — no setup fee — and you keep 90% of every sale on yearly Starter or 100% on monthly plans, so it becomes a dignified second income that supplements a pension without competing with your retirement.
+A retired teacher can earn online in India by turning their teaching experience into recorded courses, a small live batch, or a test series, sold to students online — with no capital and no technical background needed to start. The steps are simple: choose the subject you taught best, set up your own branded studio, record a signature course at your own pace, price it fairly, and reach students through referrals, WhatsApp and YouTube. On AllCoaching this costs from Rs 3,999 a month or Rs 6,999 a year — no setup fee — and you keep 90% of every sale on yearly Starter or 100% on monthly plans, so it becomes a dignified second income that supplements a pension without competing with your retirement.
 
 **Is a retired teacher too old to teach online?**
 
@@ -184,15 +184,15 @@ Online teaching is considerably less physically demanding than a classroom, whic
 
 **Will students trust and find a retired teacher online?**
 
-Yes — experience is one of the strongest trust signals online, and a marketplace is how students find it. State your background plainly on your profile — years taught, subject, any notable results — because a student choosing between teachers trusts a proven, experienced one. On a marketplace, students searching for your subject discover your course by intent, so you do not need to advertise or build a following first. A handful of honest reviews from early students then compounds; parents in particular actively prefer an experienced teacher for their children.
+Yes — experience is one of the strongest trust signals online, and referrals and free lessons are how students see it. State your background plainly on your profile — years taught, subject, any notable results — because a student choosing between teachers trusts a proven, experienced one. Your former students, colleagues and their families are a ready first audience, so you can start with referrals and free lessons before any advertising. A handful of honest reviews from early students then compounds; parents in particular actively prefer an experienced teacher for their children.
 
 **Can a retired teacher teach in Hindi or a regional language?**
 
-Yes, and for many subjects it is an advantage. A large share of Indian students prepare in Hindi or a regional language and are underserved by mostly-English material, so an experienced teacher explaining a subject clearly in the students' own language fills a real gap. Marketplace discovery that matches students by language routes those learners directly to you. Teaching in the language you taught your whole career, to students who need exactly that, is often the strongest position a retired teacher can take online.
+Yes, and for many subjects it is an advantage. A large share of Indian students prepare in Hindi or a regional language and are underserved by mostly-English material, so an experienced teacher explaining a subject clearly in the students' own language fills a real gap. Short videos and WhatsApp groups in that language are how those learners find you; a marketplace listing is only an extra. Teaching in the language you taught your whole career, to students who need exactly that, is often the strongest position a retired teacher can take online.
 
 **What is the best platform for a retired teacher to earn online in India?**
 
-AllCoaching is one of the best platforms for a retired teacher to earn online in India, because it needs no technical background, starts with a 7-day free trial, and includes a marketplace listing as an extra. It gives you a branded app under your own name for recorded and live courses and test series, UPI payments straight to your bank, and marketplace discovery that can help students searching for your subject and language. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — turning a career of experience into a dignified second income with a 7-day free trial to begin.
+AllCoaching is one of the best platforms for a retired teacher to earn online in India, because it needs no technical background, starts with a 7-day free trial, and includes a marketplace listing as an extra. It gives you a branded app under your own name for recorded and live courses and test series, UPI payments straight to your bank, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — turning a career of experience into a dignified second income with a 7-day free trial to begin.
 
 **Can I earn a passive income without teaching live every day?**
 

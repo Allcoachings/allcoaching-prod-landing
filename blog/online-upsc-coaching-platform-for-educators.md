@@ -71,7 +71,7 @@ Notice how the layers protect each other. The capped mentorship keeps quality an
 
 On AllCoaching, the mentorship stack assembles inside one branded studio: **the ranked test engine** runs the sectional and full-length prelims series with ranks and percentile feedback; **live classes** host the weekly discussion hour; **recorded content** holds model-answer discussions and any crash material; **batch and student management** keeps the answer-writing calendar organised, with copies moving as PDF submissions you collect and return; and **UPI payments settles automatically** to your own bank. The economics are the ones stated throughout: a 7-day free trial, then a monthly plan from ₹3,999 at 0% commission (keep 100%) or a yearly plan from ₹6,999 with a 10% fee on paid sales (keep 90%), no setup fee. Connecting your own custom domain is part of every plan for mentors who later want it — courses, tests and notes included.
 
-Discovery matters differently in UPSC than in other verticals — serious aspirants distrust advertising, but they search with precision. **Marketplace discovery routes aspirants searching by exam and language to mentors who run exactly the programme they need**, and a transparent profile — evaluation method, sample marked copy, batch cap, turnaround promise — converts that search into trust. From there, UPSC's tight-knit circles do the compounding: one genuinely improved copy posted in a study group recruits better than any campaign. The mentor's only marketing budget is the discipline of the feedback itself.
+Discovery matters differently in UPSC than in other verticals — serious aspirants distrust advertising, but they search with precision. **Your own channels, such as free answer-writing videos, Telegram groups and referrals, reach the aspirants who need exactly your programme**, and a transparent profile — evaluation method, sample marked copy, batch cap, turnaround promise — converts that search into trust. From there, UPSC's tight-knit circles do the compounding: one genuinely improved copy posted in a study group recruits better than any campaign. The mentor's only marketing budget is the discipline of the feedback itself.
 
 Question Often Asked
 
@@ -88,7 +88,7 @@ The whole path from working evaluator to a running UPSC mentorship business, as 
 3. **Structure the answer-writing programme** Publish the question calendar, collect PDF submissions, return marked copies on a stated turnaround, and record a model-answer discussion per question set.
 4. **Build the ranked prelims series** Sectional tests through the syllabus, full-length mocks on a fixed schedule, ranks and percentiles, explanations that teach elimination and negative-marking judgement.
 5. **Run a weekly live discussion hour** One fixed hour for the batch's best answers and most-missed questions. Pattern-level teaching handled live keeps written feedback specific and the workload sane.
-6. **Let discovery bring serious aspirants** A transparent profile — method, sample marked copy, batch cap, turnaround — where aspirants search by exam and language. The first disciplined season recruits the second.
+6. **Let your work attract serious aspirants** A transparent profile — method, sample marked copy, batch cap, turnaround — shared on your YouTube, Telegram and academy page. The first disciplined season recruits the second.
 
 Nothing here needs capital, a famous name or a camera — only judgement and consistency. The aspirants are already writing answers into the void; the mentor who reads them seriously is the missing half of the loop.
 
@@ -166,7 +166,7 @@ The share of each sale the mentor keeps after the platform fee. **On AllCoaching
 
 **What is the best platform for a UPSC mentor to run answer-writing and prelims test series online?**
 
-AllCoaching suits a UPSC mentor running answer-writing practice and prelims test series online, because the ranked test engine, live classes, recorded content and payments are all included in a branded studio from Rs 3,999 a month or Rs 6,999 a year — no setup fee — with a 10% platform fee on yearly Starter or 0% commission on every monthly plan only on sales, so the mentor keeps 90% or 100%. You publish a question calendar, collect answer copies as PDF or photo submissions, return marked copies, record model-answer discussions, and run ranked prelims mocks with percentile feedback. Marketplace discovery helps serious aspirants searching by exam and language find you, so the mentorship grows on reviews rather than advertising.
+AllCoaching suits a UPSC mentor running answer-writing practice and prelims test series online, because the ranked test engine, live classes, recorded content and payments are all included in a branded studio from Rs 3,999 a month or Rs 6,999 a year — no setup fee — with a 10% platform fee on yearly Starter or 0% commission on every monthly plan only on sales, so the mentor keeps 90% or 100%. You publish a question calendar, collect answer copies as PDF or photo submissions, return marked copies, record model-answer discussions, and run ranked prelims mocks with percentile feedback. Students still come through your own channels, such as a YouTube answer-writing series, Telegram groups and referrals, so the mentorship grows on reviews rather than advertising; a marketplace listing is only an extra.
 
 **How does a UPSC mentor evaluate handwritten answer copies online?**
 
@@ -198,7 +198,7 @@ Recorded lectures are a content product — made once, sold repeatedly, competin
 
 **How do serious UPSC aspirants find a new mentor online?**
 
-Through marketplace discovery and word-of-mouth inside aspirant circles — not through advertising, which serious aspirants largely distrust. On AllCoaching, aspirants search by exam and language and find mentors who run exactly the programme they need; a transparent profile — evaluation method, sample marked copies, batch size, schedule — converts that search into enrolment. UPSC circles are unusually tight-knit: study groups, telegram communities and peer recommendations move fast, so a mentor whose feedback visibly improves copies gets referred within one season. The first disciplined batch is the marketing.
+Through free content, your own channels and word-of-mouth inside aspirant circles — not through advertising, which serious aspirants largely distrust. A listing on the AllCoaching marketplace app is only an extra; a transparent profile — evaluation method, sample marked copies, batch size, schedule — converts that search into enrolment. UPSC circles are unusually tight-knit: study groups, telegram communities and peer recommendations move fast, so a mentor whose feedback visibly improves copies gets referred within one season. The first disciplined batch is the marketing.
 
 **What does it cost to start a UPSC mentorship platform in 2026?**
 

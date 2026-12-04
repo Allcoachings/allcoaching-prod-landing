@@ -65,7 +65,7 @@ From the educator's side, generating an exam-pattern mock is a six-step workflow
 2. **Feed the source material** Give a general AI assistant such as ChatGPT, Gemini or Claude a chapter, a PDF of your notes, or a topic outline. Because it drafts from your content, the questions stay anchored to what you actually teach.
 3. **Let the AI assistant draft** It drafts four-option questions with distractors, tagged by topic, in seconds per question rather than minutes — the 10 to 20x speed-up that changes what one educator can supply.
 4. **Review and edit — the quality gate** Read every generated question, fix wording, correct the key, drop weak items. This step is not optional; it is what keeps the test exam-worthy. The AI is an accelerant, not a replacement for the teacher.
-5. **Upload and configure scoring** Upload the reviewed questions to the AllCoaching test portal and set section weighting, negative marking, the time window, randomized order and a full-screen anti-cheat lock, so the mock mirrors the real exam's rules and pressure, not just its syllabus.
+5. **Upload and configure scoring** Upload the reviewed questions to the AllCoaching test portal and set section weighting, negative marking, the time window, randomized order and an anti-cheat screen lock in the app, so the mock mirrors the real exam's rules and pressure, not just its syllabus.
 6. **Publish, auto-grade, analyse** Publish for mobile-first attempts; students get instant scores and an all-India rank, and you get topic-wise analytics that show each student's weak topics, so you can choose the next test.
 
 Question Often Asked
@@ -105,7 +105,7 @@ What is emerging — and should be described as emerging, not sold as shipped �
 
 A decade ago, the capabilities in this guide — an exam-pattern scoring engine, all-India ranking, topic analytics — were enterprise software, sold to large institutes for lakhs a year. The most important shift in 2026 is not that AI got smarter; it is that **this entire stack became default infrastructure an individual educator can use without building it**. When the marginal cost of generating and delivering a test falls to near zero, charging a premium for it stops making sense.
 
-That is the model on AllCoaching: **the full test portal is included in every plan — no setup fee, no per-test charge** — with 0% commission on every monthly plan (from ₹3,999 a month, keep 100%) or a 10%, 7.5% or 5% fee per sale on the yearly plans. The plan price is the cost; there is no extra charge per mock you run. And because tooling alone does not bring students, the same platform adds **a marketplace listing, where aspirants browse test series by exam and subject** — so the hours saved on authoring are not lost to the harder problem of getting found, the structural point made in [how the AllCoaching marketplace model solves discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery). For the wider pricing logic, see the [best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
+That is the model on AllCoaching: **the full test portal is included in every plan — no setup fee, no per-test charge** — with 0% commission on every monthly plan (from ₹3,999 a month, keep 100%) or a 10%, 7.5% or 5% fee per sale on the yearly plans. The plan price is the cost; there is no extra charge per mock you run. And because tooling alone does not bring students, the same platform adds **a marketplace listing as an extra, where aspirants can browse test series by exam and subject** — but the hours saved on authoring are best spent on getting found through your own channels, as explained in [where the AllCoaching marketplace listing fits](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery). For the wider pricing logic, see the [best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
 
 **All-India** Rank and percentile on every test, with auto-grading
 
@@ -117,7 +117,7 @@ That is the model on AllCoaching: **the full test portal is included in every pl
 
 So what is an AI-based mock test generator for Indian exams, honestly? **It is the technology that removes authoring as the limit on how much practice a great educator can supply** — generating exam-pattern questions from your own material in seconds, calibrating distractors, and feeding a test portal that grades, ranks and analyses. It is not a machine that replaces the teacher, and it is not, yet, a fully adaptive examiner. It is a 10-to-20x accelerant with a human quality gate, and that is exactly what makes it trustworthy.
 
-The test-series educators pulling ahead in 2026 are not the ones with the most questions or the flashiest claims about AI. They are the ones who use generation to escape the authoring ceiling, keep a firm hand on review, and let the analytics and the marketplace do the rest. The patterns are consistent:
+The test-series educators pulling ahead in 2026 are not the ones with the most questions or the flashiest claims about AI. They are the ones who use generation to escape the authoring ceiling, keep a firm hand on review, and use the analytics and their own channels to grow. The patterns are consistent:
 
 - **Generate the breadth, review the quality** — AI drafts, the educator verifies; never one without the other.
 - **Match the exam's rules, not just its syllabus** — negative marking, sections and timing are the test.
@@ -219,11 +219,11 @@ Today the AllCoaching test portal gives topic-wise analytics after each test, so
 
 **Can the mock handle negative marking and sectional scoring like the real exam?**
 
-Yes. A mock is only useful if it mirrors the real exam's rules, so the portal supports section-weighted scoring, negative marking, a strict time window, randomized question order and a full-screen anti-cheat lock. You ask your AI assistant to draft to the chosen exam's pattern, and the AllCoaching test portal applies that exam's marking scheme, so a student's mock score and rank reflect how they would actually perform under exam conditions.
+Yes. A mock is only useful if it mirrors the real exam's rules, so the portal supports section-weighted scoring, negative marking, a strict time window, randomized question order and an anti-cheat screen lock in the app. You ask your AI assistant to draft to the chosen exam's pattern, and the AllCoaching test portal applies that exam's marking scheme, so a student's mock score and rank reflect how they would actually perform under exam conditions.
 
 **How do students discover my AI-generated test series?**
 
-Generating great mocks is only half the problem; students still have to find them. AllCoaching's marketplace lists your test series in the AllCoaching student app, where aspirants browse by exam and subject, as an extra to your own marketing rather than a replacement for it. Pairing AI-assisted drafting with a marketplace listing means the time saved on authoring is not lost to the harder problem of getting found.
+Generating great mocks is only half the problem; students still have to find them. AllCoaching's marketplace lists your test series in the AllCoaching student app, where aspirants browse by exam and subject, as an extra to your own marketing rather than a replacement for it. The time AI saves on authoring is best spent on the harder problem of getting found, through YouTube, Telegram and WhatsApp.
 
 ## Sources
 

@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-YouTube gave you the audience. It will not give you the income. The honest path from pedagogical influence to monthly teaching revenue is not a feature comparison — it is a **structural choice** between building an app, renting one, or publishing inside a marketplace that already solves conversion. This is the founder-written guide to making that choice well.
+YouTube gave you the audience. It will not give you the income. The honest path from pedagogical influence to monthly teaching revenue is not a feature comparison — it is a **structural choice** between building an app, renting one, or setting up a ready-made academy you own at a plan price. This is the founder-written guide to making that choice well.
 
 ## Key takeaways
 
-- **Indian YouTube teaching channels earn ₹40–₹140 per 1,000 views** from ad revenue — 2–5x less than entertainment categories. Direct-to-student monetization through paid courses or marketplaces becomes economically necessary above 50,000 subscribers.
+- **Indian YouTube teaching channels earn ₹40–₹140 per 1,000 views** from ad revenue — 2–5x less than entertainment categories. Direct-to-student monetization through paid courses in your own academy becomes economically necessary above 50,000 subscribers.
 - **Custom-built personal app costs ₹13–40 lakh in Year 1** (build ₹5–25L + maintenance ₹1–3L + infrastructure ₹1.2–4L + marketing ₹6–18L). Economically viable only above ~500,000 engaged subscribers with proven paid conversion.
 - **White-label personal app costs ₹25,000–₹1.5 lakh per year** recurring, plus ₹6–18 lakh in self-funded marketing. Buys a branded container but not the conversion infrastructure or audience.
 - **Subscriber-to-paid conversion depends on trust, not on the app** — sample lessons, clear refunds, familiar payment methods and real reviews matter more than audience size or app polish.
@@ -81,7 +81,7 @@ Question Often Asked
 
 ### I have 250,000 YouTube subscribers — should I build my own app now or wait?
 
-Wait, and prove paid conversion first via a marketplace or simpler payment rails. At 250,000 subscribers you are in the band where a custom app is plausible but not yet rational. **The honest decision rule is: do not commit ₹13–40 lakh to a custom build until you have already collected at least ₹15–25 lakh in cumulative course revenue through a simpler mechanism** — Razorpay links, Telegram channels, or an educator profile on a marketplace platform. The revenue itself proves your audience converts to paid; the cumulative figure proves the conversion is sustainable, not a one-off launch spike. The rational benchmark for that proof: cross well past your intended build budget in cumulative marketplace revenue before committing capital to the build. The creators who build at 250K subscribers without that revenue proof typically discover within 9 months that conversion did not scale linearly with audience.
+Wait, and prove paid conversion first via a ready-made academy or simpler payment rails. At 250,000 subscribers you are in the band where a custom app is plausible but not yet rational. **The honest decision rule is: do not commit ₹13–40 lakh to a custom build until you have already collected at least ₹15–25 lakh in cumulative course revenue through a simpler mechanism** — Razorpay links, Telegram channels, or a ready-made academy at a plan price. The revenue itself proves your audience converts to paid; the cumulative figure proves the conversion is sustainable, not a one-off launch spike. The rational benchmark for that proof: cross well past your intended build budget in cumulative course revenue before committing capital to the build. The creators who build at 250K subscribers without that revenue proof typically discover within 9 months that conversion did not scale linearly with audience.
 
 ## Path 2: White-Label Personal Apps — The Middle Trap
 
@@ -174,14 +174,14 @@ For the small minority of creators with very large, proven paid audiences, a cus
 
 ## The Hybrid Playbook — YouTube on Top, AllCoaching Underneath
 
-The framing of "personal app vs YouTube" is often presented as a substitution decision — either continue on YouTube or move audience to an app. This framing is wrong. The right architecture is a hybrid one in which YouTube and a marketplace each do the part of the funnel they are built for, and neither pretends to do the other's job.
+The framing of "personal app vs YouTube" is often presented as a substitution decision — either continue on YouTube or move audience to an app. This framing is wrong. The right architecture is a hybrid one in which YouTube and your own academy each do the part of the funnel they are built for, and neither pretends to do the other's job.
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 1. **Top of Funnel. Keep YouTube Free, Audience-Building, Pedagogically Generous** YouTube is unrivalled as a discovery surface. Algorithm-driven distribution, ad-supported reach, search visibility, recommendation engine — all of it works in your favour as long as the content is free. **Do not paywall YouTube content. Do not gate videos. Do not push paid content inside the watch experience.** Use YouTube to build audience, demonstrate pedagogy, and stay top of mind. This is what YouTube is structurally good at, and what nothing else in the creator economy can replicate.
 2. **Structured Paid Layer. Move Structured Paid Offerings to Your Academy** Full courses, test series, mock test bundles, chapter-wise PDF revision packs, MCQ banks, live doubt sessions, weekend masterclasses, exam-day strategy intensives — these belong on AllCoaching, not on YouTube. **Structured paid offerings convert best inside an academy built for paid learning** — with UPI checkout, a clear refund policy, reviews and course progress — none of which YouTube offers.
 3. **Funnel Bridge. Bridge YouTube to AllCoaching with Clean, Consistent Calls-to-Action** Pinned comment with your academy link. End-screen card pointing to the paid offering. Video description with structured CTAs. Community tab posts featuring new courses, test series, and mock test releases. YouTube Shorts that highlight student outcomes from your paid courses. **The bridge is the part most creators under-engineer** — and it is the part that determines whether your top-of-funnel reach becomes paid revenue or just stays free entertainment for ad-revenue pennies.
-4. **Compounding Discovery. Add a Marketplace Listing for Reach Beyond YouTube** Your courses are also listed in the AllCoaching student app, where students search by subject and exam category — some of whom never saw your channel. **It is reach you do not pay extra for**, though how much it adds varies by subject and is never guaranteed.
+4. **An Extra Route. Add a Marketplace Listing as an Extra** Your courses are also listed in the AllCoaching student app, where students search by subject and exam category — some of whom never saw your channel. **It is reach you do not pay extra for**, though how much it adds varies by subject and is never guaranteed.
 5. **Outcome Loop. Use Student Outcomes to Feed Back into YouTube Content** Real student outcomes — selection in NEET, JEE, UPSC, SSC, banking exams; score improvements; topper testimonials — become the most powerful YouTube content you can produce. **Outcome-driven videos often earn more clicks than plain tutorials**, and they attract exactly the subscriber who is ready to buy. The loop closes on itself, and growth compounds.
 
 > "YouTube is the best free reach engine a teacher has. An academy you own is where that reach becomes income. Pair them correctly and reach feeds sales, outcomes feed new videos, and the system improves with every cycle."

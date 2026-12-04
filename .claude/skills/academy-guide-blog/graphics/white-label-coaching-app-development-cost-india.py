@@ -162,7 +162,7 @@ save('hidden-costs', svg(W, H, b, 'Hidden costs in a white label coaching app co
 # 7. year-one cost on AllCoaching plans --------------------------------------------------------------
 W, H = 1220, 1080
 SALES = 1000000
-plans = [('Starter', 'Yearly · 10% fee · Android and iOS app', 6999, 0.10),
+plans = [('Starter', 'Yearly · 10% fee · Android app', 6999, 0.10),
          ('Growth', 'Yearly · 7.5% fee · Android and iOS app', 12999, 0.075),
          ('Pro', 'Yearly · 5% fee · Android and iOS app, 4K', 24999, 0.05),
          ('Starter', 'Monthly ₹3,999 × 12 · 0% commission', 47988, 0.0),
@@ -211,11 +211,11 @@ save('vendor-questions', svg(W, H, b, 'Twelve questions to ask a white label coa
 W, H = 1220, 1000
 b = lockup(60, 54, 0.8)
 b += headline(60, 250, ['Your own app.', '*No build*', '*project.*'], 62)
-b += lines(64, 440, ['Website on your domain and your', 'own Android app on every plan.', 'iOS app on Pro or yearly plans.'], 24, MUTED, 1.4)
+b += lines(64, 440, ['Website on your domain and your', 'own Android app on every plan.', 'iOS app on Growth and Pro.'], 24, MUTED, 1.4)
 b += laptop(560, 120, 520, 'studio-desktop.jpg')
 b += phone(1010, 220, 170, 'studio-mobile.jpg')
 b += text(560, 520, 'AllCoaching Studio preview · sample data', 14, MUTED)
-for k, (lab, ic, sub) in enumerate([('Android app', 'phone', 'Every plan'), ('iOS app', 'phone', 'Pro or yearly'), ('Website', 'globe', 'Your domain'),
+for k, (lab, ic, sub) in enumerate([('Android app', 'phone', 'Every plan'), ('iOS app', 'phone', 'Growth and Pro'), ('Website', 'globe', 'Your domain'),
                                      ('Live classes', 'users', 'Unlimited'), ('UPI & cards', 'card', 'Razorpay payouts')]):
     b += feature_tile(150 + k * 230, 600, lab, ic, sub, 88)
 b += logo_tile(60, 790, logo_youtube, 56)
@@ -223,4 +223,4 @@ b += text(132, 826, 'Unlimited video via YouTube', 20, INK, 600)
 b += button(60, 870, 540, 'Start your academy', 92, 36)
 b += text(640, 910, '0% commission on monthly plans', 28, INK, 800, font=F_HEAD, ls=-0.8) + text(640, 946, '7 days free · no card needed', 21, MUTED)
 b += text(1160, 826, 'Logos belong to their owners.', 14, MUTED, anchor='end')
-save('academy-app-promo', svg(W, H, b, 'AllCoaching Studio on a laptop and phone: own Android app on every plan, iOS on Pro monthly and every yearly plan, website on your domain'))
+save('academy-app-promo', svg(W, H, b, 'AllCoaching Studio on a laptop and phone: own Android app on every plan, iOS on Growth and Pro, after 30 days, website on your domain'))

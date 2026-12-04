@@ -118,7 +118,7 @@ Pick a plan that fits
 
 ## Test series that feel like the real exam
 
-All-India rank and percentile, an anti-cheat lock and random question order. Your students practise the way they will sit the exam.
+All-India rank and percentile, an anti-cheat screen lock in the app and random question order. Your students practise the way they will sit the exam.
 
 ### Build once, run all year
 

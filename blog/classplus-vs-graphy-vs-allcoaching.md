@@ -26,7 +26,7 @@ One thing we could not do is compare Graphy's rupee prices. Graphy publishes pla
 - **AllCoaching publishes 0% commission on every monthly plan (from ₹3,999 a month),** so you keep 100% of every sale, and Starter at ₹6,999 a year plus 10% of sales, GST extra.
 - **On published prices, AllCoaching costs less than Classplus up to about ₹2.3 lakh of sales a year;** above that, Classplus's listed price is lower on paper.
 - **Every AllCoaching plan includes your own domain and your own Android app (iOS app on Growth and Pro, after 30 days);** on Classplus the plan card lists an Android app, and on Graphy, ask which plan includes which app.
-- **None of the three replaces your own marketing.** AllCoaching also lists your courses on its marketplace app as a supporting source of students.
+- **None of the three replaces your own marketing.** AllCoaching also lists your courses on its marketplace app as a supporting extra, not a source of students to count on.
 
 ## Classplus vs Graphy vs AllCoaching: the short answer
 

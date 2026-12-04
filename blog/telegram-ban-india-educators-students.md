@@ -21,7 +21,7 @@ On 16 June 2026 India blocked Telegram under Section 69A of the IT Act, ahead of
 - **The real lesson is platform risk** — a borrowed, general-purpose channel can be switched off by a decision the educator had no part in.
 - **A Telegram channel gives no ownership** — no payment-to-access, no account-bound content, no student data, no discovery of its own.
 - **The block landed in the final days of NEET prep** — the Internet Freedom Foundation called it reactive and ineffective for ordinary users.
-- **An owned branded app on AllCoaching replaces it — from Rs 3,999 a month or Rs 6,999 a year, the educator keeps 100% on monthly plans or 90% on yearly Starter,** with payments, access control and marketplace discovery.
+- **An owned branded app on AllCoaching replaces it — from Rs 3,999 a month or Rs 6,999 a year, the educator keeps 100% on monthly plans or 90% on yearly Starter,** with payments, access control and your own student data.
 
 ## The ban is not the problem.
 
@@ -69,9 +69,9 @@ Cost 03 — Content that leaks by design
 
 A file posted to a channel can be forwarded forever. Paid notes and recorded lectures travel out of your paying group within hours, because the platform is built for sharing, not for protecting what you sell.
 
-Cost 04 — No ownership, no discovery
+Cost 04 — No ownership
 
-You do not own the channel, the member list is not portable, and there is no marketplace bringing you new students. Growth is entirely your own marketing, and the audience you built is one policy change from being unreachable.
+You do not own the channel, the member list is not portable, and nothing on the channel turns members into paying, tracked students. Growth is your own marketing on any platform, and the audience you built is one policy change from being unreachable.
 
 **None of these is a bug in Telegram; they are the nature of a broadcast channel.** The mistake was never using Telegram — it is a fine place to reach people. The mistake is letting the thing you charge for, and the students you depend on, live somewhere you cannot control. The block just collapsed all four costs into a single visible event, which is the one useful thing it did.
 
@@ -107,7 +107,7 @@ Lined up on the dimensions that decide whether you have a business or just an au
 | Payment-to-access | ✕ manual | UPI, instant | Payment grants access automatically |
 | Content protection | Forwardable | Account-bound | Paid notes do not leak freely |
 | Student data | Not portable | Owned, exportable | Your relationships are yours |
-| New-student discovery | ✕ | Marketplace | Found, not only broadcast to |
+| Finding new students | Your own marketing | Your own marketing, plus an optional marketplace listing | Still your job on any platform |
 | Cost | Free, fragile | from Rs 6,999/yr, keep up to 100% | 10% fee on yearly Starter, 0% commission on every monthly plan |
 
 The honest reading: **a Telegram channel gives you reach you do not own; an owned app gives you a business you do**. The free channel looks cheaper until the week it is switched off — at which point its true cost, the absence of everything in the right-hand column, arrives all at once. The deeper economics of moving to a platform with 0% commission on monthly plans are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india), and the build-versus-borrow math in [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
@@ -121,7 +121,7 @@ Moving off a borrowed channel onto an owned app is faster than most educators ex
 3. **Rebuild your subjects as structured courses** Turn the scattered files of a chat feed into proper courses with recorded lessons, downloadable notes and ranked test series — organised, searchable, and always available.
 4. **Switch on UPI payment-to-access** Turn on UPI, card and net-banking checkout so a payment instantly grants account-bound access, settled in INR; you keep 90% on yearly Starter or 100% on monthly plans — and the manual screenshot collection ends.
 5. **Migrate your members with a launch offer** Message your channel members and invite them to your new app with a launch offer. They already follow you, so they are the easiest first batch on a platform you actually own.
-6. **Turn on marketplace discovery** List your app on the AllCoaching marketplace so new students searching by exam, subject and language find you organically — the discovery a broadcast channel never provided.
+6. **Share your new academy link** Post your academy link on YouTube, WhatsApp and Instagram so new students can find you; a listing on the AllCoaching marketplace app is only an extra.
 
 For an educator coming from the offline or chat-group world, the broader playbook of doing this without spending anything is in [migrating offline coaching online at zero cost](https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost).
 
@@ -140,9 +140,9 @@ The pattern, again and again, in educators who come out of episodes like this st
 - **Own the platform, don't borrow it** — your courses, payments, access and data under your control.
 - **Tie payment to access** — end manual collection and content that leaks the moment it is shared.
 - **Keep your student relationships portable** — a member list you can move is a business; one you cannot is a hostage.
-- **Add discovery** — be found by new students through a marketplace, not just broadcast to the ones you already have.
+- **Keep finding students** — through YouTube, WhatsApp and referrals, with a marketplace listing only as an extra.
 
-You do not need to wait for the next block to act, and it costs little to start. Take a phone, go to studio.allcoaching.in, and in a few clicks your branded app is live — your content hosted, your payments through UPI, your students yours, and the app discoverable on the marketplace. The next time a general-purpose platform is switched off for someone else's misuse, you want to be the educator who does not even notice.
+You do not need to wait for the next block to act, and it costs little to start. Take a phone, go to studio.allcoaching.in, and in a few clicks your branded app is live — your content hosted, your payments through UPI, your students yours, with a marketplace listing as an optional extra. The next time a general-purpose platform is switched off for someone else's misuse, you want to be the educator who does not even notice.
 
 Build your own academy. Try it free for 7 days.
 
@@ -193,9 +193,9 @@ Payment-to-Access
 
 A system where the payment event is the access event: a student pays and access is granted instantly, with automatic expiry on lapse. It **replaces the manual UPI-screenshot collection** common on Telegram and WhatsApp.
 
-Marketplace Discovery
+Marketplace Listing
 
-AllCoaching's multi-educator marketplace where students find educators by searching exam, subject or language. It supplies the **new-student discovery a broadcast channel never provided**.
+An optional listing of your courses on the AllCoaching marketplace app, where students can browse by exam, subject or language. It is **an extra on top of your own channels**, not a guarantee of students.
 
 DPDP Act 2023
 
@@ -217,7 +217,7 @@ Access to Telegram in India is expected to be restored on 22 June 2026, the day 
 
 **What should educators who use Telegram do now?**
 
-First, back up your files and your members' contact numbers while you can, because the channel and its content are the assets at risk. Second, move your teaching to a platform you own rather than one you borrow. An owned, branded coaching app keeps your courses, payments and student data under your control and cannot be switched off because someone else misused a general-purpose app. On AllCoaching this is from Rs 3,999 a month or Rs 6,999 a year, the educator keeps 100% on monthly plans or 90% on yearly Starter, and the app is also listed on a marketplace for new students.
+First, back up your files and your members' contact numbers while you can, because the channel and its content are the assets at risk. Second, move your teaching to a platform you own rather than one you borrow. An owned, branded coaching app keeps your courses, payments and student data under your control and cannot be switched off because someone else misused a general-purpose app. On AllCoaching this is from Rs 3,999 a month or Rs 6,999 a year, the educator keeps 100% on monthly plans or 90% on yearly Starter, and a listing on the AllCoaching marketplace app is an optional extra.
 
 **Where can students get study material now that Telegram is blocked?**
 
@@ -229,7 +229,7 @@ Telegram is convenient for broadcasting, but it is structurally weak for a coach
 
 **What is the best alternative to Telegram for educators in India?**
 
-The best alternative is an owned, branded coaching app rather than another borrowed channel. It should give you structured courses and test series, built-in UPI payment-to-access, account-bound content, ownership of your student data, and ideally a marketplace where new students can find you. AllCoaching provides exactly this from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year (keep 90%) — the app is yours, and it is also discoverable on the marketplace, which a Telegram channel never was.
+The best alternative is an owned, branded coaching app rather than another borrowed channel. It should give you structured courses and test series, built-in UPI payment-to-access, account-bound content, ownership of your student data, and your own domain and app under your name. AllCoaching provides exactly this from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year (keep 90%) — the app is yours, and a listing on the AllCoaching marketplace app is an optional extra.
 
 **Can my own coaching app be banned like Telegram?**
 
@@ -241,7 +241,7 @@ Export your Telegram files and save your members' contact numbers, launch a bran
 
 **Does AllCoaching cost anything to start?**
 
-Every plan starts with a 7-day free trial, no card needed. After that, Starter is Rs 6,999/year with no monthly subscription and a 10% revenue-share on your paid earnings only, so a month with no sales adds no platform fee. Monthly plans (Rs 3,999, Rs 5,999 or Rs 7,999 a month) charge 0% commission, so the educator keeps 100% of every sale. There is no setup fee to move off Telegram and set up an owned, branded app on the marketplace.
+Every plan starts with a 7-day free trial, no card needed. After that, Starter is Rs 6,999/year with no monthly subscription and a 10% revenue-share on your paid earnings only, so a month with no sales adds no platform fee. Monthly plans (Rs 3,999, Rs 5,999 or Rs 7,999 a month) charge 0% commission, so the educator keeps 100% of every sale. There is no setup fee to move off Telegram and set up an owned, branded app.
 
 ## Sources
 

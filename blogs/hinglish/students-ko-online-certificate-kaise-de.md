@@ -123,7 +123,7 @@ Zaroori nahi. Choti scale par aap ek free design tool se template bana kar PDF e
 
 Ek certificate ki value uske design se nahi, teen cheezon se aati hai. Pehli, **clear completion criteria**, certificate tab milna chahiye jab student ne kuch real achieve kiya ho (poora course ya ek test score), na ki sirf signup par. Ek "earned" certificate ki value ek "free-for-everyone" slip se bahut zyada hoti hai. Doosri, **verifiability**, ek unique ID se, taaki certificate ek trustworthy document ban jaaye jise koi verify kar sake.
 
-Teesri, **professional branding**, aapke logo aur ek clean design ke saath, taaki certificate aapke brand ko represent kare aur student use share karne me proud feel kare. Jitna meaningful, verifiable aur branded certificate hoga, utna woh students ke liye share-worthy aur aapke liye marketing-worthy banega. Aur jab students use share karte hain, to woh naye students tak pahunchta hai, jise [AllCoaching ka marketplace discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) aur amplify karta hai. Iss tarah ek achha certificate sirf ek reward nahi, ek soft growth channel bhi ban jaata hai.
+Teesri, **professional branding**, aapke logo aur ek clean design ke saath, taaki certificate aapke brand ko represent kare aur student use share karne me proud feel kare. Jitna meaningful, verifiable aur branded certificate hoga, utna woh students ke liye share-worthy aur aapke liye marketing-worthy banega. Aur jab students use share karte hain, to woh naye students tak pahunchta hai, aur aapke apne channels (YouTube, WhatsApp, Instagram) par share hone se yeh aur aage jaata hai; [AllCoaching marketplace listing](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) sirf ek extra hai. Iss tarah ek achha certificate sirf ek reward nahi, ek soft growth channel bhi ban jaata hai.
 
 ## Honest note, yeh degree nahi hai.
 
@@ -201,9 +201,9 @@ Completion Criteria
 
 Woh condition jiske poori hone par certificate milta hai, jaise poora course complete karna ya ek minimum test score. Clear criteria certificate ko **meaningful banate hain, sirf ek signup slip nahi**.
 
-Marketplace Discovery
+Marketplace Listing
 
-AllCoaching ka marketplace app jaha students subject ya language search karke educators ko dhoondh sakte hain. Yeh ek extra channel hai, students ki guarantee nahi.
+AllCoaching ka marketplace app jaha aapke courses ek extra listing ke roop mein dikh sakte hain. Yeh ek extra channel hai, students ki guarantee nahi.
 
 ## Frequently asked questions
 

@@ -187,7 +187,7 @@ b += app_icon(92, 790, 90, 'BS')
 b += text(210, 830, 'Bio Sutra', 32, INK, 800, font=F_HEAD, ls=-1)
 b += text(210, 868, 'biosutra.in  ·  @biosutra  ·  Bio Sutra app', 21, BLUE, 600)
 b += text(1128, 846, 'One name, everywhere', 22, MUTED, 500, 'end')
-b += text(60, H - 28, 'Illustrative academy name. iOS app on Pro monthly and every yearly plan. Prices exclude GST.', 16, MUTED)
+b += text(60, H - 28, 'Illustrative academy name. iOS app on Growth and Pro, after 30 days. Prices exclude GST.', 16, MUTED)
 b += signature(W, H)
 save('name-to-brand', svg(W, H, b, 'From coaching institute name ideas to a brand on AllCoaching: free .allcoaching.in address, own domain, logo and colours in Own branding, own Android app with your name'))
 
