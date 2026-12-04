@@ -32,7 +32,12 @@ The short version of the trade-off: self-hosting is cheaper on software and more
 
 The real choice is not cloud versus server. It is whether you want to run software or spend that time teaching. Pick the row that sounds like you.
 
-Pick the row that sounds like you. The rest of this guide explains each choice.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want to teach, not run servers | **AllCoaching (cloud)** | Hosting, updates, app and checkout handled; own domain on every plan |
+| You have a developer and want full code control | **WordPress + Tutor LMS** | Free core, Pro from $199/yr (USD); hosting and payments are yours |
+| You sell certified courses on an existing WordPress site | **WordPress + LearnDash** | Bundle from $350 for 1 site (USD); ask if it renews yearly |
+| Policy says data must stay on your own servers | **Moodle (self-hosted)** | Open source; needs an IT team to install, update and secure |
 
 If you are a NEET, JEE or SSC educator with one or two teachers and no developer, the first row is almost always you. If you run a training company with an IT team, read the self-hosted sections closely, because they may suit you better.
 
@@ -80,7 +85,7 @@ Here is the honest list. None of these is hard on its own. Together they become 
 - **Video**: hosting lectures somewhere that can handle hundreds of students at once.
 - **Mobile app**: a separate project if you want one in your name.
 
-Self-hosting gives you control and these jobs. A cloud LMS takes the jobs off your list.
+The video library: every lecture with its course, length and views. Sample data.
 
 ## The options, side by side: AllCoaching, Tutor LMS, LearnDash and Moodle
 
@@ -226,9 +231,9 @@ We have not put rupee figures on hosting or developer time, because they vary by
 
 ### The cloud bill, at different sales levels
 
-For the cloud side, the chart adds each published plan price to its published fee on sales at five sales levels, and picks the lowest-cost plan each time.
+For the cloud side, the table adds each published plan price to its published fee on sales at five sales levels, and picks the lowest-cost plan each time.
 
-Before GST. Self-hosted options are not charted because their total depends on your hosting and developer costs.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst | Edmingle |
 | --- | --- | --- | --- |
@@ -238,7 +243,7 @@ Before GST. Self-hosted options are not charted because their total depends on y
 | ₹5 lakh | ₹47,988 (Starter monthly) | ₹77,000 | ₹89,988 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹89,988 |
 
-**The honest reading:** at every sales level in this chart, AllCoaching gives the smallest cloud total: yearly Starter (₹6,999 + 10%) at low sales, yearly Growth (₹12,999 + 7.5%) from about ₹2.4 lakh, then Starter monthly at 0% commission, ₹3,999 a month (₹47,988 a year) with no sales limit, from about ₹4.7 lakh. Edmingle Core's flat ₹89,988 (its page does not state a fee on sales) and Learnyst Professional with 0% transaction fees at ₹97,188 are higher. A self-hosted LMS can cost less again in software, but only if you value your own or your developer's time at close to zero. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers.
+**The honest reading:** at every sales level in this table, AllCoaching gives the smallest cloud total: yearly Starter (₹6,999 + 10%) at low sales, yearly Growth (₹12,999 + 7.5%) from about ₹2.4 lakh, then Starter monthly at 0% commission, ₹3,999 a month (₹47,988 a year) with no sales limit, from about ₹4.7 lakh. Edmingle Core's flat ₹89,988 (its page does not state a fee on sales) and Learnyst Professional with 0% transaction fees at ₹97,188 are higher. A self-hosted LMS can cost less again in software, but only if you value your own or your developer's time at close to zero. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers.
 
 Build your own academy. Try it free for 7 days.
 
@@ -273,6 +278,8 @@ Whichever way you go, decide where lectures will live. Read [secure video hostin
 ## How to move from a self-hosted LMS to a cloud LMS
 
 The safe way to move is to build the new academy first and run both side by side. Current students finish on the old site; new admissions go to the new one.
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 Nobody loses access, and nobody pays twice.
 

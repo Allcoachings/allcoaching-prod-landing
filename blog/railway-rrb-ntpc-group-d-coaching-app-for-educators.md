@@ -49,6 +49,8 @@ Two consequences follow. First, **a coach's credibility here is built on accurac
 
 Four layers. **Sectional drills** for each tested area — Mathematics, General Intelligence and Reasoning, General Awareness, and General Science for Group-D — written to match the CBT's actual question style, the same craft covered in [how to create interactive mock tests online](https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online). **Full-length mocks** that mirror the real Computer Based Test pattern with negative marking and an **all-India rank**, so every attempt returns a comparative position at the scale this exam is actually contested. A **PYQ bank** organised from past RRB cycles — heavily searched by aspirants precisely because it signals direct exam relevance in a way generic practice questions don't.
 
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
+
 The fourth layer is language: **Hindi and regional-language content**, not as an afterthought but as a core accessibility decision for a pool where English-only material genuinely excludes a meaningful share of the addressable aspirants. Measurement matters here too — section-wise accuracy and speed tracked over successive mocks, the discipline detailed in [student progress tracking and analytics tools for coaching](https://allcoaching.in/blog/student-progress-tracking-analytics-tools-coaching-india), gives an aspirant a concrete signal of readiness in an exam where the cutoff margin is unforgiving.
 
 Question Often Asked
@@ -66,6 +68,8 @@ The structural advantage AllCoaching adds on top: the fixed platform cost under 
 ## The AllCoaching model, stated plainly.
 
 AllCoaching's model, without adornment: the base is one predictable plan. Your branded railway-exam app — sectional drills, full-length mocks with negative marking and all-India ranks, the PYQ bank, Hindi and regional-language content, UPI checkout, student CRM — costs ₹6,999 a year plus a 10% fee per sale on yearly Starter (keep 90%), or from ₹3,999 a month at 0% commission (keep 100%). Connecting your own custom domain is included in every plan, along with courses, tests, notes, student logins and an installable phone app; the plan price is all you pay to start, and especially load-bearing for a volume-driven exam niche where fixed costs matter more than for a boutique practice.
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 Two things stay on your side of the line. **Ownership:** your question bank, your explanations and your student relationships remain yours — the platform supplies the engine and the discovery, never a claim on the craft. **Discovery:** aspirants searching RRB, NTPC, Group-D and their language are routed to you by name, and because this pool is so large, discovery volume here can meaningfully exceed what a boutique exam niche ever generates. The cold-start mechanics of a first cohort are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
 

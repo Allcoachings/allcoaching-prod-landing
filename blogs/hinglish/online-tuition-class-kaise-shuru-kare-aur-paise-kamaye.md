@@ -37,6 +37,8 @@ Iss roadmap me hum dono cover karenge: pehle shuru karne ka aasaan, practical se
 
 Online tuition 2026 me ek beginner ke liye sabse accessible earning paths me se ek hai, kyunki teen cheezein ek saath aa gayi hain: **sasta data, har ghar me smartphone, aur students ki vernacular (Hindi aur regional language) padhaai ki badhti demand**. Pehle ek tutor sirf apne mohalle ke students padha sakta tha; aaj ek Lucknow ka tutor Bihar, Rajasthan, ya kisi bhi shahar ke students ko padha sakta hai.
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 Demand sirf metro cities me nahi hai. Tier 2 aur tier 3 sheher, jaha achhe offline teachers kam hain, waha online tuition ki zaroorat sabse zyada hai. Ek beginner ke liye yeh ek advantage hai: **aapko Kota ke bade institute se compete nahi karna, aapko apne specific subject aur language me ek clear, bharosemand teacher banna hai**. Choti, focused niche me trust banana bade general brand se ladne se kahin aasaan hai.
 
 > Offline tuition aapko ek mohalle tak rokti hai. Online tuition aapko poore India ke students tak khol deti hai, usi mehnat me.
@@ -56,6 +58,8 @@ Nahi. Students **outcome aur clarity ke liye paisa dete hain, certificate ke liy
 ## 7-step beginner roadmap, start se first batch tak.
 
 Yeh woh exact sequence hai jo ek beginner ko zero se pehle paying batch tak le jaata hai, ek hafte ke andar:
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 1. **Apna subject aur niche pick karein** Ek subject ya exam chunein jisme aap strong hain, jaise class 9-10 maths, NEET biology, spoken English, ya commerce. Niche jitna specific, students ka trust utna fast banta hai.
 2. **Branded studio launch karein (60 sec)** studio.allcoaching.in par mobile OTP se apna branded online tuition studio live karein, logo, naam, subject ke saath. No coding, plans ₹6,999/saal se.

@@ -35,6 +35,8 @@ The first thing we ask a UPPSC or BPSC teacher who comes to us is not which feat
 
 A state-PSC educator's needs differ from those of a general online course business on a few specific axes. Hosting a video is the easy part; the things below are what actually decide whether a state-PSC coaching grows. Use this as the real checklist when judging any app:
 
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
+
 | Need | Why it matters for state PSC | Generic app | State-PSC fit |
 | --- | --- | --- | --- |
 | State-aspirant discovery | Reach UPPSC/BPSC aspirants by exam | ✗ | ✓ |
@@ -69,6 +71,8 @@ This is also where a state niche flips from a disadvantage to an advantage. On t
 ## The state-PSC product stack that earns.
 
 Once an aspirant finds you, what they pay for is specific — and it is rarely just a recorded course. The best app for a state-PSC educator is one that lets you build and sell the products state aspirants actually buy, in order of earning power:
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 Product 01
 

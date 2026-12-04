@@ -43,6 +43,8 @@ App in sab ke baad aaya — us trust ko millions tak deliver karne ke liye. Yani
 
 Ek bade exam-prep app ke peeche jo technology hoti hai, woh sunne me daraavni lagti hai, par simple hai. Char core building blocks:
 
+The video library: every lecture with its course, length and views. Sample data.
+
 | Tech component | Kya karta hai (simple) | Pehle | Ab |
 | --- | --- | --- | --- |
 | Live streaming infra | Hazaaron students ko ek saath live class | Crores + team | Built-in |
@@ -61,6 +63,8 @@ Ab woh barrier gir gaya hai. AllCoaching jaise platform par wahi core stack — 
 ## 6-step — core stack ek published plan me.
 
 Bade brands jaisa core feature stack zero se setup karne ka exact sequence, bina coding aur capital ke:
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 1. **Branded studio launch karein (60 sec)** studio.allcoaching.in par mobile OTP se apna branded studio (web + app) banayein — logo, naam, subject. No coding, plans ₹6,999/saal se. Yeh aapka PW-jaisa app base hai.
 2. **Recorded course aur notes daalein** Apne best lessons recorded course ki tarah daalein aur notes/PDF add karein — yahi scalable content layer hai jo ek baar banao, baar baar becho.

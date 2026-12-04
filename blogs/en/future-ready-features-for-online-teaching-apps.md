@@ -33,6 +33,8 @@ This guide gives a checklist of twelve features to test, says honestly which are
 
 Use this list in any trial. "Mature" means most serious platforms offer it in 2026; "early" means results vary and a demo on your own content matters.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 | Feature | Maturity | What to check |  |
 | --- | --- | --- | --- |
 | 1. Own website and domain | Mature | Your academy on your own domain, with a free subdomain to start. |  |

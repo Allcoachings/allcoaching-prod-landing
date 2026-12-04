@@ -31,6 +31,8 @@ That home is what people mean by an online academy. This guide explains the mean
 
 An online academy is an educator's or institute's own school on the internet: a branded website and app where students discover courses, pay, and learn through recorded lessons, PDF notes, tests and live classes. Unlike a single course, it holds many courses, batches and students under one name, and keeps them coming back.
 
+Batches with attendance: present, late or absent, marked from time in the live class or by hand.
+
 Put simply, the academy is the business and the courses are what it sells. A student does not join "Chapter 4 video". They join your academy, for a NEET 2027 batch, and then buy your test series and a crash course before the exam.
 
 Three things separate an online academy from other ways of teaching online:
@@ -127,6 +129,8 @@ Pages that can rank on Google, plus tracking such as Meta Pixel and Google Tag M
 
 **Most online academies in India fall into six types: exam-prep, skill, school tuition, cohort or bootcamp, membership, and an offline institute going online.** Many educators combine two, such as an exam-prep academy with a membership for current affairs.
 
+The test as a student sees it: countdown timer, question palette and marks for each question.
+
 Most Indian educators fit one of these, or mix two.
 
 ### 1. Exam-prep academy
@@ -173,8 +177,6 @@ When a student pays, the checkout collects the fee by UPI or card, access to the
 
 On AllCoaching, this is the whole path: sign up, choose a plan, upload your course, connect your domain and start selling. Payments run through Razorpay with automatic payouts, and every plan includes your academy website on your own domain, your own white-label Android app, unlimited live classes (YouTube Live or Zoom, plus built-in live classroom hours) and unlimited videos via YouTube. The iOS app is included on Growth and Pro, after 30 days.
 
-The stitched-together setup most educators start with, and the one-login version. Logos belong to their owners.
-
 ### A day in a running academy
 
 Here is an illustrative day for a JEE maths educator. In the morning, two students buy the crash course from a link in last night's YouTube video; both get access without a message to you. At 6 pm you run a live doubt session that is recorded into the course. At night you check which students skipped this week's mock and send them a reminder. None of these steps needs a spreadsheet.
@@ -184,6 +186,8 @@ When educators set up an academy with us, the slowest step is rarely the technol
 ## What does an online academy cost in India?
 
 **An online academy's cost is the sum of five things: the platform plan, any fee the platform takes on sales, your domain, payment-gateway charges and GST.** Content production (a mic, lighting and your time) comes on top. Add all of them before comparing platforms.
+
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 Six lines to add up before you launch.
 

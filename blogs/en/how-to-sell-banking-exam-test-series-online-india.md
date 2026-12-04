@@ -27,6 +27,8 @@ A practical playbook for selling an IBPS, SBI and RBI test series online: which 
 
 Banking aspirants already have more free questions than they can solve. What they pay for is structure: full-length mocks in the current pattern, sectional tests for weak areas, clear solutions, timed practice that feels like the exam, and a schedule that runs until exam day. Treat your series as a product with a launch date, a syllabus and a promise you can keep.
 
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
+
 ## Six layers of a banking test series.
 
 1. **Exam pattern:** sections, timing and marking from the latest official notification.
@@ -47,6 +49,8 @@ Write questions from the current pattern and previous-year papers, in the diffic
 ## Pricing your series.
 
 A simple three-tier structure works for most educators: a free sample mock so aspirants can judge quality, a paid series for one exam, and a full-year pass across exams. Compare what established test-series sellers charge, then price on the quality and recency you can deliver. These are your prices; the platform plan is a separate cost.
+
+The test as a student sees it: countdown timer, question palette and marks for each question.
 
 ## Reaching aspirants without paid ads.
 

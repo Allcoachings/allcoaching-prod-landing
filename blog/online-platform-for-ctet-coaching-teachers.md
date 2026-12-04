@@ -81,6 +81,8 @@ You lose reuse and reach. A live-only CTET batch means you **re-teach the same e
 
 Once you accept that recorded batches are the backbone, the platform checklist becomes clear. A CTET teacher needs more than a place to upload a video — they need the full product and distribution stack for a recorded-first, cyclical exam:
 
+The video library: every lecture with its course, length and views. Sample data.
+
 | Need | Why it matters for CTET | Plain video host | CTET-fit platform |
 | --- | --- | --- | --- |
 | Recorded batch hosting | The evergreen backbone product | ± | ✓ |
@@ -107,6 +109,8 @@ Discovery also makes the cyclical nature of CTET work for you. Each cycle brings
 ## How to set it up — a 6-step guide.
 
 The 6-step sequence below takes a CTET teacher from "which platform?" to a live, recorded-first studio that earns across cycles — most of it a few focused days of recording, then years of compounding:
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 1. **Pick your CTET niche (paper, subject, language)** Decide precisely what you teach — for example CTET Paper 1 Child Development and Pedagogy in Hindi, or Paper 2 Mathematics and Science. A sharp paper-and-language niche is what aspirants search for, and what your recorded batch will target.
 2. **Launch your branded studio (from ₹3,999/mo or ₹6,999/yr)** Sign up on studio.allcoaching.in with a mobile OTP and set your name, logo and CTET subject. No coding, a 7-day free trial, and the studio works as both your website and your app.

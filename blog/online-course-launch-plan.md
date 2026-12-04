@@ -160,6 +160,8 @@ In our experience, the launches that go quiet on day one are rarely about the co
 
 In week 4, send two or three useful reminders, optionally test a small Meta ads budget to people who already visited your page, collect real feedback from the first students, fix what they find, and set a date for batch 2. Most enrolments in a small launch come from follow-up, not from the first message.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 ### Days 23–28: reminders that add something
 
 Each reminder should carry new value: a solved question from the free class, a student's first impression (with permission), or an answer to the most common doubt. Send the last early-bird reminder the day before it ends, and close it on day 28 as promised.
@@ -192,6 +194,8 @@ Illustrative: if your posts reach 1,000 people, 200 join the waitlist, 80 attend
 
 **Print this checklist or copy it into a notes app, and tick each task when it is done, not when it is started.** Day numbers are a guide; the order is what matters.
 
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
+
 | Days | Task | Done when |
 | --- | --- | --- |
 | 1–2 | Pick one course and one outcome | The outcome fits in one sentence |
@@ -218,6 +222,8 @@ The same checklist as a printable card.
 ## What are the common online course launch mistakes?
 
 The launch mistakes we see most are announcing before the page works, launching five courses at once, skipping the warm-up week, sending people to a WhatsApp number instead of a course page, and using fake deadlines. Each one has a simple fix that fits inside the 30 days.
+
+Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
 Five launch mistakes and the fix for each.
 

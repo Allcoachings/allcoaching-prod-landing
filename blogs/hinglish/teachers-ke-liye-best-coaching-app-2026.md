@@ -47,6 +47,8 @@ A coaching app jo aapke **specific stage aur distribution problem ke liye sustai
 
 Iss listicle me jin 5 apps ka comparison hai, woh 5 alag-alag architectures represent karte hain. Pehle architectures samajhna zaroori hai, phir apps. Kyunki app ka naam badal sakta hai, architecture ka kaam aur cost structure same rehta hai.
 
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
+
 - **Category 1 · White-Label SaaS** — Pre-built coaching app jise educator apne logo + brand name pe rent karta hai. App banti nahi, milti hai. Classplus, Teachmint iss category me. Cost model: subscription + per-transaction commission. Distribution self-handled.
 - **Category 2 · Creator LMS** — Course-creator focused Learning Management System jaha individual instructor apne paid courses host karta hai. Strong subscription + recurring revenue model. Graphy, Teachable (US), Thinkific (US) iss category me. Distribution self-handled. Best fit: digital course creators with existing audience.
 - **Category 3 · Classroom Infrastructure** — School + traditional institute ke liye classroom management tools (attendance, fee, parent-teacher comm). Teachmint dual-role karta hai — classroom infra + white-label SaaS. Best fit: K-12 schools, traditional offline institutes going online.
@@ -86,6 +88,8 @@ Classplus · Published price (24 Oct 2026)
 ## Teachmint — classroom infra + white-label.
 
 Teachmint ka primary positioning K-12 schools aur traditional offline institutes ko digitize karne ka hai. White-label coaching app side ke saath classroom management — attendance, fee reminders, parent-teacher communication, time-table, syllabus tracking — bhi heavy duty integrate karta hai.
+
+Batches with attendance: present, late or absent, marked from time in the live class or by hand.
 
 **Kya theek hai:** School-grade infrastructure. Agar aap CBSE/ICSE board school ya 200+ student traditional coaching institute hain jaha attendance, fee, aur parent comm critical operational layers hain, Teachmint ka classroom infra side strong hai. Branded white-label app bhi available. Hindi-medium UI support reasonable. Multi-batch + multi-subject + multi-teacher orchestration mature.
 

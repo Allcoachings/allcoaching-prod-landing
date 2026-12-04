@@ -53,11 +53,11 @@ Two items catch people out. The first is payment KYC: any payment gateway will a
 
 If today your academy runs on a mix of WhatsApp, Drive, Zoom and Excel, you already have the most important things: students and content. Starting an online academy is mostly moving them into one place.
 
-The stitched-together setup most educators start with, and the one-login version. Logos belong to their owners.
-
 ## Step 1: Plan your academy and your first course
 
 **Before you sign up anywhere, write down what you teach, to whom, in which language, and what your first course will contain.** This one page decides your course title, your price, your website copy and the students who find you.
+
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 ### Answer four questions on one page
 
@@ -123,6 +123,8 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 **Create the course, add its videos, PDF notes and tests in syllabus order, mark one lesson as the free demo, set the price and publish.** Keep it in draft until a friend or past student has gone through it once.
 
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
+
 Courses in the studio bundle videos, PDFs and tests. Studio preview · sample data.
 
 ### Videos: record once, host on YouTube
@@ -164,6 +166,8 @@ Google's own SEO starter guide notes that parts of a URL can appear in search re
 ## Step 5: Start selling
 
 **Share one link to your course everywhere your students already are, and let the checkout do the rest: the student pays by UPI or card, access opens, and the money reaches your bank.** Your job in launch week is to bring people to the link and answer their questions.
+
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
 ### How a sale works
 

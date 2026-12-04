@@ -35,6 +35,8 @@ So the right question is not "which platform has the most features" but "which p
 
 Three pricing shapes are common. A **per-seat subscription** charges a recurring fee that rises with each teacher login. A **pure revenue share** charges a percentage of each sale. A **flat plan** charges a fixed fee regardless of headcount. AllCoaching offers a flat monthly plan at 0% commission and a yearly plan that combines a smaller fixed fee with a share of each sale:
 
+Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.
+
 | Factor | Per-seat subscription | AllCoaching | Why it matters at scale |
 | --- | --- | --- | --- |
 | Fixed cost | Rises with teacher count | ₹3,999–₹7,999 a month, or ₹6,999–₹24,999 a year | Cost should not grow with logins alone |
@@ -71,6 +73,8 @@ No — and that is by design. **Payouts go to the institute: 100% of each sale o
 ## What multi-teacher support includes.
 
 Multi-teacher support on AllCoaching is built around one principle: **one institute brand, several teachers who own their own work**. Each team member gets a separate login under the single branded studio, with their own courses and batches. Seats come with the plan: 3 on Starter, 5 on Growth, 7 on Pro. Setting it up follows six steps:
+
+Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
 1. **Launch the institute's branded studio** Start the 7-day free trial and create one branded studio and app under your institute's name and logo. No setup fee; the plan price is published — from ₹3,999 a month or ₹6,999 a year.
 2. **Add each teacher with a separate login** Give each faculty member their own login under the institute brand, within your plan's seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly), so teachers manage their own work without sharing one account.

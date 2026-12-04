@@ -34,8 +34,6 @@ A course description is the text on a course page that tells a student who the c
 
 Most course descriptions fail in the same way: they describe the teacher's effort ("carefully designed", "complete", "best") instead of the student's result. A student does not buy "biology classes". A Class 12 dropper buys "NCERT Biology finished and revised before NEET, with a test after every chapter".
 
-The same course, described twice. Example course and numbers are illustrative.
-
 On the left, the student still does not know who the course is for, which exam or language, how many lessons or tests, or how long access lasts. Every unanswered question is a reason to close the tab.
 
 The right side is not wordier; it is specific. Specific copy is also easier for Google and AI search tools to match with what a student typed.
@@ -43,6 +41,8 @@ The right side is not wordier; it is specific. Specific copy is also easier for 
 ## How to write a course description in 7 steps
 
 Name the student and the result, write an outcome-first title, open with who it is for, list what is inside in numbers, add real proof, frame the price with a FAQ, and optimise the page for search with one clear button. Work in that order; each step feeds the next.
+
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 1. **Name the student and the result** Write one sentence: who the course is for and what they can do after it.
 2. **Write an outcome-first title** Combine outcome, exam or skill, who it is for and format, in about 60 characters.
@@ -100,6 +100,8 @@ Saying who a course is not for feels risky, but it builds trust and cuts refund 
 
 **List what the student gets in numbers: video lessons and their length, PDF notes, tests and mock tests, live classes, validity, language and any certificate.** Numbers let a student compare your course with others in seconds; adjectives do not.
 
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
+
 Replace adjectives with counts. Numbers shown are illustrative.
 
 ### For exam courses
@@ -113,6 +115,8 @@ Skill students compare practice and feedback. Say how many practice tasks there 
 ## How to add proof to a course description without fake reviews
 
 **Use proof you can stand behind: a free sample lesson, your teaching years and record, real feedback from real students collected with their permission, and your free YouTube lessons.** Never invent reviews, ranks, pass rates or "only 3 seats left".
+
+Reviews come from verified students, and you can reply to each one. Sample data.
 
 Students can tell the difference, and so can regulators.
 

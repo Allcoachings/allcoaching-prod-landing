@@ -25,7 +25,7 @@
  "category": "AI & Search",
  "date_published": "2026-05-29",
  "date_modified": "2026-10-30",
- "cover_alt": "How to Optimize a Coaching Website for AI Agents 2026 — structured data, entity anchoring, and citation-grade content feeding ChatGPT, Perplexity, and Google AI Overviews for an Indian coaching educator on AllCoaching.",
+ "cover_alt": "How to Optimize a Coaching Website for AI Agents: cover with the AllCoaching studio domain page and a student app screen",
  "audience": "Indian coaching educators, institute owners, and edtech marketers optimizing their web presence for AI-driven discovery in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -44,7 +44,7 @@
    "id": "ch1",
    "h2": "The discovery surface changed — from ranking to citation.",
    "toc": "From ranking to citation",
-   "html": "<p>Students increasingly ask an AI assistant \"best online physics teacher for NEET in Hindi\" instead of scrolling ten blue links. The answer quotes a few sources, often without a click. Classic SEO still matters, because many AI answers draw on pages that already rank, but being quoted needs pages that are easy to parse, clearly attributed and directly answer the question.</p>"
+   "html": "<p>Students increasingly ask an AI assistant \"best online physics teacher for NEET in Hindi\" instead of scrolling ten blue links. The answer quotes a few sources, often without a click. Classic SEO still matters, because many AI answers draw on pages that already rank, but being quoted needs pages that are easy to parse, clearly attributed and directly answer the question.</p>\n      {{fig:_library/integrations|AllCoaching studio integrations page: connected tools such as YouTube, Zoom and a custom domain, and others to connect|Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.}}"
   },
   {
    "id": "ch2",
@@ -80,7 +80,7 @@
    "id": "ch7",
    "h2": "Where to put your effort.",
    "toc": "Where to put your effort",
-   "html": "<p>If you already have a site, add the six layers first; they are mostly a few days of work. If you are starting from nothing, choose a platform that gives you your own website on your own domain, so every course page, FAQ and blog post builds your brand rather than someone else’s. On AllCoaching you get your own website (page builder up to 100 pages, blog up to 300 posts), your own domain, plugins for Google Analytics, Tag Manager and Meta Pixel, and a listing on the AllCoaching marketplace app as an extra channel. Check what structured data and settings any platform exposes before you rely on it.</p>"
+   "html": "<p>If you already have a site, add the six layers first; they are mostly a few days of work. If you are starting from nothing, choose a platform that gives you your own website on your own domain, so every course page, FAQ and blog post builds your brand rather than someone else’s. On AllCoaching you get your own website (page builder up to 100 pages, blog up to 300 posts), your own domain, plugins for Google Analytics, Tag Manager and Meta Pixel, and a listing on the AllCoaching marketplace app as an extra channel. Check what structured data and settings any platform exposes before you rely on it.</p>\n      {{fig:_library/domain|AllCoaching studio domain page: www.demoacademy.example with the DNS records to add at the registrar|Your own domain: add the DNS records shown at your registrar and the academy goes live on it.}}"
   },
   {
    "id": "ch8",
@@ -434,5 +434,6 @@
     "Correct dateModified, monthly updates, genuine reviews."
    ]
   ]
- }
+ },
+ "cover_v": "20261204"
 }

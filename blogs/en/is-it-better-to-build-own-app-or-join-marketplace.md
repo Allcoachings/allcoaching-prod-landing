@@ -32,7 +32,12 @@ We are AllCoaching, an academy platform that also lists courses on its own marke
 
 The right path depends on what you want to own and how much marketing you are ready to do. Start from the row that sounds like you.
 
-Pick the row that sounds like you. The rest of this guide explains each path.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want your own brand, prices and student list | **Own academy (AllCoaching)** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, plus marketplace discovery |
+| You are new and have no audience yet | **A marketplace first** | Test demand on someone else's audience, then build your own |
+| You want income without doing marketing | **Teach for a big platform** | The platform sets the terms; check if you may run your own academy |
+| Large institute, big budget, custom features | **App built for you** | Done-for-you setup; ask the yearly cost and who can change the app |
 
 Most educators we speak to end up in a mix: their own academy as home, with YouTube, Instagram, WhatsApp and a marketplace listing as ways in. The question is which one is the foundation.
 
@@ -75,7 +80,7 @@ Because the students belong to the platform's brand, not yours. If the platform 
 
 This is the Shopify model applied to coaching. Your academy is your home: your domain, your app, your prices. A marketplace listing is one more doorway into it. On AllCoaching, your courses can also be discovered on the AllCoaching app, while your own website and app stay the main place you sell.
 
-Whichever path you choose, your students should have one place that is clearly yours.
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 ## Each path compared, with published terms
 
@@ -176,9 +181,9 @@ For how big platforms compare with your own academy in more detail, see our [Ude
 
 ## What each path costs as you grow
 
-Only two of these paths publish a price: your own academy on a platform, and some app builders. Big platforms and marketplaces do not publish a fee you can plug into a chart, so we compare the two that do.
+Only two of these paths publish a price: your own academy on a platform, and some app builders. Big platforms and marketplaces do not publish a fee you can plug into a table, so we compare the two that do.
 
-Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus |
 | --- | --- | --- |
@@ -236,6 +241,8 @@ Give students a website first and the app as an option, and use marketplace disc
 ## How to start your own academy without leaving a marketplace
 
 You do not have to choose on day one. Build your own academy alongside the platform you teach on now, and move your audience across at your own pace.
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 Your own academy grows while your current income continues.
 

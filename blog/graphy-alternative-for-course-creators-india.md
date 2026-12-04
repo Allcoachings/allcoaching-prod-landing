@@ -32,7 +32,13 @@ One thing we could not do is quote Graphy's rupee prices. Graphy publishes plans
 
 There is no single best Graphy alternative for everyone. There is a best fit for each kind of teaching business, so start from the problem you want to solve.
 
-Pick the row that sounds like you. The rest of this guide explains each choice.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want your own website and app, built yourself | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| You sell sessions and digital products to followers | **Exly** | No upfront fee on Starter, 10% commission; own app is an add-on |
+| Your academy is mostly mock tests | **Learnyst** | Launcher ₹27,000/yr + 10%, or 0% fee on subscription plans |
+| Your students pay in dollars, worldwide | **Kajabi** | USD plans with 0% revenue share and a 7-day trial |
+| Graphy works and your sales are steady | **Graphy (stay)** | Ask for the rupee price and fee per sale in writing |
 
 If you are still unsure, the next two sections explain how we compared and why educators usually start looking.
 
@@ -70,7 +76,7 @@ Many educators now expect their own Android app (iOS app on Growth and Pro, afte
 
 A course platform gives you a place to sell. Bringing buyers is still your job: your YouTube channel, Instagram, WhatsApp groups and Google search. Graphy's pricing page does not describe a built-in student marketplace, so ask whether one exists. We cover this angle in detail in our guide to a [Graphy alternative with organic traffic](https://allcoaching.in/blogs/en/graphy-alternative-with-organic-marketplace-traffic).
 
-Whatever you choose, get the full price in writing first.
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 ## 5 Graphy alternatives, compared fairly
 
@@ -210,7 +216,7 @@ Best for
 
 Educators selling mainly to a global, dollar-paying audience.
 
-Lowest plan on each official pricing page. Fees on sales shown under each bar.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 ## Graphy alternatives: side-by-side table
 
@@ -229,9 +235,9 @@ For a three-way look at two of the best-known coaching platforms, see [Classplus
 
 ## What the alternatives really cost as you grow
 
-A yearly price tells only half the story when a platform also takes a percentage. The chart adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan each time. Graphy is not in the chart because we could not confirm its rupee prices.
+A yearly price tells only half the story when a platform also takes a percentage. The table adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan each time. Graphy is not in the table because we could not confirm its rupee prices.
 
-Before GST. TagMango includes the ₹24,999 Freedom Setup needed for a custom domain. Exly's line does not include its mobile app add-on.
+Course settings: price, MRP and GST, status and banner for one course.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Learnyst | TagMango |
 | --- | --- | --- | --- | --- |
@@ -241,7 +247,7 @@ Before GST. TagMango includes the ₹24,999 Freedom Setup needed for a custom do
 | ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹77,000 | ₹74,999 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹90,000 | ₹97,188 | ₹1,24,999 |
 
-**The honest reading:** if you do not need your own app or domain, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no upfront fee. Add Exly's mobile app add-on (from ₹60,000 a year) and AllCoaching costs less at every level in the chart. Learnyst's Launcher plan costs about ₹20,000 a year more than AllCoaching Starter at every sales level; its 0%-fee Professional plan (₹97,188 a year billed annually) costs more than AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year). Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers, and our guide on [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india) to set the course price itself.
+**The honest reading:** if you do not need your own app or domain, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no upfront fee. Add Exly's mobile app add-on (from ₹60,000 a year) and AllCoaching costs less at every level in the table. Learnyst's Launcher plan costs about ₹20,000 a year more than AllCoaching Starter at every sales level; its 0%-fee Professional plan (₹97,188 a year billed annually) costs more than AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year). Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers, and our guide on [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india) to set the course price itself.
 
 Build your own academy. Try it free for 7 days.
 

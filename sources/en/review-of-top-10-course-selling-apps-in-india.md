@@ -224,10 +224,7 @@ faq:
     <section id="quick-answer">
       <h2>The short answer: the best course selling app for each kind of educator</h2>
       <p>No single app is best for every educator. Each row below is a common need and the app that fits it best on published facts.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/review-of-top-10-course-selling-apps-in-india/verdict.webp" alt="Best course selling app in India by need: own website and app built yourself, AllCoaching; test series, Learnyst; nothing paid upfront, Exly; training business with branches, Edmingle; flat yearly price at higher sales, Classplus" width="1220" height="970" loading="lazy" decoding="async" />
-        <figcaption>Find your row first. The full ranking and the scores follow.</figcaption>
-      </figure>
+      <div class="v3-table"><table><thead><tr><th>If you</th><th>Pick</th><th>Why</th></tr></thead><tbody><tr><td>You want your own website and app, built yourself</td><td><strong>AllCoaching</strong></td><td>Own domain and Android app on every plan; 0% commission monthly from ₹3,999, or ₹6,999/yr + 10%</td></tr><tr><td>Most of what you sell is test series</td><td><strong>Learnyst</strong></td><td>Test-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plans</td></tr><tr><td>You want to pay nothing before your first sale</td><td><strong>Exly</strong></td><td>No upfront fee on Starter, 10% commission; app is an add-on</td></tr><tr><td>You run a training business with branches</td><td><strong>Edmingle</strong></td><td>Branch management published; from ₹7,499/month billed annually</td></tr><tr><td>You sell above ₹2.3 lakh a year and want a flat price</td><td><strong>Classplus</strong></td><td>Lists ₹29,999 a year; ask about GST, fees on sales and iOS</td></tr></tbody><caption>Ranked by use case, from published facts. Checked 24 Oct 2026; Learnyst 27 Nov 2026.</caption></table></div>
     </section>
 
     <section id="how-we-ranked">
@@ -280,10 +277,6 @@ faq:
       <div class="v3-opt"><h3>9. Udemy <small>· meets 1 of 5</small></h3><dl><dt>Good at</dt><dd>A global course marketplace where instructors publish courses to Udemy's existing learner base.</dd><dt>Published price</dt><dd>Publishing is not a paid plan. Udemy's instructor revenue-share page could not be retrieved on 24 Oct 2026, so we do not quote a percentage.<sup><a href="#ref-12">[12]</a></sup></dd><dt>Check</dt><dd>The current revenue share on Udemy's own support page, and who sets your course price.</dd><dt>Best for</dt><dd>Reaching learners worldwide alongside your own academy, not instead of it.</dd></dl></div>
       <p>We publish this list, so we have left our own platform out of the ranking. Here is how it compares on the same five criteria.</p>
       <div class="v3-opt us"><span class="tag">Our platform · disclosure</span><h3>AllCoaching <small>· our platform, not ranked · meets 5 of 5</small></h3><dl><dt>Good at</dt><dd>An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom and UPI checkout.</dd><dt>Published price</dt><dd>0% commission on monthly plans (Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month; keep 100% of every sale), or yearly from ₹6,999 + 10% on sales (Starter); GST extra; 7-day free trial, no card.<sup><a href="#ref-1">[1]</a></sup></dd><dt>Check</dt><dd>At very small sales, a no-upfront-fee app costs less than Starter; above about ₹2.3 lakh a year, Classplus's flat listed price is lower on paper.</dd><dt>Best for</dt><dd>Educators and institutes who want their own website and app, built themselves.</dd></dl></div>
-      <figure class="v3-fig">
-        <img src="/assets/blog/review-of-top-10-course-selling-apps-in-india/prices.webp" alt="Entry prices of top course selling apps in India from official sites, checked 24 Oct 2026: Exly and TagMango no upfront fee, AllCoaching ₹6,999 a year, Learnyst ₹27,000 a year (checked 27 Nov 2026), Classplus ₹29,999 a year, Edmingle ₹89,988 a year billed annually; Graphy and AppX not listed or not confirmed" width="1220" height="1056" loading="lazy" decoding="async" />
-        <figcaption>Lowest plan on each official pricing page, per year, in rupees. US-dollar apps are in the cards above.</figcaption>
-      </figure>
     </section>
 
     <section id="changes">
@@ -300,19 +293,11 @@ faq:
         <h3>Which course selling app brings me students?</h3>
         <p>Mostly, you bring your own students from YouTube, Instagram, WhatsApp and search, whichever app you choose. Udemy has its own global learner base. AllCoaching also lists your courses on the AllCoaching marketplace app, which helps discovery, but your own channels remain the main way students find you.</p>
       </div>
-      <figure class="v3-fig">
-        <img src="/assets/blog/review-of-top-10-course-selling-apps-in-india/before-after.webp" alt="Before and after: selling courses through YouTube links, UPI screenshots, WhatsApp notes and Google Forms tests, compared with one course selling app with your own website, Android app (iOS app on Growth and Pro, after 30 days), live classes and UPI checkout" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Whichever app you pick, the goal is the same: one place for your courses, students and payments.</figcaption>
-      </figure>
     </section>
 
     <section id="cost">
       <h2>What the top course selling apps cost as you grow</h2>
       <p>A yearly price is half the story when an app also takes a percentage. The chart adds each published plan price to its published fee at five sales levels and picks each app's lowest-cost plan every time.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/review-of-top-10-course-selling-apps-in-india/cost.webp" alt="Total yearly cost at sales up to ₹10 lakh from published prices for AllCoaching, Classplus, Learnyst and TagMango" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Before GST. Classplus's line is its listed price only; TagMango's leaves out its custom-domain setup.</figcaption>
-      </figure>
       <div class="v3-table"><table><thead><tr><th>Your sales in a year</th><th>AllCoaching (best plan)</th><th>Classplus</th><th>Learnyst</th><th>TagMango</th></tr></thead><tbody><tr><td>No sales yet</td><td>₹6,999 (Starter yearly)</td><td>₹29,999</td><td>₹27,000</td><td>₹0</td></tr><tr><td>₹1 lakh</td><td>₹16,999 (Starter yearly)</td><td>₹29,999</td><td>₹37,000</td><td>₹10,000</td></tr><tr><td>₹3 lakh</td><td>₹35,499 (Growth yearly)</td><td>₹29,999</td><td>₹57,000</td><td>₹30,000</td></tr><tr><td>₹5 lakh</td><td>₹47,988 (Starter monthly)</td><td>₹29,999</td><td>₹77,000</td><td>₹50,000</td></tr><tr><td>₹10 lakh</td><td>₹47,988 (Starter monthly)</td><td>₹29,999</td><td>₹97,188</td><td>₹1,00,000</td></tr></tbody><caption>Plan price + published fee on sales, lowest-cost plan per row, before GST. Classplus: listed price; fee on sales not stated. Learnyst: Launcher or Professional (annual), taxes extra. TagMango: Basic (up to 200 students) to Ultimate, + GST; domain setup not included.</caption></table></div>
       <p><strong>The honest reading:</strong> at small sales, TagMango Basic and Exly Starter, with no upfront fee, cost less than any annual plan, though TagMango Basic stops at 200 students. AllCoaching costs less than Classplus up to about ₹2.3 lakh a year; above that, Classplus's flat listed price is lower on paper, before any fees it may charge. Learnyst Launcher costs about ₹20,000 a year more than AllCoaching Starter at every sales level, and its 0%-fee Professional plan costs ₹97,188 a year billed annually, with a common rather than branded app; AllCoaching Starter monthly, at 0% commission with your own Android app, is ₹3,999 a month (₹47,988 a year). Run your own numbers in our <a href="/pricing#finder">plan finder</a>.</p>
       <div class="v3-cta">

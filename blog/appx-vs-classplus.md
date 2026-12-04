@@ -32,7 +32,12 @@ Both companies help Indian educators run coaching under their own name. The diff
 
 Pick AppX if you want a team to set up your app and website for you and you are comfortable getting the price in a demo. Pick Classplus if you want a listed yearly price and an established coaching app. Pick a self-serve academy if you want to build and change everything yourself.
 
-Pick the row that sounds like you. The rest of this guide explains each one.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want a team to set up your app for you | **AppX** | Says setup in under 48 hours; price given after a free demo |
+| You want a listed flat yearly price | **Classplus** | Lists ₹29,999 a year; ask about GST, fees on sales and renewal |
+| You want to build your own website and app yourself | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| You are still unsure | **Ask for quotes** | Get year-one total, renewal and fees in writing from each |
 
 None of these is the right answer for everyone. The sections below show what each company publishes, what it leaves out, and how to compare the two quotes you will get.
 
@@ -72,7 +77,7 @@ AppX does not say on its website. It lists no price and no plan table, and prici
 
 The same question applies to Classplus. Its pricing page has an FAQ titled "What are the renewal charges?", but the answer was not in the page when we checked. Ask for it.
 
-Whichever platform you pick, the goal is the same: one place for courses, students and payments.
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 ## AppX, Classplus and a third option, side by side
 
@@ -146,7 +151,7 @@ Best for
 
 Educators who want their own brand, a price they can see first, and to make changes themselves.
 
-Lowest plan on each official site. AppX quotes after a demo.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 ## AppX vs Classplus vs AllCoaching: comparison table
 
@@ -170,9 +175,9 @@ For plan-by-plan detail, see [AllCoaching vs AppX](https://allcoaching.in/vs/app
 
 We cannot say which costs less, because AppX does not publish a price. The only honest way to compare is to get AppX's written quote and set it against Classplus's listed price at your own sales level.
 
-What we can show is Classplus next to AllCoaching, since both publish prices. The chart adds each plan price to its fee on sales at five sales levels and picks the lowest-cost plan each time.
+What we can show is Classplus next to AllCoaching, since both publish prices. The table adds each plan price to its fee on sales at five sales levels and picks the lowest-cost plan each time.
 
-Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus |
 | --- | --- | --- |

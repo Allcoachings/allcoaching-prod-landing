@@ -53,6 +53,8 @@ This is the silent fact behind every disappointed SEO retainer conversation. The
 
 If you have never sat down with a year of bank statements and reconstructed the full cost of running an independent online coaching business, the number is going to be uncomfortable. Most educators describe their costs as "the app is ₹5,000 a month and we do some Facebook ads" — but the real picture is layered and the layers compound. Below is the typical decomposition I see when I audit P&Ls for Indian educators earning between ₹15 lakh and ₹1.5 crore per year in course revenue.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 Hidden Cost · 01
 
 ### White-label platform / personal-app fee
@@ -115,6 +117,8 @@ The reason this matters is that none of the four steps require the educator to l
 ## What educators still control — the only SEO input that matters.
 
 It would be misleading to say AllCoaching removes all SEO control. The truth is more interesting — it removes the parts that were never an educator's job and concentrates control on the one part that was. The meta description and the course's first paragraph remain the educator's responsibility, because those two fragments are what convert algorithmic visibility into actual clicks and enrolments.
+
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 A strong meta description in our marketplace usually looks like this — it states the exam or subject directly, names a concrete outcome, identifies the level or board, and ends with one specific reason this educator's course is different. Meta description craft alone can make a visible difference to conversion. The platform can bring the impression; the educator's first 160 characters earn the click.
 

@@ -75,6 +75,8 @@ Small. A focused course of 20 to 40 short lessons that you can finish recording 
 
 **A good online course structure is a course split into 4–8 modules, each module made of short video lessons of 5–15 minutes with one idea each, followed by a PDF of notes and a module test.** Students should always know where they are and what comes next.
 
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
+
 One course, four modules, short lessons. Example structure, illustrative.
 
 ### Modules follow the syllabus
@@ -100,6 +102,8 @@ Put the outline in a simple sheet: module, lesson number, lesson title, the one 
 ## Videos, PDFs, tests and live classes: which formats does your course need?
 
 **Most Indian online courses work best with four formats together: video lessons to teach, PDF notes to revise, tests to check what stuck, and live classes to answer doubts.** Video alone is a playlist; the other three turn it into a course.
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 Each format has one job. Logos belong to their owners.
 
@@ -228,6 +232,8 @@ Your public YouTube videos do the same job one step earlier. A useful free lesso
 ## How do you upload and organise your course in your academy?
 
 Create the course, add lessons in syllabus order module by module, attach each module's PDF and test, mark lesson 1 as free, write the description from your outcome sentence, and keep the course in draft until the pilot is done.
+
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 Five steps per lesson, batched by module. Studio preview · sample data. Logos belong to their owners.
 

@@ -43,6 +43,8 @@ Do trends ise aur badhati hain. Pehla, **sasta data aur har ghar me budget Andro
 
 Sahi platform ek English-first tool nahi hai jisme Hindi baad me add ki gayi ho, balki ek aisa platform jo Hindi-medium reality ko samajhta ho. Ek Hindi-medium teacher ke liye yeh checklist sabse zaroori hai:
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 | Zaroorat | Hindi-medium teacher ko kyun chahiye | English-first tool | Hindi-first platform |
 | --- | --- | --- | --- |
 | Hindi/Hinglish interface | Onboarding aur daily use aasaan ho | ✗ | ✓ |
@@ -69,6 +71,8 @@ Sabse bada, **teesra: discovery English content ko favour karti hai**. English-f
 ## 6-step start playbook, Hindi-first.
 
 Yeh woh exact sequence hai jo ek Hindi-medium teacher ko zero se apni online teaching tak le jaata hai, ek hafte ke andar:
+
+Doubts: every student question is tied to the lesson and the minute in the video, with an Answer button.
 
 1. **Apna subject aur niche Hindi me define karein** Ek subject ya exam chunein jo aap Hindi me padhate hain, jaise Hindi-medium board (UP, Bihar, MP), SSC, banking, ya railway, aur usko clearly Hindi me describe karein. Niche jitna specific, students ka trust utna fast banta hai.
 2. **Hindi branded studio launch karein (60 sec)** studio.allcoaching.in par mobile OTP se apna branded studio Hindi me set karein, naam, logo, subject. Interface aur onboarding Hindi-friendly hai, no coding, plans ₹6,999/saal se.

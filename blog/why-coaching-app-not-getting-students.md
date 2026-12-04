@@ -101,6 +101,8 @@ There is a second problem stacked on the first: **paid traffic still hits the sa
 
 Being discoverable where students already search is what actually brings new students — a marketplace that carries its own audience and routes students to you by exam, subject and language. This is the one fix that adds distribution rather than polishing storage. A marketplace has traffic of its own, which a standalone app never will, and it compounds through a network effect: every educator and every student who joins makes the platform a stronger place for students to search, so discovery grows on its own instead of resetting to zero each month — the mechanism explained in full in [how the AllCoaching marketplace model solves discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
 
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
+
 Crucially, the best version of this does not ask you to give up the app you wanted in the first place. **You keep your own branded studio — your name, your students, your content — and place it inside a shared marketplace that supplies the discovery**, so you get both halves at once: ownership from the studio, a discovery channel from the marketplace. That is the difference between renting an audience on a big platform that owns your student, and owning your brand while a marketplace helps students find it, the distinction we draw in [a personal brand for educators in India](https://allcoaching.in/blog/personal-brand-for-educators-india).
 
 Question Often Asked
@@ -124,6 +126,8 @@ From the plan you pick, stated openly. Yearly Starter is ₹6,999 a year plus a 
 ## How to fix it without starting over.
 
 You do not start over — you re-home your existing teaching, which is a weekend of re-uploading rather than months of new work. Six steps:
+
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 1. **Diagnose it as a distribution problem** Accept the real cause: your app stores students well but has no traffic of its own, so no new features or patience will make it find strangers.
 2. **Stop paying for infrastructure that is now free** An empty app that also charges you a monthly or annual fee is a double loss — a single annual plan replaces the monthly bill while you fix discovery.

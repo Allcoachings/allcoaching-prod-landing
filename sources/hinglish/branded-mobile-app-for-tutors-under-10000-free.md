@@ -43,7 +43,7 @@ schema_extra:
   totalTime: PT45M
   image:
     '@type': ImageObject
-    url: https://allcoaching.in/assets/blog/branded-mobile-app-for-tutors-under-10000-free/cover.webp
+    url: https://allcoaching.in/assets/blog/branded-mobile-app-for-tutors-under-10000-free/cover.webp?v=20261204
     width: 1600
     height: 900
   step:
@@ -82,7 +82,7 @@ schema_extra:
   operatingSystem: Web, Android, iOS
   description: A self-serve LMS where Indian tutors build their own branded academy and app. Yearly Starter is ₹6,999 a year + 10% per sale (plus GST) with the own Android app; monthly plans start at ₹3,999 with 0% commission. Every plan starts with a 7-day free trial, no card needed. Includes courses, tests, live classes (unlimited on YouTube Live or Zoom), UPI and card checkout, DRM and watermarking, and a listing on the AllCoaching marketplace app.
   url: https://studio.allcoaching.in/
-  image: https://allcoaching.in/assets/blog/branded-mobile-app-for-tutors-under-10000-free/cover.webp
+  image: https://allcoaching.in/assets/blog/branded-mobile-app-for-tutors-under-10000-free/cover.webp?v=20261204
   offers:
   - '@type': Offer
     name: Starter Plan (annual)
@@ -570,7 +570,7 @@ faq:
       </a>
       <a style="text-decoration:none" href="/blogs/hinglish/apna-coaching-app-kaise-banaye-free" class="blog-card" aria-label="Read: Apna Coaching App Kaise Banaye Free">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/apna-coaching-app-kaise-banaye-free/cover.webp" alt="Apna Coaching App Kaise Banaye Free — AllCoaching Starter plan" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/apna-coaching-app-kaise-banaye-free/cover.webp?v=20261204" alt="Apna Coaching App Kaise Banaye Free — AllCoaching Starter plan" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">How-To · 2026</span>
@@ -584,7 +584,7 @@ faq:
       </a>
       <a style="text-decoration:none" href="/blogs/en/graphy-alternative-with-organic-marketplace-traffic" class="blog-card" aria-label="Read: Graphy Alternative with Organic Marketplace Traffic">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cover.webp" alt="Graphy Alternative with Organic Marketplace Traffic — AllCoaching own-academy platform 2026" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cover.webp?v=20261204" alt="Graphy Alternative with Organic Marketplace Traffic — AllCoaching own-academy platform 2026" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">Platforms · 2026</span>

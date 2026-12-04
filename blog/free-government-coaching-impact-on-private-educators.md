@@ -60,6 +60,8 @@ In three ways it could be, and it is worth being honest about them rather than d
 
 Ask a parent in Kanpur or Patna why they pay coaching fees and the answer is almost never "for the lectures". **They are buying accountability — the reasonable expectation that a named adult is paying attention to their specific child and will notice when something goes wrong.** The syllabus explanation is the visible part of the transaction. It is not the valuable part, and it has not been the valuable part for years.
 
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
+
 Break down what actually transfers when a student joins a good coaching class. There is **structure** — a sequence, a calendar, a decision about what to study when, which removes the paralysing question of where to start. There is **correction** — someone who sees the mistake in the student's method, not just the wrong answer, and intervenes. There is **discipline** — the simple, underrated fact that a fixed class at a fixed hour with a teacher who notices absence produces attendance that a free video library never will. And there is **social accountability** — peers, ranks, a teacher's expectation.
 
 What free content supplies well
@@ -127,6 +129,8 @@ None of these depends on the scheme's details. All of them are worth doing whate
 ## The constraint that decides your outcome.
 
 Underneath every version of this question sits one constraint that has decided Indian educators' fortunes for a decade, and it is not content and not price. **It is discovery — whether a student who does not already know you can find you.** The announcement changes the content landscape. It does not change the fact that a superb teacher in Prayagraj is invisible to a student in Ranchi who would have paid them gladly.
+
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
 
 This is where a great deal of well-intentioned advice fails educators. Being told to "improve quality" is useless to someone whose quality was never the problem — and in our experience across the AllCoaching educator base in 2026, it rarely is. The teachers we onboard are typically excellent and typically unknown. They spent ₹30,000–40,000 on a personal app that became, in the manifesto's phrase, an island: built, branded, and completely undiscoverable. **The app was never the missing piece. The street outside it was** — the failure mode diagnosed in [why your coaching app is not getting students](https://allcoaching.in/blog/why-coaching-app-not-getting-students).
 

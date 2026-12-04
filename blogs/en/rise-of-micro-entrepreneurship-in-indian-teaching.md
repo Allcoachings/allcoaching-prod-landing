@@ -27,6 +27,8 @@ Creator Economy · One-Person Business · Low Fixed Cost · Distribution-First
 
 For decades, teaching independently meant either private tuition at home or the capital to open a centre. What has changed is the price of running a teaching business. A single educator can now take payments, deliver classes and keep students in one place without rent, a developer or a sales team. That makes a one-person teaching business a real option, not a hobby.
 
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
+
 ## Six forces that made it possible.
 
 1. **UPI payments:** students anywhere in India can pay in seconds.
@@ -47,6 +49,8 @@ Many educators start as micro-entrepreneurs alongside a job and move full time o
 ## The real costs of a one-person business.
 
 Expect four costs: a platform plan, equipment (phone or laptop, microphone, light), payment-gateway charges on student payments, and your time. On AllCoaching the plan is monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale (GST extra; 7-day free trial, no card). Below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that, a monthly plan usually leaves you more.
+
+Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.
 
 ## Why good educators still fail: distribution.
 

@@ -101,6 +101,8 @@ Yeh woh exact sequence hai jisse aap ek meaningful certificate banate aur studen
 
 Certificate dene ke do tarike hain, aur scale par farak bada ho jaata hai:
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 Manual
 
 **Har student ke liye PDF banao, naam daalo, email karo.** Chhote batch par theek, par 100 students par yeh ghanton ka kaam aur error-prone ban jaata hai.
@@ -126,6 +128,8 @@ Teesri, **professional branding**, aapke logo aur ek clean design ke saath, taak
 ## Honest note, yeh degree nahi hai.
 
 Ek important baat jo aksar ignore hoti hai, par jise clearly samajhna zaroori hai: **ek private educator ya coaching ka certificate ek accredited government ya university degree nahi hota**. Yeh ek completion ya achievement certificate hai, jiski value proof-of-learning, motivation aur portfolio me hai, na ki ek officially recognized qualification ke roop me. Yeh koi kamzori nahi, bas ek fact hai, aur ise samajhna aapko aur aapke students dono ko sahi expectation deta hai.
+
+Reviews come from verified students, and you can reply to each one. Sample data.
 
 > Apne certificate ko kabhi ek "government-recognized" ya "university degree" ki tarah claim mat karein. Aisa karna students ko galat ummeed deta hai aur aapko trust aur legal issue me daal sakta hai. **Honestly position karein**, "certificate of completion from [aapka brand]", aur uski real value khud bani rehti hai.
 

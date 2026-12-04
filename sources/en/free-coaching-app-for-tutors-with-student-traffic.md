@@ -85,7 +85,7 @@ schema_extra:
   operatingSystem: Web, Android, iOS
   description: Self-serve LMS where tutors build their own academy and app. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra). Every plan includes a listing on the AllCoaching marketplace app; students are not guaranteed.
   url: https://studio.allcoaching.in/
-  image: https://allcoaching.in/assets/blog/free-coaching-app-for-tutors-with-student-traffic/cover.webp
+  image: https://allcoaching.in/assets/blog/free-coaching-app-for-tutors-with-student-traffic/cover.webp?v=20261204
   offers:
   - '@type': Offer
     name: Starter Plan (annual)
@@ -450,7 +450,7 @@ faq:
     <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
       <a style="text-decoration:none" href="/blogs/en/graphy-alternative-with-organic-marketplace-traffic" class="blog-card" aria-label="Read: Graphy Alternative with Organic Marketplace Traffic">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cover.webp" alt="Graphy Alternative with Organic Marketplace Traffic — AllCoaching distribution-first 2026" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cover.webp?v=20261204" alt="Graphy Alternative with Organic Marketplace Traffic — AllCoaching distribution-first 2026" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">Alternative · 2026</span>
@@ -478,7 +478,7 @@ faq:
       </a>
       <a style="text-decoration:none" href="/blogs/en/best-platforms-for-individual-course-creators-vs-institutes" class="blog-card" aria-label="Read: Best Platforms for Individual Course Creators vs Institutes">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/best-platforms-for-individual-course-creators-vs-institutes/cover.webp" alt="Best Platforms for Individual Course Creators vs Institutes — segmentation guide 2026" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/best-platforms-for-individual-course-creators-vs-institutes/cover.webp?v=20261204" alt="Best Platforms for Individual Course Creators vs Institutes — segmentation guide 2026" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">Segmentation · 2026</span>

@@ -27,6 +27,8 @@ Every other teaching category in India has an exam. Board students get marks, NE
 
 An online teaching platform for a spoken English trainer has to do three things that a general video tool does not — **run small live batches where every learner actually speaks, store each learner's recordings so progress becomes visible, and hold enrolment, levels and fees in one place**. That is the practical answer. But the reason those three requirements are the right ones, rather than the usual feature checklist, comes from a structural fact about this category that almost no guide states plainly: **spoken English is the only major tutoring market in India with no examination attached to it.**
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 Sit with how unusual that is. A Class 12 student gets marks. A NEET aspirant gets a mock rank every week. A CA student gets a result that is unambiguous and public. Every one of those teachers has an external authority that periodically tells the student, and the parent, whether the teaching is working. **A spoken English trainer has nothing.** There is no board, no rank, no certificate anyone respects, and no moment at which an outside party confirms that the learner is better than they were. IELTS exists but serves a different purpose and a different learner; for the vast majority of Indian spoken English students — the job seeker, the homemaker, the shopkeeper, the fresher facing placements — no test will ever be taken.
 
 Across the educators onboarding on AllCoaching in 2026, spoken English trainers describe their problem in ways that sound unrelated to each other: "students leave after a few weeks", "people ask the price and disappear", "everyone teaches this, how do I stand out". Those are three symptoms of one cause. This guide follows that cause through to its consequences, because once you see it, the format, the pricing and the platform decisions all follow from it rather than from preference.
@@ -90,6 +92,8 @@ Some will, and the refusal is almost always about embarrassment rather than priv
 ## What Format Actually Teaches Speaking
 
 Speaking is a motor skill practised under mild social pressure. That single sentence rules out most of what is commonly sold as spoken English teaching, and it makes batch size a matter of arithmetic rather than preference.
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 | Format | Speaking time per learner | What it actually teaches | Honest verdict |
 | --- | --- | --- | --- |

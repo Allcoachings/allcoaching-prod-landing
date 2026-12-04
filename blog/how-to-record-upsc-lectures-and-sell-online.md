@@ -95,6 +95,8 @@ Follow those and a one-hour 1080p lecture lands roughly in the **0.7–2 GB** ra
 
 A repeatable workflow is what turns a one-off recording into a catalogue. Here is the eight-step loop the educators who ship the most lectures tend to follow, from a blank outline to a sold module:
 
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
+
 1. **Plan and outline** Treat each topic as one sellable unit — "Fundamental Rights, Articles 12–35" or "the Indian monsoon mechanism". Write a tight outline: objective, three to six sub-points, examples or PYQs, recap. A skeleton prevents rambling and cuts editing time.
 2. **Set up and run a 60-second test** Arrange camera, mic, lighting and writing surface. Record a minute, listen on earphones, check text legibility, and lock your audio levels before the full take.
 3. **Record in focused segments** Record per sub-topic in 10–20 minute blocks, not one 90-minute marathon. If you fumble, pause, repeat the sentence and trim later — never restart the whole lecture.
@@ -123,6 +125,8 @@ Date everything and keep current affairs as a separate, refreshed layer from you
 ## Where and how to sell what you recorded.
 
 A finished lecture is worth nothing sitting on your hard drive. The two questions that decide whether it earns are: **where can paying aspirants watch it safely, and how do they find it?** Get the first wrong and your content leaks; get the second wrong and nobody buys it at all.
+
+The video library: every lecture with its course, length and views. Sample data.
 
 For where, the answer is **access-controlled hosting**, not a public link. An unlisted YouTube video or a shared Drive folder can be re-shared by anyone with the link, which is exactly how paid courses leak. You want lectures streamed to a logged-in, paying aspirant inside your own studio — streamed rather than handed out as downloadable files, which removes the easiest form of leakage. On AllCoaching that login gate comes with watermarking and DRM protection on every plan — no system makes copying impossible, but these remove the easiest routes. If piracy worries you, the realistic picture is laid out in [video DRM protection for Indian course creators](https://allcoaching.in/blog/video-drm-protection-for-indian-course-creators).
 

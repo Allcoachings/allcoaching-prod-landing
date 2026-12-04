@@ -94,8 +94,6 @@ When educators move their academy to us, the change we hear about first is rarel
 
 **Students use both, at different moments: a website on your own domain is better for the first visit, search and sharing, and an app is better for daily learners in a long batch.** So the question is not app or website. It is which one you put first.
 
-What each does best. General comparison.
-
 | Question | App only | Web first, app optional |
 | --- | --- | --- |
 | A student's first visit | Install before seeing anything | Course page opens from one link |
@@ -116,8 +114,6 @@ No. Students in a long batch, or on a daily test series, often prefer an app bec
 ## The fix: a web-first academy on your own domain
 
 A web-first academy is one where a student can go from your link to your course page, a free lesson, UPI checkout and learning entirely in the browser, on your own domain, without installing anything. The app is still there for students who want it, but nobody has to install it to start.
-
-One link, no install. Studio preview · sample data.
 
 ### What the student sees
 
@@ -146,6 +142,8 @@ No card needed · Cancel anytime in the trial · Your data stays exportable
 
 **Offer your own app after a student has bought, to the students who learn with you every day, and never make it a condition of trying you.** An optional app keeps its strengths (one tap, a home-screen icon in your name) without becoming the step that loses new students.
 
+What students see in your app: your academy home, the lesson player and their library. Shown with a demo academy.
+
 Two groups, one academy underneath.
 
 ### Who is happy on the web
@@ -170,6 +168,8 @@ If you already have an app that nobody installs, read [what to do when no one do
 
 **The other side of app fatigue is tool fatigue: lessons on YouTube, notes in Drive, tests in a separate app, fees and links on WhatsApp and updates on Instagram.** Moving the teaching into one academy and keeping the other tools only for reach makes life simpler for students and for you.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 Five places to check, or one link. Logos belong to their owners.
 
 #### Keep
@@ -189,6 +189,8 @@ Amit Ratan, Founder & CEO, AllCoaching
 ## How to beat app fatigue in your academy: 7 steps
 
 Measure where students drop, put your academy on your own domain, make the first lesson free on the web, take UPI on the course page, offer the app after purchase, cut the tool stack and send one link everywhere. Most educators can do the first four in a week.
+
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 1. **Count where students drop** For one week, note how many people tap your link, reach the course page, install (if you use an app-first path), sign up and pay.
 2. **Put your academy on your own domain** Connect a short domain such as youracademy.in so every link students see carries your name and opens in the browser.

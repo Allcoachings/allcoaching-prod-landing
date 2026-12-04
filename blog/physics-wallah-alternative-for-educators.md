@@ -32,7 +32,12 @@ We are AllCoaching, and we sell the software for the second path, so read this k
 
 A JEE or NEET teacher looking for a Physics Wallah alternative has three real options: keep teaching for a big brand, build an academy of your own, or do both at once. The right one depends on what you want next, not on which is better in general.
 
-Pick the row that sounds like you. The rest of this guide explains each path.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want your own brand, app and student list | **Own academy** | AllCoaching: own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| You want students supplied and a regular payout | **Teach for PW** | Reach and a set batch; pay and terms come in your offer, not on its website |
+| You want reach now and a name of your own later | **Do both** | Teach for a brand and build your academy on the side, if your contract allows |
+| You want someone else to build the app for you | **An app agency** | Ask the yearly cost, any fee on sales and who can change the app after launch |
 
 If you already have students who follow you by name, for example from a YouTube physics channel, your own academy usually makes sense sooner. If you are early in your career, a role at a big brand can teach you a great deal while you build on the side.
 
@@ -81,7 +86,7 @@ It depends on your contract, so read it first. Some teaching agreements include 
 
 Many teachers already run a small batch of their own on the side, stitched together from a live-class app, Google Drive and UPI screenshots. That works for ten students and breaks at fifty.
 
-Whichever path you choose, your own batches should live in one place.
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 ## 5 Physics Wallah alternatives for teachers, compared fairly
 
@@ -247,6 +252,8 @@ You already have students and a name locally. Your own academy lets the same stu
 ## How to start your own academy while you still teach
 
 You do not have to quit to start. The calm way is to build your own academy on the side, with fresh material, and let it grow while your current role continues, if your contract allows it.
+
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 Nothing here needs you to resign first.
 

@@ -1,0 +1,170 @@
+[
+ {
+  "name": "dashboard",
+  "alt": "AllCoaching studio home with the revenue-over-time chart open: what students paid each day, before AllCoaching's fee, GST and gateway charges",
+  "caption": "Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.",
+  "tags": "dashboard analytics revenue growth business income earn metrics"
+ },
+ {
+  "name": "courses",
+  "alt": "AllCoaching studio courses page: course cards with status, students, revenue and price, and a New course button",
+  "caption": "Courses in the studio: each card shows its status, students, revenue and price. Sample data.",
+  "tags": "course courses sell catalogue create launch product"
+ },
+ {
+  "name": "new-course",
+  "alt": "AllCoaching studio New course form with title, description, banner, category, language, access period and price",
+  "caption": "Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.",
+  "tags": "create course first course pricing price launch landing page description sell"
+ },
+ {
+  "name": "curriculum",
+  "alt": "AllCoaching studio course content tab: modules holding video, PDF, test and live-class lessons, with drag to reorder",
+  "caption": "Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.",
+  "tags": "curriculum modules recorded lectures content structure syllabus course design chapters"
+ },
+ {
+  "name": "course-insights",
+  "alt": "AllCoaching studio course overview: price, lessons, content, students, revenue and completion, with a sales chart of revenue, enrolments, average per paying student and refunds",
+  "caption": "One course at a glance: price, students, revenue and completion, with sales by week. Sample data.",
+  "tags": "analytics completion dropout retention funnel progress insights data predictive results"
+ },
+ {
+  "name": "students",
+  "alt": "AllCoaching studio course students tab: each student with progress, live classes attended, last active, amount paid and status",
+  "caption": "Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.",
+  "tags": "students student management tracking progress retention dropout onboarding tuition home tutor"
+ },
+ {
+  "name": "doubts",
+  "alt": "AllCoaching studio doubts tab: student questions tagged to a lesson and video timestamp, each with an Answer button",
+  "caption": "Doubts: every student question is tied to the lesson and the minute in the video, with an Answer button.",
+  "tags": "doubts engagement support retention community questions"
+ },
+ {
+  "name": "reviews",
+  "alt": "AllCoaching studio course reviews: average rating, star distribution and verified-student reviews with the educator reply",
+  "caption": "Reviews come from verified students, and you can reply to each one. Sample data.",
+  "tags": "reviews trust brand marketing social proof personal brand testimonials"
+ },
+ {
+  "name": "attendance",
+  "alt": "AllCoaching studio batch attendance: classes by date and students marked present, late or absent",
+  "caption": "Batches with attendance: present, late or absent, marked from time in the live class or by hand.",
+  "tags": "batches attendance offline hybrid centre institute schedule timetable classroom"
+ },
+ {
+  "name": "timetable",
+  "alt": "AllCoaching studio create batch timetable: subject, days, time, length and teacher, with live classes on the batch",
+  "caption": "A batch timetable: subject, days, time and teacher, with its live classes.",
+  "tags": "timetable schedule batches routine planning institute"
+ },
+ {
+  "name": "live",
+  "alt": "AllCoaching studio live classes: upcoming and past classes with their course and how students joined",
+  "caption": "Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.",
+  "tags": "live class classes zoom youtube live webinar digital board mobile teaching stream"
+ },
+ {
+  "name": "new-live",
+  "alt": "AllCoaching studio new live class form: title, when it streams, and the choice of YouTube, the AllCoaching classroom or Zoom",
+  "caption": "Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.",
+  "tags": "live class zoom youtube schedule stream digital board studio setup record"
+ },
+ {
+  "name": "test-rules",
+  "alt": "AllCoaching studio test editor rules: time limit, marks per question, negative marking, attempts, explanations and public leaderboard",
+  "caption": "Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.",
+  "tags": "test tests mock test series exam negative marking cbt quiz practice"
+ },
+ {
+  "name": "test-preview",
+  "alt": "AllCoaching test preview: countdown timer, question palette, a question with four options and marks chips",
+  "caption": "The test as a student sees it: countdown timer, question palette and marks for each question.",
+  "tags": "test mock exam interactive quiz cbt practice ssc bank upsc neet jee"
+ },
+ {
+  "name": "student-tests",
+  "alt": "Student app screens of a test: the test runner with timer, the result with rank and percentile, and the leaderboard",
+  "caption": "In the student app: the timed test, the result with rank and percentile, and the leaderboard.",
+  "tags": "test mock exam rank percentile leaderboard students app neet jee ssc bank upsc cat clat gate"
+ },
+ {
+  "name": "transactions",
+  "alt": "AllCoaching studio transactions: orders with student, course, method, status, amount and net to the educator",
+  "caption": "Transactions: every order with its payment method, status and what reaches you. Sample data.",
+  "tags": "payments fees fee management transactions upi gateway money accounts income"
+ },
+ {
+  "name": "order",
+  "alt": "AllCoaching studio order detail: subtotal, platform fee, GST on the fee, gateway charge, net to the educator and the timeline",
+  "caption": "One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.",
+  "tags": "gst tax invoice fee commission upi gateway accounts income tax legal"
+ },
+ {
+  "name": "payouts",
+  "alt": "AllCoaching studio payouts: balance, amount on the way to the bank and where the money went",
+  "caption": "Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.",
+  "tags": "payouts settlement bank money earn income upi gateway"
+ },
+ {
+  "name": "discount",
+  "alt": "AllCoaching studio new discount code form: code, discount, who it applies to, uses per student and dates",
+  "caption": "Discount codes: a percentage or amount, which courses it applies to, and how often it can be used.",
+  "tags": "discount coupon offer pricing price launch marketing sale referral"
+ },
+ {
+  "name": "domain",
+  "alt": "AllCoaching studio domain page: www.demoacademy.example with the DNS records to add at the registrar",
+  "caption": "Your own domain: add the DNS records shown at your registrar and the academy goes live on it.",
+  "tags": "domain website custom domain seo brand wordpress landing page"
+ },
+ {
+  "name": "integrations",
+  "alt": "AllCoaching studio integrations page: connected tools such as YouTube, Zoom and a custom domain, and others to connect",
+  "caption": "Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.",
+  "tags": "integrations zoom youtube whatsapp analytics pixel marketing ads seo tools ai instagram telegram"
+ },
+ {
+  "name": "pdf-watermark",
+  "alt": "AllCoaching studio PDF upload: preview of a notes sheet with protection switches for logo, name watermark and download",
+  "caption": "PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded.",
+  "tags": "pdf notes piracy watermark protect security sell notes study material"
+ },
+ {
+  "name": "videos",
+  "alt": "AllCoaching studio videos library: lectures with status, course, length, views and comments, and Upload video",
+  "caption": "The video library: every lecture with its course, length and views. Sample data.",
+  "tags": "video videos recorded lectures hosting upload record secure drm piracy"
+ },
+ {
+  "name": "app-build",
+  "alt": "AllCoaching studio app page: your app in four steps, the app build ready to download and the Google Play account step",
+  "caption": "Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.",
+  "tags": "android play console playstore apk white label branded app build publish"
+ },
+ {
+  "name": "pricing",
+  "alt": "AllCoaching studio course settings: title, description, price with MRP and an Add GST 18% switch, status and banner",
+  "caption": "Course settings: price, MRP and GST, status and banner for one course.",
+  "tags": "price pricing course price fees mrp gst settings"
+ },
+ {
+  "name": "export",
+  "alt": "AllCoaching studio sales register: orders with invoice, student, course and amount, with an export button",
+  "caption": "The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.",
+  "tags": "gst tax accounts export ca income tax legal compliance records data"
+ },
+ {
+  "name": "student-learn",
+  "alt": "Student app screens of an academy on AllCoaching: the academy home, a lesson playing and the student library",
+  "caption": "What students see in your app: your academy home, the lesson player and their library. Shown with a demo academy.",
+  "tags": "student experience learner lesson watch library home screen"
+ },
+ {
+  "name": "student-buy",
+  "alt": "Student app screens: a course page with the buy button, a live class and a PDF in the viewer",
+  "caption": "One app for the student: buy the course, join the live class and read the notes. Shown with a demo academy.",
+  "tags": "buy checkout purchase enrol enroll conversion upi"
+ }
+]

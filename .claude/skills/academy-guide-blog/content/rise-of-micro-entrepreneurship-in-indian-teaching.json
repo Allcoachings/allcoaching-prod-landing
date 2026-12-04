@@ -26,7 +26,7 @@
  "category": "Future & Economy",
  "date_published": "2026-05-29",
  "date_modified": "2026-10-30",
- "cover_alt": "The Rise of Micro-Entrepreneurship in Indian Teaching 2026 — a solo educator running a one-person teaching business on AllCoaching",
+ "cover_alt": "Micro-Entrepreneurship in Indian Teaching: cover with the AllCoaching studio home with the revenue-over-time chart open and a student app screen",
  "audience": "Independent Indian educators, solo tutors, subject experts, and small coaching owners evaluating a one-person teaching business in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -45,7 +45,7 @@
    "id": "ch1",
    "h2": "Micro-entrepreneurship is a re-pricing, not a side hustle.",
    "toc": "Micro-entrepreneurship is a re-pricing, not a side hustle",
-   "html": "<p>For decades, teaching independently meant either private tuition at home or the capital to open a centre. What has changed is the price of running a teaching business. A single educator can now take payments, deliver classes and keep students in one place without rent, a developer or a sales team. That makes a one-person teaching business a real option, not a hobby.</p>"
+   "html": "<p>For decades, teaching independently meant either private tuition at home or the capital to open a centre. What has changed is the price of running a teaching business. A single educator can now take payments, deliver classes and keep students in one place without rent, a developer or a sales team. That makes a one-person teaching business a real option, not a hobby.</p>\n      {{fig:_library/live|AllCoaching studio live classes: upcoming and past classes with their course and how students joined|Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.}}"
   },
   {
    "id": "ch2",
@@ -63,7 +63,7 @@
    "id": "ch4",
    "h2": "The real costs of a one-person business.",
    "toc": "The real costs of a one-person business",
-   "html": "<p>Expect four costs: a platform plan, equipment (phone or laptop, microphone, light), payment-gateway charges on student payments, and your time. On AllCoaching the plan is monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale (GST extra; 7-day free trial, no card). Below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that, a monthly plan usually leaves you more.</p>"
+   "html": "<p>Expect four costs: a platform plan, equipment (phone or laptop, microphone, light), payment-gateway charges on student payments, and your time. On AllCoaching the plan is monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale (GST extra; 7-day free trial, no card). Below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that, a monthly plan usually leaves you more.</p>\n      {{fig:_library/dashboard|AllCoaching studio home with the revenue-over-time chart open: what students paid each day, before AllCoaching's fee, GST and gateway charges|Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.}}"
   },
   {
    "id": "ch5",
@@ -300,5 +300,6 @@
     "Set a price, open enrolment and choose a plan before the trial ends."
    ]
   ]
- }
+ },
+ "cover_v": "20261204"
 }

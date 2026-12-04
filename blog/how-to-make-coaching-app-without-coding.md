@@ -41,6 +41,8 @@ Educators we work with often start with the wrong question, "which app should I 
 
 **You can hire an agency or freelancer to build a custom app, assemble one yourself in a general no-code app builder, or use an academy platform where a white-label coaching app comes with your LMS.** Each fits a different educator.
 
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
+
 Same goal, different work for you. Example comparison; times are illustrative.
 
 ### 1. Hire an agency or freelancer (custom build)
@@ -70,6 +72,8 @@ If you want to see more options side by side, including running a batch on Whats
 
 **A coaching app for teachers needs eight basics: student login, a course library, video lessons, PDF notes, tests, live classes, UPI and card payments, and your own brand.** Everything else is a later decision.
 
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
+
 The eight basics students expect on day one. Studio preview · sample data.
 
 1. **Student login:** each student has an account that remembers what they bought and where they stopped.
@@ -93,7 +97,7 @@ Treat extras such as push notifications, in-app chat or doubt forums as question
 
 **Sign up and start the free trial, choose a plan, upload your first course, brand the academy with your name, logo and colours, connect your domain, and share the app with your students.** Payments, student access, apps and hosting then run on their own.
 
-Six steps, no code at any of them. 0% commission on every monthly plan; Starter ₹6,999/year + 10%; GST extra.
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 1. **Sign up and start the free trial** Create your account and start the 7-day free trial; no card is needed to start.
 2. **Choose a plan** Pick the plan that fits your sales and apps: own Android app on every plan, iOS app on Growth and Pro, after 30 days.
@@ -159,8 +163,6 @@ Use the same name, logo and colours on your app, website, YouTube channel art, I
 ## Do you need an Android app, an iOS app or both?
 
 **Start with Android: for most Indian coaching students, especially in tier-2 and tier-3 cities, an Android phone is the device they study on.** Add iOS when a meaningful share of your students, often working adults, CAT or CLAT aspirants and students abroad, ask for it.
-
-Prices exclude GST. Yearly plans cost less upfront and include the iOS app, with a 10%, 7.5% or 5% fee per sale.
 
 ### What the stores require if you publish yourself
 

@@ -168,6 +168,8 @@ The educators who treat AI as "something to figure out next year" are the educat
 
 After working with educators across the marketplace across NEET, JEE, UPSC, SSC, banking, CAT, and state-board categories, the same mock-test mistakes repeat with remarkable consistency. None of them are exotic. All of them are fixable. And every one of them is silently costing engagement that the underlying questions deserve.
 
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
+
 #### The Mistake
 
 Shipping PDF mocks in a market that has moved to interactive. Student downloads → opens PDF → solves on paper → checks separate solution doc → manually grades. By test three, attempt rate collapses.
@@ -231,6 +233,8 @@ As a structural pattern, coaching businesses that move from PDF mocks to interac
 ## How AllCoaching's Test Portal Does This End-to-End
 
 Every section above describes what interactive mock testing should do. The harder question for a coaching business owner is: how do you actually ship all of this without spending six months hiring developers to build a custom test platform? The answer is to use a coaching app where the test portal is the default architecture — not a bolt-on. AllCoaching is built around exactly this principle.
+
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
 What's Included by Default
 

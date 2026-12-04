@@ -32,7 +32,12 @@ Kajabi publishes its prices in US dollars: Basic US$179, Growth US$249 and Pro U
 
 There is no single best Kajabi alternative for every Indian educator. There is a best fit for each way of teaching and selling. Start from the problem you want to solve.
 
-Pick the row that sounds like you. The rest of this guide explains each choice.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want your own website and app, with UPI checkout in rupees | **AllCoaching** | Own domain and Android app on every plan; 0% commission monthly from ₹3,999, or ₹6,999/yr + 10% |
+| You sell sessions and webinars and want automation | **Exly or TagMango** | No yearly fee on entry plans, 10% commission; app and domain are add-ons |
+| You are a creator selling to your own audience | **Graphy** | Creator-focused course selling; check its rupee plans on graphy.com |
+| You sell worldwide in dollars and use funnels daily | **Kajabi (stay)** | 0% revenue share; from US$143 a month billed annually |
 
 If you are not sure yet, the next sections show how we compared the options and why Indian educators usually start looking.
 
@@ -75,7 +80,7 @@ No. Kajabi does what it says. Indian educators look elsewhere when most of their
 
 Kajabi's branded App Store app sits on its Pro plan, at US$499 a month or US$399 a month billed annually. Many Indian students live in apps rather than browsers, so educators who want an app under their own name from day one often compare platforms that include it on every plan.
 
-Whatever you choose, the goal is the same: one place for your courses, students and payments, priced in the currency your students use.
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 ## 5 Kajabi alternatives for Indian educators, compared fairly
 
@@ -193,7 +198,7 @@ Best for
 
 Educators selling worldwide in dollars who use email and funnels every week.
 
-Rupee plans are drawn as bars. Kajabi's US-dollar price is shown as published, not converted.
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 ## Kajabi vs Indian alternatives: side-by-side table
 
@@ -213,9 +218,9 @@ Graphy is covered in its option card above; for the plan-by-plan page see [AllCo
 
 ## What each option costs as you grow
 
-A yearly price only tells half the story when a platform also takes a percentage. The chart adds each published rupee plan to its published fee at five sales levels and picks the lowest-cost plan at each level. Kajabi is not on the chart because it prices in US dollars, and we do not convert currencies: its Basic plan billed annually is US$1,716 a year whatever you sell, plus card processing fees.
+A yearly price only tells half the story when a platform also takes a percentage. The table adds each published rupee plan to its published fee at five sales levels and picks the lowest-cost plan at each level. Kajabi is not on the table because it prices in US dollars, and we do not convert currencies: its Basic plan billed annually is US$1,716 a year whatever you sell, plus card processing fees.
 
-Before GST. Exly and TagMango lines are plan price plus commission only, without the app or custom-domain add-ons; the two lines overlap up to ₹5 lakh.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | TagMango |
 | --- | --- | --- | --- |

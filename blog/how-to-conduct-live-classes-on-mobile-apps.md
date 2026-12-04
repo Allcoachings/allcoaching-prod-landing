@@ -33,6 +33,8 @@ The choice is not really about which app to download. It is about which workflow
 
 YouTube Live, Google Meet, and Zoom are the most-used live-class tools by Indian teachers because they are free or cheap and most people already know them. They work — for a while. Then the missing pieces start showing.
 
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
+
 1. **Tool · YouTube Live. Free reach, zero access control** YouTube Live is excellent for free public reach and brand building. **The fatal limitation — anyone with the link can watch**, so it cannot be used for paid-only classes without bolting on a separate access layer. Recording auto-saves to your channel. No native payments, attendance, or student CRM. Best used as a top-of-funnel discovery channel, not a primary live-class platform.
 2. **Tool · Google Meet. Up to 100 students, no native recording on free tier** Free tier supports 100 participants per session but does not record without a paid Workspace plan. **No payment integration. No attendance reports.** You'll end up creating a separate Google Sheet, taking attendance manually, and routing payments through a third-party gateway. Works for a small unpaid batch; falls apart at scale.
 3. **Tool · Zoom. 40-minute free limit; paid ₹12k–₹18k/year** The free tier caps every session at 40 minutes — useless for an actual coaching class. **Zoom Pro at ₹12,000–₹18,000 per year** removes the limit but still has no built-in payments, attendance, or student management. You'll end up running Zoom + Razorpay + WhatsApp + Google Drive + Google Sheets as a 5-tool stack to do one teaching workflow.
@@ -104,6 +106,8 @@ Custom apps from scratch make sense only for institutions with multi-crore reven
 ## 5-minute walkthrough — go live on AllCoaching.
 
 The full sequence from app install to first live class. Most educators complete this quickly.
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 1. **Step 01 · Install. Download the AllCoaching Educator app** Available on Play Store. Sign up with phone number and OTP. Add your institute name, profile photo, exam category, language, and subject. **Setup time: under 2 minutes.**
 2. **Step 02 · Create class. Tap "Go Live" and fill the class details** Enter class title, chapter, subject tags, target exam, language. Set the price (or free). Choose whether the class is for enrolled students, paid attendees, or open to marketplace discovery. **Setup time: a few clicks.**

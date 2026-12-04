@@ -31,7 +31,12 @@ This guide is for the first year: one course, a handful of students, and money y
 
 The cheapest LMS for an early-stage educator is the one that costs the least before you have students and still gives you what you need when they arrive. Pick the row that matches where you are.
 
-Where you are today decides the lowest-risk start.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You have no course yet and want to test the idea | **A free trial first** | Build before you pay: 7 days on AllCoaching (no card), 30 on Thinkific |
+| You want to sell with nothing paid upfront | **Exly or TagMango** | No upfront fee on Exly Starter or TagMango Basic; 10% of each sale |
+| You want your own website and app from day one | **AllCoaching** | Starter ₹6,999/yr + 10% when you sell; domain and Android app (iOS on Growth and Pro, after 30 days) included |
+| You already teach on YouTube and WhatsApp | **Free tools + checkout** | Fine for a first batch; move to one platform when admin takes over |
 
 The rest of this guide shows the numbers at first-year sales levels and compares the free trials.
 
@@ -68,8 +73,6 @@ Question educators ask
 ### Can I start with only YouTube, WhatsApp and UPI?
 
 Yes, and many educators sell their first batch that way. It costs nothing beyond your phone. It gets hard once you are checking payment screenshots and adding students by hand for 30 or more people, which is usually the moment to move to one platform.
-
-Free tools are a fine start for batch one. One login saves the hours when batch two arrives.
 
 ## 8 low-cost ways to launch your first online course
 
@@ -253,7 +256,7 @@ Best for
 
 An established institute moving online, more than an educator testing a first course.
 
-What you pay before anyone buys. A no-upfront-fee plan takes its share from each sale instead.
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 ## LMS free trials compared: length, card and what comes after
 
@@ -277,9 +280,9 @@ Use the trial for the work that takes time: upload your first course, set up che
 
 ## What your first year costs at small sales
 
-Most new educators sell between a few thousand and a couple of lakh rupees in the first year. The chart adds each published plan price to its published fee at five small sales levels.
+Most new educators sell between a few thousand and a couple of lakh rupees in the first year. The table adds each published plan price to its published fee at five small sales levels.
 
-Before GST. The "Exly + app" line adds Exly's mobile app add-on at its lowest listed price, ₹60,000 a year.
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Exly + app | Classplus |
 | --- | --- | --- | --- | --- |
@@ -322,6 +325,8 @@ Time is your tightest budget. Choose the option that needs the least setting up 
 ## How to launch your first course with the least risk
 
 The lowest-risk launch tests whether students will pay before you commit money to a year of software.
+
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 Prove demand first. Choose the plan second.
 

@@ -70,6 +70,8 @@ This is not a critique of staff or coordinators. They are doing exactly what hum
 
 Before discussing tools, it is worth being precise about the flow itself. An automated student onboarding funnel for a coaching app is a specific, sequenced operational pipeline — not a "set of features." Each stage has a job, a measurable outcome, and an automation responsibility. Skip any stage and the rest of the funnel leaks.
 
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
+
 The Funnel
 
 ### Lead → Communication → Payment → Enrollment → Access → Welcome → Orientation → Reminders → Engagement
@@ -199,6 +201,8 @@ Each of these mistakes is individually small. The compound effect is enormous �
 ## Why Friction Kills Conversions
 
 There is a useful psychological frame for understanding why automation matters so disproportionately at the onboarding stage: **every additional step a student must take reduces the probability that they complete the journey**. This is not a marketing platitude. It is a measurable, replicable property of every consumer funnel ever studied. The student who paid for a coaching course is not a captive customer — they are a deeply ambivalent human being who will use any operational delay as permission to disengage.
+
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
 
 Three psychological forces are at work in those first minutes — and automation addresses each one:
 

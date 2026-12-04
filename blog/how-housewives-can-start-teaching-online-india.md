@@ -49,6 +49,8 @@ But academic subjects are far from the only option. Skills you may have built ov
 
 Starting costs little, and the setup is genuinely simple enough to do from a phone in an afternoon. You do not build a website, you do not buy software, and you do not pay any fee to begin. The practical sequence is short: **set up a branded studio under your own name, add your first lessons — recorded or scheduled live — set a fair price, switch on UPI payments to your own bank, and list so students can find you.** That is the whole of it; there is no large, frightening step hidden in the middle.
 
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
+
 The reason this is possible without large upfront costs is that the infrastructure that once required lakhs — an app, video hosting, a payment system, a way to be discovered — is now available from educator platforms at a published plan price. On AllCoaching there is no setup fee and no card needed at signup; you set up your studio in a few clicks, and you pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keeping 90% or 100%. This means a homemaker risks absolutely nothing to begin — if no one buys, she has paid nothing; when someone does, the platform takes its small share and the rest comes to her bank by UPI. The honest starting playbook for any educator is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
 
 Question Often Asked
@@ -66,6 +68,8 @@ The single greatest advantage of teaching online over a job is that it bends to 
 ## Confidence, trust, your first students.
 
 The hardest part of starting is rarely the teaching or the technology — it is the confidence to begin and the question of how the first students will ever find you. Both have practical answers. On confidence: you do not need to feel ready, you need to start small and let one good lesson build the next bit of belief. **A homemaker who has explained a concept patiently to a child has already done the hardest part of teaching**; doing it to a screen feels strange for an hour and ordinary after. Record one lesson on the thing you know best, watch it once, and you will see you are more capable than the doubt told you.
+
+What students see in your app: your academy home, the lesson player and their library. Shown with a demo academy.
 
 On the first students: you get them by being findable and by offering a small, honest sample of your teaching, not by having years of experience. Teach one thing clearly in a short free lesson so a stranger can judge you directly, list where students are searching so they discover you, and collect every early review — even from a friend's child you helped genuinely. The first few honest reviews are worth more than any advertisement, because a new student trusts another student far more than a teacher's own claims. On a marketplace, learners looking for your subject find you without you spending a rupee on advertising, which is how a first-time teacher gets her first ten students — and ten satisfied students, telling others, become a steady stream. The deeper guide to building that trust is in [building a personal brand as an educator](https://allcoaching.in/blog/personal-brand-for-educators-india).
 

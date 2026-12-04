@@ -37,6 +37,8 @@ First, students found teachers by word of mouth and local reputation. Then by se
 
 You can control your pages: one page per course that answers a specific search, an honest FAQ, an author page with your credentials, and schema markup. You can be consistent across YouTube, Instagram and directories. You cannot control which sources an AI assistant chooses; no platform, ours included, can guarantee citations or rankings.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 On AllCoaching your academy runs on your own domain with a page builder and blog, so you can publish course pages and articles under your name.
 
 ## Five student behaviour shifts — what to expect.

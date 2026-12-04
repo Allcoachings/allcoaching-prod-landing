@@ -1,0 +1,1073 @@
+{
+ "slug": "_library",
+ "figures": [
+  {
+   "name": "dashboard",
+   "h": 380,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/dashboard-home",
+     "crop": [
+      470,
+      70,
+      860,
+      520
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "What students paid, day by day",
+     "x": 40,
+     "y": 330,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "courses",
+   "h": 360,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/courses-list",
+     "crop": [
+      250,
+      40,
+      1330,
+      560
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Every course with its students and revenue",
+     "x": 40,
+     "y": 312,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "new-course",
+   "h": 420,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/courses-new-course",
+     "crop": [
+      250,
+      40,
+      1100,
+      700
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Course page and checkout made for you",
+     "x": 300,
+     "y": 372,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "curriculum",
+   "h": 420,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/course-curriculum",
+     "crop": [
+      250,
+      30,
+      1100,
+      760
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Videos, PDFs, tests and live classes in one course",
+     "x": 40,
+     "y": 372,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "course-insights",
+   "h": 380,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/course-overview-insights",
+     "crop": [
+      250,
+      30,
+      1330,
+      700
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Sales, enrolments and refunds per course",
+     "x": 40,
+     "y": 330,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "students",
+   "h": 380,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/course-students-list",
+     "crop": [
+      250,
+      30,
+      1330,
+      620
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Progress, live attendance and last active",
+     "x": 40,
+     "y": 330,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "doubts",
+   "h": 380,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/course-doubts",
+     "crop": [
+      250,
+      30,
+      1100,
+      620
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Each doubt tied to the lesson and minute",
+     "x": 40,
+     "y": 330,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "reviews",
+   "h": 380,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/course-reviews",
+     "crop": [
+      250,
+      30,
+      1100,
+      700
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Verified-student reviews you can reply to",
+     "x": 40,
+     "y": 330,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "attendance",
+   "h": 390,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/batches-attendance",
+     "crop": [
+      250,
+      40,
+      1330,
+      700
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Marked from time in the live class",
+     "x": 40,
+     "y": 340,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "timetable",
+   "h": 340,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/batches-create-timetable",
+     "crop": [
+      250,
+      40,
+      1340,
+      500
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "A fixed timetable for every batch",
+     "x": 40,
+     "y": 290,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "live",
+   "h": 400,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/live-classes",
+     "crop": [
+      250,
+      30,
+      1100,
+      700
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Built-in classroom, YouTube Live or Zoom",
+     "x": 40,
+     "y": 352,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "new-live",
+   "h": 430,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/live-new-class",
+     "crop": [
+      280,
+      40,
+      1300,
+      780
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Pick where it streams",
+     "x": 330,
+     "y": 382,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "test-rules",
+   "h": 420,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/tests-editor-rules",
+     "crop": [
+      240,
+      40,
+      1200,
+      720
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Timer, minus marks and attempt limits",
+     "x": 330,
+     "y": 372,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "test-preview",
+   "h": 360,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/tests-preview",
+     "crop": [
+      240,
+      30,
+      1360,
+      600
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "What the student sees: timer and question palette",
+     "x": 40,
+     "y": 312,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "student-tests",
+   "h": 470,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "phone",
+     "src": "student/test-runner-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 40,
+     "y": 30,
+     "w": 170
+    },
+    {
+     "type": "phone",
+     "src": "student/test-result-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 220,
+     "y": 50,
+     "w": 170
+    },
+    {
+     "type": "phone",
+     "src": "student/test-leaderboard-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 400,
+     "y": 30,
+     "w": 170
+    },
+    {
+     "type": "pill",
+     "text": "Rank and percentile after every test",
+     "x": 150,
+     "y": 420,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "transactions",
+   "h": 380,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/transactions-list",
+     "crop": [
+      250,
+      40,
+      1340,
+      640
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Every payment, with the fee and net to you",
+     "x": 40,
+     "y": 330,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "order",
+   "h": 430,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/transactions-detail",
+     "crop": [
+      250,
+      40,
+      1100,
+      780
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Platform fee, GST and gateway charge, line by line",
+     "x": 40,
+     "y": 382,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "payouts",
+   "h": 420,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/payouts",
+     "crop": [
+      380,
+      40,
+      1000,
+      760
+     ],
+     "x": 60,
+     "y": 26,
+     "w": 490
+    },
+    {
+     "type": "pill",
+     "text": "Payouts go to your bank automatically",
+     "x": 300,
+     "y": 372,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "discount",
+   "h": 420,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/discounts-create",
+     "crop": [
+      240,
+      40,
+      1360,
+      860
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Coupons for a course, a batch or everything",
+     "x": 40,
+     "y": 372,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "domain",
+   "h": 430,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/domain-dns-records",
+     "crop": [
+      240,
+      40,
+      1360,
+      900
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Your own domain, connected in the studio",
+     "x": 40,
+     "y": 382,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "integrations",
+   "h": 400,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/integrations",
+     "crop": [
+      240,
+      20,
+      1360,
+      760
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "YouTube, Zoom, WhatsApp, Analytics, Meta Pixel",
+     "x": 40,
+     "y": 352,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "pdf-watermark",
+   "h": 430,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/pdfs-upload-watermark",
+     "crop": [
+      240,
+      40,
+      1360,
+      940
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Name watermark and download control",
+     "x": 40,
+     "y": 382,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "videos",
+   "h": 380,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/videos-library",
+     "crop": [
+      240,
+      30,
+      1360,
+      660
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Every lecture, with views and course",
+     "x": 40,
+     "y": 330,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "app-build",
+   "h": 430,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/app-build-steps",
+     "crop": [
+      240,
+      30,
+      1360,
+      900
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Built for you; published on your own Play Console",
+     "x": 40,
+     "y": 382,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "pricing",
+   "h": 430,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/course-settings-pricing",
+     "crop": [
+      250,
+      30,
+      1340,
+      980
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Your price, MRP and GST in one place",
+     "x": 40,
+     "y": 382,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "export",
+   "h": 400,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/analytics-sales-register-export",
+     "crop": [
+      250,
+      30,
+      1340,
+      700
+     ],
+     "x": 24,
+     "y": 26,
+     "w": 562
+    },
+    {
+     "type": "pill",
+     "text": "Export for your CA",
+     "x": 40,
+     "y": 352,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "student-learn",
+   "h": 470,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "phone",
+     "src": "student/home-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 40,
+     "y": 30,
+     "w": 170
+    },
+    {
+     "type": "phone",
+     "src": "student/video-player-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 220,
+     "y": 50,
+     "w": 170
+    },
+    {
+     "type": "phone",
+     "src": "student/my-library-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 400,
+     "y": 30,
+     "w": 170
+    },
+    {
+     "type": "pill",
+     "text": "Your academy's name on every screen",
+     "x": 150,
+     "y": 420,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "name": "student-buy",
+   "h": 470,
+   "glows": [
+    [
+     60,
+     45,
+     0.18,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "phone",
+     "src": "student/course-buy-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 40,
+     "y": 30,
+     "w": 170
+    },
+    {
+     "type": "phone",
+     "src": "student/live-class-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 220,
+     "y": 50,
+     "w": 170
+    },
+    {
+     "type": "phone",
+     "src": "student/pdf-viewer-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 400,
+     "y": 30,
+     "w": 170
+    },
+    {
+     "type": "pill",
+     "text": "Buy, join live and read notes in one app",
+     "x": 140,
+     "y": 420,
+     "tone": "blue",
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  }
+ ]
+}

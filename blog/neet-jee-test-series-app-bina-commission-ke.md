@@ -43,6 +43,8 @@ Dono shapes me ek common problem hai: **aapka naam kabhi student tak nahi pahunc
 
 Test series product ke paanch layers hain. **Sectional tests** — har chapter aur topic ke liye alag, jisse student apni weak areas identify kar sake, exam ke fikar se pehle. **Full-length mocks with negative marking aur All India rank** — exam-pattern ka poora paper, jo real attempt jaisa lage aur ek position de, jaisa [interactive mock tests online banane ka craft](https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online) demand karta hai. **PYQ bank** — pichle saalon ke actual questions, organize karke, jo students exam-relevance ke liye sabse zyada dhoondte hain.
 
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
+
 Chautha layer sabse important hai: **detailed, step-by-step solutions** jo sirf sahi answer nahi batate, balki galat option kyu galat hai woh bhi explain karte hain — yahi teaching hai, aur yahi cheez hai jo koi generic aggregator apni scale par utni acchi tarah nahi de paata jitni ek subject-focused teacher de sakta hai. Paanchwa layer measurement hai: section-wise accuracy aur rank movement, jaisa [student progress tracking aur analytics tools](https://allcoaching.in/blog/student-progress-tracking-analytics-tools-coaching-india) me detail se cover kiya gaya hai.
 
 Question Often Asked
@@ -78,6 +80,8 @@ Koi chhupa hua catch nahi — price published hai. 7 din ke free trial ke baad a
 ## Weekend me apna test series app launch karein.
 
 Kyunki studio 7 din free hai aur question-writing craft aapke dimaag me pehle se hai, ek sellable start ek weekend ka kaam hai, poora bank agle mahino me grow hoga. Chhe steps:
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 1. **Apnyour own branded studio banayein** studio.allcoaching.in par apne naam se app live karein — Rs 6,999/saal se, ek minute me.
 2. **Sectional tests banayein** Har chapter aur topic ke liye alag tests, jisse students weak areas identify kar sakein.

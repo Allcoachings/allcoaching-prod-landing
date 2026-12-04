@@ -176,10 +176,7 @@ faq:
     <section id="quick-answer">
       <h2>The short answer: who should run your LMS?</h2>
       <p>The real choice is not cloud versus server. It is whether you want to run software or spend that time teaching. Pick the row that sounds like you.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/cloud-lms-vs-self-hosted-for-coaching/verdict.webp" alt="Cloud LMS or self-hosted for coaching, by need: teach without running servers, AllCoaching; developer and custom code, WordPress with Tutor LMS or LearnDash; data on your own servers, Moodle self-hosted; existing WordPress site with traffic, add an LMS plugin" width="1220" height="830" loading="lazy" decoding="async" />
-        <figcaption>Pick the row that sounds like you. The rest of this guide explains each choice.</figcaption>
-      </figure>
+      <div class="v3-table"><table><thead><tr><th>If you</th><th>Pick</th><th>Why</th></tr></thead><tbody><tr><td>You want to teach, not run servers</td><td><strong>AllCoaching (cloud)</strong></td><td>Hosting, updates, app and checkout handled; own domain on every plan</td></tr><tr><td>You have a developer and want full code control</td><td><strong>WordPress + Tutor LMS</strong></td><td>Free core, Pro from $199/yr (USD); hosting and payments are yours</td></tr><tr><td>You sell certified courses on an existing WordPress site</td><td><strong>WordPress + LearnDash</strong></td><td>Bundle from $350 for 1 site (USD); ask if it renews yearly</td></tr><tr><td>Policy says data must stay on your own servers</td><td><strong>Moodle (self-hosted)</strong></td><td>Open source; needs an IT team to install, update and secure</td></tr></tbody><caption>Checked 24 Oct 2026.</caption></table></div>
       <p>If you are a NEET, JEE or SSC educator with one or two teachers and no developer, the first row is almost always you. If you run a training company with an IT team, read the self-hosted sections closely, because they may suit you better.</p>
     </section>
 
@@ -220,10 +217,6 @@ faq:
         <li><strong>Video</strong>: hosting lectures somewhere that can handle hundreds of students at once.</li>
         <li><strong>Mobile app</strong>: a separate project if you want one in your name.</li>
       </ul>
-      <figure class="v3-fig">
-        <img src="/assets/blog/cloud-lms-vs-self-hosted-for-coaching/before-after.webp" alt="Before and after: a self-hosted LMS with hosting renewals, plugin updates, SSL, payment gateway setup and a separate app project, compared with one cloud academy login with your own domain, app, live classes and checkout" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Self-hosting gives you control and these jobs. A cloud LMS takes the jobs off your list.</figcaption>
-      </figure>
     </section>
 
     <section id="alternatives">
@@ -272,10 +265,6 @@ faq:
       <p>We have not put rupee figures on hosting or developer time, because they vary by provider and city and nobody publishes a standard price. Ask for written quotes before you decide.</p>
       <h3>The cloud bill, at different sales levels</h3>
       <p>For the cloud side, the chart adds each published plan price to its published fee on sales at five sales levels, and picks the lowest-cost plan each time.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/cloud-lms-vs-self-hosted-for-coaching/cost.webp" alt="Total yearly cost at ₹0 to ₹10 lakh of sales from published prices for three cloud LMS options: AllCoaching, Learnyst and Edmingle" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Before GST. Self-hosted options are not charted because their total depends on your hosting and developer costs.</figcaption>
-      </figure>
       <div class="v3-table"><table><thead><tr><th>Your sales in a year</th><th>AllCoaching (best plan)</th><th>Learnyst</th><th>Edmingle</th></tr></thead><tbody><tr><td>No sales yet</td><td>₹6,999 (Starter yearly)</td><td>₹27,000</td><td>₹89,988</td></tr><tr><td>₹1 lakh</td><td>₹16,999 (Starter yearly)</td><td>₹37,000</td><td>₹89,988</td></tr><tr><td>₹3 lakh</td><td>₹35,499 (Growth yearly)</td><td>₹57,000</td><td>₹89,988</td></tr><tr><td>₹5 lakh</td><td>₹47,988 (Starter monthly)</td><td>₹77,000</td><td>₹89,988</td></tr><tr><td>₹10 lakh</td><td>₹47,988 (Starter monthly)</td><td>₹97,188</td><td>₹89,988</td></tr></tbody><caption>Plan price + published fee on sales, lowest-cost plan per row, before GST. Learnyst: Launcher or Professional (annual), taxes extra. Edmingle: Core billed annually; fee on sales not stated.</caption></table></div>
       <p><strong>The honest reading:</strong> at every sales level in this chart, AllCoaching gives the smallest cloud total: yearly Starter (₹6,999 + 10%) at low sales, yearly Growth (₹12,999 + 7.5%) from about ₹2.4 lakh, then Starter monthly at 0% commission, ₹3,999 a month (₹47,988 a year) with no sales limit, from about ₹4.7 lakh. Edmingle Core's flat ₹89,988 (its page does not state a fee on sales) and Learnyst Professional with 0% transaction fees at ₹97,188 are higher. A self-hosted LMS can cost less again in software, but only if you value your own or your developer's time at close to zero. Use our <a href="/pricing#finder">plan finder</a> to run your own numbers.</p>
       <div class="v3-cta">

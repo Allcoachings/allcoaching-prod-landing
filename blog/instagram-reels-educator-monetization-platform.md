@@ -49,6 +49,8 @@ Almost always, the problem is not the Reels — it is that there is nowhere for 
 
 The uncomfortable truth under every Instagram strategy is this: **you do not own your audience — you rent access to it, and the landlord can change the terms or evict you without notice**. Your followers are a number on a profile you do not control. You cannot export them, cannot message them reliably, and cannot reach them at all if the algorithm decides your next post does not deserve distribution. That is the rented-audience trap, and it shapes everything about how you should monetize.
 
+Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.
+
 It shows up as a stack of concrete limits that no amount of content fixes. There is **no native course player and no access control** — Instagram cannot sell a logged-in, multi-module course, so paid content either leaks or never gets sold properly. There is **one link in the bio** — a single doorway for an entire catalogue. There is **no student data you keep** — no email, no phone, no purchase history that survives off-platform. And there is **platform risk** — a shadowban that quietly halves your reach, or an account ban with no appeal, can erase your income overnight. None of these are bugs; they are the design of a platform whose business is attention, not your sales.
 
 > If your entire business lives inside Instagram, you do not have a business — you have a tenancy. The day the algorithm changes or the account is banned, your reach and your income vanish together, with no list to fall back on.
@@ -73,6 +75,8 @@ The reframe this forces is healthy: **stop asking Reels to do a job they were ne
 ## What a real monetization platform must do.
 
 If layer two is where you actually get paid, it has to do the specific things Instagram cannot. A real monetization platform for an educator is not a glorified link page — it is the storefront, the classroom and the customer record in one. Concretely, it must **host structured courses behind a student login**, take **UPI and card payments natively**, keep **the student data and purchase history you own**, support **live classes, recorded lectures, test series and PDF notes**, and let you **notify and re-sell to past buyers** without renting reach again.
+
+One app for the student: buy the course, join the live class and read the notes. Shown with a demo academy.
 
 The cleanest way to make this concrete is to compare what each layer can and cannot do, feature by feature:
 

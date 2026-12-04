@@ -24,7 +24,7 @@
  "category": "Platforms & Tools",
  "date_published": "2026-05-20",
  "date_modified": "2026-10-30",
- "cover_alt": "How to Integrate Zoom in a Teaching App (2026 Tutorial): Three Paths, Honest Costs",
+ "cover_alt": "How to Integrate Zoom in a Teaching App: cover with the AllCoaching studio live classes and a student app screen",
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -61,7 +61,7 @@
    "id": "ch4",
    "h2": "Path 3 · Connect Zoom to your own academy.",
    "toc": "Path 3 · Connect Zoom to your own academy",
-   "html": "<p>The simplest path for most educators: keep courses, payments and students in your own academy, and connect your Zoom account (or use YouTube Live) for the live sessions. Paid students see the class link inside the course; others do not.</p>"
+   "html": "<p>The simplest path for most educators: keep courses, payments and students in your own academy, and connect your Zoom account (or use YouTube Live) for the live sessions. Paid students see the class link inside the course; others do not.</p>\n      {{fig:_library/new-live|AllCoaching studio new live class form: title, when it streams, and the choice of YouTube, the AllCoaching classroom or Zoom|Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.}}"
   },
   {
    "id": "ch5",
@@ -73,7 +73,7 @@
    "id": "ch6",
    "h2": "Setting up live classes on AllCoaching.",
    "toc": "Setting up live classes on AllCoaching",
-   "html": "<ol><li>Start the 7-day free trial at studio.allcoaching.in with your mobile number.</li><li>Create a course or batch and set its price.</li><li>Connect your Zoom account through the Zoom plugin, use YouTube Live, or use the built-in live classroom.</li><li>Schedule the class; enrolled students see it in the course.</li><li>Attach the recording to the course afterwards.</li></ol>\n      <p>The built-in live classroom has monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly); live classes on YouTube Live or Zoom are unlimited on every plan, subject to your own Zoom plan.</p>"
+   "html": "<ol><li>Start the 7-day free trial at studio.allcoaching.in with your mobile number.</li><li>Create a course or batch and set its price.</li><li>Connect your Zoom account through the Zoom plugin, use YouTube Live, or use the built-in live classroom.</li><li>Schedule the class; enrolled students see it in the course.</li><li>Attach the recording to the course afterwards.</li></ol>\n      <p>The built-in live classroom has monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly); live classes on YouTube Live or Zoom are unlimited on every plan, subject to your own Zoom plan.</p>\n      {{fig:_library/live|AllCoaching studio live classes: upcoming and past classes with their course and how students joined|Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.}}"
   },
   {
    "id": "ch7",
@@ -197,5 +197,6 @@
     "Add the recording to the course after class."
    ]
   ]
- }
+ },
+ "cover_v": "20261204"
 }

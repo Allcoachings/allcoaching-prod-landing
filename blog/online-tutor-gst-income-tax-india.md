@@ -67,6 +67,8 @@ No, and this is the most common confusion. Being below the GST threshold means *
 
 Two different figures matter, and mixing them up is a common error. **Aggregate turnover** — essentially your total teaching receipts in a financial year — is what decides whether you cross the GST threshold. **Net taxable income** — your receipts minus legitimate business expenses — is what your income tax is computed on. The same rupees flow into both, but one is gross (for GST) and the other is net (for income tax), which is why a tutor can be below the GST line on turnover and still have taxable income.
 
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+
 What counts as a business expense for income tax is also worth knowing, because it reduces your net income legitimately:
 
 1. **Counts as income. All teaching receipts** Course sales, tuition fees, test-series sales and any other money earned from teaching, across every channel, before expenses.
@@ -89,6 +91,8 @@ Putting it together, here is a calm, practical sequence to stay compliant — co
 ## Clean records make all of this easy.
 
 Most of the difficulty tutors imagine around tax dissolves with one habit: **keeping clean records of income and expenses**. If you know exactly what you earned and what you legitimately spent, then both questions — your GST position and your income-tax computation — become straightforward, and your chartered accountant can work in minutes rather than reconstructing a year from memory. The anxiety usually comes not from the tax itself but from messy or missing records.
+
+The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
 
 This is where a platform genuinely helps, and it is worth being precise about how. On AllCoaching, every payment runs through a proper checkout and you receive **settlement statements and exportable records of your earnings**, so your gross receipts are documented automatically. Add a simple expense log, and you have most of what a chartered accountant needs. To be clear and honest: **AllCoaching keeps records and settlement statements; it does not file your taxes for you and does not claim to handle GST invoicing as a feature** — compliance remains your responsibility, ideally with a professional. The platform's contribution is accurate records, which is the part most tutors get wrong on their own. The broader case for clean financial operations sits in [automated fee management software for teachers](https://allcoaching.in/blog/automated-fee-management-software-for-teachers).
 

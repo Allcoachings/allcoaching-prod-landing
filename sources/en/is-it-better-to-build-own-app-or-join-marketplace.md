@@ -229,10 +229,7 @@ faq:
     <section id="quick-answer">
       <h2>The short answer: own academy first, marketplace as extra reach</h2>
       <p>The right path depends on what you want to own and how much marketing you are ready to do. Start from the row that sounds like you.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/is-it-better-to-build-own-app-or-join-marketplace/verdict.webp" alt="Build own app or join a marketplace, by need: own brand and student list, build your own academy; new with no audience, teach on a marketplace first; steady income without marketing, teach for a big platform; large budget and custom features, agency-built app" width="1220" height="830" loading="lazy" decoding="async" />
-        <figcaption>Pick the row that sounds like you. The rest of this guide explains each path.</figcaption>
-      </figure>
+      <div class="v3-table"><table><thead><tr><th>If you</th><th>Pick</th><th>Why</th></tr></thead><tbody><tr><td>You want your own brand, prices and student list</td><td><strong>Own academy (AllCoaching)</strong></td><td>Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, plus marketplace discovery</td></tr><tr><td>You are new and have no audience yet</td><td><strong>A marketplace first</strong></td><td>Test demand on someone else's audience, then build your own</td></tr><tr><td>You want income without doing marketing</td><td><strong>Teach for a big platform</strong></td><td>The platform sets the terms; check if you may run your own academy</td></tr><tr><td>Large institute, big budget, custom features</td><td><strong>App built for you</strong></td><td>Done-for-you setup; ask the yearly cost and who can change the app</td></tr></tbody><caption>Checked 24 Oct 2026.</caption></table></div>
       <p>Most educators we speak to end up in a mix: their own academy as home, with YouTube, Instagram, WhatsApp and a marketplace listing as ways in. The question is which one is the foundation.</p>
     </section>
 
@@ -266,10 +263,6 @@ faq:
       </div>
       <h3>Path 3: Your own academy, plus marketplace discovery</h3>
       <p>This is the Shopify model applied to coaching. Your academy is your home: your domain, your app, your prices. A marketplace listing is one more doorway into it. On AllCoaching, your courses can also be discovered on the AllCoaching app, while your own website and app stay the main place you sell.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/is-it-better-to-build-own-app-or-join-marketplace/before-after.webp" alt="Before and after: an educator split across a big platform, WhatsApp groups, Google Drive notes and UPI screenshots, compared with one academy login with own website, own app, live classes, checkout and marketplace discovery" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Whichever path you choose, your students should have one place that is clearly yours.</figcaption>
-      </figure>
     </section>
 
     <section id="alternatives">
@@ -302,10 +295,6 @@ faq:
     <section id="cost">
       <h2>What each path costs as you grow</h2>
       <p>Only two of these paths publish a price: your own academy on a platform, and some app builders. Big platforms and marketplaces do not publish a fee you can plug into a chart, so we compare the two that do.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/is-it-better-to-build-own-app-or-join-marketplace/cost.webp" alt="Total yearly cost at ₹0 to ₹10 lakh of sales from published prices: AllCoaching plans compared with Classplus&#x27;s listed one-year price" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales.</figcaption>
-      </figure>
       <div class="v3-table"><table><thead><tr><th>Your sales in a year</th><th>AllCoaching (best plan)</th><th>Classplus</th></tr></thead><tbody><tr><td>No sales yet</td><td>₹6,999 (Starter yearly)</td><td>₹29,999</td></tr><tr><td>₹1 lakh</td><td>₹16,999 (Starter yearly)</td><td>₹29,999</td></tr><tr><td>₹3 lakh</td><td>₹35,499 (Growth yearly)</td><td>₹29,999</td></tr><tr><td>₹5 lakh</td><td>₹47,988 (Starter monthly)</td><td>₹29,999</td></tr><tr><td>₹10 lakh</td><td>₹47,988 (Starter monthly)</td><td>₹29,999</td></tr></tbody><caption>Plan price + published fee on sales, lowest-cost plan per row, before GST. Classplus: listed one-year price; fee on sales not stated.</caption></table></div>
       <p><strong>The honest reading:</strong> on published prices, your own academy on AllCoaching costs less up to about ₹2.3 lakh of sales a year. Above that, Classplus's flat listed price is lower on paper, before any fees it may charge. Teaching for a big platform costs nothing upfront, but you also do not set the price or keep the brand, so the comparison is about control more than rupees. On an AllCoaching monthly plan you pay 0% commission, so your cost stays the same as sales rise; above about ₹4 lakh of sales a year that usually costs less than a yearly plan's fee.</p>
       <p>Custom apps built by a development agency can cost far more; our guide to <a href="/blog/white-label-coaching-app-development-cost-india">white-label coaching app development cost</a> explains what goes into that bill.</p>

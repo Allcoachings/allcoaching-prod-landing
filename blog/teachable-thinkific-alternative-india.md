@@ -32,7 +32,12 @@ Both US platforms publish their prices in US dollars. Teachable starts at US$39 
 
 The right Teachable or Thinkific alternative depends mostly on one question: where are your students, and how do they pay? Start from that.
 
-Pick the row that sounds like you. The rest of this guide explains each choice.
+| If you | Pick | Why |
+| --- | --- | --- |
+| Your students are in India and pay by UPI | **AllCoaching** | Own domain, Android app (iOS on Growth and Pro, after 30 days) and UPI checkout on every plan, 0% commission monthly from ₹3,999 |
+| Your academy is mostly mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plans |
+| You run a training business with batches and branches | **Edmingle** | Plans from ₹7,499 a month billed annually, taxes extra |
+| Most of your buyers are abroad and pay in dollars | **Teachable or Thinkific (stay)** | Global payments; Teachable from US$29, Thinkific from US$82 a month billed annually |
 
 If you are not sure yet, the next sections show how we compared the options and why Indian educators usually start looking.
 
@@ -79,7 +84,7 @@ Thinkific sells a branded mobile app as a US$199 a month add-on, included only o
 
 Teachable's Starter plan allows 5 products, Builder 10 and Growth 50. A coaching educator who sells separate batches, test series and notes can reach those caps quickly.
 
-Whatever you choose, the goal is the same: a checkout your students can finish, in the currency they use.
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 ## Teachable and Thinkific alternatives in India, compared fairly
 
@@ -197,7 +202,7 @@ Best for
 
 Educators whose buyers are mostly abroad and pay by card in dollars.
 
-Rupee plans are drawn as bars. US-dollar prices are shown as published, not converted.
+Course settings: price, MRP and GST, status and banner for one course.
 
 ## Teachable vs Thinkific vs Indian alternatives: side-by-side table
 
@@ -216,9 +221,9 @@ Edmingle and Graphy are covered in the option cards above. If you are also weigh
 
 ## What each option costs as you grow
 
-A yearly price only tells half the story when a platform also takes a percentage. The chart adds each published rupee plan to its published fee at six sales levels and picks the lowest-cost plan at each level. Teachable and Thinkific are not on the chart because they price in US dollars, and we do not convert currencies.
+A yearly price only tells half the story when a platform also takes a percentage. The table adds each published rupee plan to its published fee at six sales levels and picks the lowest-cost plan at each level. Teachable and Thinkific are not on the table because they price in US dollars, and we do not convert currencies.
 
-Before GST. Edmingle's line is its listed Core price only, because its pricing page does not state a fee on sales.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst | Edmingle |
 | --- | --- | --- | --- |

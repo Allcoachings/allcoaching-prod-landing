@@ -27,6 +27,8 @@ Zero investment online teaching business 2026 — mobile aur ek subject se shuru
 
 "Zero investment online teaching business India" — yeh sawal bahut se teachers poochhte hain: side income chahiye, ya full-time online teacher banna hai, par paise lagaane ki capacity kam hai. Sawal valid hai, aur iska honest jawab yeh hai ki shuruaat lagbhag bina kharche ke ho sakti hai, par "business" chalane ke tools ka kuch kharcha hota hai.
 
+Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.
+
 Teen aam galat jawab milte hain. Pehla — "YouTube channel banao, free hai": channel free hai, par ad income YouTube ke Partner Program ki shartein poori hone ke baad aati hai aur aksar dheere badhti hai. Doosra — "kisi bade course marketplace par course daal do": wahan revenue share aur pricing platform ke terms par hoti hai, aur students platform ke rehte hain. Teesra — "apna app banwa lo": developer se app banwana mahino ka kaam aur kaafi mehenga hai.
 
 Strategic Definition
@@ -90,6 +92,8 @@ Output ek line hona chahiye: "NEET Biology, Hindi medium, Botany focus" ya "CA F
 ## Pehle paid students tak — 7-step practical playbook.
 
 Yeh sequence AllCoaching par kaam karta hai; pehla paid student kab aayega, yeh aapki niche aur audience par depend karta hai.
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 1. **Niche ek line me likhiye** — subject + exam + bhasha.
 2. **studio.allcoaching.in par signup kariye** — mobile OTP, naam, subject, brand color. 7 din free trial, card nahi.

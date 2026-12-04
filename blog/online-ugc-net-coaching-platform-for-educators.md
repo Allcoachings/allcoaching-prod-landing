@@ -49,6 +49,8 @@ Three more properties make the niche durable. **The demand recurs on a calendar:
 
 The exam's structure dictates a clean three-product line, in this order:
 
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
+
 1. **Product 01. The Paper 1 foundation course** Teaching & research aptitude, reasoning, comprehension, communication, ICT — needed by every single aspirant regardless of subject. This is your mass-market product: the widest audience, the natural entry price, and the course that feeds students into everything else.
 2. **Product 02. The Paper 2 subject course** A unit-wise course in your subject — syllabus mapped, PYQ-analysed, with structured notes. This is where your PhD-level command is the product and where long-tail competition is thinnest. Depth over breadth; your qualification on the label.
 3. **Product 03. The ranked test series** Unit-wise and full-length mocks with rankings. In an all-MCQ, no-negative-marking exam, practice volume and attempt strategy decide ranks — making this the highest-demand, most scalable product: built once per cycle, sold to every aspirant.
@@ -70,6 +72,8 @@ Practically, the launch sequence fits inside a month of evenings. Week one: stud
 ## How aspirants find you.
 
 Discovery is where the long-tail advantage becomes concrete. A NET aspirant does not browse; they search — "UGC NET Geography coaching", "NET Paper 1 mock test Hindi", "Sanskrit NET syllabus course" — and in an under-served subject those searches currently return almost nothing structured. **On a marketplace with marketplace discovery, your course is surfaced to exactly those searchers, matched by subject and language, from the day it is listed** — no advertising budget, no follower count, no cold audience-building. This is the deepest difference between the marketplace path and the build-your-own-app path for a niche educator: distribution is included rather than purchased, the argument made fully in [the marketplace versus app-fatigue essay](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue).
+
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
 
 Around that engine, three habits compound. **Publish free proof:** PYQ walkthroughs and unit primers — the content an aspirant in your subject is starving for — establish you as the subject's teacher before any transaction. **Collect every review and result:** the first "qualified NET-JRF with this course" testimonial in an empty subject is worth more than any campaign; retention and outcomes are the growth engine, as detailed in [getting your first 500 students](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app). And **respect the calendar:** visibility built in the quiet months owns the enrollment season when the next cycle's aspirants arrive — twice every year, on schedule.
 

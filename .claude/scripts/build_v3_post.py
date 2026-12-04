@@ -11,11 +11,12 @@ Content JSON keys
   slug, dir ("blog" | "blogs/en" | "blogs/hinglish"), lang (default "en-IN")
   title (<=65 chars), description (140-172 chars), og_description, keywords (list)
   h1, dek, category (eyebrow + articleSection), date_published, date_modified, checked (optional "24 Oct 2026")
-  cover_alt, audience
+  cover_alt, cover_v (optional cache-bust version for a re-rendered cover, e.g. "20261204"), audience
   intro: [html paragraphs]           takeaways: [html list items]
   sections: [{id, h2, toc (short label or null), html}]
      inside html you may use:
        {{fig:name|alt|caption}}   -> figure from assets/blog/<slug>/<name>.webp (size read from the file)
+       {{fig:_library/name|alt|caption}} -> shared real-screen figure from assets/blog/_library/
        {{cta}}                    -> inline CTA card       {{steps}} -> numbered HowTo steps
        {{q:Question|Answer html}} -> question box
   steps: {name, description, total_time, items: [[name, text], ...]}
@@ -77,7 +78,11 @@ def expand(htm, c):
     def fig(m):
         name, alt, cap = (m.group(1).split('|') + ['', ''])[:3]
         p = os.path.join(ROOT, 'assets', 'blog', slug, name + '.webp')
-        if not os.path.exists(p):
+        if '/' in name:  # shared figure, e.g. _library/live (assets/blog/_library/live.webp)
+            p, src = os.path.join(ROOT, 'assets', 'blog', name + '.webp'), f'/assets/blog/{name}.webp'
+            if not os.path.exists(p):
+                sys.exit(f'missing shared figure {name}.webp for {slug}')
+        elif not os.path.exists(p):
             p2 = os.path.join(ROOT, 'assets', 'blog', 'seo-for-online-academy-beginners-guide', name + '.webp')
             if os.path.exists(p2):
                 p, src = p2, f'/assets/blog/seo-for-online-academy-beginners-guide/{name}.webp'
@@ -153,7 +158,8 @@ def build(cpath):
     c = json.load(open(cpath, encoding='utf-8'))
     slug, d = c['slug'], c.get('dir', 'blog')
     url = f'{SITE}/{d}/{slug}'
-    cover = f'{SITE}/assets/blog/{slug}/cover.webp'
+    cv = f"?v={c['cover_v']}" if c.get('cover_v') else ''  # cache-bust a re-rendered cover (images are cached 1 year)
+    cover = f'{SITE}/assets/blog/{slug}/cover.webp{cv}'
     gtm, header, foot, band = shell_parts()
     author_note = c.get('author_note', 'AllCoaching wrote this comparison, so we link every competitor figure to its official source and say where another option fits better.')
     date_p, date_m = c['date_published'], c.get('date_modified', '2026-10-24')
@@ -258,7 +264,7 @@ def build(cpath):
   <meta name="twitter:image" content="{cover}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="image" href="/assets/blog/{slug}/cover.webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="/assets/blog/{slug}/cover.webp{cv}" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
   <link rel="stylesheet" href="/blog-v3.css?v=20261204" />
@@ -289,7 +295,7 @@ def build(cpath):
   <p class="v3-dek">{c['dek']}</p>
   {checked}
   <figure class="v3-cover">
-    <img src="/assets/blog/{slug}/cover.webp" alt="{e(c['cover_alt'])}" width="1600" height="900" fetchpriority="high" decoding="async" />
+    <img src="/assets/blog/{slug}/cover.webp{cv}" alt="{e(c['cover_alt'])}" width="1600" height="900" fetchpriority="high" decoding="async" />
   </figure>
 </header>
 

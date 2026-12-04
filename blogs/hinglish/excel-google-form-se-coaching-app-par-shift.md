@@ -35,6 +35,8 @@ Iss guide me hum yeh nahi sikhayenge ki behtar spreadsheet kaise banayein. Hum y
 
 Excel aur Google Form bohot acche tools hain, har educator ne inse hi shuruaat ki hai. Lekin ek coaching business system ke roop me, in 4 structural cracks ko har tutor ko app par jaane se pehle samajhna chahiye:
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 Manual reality (Sheet + Form)
 
 **Form bharo, sheet me copy karo, link bhejo.** Student form bharta hai, aap data sheet me daalte hain, fees verify karte hain, phir Drive link manually bhejte hain, har baar.
@@ -117,6 +119,8 @@ Owned app par equation badal jaati hai: data-entry ka time **zero** ho jaata hai
 ## Form ka koi audience nahi hota.
 
 Spreadsheet stack ki ek aur chhupi kamzori yeh hai: **uska apna koi discovery nahi hota**. Ek Google Form sirf un logon tak pahunchta hai jinhe aap link bhejte hain; woh naye students nahi laata. Ek isolated personal app bhi akela yeh problem solve nahi karta. Yahi reason hai ki [India ki app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) itni real hai: bahut saare alag-alag personal apps, par koi shared discovery nahi.
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi student apne exam, subject ya language ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Matlab, aapko sirf apne purane contacts ko form bhejne par depend nahi karna padta; **naye students bhi aapko dhoondh sakte hain jo kabhi aapke list me the hi nahi**. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
 

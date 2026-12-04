@@ -32,6 +32,8 @@ Every Meta fact below comes from the Meta Business Help Centre, checked in Octob
 
 **Meta ads are paid ads that a coaching institute runs on Facebook, Instagram, Messenger, WhatsApp and Meta's partner apps from one tool, Meta Ads Manager.** You choose a goal, describe the people you want to reach, upload a video or image, and pay for delivery. For an educator, the goal is almost always the same: a paid enrolment in a course or batch.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 Meta says all six of its ad objectives can run on Facebook, Instagram, Messenger and Audience Network, and five of the six can also use WhatsApp.[1] In practice, most coaching ads in India run as Instagram reels and Facebook feed videos, because that is where students and parents already watch short lessons.
 
 Four steps from ad to enrolment. The Pixel event at the end is what lets Meta find more people who actually pay.
@@ -119,6 +121,8 @@ Exam batches run against a deadline; skill courses can run all year on a small b
 
 **Think in three audiences: cold people who have never heard of you, warm people who watched or engaged with your content, and hot people who visited your course page but did not pay.** Each needs a different message, and each is built differently in Ads Manager.
 
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
+
 Match the message to how well people know you.
 
 ### Cold: location, Advantage+ and interests
@@ -179,8 +183,6 @@ Meta does not allow ads that "assert or imply the personal attributes of the vie
 A good course page repeats the ad's promise above the fold, then shows a demo lesson, the teacher, syllabus, schedule, price and one button, and loads fast on a budget Android phone. Meta's own quality guidance lists landing pages that lack original content, push pop-ups or misrepresent the product as low-quality landing page experiences, and says repeated low-quality ads can make an advertiser's ads less competitive in auctions.[18]
 
 Pricing matters as much as the page. If the course is priced too low, ads can never pay for themselves; if it is unclear, people leave. Our guide on [how to price an online course in India](https://allcoaching.in/blog/how-to-price-online-courses-india) helps you set a price with room for ad costs. For the checkout itself, compare options in [UPI payment gateways for course sellers](https://allcoaching.in/blog/best-upi-payment-gateway-for-online-courses).
-
-Studio preview · sample data. Pixel and Tag Manager are available on every plan.
 
 With AllCoaching you build that page yourself: sign up, choose a plan, upload your course, connect your domain and start selling, with UPI and card checkout and automatic Razorpay payouts running underneath. Every plan includes your own white-label Android app as well, and the iOS app is on Growth and Pro, after 30 days. If you want to understand why the domain matters for trust and tracking, read [LMS with a custom domain for coaching](https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india).
 

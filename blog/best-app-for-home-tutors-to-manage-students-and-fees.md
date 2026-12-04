@@ -27,6 +27,8 @@ Every home tutor runs the same business out of five places at once — a diary, 
 
 The best app for a home tutor to manage students and fees is the one that keeps students, batches, dues and communication in a single place — because a home tutor's real problem is never any one of those individually, it is that they are scattered across five systems that cannot talk to each other. Almost every tool marketed to tutors solves one slice well: a fee tracker, a scheduling app, a payment link, a notes-sharing tool. Adding a sixth system to five that are already fragmented does not reduce the work; it increases it. The question worth asking is not which app tracks fees best, but **which single place can hold the whole operation**.
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 It is worth being precise about who this is for, because the advice differs sharply by scale. A coaching institute with two hundred students, staff, and multiple teachers has an administrative problem and genuinely needs institute software; that case is covered separately in our guide to a [coaching institute fee collection and receipt app](https://allcoaching.in/blog/automated-fee-management-software-for-teachers). **A home tutor has a different problem entirely: there is no administration, because you are the administration.** You teach, you schedule, you collect, you remind, and you also happen to be the person who feels awkward asking a parent for last month's fee. Software built for an institute assumes a separation between teaching and collecting that simply does not exist in your day.
 
 Across the educators onboarding on AllCoaching in 2026, the individual tutors consistently arrive with the same two sentences: "I don't know exactly who owes me money" and "I keep forgetting to ask". Those are not complaints about software. They are the symptoms of an operation whose records live partly in a diary and mostly in a head — and they are why a home tutor's income is often smaller than their student list suggests it should be. This guide is about closing that gap, without buying anything.
@@ -93,6 +95,8 @@ There is no honest universal figure, and anyone quoting one precisely is guessin
 ## Fees: The Part That Quietly Leaks
 
 Fee collection deserves its own treatment because it is where a home tutor's system fails most expensively, and because the failure has an emotional component that no feature list acknowledges. Collecting is not hard technically — UPI solved that years ago. It is hard socially, and the software's real job is to remove you from the awkward part.
+
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 Consider what happens on a personal UPI QR, which is how most home tutors collect today. A credit arrives. **It tells you an amount and a payer name, and nothing else** — not which student, not which month, not whether it clears the balance or only part of it. If the payer is a parent whose surname differs from the student's, or a sibling paying on behalf, even the identification is guesswork. You then perform reconciliation manually, in your head, and record the result in a notebook that has no link back to the payment. Every step there is an opportunity for the number to drift.
 

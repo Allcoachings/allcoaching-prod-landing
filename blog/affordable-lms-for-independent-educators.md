@@ -31,8 +31,6 @@ We are AllCoaching, one of the platforms compared here, so read this knowing who
 
 **An LMS in India costs anything from no fixed fee plus 10% of each sale to ₹49,999 a month on published plans.** The type of LMS sets the shape of the bill: a plugin you host yourself, a dollar subscription, a rupee subscription at 0% per sale, a small fixed fee with a percentage, or an app built for you.
 
-Published price ranges by type, checked 6 Nov 2026, before GST. Sources in the references.
-
 - **WordPress + LMS plugin:** Tutor LMS Pro from $199 a year or LearnDash $350 a year for one site, plus hosting, domain, payment gateway and upkeep.
 - **International SaaS (US dollars):** Teachable, Thinkific and Kajabi from $29 to $399 a month billed annually, before Indian GST.
 - **Indian LMS, monthly at 0% per sale:** AllCoaching from ₹3,999 a month, Learnyst from ₹8,999 a month (₹8,099 billed annually), up to ₹49,999 a month.
@@ -113,7 +111,7 @@ Question educators ask
 
 No. A no-fixed-fee plan moves the cost to your sales: on Exly Starter or TagMango Basic, every ₹1,000 you sell costs ₹100 in commission. That can be the right choice at small sales; it is not free.
 
-Add the extras before you compare. A low plan price with three add-ons can cost more than one plan that includes them.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 ## LMS platform pricing in India, platform by platform
 
@@ -297,7 +295,7 @@ Best for
 
 Educators who are comfortable running WordPress, or have someone who is.
 
-Lowest plan on each official pricing page, per year, with the fee per sale beside it. Edmingle is 12 × its billed-annually monthly price; Learnyst is its Launcher plan (checked 27 Nov 2026).
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 ## LMS price comparison table: rupee plans side by side
 
@@ -316,9 +314,7 @@ For the institute view of the same platforms, see the [best LMS for coaching ins
 
 ## How much does an LMS cost in a year at your sales level?
 
-**At small sales, a plan with no fixed fee costs least; past a few lakh of sales a year, a fixed fee with 0% per sale usually leaves you more.** The chart adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan on each platform every time. It is illustrative and before GST and gateway charges.
-
-Illustrative, before GST and gateway charges. Exly's line leaves out its app add-on; Classplus and Edmingle lines are their listed prices only, because their pages do not state a fee on sales.
+**At small sales, a plan with no fixed fee costs least; past a few lakh of sales a year, a fixed fee with 0% per sale usually leaves you more.** The table adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan on each platform every time. It is illustrative and before GST and gateway charges.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Classplus | Edmingle | Learnyst |
 | --- | --- | --- | --- | --- | --- |
@@ -348,7 +344,15 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 **The right LMS for an independent educator is the one with the lowest total for the features you actually need, at the sales you will realistically make, not the one with the lowest headline price.** Start from what you need.
 
-Pick the row that sounds like you. The numbers behind each row are in the sections above.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You need only a checkout page and expect small sales | **Exly Starter or TagMango Basic** | No fixed fee, 10% of each sale; an own app is a paid add-on |
+| You want your own website and Android app (iOS on Growth and Pro, after 30 days) | **AllCoaching** | Both on every plan; 0% on monthly from ₹3,999/mo, or yearly from ₹6,999 + 10% |
+| You sell above ₹2.3 lakh a year and want a flat yearly price | **Classplus** | Lists ₹29,999 for 1 year; ask about GST, any fee on sales and iOS |
+| Your income is mostly mock tests and the budget is larger | **Learnyst** | 0% fee from ₹8,999/mo (₹8,099 billed annually), + taxes |
+| Most of your students pay in dollars | **Teachable or Kajabi** | US-dollar plans; check card processing and transaction fees |
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 ### Teaching on the side, testing demand (under ₹50,000 a year)
 

@@ -43,6 +43,8 @@ Against that demand, the large aggregators compete on breadth — thousands of t
 
 A bank-exam test series that aspirants pay for is a specific, structured product — not a folder of question papers. At its core are **sectional mocks** for the four battlegrounds: quantitative aptitude, reasoning ability, English language, and general and banking awareness — each individually timed, because the real exam times each section separately. Around that core sit **full-length prelims and mains mocks** that mirror the exam pattern exactly, and for SBI PO a **descriptive-writing test**, since mains includes letter and essay writing that most free resources ignore. Every mock needs sectional timers, negative marking and a **sectional cut-off**, so an attempt teaches the aspirant the one discipline that decides selection: when to move on.
 
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
+
 Two components turn a static test bank into a product aspirants renew. First, a **rolling current-affairs and banking-awareness module** — general awareness in bank exams is time-sensitive, so this must be refreshed monthly, and it is a standing reason for aspirants to return to your app between mocks. Second, **detailed solutions** that teach method, not just the answer key — the shortcut for a quant question, the elimination logic for a reasoning puzzle. This is where a coach's actual teaching lives, and it is what earns the word-of-mouth that fills the next batch. If you build the papers with help, the workflow is in [an AI-based mock test generator for Indian exams](https://allcoaching.in/blog/ai-based-mock-test-generator-for-indian-exams), and the pure creation mechanics in [how to create interactive mock tests online](https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online).
 
 Question Often Asked
@@ -80,6 +82,8 @@ There is no hidden catch, and the price is published. After a 7-day free trial y
 ## Launch your sectional-mock app in a weekend.
 
 Because the studio has a published plan price and you already use these questions in class, launching your own bank-exam series is a weekend of assembly. Six steps:
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 1. **Create your branded studio** Set up your studio and app under your own name — from ₹3,999/mo or ₹6,999/yr, set up in a few clicks. This is the brand aspirants searching "IBPS PO mock test" will find.
 2. **Build the sectional structure** Create sectional mocks for quant, reasoning, English and general awareness, plus full-length prelims and mains mocks — so aspirants can drill one section, then attempt the whole paper.

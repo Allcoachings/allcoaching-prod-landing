@@ -32,7 +32,12 @@ Two facts shape this guide. Toppr's website did not respond when we checked on 2
 
 A K-12 teacher who wants to move beyond Toppr or Extramarks has three paths: teach for an online platform, keep using a school product where your school chooses it, or build a tuition academy under your own name. Pick by what you want more of: steady pay, or your own brand.
 
-Pick the row that sounds like you. The rest of this guide explains each path.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want your own K-12 tuition brand that parents pay directly | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| You want steady pay without marketing yourself | **Teach for a platform** | For example Vedantu; check pay, hours and whether you may teach your own batches |
+| Your school already uses Extramarks | **Keep it in class** | It is a school product; sell your own tuition separately, after checking school rules |
+| You sell above ₹2.3 lakh a year and want a flat price | **Classplus** | Lists ₹29,999 a year; ask about GST and any fee on sales |
 
 Many teachers combine paths. They keep a teaching job or platform income and build a small academy of their own on the side, so the new income grows before the old one stops.
 
@@ -69,8 +74,6 @@ Often yes, but check first. Your school, and the board your school follows, may 
 ### 3. Wanting your own name on your teaching
 
 A parent choosing tuition looks for a few things: a syllabus that matches the board and class, a sample lesson, test results that improve, and a teacher they can name. When the teaching sits inside a large brand, the brand gets the credit. When it sits in your own academy, the next admission comes to you.
-
-Whichever path you choose, aim for one place for lessons, tests, fees and students.
 
 ## 5 Toppr and Extramarks alternatives for K-12 teachers
 
@@ -176,7 +179,7 @@ Best for
 
 Established tutors selling above about ₹2.3 lakh a year who want a flat yearly price.
 
-Lowest yearly plan on each official site. Teaching for a platform pays you instead, on its terms.
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 ## Toppr, Extramarks and the alternatives side by side
 
@@ -195,9 +198,9 @@ For a plan-by-plan view of one app builder, see [AllCoaching vs Classplus](https
 
 ## What your own tuition academy costs as you grow
 
-A cost comparison only works between options you pay for. Teaching for a platform pays you, and Toppr and Extramarks publish nothing an independent teacher can buy, so the chart compares the two ways to run your own academy that publish prices: AllCoaching and Classplus.
+A cost comparison only works between options you pay for. Teaching for a platform pays you, and Toppr and Extramarks publish nothing an independent teacher can buy, so the table compares the two ways to run your own academy that publish prices: AllCoaching and Classplus.
 
-Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales.
+Course settings: price, MRP and GST, status and banner for one course.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus |
 | --- | --- | --- |
@@ -264,6 +267,8 @@ Look for separate teacher logins and batch ownership. AllCoaching includes multi
 ## How to launch your own K-12 tuition academy
 
 The safe way to start is alongside what you do today. Keep your current teaching or platform work, build your academy in the trial, and move students only when it is ready.
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 Start with one subject and one class level. Add more once the first batch is running.
 

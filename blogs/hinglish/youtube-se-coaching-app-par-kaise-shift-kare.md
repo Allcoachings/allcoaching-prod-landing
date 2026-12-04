@@ -35,6 +35,8 @@ Iss guide me hum yeh nahi sikhayenge ki YouTube kaise replace karein. Hum yeh si
 
 YouTube ek phenomenal discovery machine hai, duniya ka doosra sabse bada search engine. Lekin ek business surface ke roop me, uski 4 structural limitations hain jo har educator ko shift se pehle samajhni chahiye:
 
+Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.
+
 Rented reality (YouTube)
 
 **Algorithm reach decide karta hai.** Aapka video kis subscriber tak pahuchega, yeh aap nahi, YouTube tay karta hai. Reach kabhi bhi gir sakti hai.
@@ -68,6 +70,8 @@ Yeh teen-layer architecture banane ke liye aapko coder, ya Rs 2 lakh upfront, ya
 ## 6-step shift playbook, subscribers khoye bina.
 
 Yeh woh exact sequence hai jo migration ko safe banata hai, koi top-of-funnel loss nahi, sirf ek naya owned layer:
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 1. **Branded studio launch karein (7 din free trial)** studio.allcoaching.in par mobile OTP se signup karke branded studio set karein, logo, colors, subject. Plan Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%) se. Yeh aapka app hai jaha owned content aur payments rahenge.
 2. **Best free lessons mirror karein** Apni top 5-10 most-watched YouTube lessons ko app par ek structured playlist ya course ki tarah daalein, taaki naya subscriber app par aakar turant value dekhe, ek khaali landing page nahi.

@@ -41,6 +41,8 @@ That is the right instinct, and it tells you how to think about every tool below
 
 There is no single best AI tool for teachers — there is a best tool for each job. Choose by the task in front of you, not by chasing one app that claims to do everything. Here is the practical map, with real examples for each.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 | The job | What AI does | Example tools | Watch out for |
 | --- | --- | --- | --- |
 | Lesson plans, notes, explanations | Drafts in minutes | ChatGPT, Gemini, Claude | Accuracy, localisation |
@@ -75,6 +77,8 @@ This is the trap a lot of AI-enthusiastic teachers fall into. They mistake produ
 ## Where AI-made teaching becomes income.
 
 If AI tools are the create layer, an **edtech marketplace is the deliver-sell-and-be-found layer** — and that is exactly the role AllCoaching plays for a teacher using AI. The content you make fast with ChatGPT, Canva or an AI quiz generator needs somewhere to become a product students can buy and you can keep the money from. AllCoaching gives you that: a branded app and studio under your own name where AI-assisted courses, notes and test series become sellable products, with UPI payments and an owned student relationship — so the productivity of your AI tools turns into income you actually keep, at from Rs 3,999 a month or Rs 6,999 a year with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
+
+Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
 But the decisive word is **marketplace**. A standalone app would give you selling tools and still leave you to find every student yourself — the "well-built shop with no street outside it" problem. As an [edtech marketplace, AllCoaching adds discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery): students searching by exam, subject and language find your AI-made content without you buying every one of them through ads. And it gives AI-drafted questions a home — **test series** you build in the studio and sell where your students already are, plus a **marketplace listing** where students can find your courses. So for the AI-using teacher, AllCoaching is the place where what external AI tools help you make gets sold. External AI handles creation; AllCoaching handles the 90% that pays — delivery, selling, and being discovered on a marketplace built for educators.
 

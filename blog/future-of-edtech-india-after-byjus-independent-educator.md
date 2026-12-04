@@ -35,6 +35,8 @@ The structural thesis running underneath is one this blog has argued for years: 
 
 What died was a precise model: the venture-funded super app that tried to teach everything to everyone and grew by spending capital faster than it earned revenue. As widely reported, Byju's — once valued at around **22 billion dollars at its peak** — was written down to a fraction of that and fell into insolvency proceedings. The cause was not a lack of students or a lack of demand; it was **unit economics**. When a business spends more to acquire and serve each student than that student ever pays, it does not have a small problem that scale will fix — it has a hole that scale makes deeper. Every new student lost a little more money, and only continuous fresh capital kept the lights on.
 
+Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.
+
 That model worked only as long as capital was cheap and patient. The moment funding tightened, a company that did not work at the level of a single student could not survive at the level of millions. The aggressive marketing, the hard-sell distribution, the everything-app sprawl — these were symptoms of a deeper flaw: **the business was financed by investors, not by customers.** A teaching business funded by the students it serves has discipline built in; a teaching business funded by the next round does not, until the rounds stop. The market has now relearned an old truth — that a company must eventually make money on what it sells — and the super app was the most expensive lesson.
 
 The fatal pattern, in one line
@@ -64,6 +66,8 @@ Add to this the simplest structural fact: an independent educator keeps most of 
 ## The infrastructure the educator needs.
 
 If the independent educator is the future, the question becomes practical: what does that educator actually need, and where do they get it without a giant's budget? The answer is the picks-and-shovels — the underlying tools an educator uses rather than builds. In a gold rush, the durable fortunes were made selling picks and shovels to the miners; in the independent-educator era, what every educator needs is the same handful of capabilities, now available as ready infrastructure: **a branded app, course and video hosting, payments, an owned student relationship, and discovery.**
+
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 The decisive change is that all of these are now available to an individual for free or near-free, where each once required serious capital. An educator no longer commissions a [custom white-label app costing lakhs](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india); they switch one on in minutes. They no longer build a payments stack; they plug into UPI. They no longer buy traffic; they get listed where students search. **This is precisely the gap AllCoaching fills** — it is the picks-and-shovels layer for the independent educator, giving the branded app, hosting, payments and marketplace discovery that once needed a giant, for from Rs 3,999 a month or Rs 6,999 a year, with the educator keeping 90% of every sale and owning their brand and students outright.
 

@@ -35,6 +35,8 @@ Iss guide me hum yeh nahi sikhayenge ki tuition kaise padhayein, woh aapka domai
 
 Home tuition India me ek aisi zaroorat hai jo har class aur har sheher me hoti hai, kyunki school ke baad students ko personal attention, practice aur board prep chahiye. Inme se bahut saare students ke paas paas me ek achha tutor nahi hota, isliye **online home tuition ek geography-free market hai**, jaha ek Lucknow ka Maths tutor Delhi, Patna ya kisi gaon ke student ko padha sakta hai, ek hi batch me.
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 Reframe
 
 Offline tuition me aap us student ko padha sakte the jo aapke ghar ya mohalle tak aa sake. Online, aap us student ko padha sakte hain jo aapko **dhoondh le**. Distance ab barrier nahi raha; structure, results aur discoverability ab decide karte hain ki kaun grow karta hai.
@@ -89,6 +91,8 @@ Yeh woh exact sequence hai jo ek tutor ko ghar se ek live, paid online home tuit
 ## Live batch ke saath, tests aur doubt-solving.
 
 Sabse badi galti jo naye online tutors karte hain woh yeh hai ki woh sirf live classes leke ruk jaate hain. Live classes ek strong base hain, par akele woh ek weak paid offering hain, kyunki parents results chahte hain, sirf classes nahi. Asli value, aur retention, ek complete tuition path me hai. Yeh raha sahi split:
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 | Offering | Sirf live classes | Complete tuition path | Kyun |
 | --- | --- | --- | --- |

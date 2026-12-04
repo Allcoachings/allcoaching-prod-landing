@@ -89,6 +89,8 @@ A way for new students to find you by searching — a marketplace, a search engi
 
 Trust before the first class is the whole point of a brand, and it is built from three things a stranger can verify without meeting you: **specificity, proof and consistency**. Specificity tells them exactly what you do; proof shows them you do it well; consistency tells them you will still be doing it next month. An educator who offers all three to someone who has never met them has, in effect, pre-sold the first class — which is what a brand is for.
 
+Reviews come from verified students, and you can reply to each one. Sample data.
+
 Specificity is the cheapest of the three and the most neglected. A student deciding where to spend a year of preparation cannot evaluate "a good teacher"; they can evaluate "the educator who turns SSC quant from a weakness into a scoring section in eight weeks." The narrower and more concrete the promise, the easier it is to believe and the easier it is to refer. **A vague brand asks the student to take a risk; a specific brand makes a verifiable claim.** This is why niche authority builds trust faster than breadth, and why the educators who try to teach everything are remembered for nothing.
 
 Proof is the strongest of the three because it removes the need to take your word for anything. A handful of honest reviews, a visible record of how past students did, a sample lesson a stranger can watch — these do more for a new educator than any amount of self-description. As a pattern, educators who attach visible outcomes and reviews to their profile tend to convert more browsers into paying students than equally good teachers who keep their proof invisible. The teaching was the same; the trust was not. For the practical side of turning that trust into enrolments without an ad budget, see [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
@@ -141,6 +143,8 @@ Teaching well but keeping outcomes and reviews invisible. Proof a stranger canno
 ## How to know your brand is working.
 
 A personal brand is working when student acquisition gets easier over time instead of harder. That is the single test, and it shows up in four concrete signals you can watch without any special tooling: students arrive already convinced, referrals start to outpace ads, people search for you by name, and you gain the power to hold or raise your price. When these appear, the brand has become an asset; until they do, you are still buying reach.
+
+What students see in your app: your academy home, the lesson player and their library. Shown with a demo academy.
 
 Question Often Asked
 

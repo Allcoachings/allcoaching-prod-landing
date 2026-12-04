@@ -32,7 +32,12 @@ Classplus itself now publishes its prices: ₹29,999 for 1 year and ₹39,999 fo
 
 There is no single best Classplus alternative. There is a best fit for each kind of institute. Start from the problem you want to solve.
 
-Pick the row that sounds like you. The rest of this guide explains each choice.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want your own website and app, built yourself | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| You sell above ₹2.3 lakh a year and want a flat price | **Classplus (stay)** | Classplus lists ₹29,999 a year; ask about GST and any fee on sales |
+| You are a creator selling to your own audience | **Graphy** | Creator-focused course selling; check its rupee plans on graphy.com |
+| Your academy is mostly mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plans |
 
 If you are not sure yet, the next two sections show how we compared and why institutes usually start looking.
 
@@ -70,7 +75,7 @@ Usually neither. Classplus does what it says: it gets an institute online with a
 
 Many owners now want to edit their own website, add a course or change a price in minutes, without raising a request. That is the main reason self-serve platforms, where you build the academy in a studio yourself, have grown in 2026.
 
-Whatever you choose, the goal is the same: one place for your courses, students and payments.
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 ## 6 Classplus alternatives, compared fairly
 
@@ -194,7 +199,7 @@ Best for
 
 Owners who prefer a done-for-you setup and are comfortable with a sales process.
 
-Lowest yearly plan on each official pricing page. Fees on sales shown under each bar.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 ## Classplus vs alternatives: side-by-side table
 
@@ -213,9 +218,9 @@ Graphy, Teachmint and AppX are covered in the option cards above. For the head-t
 
 ## What each option really costs as you grow
 
-A yearly price only tells half the story when a platform also takes a percentage. The chart adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan each time.
+A yearly price only tells half the story when a platform also takes a percentage. The table adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan each time.
 
-Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Edmingle |
 | --- | --- | --- | --- | --- |

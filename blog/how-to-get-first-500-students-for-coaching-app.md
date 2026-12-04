@@ -41,6 +41,8 @@ A marketplace listing is one of those borrowed channels. On AllCoaching every pl
 
 This is the launch playbook: two inputs, ten of each, published in your first week. It is a starting catalog, not a guarantee of a number.
 
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
+
 1. **Step 1: Publish 10 high-intent subject posts** Write 10 short focused posts or PDFs answering the questions your students actually ask — **chapter explanations, exam strategy notes, doubt-clearing summaries, formula sheets, common-mistake breakdowns**. Put them on your academy's blog or as free content, and share them in the groups your students use.
 2. **Step 2: Record 10 short focused video classes** Each video **15–30 minutes covering one chapter or one concept** — not 2-hour marathon lectures. Short classes match search intent more precisely and are more likely to be watched to the end. Put free samples on YouTube and the full versions in your academy. Smartphone camera plus clear audio is enough.
 3. **Step 3: Describe everything precisely** State the subject, exam (NEET / JEE / UPSC / SSC / banking / state board), language and level for every item. **One strong description per item** — who it is for and what they will be able to do — matters on YouTube, on Google and in the marketplace alike.
@@ -79,6 +81,8 @@ Name the specific channel: **the largest existing batch or hostel WhatsApp/Teleg
 ## Habits of educators who grow faster.
 
 Three habits show up again and again among educators whose audience grows quickly. They are simple, but the order matters.
+
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 Habit 01 Publish fast
 

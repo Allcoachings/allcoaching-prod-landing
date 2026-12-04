@@ -172,10 +172,7 @@ faq:
     <section id="quick-answer">
       <h2>The short answer: different needs, different picks</h2>
       <p>Start from what you are today and what you expect to be in a year. Each row is a common situation and the platform that fits it best.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/best-platforms-for-individual-course-creators-vs-institutes/verdict.webp" alt="Best platform by situation: solo educator wanting own brand, AllCoaching; solo coach selling sessions, Exly; creator with a large audience, Graphy; institute with batches and branches, Edmingle; institute wanting a flat yearly price, Classplus" width="1220" height="970" loading="lazy" decoding="async" />
-        <figcaption>Find your row. The sections below explain the reasoning and the prices.</figcaption>
-      </figure>
+      <div class="v3-table"><table><thead><tr><th>If you</th><th>Pick</th><th>Why</th></tr></thead><tbody><tr><td>Solo educator who wants own website and app</td><td><strong>AllCoaching</strong></td><td>Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan; add teachers later</td></tr><tr><td>Solo coach selling sessions from a checkout page</td><td><strong>Exly</strong></td><td>No upfront fee on Starter, 10% commission; app is an add-on</td></tr><tr><td>Creator with a large YouTube or Instagram audience</td><td><strong>Graphy</strong></td><td>Creator-focused; check its rupee plans on graphy.com from India</td></tr><tr><td>Institute with many batches or branches</td><td><strong>Edmingle</strong></td><td>Branch management published; from ₹7,499/month billed annually</td></tr><tr><td>Institute that wants one flat yearly price</td><td><strong>Classplus</strong></td><td>Lists ₹29,999 a year; ask about GST, fees on sales and iOS</td></tr></tbody><caption>Solo educators and institutes need different things. Checked 24 Oct 2026; Learnyst 27 Nov 2026.</caption></table></div>
     </section>
 
     <section id="how-we-compared">
@@ -211,10 +208,6 @@ faq:
         <h3>Can one platform really serve both?</h3>
         <p>Yes, if it lets a solo educator start simply and add teachers, batches and logins later without moving students. That matters because many institutes in India began as one teacher with a YouTube channel and grew. What one platform cannot do well is be built only for schools or only for one-person creators and stretch to the other.</p>
       </div>
-      <figure class="v3-fig">
-        <img src="/assets/blog/best-platforms-for-individual-course-creators-vs-institutes/before-after.webp" alt="Before and after for a growing institute: teachers sharing one login, a WhatsApp group per batch, fees in Excel, recordings on Drive and tests on Google Forms, compared with one academy with separate teacher logins, website, Android app (iOS app on Growth and Pro, after 30 days), live classes and UPI checkout" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>The mess grows with every teacher you add. One academy keeps it in one place.</figcaption>
-      </figure>
     </section>
 
     <section id="solo-needs">
@@ -257,10 +250,6 @@ faq:
       <div class="v3-opt"><h3>8. AppX · fits institutes</h3><dl><dt>Good at</dt><dd>Branded website and apps (Android, iOS, desktop) set up for you; it says "Launch your own branded app and website for your courses and community. No code needed."</dd><dt>Published price</dt><dd>Not listed on its website (checked 24 Oct 2026); it starts with a free personalised demo.<sup><a href="#ref-8">[8]</a></sup></dd><dt>Check</dt><dd>The yearly cost, any fee on sales and who can change the app after launch.</dd><dt>Best for</dt><dd>Institute owners who prefer a done-for-you setup.</dd></dl></div>
       <div class="v3-opt"><h3>9. Teachmint · fits schools</h3><dl><dt>Good at</dt><dd>Classroom technology; its website now leads with Teachmint X, an "AI-Powered Connected Classroom Device" for schools, higher education and coaching.</dd><dt>Published price</dt><dd>Not listed on its website (checked 24 Oct 2026); you book a demo.<sup><a href="#ref-9">[9]</a></sup></dd><dt>Check</dt><dd>Whether the offer is built for selling courses online or for running classrooms.</dd><dt>Best for</dt><dd>Schools and offline institutes that want smart-classroom hardware.</dd></dl></div>
       <p><strong>What about Udemy and Unacademy?</strong> They are places you teach on, not platforms you run. Udemy is a global course marketplace with its own learner base; its instructor revenue-share page could not be retrieved on 24 Oct 2026, so we do not quote a figure.<sup><a href="#ref-10">[10]</a></sup> Unacademy describes itself as "India's largest online learning platform"; we found no public educator programme page.<sup><a href="#ref-11">[11]</a></sup> Either can sit next to your own academy, but neither gives you your own brand, domain or app.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/best-platforms-for-individual-course-creators-vs-institutes/prices.webp" alt="Entry prices from official sites, checked 24 Oct 2026, for solo and institute platforms: Exly Starter and TagMango Basic no upfront fee, AllCoaching ₹6,999 a year, Learnyst ₹27,000 a year (checked 27 Nov 2026), Classplus ₹29,999 a year, Edmingle ₹89,988 a year billed annually; Graphy, AppX and Teachmint not listed or not confirmed" width="1220" height="1056" loading="lazy" decoding="async" />
-        <figcaption>Lowest plan on each official pricing page, per year. Solo-focused platforms start lower; institute platforms charge more upfront.</figcaption>
-      </figure>
     </section>
 
     <section id="comparison-table">
@@ -284,10 +273,6 @@ faq:
     <section id="cost">
       <h2>What a solo educator and an institute pay as sales grow</h2>
       <p>Solo platforms tend to charge little upfront and take a share of sales; institute platforms tend to charge a larger flat price. The chart adds each published price to its published fee at five sales levels.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/best-platforms-for-individual-course-creators-vs-institutes/cost.webp" alt="Total yearly cost at sales up to ₹10 lakh from published prices for AllCoaching, Exly, Classplus and Edmingle" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Before GST. Exly's line leaves out its app add-on; Classplus and Edmingle lines are listed prices only, because their pages do not state a fee on sales.</figcaption>
-      </figure>
       <div class="v3-table"><table><thead><tr><th>Your sales in a year</th><th>AllCoaching (best plan)</th><th>Exly</th><th>Classplus</th><th>Edmingle</th></tr></thead><tbody><tr><td>No sales yet</td><td>₹6,999 (Starter yearly)</td><td>₹0</td><td>₹29,999</td><td>₹89,988</td></tr><tr><td>₹1 lakh</td><td>₹16,999 (Starter yearly)</td><td>₹10,000</td><td>₹29,999</td><td>₹89,988</td></tr><tr><td>₹3 lakh</td><td>₹35,499 (Growth yearly)</td><td>₹30,000</td><td>₹29,999</td><td>₹89,988</td></tr><tr><td>₹5 lakh</td><td>₹47,988 (Starter monthly)</td><td>₹50,000</td><td>₹29,999</td><td>₹89,988</td></tr><tr><td>₹10 lakh</td><td>₹47,988 (Starter monthly)</td><td>₹90,000</td><td>₹29,999</td><td>₹89,988</td></tr></tbody><caption>Plan price + published fee on sales, lowest-cost plan per row, before GST. Exly: Starter, Pro or Premium; app add-on (from ₹60,000/yr) not included. Classplus: listed price; fee on sales not stated. Edmingle: Core billed annually, taxes extra; fee on sales not stated.</caption></table></div>
       <p><strong>The honest reading:</strong> for a solo educator selling up to about ₹4.8 lakh a year, Exly Starter costs less than AllCoaching on published prices if you do not need your own app; with Exly's app add-on from ₹60,000 a year, AllCoaching costs less at every level. For an institute selling above about ₹2.3 lakh a year, Classplus's flat listed price is lower on paper than AllCoaching, before any fees Classplus may charge. Edmingle Core, at ₹89,988 a year billed annually, costs more than AllCoaching at every sales level we checked, since AllCoaching's 0% commission monthly plans start at ₹47,988 a year (₹3,999 a month), and it includes branch features a large training business may need.</p>
       <div class="v3-cta">

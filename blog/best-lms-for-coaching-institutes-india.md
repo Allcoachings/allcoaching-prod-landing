@@ -32,7 +32,13 @@ When we checked these pricing pages, the biggest differences were not features. 
 
 Pick the LMS that matches your main product and how you want to start. The five rows below cover most Indian coaching institutes.
 
-Pick the row that sounds like you. The rest of this guide explains each choice.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want your own website and app, built yourself | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| Your academy is mostly mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plans |
+| You run a training business with batches and branches | **Edmingle** | Built for training businesses; from ₹7,499/month billed annually |
+| You sell above ₹2.3 lakh a year and want a flat price | **Classplus** | Lists ₹29,999 a year; ask about GST and any fee on sales |
+| You already run a WordPress site | **Tutor LMS or LearnDash** | USD plugins; hosting, gateway and upkeep are yours |
 
 If two rows fit, compare the total cost at your real sales level in the cost section below.
 
@@ -74,7 +80,7 @@ Tutor LMS, LearnDash, Kajabi, Teachable and Thinkific price in US dollars. Your 
 
 Teachmint and AppX start with a demo. Others let you sign up and build. Neither is wrong, but a self-serve trial lets you test with real students before you pay.
 
-Whichever LMS you choose, the goal is one place for courses, students and payments.
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 ## The 11 best LMS for coaching institutes in India, by use case
 
@@ -318,7 +324,7 @@ Training businesses already on WordPress.
 
 **Global course platforms.** Kajabi ($179, $249 or $499 a month, 0% revenue share), Teachable ($39 a month with a 7.5% fee, or $89 and $189 a month with 0%, processing fees separate) and Thinkific ($109, $219 or $499 a month, payment-processing fees apply) are well-built options, priced in US dollars with annual discounts.[12][13][14] Our guides to a [Kajabi alternative in India](https://allcoaching.in/blog/kajabi-alternative-india-for-educators) and a [Teachable or Thinkific alternative](https://allcoaching.in/blog/teachable-thinkific-alternative-india) compare them in detail. Moodle, the open-source LMS, is another self-hosted route; we did not price its hosting for this guide.
 
-Lowest plan on each official pricing page, per year. Fees on sales shown under each bar.
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 ## LMS comparison table for coaching institutes
 
@@ -342,9 +348,9 @@ For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs
 
 ## What each LMS really costs as you grow
 
-A headline price tells half the story when a platform also takes a percentage. The chart adds each published plan price to its published fee at five sales levels and uses the lowest-cost plan each time.
+A headline price tells half the story when a platform also takes a percentage. The table adds each published plan price to its published fee at five sales levels and uses the lowest-cost plan each time.
 
-Before GST. Classplus and Edmingle lines are listed prices only, because their pages do not state a fee on sales.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Classplus | Learnyst | Edmingle |
 | --- | --- | --- | --- | --- | --- |

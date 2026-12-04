@@ -41,6 +41,8 @@ Strategic Definition
 
 Branded app vendors ka headline price aksar plan ka sirf ek hissa hota hai. Isme kuch galat nahi, par signup se pehle har line likhit me poochhiye. Yeh woh lines hain jo Year-1 total badalti hain:
 
+The video library: every lecture with its course, length and views. Sample data.
+
 1. **Plan price aur term.** Monthly hai ya yearly, aur renewal par price kya hoga.
 2. **Setup ya migration fee.** Kuch vendors alag se lete hain. AllCoaching par setup fee nahi hai.
 3. **Sales par fee.** Har sale par percentage. AllCoaching par monthly plans par 0%, yearly par 10%, 7.5% ya 5%.
@@ -70,6 +72,8 @@ Sources: classplusapp.com/new-web, teachmint.com, allcoaching.in/pricing, 24 Oct
 ## AllCoaching Starter plan — kya milta hai, kya nahi (honest disclosure).
 
 Har AllCoaching plan 7 din ke free trial se shuru hota hai (card nahi chahiye). Yeh free plan nahi hai — trial ke baad aap plan chunte ho. Yearly Starter (₹6,999/saal + 10% fee per sale) me kya milta hai:
+
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 - **Branded academy** — apna logo, colors, website; free.allcoaching.in address aur apna domain connect karna (domain aap registrar se khareedte hain).
 - **Apna Android aur iOS app** — aapke apne Google Play Console aur App Store account par.

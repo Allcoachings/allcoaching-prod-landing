@@ -156,6 +156,8 @@ For a complete breakdown of how standalone EdTech vendors structure their hidden
 
 The compliance question is the one institutes most often defer until it cannot be deferred anymore. The legal position in 2026 India is clearer than most coaching owners assume; the operational implementation is where things get expensive when ignored.
 
+The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
+
 **Goods and Services Tax**. As per the Central Goods and Services Tax Act, 2017[1], coaching services for competitive examinations attract **18% GST under SAC code 999293**. The exemption framework under Notification 12/2017-Central Tax (Rate) covers services provided by an "educational institution" — specifically defined as institutions providing pre-school education, education up to higher secondary (CBSE/ICSE/State boards), or education leading to a qualification recognised by Indian law. Coaching institutes preparing students for NEET, JEE, UPSC, SSC, banking, CAT, and similar competitive exams are not "educational institutions" under this definition and are therefore not exempt.
 
 GST registration is mandatory when annual aggregate turnover crosses ₹20 lakh (₹10 lakh for special-category North-Eastern states)[1]. Below this threshold, institutes can operate under the composition scheme or remain unregistered. **Most growing coaching institutes cross the ₹20 lakh threshold within 18–30 months of launch**, and the threshold-crossing event is where manual fee tracking transitions from inconvenient to genuinely risky — input tax credit claims, GSTR-1 filings, and GSTR-3B monthly returns all require structured invoice data that Excel does not natively produce.
@@ -194,6 +196,8 @@ The diagnostic question for any free fee management tool is simple: does it coll
 ## How AllCoaching's Integrated Fee Management Works
 
 AllCoaching is not a fee management product. It is an academy platform — your own website, your own branded app, courses, test series and live classes — where fee collection happens at checkout. That covers everything you sell online; it does not replace a ledger for offline cash, cheque or instalment fees.
+
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 Strategic Reframe
 

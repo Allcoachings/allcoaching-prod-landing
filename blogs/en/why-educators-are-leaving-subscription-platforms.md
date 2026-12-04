@@ -32,7 +32,12 @@ We are AllCoaching, and our own plans sit on both sides: the monthly plans (₹3
 
 A fixed fee suits an educator with steady, high sales. Pay-as-you-sell suits an educator who is starting, growing or selling in seasons, such as before NEET or SSC exam dates. Pick the row that sounds like you.
 
-Pick the row that sounds like you. The rest of this guide shows the numbers.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You are new, or your sales come in exam seasons | **AllCoaching** | AllCoaching: 0% commission monthly from ₹3,999, or ₹6,999/yr + 10%; own domain and app included |
+| You sell well above ₹2.3 lakh a year, steadily | **A fixed-fee plan** | Classplus lists ₹29,999 a year; ask about GST and any fee on sales |
+| You want no upfront fee and do not need an app yet | **Pure commission** | Exly Starter: no upfront fee + 10%; app is an add-on |
+| Mostly mock tests, high and steady sales | **Learnyst Professional** | 0% transaction fees, ₹8,099/month billed annually, taxes extra |
 
 If you are not sure which row you are in, add up your course sales for the last twelve months. That one number decides most of this.
 
@@ -73,7 +78,7 @@ Usually neither on its own. A fixed fee is a good deal at high, steady sales and
 
 Many educators now want their own domain, their own app and the ability to change a price or add a course in minutes, without a request to the vendor. That pushes them toward self-serve academy platforms, whatever the pricing model.
 
-The goal is a price you can see in full before you sign up.
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 ## Fixed-fee and pay-as-you-sell platforms, compared fairly
 
@@ -193,7 +198,7 @@ Best for
 
 Teachmint: schools needing classroom tools. Graphy: creators selling to their own audience.
 
-Lowest plan on each official pricing page, per year. Fees on sales shown under each bar.
+Course settings: price, MRP and GST, status and banner for one course.
 
 ## Fixed fee vs pay-as-you-sell: side-by-side table
 
@@ -212,9 +217,9 @@ For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs
 
 ## When fixed fees win, and when pay-as-you-sell wins
 
-The chart adds each published plan price to its published fee on sales at five sales levels, and picks the lowest-cost plan each time. This is where the two models really differ.
+The table adds each published plan price to its published fee on sales at five sales levels, and picks the lowest-cost plan each time. This is where the two models really differ.
 
-Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales. Exly add-ons not included.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Exly |
 | --- | --- | --- | --- | --- |
@@ -227,10 +232,10 @@ Before GST. Classplus's line is its listed price only, because its pricing page 
 **The honest reading:**
 
 - **Against a fixed fee:** AllCoaching costs less than Classplus's listed price up to about ₹2.3 lakh of sales a year. Above that, Classplus is lower on paper, provided it confirms there is no fee on sales.
-- **Against pure commission:** Exly costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because Exly Starter has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) comes out lower. If you need Exly's mobile app add-on (from ₹60,000 a year), AllCoaching costs less at every level in this chart.
+- **Against pure commission:** Exly costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because Exly Starter has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) comes out lower. If you need Exly's mobile app add-on (from ₹60,000 a year), AllCoaching costs less at every level in this table.
 - **Against a 0%-fee plan:** Learnyst Professional, billed annually, costs ₹97,188 a year before taxes with 0% transaction fees. AllCoaching's 0% options are the monthly plans: Starter at ₹3,999 and Growth at ₹5,999 a month, with your own branded Android app and no sales limit, and Pro at ₹7,999 a month, which adds your own iOS app and 4K; all before GST.
 
-Edmingle Core works out to ₹89,988 a year billed annually, before taxes; we left it off the chart to keep it readable. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers.
+Edmingle Core works out to ₹89,988 a year billed annually, before taxes; we left it off the table to keep it readable. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers.
 
 Build your own academy. Try it free for 7 days.
 

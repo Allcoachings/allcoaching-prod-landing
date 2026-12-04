@@ -31,6 +31,8 @@ This guide is the how-to. To compare gateways and their charges side by side, re
 
 Accepting UPI payment for online courses means a student pays your course fee from any UPI app, such as Google Pay, PhonePe or Paytm, and the money reaches your bank account with a record that links the payment to that student and that course. UPI moves the money; a payment gateway or platform verifies it and settles it to you.
 
+Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
+
 Three parties are involved, and it helps to keep them apart:
 
 - **UPI** is the real-time bank-to-bank network run by NPCI.
@@ -42,6 +44,8 @@ Four steps from a student's UPI app to your bank account. The third step is wher
 ## 3 ways to accept UPI payment for online courses
 
 You can collect UPI for a course through a personal UPI QR, a gateway payment link, or a checkout built into your academy. They differ less in how the student pays and more in what happens after.
+
+Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
 ### 1. A personal UPI ID or QR code
 
@@ -119,6 +123,8 @@ No card needed · Cancel anytime in the trial · Your data stays exportable
 ## How much does it cost to accept UPI payments for courses?
 
 UPI itself costs the merchant nothing on bank-to-bank payments, but the gateway that verifies and settles the payment charges a platform fee. On Razorpay's standard pricing, that fee is 2% of each payment plus 18% GST on the fee, with no setup fee and no yearly maintenance charge.[1]
+
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 Razorpay's own pricing page explains the split: there is zero MDR (merchant discount rate) on standard bank-to-bank UPI, "however, a standard platform or technology fee of 2% will be applied" for its dashboard, reporting and infrastructure.[1] Cashfree lists a platform fee from 1.95% on its standard payment modes and says it charges zero setup fees.[5] Rates change, so check the live page before you sign up.
 

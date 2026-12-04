@@ -35,6 +35,8 @@ The rest of this guide is a plan, not a lecture. It shows you how to tell which 
 
 Discovery and adoption are the two separate reasons no one downloads your app, and knowing which is bigger tells you what to fix first. **A discovery problem means new students never learn your app exists** — you could have the smoothest install in the world and it would not matter, because nobody reaches the install screen. **An adoption problem means students who do know about you refuse to install a separate app** — they have the link, they just will not cross the barrier. A quick self-test: if you announced your app to your existing students and even they did not all download it, adoption is a live problem; if strangers never arrive at all, discovery is the bigger one.
 
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
+
 Almost every private coaching app has both, because a standalone app is structurally short on each. It has **no traffic of its own to solve discovery, and no low-friction front door to solve adoption** — every student must find the exact app and install it fresh. This is the same storage-without-a-street shape we unpack in [the EdTech marketplace and app-fatigue essay](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue); the difference here is that we are going to fix both with one move rather than diagnose them.
 
 Write this down before you do anything else: **are more people not-knowing, or not-installing?** If it is not-knowing, you need discovery. If it is not-installing, you need to remove the install. A marketplace-backed studio gives you both — which is why it is the single fix for a two-part problem.
@@ -86,6 +88,8 @@ There is no hidden catch, and the price is published. After a 7-day free trial y
 ## Your this-week action plan.
 
 You do not need months. Because your courses already exist, this is a weekend of re-homing plus a week of momentum. Six steps:
+
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 1. **Separate the two problems** Decide which is bigger: nobody knows your app exists (discovery) or people know but will not install it (adoption). Most new apps have both.
 2. **Stop leading with a download ask** An install request is the highest-friction thing you can ask; lead with the teaching and the result, and make reaching it not require a fresh install.

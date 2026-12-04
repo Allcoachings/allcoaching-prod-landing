@@ -27,6 +27,8 @@ Almost every guide to this answers the wrong question. The software matters far 
 
 The best software for live teaching on a digital board is, for most Indian educators, **OpenBoard as the writing surface, shared live through your class platform, with every board exported as a PDF page afterwards** — a stack that costs nothing. But the software choice is not what decides whether your class works, and treating it as the decision is why so many teachers buy hardware, install three applications, and still lose students in the second week. The variable that actually determines success is smaller and stranger than any feature list: **how thick your pen strokes are.**
 
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
+
 The reason is that a digital board is not a board. It is a video feed, and the person receiving it is almost certainly on a phone. In India that is not a minor demographic detail — mobile is the dominant way students attend online classes, and a board designed on a twenty-four-inch monitor arrives on a six-inch screen at roughly a quarter of the size you were looking at. **Everything you found comfortably readable becomes marginal, and everything marginal becomes invisible.** The student does not complain about this. They simply stop being able to follow, decide the class is hard, and quietly disengage.
 
 Across the educators onboarding on AllCoaching in 2026, board-teaching problems arrive described as software problems — "which app is best", "should I buy a bigger panel" — and resolve as calibration problems almost every time. This guide covers the software honestly, because the question deserves a real answer, but it puts the calibration first, because that is where the class is actually won or lost.
@@ -101,6 +103,8 @@ One caution about touchscreen laptops and tablets used with a finger or a cheap 
 ## Wiring It for Live — the Delivery Half
 
 You have a board and something to write with; now it has to reach students while you teach. There are two approaches, and the right one is almost always the less impressive of the two.
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 **Direct window sharing** means running your whiteboard application and sharing that window through whatever platform hosts your live class. It is simple, it has the lowest latency, there is nothing extra to configure, and it fails rarely. **Compositing** means running OBS Studio, arranging board and camera and titles into a designed layout, and sending that single feed. It looks more professional and gives you control that sharing cannot — a camera inset so students see your face while you write, for instance — at the cost of setup effort, CPU load, and one more component that can break at 6:58 pm.
 

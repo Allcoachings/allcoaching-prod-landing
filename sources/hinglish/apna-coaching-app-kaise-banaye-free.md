@@ -85,7 +85,7 @@ schema_extra:
   operatingSystem: Web, Android, iOS
   description: Self-serve LMS where Indian teachers, coaching institutes and subject experts build a complete branded coaching app after a 7-day free trial, from ₹3,999/month at 0% commission or ₹6,999/year + 10% (yearly Starter). Includes course hosting, live classes, payment gateway, student records and a marketplace listing; own domain on every plan.
   url: https://studio.allcoaching.in/
-  image: https://allcoaching.in/assets/blog/apna-coaching-app-kaise-banaye-free/cover.webp
+  image: https://allcoaching.in/assets/blog/apna-coaching-app-kaise-banaye-free/cover.webp?v=20261204
   offers:
   - '@type': Offer
     name: Starter Plan (annual)

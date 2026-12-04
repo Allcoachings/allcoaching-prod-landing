@@ -26,7 +26,7 @@
  "category": "Getting Started",
  "date_published": "2026-05-20",
  "date_modified": "2026-10-30",
- "cover_alt": "How to Start Online UPSC Coaching from Home — Ghar Baithe Kam Kharche me Mentor Banein (2026 Hinglish Guide)",
+ "cover_alt": "Online UPSC Coaching From Home: cover with the AllCoaching studio PDF upload and a student app screen",
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -63,7 +63,7 @@
    "id": "ch4",
    "h2": "Tools jo har UPSC mentor ko chahiye.",
    "toc": "Tools jo har UPSC mentor ko chahiye",
-   "html": "<ul><li>PDF notes aur study material (DRM aur watermarking ke saath).</li><li>Mock tests aur sectional tests.</li><li>Live classes — YouTube Live ya Zoom par, ya built-in live classroom.</li><li>Answer-writing feedback ka ek tareeka (jaise copies upload karwa kar check karna).</li><li>UPI checkout aur paid access, taaki sirf paying aspirants content dekhein.</li><li>Apni website aur app, apne naam se.</li></ul>\n      <p>AllCoaching par courses, tests, notes, live classes, checkout, apni website aur Android app har plan me hain; iOS app Growth aur Pro me, 30 din ke baad.</p>"
+   "html": "<ul><li>PDF notes aur study material (DRM aur watermarking ke saath).</li><li>Mock tests aur sectional tests.</li><li>Live classes — YouTube Live ya Zoom par, ya built-in live classroom.</li><li>Answer-writing feedback ka ek tareeka (jaise copies upload karwa kar check karna).</li><li>UPI checkout aur paid access, taaki sirf paying aspirants content dekhein.</li><li>Apni website aur app, apne naam se.</li></ul>\n      <p>AllCoaching par courses, tests, notes, live classes, checkout, apni website aur Android app har plan me hain; iOS app Growth aur Pro me, 30 din ke baad.</p>\n      {{fig:_library/pdf-watermark|AllCoaching studio PDF upload: preview of a notes sheet with protection switches for logo, name watermark and download|PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded.}}"
   },
   {
    "id": "ch5",
@@ -209,5 +209,6 @@
     "Free demo class share kariye aur enrolment kholiye."
    ]
   ]
- }
+ },
+ "cover_v": "20261204"
 }

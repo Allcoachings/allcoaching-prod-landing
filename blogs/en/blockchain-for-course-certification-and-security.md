@@ -111,6 +111,8 @@ Notice the pattern: five of the six steps are pure cryptography that require no 
 
 A property-by-property scorecard across the three ways a coaching institute issues certificates today — a plain PDF or image, a certificate recorded in a platform database (verifiable only by visiting that platform), and a cryptographically verifiable credential (independently checkable by anyone). The point is that the jump in security comes from the verifiable credential, and that it can be delivered without forcing students into blockchain wallets and keys.
 
+PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded.
+
 | Property | PDF / image cert | Platform-DB cert | ★ Verifiable credential |
 | --- | --- | --- | --- |
 | Tamper-evidence | None — editable | Only on that platform | Cryptographic, anywhere |
@@ -145,6 +147,8 @@ The pragmatic Indian stack for 2026, then, is this: issue cryptographically veri
 ## The distribution truth — verifiable is not the same as valued.
 
 Here is the part the technology cannot fix. You can issue a flawlessly secure, cryptographically verifiable, blockchain-anchored certificate — and it can still be worthless, because security and value are different problems. A certificate's value is not a property of its cryptography; it is a property of who issued it and whether anyone recognizes them. A tamper-proof certificate from an institute nobody has heard of is exactly as unforgeable, and exactly as ignored, as a tamper-proof certificate from a famous one.
+
+Reviews come from verified students, and you can reply to each one. Sample data.
 
 This is the same distribution bottleneck that governs every other layer of an educator's business, now expressed through credentialing. When the question was content, good content was the moat; when the question was discovery, being found was the moat. With certification, **issuer reputation is the moat** — and reputation is centralized, relational, and slow to build, which is precisely the opposite of what a decentralized ledger provides. An educator who invests heavily in blockchain anchoring while their issuer reputation is unknown has hardened the lock on a door no one is trying to open.
 

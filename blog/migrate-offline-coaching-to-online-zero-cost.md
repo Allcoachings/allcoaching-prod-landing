@@ -27,6 +27,8 @@ Most offline coaching teachers think going online requires money, tech skills, a
 
 Every offline coaching teacher in India who has thought about going online has been stopped by the same belief — that the transition requires lakhs of rupees, tech skills and a big team. That was true in 2018. In 2026 it is outdated: **you no longer need to build an app, hire a developer or buy a studio**. What going online costs now is a phone, your time, and a platform plan with a published price. That is what "zero cost" honestly means in this guide — zero build cost and no required ad budget, not a free platform.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 The timing matters. India's edtech market, valued at roughly **₹64,875 crore (US$7.5 billion) and projected to reach ₹2,50,850 crore (US$29 billion) by 2030**,[1] is growing faster than the supply of experienced offline teachers who have made the jump — which is why an offline teacher who moves now steps into real demand.
 
 This is a practical playbook for Indian coaching teachers — the physics tutor in Patna, the Hindi-medium maths teacher in Indore, the NEET biology coach in Coimbatore, the UPSC mentor in Lucknow. By the end you will have a clear, low-risk action plan you can begin today, starting with a 7-day free trial.
@@ -99,6 +101,8 @@ Usually not, if you price the tiers clearly. An online tier at a lower price ten
 ## Step-by-Step: How to Go Online Without Build Costs
 
 Six steps you can start today — whether you teach Class 10 mathematics, NEET biology, banking exams or spoken English.
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 1. **Day 1: Record Your Basic Content** You do not need a studio, a DSLR or professional lights. A smartphone made after 2020, a ₹200–₹500 collar microphone (optional but recommended), a whiteboard or clean wall and window daylight are enough. **Record one full chapter — not fifty perfect ones.**
 2. **Day 4: Structure Your Course** Break your existing offline syllabus into **modules** (chapters), **lessons** (sub-topics), **notes** and **tests**. Use the structure you already follow in class — you only need to digitise it.

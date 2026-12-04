@@ -32,7 +32,12 @@ We are AllCoaching, so read this knowing who wrote it. We are one of the four op
 
 Pick by how much you want to build yourself and how much you can spend before your first sale.
 
-Pick the row that sounds like you. The rest of this guide explains each option.
+| If you | Pick | Why |
+| --- | --- | --- |
+| Own app and website, built and changed by you | **AllCoaching** | Android app (iOS on Growth and Pro, after 30 days) and own domain on every plan, 7-day free trial |
+| A fully custom design, with budget for upkeep | **Agency-built app** | Quoted by scope; get code ownership and maintenance in writing |
+| A vendor-provided app on a flat yearly plan | **App builder** | Classplus lists ₹29,999/yr; AppX quotes after a demo |
+| Testing a first batch at zero cost | **WhatsApp + Telegram** | Free and familiar; no checkout or course library |
 
 Many educators move between these over time: WhatsApp for the first batch, then an app of their own once students are paying.
 
@@ -70,7 +75,7 @@ No. Having your own app is a strong asset for a coaching brand. The mistake is o
 
 An app does not bring students by itself. If downloads are the problem, a new app will not fix it; read [why a coaching app gets no students](https://allcoaching.in/blog/why-coaching-app-not-getting-students) first.
 
-An app of your own works best when everything else lives in the same place.
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 ## The 4 options, compared fairly
 
@@ -166,7 +171,7 @@ Best for
 
 A first batch, or testing whether a course will sell, before paying for anything. See [WhatsApp channels for coaching](https://allcoaching.in/blog/whatsapp-channels-for-coaching-educators-india).
 
-Lowest plan or add-on on each official site that includes a branded app, per year.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 ## The four options side by side
 
@@ -185,9 +190,9 @@ For plan-by-plan pages on two common app builders, see [AllCoaching vs Classplus
 
 ## What your own app costs as you grow
 
-An agency quote cannot be charted, because there is no published price. The chart compares the lowest published plan or add-on that includes a branded app on three platforms against AllCoaching, at five sales levels.
+An agency quote cannot be charted, because there is no published price. The table compares the lowest published plan or add-on that includes a branded app on three platforms against AllCoaching, at five sales levels.
 
-Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales.
+Course settings: price, MRP and GST, status and banner for one course.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Exly + app | Learnyst Premium |
 | --- | --- | --- | --- | --- |
@@ -197,7 +202,7 @@ Before GST. Classplus's line is its listed price only, because its pricing page 
 | ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹1,10,000 | ₹1,61,988 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹1,50,000 | ₹1,61,988 |
 
-**The honest reading:** up to about ₹2.3 lakh of sales a year, AllCoaching costs less than Classplus on published prices; above that, Classplus's listed ₹29,999 is lower on paper, though its plan lists an Android app and not iOS. Exly with its app add-on and Learnyst Premium cost more than AllCoaching at every level on the chart, and both include features you may value, such as Exly's marketing automation and Learnyst's test series. If you want a branded Android app with 0% commission billed monthly, Learnyst Premium lists ₹14,999 a month (checked 24 Oct 2026), and AllCoaching Starter is ₹3,999 a month.
+**The honest reading:** up to about ₹2.3 lakh of sales a year, AllCoaching costs less than Classplus on published prices; above that, Classplus's listed ₹29,999 is lower on paper, though its plan lists an Android app and not iOS. Exly with its app add-on and Learnyst Premium cost more than AllCoaching at every level on the table, and both include features you may value, such as Exly's marketing automation and Learnyst's test series. If you want a branded Android app with 0% commission billed monthly, Learnyst Premium lists ₹14,999 a month (checked 24 Oct 2026), and AllCoaching Starter is ₹3,999 a month.
 
 For an agency-built app, add the build quote, a yearly maintenance contract, hosting and a separate website, then compare. Our [plan finder](https://allcoaching.in/pricing#finder) does the AllCoaching side for you.
 

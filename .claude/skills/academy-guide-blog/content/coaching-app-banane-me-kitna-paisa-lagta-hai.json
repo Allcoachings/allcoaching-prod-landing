@@ -24,7 +24,7 @@
  "category": "Cost Analysis",
  "date_published": "2026-06-09",
  "date_modified": "2026-10-30",
- "cover_alt": "Coaching App Banane Me Kitna Paisa Lagta Hai — 2026 cost breakdown for Indian educators (Hinglish)",
+ "cover_alt": "Coaching App Banane Me Kitna Paisa Lagta Hai?: cover with the AllCoaching studio app page and a student app screen",
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -79,7 +79,7 @@
    "id": "ch7",
    "h2": "Ready platform ka kharcha, saaf numbers me.",
    "toc": "Ready platform ka kharcha, saaf numbers me",
-   "html": "<p>AllCoaching par aap apni academy khud banate hain: apni website aur domain, apna Android app (iOS Growth aur Pro par, 30 din ke baad), courses, tests, live classes, UPI checkout aur hosting. Monthly Starter ₹3,999, Growth ₹5,999 ya Pro ₹7,999 par 0% commission, ya yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% ya Pro ₹24,999 + 5% per sale. GST alag; payment-gateway charges alag; setup fee nahi. Har plan 7 din ke free trial se shuru hota hai, card nahi chahiye. Lagbhag ₹4 lakh saalana sales se kam par yearly Starter aksar sabse kam padta hai; usse upar monthly plan me zyada bachta hai. App aapke apne Play Console aur App Store account par publish hota hai (Google $25 ek baar, Apple $99 har saal, educator deta hai).</p>"
+   "html": "<p>AllCoaching par aap apni academy khud banate hain: apni website aur domain, apna Android app (iOS Growth aur Pro par, 30 din ke baad), courses, tests, live classes, UPI checkout aur hosting. Monthly Starter ₹3,999, Growth ₹5,999 ya Pro ₹7,999 par 0% commission, ya yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% ya Pro ₹24,999 + 5% per sale. GST alag; payment-gateway charges alag; setup fee nahi. Har plan 7 din ke free trial se shuru hota hai, card nahi chahiye. Lagbhag ₹4 lakh saalana sales se kam par yearly Starter aksar sabse kam padta hai; usse upar monthly plan me zyada bachta hai. App aapke apne Play Console aur App Store account par publish hota hai (Google $25 ek baar, Apple $99 har saal, educator deta hai).</p>\n      {{fig:_library/app-build|AllCoaching studio app page: your app in four steps, the app build ready to download and the Google Play account step|Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.}}"
   },
   {
    "id": "ch8",
@@ -266,5 +266,6 @@
     "Ready platform ko free trial me ek course ke saath test kariye."
    ]
   ]
- }
+ },
+ "cover_v": "20261204"
 }

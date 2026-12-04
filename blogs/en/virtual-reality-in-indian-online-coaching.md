@@ -101,6 +101,8 @@ Notice what unites these five and excludes everything else: each involves space,
 
 Whatever VR could do in a well-funded Western university lab, the scope in Indian online coaching is set by four constraints that are not going away soon. Ignoring them is how educators build immersive content that a tiny fraction of their students can actually use. Naming them is how you design for the audience you really have.
 
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
+
 | Constraint | The reality in India | What it rules out | ★ The workaround |
 | --- | --- | --- | --- |
 | Device cost | Headsets ₹15K–60K; rare | Headset-required design | Phone-first WebXR + ₹300–700 viewer |
@@ -209,6 +211,8 @@ Eight diagnostic prompts. If most of your concepts tilt toward "better video," t
 ## Playbook — pilot immersive learning in 30 days.
 
 If the framework points to immersion for a specific concept — as it will for one or two things in most science and skill syllabi — here is the concrete sequence to pilot it without buying headsets or betting the business. Three phases, about thirty days, one module.
+
+One course at a glance: price, students, revenue and completion, with sales by week. Sample data.
 
 1. **Days 1-7 · Pick the one concept & the format. Find the single concept that most needs to be explored, not explained.** Identify the one place in your syllabus where students struggle most because it is spatial, 3D, or procedural — a molecular structure, an anatomical system, a lab procedure. Choose the cheapest format that teaches it: a 360° video capture, a licensed interactive 3D model, or a WebXR scene. Confirm it will run in a browser on a normal mid-range phone, headset-optional, so it reaches every student. Resist picking more than one concept — the pilot's job is to prove the model, not transform the course.
 2. **Days 8-21 · Produce one immersive module, phone-first. Build exactly one module — and test it on a real student's device.** Produce a single, short, focused immersive module for that concept, framed by the teacher's explanation before and after so it sits inside the instruction rather than replacing it. Then do the step most educators skip: test it on a mid-range Android phone over a slow mobile connection, not just on a fast desktop, to confirm it actually loads and runs for a real student. Keep it lightweight and short — minutes, not an hour — so bandwidth and comfort never become the reason it fails.

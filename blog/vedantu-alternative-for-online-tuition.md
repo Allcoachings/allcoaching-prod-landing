@@ -32,7 +32,14 @@ We are AllCoaching, and we sell the software for running your own academy, so re
 
 A tutor looking for a Vedantu alternative has three real options: teach with Vedantu, run your own online tuition, or do both. Teaching with Vedantu suits a tutor who wants students found for them. Your own tuition suits a tutor who already has students, or can find them, and wants to set the fee.
 
-Pick the row that sounds like you.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want your own batches, fees and student list | **Own academy** | AllCoaching: own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| You want students found for you in set hours | **Teach with Vedantu** | Its teacher page asks for 3+ hours a day between 4 and 10 PM IST |
+| You want steady hours and a batch of your own | **Do both** | Teach with a brand and run one batch on the side, if your agreement allows |
+| You teach a handful of home students | **Start small** | WhatsApp and UPI work for a few students; move to one login as you grow |
+
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
 
 Many CBSE maths and science tutors start with a few home students, add online batches, and then need one place for classes, notes, tests and fees. That is where your own academy helps.
 
@@ -81,7 +88,7 @@ In one way, yes: a brand finds the students, and that is the hardest part. Your 
 
 A tutor with three batches often runs classes on a video app, notes in Drive, homework on WhatsApp and fees on UPI screenshots. It works until a parent asks for last month's receipt.
 
-Whatever you decide about Vedantu, your own batches need one home.
+Batches with attendance: present, late or absent, marked from time in the live class or by hand.
 
 ## 5 Vedantu alternatives for tutors, compared fairly
 
@@ -246,6 +253,8 @@ Your students and parents already know you. Your own academy lets them attend li
 ## How to start your own online tuition while you still teach elsewhere
 
 You can start your own tuition without giving up anything first. Begin with one batch, on hours that do not clash with any teaching you already do, and grow from there.
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 One batch is enough to start.
 

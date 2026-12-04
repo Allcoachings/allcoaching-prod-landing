@@ -35,6 +35,8 @@ You collect student data the moment a learner signs up — name, phone, email, e
 
 Online education is taxable in India, and the rules become real once your revenue crosses simple thresholds. Two laws drive everything here.
 
+The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
+
 1. **Law 03 — GST Act 2017. Goods and Services Tax on online courses** Most online courses, exam-prep content, recorded lectures, and live coaching attract **18% GST**[1] in India — and even after the 2025 GST reform, JEE/NEET and private competitive-exam coaching remained squarely inside the 18% slab with no fresh exemption. The narrow exemptions are typically limited to specific recognised school education and certain government-led programs. **GSTIN registration becomes mandatory above ₹20 lakh annual turnover**[2] (₹10 lakh in special category states). After that, you must issue tax invoices, file GSTR-1 and GSTR-3B monthly, and remit collected GST to the government — the same discipline you would apply when choosing a [best UPI payment gateway for online courses](https://allcoaching.in/blog/best-upi-payment-gateway-for-online-courses) that reconciles cleanly against your tax invoices.
 2. **Law 04 — Income Tax Act. Educator income, TDS, and annual returns** Income from teaching is business or professional income. You must file ITR yearly, maintain books of accounts if turnover crosses prescribed thresholds, and apply TDS on payments to contractors and team members. Platforms paying you may deduct TDS (commonly **1% under Section 194-O** for e-commerce operators) and issue Form 16A. Late filing or under-reporting attracts interest plus penalty under Section 234A/B/C.
 
@@ -66,6 +68,8 @@ The moment you accept a single rupee from a student in India, consumer protectio
 ## Bucket 04 — Content & Student Safety.
 
 Your teaching content is intellectual property. Your students — especially minors — are protected persons. Three laws cover this bucket.
+
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
 
 1. **Law 09 — Copyright Act 1957. Course content ownership and fair use** Copyright is automatic — the moment you create original content, you own it. **Formal registration is optional but recommended** for high-value courses. You must also ensure you have rights to any third-party material (images, video clips, music, software) used in your courses. Unauthorised use of others' content is infringement — penalties include damages and up to **₹50,000 plus imprisonment** under Section 63.
 2. **Law 10 — POCSO Act 2012. Safeguarding minor (under-18) students** If you teach anyone under 18, POCSO applies. The non-negotiables — **no private one-on-one channels without recording, no inappropriate communication, mandatory reporting of any incident, careful handling of minor student data**. Penalties under POCSO are severe and include long-term imprisonment. The safest approach: keep all teacher-student communication inside an audited platform that logs every interaction.

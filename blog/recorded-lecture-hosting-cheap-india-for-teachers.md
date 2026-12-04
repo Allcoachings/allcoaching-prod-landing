@@ -39,6 +39,8 @@ When teachers ask us where to host their lectures cheaply, the first thing we po
 
 **A hosting bill has three parts: storage, encoding and delivery. Storage and encoding are small; delivery (bandwidth) is the large, recurring part.**
 
+The video library: every lecture with its course, length and views. Sample data.
+
 Where a video hosting bill comes from. Bar lengths are illustrative.
 
 | Cost | What it is | How it grows | Size |
@@ -54,6 +56,8 @@ Real hosting also needs encoding into several qualities and a content delivery n
 ## YouTube unlisted vs Vimeo vs AWS vs Bunny: which costs least?
 
 **None of the DIY routes is both safe for paid lectures and flat in cost as views grow.** The free option has no real access control, and the safe options are metered.
+
+What students see in your app: your academy home, the lesson player and their library. Shown with a demo academy.
 
 How each route behaves as students watch more. Summary of each provider's published model; check their pages for current plans.
 
@@ -89,7 +93,7 @@ What a storage price leaves out.
 
 **The plan pays for storage and streaming, so there is no separate hosting bill and no per-view charge inside your allowance.** On AllCoaching every plan includes video storage and streaming, and videos you add from YouTube do not count against any limit.
 
-Video storage and streaming included in each AllCoaching plan. Prices exclude GST.
+Discount codes: a percentage or amount, which courses it applies to, and how often it can be used.
 
 | Plan | Price (+ GST) | Commission | Video storage | Streaming a month |
 | --- | --- | --- | --- | --- |

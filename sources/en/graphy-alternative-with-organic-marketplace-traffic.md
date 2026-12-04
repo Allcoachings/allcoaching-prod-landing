@@ -181,10 +181,7 @@ faq:
     <section id="quick-answer">
       <h2>The short answer: pick by where your students come from</h2>
       <p>The right Graphy alternative for organic traffic depends on which channel already works for you and which one you want to add. Start from the row that sounds like you.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/graphy-alternative-with-organic-marketplace-traffic/verdict.webp" alt="Which Graphy alternative to choose for organic traffic: own domain, app and a marketplace listing, AllCoaching; a large global marketplace, Udemy; selling to followers you already have, Exly; already ranking on Google and growing on YouTube, stay on Graphy" width="1220" height="830" loading="lazy" decoding="async" />
-        <figcaption>Pick by the channel you want to grow. The sections below explain each one.</figcaption>
-      </figure>
+      <div class="v3-table"><table><thead><tr><th>If you</th><th>Pick</th><th>Why</th></tr></thead><tbody><tr><td>You want Google, YouTube and a listing working together</td><td><strong>AllCoaching</strong></td><td>Own domain, own Android app (iOS on Growth and Pro, after 30 days) and a marketplace listing on every plan</td></tr><tr><td>You want a big marketplace that already has shoppers</td><td><strong>Udemy</strong></td><td>Your course lives on Udemy's site; check its revenue share first</td></tr><tr><td>You sell to followers you already have</td><td><strong>Exly</strong></td><td>WhatsApp and email automation; Starter has no upfront fee + 10%</td></tr><tr><td>Your Google and YouTube traffic already works</td><td><strong>Graphy (stay)</strong></td><td>Ask Graphy which discovery features your plan includes</td></tr></tbody><caption>Checked 24 Oct 2026.</caption></table></div>
       <p>Whichever you choose, the same rule holds: students find educators, not platforms. The platform decides how easy it is for them to find you, trust what they see and pay.</p>
     </section>
 
@@ -219,10 +216,6 @@ faq:
         <h3>Does Graphy bring organic traffic to my courses?</h3>
         <p>Graphy's pricing page describes a website builder, branded apps, digital products and AI sales and support agents. It does not describe a built-in student marketplace. Your Graphy site can still rank on Google and receive YouTube traffic, so ask Graphy directly what discovery features your plan includes.</p>
       </div>
-      <figure class="v3-fig">
-        <img src="/assets/blog/graphy-alternative-with-organic-marketplace-traffic/before-after.webp" alt="Before and after: an academy that waits for traffic from one link, compared with an academy on its own domain with its own app, a YouTube link, WhatsApp sharing and a marketplace listing" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Organic growth comes from several channels working together, not one switch.</figcaption>
-      </figure>
     </section>
 
     <section id="alternatives">
@@ -233,10 +226,6 @@ faq:
       <div class="v3-opt"><h3>2. Udemy</h3><dl><dt>Good at</dt><dd>A global course marketplace where instructors publish courses to Udemy's existing learner base.</dd><dt>Discovery</dt><dd>The strongest of the group as a marketplace, because students already shop there; your course lives on Udemy rather than your own domain.</dd><dt>Published price</dt><dd>Publishing is not a paid plan; the instructor revenue share is set by Udemy's terms, and we could not retrieve Udemy's official revenue-share page on 24 Oct 2026, so we do not quote a percentage.<sup><a href="#ref-4">[4]</a></sup></dd><dt>Check</dt><dd>Ask how revenue is shared and who sets the course price before you publish.</dd><dt>Best for</dt><dd>Skill educators with topics that sell to a global audience.</dd></dl></div>
       <div class="v3-opt"><h3>3. Exly</h3><dl><dt>Good at</dt><dd>Storefront, payments, CRM and WhatsApp and email automation for coaches; it calls itself "an all-in-one solution to all things business".</dd><dt>Discovery</dt><dd>Strong at reaching people you already have, through WhatsApp and email; a student marketplace is not described on its pricing page.</dd><dt>Published price</dt><dd>Starter: no upfront fee + 10% commission; Pro ₹30,000/yr + 6%; Premium ₹1,08,000/yr + 3%; mobile app (iOS and Android) add-on from ₹60,000/yr; WhatsApp marketing pay per use.<sup><a href="#ref-5">[5]</a></sup></dd><dt>Best for</dt><dd>Coaches with an engaged following who sell sessions and cohorts.</dd></dl></div>
       <div class="v3-opt"><h3>4. Kajabi</h3><dl><dt>Good at</dt><dd>Courses, coaching, memberships, website, email and funnels in one place; "One subscription runs your whole business, and Kajabi takes no revenue share."</dd><dt>Discovery</dt><dd>Strong email and funnel tools for an audience you build; a student marketplace is not described on its pricing page.</dd><dt>Published price</dt><dd>In US dollars: from $179 a month, or $143 a month billed annually; 0% revenue share, card processing fees apply; 7-day free trial.<sup><a href="#ref-6">[6]</a></sup></dd><dt>Best for</dt><dd>Educators selling mainly to a global, dollar-paying audience.</dd></dl></div>
-      <figure class="v3-fig">
-        <img src="/assets/blog/graphy-alternative-with-organic-marketplace-traffic/prices.webp" alt="Entry prices as published on official sites, checked 24 Oct 2026: AllCoaching ₹6,999 a year plus 10%, Exly Starter with no upfront fee plus 10%; Udemy revenue share not verified; Kajabi in US dollars; Graphy rupee prices not confirmed" width="1220" height="780" loading="lazy" decoding="async" />
-        <figcaption>Lowest plan on each official pricing page, with what we could not verify marked.</figcaption>
-      </figure>
     </section>
 
     <section id="comparison-table">
@@ -260,10 +249,6 @@ faq:
       <h2>What being found costs: a cost comparison we can and cannot make</h2>
       <p>We cannot put Graphy and AllCoaching on one cost chart, because Graphy's rupee prices could not be confirmed on 24 Oct 2026, and Udemy's revenue share could not be verified. Comparing against guesses would not be fair to either.</p>
       <p>What we can show is what AllCoaching costs at different sales levels, with your own domain, your own app and the marketplace listing included. The lowest-cost plan for your sales level is picked each time.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cost.webp" alt="AllCoaching total yearly cost at sales levels up to ₹10 lakh: the yearly plans with a fee per sale, or Starter monthly at 0% commission, whichever costs less, before GST" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Before GST. Your own domain, Android app (iOS app on Growth and Pro, after 30 days), unlimited live classes on YouTube Live or Zoom and the marketplace listing are included on every plan.</figcaption>
-      </figure>
       <div class="v3-table"><table><thead><tr><th>Your sales in a year</th><th>AllCoaching (best plan)</th></tr></thead><tbody><tr><td>No sales yet</td><td>₹6,999 (Starter yearly)</td></tr><tr><td>₹1 lakh</td><td>₹16,999 (Starter yearly)</td></tr><tr><td>₹3 lakh</td><td>₹35,499 (Growth yearly)</td></tr><tr><td>₹5 lakh</td><td>₹47,988 (Starter monthly)</td></tr><tr><td>₹10 lakh</td><td>₹47,988 (Starter monthly)</td></tr></tbody><caption>Plan price + published fee on sales, lowest-cost plan per row, before GST. </caption></table></div>
       <p><strong>How to read it:</strong> yearly Starter (₹6,999 + 10%) costs least below about ₹2.4 lakh of sales a year, yearly Growth (₹12,999 + 7.5%) up to about ₹4.7 lakh, and above that Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs least, and you keep 100% of every sale. Pro (₹7,999 a month, or ₹24,999 a year + 5%) adds 4K video and more storage, with the iOS app after 30 days (Growth has it too). All figures illustrative. To compare with Graphy, ask Graphy for your plan's rupee price, the fee per sale and GST, and add them up at the same sales levels. Paid ads are a separate cost on any platform; organic channels cut how much you need, but they take time.</p>
       <div class="v3-cta">

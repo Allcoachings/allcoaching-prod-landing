@@ -63,6 +63,8 @@ You compete by being specific where they are general, which is the whole advanta
 
 If you are going to run CUET coaching online, the platform you build on needs a specific toolkit, because CUET's format makes some features essential rather than nice-to-have. The non-negotiable is a **computer-based-test-format mock engine**: ranked, timed, on-screen, sectional mocks that mirror the real exam experience, because realistic practice is the product CUET students value most and the one that most improves their score. A platform that cannot deliver convincing CBT mocks cannot seriously serve CUET aspirants, however good its video lessons.
 
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
+
 Around that core, the platform should provide **structured courses organised by section and domain subject** (so students take only what they need), **support for the relevant languages** (so you can serve your chosen audience in their medium), **ranked tests and visible progress** (so students can benchmark and stay motivated through the season), and — critically for the educator — **an owned brand, an owned student relationship, discovery, and a fair payment model.** This last set is what turns a CUET teacher into a CUET business. AllCoaching provides this whole stack — branded app, CBT-format mock series, structured courses, multilingual delivery, marketplace discovery and owned students — from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with the educator keeping 90% of every sale. The test-series side specifically is detailed in [the best platform for selling notes and test series](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series).
 
 ## The niche gap for focused educators.
@@ -74,6 +76,8 @@ This is the opposite of how most educators are taught to think about a big exam,
 ## How to start, in 6 steps.
 
 Starting an online CUET coaching business is a clear sequence — and far simpler than building an institute. This is the order that works:
+
+The test as a student sees it: countdown timer, question palette and marks for each question.
 
 1. **Pick a focused section or domain to own** Choose one CUET section, domain subject or language you can teach better than a generalist. A focused CUET educator is remembered and chosen; a do-everything one is forgotten.
 2. **Build CBT-format mocks and courses** Build ranked, timed, on-screen mock series in the real exam format, alongside structured concept courses. Realistic CBT practice is the most valuable thing you can offer.

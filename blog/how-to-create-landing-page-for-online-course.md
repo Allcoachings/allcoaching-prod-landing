@@ -106,6 +106,8 @@ Because WordPress + page builder workflows treat structured data as a separate p
 
 [AllCoaching](https://allcoaching.in) approaches landing pages structurally rather than as an assembly task. When an educator creates a course record in the educator panel, the system reads the record and renders a fully-populated, conversion-optimised, SEO-complete landing page at a permanent URL. The educator's only manual input is the meta description sentence. Here is what's bundled into every auto-generated page:
 
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
+
 Capability 01 · Hero Section
 
 ### Course name + outcome + price + CTA above the fold
@@ -185,6 +187,8 @@ The contrast with the DIY paths is structural rather than incremental. **The DIY
 ## Writing the one sentence — the meta description.
 
 If the educator's only manual job on the AllCoaching landing page is writing the meta description, the discipline of writing it well becomes the highest-leverage skill. This single field controls the click-through-rate from search results, the AI Overview preview text, the WhatsApp link unfurl text, and the social share preview. A well-written meta description lifts CTR 30–60% over an auto-generated one. A poorly-written one is functionally invisible.
+
+The test as a student sees it: countdown timer, question palette and marks for each question.
 
 The structure that consistently works for course landing pages — **outcome + specificity + price** compressed into a single sentence under 280 characters. The outcome is what the student will be able to do after the course ("score 350+ in NEET biology", "clear UPSC prelims 2026", "build a working React app in 30 days"). The specificity is the proof — duration, format, what's included, what makes this course different. The price closes the sentence with the commitment number.
 

@@ -39,6 +39,8 @@ Free tools (YouTube, WhatsApp, Telegram, Google Forms and UPI) cost nothing but 
 
 Student traffic is people who could buy your course arriving at your academy. It is not the same as page visits: a visit only matters if the person is looking for what you teach, in the language you teach it, at a price they can pay.
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 - **Your existing audience** — past students, parents, WhatsApp groups, your offline batch. Usually the first paying students.
 - **YouTube and Instagram** — free lessons build trust; the link in the description sends viewers to your academy.
 - **Google search** — pages on your own domain that answer a specific search can rank over time; it is slow work.
@@ -63,6 +65,8 @@ What helps a listing: a specific niche ("NEET Biology, Hindi medium"), a clear c
 | Where students come from | Your channels | Your channels | Your channels + marketplace listing |
 
 Some platforms advertise a free plan; read the limits and the fee taken on each sale before you build on it. AllCoaching has no free plan: the trial is for building and testing, and the plan starts after it.
+
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 ## Three illustrative tutors — how the pieces fit.
 

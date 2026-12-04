@@ -47,6 +47,8 @@ Notice what is not on that list: deciding what matters in the syllabus, guarante
 
 AI question generation is useful everywhere, but it fits Indian competitive testing almost perfectly, for three structural reasons. First, **the format is overwhelmingly objective**. [NEET](https://en.wikipedia.org/wiki/National_Eligibility_cum_Entrance_Test), JEE, SSC, banking, CTET and most state PSC prelims are built on four-option multiple-choice questions with fixed marking — exactly the shape AI generates best. Second, **the volume demanded is enormous**: lakhs of aspirants per exam, each wanting full-length mocks, sectional tests and daily practice across a whole syllabus, every cycle.
 
+The test as a student sees it: countdown timer, question palette and marks for each question.
+
 Third, the pattern is strict and unforgiving, which means a mock only helps if it mirrors the real thing. **Negative marking, section weighting, fixed timing and a precise difficulty band are not optional details — they are the test.** A generator that understands the exam's pattern produces questions to the right marking scheme from the start, so the educator reviews exam-shaped drafts rather than reshaping generic quiz items. This is why a UPSC, SSC or state-exam educator gains more from generation than a casual quiz-maker; the structure that makes these exams hard is also what makes them automatable. The exam-specific version of this argument runs through guides like the [best app for state PSC coaching educators](https://allcoaching.in/blog/best-app-for-state-psc-coaching-educators) and the [online platform for CTET coaching teachers](https://allcoaching.in/blog/online-platform-for-ctet-coaching-teachers).
 
 Question Often Asked
@@ -75,6 +77,8 @@ You do not assume they are — you check, and the workflow is built around that.
 ## Beyond generation: the full test portal.
 
 Here is the trap a lot of "AI question generator" tools fall into: they generate questions and stop. But a question is not a test, and a test is not test prep. **Generating items is the first step of a system whose job is to deliver, grade, rank and analyse** — and the gap between a generator and a portal is where most of the actual value sits. A list of MCQs in a document does nothing for an aspirant; a measured, ranked, analysed attempt does.
+
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
 The difference is concrete when you line the two up:
 

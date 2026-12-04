@@ -87,6 +87,8 @@ Wait, and prove paid conversion first via a marketplace or simpler payment rails
 
 If custom-building is too expensive and too operationally heavy, white-label app services step into the gap. The pitch is appealingly simple: your own app, your branding, fully functional, ₹X per month, live in a week. For a YouTube creator wanting to convert subscribers into paying students without ₹15 lakh of capital exposure, this looks like the sensible middle path. It is — until you look at what the recurring cost actually buys you, and what it does not.
 
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
+
 What You Are Actually Renting
 
 ### A White-Label App Is a Branded Shell on Shared Infrastructure
@@ -173,6 +175,8 @@ For the small minority of creators with very large, proven paid audiences, a cus
 ## The Hybrid Playbook — YouTube on Top, AllCoaching Underneath
 
 The framing of "personal app vs YouTube" is often presented as a substitution decision — either continue on YouTube or move audience to an app. This framing is wrong. The right architecture is a hybrid one in which YouTube and a marketplace each do the part of the funnel they are built for, and neither pretends to do the other's job.
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 1. **Top of Funnel. Keep YouTube Free, Audience-Building, Pedagogically Generous** YouTube is unrivalled as a discovery surface. Algorithm-driven distribution, ad-supported reach, search visibility, recommendation engine — all of it works in your favour as long as the content is free. **Do not paywall YouTube content. Do not gate videos. Do not push paid content inside the watch experience.** Use YouTube to build audience, demonstrate pedagogy, and stay top of mind. This is what YouTube is structurally good at, and what nothing else in the creator economy can replicate.
 2. **Structured Paid Layer. Move Structured Paid Offerings to Your Academy** Full courses, test series, mock test bundles, chapter-wise PDF revision packs, MCQ banks, live doubt sessions, weekend masterclasses, exam-day strategy intensives — these belong on AllCoaching, not on YouTube. **Structured paid offerings convert best inside an academy built for paid learning** — with UPI checkout, a clear refund policy, reviews and course progress — none of which YouTube offers.

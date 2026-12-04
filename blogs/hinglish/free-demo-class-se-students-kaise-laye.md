@@ -27,6 +27,8 @@ Free demo se students laane ka asli matlab poora course free dena nahi hai, balk
 
 Free demo class se students laana 2026 me kisi bhi educator ke liye sabse practical aur sasta growth lever hai, kyunki woh ek cheez solve karti hai jo aur koi marketing nahi karti: trust. Jo sawal zyadatar educators poochte hain, "demo me kitna free du", woh galat sawal hai. Sahi sawal hai: **main is demo me apni teaching ka itna achha proof kaise du ki student bina dekhe-bina poochhe confident ho jaaye aur pay kare**. Demo ka asli kaam free content baantna nahi, ek paid student ko convince karna hai.
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 Sochiye ek naya student aapka naam pehli baar dekhta hai. Woh nahi jaanta ki aapki teaching kaisi hai, isliye direct paise lagana uske liye risky lagta hai. Yahi hichkichahat har educator ka sabse bada conversion blocker hai. Ek free demo us hichkichahat ko seedha khatm karti hai: **jab student ek free session me aapka teaching style, clarity aur care khud dekh leta hai, to risk gayab ho jaata hai**, aur paid join karna ek aasaan, confident decision ban jaata hai. Demo aapke course ke baare me batati nahi, dikhati hai.
 
 Iss guide me hum aapko sirf "ek demo le lo" nahi kahenge. Hum aapko ek poora demo-to-paid framework denge, demo design karne se, promote karne, convert karne, aur follow-up tak, taaki aapki demo sirf ek free class na rahe, balki ek consistent student-laane wala engine ban jaaye. Yeh wahi soch hai jo [pehle 500 students laane](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) ke peeche bhi hai.
@@ -116,6 +118,8 @@ Yahi par ek important advantage marketplace ka aata hai. Aapke apne channels sir
 ## Live vs recorded demo.
 
 Demo ka format bhi conversion ko affect karta hai, aur dono ke apne fayde hain. **Live demo** zyada powerful hai kyunki usme real interaction, doubt-solving aur ek natural urgency hoti hai; student aapse seedha connect karta hai aur trust tezi se banta hai. Iska nuksaan yeh hai ki live demo aapke time aur schedule par depend karti hai, aur student ko us specific time par available hona padta hai.
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 **Recorded demo** (jaise ek free chapter ya recorded sample class) scale par kaam karta hai, kyunki ek naya student use kabhi bhi, bina aapke present hue, dekh sakta hai. Iska nuksaan yeh hai ki usme live interaction aur urgency kam hoti hai. **Best approach dono ka mix hai**: ek recorded free chapter hamesha available rakhein taaki naye students kabhi bhi taste le sakein, aur regular live demo classes bhi karein taaki interaction aur urgency mile. AllCoaching par aap free recorded content aur live demo dono ek hi app me rakh sakte hain, paid course ke saath, isliye student jis bhi format se convince ho, conversion ek tap door rehti hai.
 

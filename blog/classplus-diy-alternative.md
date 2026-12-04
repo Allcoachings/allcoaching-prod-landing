@@ -109,6 +109,8 @@ It suits less well if you want to start small and pay monthly, stop any month, p
 
 "Your own app" can mean three different things: your course inside the platform's shared app, a branded app published on the platform's developer account, or your own app published on your own Google Play developer account. Only the last one stays yours if you move. Ask which one you are buying.
 
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
+
 Three meanings of "your own app". A general pattern; check each platform's terms.
 
 ### 1. A shared app
@@ -158,7 +160,7 @@ Side by side, the clearest differences are how you pay (a one- or two-year amoun
 | Website and domain | "a mini website along with the app"; own domain not stated | Academy website on your own domain, every plan |
 | If you stop | Data export not stated; terms say user content remains the user's property | Offline at end of paid period, then 30 days to export content and data |
 
-The same facts as a chart. Grey "not stated" means Classplus's page did not say; it does not mean Classplus lacks it.
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 Classplus's terms also say: "All User Content remains the property of such User and constitutes the intellectual property of the such User alone."4 That is a good sign for ownership; what to confirm is the practical side, which is how and in what format you can download it.
 
@@ -166,7 +168,7 @@ Classplus's terms also say: "All User Content remains the property of such User 
 
 AllCoaching is built so the academy is yours by design: you sign up, choose a plan, upload your course, connect your domain and start selling, and your Android app is published on your own Play Store account. The difference from a delivered app is not effort or speed; it is who holds each piece afterwards.
 
-AllCoaching Studio preview · sample data.
+The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
 
 - **Pay the way your income comes in.** Monthly plans take 0% commission: Starter ₹3,999, Growth ₹5,999 and Pro ₹7,999 a month, and you can stop any month. Yearly plans have a lower fixed fee and a fee per sale: Starter ₹6,999 a year + 10%, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%. Prices exclude 18% GST; there is no sales limit and no setup fee.
 - **Your developer account, your listing.** The Android app is on every plan and iOS on Growth and Pro, after 30 days, published on your own Google Play and App Store accounts.

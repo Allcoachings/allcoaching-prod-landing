@@ -45,6 +45,8 @@ As a structural pattern, the pattern is consistent: educators who ask for "analy
 
 A student's result is not predicted by one number; it is predicted by a handful of **leading indicators** — behavioural signals that move weeks before the final score does. The defining property of a useful signal is that it is forward-looking: it tells you where a student is heading, not just where they are. Here are the five that do most of the predictive work. Notice that only one of them is a test score — because the most predictive information about a result is usually not about marks at all.
 
+Doubts: every student question is tied to the lesson and the minute in the video, with an Answer button.
+
 01
 
 **Signal** Engagement cadence **Type** Leading **Strength** Highest
@@ -164,6 +166,8 @@ The synthesis of these four constraints is a single design discipline for Indian
 ## The distribution truth — a prediction is not an outcome.
 
 Here is the part no model fixes. You can build the most accurate at-risk predictor in Indian coaching — and it can still change nothing, because prediction and the two things that give it value are different problems. A prediction's impact depends on two conditions outside the model: the **data density** to make it trustworthy, and the **intervention channel** to act on it. Both are properties of the ecosystem the student learns in, not of the algorithm.
+
+One course at a glance: price, students, revenue and completion, with sales by week. Sample data.
 
 Consider the data side first. A predictive model is starved or fed by where learning happens. If a student watches lectures on YouTube, reads notes from a PDF, discusses in a WhatsApp group, and only occasionally opens an app, no system has enough of their behaviour to predict anything — the signal is too fragmented. The model becomes trustworthy only when a meaningful share of the learning happens in one place, which is a distribution fact, not a modelling one. The institutes that get accurate predictions are the ones whose students are densely engaged inside a single ecosystem — and dense engagement is a function of the platform's reach and stickiness, not of its data science.
 

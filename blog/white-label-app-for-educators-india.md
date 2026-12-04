@@ -59,6 +59,8 @@ What decides your real control is whose developer account the app sits in. If yo
 
 A white label LMS gives you the whole academy under your brand (website, checkout, learning tools and app), a white label app vendor gives you mainly a branded app, and a custom build gives you software made only for you that you pay to build and keep updated. All three can put your name in front of students; they differ in how much you get and who carries the upkeep.
 
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
+
 How the three routes compare. A qualitative guide; check each provider's own terms.
 
 |  | White label LMS | White label app only | Custom build |
@@ -131,7 +133,7 @@ One mistake sits on the educator's side: **promising students a launch date.** S
 
 Before you choose a white label LMS or app provider, ask seven questions: whose developer account, can you change it yourself, can you export your data, is iOS included, who handles store review, what it costs every year, and what happens if you leave. Ask every provider the same seven, including us.
 
-Seven questions for every white label LMS or app provider.
+The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
 
 1. **Whose developer account?** Yours is best; the listing and developer name stay with you.
 2. **Can you change it yourself?** Logo, colours, courses and prices should change from a panel, not by ticket.
@@ -183,11 +185,9 @@ Both stores review new apps, and updates can be reviewed too. The timing is deci
 
 AllCoaching is a white label LMS for Indian educators: your academy runs on your own domain under your brand, the studio builds your own white label Android app on every plan and your iOS app on Growth and Pro, after 30 days, and the apps are published on your own Google Play and App Store accounts. There is no separate app project to buy.
 
-The App page under Own branding in the studio. Studio preview · sample data.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 The website, checkout and app run on one academy, so a student who buys a course on your site finds it in the app, with the same test series, live classes and notes. Students see your name, not ours. You change your name, logo, icon or colours in the studio, not through a developer, and you can export your content and data. The Google Play Console and App Store Connect plugins connect your developer accounts, and you pay the store fees directly to Google and Apple: US$25 once for Play, US$99 a year for Apple.
-
-Which plans include the Android and iOS app. Prices exclude 18% GST.
 
 Every plan starts with a 7-day free trial, no card needed. After that, the monthly plans take **0% commission**: Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 a month, and you keep 100% of each sale. The yearly plans cost ₹6,999, ₹12,999 or ₹24,999 a year with a 10%, 7.5% or 5% fee per sale, and the iOS app comes with Growth and Pro, after 30 days. No plan has a sales limit or a setup fee; prices exclude 18% GST. The path is the same as for the whole academy: sign up, choose a plan, upload your course, connect your domain and start selling. See the [pricing page](https://allcoaching.in/pricing) for every feature by plan, and our guide to the [best platform to sell online courses in India](https://allcoaching.in/blog/best-platform-to-sell-online-courses-in-india) if you are still comparing.
 

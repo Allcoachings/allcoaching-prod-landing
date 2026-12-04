@@ -27,6 +27,8 @@ Every modern video security stack has the same seven layers — **HLS encryption
 
 The question every Indian coaching institute owner types into a search engine — which platform offers secure video hosting for educational content? — is almost the right question, asked with almost the right framing. The framing it deserves, the framing this article will use, is structurally different: which platform implements every reasonable security protocol that exists, transparently concedes the protocols that physics will not allow, and combines technical security with operational enforcement capacity that scales beyond any individual educator? That is the question worth answering carefully, because the answer determines whether your ₹50,000–₹15,00,000 of recorded course content remains a paid offering or becomes a free Telegram channel six months from now. The stakes here are not marginal — India's EdTech market was valued at roughly **₹64,875 crore (US$7.5 billion) in 2025 and is projected to reach ₹2,50,850 crore (US$29 billion) by 2030**[1], which means the recorded video that powers most of that revenue is now the single most valuable — and most leak-prone — asset an Indian educator owns.
 
+The video library: every lecture with its course, length and views. Sample data.
+
 This article is the founder-written technical breakdown the typical vendor sales conversation does not include. We will walk through the entire modern video security stack — HLS+AES, token URLs, hardware-backed DRM, dynamic and forensic watermarking, device-binding, concurrent-stream limits, geo-fencing, monitoring, and takedown enforcement — explain what each layer actually does, identify which threats each layer defeats, and concede honestly which threats no layer can eliminate. The goal is not to sell you on "perfectly secure" — that does not exist on the internet — but to give you the precise technical vocabulary to evaluate any platform you are considering, including AllCoaching.
 
 If you are reading this with a list of three or four video hosting vendors and a quote in your inbox, the questions in section nine of this article are the ones to bring to the next vendor call. The platforms that answer with protocol specifics deserve your serious consideration. The platforms that answer with marketing adjectives — "fully secure," "military-grade encryption," "complete protection" — are signalling that the security stack underneath those adjectives is thinner than the marketing implies. By the end of this article you will be able to tell the difference in the first ninety seconds of a sales conversation. The gap between what vendors claim and what they actually ship is one of the largest sources of avoidable piracy in Indian EdTech.
@@ -155,6 +157,8 @@ Because the difference between 50% prevention and 95% prevention is the differen
 ## What Indian Coaching Apps Actually Implement (vs Claim)
 
 The gap between what vendors claim and what they actually ship is the largest single source of avoidable piracy in Indian EdTech. The claims are uniform — "secure," "encrypted," "DRM-protected," "anti-piracy" — but the implementations are wildly inconsistent. Below is the typical pattern across the Indian white-label and personal-app vendor landscape in 2026, calibrated to what an institute actually receives versus what the marketing page promised.
+
+PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded.
 
 #### What Vendors Typically Claim
 

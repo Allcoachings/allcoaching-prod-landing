@@ -32,6 +32,8 @@ This guide gives you six tests for a good name, five formulas to create one, 80 
 
 A good coaching institute name is short, easy to say in Hindi and English, hints at your subject or the outcome students want, works as a domain, app name and social handle, is not tied to one city or one exam year, and promises nothing you cannot prove. If a name passes those six tests, it will still fit when you move online, add a course or open a second batch.
 
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
+
 Six tests for every name on your shortlist.
 
 1. **Short.** Two or three words, ideally under 15 letters without spaces, so it fits a domain, an app icon label and a YouTube banner.
@@ -68,6 +70,8 @@ Keep the city out of the main name if you plan to teach online. A city name help
 ## Coaching institute name ideas by exam
 
 **Here are 40 illustrative coaching institute name ideas for NEET, JEE, UPSC and state PSC, SSC and banking, and CUET and CLAT, each built from one of the five formulas.** Use them to spark your own; none has been checked for availability, so search every name before you use it.
+
+The test as a student sees it: countdown timer, question palette and marks for each question.
 
 A sample from the lists below. Illustrative suggestions; check availability before you use any name.
 
@@ -280,7 +284,7 @@ The step people skip is the last one. A name you have checked but not bought can
 
 On AllCoaching, the name you choose becomes your academy in a few clicks: a free <handle>.allcoaching.in address at sign-up, your own domain connected free on every plan, your logo and colours set in the studio, and your own Android app with your name and icon. Students see your name, not ours.
 
-Studio preview · sample data.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 In the studio's sign-up, the academy name is the second thing we ask for, because it turns straight into your free address, such as yourname.allcoaching.in. That address keeps working after you connect your own domain. In Own branding you then set the brand name, logo, favicon, slogan and colours, and pick a theme; the same brand carries through to your website, course pages, certificates and app.
 

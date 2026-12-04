@@ -240,10 +240,7 @@ faq:
     <section id="quick-answer">
       <h2>The short answer: start on a trial, then pay as little as possible before your first sale</h2>
       <p>The cheapest LMS for an early-stage educator is the one that costs the least before you have students and still gives you what you need when they arrive. Pick the row that matches where you are.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/cheapest-lms-for-early-stage-educators/verdict.webp" alt="Which low-cost LMS to start on: no course yet, start on a free trial; sell with nothing upfront, Exly Starter or TagMango Basic; own website and app from day one, AllCoaching; already teaching on YouTube and WhatsApp, free tools plus a checkout" width="1220" height="830" loading="lazy" decoding="async" />
-        <figcaption>Where you are today decides the lowest-risk start.</figcaption>
-      </figure>
+      <div class="v3-table"><table><thead><tr><th>If you</th><th>Pick</th><th>Why</th></tr></thead><tbody><tr><td>You have no course yet and want to test the idea</td><td><strong>A free trial first</strong></td><td>Build before you pay: 7 days on AllCoaching (no card), 30 on Thinkific</td></tr><tr><td>You want to sell with nothing paid upfront</td><td><strong>Exly or TagMango</strong></td><td>No upfront fee on Exly Starter or TagMango Basic; 10% of each sale</td></tr><tr><td>You want your own website and app from day one</td><td><strong>AllCoaching</strong></td><td>Starter ₹6,999/yr + 10% when you sell; domain and Android app (iOS on Growth and Pro, after 30 days) included</td></tr><tr><td>You already teach on YouTube and WhatsApp</td><td><strong>Free tools + checkout</strong></td><td>Fine for a first batch; move to one platform when admin takes over</td></tr></tbody><caption>The lowest-risk start depends on what you already have. Checked 24 Oct 2026; Learnyst 27 Nov 2026.</caption></table></div>
       <p>The rest of this guide shows the numbers at first-year sales levels and compares the free trials.</p>
     </section>
 
@@ -274,10 +271,6 @@ faq:
         <h3>Can I start with only YouTube, WhatsApp and UPI?</h3>
         <p>Yes, and many educators sell their first batch that way. It costs nothing beyond your phone. It gets hard once you are checking payment screenshots and adding students by hand for 30 or more people, which is usually the moment to move to one platform.</p>
       </div>
-      <figure class="v3-fig">
-        <img src="/assets/blog/cheapest-lms-for-early-stage-educators/before-after.webp" alt="Before and after for a new educator: lessons as YouTube links, fees by UPI screenshot, notes on WhatsApp and tests on Google Forms, compared with one academy built on a free trial with your own website, app and UPI checkout" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Free tools are a fine start for batch one. One login saves the hours when batch two arrives.</figcaption>
-      </figure>
     </section>
 
     <section id="alternatives">
@@ -291,10 +284,6 @@ faq:
       <div class="v3-opt"><h3>6. Tutor LMS on WordPress</h3><dl><dt>Good at</dt><dd>A WordPress LMS plugin with a free core and paid Pro add-ons; it supports Razorpay among payment gateways.</dd><dt>Before your first sale</dt><dd>The core plugin is free; Pro Individual is $199 a year for 1 site, excluding taxes, with a 30-day money-back guarantee.<sup><a href="#ref-12">[12]</a></sup></dd><dt>After your first sale</dt><dd>No platform fee is stated; your payment gateway charges apply.</dd><dt>Check</dt><dd>Hosting, a domain, updates, security and any mobile app are separate and are yours to run.</dd><dt>Best for</dt><dd>Educators who already run a WordPress site or have someone who does.</dd></dl></div>
       <div class="v3-opt"><h3>7. Thinkific, Kajabi and Teachable (trials in US dollars)</h3><dl><dt>Good at</dt><dd>International course platforms with long or standard free trials.</dd><dt>Before your first sale</dt><dd>Thinkific has a 30-day free trial<sup><a href="#ref-7">[7]</a></sup>, Kajabi 14 days<sup><a href="#ref-8">[8]</a></sup> and Teachable 7 days.<sup><a href="#ref-9">[9]</a></sup></dd><dt>After your first sale</dt><dd>Thinkific Start $82/month billed annually; Kajabi Basic $143/month billed annually, 0% revenue share; Teachable Starter $29/month billed annually + 7.5%. Prices in US dollars, excluding Indian GST.</dd><dt>Check</dt><dd>Card processing fees and whether your students can pay by UPI.</dd><dt>Best for</dt><dd>Educators testing a course for students outside India.</dd></dl></div>
       <div class="v3-opt"><h3>8. Classplus</h3><dl><dt>Good at</dt><dd>A branded teaching app plus website for coaching businesses; its page says "Get your own brand's teaching app, create your own website &amp; sell courses".</dd><dt>Before your first sale</dt><dd>₹29,999 for 1 year or ₹39,999 for 2 years.<sup><a href="#ref-5">[5]</a></sup></dd><dt>After your first sale</dt><dd>A fee on sales is not stated on the page.</dd><dt>Check</dt><dd>GST, renewal price and whether a trial is offered; none is mentioned on the pricing page.</dd><dt>Best for</dt><dd>An established institute moving online, more than an educator testing a first course.</dd></dl></div>
-      <figure class="v3-fig">
-        <img src="/assets/blog/cheapest-lms-for-early-stage-educators/prices.webp" alt="What early-stage LMS options cost before your first sale, from official sites checked 24 Oct 2026: Exly Starter and TagMango Basic have no upfront fee, AllCoaching ₹6,999 a year, Learnyst ₹27,000 a year (checked 27 Nov 2026), Classplus ₹29,999 a year; Graphy rupee prices not confirmed" width="1220" height="872" loading="lazy" decoding="async" />
-        <figcaption>What you pay before anyone buys. A no-upfront-fee plan takes its share from each sale instead.</figcaption>
-      </figure>
     </section>
 
     <section id="free-trials">
@@ -323,10 +312,6 @@ faq:
     <section id="cost">
       <h2>What your first year costs at small sales</h2>
       <p>Most new educators sell between a few thousand and a couple of lakh rupees in the first year. The chart adds each published plan price to its published fee at five small sales levels.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/cheapest-lms-for-early-stage-educators/cost.webp" alt="First-year LMS cost at sales up to ₹2 lakh from published prices: AllCoaching, Exly Starter, Exly with its app add-on, and Classplus" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Before GST. The "Exly + app" line adds Exly's mobile app add-on at its lowest listed price, ₹60,000 a year.</figcaption>
-      </figure>
       <div class="v3-table"><table><thead><tr><th>Your sales in a year</th><th>AllCoaching (best plan)</th><th>Exly</th><th>Exly + app</th><th>Classplus</th></tr></thead><tbody><tr><td>No sales yet</td><td>₹6,999 (Starter yearly)</td><td>₹0</td><td>₹60,000</td><td>₹29,999</td></tr><tr><td>₹25,000</td><td>₹9,499 (Starter yearly)</td><td>₹2,500</td><td>₹62,500</td><td>₹29,999</td></tr><tr><td>₹50,000</td><td>₹11,999 (Starter yearly)</td><td>₹5,000</td><td>₹65,000</td><td>₹29,999</td></tr><tr><td>₹1 lakh</td><td>₹16,999 (Starter yearly)</td><td>₹10,000</td><td>₹70,000</td><td>₹29,999</td></tr><tr><td>₹2 lakh</td><td>₹26,999 (Starter yearly)</td><td>₹20,000</td><td>₹80,000</td><td>₹29,999</td></tr></tbody><caption>Plan price + published fee on sales, lowest-cost plan per row, before GST. Exly: Starter (no upfront fee, 10%), Pro or Premium; no app. Exly + app: the same plans plus the mobile app add-on from ₹60,000/yr. Classplus: listed price; fee on sales not stated.</caption></table></div>
       <p><strong>The honest reading:</strong> if you only need a checkout page, a no-upfront-fee plan costs least in your first year. On ₹50,000 of sales, Exly Starter costs ₹5,000 against ₹11,999 on AllCoaching Starter, which is about 24% of what you sold. If your sales are that small, that difference matters, and we would rather you knew it.</p>
       <p>The order changes when you add your own app or domain. With Exly's app add-on, the same ₹50,000 of sales costs at least ₹65,000. With TagMango Basic plus its ₹24,999-a-year custom-domain setup, it is ₹29,999 + GST. Classplus lists ₹29,999 at any sales level. AllCoaching's ₹11,999 (yearly Starter) includes your own domain, your own Android and iOS app and unlimited live classes on YouTube Live or Zoom. Exly Starter stays lower until about ₹4.8 lakh of sales a year; above that, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less on published prices.</p>

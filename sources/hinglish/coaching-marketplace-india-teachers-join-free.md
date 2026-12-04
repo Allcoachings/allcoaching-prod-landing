@@ -83,7 +83,7 @@ schema_extra:
   operatingSystem: Web, Android, iOS
   description: Self-serve LMS where Indian teachers build their own branded academy and app, with a listing on the AllCoaching marketplace app on every plan. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
   url: https://studio.allcoaching.in/
-  image: https://allcoaching.in/assets/blog/coaching-marketplace-india-teachers-join-free/cover.webp
+  image: https://allcoaching.in/assets/blog/coaching-marketplace-india-teachers-join-free/cover.webp?v=20261204
   offers:
   - '@type': Offer
     name: Starter Plan (annual)
@@ -443,7 +443,7 @@ Pricing dekhein
     <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
       <a href="/blogs/hinglish/apna-coaching-app-kaise-banaye-free" class="blog-card" aria-label="Read: Apna Coaching App Kaise Banaye Free — 2026 Mega Guide">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/apna-coaching-app-kaise-banaye-free/cover.webp" alt="Apna coaching app kaise banaye free — AllCoaching 2026 Hinglish mega guide cover" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/apna-coaching-app-kaise-banaye-free/cover.webp?v=20261204" alt="Apna coaching app kaise banaye free — AllCoaching 2026 Hinglish mega guide cover" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">Founder's Mega Guide · Hinglish</span>

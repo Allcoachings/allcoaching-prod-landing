@@ -31,7 +31,13 @@ Throughout, "individual course creator" means a solo educator: one person teachi
 
 Start from what you are today and what you expect to be in a year. Each row is a common situation and the platform that fits it best.
 
-Find your row. The sections below explain the reasoning and the prices.
+| If you | Pick | Why |
+| --- | --- | --- |
+| Solo educator who wants own website and app | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan; add teachers later |
+| Solo coach selling sessions from a checkout page | **Exly** | No upfront fee on Starter, 10% commission; app is an add-on |
+| Creator with a large YouTube or Instagram audience | **Graphy** | Creator-focused; check its rupee plans on graphy.com from India |
+| Institute with many batches or branches | **Edmingle** | Branch management published; from ₹7,499/month billed annually |
+| Institute that wants one flat yearly price | **Classplus** | Lists ₹29,999 a year; ask about GST, fees on sales and iOS |
 
 ## How we compared platforms for solo educators and institutes
 
@@ -64,7 +70,7 @@ Question educators ask
 
 Yes, if it lets a solo educator start simply and add teachers, batches and logins later without moving students. That matters because many institutes in India began as one teacher with a YouTube channel and grew. What one platform cannot do well is be built only for schools or only for one-person creators and stretch to the other.
 
-The mess grows with every teacher you add. One academy keeps it in one place.
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 ## What an individual course creator needs from a platform
 
@@ -260,7 +266,7 @@ Schools and offline institutes that want smart-classroom hardware.
 
 **What about Udemy and Unacademy?** They are places you teach on, not platforms you run. Udemy is a global course marketplace with its own learner base; its instructor revenue-share page could not be retrieved on 24 Oct 2026, so we do not quote a figure.[10] Unacademy describes itself as "India's largest online learning platform"; we found no public educator programme page.[11] Either can sit next to your own academy, but neither gives you your own brand, domain or app.
 
-Lowest plan on each official pricing page, per year. Solo-focused platforms start lower; institute platforms charge more upfront.
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 ## Solo vs institute platforms: side-by-side table
 
@@ -279,9 +285,9 @@ For a deeper look at institute software, see [best LMS for coaching institutes i
 
 ## What a solo educator and an institute pay as sales grow
 
-Solo platforms tend to charge little upfront and take a share of sales; institute platforms tend to charge a larger flat price. The chart adds each published price to its published fee at five sales levels.
+Solo platforms tend to charge little upfront and take a share of sales; institute platforms tend to charge a larger flat price. The table adds each published price to its published fee at five sales levels.
 
-Before GST. Exly's line leaves out its app add-on; Classplus and Edmingle lines are listed prices only, because their pages do not state a fee on sales.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Classplus | Edmingle |
 | --- | --- | --- | --- | --- |
