@@ -67,6 +67,8 @@ It is what made you valuable yesterday and what makes you most exposed tomorrow,
 
 The same AI that threatens the pure explainer is the single biggest leverage an ambitious educator has ever been handed. Every hour you spend re-explaining a basic concept, answering a repeat doubt, drafting notes, or grading a test is an hour AI can now take off your plate — and every one of those hours, handed back, is an hour you can spend on mentorship, on a new course, or on more students. **AI does not subtract the educator; it multiplies the good one**, by removing exactly the commodity work that was capping how many students one teacher could serve well.
 
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
+
 Concretely, an educator in 2026 can use AI as a tireless co-teacher: drafting first versions of explanations and notes, fielding routine doubts after hours, generating and grading endless practice, and flagging which students are slipping before the next live session so the human time is spent where it matters. This is the difference between a teacher who serves forty students by hand and one who mentors four hundred with AI handling the repetitive layer. The practical workflows for this — using AI to build and structure your teaching — are covered in [using ChatGPT for course curriculum design](https://allcoaching.in/blog/using-chatgpt-for-course-curriculum-design). The point is simple: **the threat and the tool are the same technology; which one it is depends entirely on whether you use it.**
 
 > AI does not replace teachers. It replaces the teacher who refuses to use it — by handing their best competitor the leverage to serve ten times the students, just as well, for the same hours.
@@ -80,6 +82,8 @@ What changes is what you must sell. Selling explanation — "I will teach you th
 ## The brand-and-relationship moat.
 
 The one asset AI can never copy is the relationship and brand a student has with a specific educator — and that, not any teaching technique, is the real defence against being commoditised. A model can reproduce your explanation; it cannot reproduce the fact that a student trusts you, that a parent recommends you to three families, that a batch of students feels part of your community. **Trust is earned over time and attached to a name, which is exactly why it cannot be automated or downloaded.** The educator who has built a brand students choose by name has a moat that gets deeper every year, while the educator who is an interchangeable explanation engine has no moat at all.
+
+Reviews come from verified students, and you can reply to each one. Sample data.
 
 But a moat only protects what you own. An educator whose entire relationship with students lives on a borrowed platform — a social channel, a marketplace that owns the customer, someone else's app — has built their brand on rented land, and can lose it to a policy change or an algorithm overnight. The defensible position is to own the relationship: your students, their contact, their data, and your brand on a platform you control. That is why, in the AI era more than ever, an educator needs **an owned studio, not just a presence** — the place where the trust compounds and AI cannot reach. Once explanation is free and commoditised, the owned relationship is the whole business.
 

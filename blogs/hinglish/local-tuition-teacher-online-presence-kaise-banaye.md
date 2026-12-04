@@ -70,6 +70,8 @@ Nahi. Ek social page presence ka **ek hissa** hai, content aur trust ke liye, pa
 
 Yeh woh exact flow hai jo ek offline ya home tuition teacher ko ek hafte me ek live, discoverable online presence tak le jaata hai, bina coding ya bade kharche ke:
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 1. **Apni positioning saaf karein** Decide karein aap kya, kiske liye aur kaha padhaate ho, jaise "Class 9-10 Maths tuition, [aapka area]" ya "NEET biology, Hindi medium". Saaf, specific positioning hi online par dhoondh-ne layak banti hai, "best tutor" se behtar "[area] me class 10 science tuition" hai.
 2. **Google Business Profile banayein (free)** google.com/business par apna free profile banayein, naam, subject, area, timings, photos aur contact ke saath. Isse aapke area ke parents "tuition near me" search par aapko Google aur Maps par dhoondte hain. Local tutor ke liye yeh sabse bada free discovery lever hai.
 3. **WhatsApp Business set karein** WhatsApp Business app par ek business profile, catalog (courses plus fees) aur greeting ya away message set karein, taaki har inquiry ka turant aur professional jawab jaaye, chahe aap class me ho.
@@ -95,6 +97,8 @@ Local discovery ko strong karne ke teen aasaan kaam: **pehla**, profile complete
 ## Content jo bharosa banata hai.
 
 Discovery ke baad agla sawal trust ka hai: ek ajnabi parent aap par bharosa kyun kare? Offline me yeh bharosa mohalle ki saakh se aata tha. Online me yeh **content** se aata hai, aapko padhaate hue dikhna, ek concept clear karte hue dikhna, ek student ka result dikhna. Aur yahaan ek raahat ki baat hai: **aapko viral hone ya influencer banne ki zaroorat nahi**, sirf itna content chahiye ki ek interested parent dekh kar samajh le ki aap genuine ho aur achha padhaate ho.
+
+Reviews come from verified students, and you can reply to each one. Sample data.
 
 Shuru karne ke liye teen tarah ka content sabse zyaada kaam karta hai. **Ek demo lesson** (2-3 minute), jisme aap ek topic simple tareeke se padhaate ho, yeh aapki teaching ka direct proof hai. **Ek doubt-solving clip**, jisme aap ek common sawaal ya mistake explain karte ho, yeh dikhata hai ki aap students ke real problems samajhte ho. Aur **student results ya testimonials**, jo social proof dete hain. Yeh content YouTube aur Instagram par discovery bhi laata hai, par uska sabse bada kaam aapke profile aur studio par aaye visitor ko enroll karwana hai.
 

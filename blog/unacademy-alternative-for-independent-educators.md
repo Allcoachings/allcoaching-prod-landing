@@ -32,7 +32,12 @@ We are AllCoaching, the software for the second path, so read this knowing who w
 
 The best Unacademy alternative depends on what you want to own. If you want your own brand, app and student list, build your own academy. If you want a large audience and are happy teaching under a platform's name, staying can be the right call. Many independent educators do both.
 
-Find the row that matches what you want next.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want your own app, brand and student list | **Own academy** | AllCoaching: own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| You want a large audience under a known brand | **Stay on Unacademy** | Reach comes with the brand; educator terms are not published on its website |
+| You want reach now and your own name too | **Do both** | Teach on the platform and build your academy on the side, if your agreement allows |
+| You mainly want to grow an audience first | **YouTube first** | Free to start; add your own academy when viewers ask how to buy |
 
 The rest of this guide explains each path, what is and is not published, and how to start your own academy without giving anything up first.
 
@@ -81,7 +86,7 @@ Yes, at your own scale. You can run live classes, recorded courses, test series 
 
 Educators who grow a following on YouTube often end up with classes on one app, notes in Drive links and fees on UPI screenshots. One academy login replaces that.
 
-Whatever you decide about Unacademy, your own students deserve one home.
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 ## 5 Unacademy alternatives for educators, compared fairly
 
@@ -246,6 +251,8 @@ Keep teaching on the platform and add one product of your own, such as a revisio
 ## How to start your own academy while you still teach on a platform
 
 You can start your own academy without leaving anything first. Build it on the side, with fresh material, and let it grow at its own pace, if your agreement allows.
+
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 Start small. One course or test series is enough.
 

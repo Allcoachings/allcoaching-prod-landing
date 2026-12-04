@@ -32,7 +32,12 @@ We are AllCoaching, so read this knowing who wrote it. We are one of the five op
 
 Secure your data this week, then choose a platform by how you want to run the institute from here.
 
-Pick the row that sounds like your institute. Secure your data first, whichever you choose.
+| If you | Pick | Why |
+| --- | --- | --- |
+| Rebuild your own website and app yourself | **AllCoaching** | Own domain, Android app (iOS on Growth and Pro, after 30 days) and teacher logins on every plan |
+| Established institute wanting a flat yearly price | **Classplus** | Lists ₹29,999 a year; ask about GST, fees on sales and renewal |
+| Your institute is mostly mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10% |
+| You want someone to rebuild it for you | **AppX** | Done-for-you setup; price given after a free demo |
 
 If your Winuall app is still running, you have time to do this calmly. If it has stopped, start with the checklist in the next section today.
 
@@ -65,8 +70,6 @@ We compared five platforms coaching institutes in India often shortlist: AllCoac
 5. **Institute needs**: multiple teachers, batches, tests and live classes.
 
 **Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
-
-The aim of the move: everything back in one place that you control.
 
 ## 5 Winuall alternatives for coaching institutes
 
@@ -176,7 +179,7 @@ Best for
 
 Owners who want a done-for-you rebuild and are comfortable with a sales process.
 
-Lowest plan on each official pricing page, per year. Fees on sales shown under each bar.
+Course settings: price, MRP and GST, status and banner for one course.
 
 ## Winuall alternatives: side-by-side table
 
@@ -196,9 +199,9 @@ For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs
 
 ## What each Winuall alternative costs as you grow
 
-A yearly price tells half the story when a platform also takes a percentage. The chart adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan each time.
+A yearly price tells half the story when a platform also takes a percentage. The table adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan each time.
 
-Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Edmingle |
 | --- | --- | --- | --- | --- |
@@ -208,7 +211,7 @@ Before GST. Classplus's line is its listed price only, because its pricing page 
 | ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹77,000 | ₹89,988 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹97,188 | ₹89,988 |
 
-**The honest reading:** up to about ₹2.3 lakh of sales a year, AllCoaching costs less on published prices. Above that, Classplus's listed ₹29,999 is lower on paper, provided Classplus confirms there is no fee on sales. On AllCoaching, above about ₹4 lakh a year a monthly plan at 0% commission usually leaves you more than yearly Starter. Learnyst's Launcher costs more than AllCoaching at every level on the chart, and Edmingle's Core plan starts at ₹89,988 a year billed annually. AppX is not on the chart because it lists no price.
+**The honest reading:** up to about ₹2.3 lakh of sales a year, AllCoaching costs less on published prices. Above that, Classplus's listed ₹29,999 is lower on paper, provided Classplus confirms there is no fee on sales. On AllCoaching, above about ₹4 lakh a year a monthly plan at 0% commission usually leaves you more than yearly Starter. Learnyst's Launcher costs more than AllCoaching at every level on the table, and Edmingle's Core plan starts at ₹89,988 a year billed annually. AppX is not on the table because it lists no price.
 
 No platform here is free to run. If an old article told you a coaching app could run with no fee of any kind, check the current pricing page. Run your own numbers in our [plan finder](https://allcoaching.in/pricing#finder).
 
@@ -245,6 +248,8 @@ AppX's done-for-you setup fits here. Get the full price, renewal and change proc
 ## How to move from Winuall without losing students
 
 The safe way to move is to rebuild first, tell students clearly, and move batch by batch while honouring every paid validity.
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 Students keep every day they paid for.
 

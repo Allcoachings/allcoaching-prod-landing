@@ -56,6 +56,8 @@ We run this marketing site ourselves as a hand-maintained static site, so we kno
 
 A coaching institute website needs seven pages: a home page, course pages with prices, an about-the-teacher page, a results page only if your results are real, free content, a contact page with WhatsApp, and policy pages. Everything else is optional at the start.
 
+Reviews come from verified students, and you can reply to each one. Sample data.
+
 Seven pages, shown as one illustrative coaching site. Names and prices are examples.
 
 ### 1. Home
@@ -96,6 +98,8 @@ Yes, if they are real. Ask the student in writing, use their actual words, and a
 
 **Plan your pages, start a trial on a hosted academy platform, pick a theme, edit the text, colours and logo, add your courses, connect your domain, then test on a phone and publish.** The order matters: content first, design second, domain last.
 
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
+
 1. **Plan your pages** Write the home page line, your course list with prices, an about paragraph and your refund rules, and keep your logo, photo and one demo lesson ready.
 2. **Start a free trial** Sign up on a hosted academy platform with a free trial and choose your academy name, so you build with your real content rather than sample content.
 3. **Pick a theme** Choose a website theme that suits your students and subject; you can switch later without losing courses, students or your address.
@@ -134,7 +138,7 @@ Pick a look, then change anything. Studio preview · sample data.
 
 In the AllCoaching studio this lives under Own branding. Themes set the look of the whole academy website. Ready-made landing pages cover webinars, workshops, course sales and admissions: any 6 on Starter, any 12 on Growth and all 16 on Pro. Every plan includes a drag-and-drop page builder for up to 100 pages and a blog for up to 300 posts, and premium themes are free for the first 2 months.
 
-Landing pages, page builder and blog in one place. Studio preview · sample data.
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 Use a landing page when you run one campaign: an admission drive for a new batch, a free webinar before the exam, or a crash course. Point your ads and WhatsApp messages at that page, not the home page. Our guide on [how to create a landing page for an online course](https://allcoaching.in/blog/how-to-create-landing-page-for-online-course) shows what to put on it.
 

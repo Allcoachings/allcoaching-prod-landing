@@ -90,6 +90,8 @@ Yeh woh exact sequence hai jo ek NEET teacher ko ghar se ek live, paid online co
 
 Sabse badi galti jo naye NEET educators karte hain woh yeh hai ki woh sirf lecture videos banate hain. Lectures zaroori hain, par woh akela ek weak paid offering hai, kyunki free lectures YouTube par bhare pade hain. Asli value, aur consistent revenue, ek **complete study-path** me hai. Yeh raha sahi split:
 
+The test as a student sees it: countdown timer, question palette and marks for each question.
+
 | Offering | Sirf lectures | Complete study-path | Kyun |
 | --- | --- | --- | --- |
 | Recorded chapter lectures | ✓ | ✓ | Base content, par akela kafi nahi |
@@ -119,6 +121,8 @@ Cost ki taraf se shuruaat chhoti hai: 7 din free trial, phir published plan. All
 ## Pehle NEET students kaha se aayenge.
 
 Har naye NEET educator ka sabse bada dar yeh hota hai: "App to ban jaayega, par students kaha se laaunga?" Yeh valid concern hai, aur yahi par zyadatar solo educators atak jaate hain. Ek isolated personal app ki sabse badi kamzori yahi hai, usme apni koi discovery nahi hoti. Yahi reason hai ki [India ki app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) itni real hai: lakhon personal apps, par koi shared discovery nahi.
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi aspirant "NEET Biology coaching" ya apne subject ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Matlab, **naye paid students aate hain jo kabhi aapko jaante hi nahi the**. Iske saath aap free demo clips, ek free chapter, aur YouTube ya Instagram se app par CTA bhej kar apna pehla batch bana sakte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
 

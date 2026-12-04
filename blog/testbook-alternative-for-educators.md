@@ -32,7 +32,12 @@ We are AllCoaching, and we sell software for running your own academy and test s
 
 An educator looking for a Testbook alternative has three real options: partner with Testbook, sell your own mock tests under your name, or do both. Partnering suits a question setter who wants marketing handled. Selling your own suits an educator with an audience, or a plan to build one, who wants the brand and the student list.
 
-Pick the row that sounds like you.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want to sell mocks under your own name | **Own academy** | AllCoaching: test series, own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day trial |
+| You write questions and want selling handled | **Testbook Partner** | Testbook says it handles marketing, promotions and technology; pay is not published |
+| Mock tests are almost your whole product | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10% of sales, taxes extra |
+| You want reach now and your own name too | **Do both** | Write for a brand and sell your own series on the side, if your agreement allows |
 
 SSC CGL, IBPS PO and RRB NTPC aspirants buy a lot of mocks, and they follow educators whose questions feel like the real paper. That is why so many educators want their own series.
 
@@ -81,7 +86,7 @@ It is more work, because you have to bring the aspirants. It pays back when you 
 
 A real test series is more than a PDF. Before you choose any platform, check it supports: sectional and full-length mocks, a timer per section, negative marking, detailed solutions, and a result screen students understand. See [how to create interactive mock tests online](https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online), and try each item during a free trial before you commit.
 
-Your questions deserve a proper home.
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
 ## 5 Testbook alternatives for educators, compared fairly
 
@@ -246,6 +251,8 @@ Partner Faculty, or another brand, lets your questions reach aspirants now. Buil
 ## How to start your own test series while you still write for a brand
 
 You can start your own test series without leaving a partnership first. Write fresh questions, start with one series, and let it grow, if your agreement allows.
+
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 One free mock is the best advertisement.
 

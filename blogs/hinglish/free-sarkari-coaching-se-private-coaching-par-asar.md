@@ -60,6 +60,8 @@ Teen tareeke se ho sakti hai, aur is sawaal ko taalne ke bajaye imaandaari se ma
 
 Kanpur ya Patna ke kisi parent se poochhiye ki wo coaching fees kyun dete hain — jawab lagbhag kabhi "lectures ke liye" nahi hota. **Wo zimmedari kharid rahe hain — yeh waajib ummeed ki ek naam wala insaan unke bachche par dhyan de raha hai aur kuch galat hone par notice karega.** Syllabus ka explanation is sauda ka dikhne wala hissa hai. Wo keemti hissa nahi hai, aur kai saal se nahi hai.
 
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
+
 Dekhiye jab ek student acchi coaching join karta hai to asal mein kya milta hai. **Structure** — ek sequence, ek calendar, yeh faisla ki kab kya padhna hai, jo "shuru kahan se karein" wala sawaal hata deta hai. **Correction** — koi jo student ke tareeke ki galti dekhta hai, sirf galat jawab nahi, aur beech mein tokta hai. **Anushasan** — yeh saral aur kam aanka gaya sach ki fix time par fix class, jahan teacher gair-hazri notice karta hai, wo attendance banati hai jo koi free video library kabhi nahi bana sakti. Aur **samajik zimmedari** — saathi, rank, teacher ki ummeed.
 
 Free content jo acchi tarah deta hai
@@ -127,6 +129,8 @@ In mein se koi bhi step scheme ki details par depend nahi karta. Sab kuch karne 
 ## Wo rukawat jo asal mein sab tay karti hai.
 
 Is sawaal ke har roop ke neeche ek rukawat baithi hai jisne dus saal se Indian educators ki kismat tay ki hai, aur wo na content hai na price. **Wo discovery hai — kya wo student jo aapko pehle se nahi jaanta, aap tak pahunch sakta hai.** Yeh elaan content ka manzar badalta hai. Yeh us haqiqat ko nahi badalta ki Prayagraj ka ek shandaar teacher Ranchi ke us student ke liye anjaan hai jo khushi se uski fees deta.
+
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
 
 Yahin par bahut si acchi niyat wali salah educators ke kaam nahi aati. "Quality sudhariye" kehna us insaan ke liye bekaar hai jiski quality kabhi problem thi hi nahi — aur kai teachers ke liye quality problem hoti hi nahi. Wo acche hote hain par anjaan. Kai ne ek personal app par paisa kharch kiya jo ek jazeere jaisa ban gaya: bana hua, branded, par students ke liye dhoondhna mushkil. **App kabhi missing piece thi hi nahi. Uske bahar ki sadak thi** — wahi kharaabi jo [apna coaching app kaise banayein](https://allcoaching.in/blogs/hinglish/apna-coaching-app-kaise-banaye-free) wale guide mein khuli hai.
 

@@ -54,6 +54,8 @@ The sequencing matters more than the menu. **Start with one live batch — it bu
 
 The setup question stops more instructors than it should, so here is the honest minimum: **a smartphone with stable internet, a quiet space big enough for your mat, decent light, and a stand that holds the phone where the camera sees your full body.** That is the complete starting kit. Natural light from a window is enough; a single basic lamp fills in on dark mornings. Sound matters more than picture — a quiet room and clear speech carry a class; if there is background noise, basic earphones with a mic solve it. Nothing on this list costs meaningful money, and most of it is already in your home.
 
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
+
 What about certifications? The truthful position: **no single license is legally required to teach yoga or general fitness online in India, but recognised credentials add real credibility** — for yoga, the Yoga Certification Board (YCB) levels under the Ministry of Ayush, or Yoga Alliance RYT-200/500; for fitness, established trainer certifications. If you hold one, state it plainly on your profile. If you do not, teach honestly within your competence and let your free classes and reviews carry the proof — because what students actually judge is the teaching, not the paper. What you must never do is claim medical or therapeutic expertise you do not have; that line is where credibility, and safety, live. A deeper treatment of the low-cost recording setup — stands, light, audio — is in [the budget home studio setup for online teaching](https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching).
 
 Question Often Asked
@@ -89,6 +91,8 @@ Because platforms give you reach, not a business. On Instagram or YouTube you ca
 ## The online instructor playbook.
 
 The whole path, as six steps you can start today:
+
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 1. **Choose your format and niche** Decide what you teach and to whom — a morning hatha batch, beginner strength, prenatal yoga, back-care, weight-loss fitness. Specific beats general: a clear niche is easier to sell and easier to find.
 2. **Set up your own branded studio** Create a studio and app under your own name on a free platform — no website, no money. This is where your batches, programs, students and payments live.

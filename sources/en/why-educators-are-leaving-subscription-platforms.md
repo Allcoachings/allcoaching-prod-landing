@@ -171,10 +171,7 @@ faq:
     <section id="quick-answer">
       <h2>The short answer: match the pricing model to your sales</h2>
       <p>A fixed fee suits an educator with steady, high sales. Pay-as-you-sell suits an educator who is starting, growing or selling in seasons, such as before NEET or SSC exam dates. Pick the row that sounds like you.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/why-educators-are-leaving-subscription-platforms/verdict.webp" alt="Fixed fee or pay as you sell, by situation: new or seasonal sales, small yearly plan plus fee; high steady sales, a fixed-fee plan; no upfront cost and no app needed, pure commission; want own app and domain included, AllCoaching" width="1220" height="830" loading="lazy" decoding="async" />
-        <figcaption>Pick the row that sounds like you. The rest of this guide shows the numbers.</figcaption>
-      </figure>
+      <div class="v3-table"><table><thead><tr><th>If you</th><th>Pick</th><th>Why</th></tr></thead><tbody><tr><td>You are new, or your sales come in exam seasons</td><td><strong>AllCoaching</strong></td><td>AllCoaching: 0% commission monthly from ₹3,999, or ₹6,999/yr + 10%; own domain and app included</td></tr><tr><td>You sell well above ₹2.3 lakh a year, steadily</td><td><strong>A fixed-fee plan</strong></td><td>Classplus lists ₹29,999 a year; ask about GST and any fee on sales</td></tr><tr><td>You want no upfront fee and do not need an app yet</td><td><strong>Pure commission</strong></td><td>Exly Starter: no upfront fee + 10%; app is an add-on</td></tr><tr><td>Mostly mock tests, high and steady sales</td><td><strong>Learnyst Professional</strong></td><td>0% transaction fees, ₹8,099/month billed annually, taxes extra</td></tr></tbody><caption>Checked 24 Oct 2026; Learnyst 27 Nov 2026.</caption></table></div>
       <p>If you are not sure which row you are in, add up your course sales for the last twelve months. That one number decides most of this.</p>
     </section>
 
@@ -206,10 +203,6 @@ faq:
       </div>
       <h3>4. Wanting to own and change things yourself</h3>
       <p>Many educators now want their own domain, their own app and the ability to change a price or add a course in minutes, without a request to the vendor. That pushes them toward self-serve academy platforms, whatever the pricing model.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/why-educators-are-leaving-subscription-platforms/before-after.webp" alt="Before and after: a fixed fee paid upfront, renewal price not stated, GST unclear and the app as an add-on, compared with 0% commission on monthly plans or a small yearly plan with a fee per sale, own app and domain included and published prices" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>The goal is a price you can see in full before you sign up.</figcaption>
-      </figure>
     </section>
 
     <section id="alternatives">
@@ -221,10 +214,6 @@ faq:
       <div class="v3-opt"><h3>4. Learnyst (both models)</h3><dl><dt>Good at</dt><dd>Courses, mock tests and live classes, with test series; it offers "Features required to market and sell your content online".</dd><dt>Published price</dt><dd>Launcher ₹27,000/yr + 10% of sales (pay-as-you-sell); Professional ₹8,999/month, or ₹8,099/month billed annually, with 0% transaction fees (fixed fee); taxes extra.<sup><a href="#ref-2">[2]</a></sup></dd><dt>Check</dt><dd>Apps are published under Learnyst's developer account, and a branded Android app starts from Premium.</dd><dt>Best for</dt><dd>Test-series academies; it lets you move from a fee on sales to a fixed fee as you grow.</dd></dl></div>
       <div class="v3-opt"><h3>5. Exly (pay-as-you-sell)</h3><dl><dt>Good at</dt><dd>Storefront, payments, CRM and WhatsApp/email automation for coaches; it calls itself "an all-in-one solution to all things business".</dd><dt>Published price</dt><dd>Starter: no annual upfront fee + 10% commission; Pro ₹30,000/yr + 6%; Premium ₹1,08,000/yr + 3%. Add-ons include a mobile app (iOS and Android) from ₹60,000/yr and a custom website from ₹60,000/yr.<sup><a href="#ref-4">[4]</a></sup></dd><dt>Check</dt><dd>GST treatment is not stated; add the add-ons you need to the plan price.</dd><dt>Best for</dt><dd>Coaches selling sessions and courses who do not need their own app yet.</dd></dl></div>
       <div class="v3-opt"><h3>6. Teachmint and Graphy</h3><dl><dt>Good at</dt><dd>Teachmint now leads with Teachmint X, an AI-powered connected classroom device. Graphy is an all-in-one platform for creators and coaches.</dd><dt>Published price</dt><dd>Teachmint: not listed on its website (checked 24 Oct 2026); you book a demo.<sup><a href="#ref-5">[5]</a></sup> Graphy publishes plans on graphy.com/pricing, but prices are shown by country and we could not confirm the Indian rupee plans on 24 Oct 2026; check the page from India.<sup><a href="#ref-7">[7]</a></sup></dd><dt>Check</dt><dd>Ask each for the yearly total, any fee on sales and what the app costs.</dd><dt>Best for</dt><dd>Teachmint: schools needing classroom tools. Graphy: creators selling to their own audience.</dd></dl></div>
-      <figure class="v3-fig">
-        <img src="/assets/blog/why-educators-are-leaving-subscription-platforms/prices.webp" alt="Entry prices as published on official sites, checked 24 Oct 2026: Exly no upfront fee plus 10 percent, AllCoaching ₹6,999 a year, Learnyst ₹27,000 a year (checked 27 Nov 2026), Classplus ₹29,999 a year, Edmingle ₹89,988 a year; Teachmint and Graphy not confirmed" width="1220" height="964" loading="lazy" decoding="async" />
-        <figcaption>Lowest plan on each official pricing page, per year. Fees on sales shown under each bar.</figcaption>
-      </figure>
     </section>
 
     <section id="comparison-table">
@@ -248,10 +237,6 @@ faq:
     <section id="cost">
       <h2>When fixed fees win, and when pay-as-you-sell wins</h2>
       <p>The chart adds each published plan price to its published fee on sales at five sales levels, and picks the lowest-cost plan each time. This is where the two models really differ.</p>
-      <figure class="v3-fig">
-        <img src="/assets/blog/why-educators-are-leaving-subscription-platforms/cost.webp" alt="Total yearly cost at ₹0 to ₹10 lakh of sales from published prices for AllCoaching, Classplus, Learnyst and Exly" width="1220" height="940" loading="lazy" decoding="async" />
-        <figcaption>Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales. Exly add-ons not included.</figcaption>
-      </figure>
       <div class="v3-table"><table><thead><tr><th>Your sales in a year</th><th>AllCoaching (best plan)</th><th>Classplus</th><th>Learnyst</th><th>Exly</th></tr></thead><tbody><tr><td>No sales yet</td><td>₹6,999 (Starter yearly)</td><td>₹29,999</td><td>₹27,000</td><td>₹0</td></tr><tr><td>₹1 lakh</td><td>₹16,999 (Starter yearly)</td><td>₹29,999</td><td>₹37,000</td><td>₹10,000</td></tr><tr><td>₹3 lakh</td><td>₹35,499 (Growth yearly)</td><td>₹29,999</td><td>₹57,000</td><td>₹30,000</td></tr><tr><td>₹5 lakh</td><td>₹47,988 (Starter monthly)</td><td>₹29,999</td><td>₹77,000</td><td>₹50,000</td></tr><tr><td>₹10 lakh</td><td>₹47,988 (Starter monthly)</td><td>₹29,999</td><td>₹97,188</td><td>₹90,000</td></tr></tbody><caption>Plan price + published fee on sales, lowest-cost plan per row, before GST. Classplus: listed price; fee on sales not stated. Learnyst: Launcher or Professional (annual), taxes extra. Exly: Starter, Pro or Premium; app and website add-ons not included.</caption></table></div>
       <p><strong>The honest reading:</strong></p>
       <ul>

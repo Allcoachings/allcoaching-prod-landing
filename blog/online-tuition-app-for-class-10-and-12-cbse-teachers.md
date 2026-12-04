@@ -27,6 +27,8 @@ You teach the most-taught syllabus in India, which means the explanation you off
 
 An online tuition app for Class 10 and 12 CBSE teachers has to do something a general teaching platform does not: it has to carry the **practice loop** — chapter-wise tests, corrected answers, sample-paper attempts and visible progress — because that loop, not the lecture, is what board families are paying for. Almost every tool sold to teachers optimises for delivering video well. Video is the part of your job that has already been commoditised. The scarce part is the teacher who sets a test, checks the answer, and tells a fifteen-year-old exactly where four marks were lost in presentation.
 
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
+
 This distinction matters more for board teachers than for anyone else in Indian tutoring, and the reason is scale. You teach a syllabus that millions of students follow simultaneously, which means **your explanation of quadratic equations competes with several thousand free explanations of the same thing**, many of them produced with budgets you cannot match. A NEET or UPSC mentor sells scarcity of expertise; a CBSE Class 10 Maths teacher cannot, because the expertise is genuinely abundant. What is not abundant is attention, correction and accountability delivered to one specific child through one specific academic year.
 
 Across the educators onboarding on AllCoaching in 2026, board teachers arrive with a recognisable version of the same worry: "parents can get all this free on YouTube, so why will they pay me?" The honest answer is that they will not pay you for the thing that is free — and they were never paying for it. They pay for the syllabus finishing on time, for the tests being set and marked, and for someone answerable in March. This guide is about building the business around that, and about what the software has to do to support it.
@@ -144,6 +146,8 @@ The honest qualification is that owning the surface means owning the discovery p
 ## AllCoaching for CBSE Teachers
 
 Everything in this guide — batches by class and subject, chapter-wise tests, paywalled notes and sample papers, live doubt sessions, parent-visible progress, and fee collection tied to the student — is what [AllCoaching](https://allcoaching.in) gives a board teacher on the Starter plan. The boundary is worth stating exactly.
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 What a Class 10 or 12 teacher gets from ₹3,999 a month or ₹6,999 a year
 

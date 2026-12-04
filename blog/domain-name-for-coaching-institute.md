@@ -53,6 +53,8 @@ Real academies show the pattern. Dr. Subhash Nair's Biology Lessons runs at biol
 
 **Choose a name that is short, easy to say once, free of hyphens and numbers, not tied to one exam year, available as a social handle, and not someone else's trademark.** Write three to five candidates, then test each one against those six rules.
 
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
+
 Six tests for every name on your shortlist. Example names are illustrative.
 
 ### Start from your name, your academy or your subject
@@ -154,6 +156,8 @@ Networks that cached the old answer keep using it until their copy expires; this
 ## How to connect your domain to your AllCoaching academy
 
 **In the AllCoaching studio, open Own branding ▸ Domain, choose "Connect a domain", type your domain, then copy the records the studio shows into your registrar's DNS page.** The studio checks the records, marks the domain Connected and switches HTTPS on.
+
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 The Domain page in the studio. Studio preview · sample data.
 

@@ -45,6 +45,8 @@ In our experience talking to rural educators in 2026, the pattern is consistent:
 
 It would be dishonest to dismiss 5G — it delivers genuine, specific improvements for online teaching wherever it reaches, and an infrastructure-honest piece names them as carefully as it names the limits. Here are the five real wins. Each is a true gain for the connection itself; each, as the next section will insist, benefits only a student who already has the device, power, data, and content to use it.
 
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
+
 01
 
 **Win** Low latency **Best for** Live classes **Layer** Connection quality
@@ -180,6 +182,8 @@ No — it is one important factor, but not the decisive one, and treating it as 
 ## Decision framework — design for the real network.
 
 Eight diagnostic prompts. If most of your answers point to "design for the conditions the rural student actually has," that is where your effort belongs — and that is the honest answer for almost every rural-reach effort. Build 5G-dependent experiences only for the connected minority who genuinely have it. Honest answers, not fashionable ones:
+
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
 
 +
 

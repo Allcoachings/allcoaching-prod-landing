@@ -86,6 +86,8 @@ Yeh woh exact sequence hai jo shift ko safe banata hai, koi reach loss nahi, sir
 
 Shift ki sabse common galti hai: ya to sab kuch Telegram par manual rakhna (leakage aur thakaan), ya Telegram achanak band kar dena (reach aur community gayi). Sahi line clear hai:
 
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
+
 | Kaam | Telegram (free) | Owned app | Kyun |
 | --- | --- | --- | --- |
 | Free clips aur announcements | ✓ | ± | Pure reach aur community |
@@ -116,6 +118,8 @@ Owned app par equation badal jaati hai: collection ka time **zero** ho jaata hai
 ## App par naye students kaha se aayenge?
 
 Shift ke baad har teacher ka asli dar yeh hota hai: "App par to sirf woh log aayenge jo already mere Telegram members hain, naye students kaise milenge?" Yeh valid concern hai. Ek isolated personal app ki sabse badi kamzori yahi hai, usme apni koi discovery nahi hoti. Yahi reason hai ki [India ki app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) itni real hai: bahut saare alag-alag personal apps, par koi shared discovery nahi.
+
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
 AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi student apne exam, subject ya language ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Matlab, aapko sirf apne Telegram members par depend nahi karna padta; **naye students bhi aapko dhoondh sakte hain jo kabhi aapke member nahi the**. Telegram teacher ke liye yeh khaas hai: aapki growth ab forwarded invite links ya member count haath se badhane par nahi, ek shared discovery engine par chalti hai. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
 

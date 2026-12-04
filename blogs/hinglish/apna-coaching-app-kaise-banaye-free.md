@@ -69,6 +69,8 @@ DIY ke liye sirf ek scenario justified hai — aap large coaching institute hain
 
 White-label SaaS apps ka pitch DIY se zyada smart hota hai. "₹X,XXX/month me apni branded app — coding nahi, time nahi, sirf branding aur content". Aap demo ya signup karte hain, phir paid plan start hota hai. Yahaan tak sab clear lagta hai. **Real Year-1 cost ki layers signup ke time nahi dikhti** — sirf invoice aane par dikhti hain.
 
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
+
 White-label SaaS ka Year-1 cost samajhne ke liye yeh lines dekhiye:
 
 Plan
@@ -160,6 +162,8 @@ Alag-alag tools jodne ka total aapke quotes par depend karta hai. AllCoaching ke
 ## AllCoaching ka signup — 6 steps se branded studio.
 
 Theory bahut ho gayi. Ab dekhte hain practically AllCoaching par signup kaise hota hai. Educator setup wizard 6 simple steps me complete hota hai. Yeh flow kuch minute ka hai; pehla paid student kab aayega, yeh aapke course aur audience par depend karta hai.
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 Yahaan har step ka breakdown hai — exactly jaisa studio.allcoaching.in par dikhta hai:
 

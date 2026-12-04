@@ -39,6 +39,8 @@ This is the entire kit. Print this section or screenshot it. Everything below is
 
 Here is each item, why it matters, and what to actually buy. Treat this as a shopping checklist — order top to bottom, skip what you can.
 
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
+
 1. **Item 01 — Audio. USB condenser microphone — ₹2,500–₹3,500** The single most important piece of equipment. Students forgive bad video instantly; they cannot tolerate echo, hiss, or muffled audio for more than 30 seconds. **Reliable budget picks — Maono PM422, Boya BM3001-XLR, Audio-Technica ATR2100x-USB.** For mobile or lavalier needs, Boya BY-M1 (₹500) is the standard. Avoid laptop built-in mics for anything beyond a 10-minute test recording.
 2. **Item 02 — Video. Phone-as-webcam or basic webcam — ₹0–₹2,500** Your smartphone is almost certainly a better camera than any sub-₹5,000 webcam. Use apps like **Iriun, EpocCam, or Camo** to turn your phone into a webcam over Wi-Fi or USB. If you prefer a dedicated webcam, the Logitech C270 is the budget standard at ₹1,500–₹2,000. Skip 4K cameras entirely — students stream at 720p or 1080p maximum on Indian internet.
 3. **Item 03 — Lighting. 10-inch ring light or 30W LED panel — ₹800–₹2,500** Good lighting upgrades any camera by an entire generation. A 10-inch ring light at ₹1,200 is the easiest entry — clip it to your laptop or position above your desk facing you. If you have wall space, a single Photron or Digitek 30W LED panel at ₹2,200 produces softer, more flattering light. **Light from the front and slightly above eye level — never from the side, never from behind.**
@@ -107,6 +109,8 @@ Your entire production workflow can run on free, professional-grade software. Sp
 ## From studio ready to student ready.
 
 A ₹15,000 studio means nothing if no student ever sees what you record. The harder half of online teaching is not the equipment — it is the discovery. India has **over 250 million school-going students and roughly 580 million people in the 5–24 age bracket, the largest such cohort of any country in the world**[2] — the audience exists in overwhelming numbers, yet most Indian teachers spend years building a perfect setup and never solve student acquisition because they are publishing into an isolated personal app where no learner is searching. If your acquisition plan still leans on ads, the breakdown of why marketplace discovery beats paid acquisition lives in the guide on how to [get the first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 #### Old approach
 

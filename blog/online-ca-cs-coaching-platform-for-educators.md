@@ -60,6 +60,8 @@ This is exactly where a platform beats scattered videos. On an owned app you can
 
 There are really three routes, and naming their trade-offs makes the choice clear. **YouTube** gives reach but no paid structure, no access control and no ownership — your audience is rented and your revenue is ad-shaped and unpredictable. **A custom-built app** gives ownership but costs roughly Rs 4-11 lakh in year one, takes months, and crucially has no discovery of its own, so you still have to buy every student through ads. **An educator platform with a marketplace gives both halves: an owned, branded app plus a shared discovery engine, from Rs 3,999 a month or Rs 6,999 a year.**
 
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
+
 For a CA, CS or Commerce educator, the marketplace route is decisive because students search by paper and subject — someone types "CA Inter Costing online" or "CS Executive law classes", and on a marketplace your app can surface for exactly that query. The deeper logic is in [how the AllCoaching marketplace model solves discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery), and the honest cost comparison for building your own is in [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india). If you would rather avoid the build entirely, [an online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding) is the same idea applied end to end.
 
 Question Often Asked
@@ -82,6 +84,8 @@ Once the platform choice is made, starting is fast. This is the exact sequence f
 ## Beyond lectures: practice, tests and updates.
 
 The most common mistake a new CA/CS educator makes is shipping only lecture videos. Lectures matter, but on their own they are a weak paid product, because free explanations are everywhere and they date quickly. The value — and the consistent revenue — is in the practice and currency that these exams reward. Here is how a lectures-only offering compares with a complete one:
+
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
 | Offering | Lectures only | Complete study path | Why it matters |
 | --- | --- | --- | --- |

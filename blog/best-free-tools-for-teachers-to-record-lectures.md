@@ -45,6 +45,8 @@ The honest test for any recording tool is not "is it powerful?" but "is it power
 
 If you only read one section of this article, read this one. The right starting tool depends on what you teach and what you have. Here is the honest decision tree most teachers should follow, before reading the detailed sections below.
 
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
+
 1. **If you teach. Slide-based or document-based content (commerce, business, language, computer skills)** Start with **Loom** or **ScreenPal** on your laptop. Both have one-click recording, are free for short lectures, and produce shareable recordings without any post-production. Move to OBS Studio later if you want more control.
 2. **If you teach. Math, science, or anything with handwritten work (NEET, JEE, board exams)** Use **OpenBoard** or **Microsoft Whiteboard** on a laptop with a graphics tablet (or iPad with Apple Pencil if you have one), and record the screen with **OBS Studio** or **ScreenPal**. This combination is what most successful Indian science educators on YouTube actually use.
 3. **If you record. Mostly on a phone (Hindi-medium, regional, mobile-first teaching)** Use the iOS built-in screen recorder on iPhone, or **AZ Screen Recorder** on Android. For voice quality, even a basic ₹500 lapel microphone plugged into the phone improves audio more than any software.
@@ -246,6 +248,8 @@ This is why the answer is not "use one of these as your platform." The answer is
 ## How AllCoaching Hosts, Distributes & Monetizes Your Lectures
 
 Once you have recorded your lectures using any of the eighteen free tools above, AllCoaching is where they actually become a teaching business. The platform is built specifically for educators who record content and want every layer of the post-recording workflow — hosting, payments, access control, discovery, analytics — handled by default infrastructure rather than stitched together from separate tools.
+
+The video library: every lecture with its course, length and views. Sample data.
 
 Hosting
 

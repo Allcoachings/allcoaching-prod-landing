@@ -27,6 +27,8 @@ Most guides on becoming an online tutor hand you a shopping list — buy a cours
 
 To become an online tutor in India in 2026, you need three things — a subject you can teach well, a branded studio to teach and sell from, and a way for students to find you — and none of them requires a degree in education, a developer, or a single rupee upfront. That is the whole answer, and almost every guide you will read buries it under a pile of things you do not need: an expensive camera, a paid mentorship, a custom app, a marketing budget. Strip those away and what remains is a path you can start this week, from the phone already in your hand.
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 The reason this matters is that the opportunity underneath it is real and growing. India's edtech market — valued at roughly **₹64,875 crore (US$ 7.5 billion) in the most recent estimate**[1] — is projected to reach **₹2,50,850 crore (US$ 29 billion) by 2030**[1], and India is already the second-largest e-learning market in the world after the United States[2]. But that number is not what should interest you. What should interest you is that the machinery which used to belong only to big coaching brands — hosting, payments, a marketplace of students actively searching — is now available to a single tutor for free. The individual teacher, not the institution, is the unit that benefits most from this shift.
 
 This article is the eye-level playbook for that individual. Not "how to start a coaching institute", not "how to build an academy" — those are bigger, later moves covered in our guide on [how to start an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps). This is the honest first mile: how a student, a graduate, a working professional, a school teacher, or a homemaker becomes a paid online tutor, from zero to first paid student, in five clear steps. If you are returning to work or teaching around family time, the companion piece on [how a housewife can start teaching online in India](https://allcoaching.in/blog/how-housewives-can-start-teaching-online-india) walks the same path from that starting point.
@@ -78,6 +80,8 @@ What you own here matters. On AllCoaching the studio is white-labelled — stude
 ## Step 3 — Decide What You Sell & Price It
 
 Now you decide what a student actually pays for. New tutors default to one-to-one live tuition because it feels like "real" teaching — but it is the format with the hardest ceiling, because your income is capped by the hours in your day. The tutors who grow fastest add at least one product that sells without their live presence from the start.
+
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 The pattern that works for most new tutors is a **ladder**: a low-priced test series or notes pack as the entry point, a recorded course as the core offer, and a limited number of live classes or doubt sessions as the premium tier. The cheap product earns trust and a first transaction; the course carries the margin; the live tier serves the students willing to pay most. This is **time leverage** — the shift from selling only hours to selling assets that sell while you sleep — and it is the single biggest determinant of whether tutoring becomes a real income or stays a side hustle capped at a few thousand rupees a month.
 

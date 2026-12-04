@@ -128,7 +128,7 @@ For an academy that plans to run for years, the strongest mix is your own app pl
 
 Before you pay for an LMS, ask it to answer these 12 questions about its mobile app in writing: listing ownership, iOS plan, video, tests, live classes, notifications, payments, updates, login, branding, exit and extra cost. The first and the eleventh decide who really owns the app.
 
-The 12 checks. The two in blue decide who owns the app.
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 1. **Own Play Console listing.** Is the app published on my Google Play developer account, with my academy as the developer name?
 2. **iOS, and on which plan.** Is there an iOS app, on which plan, and on whose Apple account?
@@ -171,6 +171,8 @@ Your content and student data are a separate question from the app listing. Ask 
 
 Students judge an LMS app on five things: whether they can find and install it easily, log in once, watch lessons without buffering, take tests and join live classes from the same place, and get a reminder before class. If any one of these sends them back to WhatsApp, the app loses.
 
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
+
 One student's week in your app, from the store listing to the next class. Phone: Biology Lessons, an academy on AllCoaching.
 
 Test the app as a student before you sign: install it on the most basic Android phone in your house, switch to mobile data, play a lesson, start a test and join a live class. Ten minutes tells you more than any feature list.
@@ -183,7 +185,7 @@ On AllCoaching, every plan includes your own white-label Android app, and your i
 
 The app runs on the same academy as your website, so a student who buys on your site finds the course in the app with one account, with your test series (all-India rank and percentile, full-screen anti-cheat lock, random question order), live classes and notes. You change the name, icon or colours in the studio; the Google Play Console and App Store Connect plugins connect your developer accounts, and you pay the store fees directly to Google and Apple. Google and Apple review each app, so we never promise an approval date.
 
-Which plans include the Android and iOS app. Prices exclude 18% GST.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 Every plan starts with a 7-day free trial, no card needed. After that, monthly plans take **0% commission**: Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 a month. Yearly plans cost ₹6,999, ₹12,999 or ₹24,999 a year with a 10%, 7.5% or 5% fee per sale. No plan has a sales limit or a setup fee, and prices exclude 18% GST. The path is the same as for the whole academy: sign up, choose a plan, upload your course, connect your domain and start selling. The [pricing page](https://allcoaching.in/pricing) lists every feature by plan.
 
@@ -212,8 +214,6 @@ If you have never built an app, the walk-through in [how to make a coaching app 
 ## Common mistakes when choosing an LMS with a mobile app
 
 The common mistakes are reading "app included" as "my own app", never asking about iOS, letting the listing sit in the vendor's account, ignoring store billing rules for paid courses, and launching an app with no reason for students to install it. Each takes one question to avoid.
-
-Five mistakes and their fixes.
 
 - **"App included" means their app.** Ask which of the three kinds it is.
 - **Never asked about iOS.** Check the plan and the Apple account before a parent asks.

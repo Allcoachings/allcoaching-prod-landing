@@ -70,7 +70,7 @@ The times are illustrative. Some educators finish the brand in ten minutes and s
 
 **A no-code academy is six blocks: a template and theme, your brand, a course builder, payments, your domain and your app.** In each one you make choices on a screen, and the platform runs the technical work underneath.
 
-What you set up in each block, and what runs on its own.
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 ### 1. Template and theme
 
@@ -112,8 +112,6 @@ No card needed · Cancel anytime in the trial · Your data stays exportable
 
 **You do not need a developer, a server or hosting plan, WordPress and a stack of plugins, payment gateway code, a separate video host or app code.** You still need your content, your PAN and bank details for payment verification, a domain and a few hours.
 
-The old checklist, and what replaces each line on a no-code platform.
-
 ### No WordPress and plugins to keep alive
 
 Many educators first try a WordPress site with an LMS plugin, a payment plugin, a video plugin and a security plugin. It can work, but each piece is software someone has to update. WordPress's own documentation advises: "Always make sure you have a current backup of your site before updating your plugins. Sometimes problems can happen during the update process." It also notes that site problems can be "caused by a conflict with different WordPress plugins".1 That is fine for a developer; it is a second job for a teacher.
@@ -132,7 +130,7 @@ The other common setup is no website at all: fees on WhatsApp, notes in Drive, a
 
 **A developer gives you custom software on their timeline and your budget; a no-code academy gives you a working academy tonight for a published yearly price, with you making every change yourself.** For one educator selling courses, no-code is usually the faster and more predictable route.
 
-Illustrative comparison. Developer quotes vary widely by scope and city.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | What changes | Hire a developer | No-code academy (AllCoaching) |
 | --- | --- | --- |
@@ -173,6 +171,8 @@ Not from zero. Your lessons, notes, tests and student list are the valuable part
 ## Common blockers on launch night, and how to fix them
 
 **Most launch-night problems are a domain that has not updated yet, payments still being verified, videos set to public, a blurry logo, too much content to upload and a test purchase that fails.** Each has a quick fix, and none needs a developer.
+
+The video library: every lecture with its course, length and views. Sample data.
 
 Six blockers we see often, and what to do instead of waiting.
 

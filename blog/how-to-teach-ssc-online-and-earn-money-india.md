@@ -61,6 +61,8 @@ No — it usually does the opposite. **A narrow niche raises conversion and trus
 
 SSC aspirants do not buy lectures; they buy a better rank. Understanding what they actually pay for tells you what to build first. In order of willingness to pay: **the test series comes first** — a PYQ-based set of mocks and sectional tests that gives speed practice, accuracy feedback, and ranks against peers. For SSC, where the cutoff is decided by speed and accuracy, a strong test series is usually the single biggest earner — often more than the concept course.
 
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
+
 Next: **concept clarity with shortcuts**, especially in Quant and Reasoning, where time pressure is brutal; aspirants pay for tricks that save seconds. Then **current affairs and General Awareness**, which changes constantly and is therefore a recurring, repeatable product. And **doubt-solving**, which builds the loyalty that turns a one-time buyer into a multi-cycle student. Build the test series first, wrap it with concept shorts, and add GA as a recurring layer — this is the SSC monetisation stack. For the mechanics of building tests, see [how to create interactive mock tests online](https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online) and [how to sell an exam test series online](https://allcoaching.in/blogs/en/how-to-sell-banking-exam-test-series-online-india).
 
 ## The 6-step SSC playbook.
@@ -97,6 +99,8 @@ The maths favours reach over margin. As a model: a ₹299 test series bought by 
 ## Aspirants searching for your exam.
 
 Even with the best lead magnet and channels, your own reach has a ceiling — and a standalone website or app has no reach of its own at all. That is the trap of building in isolation: you create something good that no SSC aspirant knows exists, and then spend money or years trying to be found. For a price-sensitive niche like SSC, paid acquisition rarely pays back.
+
+The test as a student sees it: countdown timer, question palette and marks for each question.
 
 A **marketplace** changes the maths. On AllCoaching, your courses are also listed in the AllCoaching student app, where aspirants search for "SSC CGL Maths," "CHSL test series," or a subject in their language and can find your studio. So **you can earn from aspirants who never knew you existed, with no ad spend.** New SSC educators usually find their first paying aspirants through a free PYQ lead magnet, their own network and channels like this listing — not from a large social following they do not have. This is the structural idea explained in [how the marketplace model solves discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
 

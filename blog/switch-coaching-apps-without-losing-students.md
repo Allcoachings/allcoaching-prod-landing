@@ -35,6 +35,8 @@ If you are switching because the old app's fee outran its earnings, the money si
 
 An honest inventory before anything else, because a migration planned on false expectations breaks trust mid-way. **What moves with you: everything you authored and everyone who chose you.** Your recorded lectures, notes, question banks and test series are your content — rebuilding them on a new studio is a weekend of re-uploading, not months of re-creation. Your students are your relationships — they arrived for your teaching and they respond to your word. Your brand, your fee structure, your batch culture: all portable, because none of it ever lived inside the software.
 
+The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
+
 What stays behind — say it plainly so no one is surprised: **platform-held data.** Watch percentages, old mock scores, in-app chat threads and the old app's own lead flow typically cannot cross to a competitor, and waiting for a cooperation that will never come just delays the move. Export or screenshot whatever reports the old app allows, keep them as records, and treat the new home as a fresh ledger — new ranks establish themselves within a mock or two. This clean-line discipline is the same one exiting educators apply to work-for-hire content in [an Adda247 alternative for educators](https://allcoaching.in/blog/adda247-alternative-for-educators): take what is yours completely, leave what is theirs cleanly, and lose no sleep over the difference.
 
 Question Often Asked
@@ -54,6 +56,8 @@ Be honest about the exception, because it sharpens the rule. **Students whose ti
 ## The paid-student rule: a login, never a second payment.
 
 One rule protects the entire migration, and it is worth stating as an absolute: **a switch may cost a student a login — it must never cost them a second payment.** Every student who bought access keeps that access, with its remaining validity, granted on the new home at ₹0 before the announcement goes out. The student who paid for a year in January keeps their year. The mock-series buyer keeps their series. Done this way, the batch experiences the move as a new address for the same purchase; done any other way, the move becomes a re-selling exercise to your own paying students, and that is how batches are actually lost — not to friction, but to the feeling of being charged twice.
+
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
 
 This rule is also why the destination platform's economics matter to the migration itself. On AllCoaching, granting free continuation access costs you nothing extra — there is no per-student charge and every plan has unlimited students, so honouring old purchases adds nothing to your plan price. On the new home, future renewals then run through [UPI checkout](https://allcoaching.in/blog/best-upi-payment-gateway-for-online-courses), and you keep 90% of every sale on yearly Starter or 100% on monthly plans from the first renewal onward. The generosity of the continuation is repaid within a cycle: a batch that was moved without being charged renews with the loyalty of having been treated fairly at the exact moment platforms usually treat students as leverage.
 

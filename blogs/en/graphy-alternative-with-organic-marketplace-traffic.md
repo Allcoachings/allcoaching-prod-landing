@@ -32,7 +32,12 @@ This is the discovery-focused companion to our main [Graphy alternative](https:/
 
 The right Graphy alternative for organic traffic depends on which channel already works for you and which one you want to add. Start from the row that sounds like you.
 
-Pick by the channel you want to grow. The sections below explain each one.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want Google, YouTube and a listing working together | **AllCoaching** | Own domain, own Android app (iOS on Growth and Pro, after 30 days) and a marketplace listing on every plan |
+| You want a big marketplace that already has shoppers | **Udemy** | Your course lives on Udemy's site; check its revenue share first |
+| You sell to followers you already have | **Exly** | WhatsApp and email automation; Starter has no upfront fee + 10% |
+| Your Google and YouTube traffic already works | **Graphy (stay)** | Ask Graphy which discovery features your plan includes |
 
 Whichever you choose, the same rule holds: students find educators, not platforms. The platform decides how easy it is for them to find you, trust what they see and pay.
 
@@ -80,7 +85,7 @@ Question educators ask
 
 Graphy's pricing page describes a website builder, branded apps, digital products and AI sales and support agents. It does not describe a built-in student marketplace. Your Graphy site can still rank on Google and receive YouTube traffic, so ask Graphy directly what discovery features your plan includes.
 
-Organic growth comes from several channels working together, not one switch.
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
 ## Graphy alternatives that help students find you
 
@@ -186,7 +191,7 @@ Best for
 
 Educators selling mainly to a global, dollar-paying audience.
 
-Lowest plan on each official pricing page, with what we could not verify marked.
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 ## Graphy vs alternatives: discovery features side by side
 
@@ -204,11 +209,11 @@ For a fuller plan-by-plan comparison of Graphy alternatives, see our [Graphy alt
 
 ## What being found costs: a cost comparison we can and cannot make
 
-We cannot put Graphy and AllCoaching on one cost chart, because Graphy's rupee prices could not be confirmed on 24 Oct 2026, and Udemy's revenue share could not be verified. Comparing against guesses would not be fair to either.
+We cannot put Graphy and AllCoaching on one cost table, because Graphy's rupee prices could not be confirmed on 24 Oct 2026, and Udemy's revenue share could not be verified. Comparing against guesses would not be fair to either.
 
 What we can show is what AllCoaching costs at different sales levels, with your own domain, your own app and the marketplace listing included. The lowest-cost plan for your sales level is picked each time.
 
-Before GST. Your own domain, Android app (iOS app on Growth and Pro, after 30 days), unlimited live classes on YouTube Live or Zoom and the marketplace listing are included on every plan.
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 | Your sales in a year | AllCoaching (best plan) |
 | --- | --- |

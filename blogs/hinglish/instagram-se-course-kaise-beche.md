@@ -55,6 +55,8 @@ Trust hi to woh asset hai jo aap manual process me waste kar rahe hain. 10-20 sa
 
 Sale ko "ya Instagram ya app" ki tarah sochna sabse badi galti hai. Sahi mental model ek **funnel** hai. Instagram top-of-funnel hai, jaha aap Reels, carousels aur Stories ke through discovery aur trust banate hain. App bottom-of-funnel hai, jaha serious students structure, automation aur depth ke liye paisa dete hain, aur payment-to-access aapke control me automatic chalta hai. Instagram ek billboard hai, app aapki dukaan.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 Iss model me Instagram band karna utna hi bewakoofi hai jitna apna sabse bada free billboard tod dena. Aap Reels banate rahein, doubt clips daalte rahein, woh aapka discovery engine hai. Lekin bio ka link aur har Reel ka CTA ab ek **clear destination** ki taraf ishaara karta hai: aapka owned app, jaha course aur checkout rehta hai. Yeh wahi distribution-first soch hai jo [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) ke peeche hai. Same shift WhatsApp aur Telegram teachers ke liye bhi kaam karti hai, jaise [WhatsApp group se paid course bechna](https://allcoaching.in/blogs/hinglish/whatsapp-group-se-paid-course-kaise-beche) me detail me dekha gaya hai.
 
 > Instagram par aap content dikhate hain. App par aap ek business chalate hain. Pehla reach hai, doosra owned, automated revenue.
@@ -85,6 +87,8 @@ Yeh woh exact sequence hai jo reach ko sale me convert karta hai, koi reach loss
 ## Kya Instagram par rakhein, kya app par le jaaye.
 
 Sale ki sabse common galti hai: ya to sab kuch DM par manual rakhna (leakage aur thakaan), ya Instagram achanak ignore kar dena (reach gayi). Sahi line clear hai:
+
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
 
 | Kaam | Instagram (free) | Owned app | Kyun |
 | --- | --- | --- | --- |

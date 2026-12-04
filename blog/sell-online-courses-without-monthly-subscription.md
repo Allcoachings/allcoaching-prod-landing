@@ -31,6 +31,8 @@ This guide compares the three ways to pay for a course platform: a monthly subsc
 
 Yes. A course platform charges you in one of three ways: a fixed monthly subscription, a percentage of every sale with no fixed fee (pay per sale), or one annual plan, usually with a smaller percentage on sales. Only the first one sends you a bill every month.
 
+Courses in the studio: each card shows its status, students, revenue and price. Sample data.
+
 Three pricing models. Each one is the lowest-cost choice at a different stage.
 
 | Model | What you pay | In a month with no sales | Costs least when |
@@ -109,7 +111,7 @@ AllCoaching's monthly and yearly plans differ in more than billing. The monthly 
 
 The yearly cost of a course platform is its plan price plus its fee on sales, so the platform that costs least depends on how much you sell. The table works this out for six sales levels using published prices.
 
-Plan price + published fee on sales, before GST, gateway charges and add-ons. Illustrative.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (lowest-cost plan) | Exly Starter (10%) | Learnyst Launcher (₹27,000 + 10%) | TagMango Pro (₹5,000/mo + 5.5%) | Learnyst Professional, monthly (0%) |
 | --- | --- | --- | --- | --- | --- |
@@ -133,8 +135,6 @@ Your own numbers decide the answer. To estimate your yearly sales, multiply your
 
 On AllCoaching, before GST, yearly Starter suits sales below about ₹2.4 lakh of yearly sales and yearly Growth up to about ₹4.7 lakh. Above that, monthly Starter at 0% commission costs least at every sales level, because no plan has a sales limit. Put simply: below about ₹4 lakh of yearly sales, a yearly plan usually costs least; above that, a monthly 0% plan usually leaves you more.
 
-Where each plan becomes the lowest-cost choice. Illustrative maths, before GST.
-
 Here is where the numbers come from. Growth costs ₹6,000 more than Starter and saves 2.5% on every sale, so it pays for itself at ₹2.4 lakh (₹6,000 ÷ 2.5%). Monthly Starter costs ₹47,988 for 12 months with no fee on sales, so it costs less than yearly Starter above about ₹4.1 lakh and less than yearly Growth above about ₹4.7 lakh (₹34,989 ÷ 7.5%). With no sales limit, it stays the lowest-cost plan at any higher level. Monthly Growth (₹71,988) and Pro (₹95,988) cost more on price alone; choose them for more storage and team seats, and on Pro for 4K, and on Growth or Pro for the iOS app.
 
 | Plan | Cost for 12 months (excl. GST) | Platform fee | Sales limit | Lowest cost when yearly sales are |
@@ -151,6 +151,8 @@ We set the plans up this way so that you can avoid a monthly bill while sales ar
 ## Costs that stay with any course platform
 
 Removing the monthly bill does not remove every cost. Payment gateway charges, GST, add-ons, marketing and your own time stay with you on any platform, so add them before you compare.
+
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 Five costs to add to any platform comparison. Logos belong to their owners.
 
@@ -196,8 +198,6 @@ No card needed · Cancel anytime in the trial · Your data stays exportable
 
 Choose by your expected yearly sales: pay per sale or a low-priced annual plan while you test an idea, an annual plan with a lower fee as you grow, and a 0% commission plan, monthly or yearly, once sales are large.
 
-A simple guide by stage. Illustrative, before GST and add-ons.
-
 Testing an idea · under ₹1 lakh a year
 
 A yoga teacher selling a first ₹1,499 recorded course to 30 students (₹44,970 of sales, illustrative) pays least with pay per sale. If you want your own website, domain and Android app from day one, Starter adds them for ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% on sales, plus GST.
@@ -231,8 +231,6 @@ When we talk to educators who switch platforms, the reason is rarely the first-y
 AllCoaching works like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Payments, student access, apps and hosting run on their own, and you choose how to pay: one predictable yearly plan with a small fee on sales and no monthly bill, or a monthly plan at 0% commission with no lock-in.
 
 Every plan includes a website on your own connected domain, your own white-label Android app (iOS app on Growth and Pro, after 30 days), unlimited live classes through YouTube Live or Zoom, plus built-in live classroom hours, unlimited videos through YouTube, UPI and card checkout with automatic Razorpay payouts, Meta Pixel and Google Tag Manager, and free customizable themes and templates. Yearly Pro adds a premium theme. Yearly, Starter is ₹6,999 (10% platform fee), Growth ₹12,999 (7.5%) and Pro ₹24,999 (5%). Monthly, at 0% commission, Starter is ₹3,999, Growth ₹5,999 and Pro ₹7,999. No plan has a sales limit. Prices exclude GST, payment gateway charges are separate, and every plan starts with a 7-day free trial with no card needed. The [pricing page](https://allcoaching.in/pricing) has the full comparison.
-
-AllCoaching Studio preview · sample data.
 
 To see the whole path in practice, read [how to start an online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding), [how to start an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps) and [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india).
 

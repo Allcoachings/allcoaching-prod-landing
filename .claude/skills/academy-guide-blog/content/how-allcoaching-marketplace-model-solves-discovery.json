@@ -24,7 +24,7 @@
  "category": "Marketplace & Distribution",
  "date_published": "2026-05-30",
  "date_modified": "2026-10-30",
- "cover_alt": "How the AllCoaching Marketplace Model Solves Discovery 2026 — students searching by subject, exam, and language browsing courses on the AllCoaching marketplace app, contrasted with an empty standalone coaching app no one can find.",
+ "cover_alt": "How the AllCoaching Marketplace Model Helps Discovery: cover with the AllCoaching studio live classes and a student app screen",
  "audience": "Indian coaching educators, independent teachers, tutors, and institute owners deciding how to get discovered by students and grow their online teaching in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -61,7 +61,7 @@
    "id": "ch4",
    "h2": "What a listing on AllCoaching includes.",
    "toc": "What a listing on AllCoaching includes",
-   "html": "<ul><li>Your courses listed on the AllCoaching marketplace app (Android, iOS and web) on every plan.</li><li>Students can search by subject, exam and language.</li><li>Students who buy through your own website or app see your brand.</li><li>No separate listing fee; it comes with your plan.</li></ul>\n      <p>AllCoaching is an LMS you build yourself: your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), courses, tests, PDF notes, live classes on YouTube Live or Zoom plus a built-in live classroom, DRM and watermarking, UPI checkout with automatic payouts, and a listing on the AllCoaching marketplace app. 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).</p>"
+   "html": "<ul><li>Your courses listed on the AllCoaching marketplace app (Android, iOS and web) on every plan.</li><li>Students can search by subject, exam and language.</li><li>Students who buy through your own website or app see your brand.</li><li>No separate listing fee; it comes with your plan.</li></ul>\n      <p>AllCoaching is an LMS you build yourself: your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), courses, tests, PDF notes, live classes on YouTube Live or Zoom plus a built-in live classroom, DRM and watermarking, UPI checkout with automatic payouts, and a listing on the AllCoaching marketplace app. 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).</p>\n      {{fig:_library/live|AllCoaching studio live classes: upcoming and past classes with their course and how students joined|Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.}}"
   },
   {
    "id": "ch5",
@@ -409,5 +409,6 @@
     "Pick monthly or yearly before the trial ends."
    ]
   ]
- }
+ },
+ "cover_v": "20261204"
 }

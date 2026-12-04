@@ -32,7 +32,12 @@ We checked both companies on 24 Oct 2026. Neither publishes current franchise te
 
 A franchise tutor has two honest options: stay in the franchise while it works for you, or build a coaching brand of your own when your agreement allows. Which one fits depends on your contract, your local reputation and how much of the marketing you want to own.
 
-Pick the row that sounds like you. The rest of this guide explains each choice.
+| If you | Pick | Why |
+| --- | --- | --- |
+| Your agreement is active and still works for you | **Stay for now** | Read exit, territory and non-compete clauses and plan ahead |
+| You want your own name on a website and app | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| You run a JEE or NEET centre built on mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plans |
+| You sell above ₹2.3 lakh a year and want a flat price | **Classplus** | Lists ₹29,999 a year; ask about GST and any fee on sales |
 
 If you are mid-agreement, the useful work now is preparation: read the agreement, note the dates, and plan the academy you will open when you are free to.
 
@@ -69,8 +74,6 @@ It depends entirely on your agreement. Many agreements have clauses on exclusivi
 ### What changes with your own brand
 
 With your own academy, families see your name, you set the fees and batches, and the student list is yours. You also take on what the brand did for you, mainly marketing. That trade is the real decision.
-
-Owning the brand means owning the marketing too. Plan for both.
 
 ## What to read in your franchise agreement first
 
@@ -171,7 +174,7 @@ Best for
 
 Established centres selling above about ₹2.3 lakh a year that want a flat yearly price.
 
-Lowest yearly plan on each official site. Franchise costs are in your agreement, not on a public page.
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 ## Franchise vs your own brand: side-by-side table
 
@@ -190,9 +193,9 @@ For a plan-by-plan view of one app builder, see [AllCoaching vs Classplus](https
 
 ## What your own brand costs as you grow
 
-We cannot put a franchise on this chart, because neither Aakash nor Cuemath publishes current franchise costs. Use the fees in your own agreement as your comparison line. The chart compares the platforms that do publish prices.
+We cannot put a franchise on this table, because neither Aakash nor Cuemath publishes current franchise costs. Use the fees in your own agreement as your comparison line. The table compares the platforms that do publish prices.
 
-Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst |
 | --- | --- | --- | --- |

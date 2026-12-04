@@ -35,6 +35,8 @@ This guide is the retiree's version of a path we have mapped for other educators
 
 Online, the things a long career gives you are rewarded and the things age takes away no longer matter — which makes retirement close to the ideal time to teach online, not too late for it. Start with trust, because trust is what a student spends money on. **When a parent or student chooses between an unknown young tutor and a teacher with thirty years and visible results, they choose the experience nearly every time** — experience is the single most persuasive signal in education, and it is exactly what a retiree has in abundance. A newcomer must manufacture credibility; you simply state yours.
 
+What students see in your app: your academy home, the lesson player and their library. Shown with a demo academy.
+
 Now consider what age is assumed to cost, and notice that online removes each one. The **physical demands** — commuting, standing for hours, controlling a crowded room — vanish; you teach from a chair at home. The **pace** — a full classroom timetable — is replaced by recording a course once, on your own schedule, in short calm sessions. The **keeping-up** — pressure to be current on everything — is beside the point, because the fundamentals of your subject, taught with depth, are timeless and are exactly what students want from an experienced teacher. **Online teaching subtracts precisely the parts of a career that made it tiring and keeps precisely the parts that experience makes better** — which is why, for a retired teacher, the screen is not a compromise but very nearly the perfect classroom.
 
 > A newcomer must manufacture credibility; a retired teacher simply states it. Thirty years of results is the one asset no marketing budget can buy — and online, it is exactly the asset that sells.
@@ -72,6 +74,8 @@ Concretely: a recorded course priced at around **₹999, sold to 50 students** o
 ## The retired teacher playbook.
 
 The whole path, as six unhurried steps you can start whenever you wish:
+
+Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
 
 1. **Choose the subject you taught best** Pick the one topic, class or exam students always came to you for. Your depth there is the asset — you do not need to teach everything, only the thing you know deepest.
 2. **Set up your own branded studio** Create a studio and app under your own name — no website, no money, no tech background. This becomes the home of your courses, students and payments.

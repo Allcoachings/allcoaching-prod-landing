@@ -32,7 +32,12 @@ Udemy is different from the others: it is a marketplace, not software you buy. P
 
 Udemy and your own academy do different jobs. Udemy brings learners who are already shopping on Udemy. Your own academy is where students who know your name buy directly from you, at your price, and stay in your student list. Pick by what you need next.
 
-Pick the row that sounds like you. Many instructors end up with two rows: Udemy plus their own academy.
+| If you | Pick | Why |
+| --- | --- | --- |
+| Your own academy, app and prices, with UPI checkout | **AllCoaching** | Own domain and Android app on every plan; 0% commission monthly from ₹3,999, or ₹6,999/yr + 10% |
+| Your main product is mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plans |
+| You also sell sessions and webinars | **Exly** | Starter: no yearly fee + 10%; app add-on from ₹60,000/yr |
+| You have no audience yet, or sell worldwide | **Udemy (keep)** | Global marketplace with its own learners; revenue share set by Udemy's terms |
 
 The next sections show how we compared the options, what Udemy is good at, and what each own-academy platform costs.
 
@@ -76,7 +81,7 @@ Because a single sale is not a business. When students buy from your own academy
 
 Many Indian students and parents pay by UPI and think in rupees. An academy with rupee prices and UPI checkout, on an app with your name on it, fits that buyer. Our guide to the [best UPI payment gateway for online courses](https://allcoaching.in/blog/best-upi-payment-gateway-for-online-courses) explains why the checkout matters.
 
-The goal is not to leave reach behind. It is to have a home of your own as well.
+Discount codes: a percentage or amount, which courses it applies to, and how often it can be used.
 
 ## 5 options for Indian instructors, compared fairly
 
@@ -194,7 +199,7 @@ Best for
 
 New instructors without an audience, and anyone selling to learners worldwide.
 
-Lowest plan on each official pricing page. Udemy is a marketplace, so it has no plan price.
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 ## Udemy vs your own academy: side-by-side table
 
@@ -213,9 +218,9 @@ Graphy is covered in its option card above; for the plan-by-plan page see [AllCo
 
 ## What your own academy costs as you grow
 
-Udemy cannot be put on a cost chart, because it has no plan price and we could not verify its revenue share. What you can compare is the cost of your own academy on each platform. The chart adds each published rupee plan to its published fee at six sales levels and picks the lowest-cost plan at each level.
+Udemy cannot be put on a cost table, because it has no plan price and we could not verify its revenue share. What you can compare is the cost of your own academy on each platform. The table adds each published rupee plan to its published fee at six sales levels and picks the lowest-cost plan at each level.
 
-Before GST. Exly's line is plan price plus commission only, without its app or custom-website add-ons.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst | Exly |
 | --- | --- | --- | --- |
@@ -226,7 +231,7 @@ Before GST. Exly's line is plan price plus commission only, without its app or c
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹90,000 |
 | ₹15 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹1,20,000 |
 
-**The honest reading:** on plan price and commission alone, Exly Starter costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no yearly fee; above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. Add Exly's app add-on (from ₹60,000 a year) and Exly Starter costs at least ₹70,000 at ₹1 lakh of sales, against ₹16,999 on AllCoaching Starter. Learnyst costs more than AllCoaching at every level on the chart: its 0%-fee Professional plan is ₹97,188 a year billed annually, against ₹47,988 a year for AllCoaching Starter monthly (₹3,999 a month), also at 0%.
+**The honest reading:** on plan price and commission alone, Exly Starter costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no yearly fee; above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. Add Exly's app add-on (from ₹60,000 a year) and Exly Starter costs at least ₹70,000 at ₹1 lakh of sales, against ₹16,999 on AllCoaching Starter. Learnyst costs more than AllCoaching at every level on the table: its 0%-fee Professional plan is ₹97,188 a year billed annually, against ₹47,988 a year for AllCoaching Starter monthly (₹3,999 a month), also at 0%.
 
 To compare with Udemy, take your actual Udemy earnings statement and set it next to these totals at the same sales level. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers.
 

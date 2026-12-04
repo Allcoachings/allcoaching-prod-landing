@@ -47,6 +47,8 @@ The important mental model is that these operate at different layers. The Coachi
 
 The single most consequential rule for most educators is the CCPA's ban on misleading coaching advertisements, because it reaches anyone who advertises — institute or individual — and it outlaws the marketing tactics the sector leaned on hardest. Under the 2024 guidelines, coaching providers may not **guarantee ranks, selections, marks, admissions or jobs**, and may not make false or unsubstantiated claims about **success rates, the number of selections, student rankings, or faculty credentials.**[1] The familiar hoarding — "100% selection", "guaranteed top rank", a wall of toppers with no context — is precisely what the rule targets, and non-compliance is enforceable under the Consumer Protection Act, 2019, with penalties reported up to around ₹50 lakh.
 
+Reviews come from verified students, and you can reply to each one. Sample data.
+
 What you can say is the more useful question, and the answer is liberating: **the truth, shown as evidence.** You may state real, verifiable outcomes; you may show genuine reviews; you may describe what you actually teach and how. The rule does not stop you from being persuasive — it stops you from lying, and in doing so it quietly hands an advantage to the educator whose results are real. An honest "here are my students' actual results and what they say" beats a banned "guaranteed rank" both legally and, increasingly, in the eyes of a public that has learned to distrust the guarantee. Building persuasion on verifiable proof rather than promises is exactly the discipline in [building a personal brand as an educator](https://allcoaching.in/blog/personal-brand-for-educators-india).
 
 Question Often Asked
@@ -84,6 +86,8 @@ The educators helped are the mirror image: those who already competed on real ou
 ## The compliance checklist.
 
 Here is a plain, practical checklist to align with the new norms. It is not legal advice and does not cover every situation — treat it as a starting structure and confirm specifics with a professional:
+
+The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
 
 1. **Remove guaranteed-rank and false success claims** Strip "guaranteed rank", "assured selection" and unverifiable success-rate or topper claims from every ad, page and brochure. These are barred for everyone advertising coaching.
 2. **Be transparent about fees and refunds** State your fees, what they include, and your refund policy clearly and upfront. Transparency on money is both a regulatory expectation and a trust advantage.

@@ -49,7 +49,7 @@ When educators move a batch to AllCoaching, the part they worry about most is st
 
 The main WhatsApp coaching problems are manual fee checks, links that can be forwarded to anyone, new students who cannot see old notes, group size limits that split a batch, phone numbers visible to every member and no way to track progress. Each one is small with 20 students and painful with 200.
 
-The stitched-together setup on the left, one academy on the right. Illustrative. Logos belong to their owners.
+PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded.
 
 ### 1. Fees are checked by hand
 
@@ -102,6 +102,8 @@ The usual worry is that students will not want another app. They do not need one
 
 **Before you build anything, write down every tool the batch uses, every piece of content you have, every student and what each student has paid for.** This list becomes your migration checklist.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 Give each tool a new home. WhatsApp stays, for announcements. Example audit, illustrative. Logos belong to their owners.
 
 Make four lists in one sheet:
@@ -148,6 +150,8 @@ No. Upload the current module, the notes students use most and the demo lesson f
 ## Step 4: How do you collect fees online for coaching instead of UPI screenshots?
 
 **Set a price on the course and let students pay through UPI or card checkout on your academy; access opens after the payment, so there is no screenshot to check and no one to add by hand.** UPI is the system students already use, run by the National Payments Corporation of India (NPCI).4
+
+One app for the student: buy the course, join the live class and read the notes. Shown with a demo academy.
 
 The same payment, without the evening of checking. Illustrative.
 

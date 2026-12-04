@@ -27,6 +27,8 @@ Price decide karne ka asli sawal "kitna charge karu" nahi hai, balki kis cheez k
 
 Online coaching ya course ka price decide karna 2026 me har educator ke liye ek asli atkaav hai, aur iski wajah yeh hai ki zyadatar log galat sawal poochte hain. Sawal "mujhe kitna charge karna chahiye" nahi hai; sahi sawal hai "main apne student ko kya outcome de raha hu, aur us outcome ki value kitni hai". Jab aap price ko outcome se jodte hain, to woh ek random guess nahi, ek confident decision ban jaata hai.
 
+Course settings: price, MRP and GST, status and banner for one course.
+
 Sochiye do educators ek hi exam padhate hain. Pehla sochta hai "mera course 20 ghante ka hai, isliye 500 rupaye theek hai", doosra sochta hai "mera course kisi student ka ek poora saal aur ek career bachata hai, isliye yeh hazaron ki value ka hai". **Dono sahi padhate hain, par doosra ek sustainable business banata hai aur pehla khud ko thaka kar bhi kam kamaata hai**. Farak teaching me nahi, pricing ki soch me hai. Price content ki maatra ka label nahi, value ka signal hai.
 
 Iss guide me hum koi ek "magic number" nahi denge, kyunki sahi price har educator, subject aur audience ke liye alag hota hai. Hum aapko ek **framework** denge jisse aap apna sahi price khud nikaal sakein, bina underprice kiye aur bina guess kiye. Aur kyunki [zero-investment online teaching business](https://allcoaching.in/blogs/hinglish/zero-investment-online-teaching-business-india) me cost aapki rukawat nahi hai, asli lever sirf yeh hai ki aap apni value ko kitni achhi tarah price karte hain.
@@ -54,6 +56,8 @@ Yeh sabse aam darr hai, aur aksar galat hai. Practically, **kam price zyada stud
 ## Pricing ke 3 tareeqe.
 
 Price set karne ke teen basic tareeqe hote hain, aur inme se kaun sa aap chunte hain, woh aapke result ko decide karta hai:
+
+Discount codes: a percentage or amount, which courses it applies to, and how often it can be used.
 
 1. **Tareeqa 01. Cost-based pricing** Apni lagat (time, tools) plus margin ke base par price. Simple, par weak, kyunki yeh ignore karta hai ki student value kitni samajhta hai, aur aksar underpricing ki taraf le jaata hai.
 2. **Tareeqa 02. Competitor-based pricing** Doosre educators ke price ke aas-paas rakhna. Useful ek range samajhne ke liye, par akele kamzor, kyunki aap blindly copy kar ke ek price-war me phas sakte hain.

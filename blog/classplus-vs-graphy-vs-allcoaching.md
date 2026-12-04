@@ -32,7 +32,11 @@ One thing we could not do is compare Graphy's rupee prices. Graphy publishes pla
 
 Choose by the kind of teaching business you run, not by the brand name. Each of the three is strong for a different educator.
 
-Pick the row that sounds like you. The rest of this guide explains each one.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want your own website and app, built yourself | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| Established institute selling above ₹2.3 lakh a year | **Classplus** | Lists ₹29,999 a year; ask about GST, fees on sales and renewal |
+| Creator selling to an audience you already have | **Graphy** | Creator-focused, 14-day trial; check its rupee plans on graphy.com |
 
 If two rows sound like you, the comparison table and the cost section below will usually settle it.
 
@@ -70,7 +74,7 @@ Question educators ask
 
 Start with whichever lets you build and test before paying much. Graphy offers a 14-day free trial and AllCoaching a 7-day free trial, and AllCoaching starts at ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% on sales. Classplus's listed ₹29,999 a year is easier to justify once you already have paying students. Whichever you pick, your first students will come from your own YouTube, Instagram and WhatsApp.
 
-Whichever platform you choose, the aim is one place for your courses, students and payments.
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 ## The three platforms, compared fairly
 
@@ -144,7 +148,7 @@ Best for
 
 Educators who want their own brand and want to set it up and change it themselves.
 
-Lowest plan on each official pricing page. Graphy shows prices by country; check from India.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 ## Classplus vs Graphy vs AllCoaching: comparison table
 
@@ -167,7 +171,7 @@ For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs
 
 Only Classplus and AllCoaching publish rupee prices we could confirm, so the cost comparison covers those two. Graphy is left out until its Indian prices can be checked.
 
-Before GST. Classplus's line is its listed price only, because its pricing page does not state a fee on sales.
+Course settings: price, MRP and GST, status and banner for one course.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus |
 | --- | --- | --- |

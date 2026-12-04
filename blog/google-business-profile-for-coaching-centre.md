@@ -111,6 +111,8 @@ Add a secondary category only when it is a real, large part of what you do.
 
 **Fill in every section students use to decide: office hours, real photos, a plain description, each course with its fee, regular updates and answers to common questions.** A complete, accurate profile helps both the student and Google understand what you offer.
 
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
+
 Eight parts of a profile, numbered. Illustrative profile for a fictional centre.
 
 ### Hours
@@ -189,6 +191,8 @@ Write for the parent reading it. A description that repeats "best coaching" six 
 
 Open the performance view of your profile each month to see searches, views, calls, direction requests and website clicks, and tag the website link so your analytics shows what those visitors did next. The profile tells you who found you; your website tells you who enrolled.
 
+Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.
+
 Google's performance report includes the search terms people used to find you, the number of people who viewed the profile, calls, directions and website clicks, and it shows only the metrics relevant to your business.5 Note the numbers once a month in a simple sheet alongside admissions.
 
 Two places to measure. Illustrative numbers.
@@ -202,6 +206,8 @@ If you also run ads, the same tagging tells you which channel brings enquiries. 
 ## How to connect your offline centre to an online academy
 
 **Your Google profile brings local students to your door; an online academy lets you keep teaching them between classes and reach students who cannot come to your city.** The profile and the academy should point to each other.
+
+Batches with attendance: present, late or absent, marked from time in the live class or by hand.
 
 From the map to the classroom to your academy. Studio preview · sample data.
 

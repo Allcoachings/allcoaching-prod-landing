@@ -24,7 +24,7 @@
  "category": "How-To Guide",
  "date_published": "2026-06-03",
  "date_modified": "2026-10-30",
- "cover_alt": "Apni Coaching Ki Website Kaise Banaye Free — no-code builder demo, 2026 (Hinglish)",
+ "cover_alt": "Apni Coaching Ki Website Kaise Banaye Free: cover with the AllCoaching studio domain page and a student app screen",
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -61,7 +61,7 @@
    "id": "ch4",
    "h2": "No-code build, 6-step playbook.",
    "toc": "No-code build, 6-step playbook",
-   "html": "<p>Yeh woh exact flow hai jo aapko zero se ek live, branded coaching website tak le jaata hai, kuch clicks me, bina coding ya developer ke:</p>\n      <ol class=\"v3-steps\" id=\"howto-steps\" data-total-time=\"PT2M\"><li><b>Studio kholein (mobile OTP se, 30 sec)</b><span>studio.allcoaching.in par jaakar apne mobile number aur OTP se sign up karein. No coding, no card, 7 din ka free trial, sirf ek number se shuruaat.</span></li><li><b>Apni branding set karein</b><span>Apni coaching ka naam, logo, colors aur subject add karein. Yeh aapki website ka branded look ban jaata hai, students ko aapka brand dikhta hai, kisi generic platform ka nahi.</span></li><li><b>Courses ya batches add karein</b><span>Apne course, batch, ya ek demo lesson daalein, schedule aur description ke saath, taaki website par aate hi student ko clear value dikhe, khaali pages nahi.</span></li><li><b>Pricing aur payment on karein</b><span>Apni fees set karein aur UPI ya card payment enable karein. Student website se hi direct enroll aur pay kar sakta hai, paisa aapke account me.</span></li><li><b>Website publish karein</b><span>Publish dabate hi aapki coaching website turant live ho jaati hai, ek ready-to-share link ke saath, bina alag hosting, domain ya SSL setup ke.</span></li><li><b>Link share karein aur marketplace discovery on karein</b><span>Website link WhatsApp aur social par share karein, aur AllCoaching marketplace listing on rakhein taaki naye students aapko dhoondh sakein, sirf aapke share par dependency na rahe.</span></li></ol>"
+   "html": "<p>Yeh woh exact flow hai jo aapko zero se ek live, branded coaching website tak le jaata hai, kuch clicks me, bina coding ya developer ke:</p>\n      {{fig:_library/new-live|AllCoaching studio new live class form: title, when it streams, and the choice of YouTube, the AllCoaching classroom or Zoom|Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.}}\n      <ol class=\"v3-steps\" id=\"howto-steps\" data-total-time=\"PT2M\"><li><b>Studio kholein (mobile OTP se, 30 sec)</b><span>studio.allcoaching.in par jaakar apne mobile number aur OTP se sign up karein. No coding, no card, 7 din ka free trial, sirf ek number se shuruaat.</span></li><li><b>Apni branding set karein</b><span>Apni coaching ka naam, logo, colors aur subject add karein. Yeh aapki website ka branded look ban jaata hai, students ko aapka brand dikhta hai, kisi generic platform ka nahi.</span></li><li><b>Courses ya batches add karein</b><span>Apne course, batch, ya ek demo lesson daalein, schedule aur description ke saath, taaki website par aate hi student ko clear value dikhe, khaali pages nahi.</span></li><li><b>Pricing aur payment on karein</b><span>Apni fees set karein aur UPI ya card payment enable karein. Student website se hi direct enroll aur pay kar sakta hai, paisa aapke account me.</span></li><li><b>Website publish karein</b><span>Publish dabate hi aapki coaching website turant live ho jaati hai, ek ready-to-share link ke saath, bina alag hosting, domain ya SSL setup ke.</span></li><li><b>Link share karein aur marketplace discovery on karein</b><span>Website link WhatsApp aur social par share karein, aur AllCoaching marketplace listing on rakhein taaki naye students aapko dhoondh sakein, sirf aapke share par dependency na rahe.</span></li></ol>"
   },
   {
    "id": "ch5",
@@ -85,7 +85,7 @@
    "id": "ch8",
    "h2": "Website ko Google aur AI search me kaise laaye.",
    "toc": "Website ko Google aur AI search me kaise laaye",
-   "html": "<p>2026 me students sirf Google par nahi, AI answer-engines (ChatGPT, Perplexity, Gemini) par bhi teachers dhoondte hain. Apni coaching website ko in dono me laane ke liye teen cheezein matter karti hain. <strong>Pehla, clear aur specific content</strong>, \"NEET biology Hindi me droppers ke liye\" ek generic \"best coaching\" se behtar surface hota hai. <strong>Doosra, honest, structured information</strong>, courses, fees aur FAQ saaf likhe ho.</p>\n      <p>Teesra, domain authority. Ek naye solo domain ko Google aur AI engines ka bharosa jeetne me mahine ya saal lagte hain, isliye pages par clear, specific content rakhiye aur marketplace listing ko ek extra raasta samjhiye. Iss par detail me <a href=\"https://allcoaching.in/blog/seo-strategies-for-online-course-creators\">online courses ke liye SEO strategies</a> padhein, par yaad rakhein, technology aapka bottleneck nahi honi chahiye, discovery hai.</p>"
+   "html": "<p>2026 me students sirf Google par nahi, AI answer-engines (ChatGPT, Perplexity, Gemini) par bhi teachers dhoondte hain. Apni coaching website ko in dono me laane ke liye teen cheezein matter karti hain. <strong>Pehla, clear aur specific content</strong>, \"NEET biology Hindi me droppers ke liye\" ek generic \"best coaching\" se behtar surface hota hai. <strong>Doosra, honest, structured information</strong>, courses, fees aur FAQ saaf likhe ho.</p>\n      {{fig:_library/domain|AllCoaching studio domain page: www.demoacademy.example with the DNS records to add at the registrar|Your own domain: add the DNS records shown at your registrar and the academy goes live on it.}}\n      <p>Teesra, domain authority. Ek naye solo domain ko Google aur AI engines ka bharosa jeetne me mahine ya saal lagte hain, isliye pages par clear, specific content rakhiye aur marketplace listing ko ek extra raasta samjhiye. Iss par detail me <a href=\"https://allcoaching.in/blog/seo-strategies-for-online-course-creators\">online courses ke liye SEO strategies</a> padhein, par yaad rakhein, technology aapka bottleneck nahi honi chahiye, discovery hai.</p>"
   },
   {
    "id": "conclusion",
@@ -282,5 +282,6 @@
     "Website link WhatsApp aur social par share karein, aur AllCoaching marketplace listing on rakhein taaki naye students aapko dhoondh sakein."
    ]
   ]
- }
+ },
+ "cover_v": "20261204"
 }

@@ -139,7 +139,7 @@ What the AllCoaching built-in live classroom adds, as seen in the studio. Illust
 
 On AllCoaching, every plan includes unlimited live classes on YouTube Live or Zoom through the built-in integrations, plus built-in live classroom hours by plan: Starter, Growth and Pro monthly plans include 20, 50 and 90 hours a month, and the yearly plans 5, 10 and 15 hours a month. So you can keep free classes on YouTube, run doubt sessions on Zoom, and put the paid batch in the built-in room, all from one studio.
 
-Built-in live classroom hours a month by plan. YouTube Live and Zoom classes are unlimited on every plan.
+Batches with attendance: present, late or absent, marked from time in the live class or by hand.
 
 Every plan starts with a 7-day free trial, no card needed. After that, monthly plans take 0% commission, from ₹3,999 a month, or yearly plans start at ₹6,999 a year with a fee per sale; prices exclude GST. The [pricing page](https://allcoaching.in/pricing) lists every plan.
 
@@ -154,6 +154,8 @@ No card needed · Cancel anytime in the trial · Export your data any time
 ## Which to use: free class, paid batch, doubt session or webinar
 
 Use YouTube Live for free public classes and large webinars, Zoom for small sessions where students must speak, and a built-in live room for paid batches; a doubt session can go to Zoom or the built-in room depending on whether it is paid. The table below covers the classes most educators run.
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 | Kind of class | Use | Why |
 | --- | --- | --- |
@@ -171,6 +173,8 @@ A pattern that works for many educators: a free weekly class on YouTube Live bri
 ## How to set up your first live class: 7 steps
 
 Decide the job of the class, check the platform's eligibility and limits, fix sound and light, set up your camera and screen in the app or OBS, set access, do a test run, then go live and file the recording. None of it needs expensive equipment.
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 1. **Decide the job of the class** Write down whether the class is free or paid, how many students you expect and whether they need to speak. Free and large points to YouTube Live, small and interactive to Zoom, paid to a live room that checks enrolment.
 2. **Check eligibility and limits** For YouTube, verify your channel and turn on live streaming at least a day early; mobile streaming has extra requirements. For Zoom, check the meeting length and participant limit of your plan.

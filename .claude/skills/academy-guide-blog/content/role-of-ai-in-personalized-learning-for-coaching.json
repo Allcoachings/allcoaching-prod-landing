@@ -24,7 +24,7 @@
  "category": "Teaching & Content",
  "date_published": "2026-05-22",
  "date_modified": "2026-10-30",
- "cover_alt": "Role of AI in Personalized Learning for Coaching 2026 — AllCoaching 6-layer architecture",
+ "cover_alt": "Role of AI in Personalized Learning for Coaching: cover with the AllCoaching studio app build page and a student app screen",
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -43,7 +43,7 @@
    "id": "ch1",
    "h2": "Personalised learning is a loop — not a content library.",
    "toc": "Personalised learning is a loop",
-   "html": "<p>A bigger content library does not personalise anything. Personalisation happens when a teacher knows what each student does not understand and changes what that student does next. In a batch of 50 that is hard by hand, which is where AI tools can help.</p>\n      <p>The loop has four steps: diagnose, assign practice, re-check, intervene. Every AI feature worth paying for should make one of these steps faster or more accurate.</p>"
+   "html": "<p>A bigger content library does not personalise anything. Personalisation happens when a teacher knows what each student does not understand and changes what that student does next. In a batch of 50 that is hard by hand, which is where AI tools can help.</p>\n      {{fig:_library/student-learn|Student app screens of an academy on AllCoaching: the academy home, a lesson playing and the student library|What students see in your app: your academy home, the lesson player and their library. Shown with a demo academy.}}\n      <p>The loop has four steps: diagnose, assign practice, re-check, intervene. Every AI feature worth paying for should make one of these steps faster or more accurate.</p>"
   },
   {
    "id": "ch2",
@@ -228,5 +228,6 @@
     "Re-test and keep only what improved results."
    ]
   ]
- }
+ },
+ "cover_v": "20261204"
 }

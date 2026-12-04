@@ -27,6 +27,8 @@ How AI can personalise coaching in 2026 — diagnosis, practice, doubt help and 
 
 A bigger content library does not personalise anything. Personalisation happens when a teacher knows what each student does not understand and changes what that student does next. In a batch of 50 that is hard by hand, which is where AI tools can help.
 
+What students see in your app: your academy home, the lesson player and their library. Shown with a demo academy.
+
 The loop has four steps: diagnose, assign practice, re-check, intervene. Every AI feature worth paying for should make one of these steps faster or more accurate.
 
 ## Six places AI can help — mapped to the loop.

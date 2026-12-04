@@ -60,6 +60,8 @@ Koi bhi app ek baar banakar hamesha nahi chalta. Server ka bill har mahine aata 
 
 AllCoaching par aap apni academy khud banate hain: apni website aur domain, apna Android app (iOS Growth aur Pro par, 30 din ke baad), courses, tests, live classes, UPI checkout aur hosting. Monthly Starter ₹3,999, Growth ₹5,999 ya Pro ₹7,999 par 0% commission, ya yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% ya Pro ₹24,999 + 5% per sale. GST alag; payment-gateway charges alag; setup fee nahi. Har plan 7 din ke free trial se shuru hota hai, card nahi chahiye. Lagbhag ₹4 lakh saalana sales se kam par yearly Starter aksar sabse kam padta hai; usse upar monthly plan me zyada bachta hai. App aapke apne Play Console aur App Store account par publish hota hai (Google $25 ek baar, Apple $99 har saal, educator deta hai).
 
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
+
 ## Asli chhupa cost: students kaha se?
 
 App ban jaane se students nahi aate. YouTube, Instagram, Telegram ya WhatsApp par regular content, purane students ke referrals, aur marketplace listing — yeh sab mehnat aur time maangte hain. AllCoaching par aapke courses AllCoaching marketplace app par bhi list ho sakte hain; yeh ek extra channel hai, students ki guarantee nahi.

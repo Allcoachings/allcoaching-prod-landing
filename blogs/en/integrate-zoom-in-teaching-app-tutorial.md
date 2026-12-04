@@ -39,6 +39,8 @@ Many coaching platforms bundle live classes. Before you sign, ask: which live to
 
 The simplest path for most educators: keep courses, payments and students in your own academy, and connect your Zoom account (or use YouTube Live) for the live sessions. Paid students see the class link inside the course; others do not.
 
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
+
 ## Seven layers every live-class setup needs.
 
 1. A live tool (Zoom, YouTube Live or a built-in classroom).
@@ -60,6 +62,8 @@ Building these yourself takes months; on a platform most are built in.
 5. Attach the recording to the course afterwards.
 
 The built-in live classroom has monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly); live classes on YouTube Live or Zoom are unlimited on every plan, subject to your own Zoom plan.
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 ## Is AllCoaching free, or do you pay later?
 

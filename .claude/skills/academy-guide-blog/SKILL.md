@@ -138,6 +138,8 @@ Every post ships a cover + 6–12 in-article figures. The owner rejected the old
 4. Look at every WebP. Fix overlaps, covered content, empty space, unreadable text. Re-render.
 5. Keep the `{{fig:name|alt|caption}}` names; make alt and caption describe the new image. `build_v3_post.py` reads real sizes for width/height.
 
+**Shared library (owner, 2026-12-04, audit item 2).** `figures/_library_build.py` defines 28 real-screen figures (studio panels and student-app phone trios) rendered once into `assets/blog/_library/`; `figures/_library_meta.json` holds each one's alt, caption and topic tags. Use them as `{{fig:_library/<name>|alt|caption}}` when a post has no figure set of its own. Every older post now has a dark real-screen cover (`cover_v` in the content JSON cache-busts it, because images are cached for a year) and 1–3 library figures. Old SVG figures that printed our own plans, prices, seats or iOS rules inside the image were removed (an image cannot be read by `facts_check.py`); their decision guides became HTML tables. Never put a plan, price, seat count or iOS rule inside an image: write it in the text or a table.
+
 ---
 
 ## 6. Eligible for every search surface (per-post checklist)

@@ -87,7 +87,7 @@ The table below runs the same formula for three illustrative prices and three ba
 | ₹2,999 | ₹1,23,697 of ₹1,49,950 sales · Starter yearly | ₹5,31,178 of ₹5,99,800 sales · Starter monthly | ₹14,12,884 of ₹14,99,500 sales · Starter monthly |
 | ₹7,999 | ₹3,46,616 of ₹3,99,950 sales · Growth yearly | ₹15,11,178 of ₹15,99,800 sales · Starter monthly | ₹38,62,884 of ₹39,99,500 sales · Starter monthly |
 
-The same worked table as a graphic. Illustrative, before income tax.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 Two things stand out: 200 students at ₹999 bring in more than 50 at ₹2,999, and the fixed plan cost matters most at small numbers. Your plan choice also changes with sales. Before GST, yearly Starter (₹6,999 + 10%) costs least below about ₹2.4 lakh of yearly sales, yearly Growth (₹12,999 + 7.5%) up to about ₹4.7 lakh, and above that a monthly plan at 0% commission (Starter ₹3,999 a month) costs least, and every sale is 100% yours. With 18% GST on the plan counted, as in this table, the move to monthly comes a little later. Pro (₹7,999 a month) is also 0% commission and adds 4K video and more storage. No plan has a sales limit. The [pricing page](https://allcoaching.in/pricing) lists each plan.
 
@@ -237,6 +237,8 @@ Countdown timers that reset. "Last day" offers every week. Made-up original pric
 
 The most common course pricing mistake is copying a competitor's price without knowing your own take-home.
 
+Course settings: price, MRP and GST, status and banner for one course.
+
 Five pricing habits that cost educators money, and the fix for each.
 
 When we look at academies that struggle to earn despite steady enrolments, the cause is often a price set in the first month and never revisited, with fees and live hours never added up. Decide now whether your price includes GST, and review it after every batch.
@@ -249,7 +251,7 @@ The plan you choose sets the platform-fee line in the calculator. The monthly pl
 
 We built AllCoaching so the educator, not the platform, decides the price. For the full journey from course to first sale, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india) and our guide to [building a course landing page](https://allcoaching.in/blog/how-to-create-landing-page-for-online-course).
 
-AllCoaching Studio preview · sample data.
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 ## Glossary
 

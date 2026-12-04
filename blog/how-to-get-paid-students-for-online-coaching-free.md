@@ -46,6 +46,8 @@ This guide covers the nine free channels, a weekly routine, and the free-to-paid
 
 The nine free ways to get students online are YouTube, Instagram, a WhatsApp channel, Telegram, free sample lessons and live classes, SEO course pages and a blog, Google Business Profile, referrals and collaborations, and answers on Quora and Reddit. Each one has a different job, and all of them should end on the same course page.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 Nine channels, one destination. Logos belong to their owners.
 
 | Channel | Best at | Where the link goes |
@@ -65,6 +67,8 @@ You do not need all nine. A NEET biology teacher might start with YouTube, a Wha
 ## 1. YouTube: search-led videos, Shorts and one pinned link
 
 **On YouTube, make videos that answer the exact questions students type, cut Shorts from them, and pin one comment that links to your free lesson or course page.** Search-led videos keep getting found long after the upload day, which is what makes YouTube the strongest free channel for most exam educators.
+
+The video library: every lecture with its course, length and views. Sample data.
 
 "YouTube's system prioritizes three key elements for best results."
 
@@ -173,6 +177,8 @@ Mention who you are in one line ("I teach JEE physics online"). That is enough; 
 ## How do you turn free followers into paid students?
 
 Turn followers into paid students with a ladder: free video, then free notes through a lead form, then a free live class, then a paid course at an honest early-bird price, then the next course or a test series. Each free step earns the right to make the next offer.
+
+Discount codes: a percentage or amount, which courses it applies to, and how often it can be used.
 
 The ladder from a free video to a repeat buyer. Illustrative numbers, not a benchmark or a promise.
 

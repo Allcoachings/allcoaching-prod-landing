@@ -48,6 +48,8 @@ The first one or two are table stakes; any platform can host a video. **The diff
 
 JEE is a particular kind of exam, and that particularity is why structure matters more here than in lighter subjects. The [Joint Entrance Examination](https://en.wikipedia.org/wiki/Joint_Entrance_Examination) tests Physics, Chemistry and Maths through **multi-concept, numerical problem-solving**, and it splits into JEE Main and the markedly harder JEE Advanced for the IITs. A student does not crack it by watching concepts explained; they crack it by solving thousands of problems under exam conditions and learning where they go wrong.
 
+The test as a student sees it: countdown timer, question palette and marks for each question.
+
 That has a direct implication for the platform. A flat playlist of lectures, however good, leaves the aspirant exactly where they were — informed but untested. **What JEE preparation needs is a path: concept, then worked example, then graded problem set, then full mock with a rank, then targeted revision of weak topics.** A platform that supports that progression matches how the exam is actually beaten. One that only streams video is asking the student to assemble the hard part themselves. For the practice layer specifically, the mechanics are covered in [how to create interactive mock tests online](https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online), and at scale in the [AI-based mock test generator for Indian exams](https://allcoaching.in/blog/ai-based-mock-test-generator-for-indian-exams).
 
 Question Often Asked
@@ -82,6 +84,8 @@ Once the platform choice is made, starting is fast. This is the exact sequence f
 ## Beyond lectures: problem sets and ranks.
 
 The most common mistake a new JEE educator makes is shipping only lecture videos. Lectures matter, but on their own they are a weak paid product, because free explanations flood YouTube. The value — and the consistent revenue — is in the practice layer that the exam actually rewards. Here is how a lectures-only offering compares with a complete one:
+
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
 | Offering | Lectures only | Complete study path | Why it matters |
 | --- | --- | --- | --- |

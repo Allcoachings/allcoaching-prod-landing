@@ -27,6 +27,8 @@ A teacher's most valuable asset is the one skill they rarely monetise beyond a s
 
 A school teacher can absolutely earn a side income from online coaching in 2026 — but the honest framing matters more than the yes. The question is not "can I earn extra?" It is this: **why is teaching, the one skill you have spent years perfecting, the only asset you have never been paid for beyond a fixed monthly salary?** A salary rents your skill to one employer at a fixed rate. An owned coaching income lets the same skill earn from many students, on your own terms.
 
+Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
+
 This is not a pitch to abandon your job. It is a reframe of what your teaching actually is — not just a duty you perform from nine to three, but a marketable asset that currently has exactly one customer. As a structural pattern, the teachers who build the most durable side income are the ones who stop seeing online coaching as a risky "hustle" and start seeing it as a second, owned source of financial security built on what they already do best.
 
 The rest of this guide is the practical and honest path: what is realistic, what you do not need, the step-by-step, and how to keep it sustainable and compliant alongside your school job. It is the same distribution-first logic behind [starting an online academy in five steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps) — just scaled to a teacher's spare hours.
@@ -79,6 +81,8 @@ This is the exact sequence that takes a working teacher from idea to first paid 
 ## Models that fit a working teacher.
 
 The right model is the one that fits the hours you actually have. A full-time teacher does not have unlimited evenings, so choose by time cost, not by what looks impressive:
+
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
 
 | Model | Time cost | Income shape | Best for |
 | --- | --- | --- | --- |

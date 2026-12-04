@@ -44,6 +44,8 @@ This guide is the map. Where a channel deserves a full playbook, we link to it: 
 
 Before any channel, a coaching institute needs three things it owns: an academy website on its own domain, one clear course page per batch, and tracking codes (Meta Pixel, Google Tag Manager and Google Search Console) so every visit and payment can be counted. Without them, every reel, search result and ad points at nothing you control.
 
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
+
 ### 1. An academy website on your own domain
 
 Your domain, such as youracademy.in, is the address you print on banners, say at the end of every YouTube lesson and put in your Instagram bio. It stays yours if you change tools, and every page you publish on it adds to your search presence over time. A link to a PDF, a Google Form or someone else's app page does none of that. If you are not sure what belongs on the site, start with [what an online academy is](https://allcoaching.in/blog/what-is-an-online-academy).
@@ -73,6 +75,8 @@ No card needed · Cancel anytime in the trial · Your data stays exportable
 ## How to promote a coaching institute online without ads: the organic channels
 
 The organic channels for a coaching institute are Google Search (SEO), Google Business Profile for a physical centre, YouTube, Instagram Reels, WhatsApp, Telegram, a blog with free notes, and genuine results and reviews. They cost time rather than ad money, take weeks to months to build, and keep working after you stop posting. Pick the two that suit your students and do them every week before adding more.
+
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
 Eight organic channels. Two done every week beat eight done once. Logos belong to their owners.
 
@@ -157,6 +161,8 @@ Both platforms reject misleading promises. Google's misrepresentation policy doe
 ## Turn attention into enrolments: course page, free demo class, counselling and UPI checkout
 
 Conversion is the path from "this teacher looks good" to a paid enrolment, and for a coaching institute it usually has five steps: see, visit the course page, try a free demo class, ask a question, and pay by UPI or card. Most marketing money is lost after the click, not before it.
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 Five steps to a paid enrolment, and the four places students most often drop off.
 

@@ -68,6 +68,8 @@ Ek brochure-type website ke liye theek hai, par coaching ke liye usme **course d
 
 Yeh woh exact flow hai jo aapko zero se ek live, branded coaching website tak le jaata hai, kuch clicks me, bina coding ya developer ke:
 
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
+
 1. **Studio kholein (mobile OTP se, 30 sec)** studio.allcoaching.in par jaakar apne mobile number aur OTP se sign up karein. No coding, no card, 7 din ka free trial, sirf ek number se shuruaat.
 2. **Apni branding set karein** Apni coaching ka naam, logo, colors aur subject add karein. Yeh aapki website ka branded look ban jaata hai, students ko aapka brand dikhta hai, kisi generic platform ka nahi.
 3. **Courses ya batches add karein** Apne course, batch, ya ek demo lesson daalein, schedule aur description ke saath, taaki website par aate hi student ko clear value dikhe, khaali pages nahi.
@@ -106,6 +108,8 @@ Yahi par ek **marketplace** sabse bada farak laata hai. AllCoaching par aapki ac
 ## Website ko Google aur AI search me kaise laaye.
 
 2026 me students sirf Google par nahi, AI answer-engines (ChatGPT, Perplexity, Gemini) par bhi teachers dhoondte hain. Apni coaching website ko in dono me laane ke liye teen cheezein matter karti hain. **Pehla, clear aur specific content**, "NEET biology Hindi me droppers ke liye" ek generic "best coaching" se behtar surface hota hai. **Doosra, honest, structured information**, courses, fees aur FAQ saaf likhe ho.
+
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 Teesra, domain authority. Ek naye solo domain ko Google aur AI engines ka bharosa jeetne me mahine ya saal lagte hain, isliye pages par clear, specific content rakhiye aur marketplace listing ko ek extra raasta samjhiye. Iss par detail me [online courses ke liye SEO strategies](https://allcoaching.in/blog/seo-strategies-for-online-course-creators) padhein, par yaad rakhein, technology aapka bottleneck nahi honi chahiye, discovery hai.
 

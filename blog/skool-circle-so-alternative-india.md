@@ -32,7 +32,12 @@ Skool and Circle.so both price in US dollars. Skool charges US$9 a month plus a 
 
 Before you compare platforms, decide what your members are buying. A NEET aspirant paying ₹499 a month usually wants the next live class, a doubt answered and a test that shows progress. A business-skills group may want the conversation itself. The platform follows from that.
 
-Pick the row that sounds like you. The rest of this guide explains each choice.
+| If you | Pick | Why |
+| --- | --- | --- |
+| A study batch with live classes, tests and notes | **AllCoaching** | Own app and domain, unlimited live classes, UPI checkout; 0% commission monthly from ₹3,999, or ₹6,999/yr + 10% |
+| Course plus community, priced in rupees | **TagMango** | Basic: no fixed fee + 10%, up to 200 students; domain setup ₹24,999/yr |
+| A gamified discussion feed is the product | **Skool (stay)** | US$9 a month + 10% (Hobby) or US$99 + 2.9% (Pro) |
+| A large branded hub with events | **Circle.so (stay)** | From US$89 a month on annual billing, taxes excluded |
 
 If you are not sure yet, the next sections show how we compared the options and what each one is good at.
 
@@ -75,7 +80,7 @@ Yes, as support around the main work. Members asking each other questions and sh
 
 For NEET, JEE, SSC or UPSC aspirants, the thing that keeps them going for months is usually a fixed weekly rhythm: a live class, a place to clear doubts, and a test that answers "am I improving?" That is closer to a coaching batch than to a social feed. Our guide on [reducing student dropout in online coaching](https://allcoaching.in/blog/reduce-student-dropout-online-coaching-india) covers how to build that rhythm.
 
-Whatever you choose, the goal is the same: members who show up every week and can see their progress.
+Doubts: every student question is tied to the lesson and the minute in the video, with an Answer button.
 
 ## 4 options for a paid study community in India, compared fairly
 
@@ -171,7 +176,7 @@ Best for
 
 Larger communities and membership businesses that want a polished hub with events.
 
-Rupee plans are drawn as bars. US-dollar prices are shown as published, not converted.
+Course settings: price, MRP and GST, status and banner for one course.
 
 ## Skool vs Circle.so vs Indian alternatives: side-by-side table
 
@@ -191,9 +196,9 @@ If you are also weighing course platforms rather than community tools, see our [
 
 ## What a paid study group costs as it grows
 
-Most community platforms combine a plan price with a percentage, so the total depends on your sales. The chart adds each published rupee plan to its published fee at five sales levels and picks the lowest-cost plan at each level. Skool and Circle.so are not on the chart because they price in US dollars, and we do not convert currencies.
+Most community platforms combine a plan price with a percentage, so the total depends on your sales. The table adds each published rupee plan to its published fee at five sales levels and picks the lowest-cost plan at each level. Skool and Circle.so are not on the table because they price in US dollars, and we do not convert currencies.
 
-Before GST. TagMango is shown twice: plans only, and with the ₹24,999 a year Freedom Setup it requires for a custom domain.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | TagMango | TagMango + domain |
 | --- | --- | --- | --- |
@@ -203,7 +208,7 @@ Before GST. TagMango is shown twice: plans only, and with the ₹24,999 a year F
 | ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹74,999 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹1,00,000 | ₹1,24,999 |
 
-**The honest reading:** on plan price and commission alone, TagMango Basic costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no fixed fee; note that Basic is capped at 200 students. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. If you want your group on your own domain, TagMango's Freedom Setup adds ₹24,999 a year, and at that point AllCoaching costs less at every level in the chart.
+**The honest reading:** on plan price and commission alone, TagMango Basic costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no fixed fee; note that Basic is capped at 200 students. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. If you want your group on your own domain, TagMango's Freedom Setup adds ₹24,999 a year, and at that point AllCoaching costs less at every level in the table.
 
 For the dollar platforms, compare in their own terms. A group of 100 members paying ₹499 a month brings in about ₹50,000 a month (illustrative). On Skool Hobby, the 10% fee on that is the same rate as AllCoaching Starter, plus US$9 a month for the plan; on Skool Pro the fee drops to 2.9% and the plan rises to US$99 a month. On an AllCoaching monthly plan the fee is 0%, from ₹3,999 a month plus GST. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own rupee numbers.
 

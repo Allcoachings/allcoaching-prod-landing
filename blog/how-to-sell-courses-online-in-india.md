@@ -31,6 +31,8 @@ This guide is the whole path in eight steps, with examples from exam and skill t
 
 Selling your first online course in India takes eight steps: pick the course, validate demand, record a minimum course, set the price, build the course page, turn on UPI checkout, launch to your warm audience, and use the first buyers to grow the next batch. Done in order, many educators can get through them in four to six weeks (illustrative).
 
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
+
 Eight steps, in order. Timeline and prices are illustrative.
 
 1. **Pick a course people already ask for** Choose one exam or skill topic students repeatedly ask you about and write it as one outcome, for one buyer, in one language.
@@ -95,6 +97,8 @@ Send your one-sentence offer to five students who fit it and ask: "Would you pay
 
 **A minimum course is the smallest complete course that fully delivers your one promise: a free demo lesson, 8 to 12 focused video lessons, PDF notes and a short test.** It is small in scope, never unfinished in substance.
 
+Courses in the studio: each card shows its status, students, revenue and price. Sample data.
+
 An illustrative minimum course for SSC CGL Percentage in Hindi.
 
 ### Outline before you record
@@ -116,8 +120,6 @@ When educators set up an academy with us, the slowest step is rarely the technol
 ## Step 4: How to price your first online course
 
 **Price your first course against the result it gives and the student's other options, not against the hours you spent recording.** Then work backwards from your first ₹10,000 to see how many buyers you need.
-
-Three illustrative routes to ₹10,000 in sales, before fees and taxes.
 
 ### Build a small price ladder
 
@@ -172,6 +174,8 @@ One note on records: course income is taxable income, and GST rules depend on yo
 ## Step 7: Launch to your warm audience on WhatsApp, YouTube and Instagram
 
 **Your first buyers will almost always come from people who already know you: past students, WhatsApp groups, YouTube subscribers and Instagram followers.** Plan a one-week launch for them before you spend anything on ads.
+
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
 An illustrative launch week. Logos belong to their owners.
 
@@ -255,8 +259,6 @@ Website on your own domain, your own Android app, unlimited live classes and UPI
 [Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
 No card needed · Cancel anytime in the trial · Your data stays exportable
-
-Studio preview · sample data. 0% commission on every monthly plan, from ₹3,999 a month plus GST, after the 7-day trial.
 
 ## Mistakes that stop the first sale
 

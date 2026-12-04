@@ -82,6 +82,8 @@ A ₹30,000 course fee kept at the same sticker price after registration is **�
 
 Input tax credit is the mechanism by which GST stops being a cost and becomes a pass-through. A registered institute on the regular scheme can **set off the GST it has already paid on business inputs against the GST it collects on fees**, and pay the government only the difference. This is not a concession or a scheme to apply for — it is how the tax is designed to work. The reason so many coaching institutes fail to benefit is not that they are ineligible; it is that credit requires paperwork discipline they never set up.
 
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+
 For a coaching institute, the claimable inputs are more numerous than owners expect. Commercial rent carries GST. So do software and platform subscriptions, the interactive panel and projectors, computers and tablets, furniture for a new classroom, printing of study material, the security and housekeeping contracts, professional fees, and the advertising you buy before admission season. In a sector where [digital marketing for coaching institutes](https://allcoaching.in/blog/digital-marketing-strategies-for-coaching-institutes-india) is often the second-largest line after rent, the GST on ad spend alone is usually worth more than the effort of claiming it.
 
 Typically claimable — with a valid tax invoice carrying your GSTIN
@@ -151,6 +153,8 @@ Two administrative notes that spare institutes avoidable trouble. **E-invoicing 
 ## None of this is hard if the records are clean.
 
 Every difficulty described above collapses into one operational question: **can you produce, on demand, an accurate record of every rupee collected, from which student, in which batch, in which state, on which date?** An institute that can answer that in an afternoon has a chartered accountant's engagement that takes hours. An institute reconstructing a year from a cash register, three WhatsApp groups and a UPI history has one that takes weeks and still ends in estimates. The tax is the same in both cases; the cost, the stress and the exposure are not.
+
+The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
 
 This is the honest place to describe what a platform does and does not do. On [AllCoaching](https://studio.allcoaching.in/), every fee runs through a proper checkout, so you get exportable records of each collection and settlement statements — student, batch, amount, date, all retrievable rather than remembered. For an institute with several teachers, the multi-teacher setup keeps batch ownership visible in the same records, which matters when revenue has to be attributed accurately; the mechanics of that are in [multi-teacher coaching platform revenue share](https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share), and the general case for structured collection in [automated fee management software for teachers](https://allcoaching.in/blog/automated-fee-management-software-for-teachers).
 

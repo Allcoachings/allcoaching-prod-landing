@@ -27,6 +27,8 @@ UPI is **zero-MDR by NPCI mandate** — but most Indian course sellers still pay
 
 **"Which is the best UPI payment gateway for online courses in India?"** The question, as commonly asked, is the wrong question. UPI itself is not a gateway — it is a real-time bank-to-bank rail operated by the [National Payments Corporation of India](https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India) (NPCI). The "gateway" is the merchant-facing aggregator (Razorpay, Cashfree, PhonePe Business, Paytm, Instamojo, Stripe India, and a few others) that sits between your students' UPI app and your bank account. Comparing gateways purely on "UPI cost" misses the actual money — which is the stack of charges layered on top of the rail.
 
+Transactions: every order with its payment method, status and what reaches you. Sample data.
+
 The technical reality is that UPI person-to-merchant (P2M) bank-to-bank transactions in India have been **zero-MDR since January 2020** — the charge was removed for BHIM-UPI and RuPay debit transactions through amendments to Section 10A of the Payments and Settlement Systems Act, 2007 and Section 269SU of the Income-tax Act, 1961[2]. The Indian government reimburses banks for UPI infrastructure costs through annual budgetary allocations. Yet a course seller on a standalone Razorpay account in 2026 will still see a 2% gateway charge on every UPI transaction. The 2% is not the NPCI MDR — it is Razorpay's platform fee, which is what they charge regardless of the rail. Same for Cashfree, PhonePe Business, Paytm Business, and most other aggregators.
 
 So the right question is not "which UPI gateway is best?" It is: what does my actual all-in payment stack cost on this platform, and what could it cost on an alternative architecture? Once you reframe like that, the answer reorganises around stack economics — gateway plus GST invoicing plus refund handling plus reconciliation plus settlement timing plus accountant overhead — rather than a single "MDR percentage" number that hides the real cost. This guide walks through the 2026 honest landscape and where an [integrated academy platform like AllCoaching](https://allcoaching.in/pricing) fits — and where it does not.
@@ -165,6 +167,8 @@ If your annual revenue is under ₹20 lakh and you're not GST-registered, items 
 ## The integrated alternative — AllCoaching's UPI position.
 
 [AllCoaching](https://allcoaching.in) is not a payment gateway. It is an academy platform with UPI and card checkout built in through Razorpay, so you do not integrate a gateway yourself. Here is what that does and does not cover — honestly:
+
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 Included · Checkout
 

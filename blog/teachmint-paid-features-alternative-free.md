@@ -32,7 +32,12 @@ We are AllCoaching, so read this knowing who wrote it. AllCoaching is not free e
 
 If you want Teachmint-style paid features without paying upfront, pick by how you want to pay once students start buying.
 
-Pick the row that sounds like you. The sections below explain the catch in each.
+| If you | Pick | Why |
+| --- | --- | --- |
+| Own website and app, with a free trial first | **AllCoaching** | 7 days free, no card; then 0% commission monthly from ₹3,999, or ₹6,999/yr + 10% |
+| Pay nothing until students pay | **Exly Starter** | No upfront fee, 10% commission; app and website are add-ons |
+| Zero cost, testing a first batch | **Free tools** | YouTube, Google Forms, WhatsApp; fees collected by hand |
+| A smart classroom device for a school | **Teachmint** | Leads with Teachmint X; price not listed, book a demo |
 
 Every option has a catch. Trials end, commission plans take a share of each sale, add-ons cost extra, and free tools leave you to collect fees by hand. The rest of this guide shows each catch with the numbers.
 
@@ -63,8 +68,6 @@ We could not confirm it either way. The Teachmint pages we could load list no pl
 That matters for this comparison. Because Teachmint publishes no plan, we cannot say which of its features are paid. What we can do is show what the common paid features (own app, own website, live classes, tests, payments) cost elsewhere, and what you can get free.
 
 If you run a school or a classroom and want a smart-board device, Teachmint is built for that, and none of the options below is a like-for-like replacement.
-
-Free tools work, but you run five of them. An academy platform puts them in one login.
 
 ## 6 ways to get Teachmint-style features free or with no upfront fee
 
@@ -204,7 +207,7 @@ Best for
 
 A teacher testing demand with a first batch before paying for anything.
 
-Lowest plan on each official site, per year. Commission or fee shown under each bar.
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 ## Teachmint alternatives: side-by-side table
 
@@ -223,9 +226,9 @@ For our plan-by-plan page against Teachmint, see [AllCoaching vs Teachmint](http
 
 ## What "free to start" costs once you sell
 
-We cannot chart Teachmint, because it lists no price. The chart shows what the options with published prices cost at five sales levels, taking the lowest-cost plan each time.
+We cannot table Teachmint, because it lists no price. The table shows what the options with published prices cost at five sales levels, taking the lowest-cost plan each time.
 
-Before GST and before add-ons. Exly's line does not include its paid app or custom website add-ons.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Learnyst | Classplus |
 | --- | --- | --- | --- | --- |
@@ -235,9 +238,9 @@ Before GST and before add-ons. Exly's line does not include its paid app or cust
 | ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹77,000 | ₹29,999 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹90,000 | ₹97,188 | ₹29,999 |
 
-**The honest reading:** if you only need a storefront, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, by at most ₹6,999, because it has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. TagMango Basic takes the same 10% as Exly Starter, within its 200-student cap. Classplus is on the chart because many teachers compare it with Teachmint: its listed ₹29,999 a year has no free start on its pricing page, and it is lower than AllCoaching only above about ₹2.3 lakh of sales a year.
+**The honest reading:** if you only need a storefront, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, by at most ₹6,999, because it has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. TagMango Basic takes the same 10% as Exly Starter, within its 200-student cap. Classplus is on the table because many teachers compare it with Teachmint: its listed ₹29,999 a year has no free start on its pricing page, and it is lower than AllCoaching only above about ₹2.3 lakh of sales a year.
 
-The picture changes if you want the features people usually mean by "paid": your own app and your own website. On Exly, those are add-ons from ₹60,000 a year each; on TagMango, a custom domain is ₹24,999 a year and branded apps are a ₹74,999 setup. Every AllCoaching plan already includes both. Learnyst's Launcher costs more than AllCoaching at every level on the chart. Run your own numbers in our [plan finder](https://allcoaching.in/pricing#finder).
+The picture changes if you want the features people usually mean by "paid": your own app and your own website. On Exly, those are add-ons from ₹60,000 a year each; on TagMango, a custom domain is ₹24,999 a year and branded apps are a ₹74,999 setup. Every AllCoaching plan already includes both. Learnyst's Launcher costs more than AllCoaching at every level on the table. Run your own numbers in our [plan finder](https://allcoaching.in/pricing#finder).
 
 Build your own academy. Try it free for 7 days.
 
@@ -272,6 +275,8 @@ Teachmint's classroom device is aimed at you. Ask Teachmint for a written quote 
 ## How to move from Teachmint or free tools to your own academy
 
 The safe way to move is to build first and move students batch by batch. Current students keep using what they have until their batch ends.
+
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
 Build inside the free trial, so you only pay once you are sure.
 

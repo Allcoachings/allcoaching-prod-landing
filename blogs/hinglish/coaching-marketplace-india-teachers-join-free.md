@@ -27,6 +27,8 @@ Coaching marketplace par listing se students mil sakte hain? Honest jawab: listi
 
 Bahut se teachers poochhte hain "free coaching app kaise banayein". Sahi sawaal thoda alag hai: **students kahan se aayenge, aur jo aayenge woh kiske rahenge?** App banana ab mushkil nahi — ready platforms par bina coding ban jaata hai. Mushkil hai students tak pahunchna.
 
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
+
 Isliye is guide me hum do cheezein alag rakhenge: apni academy (website + app), jo aapka ghar hai; aur marketplace listing, jo ek extra darwaza hai jaha naye students aapko dhoondh sakte hain.
 
 Strategic Definition
@@ -90,6 +92,8 @@ Ek shared marketplace me jitne zyada achhe educators hote hain, utne zyada stude
 ## AllCoaching — apni academy plus marketplace listing.
 
 AllCoaching ek LMS hai jo aap khud banate ho, coaching ke liye Shopify jaisa: signup, plan chuniye, course upload kariye, domain connect kariye aur bechna shuru. Har plan me:
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 - Apni website (free.allcoaching.in address ya apna domain) aur apna Android app; iOS app Growth aur Pro par, 30 din ke baad — aapke apne developer accounts par.
 - Courses, tests, PDF notes, YouTube Live ya Zoom par unlimited live classes, plus built-in live classroom ke monthly hours.

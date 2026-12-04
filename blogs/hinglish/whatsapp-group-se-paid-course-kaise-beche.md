@@ -55,6 +55,8 @@ Question Often Asked
 
 Shift ko "ya WhatsApp ya app" ki tarah sochna sabse badi galti hai. Sahi mental model ek **funnel** hai. WhatsApp top-of-funnel hai, jaha aap free clips, doubt-solving, status aur announcements ke through trust aur reach banate hain, kyunki yeh wahi jagah hai jaha students aur parents already hain. App bottom-of-funnel hai, jaha serious students structure, automation aur depth ke liye paisa dete hain, aur payment-to-access aapke control me automatic chalta hai.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 Iss model me WhatsApp band karna utna hi bewakoofi hai jitna apna sabse bharosemand channel tod dena. Aap free notes ke teasers daalte rahein, doubt clips bhejte rahein, parents ke sawaal answer karte rahein, woh aapka trust engine hai. Lekin har message ab ek **clear destination** ki taraf ishaara karta hai: aapka owned app, jaha paid content aur payment rehta hai. Yeh wahi distribution-first soch hai jo [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) ke peeche hai. Yeh same shift Telegram teachers ke liye bhi kaam karti hai, jise hum [Telegram channel se paid app par kaise jaaye](https://allcoaching.in/blogs/hinglish/telegram-channel-se-paid-app-kaise-jaye) me detail me dekhte hain.
 
 > WhatsApp par aap content bhejte hain. App par aap ek business chalate hain. Pehla messaging hai, doosra automated revenue.
@@ -85,6 +87,8 @@ Yeh woh exact sequence hai jo shift ko safe banata hai, koi reach ya trust loss 
 ## Kya WhatsApp par rakhein, kya app par le jaaye.
 
 Shift ki sabse common galti hai: ya to sab kuch WhatsApp par manual rakhna (leakage aur thakaan), ya WhatsApp achanak band kar dena (reach aur trust gaya). Sahi line clear hai:
+
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
 
 | Kaam | WhatsApp (free) | Owned app | Kyun |
 | --- | --- | --- | --- |

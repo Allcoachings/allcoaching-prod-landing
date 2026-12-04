@@ -27,6 +27,8 @@ Generative Engine Optimization · Structured Data · Entity Authority · Answer 
 
 Students increasingly ask an AI assistant "best online physics teacher for NEET in Hindi" instead of scrolling ten blue links. The answer quotes a few sources, often without a click. Classic SEO still matters, because many AI answers draw on pages that already rank, but being quoted needs pages that are easy to parse, clearly attributed and directly answer the question.
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 ## Six layers of an AI-readable coaching website.
 
 1. **Structured data:** schema.org JSON-LD for Organization, Person, Course, FAQPage, Article and BreadcrumbList.
@@ -61,6 +63,8 @@ AI engines tend to cite sources that are already recognised: mentioned on other 
 ## Where to put your effort.
 
 If you already have a site, add the six layers first; they are mostly a few days of work. If you are starting from nothing, choose a platform that gives you your own website on your own domain, so every course page, FAQ and blog post builds your brand rather than someone else’s. On AllCoaching you get your own website (page builder up to 100 pages, blog up to 300 posts), your own domain, plugins for Google Analytics, Tag Manager and Meta Pixel, and a listing on the AllCoaching marketplace app as an extra channel. Check what structured data and settings any platform exposes before you rely on it.
+
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 ## A 14-day playbook.
 

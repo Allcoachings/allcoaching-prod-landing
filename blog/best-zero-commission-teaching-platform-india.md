@@ -32,7 +32,12 @@ Every competitor price below comes from that company's own pricing page, linked 
 
 The best zero-commission platform depends on your sales. A 0% plan suits an educator whose yearly sales are large enough that a fixed fee costs less than a percentage. Below that level, a low fixed price with a percentage usually costs less.
 
-Pick the row that sounds like you. The rest of this guide shows the numbers.
+| If you | Pick | Why |
+| --- | --- | --- |
+| Your academy is mostly DRM-protected test series | **Learnyst Professional** | 0% fees; ₹8,099/month billed annually (₹97,188/yr), taxes extra |
+| You want 0% with your own website and apps | **AllCoaching monthly** | 0% commission from ₹3,999/month + GST; iOS app on Pro (₹7,999) |
+| You sell to students abroad in dollars | **Kajabi, Thinkific, Teachable** | 0% platform fee plans in US dollars; processing fees apply |
+| You sell less than about ₹4 lakh a year | **AllCoaching Starter** | ₹6,999/yr + 10%; costs less than any 0% plan |
 
 The cost section below shows where each line crosses, using only published prices.
 
@@ -71,7 +76,7 @@ Only above a certain sales level. Below it, the fixed fee of a 0% plan costs mor
 
 On some platforms your own domain and branded app are add-ons. Thinkific's branded app is $199 a month; TagMango's custom domain is ₹24,999 a year and its own-app setup ₹74,999 + GST. Add these before you compare.
 
-Whatever you choose, compare the full yearly cost at your real sales, not the headline percentage.
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 ## Teaching platforms with a 0% fee, and what they cost
 
@@ -235,7 +240,7 @@ Indian educators selling above about ₹4 lakh a year who want 0% with their own
 
 **WordPress plugins.** Tutor LMS (free core, Pro from $199 a year) and LearnDash (bundles from $350) state no fee on sales, but hosting, payment gateway and upkeep are yours to arrange.[9][10] See [cloud LMS vs self-hosted](https://allcoaching.in/blogs/en/cloud-lms-vs-self-hosted-for-coaching).
 
-Yearly price of each platform's lowest 0% (or lowest-commission) plan, before GST; AllCoaching's monthly plans shown as 12 monthly payments.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 ## Zero-commission platforms side by side
 
@@ -255,9 +260,9 @@ For a wider list of LMS options, including those that do not state a fee, see ou
 
 ## Fixed fee vs percentage: which costs less at your sales
 
-A fixed fee costs the same at every sales level; a percentage grows with your sales. The chart adds each published plan price to its published fee at five sales levels, using the lowest-cost plan each time, for the rupee-priced platforms.
+A fixed fee costs the same at every sales level; a percentage grows with your sales. The table adds each published plan price to its published fee at five sales levels, using the lowest-cost plan each time, for the rupee-priced platforms.
 
-Before GST and payment-gateway charges. Kajabi, Thinkific and Teachable are left out because they are priced in US dollars.
+Course settings: price, MRP and GST, status and banner for one course.
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst 0% | Exly Premium | TagMango Ultimate |
 | --- | --- | --- | --- | --- |

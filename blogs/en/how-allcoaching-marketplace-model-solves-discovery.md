@@ -44,6 +44,8 @@ A marketplace is a place where students already browse many educators. When a st
 
 AllCoaching is an LMS you build yourself: your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), courses, tests, PDF notes, live classes on YouTube Live or Zoom plus a built-in live classroom, DRM and watermarking, UPI checkout with automatic payouts, and a listing on the AllCoaching marketplace app. 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
 
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
+
 ## Own academy vs app-only vs marketplace-only.
 
 - **App-only:** full brand, no built-in visitors.

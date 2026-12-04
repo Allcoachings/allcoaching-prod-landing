@@ -32,7 +32,12 @@ We are AllCoaching, and we sell the software for the second path, so read this k
 
 An educator looking for an Adda247 alternative has three real options: stay with a big exam-prep brand, relaunch under your own name, or do both if your contract allows. Staying suits an educator who values reach and a team. Relaunching suits an educator whose students already ask for them by name.
 
-Pick the row that sounds like you.
+| If you | Pick | Why |
+| --- | --- | --- |
+| You want to sell under your own name | **Own academy** | AllCoaching: own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| You want a big audience and a team around you | **Stay at Adda247** | Reach in many languages; educator terms are not published on its website |
+| You want another big brand to sell for you | **Testbook Partner** | Testbook says it handles marketing, promotions and technology; pay not published |
+| You want an audience before you launch | **YouTube first** | Grow under your own name, then open your academy when you are ready |
 
 Whichever you pick, start by reading your contract. It decides what you can take, when you can start, and what you can teach elsewhere.
 
@@ -81,7 +86,7 @@ On your own academy you decide the price of each series and course, and you can 
 
 Educators who start alone often stitch together a live-class app, Drive folders and UPI screenshots. One academy login replaces that from the first day.
 
-Start your own academy in one place, not five.
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 ## 5 Adda247 alternatives for educators, compared fairly
 
@@ -245,6 +250,8 @@ Stay, build a YouTube audience under your own name if your contract allows, and 
 ## How to start your own academy while you still teach for a company
 
 You can prepare your own academy before you decide anything about your role, provided your contract allows it. Build quietly, create fresh material, and launch when you are ready.
+
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 Your method moves with you; the files may not.
 

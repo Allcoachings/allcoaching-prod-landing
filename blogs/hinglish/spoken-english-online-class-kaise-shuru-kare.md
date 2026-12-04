@@ -45,6 +45,8 @@ Doosri badi cheez yeh hai ki learners ab practice aur convenience ke liye pay ka
 
 Bahut log sochte hain ki spoken English online class ke liye ek degree, ek studio aur ek team chahiye. Sach yeh hai ki shuruaat ke liye sirf teen cheezein zaroori hain:
 
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
+
 1. Fluency aur ek clear method
 
 Confident, clear English aur ek repeatable method jisse learner ka confidence aur fluency actually badhe. Yahi aapka core asset hai, jise koi platform replace nahi kar sakta. Degree optional hai, results zaroori hain.
@@ -89,6 +91,8 @@ Yeh woh exact sequence hai jo ek spoken English teacher ko ghar se ek live, paid
 ## Practice aur feedback, lectures se aage.
 
 Sabse badi galti jo naye spoken English educators karte hain woh yeh hai ki woh sirf lecture videos banate hain. Lectures grammar aur vocabulary ke liye accha base dete hain, par spoken English ek skill hai jo bolne se aati hai, sun-ne se nahi. Asli value, aur consistent revenue, practice aur feedback me hai. Yeh raha sahi split:
+
+Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
 
 | Offering | Sirf lectures | Practice-based class | Kyun |
 | --- | --- | --- | --- |

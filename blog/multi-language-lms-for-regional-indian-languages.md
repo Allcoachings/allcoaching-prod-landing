@@ -27,6 +27,8 @@ Indian educators searching for a multi-language LMS are usually **solving the wr
 
 **"Which is the best multi-language LMS for regional Indian languages?"** The question, as commonly asked, is the wrong question. Traditional multi-language LMSes — Moodle, Canvas, Teachable, Thinkific, Graphy, Classplus, and most others — treat "multi-language" as a UI translation problem. They translate the menus, buttons, and system messages into N languages, declare the LMS "multilingual", and leave the educator to translate course content manually and the student to filter by language manually. That solves a problem most Indian regional-language educators don't actually have.
 
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
+
 The actual bottleneck for a Hindi-medium NEET coach in Patna, a Tamil-medium SSC trainer in Madurai, a Telugu-medium UPSC mentor in Vijayawada, or a Marathi-medium board-exam tutor in Nashik is not the LMS interface language. It is **content discovery** — how does a Tamil-preferring NEET aspirant in Coimbatore find a Tamil-medium NEET biology teacher in the first place? Google Search prioritises English-medium content because most of the indexed web is English. YouTube's algorithm prioritises engagement-rich English channels. Personal websites start with no traffic. The structural answer for regional-language educators is not a better translated menu; it is teaching in their language and being visible where students who prefer it already search.
 
 So the right question is not "which multi-language LMS should I pick?" It is — where will students who prefer my language and live in my region actually find me? Once reframed, the answer reorganises around [marketplace architecture](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) rather than container selection. This guide walks through the 22 scheduled Indian languages, NEP 2020's mother-tongue mandate, the honest failure modes of every standalone multi-language LMS option, and how a regional-language educator can be found — with [AllCoaching](https://allcoaching.in) as one way to run the academy.
@@ -140,6 +142,8 @@ Five practices separate genuine regional-language support from a translated menu
 ## Real ₹ math — Tamil-medium NEET educator.
 
 Concrete example. A Tamil-medium NEET biology educator in Coimbatore, ₹12 lakh annual revenue target, 240 students at ₹5,000 each over the academic year. Honest all-in cost on a standalone multi-language LMS path with the typical supporting stack:
+
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
 LMS Hosting + Maintenance
 

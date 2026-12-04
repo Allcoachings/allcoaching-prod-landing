@@ -47,6 +47,8 @@ Video DRM (Digital Rights Management) is any technology that controls how a vide
 
 Before choosing protection, it helps to know what you are actually defending against — and in India, course piracy is overwhelmingly low-tech. Almost nobody is cracking Widevine. The real threats are mundane and human:
 
+PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded.
+
 | How it happens | How common | What stops it | Needs hardware DRM? |
 | --- | --- | --- | --- |
 | Re-sharing a downloaded file | Very common | Access-controlled streaming | No |
@@ -70,6 +72,8 @@ Because the goal is not perfection — it is friction and economics. Protection 
 ## How to block screen recording in a coaching app.
 
 Blocking screen recording in a coaching app is not one setting — what is possible depends entirely on the surface the student is watching on, and the honest answer differs for Android, iOS and the browser. **On Android it can be blocked reliably; on iOS it can only be detected and interrupted; in a browser it cannot be blocked at all.** Any vendor promising a single switch that stops all screen recording everywhere is describing something the operating systems do not permit. Here is what each surface actually allows.
+
+The video library: every lecture with its course, length and views. Sample data.
 
 | Where the student watches | Blockable? | Mechanism | What actually happens |
 | --- | --- | --- | --- |

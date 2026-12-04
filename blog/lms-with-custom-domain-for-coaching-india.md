@@ -128,6 +128,8 @@ There is one case where the order reverses: if you already have a domain — an 
 
 Everything sold to Indian educators as "a website for your coaching" falls into five categories, and they differ far more in what they leave you holding than in what they show on the pricing page. The useful question is never which is best — it is which layers from the list of nine each one supplies, and which it quietly leaves as your problem.
 
+Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
+
 | Category | Examples | What it leaves you holding | Best suited to |
 | --- | --- | --- | --- |
 | Self-hosted WordPress plus an LMS plugin | LearnDash, Tutor LMS, LifterLMS on your own hosting | Hosting, updates, backups, security patches, plugin conflicts, video bandwidth, and a person to fix all of it | Educators with a technical partner and a reason to control everything |
@@ -199,6 +201,8 @@ In our experience watching educators make this decision through 2026, the mistak
 ## The security you cannot see from the address bar.
 
 A padlock in the address bar tells a student exactly one thing: that the connection between their phone and the server is encrypted. It says nothing about whether the lecture behind it can be downloaded, whether the PDF link works for someone who never paid, whether your student list is exportable by you, or whether anyone would notice if it were exported by someone else. **HTTPS is the floor, not the building** — and on a site collecting fees and minors' details, the difference matters legally as well as commercially.
+
+The video library: every lecture with its course, length and views. Sample data.
 
 Six questions separate a secure setup from a decorated one. Ask them of any provider, including us, and treat a vague answer as an answer.
 

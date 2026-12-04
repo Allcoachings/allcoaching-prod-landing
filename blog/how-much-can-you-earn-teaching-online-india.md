@@ -32,7 +32,7 @@ This guide gives you that arithmetic. You will get the formula, a calculator you
 
 **Multiply paying students by the price to get gross sales, take off the platform fee, then subtract your plan price and what you spend on ads and tools; what is left is your take-home before tax.** That is the whole method. Every section below adds detail to one part of it.
 
-Five parts, one number to plan your year on. Method only, not a promise of income.
+The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
 
 1. **Estimate paying students** Write down how many students you can realistically get to pay you in the next 12 months, from your current audience and new students.
 2. **Set your price** Choose the price per student for your main course, batch or test series, based on the outcome it delivers.
@@ -87,8 +87,6 @@ AllCoaching offers both, priced before GST. Yearly plans have a lower fixed pric
 | ₹12 lakh | ₹1,26,999 | ₹1,02,999 | ₹84,999 | **₹47,988** | ₹71,988 | ₹95,988 |
 | ₹25 lakh | ₹2,56,999 | ₹2,00,499 | ₹1,49,999 | **₹47,988** | ₹71,988 | ₹95,988 |
 
-Where each plan becomes the lowest-cost one. Prices exclude GST.
-
 ### The breakevens in one line each
 
 - **Below ₹2.4 lakh** of yearly sales, yearly Starter costs least.
@@ -108,7 +106,7 @@ No. A 0% platform fee only saves money once the fee you would otherwise pay is l
 
 These three educators are illustrative, not real people or averages: an SSC maths educator teaching in Hindi on YouTube, a spoken English coach growing on Instagram, and a small coaching institute moving its batches online. Each uses the plan that costs least at its sales level.
 
-Illustrative, yearly, before GST and income tax.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 ### 1. Exam educator teaching SSC maths in Hindi on YouTube
 
@@ -143,6 +141,8 @@ The practical move for most educators is a ladder: a free demo lesson to earn tr
 ## How can you increase your online teaching income?
 
 **Five levers move online teaching income: price, conversion, repeat courses, test series and live batches.** Change one at a time and compare take-home, not sales, after each batch.
+
+One app for the student: buy the course, join the live class and read the notes. Shown with a demo academy.
 
 Move one lever at a time.
 
@@ -199,8 +199,6 @@ This guide does not give tax advice. Rules, thresholds and schemes change, and y
 ## Where AllCoaching fits
 
 **AllCoaching works like Shopify, for coaching: sign up, choose a plan, upload your course, connect your domain and start selling, while payments, student access, apps and hosting run on their own.** The pricing is published before you sign up, which is what makes the calculator above possible.
-
-Studio preview · sample data.
 
 Every plan starts with a 7-day free trial with no card needed. Build the academy, add a course, and use the calculator with your real price before you choose Starter, Growth or Pro, yearly or monthly. All plans and inclusions are on the [pricing page](https://allcoaching.in/pricing).
 

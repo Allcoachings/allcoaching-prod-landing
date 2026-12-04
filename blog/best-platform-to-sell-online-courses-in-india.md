@@ -104,7 +104,7 @@ The question we hear most often from educators moving to their own academy is no
 | Thinkific (DIY, US dollars) | Start $82 a month billed annually ($109 monthly) | Payment processing (Thinkific Payments at 2.9%) | [thinkific.com/pricing](https://www.thinkific.com/pricing/) |
 | Tutor LMS on WordPress (DIY) | Free core; Pro Individual $199 a year, 1 site; hosting extra | None stated; gateway fees apply | [tutorlms.com/pricing](https://tutorlms.com/pricing/) |
 
-The same nine options as a chart: listed price on the left, fee on each sale on the right. Sources in the table above.
+Course settings: price, MRP and GST, status and banner for one course.
 
 ### What the table does not show
 
@@ -129,7 +129,7 @@ For a deeper look at the own-academy group alone, our guide to the [best LMS for
 | Learnyst | ₹1,07,988 (Professional: 12 × ₹8,999, 0%) | ₹1,07,988 |
 | Teachable (US dollars) | $348 + ₹15,000 (Starter: $29 × 12 + 7.5%) | $828 (Builder: $69 × 12, 0% with Teachable Payments) |
 
-The rupee-priced options from the table as bars. Illustrative, before GST and gateway charges.
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 ### Add the payment gateway on top
 
@@ -143,7 +143,7 @@ On AllCoaching the line between the two billing options sits at about ₹4 lakh 
 
 **Start from where your students come from today: with no audience, a marketplace can find your first buyers; with any audience of your own, sell from your own academy so the students stay with you.** Here is how that plays out for four common educators.
 
-Two questions decide most cases: do you have an audience, and how do you teach? Plan suggestions are illustrative.
+Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
 ### A beginner with a YouTube audience
 
@@ -168,8 +168,6 @@ A marketplace is the honest answer when you have no audience and want to test wh
 ## Selling from your own academy on AllCoaching
 
 AllCoaching is an own-academy platform: you sign up, choose a plan, upload your course, connect your domain and start selling, with your own website, your own Android app on every plan, and an iOS app on Growth and Pro, after 30 days. Students enrol with your academy, pay by UPI or card through Razorpay, and payouts go to your bank automatically.
-
-AllCoaching Studio preview · sample data.
 
 Pricing is published and set up yourself, with no sales call. Every plan starts with a 7-day free trial, no card needed. Monthly plans take 0% commission: Starter ₹3,999, Growth ₹5,999 and Pro ₹7,999 a month. Yearly plans have a lower fixed fee and a fee per sale: Starter ₹6,999 a year + 10%, Growth ₹12,999 + 7.5% and Pro ₹24,999 + 5%. Prices exclude 18% GST, there is no sales limit and no setup fee, and gateway charges on student payments are separate. The [pricing page](https://allcoaching.in/pricing) lists what each plan includes.
 

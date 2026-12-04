@@ -75,7 +75,7 @@ schema_extra:
   operatingSystem: Web, Android, iOS
   description: 'AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes, UPI checkout and a listing on the AllCoaching marketplace app. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).'
   url: https://studio.allcoaching.in/
-  image: https://allcoaching.in/assets/blog/how-to-start-online-upsc-coaching-from-home/cover.webp
+  image: https://allcoaching.in/assets/blog/how-to-start-online-upsc-coaching-from-home/cover.webp?v=20261204
   offers:
   - '@type': Offer
     name: Starter Plan (annual)
@@ -423,7 +423,7 @@ faq:
       </a>
       <a style="text-decoration:none" href="/blogs/hinglish/apna-coaching-app-kaise-banaye-free" class="blog-card" aria-label="Read: Apna Coaching App Kaise Banaye Free">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/apna-coaching-app-kaise-banaye-free/cover.webp" alt="Apna Coaching App Kaise Banaye Free — AllCoaching 2026 Hinglish guide" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/apna-coaching-app-kaise-banaye-free/cover.webp?v=20261204" alt="Apna Coaching App Kaise Banaye Free — AllCoaching 2026 Hinglish guide" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">Founder Guide · Hinglish</span>
@@ -437,7 +437,7 @@ faq:
       </a>
       <a style="text-decoration:none" href="/blogs/hinglish/coaching-marketplace-india-teachers-join-free" class="blog-card" aria-label="Read: Coaching Marketplace India for Teachers">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/coaching-marketplace-india-teachers-join-free/cover.webp" alt="Coaching Marketplace India for Teachers — Free Join Hinglish 2026" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/coaching-marketplace-india-teachers-join-free/cover.webp?v=20261204" alt="Coaching Marketplace India for Teachers — Free Join Hinglish 2026" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">Platform Economics · Hinglish</span>

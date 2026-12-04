@@ -95,6 +95,8 @@ Start narrow. A narrow niche makes every other box easier: your offer is obvious
 
 An online coaching business model is the way your academy earns: live batches, recorded courses, test series, memberships, bundles or mentoring. Most successful academies combine two or three of these, with a low-priced entry offer that leads students to a main offer.
 
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
+
 Six ways an online academy earns. Pick a main offer and one entry offer to start.
 
 | Model | How students pay | Best for | Watch out for |
@@ -121,6 +123,8 @@ Decide now whether your prices include GST, and review prices after every batch.
 ## Box 4: plan the channels students will find you through
 
 Your channels box lists where students first meet you, where they build trust in you and where they pay. For most Indian educators that is free content on YouTube or Instagram, conversations on WhatsApp, a course page on your own website, and later a small paid-ads budget.
+
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
 Where students meet you, and where they pay. Logos belong to their owners.
 
@@ -150,8 +154,6 @@ Here is an illustrative year-one cost sheet for the SSC maths educator from the 
 | Platform fee | Per sale | 10% of each sale on yearly Starter (0% on monthly plans) |
 | Payment gateway charges | Per sale | Assumed 2% of each sale, shown separately |
 
-The same cost sheet as a picture: fixed costs on the left, per-sale costs on the right. Illustrative figures.
-
 ### The lines most plans forget
 
 **GST on your plan.** AllCoaching plan prices exclude GST, so add 18% to the plan line. If you are not GST-registered you cannot claim it back, so it is a real cost.
@@ -163,6 +165,8 @@ The same cost sheet as a picture: fixed costs on the left, per-sale costs on the
 ## Break-even maths: how many students do you need?
 
 Your break-even point is the number of paid enrolments at which what you keep from sales covers your fixed yearly costs.
+
+Discount codes: a percentage or amount, which courses it applies to, and how often it can be used.
 
 The break-even formula
 

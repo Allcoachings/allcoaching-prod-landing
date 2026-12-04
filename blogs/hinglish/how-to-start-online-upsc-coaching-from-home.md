@@ -52,6 +52,8 @@ UPSC mentors ki kamai bahut alag-alag hoti hai aur kisi ki guarantee nahi hai. K
 
 AllCoaching par courses, tests, notes, live classes, checkout, apni website aur Android app har plan me hain; iOS app Growth aur Pro me, 30 din ke baad.
 
+PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded.
+
 ## Pricing — free se premium tak.
 
 1. **Free:** PYQ analysis PDF, weekly editorial ya ek free demo class — bharosa banane ke liye.

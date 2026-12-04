@@ -66,7 +66,7 @@ An academy platform works like Shopify does for shops: sign up, choose a plan, u
 
 **A coaching app budget has eight lines: design and build, app-store accounts, hosting and backend, video and live classes, payments, website and domain, maintenance and updates, and marketing.** Most first quotes price only the first line, so ask every vendor or agency to fill in all eight for a full year.
 
-The eight lines of a coaching app budget. Ask for all of them, for a full year.
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 ### 1. Design and build
 
@@ -134,7 +134,7 @@ It depends on whose developer account the app is published under. If it is your 
 
 **Only some coaching app vendors publish prices, and the ones that do price different things: a full plan, a one-time branded-app setup, a yearly app add-on or a monthly subscription.** The table lists what each official pricing page said when checked on 24 October 2026, with "not stated" where the page gives no figure.
 
-What vendors' own pricing pages say. Not a like-for-like comparison.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 | Vendor | Published price for a branded app | Fee on sales | GST |
 | --- | --- | --- | --- |
@@ -188,7 +188,7 @@ The year-one formula
 
 Here is the same formula for an illustrative academy selling ₹10 lakh of courses in a year on each AllCoaching plan, counting only the plan price and platform fee, before GST. Monthly billing is counted for 12 months. There is no setup fee, and the website and Android app are included on every plan.
 
-Illustrative: plan price plus platform fee at ₹10 lakh of sales, before GST.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Plan | Plan price | Platform fee on ₹10 lakh | Year one (before GST) |
 | --- | --- | --- | --- |
@@ -204,8 +204,6 @@ At low sales the fixed price matters most; as sales grow, the percentage matters
 ## 12 questions to ask a coaching app vendor before you sign
 
 **Ask about money, apps, ownership and support, and get every answer in writing for a full year.** A vague answer is itself useful information.
-
-Twelve questions. Ask each vendor the same ones.
 
 1. What is the price for the first year, and what is the renewal price?
 2. Is there a setup or onboarding fee, and is it refundable?
@@ -263,8 +261,6 @@ Earlier in the journey? Start with the course, not the app. See our guides to [c
 Every plan starts with a 7-day free trial with no card needed. After it, the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take **0% commission**, so you keep 100% of each sale, with no lock-in; Growth and Pro add the iOS app after 30 days, and Pro adds 4K video. The yearly plans (₹6,999, ₹12,999 or ₹24,999) take a 10%, 7.5% or 5% platform fee and include the iOS app. No plan has a sales limit or a setup fee. Prices exclude GST; see the [pricing page](https://allcoaching.in/pricing).
 
 Every plan also includes unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), unlimited video via YouTube, UPI and card checkout with automatic Razorpay payouts, Meta Pixel, Google Tag Manager and free themes.
-
-AllCoaching Studio preview · sample data. Logos belong to their owners.
 
 We built it this way because the story we hear most is an educator who paid for an app and had nothing left for marketing. For the full journey to a first sale, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india).
 

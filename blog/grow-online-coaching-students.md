@@ -48,6 +48,8 @@ None of this is a promise of a number. It is a sequence, so each rupee and hour 
 
 From 50 to 150 students, the fastest way to increase students in online coaching is to make your current students finish, improve and talk about you: raise course completion, answer doubts within a day, track every result and ask for honest reviews with permission. Word of mouth costs you nothing per student, and it only works when students get what they paid for.
 
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
+
 The retention loop. Every loop that closes makes the next enrolment easier.
 
 ### Raise course completion
@@ -137,7 +139,7 @@ From our side at AllCoaching, the educators who grow steadily tend to be the one
 
 **Paid ads make sense when what you spend to win one paid student (CPA) is comfortably below what that student pays you, after platform fees, and when your lifetime value is a healthy multiple of it.** If one student costs ₹1,000 in ads and pays ₹3,000, each sale pays back the ad three times before you count renewals.
 
-An illustrative month of ads. What you keep per sale depends on your plan.
+Discount codes: a percentage or amount, which courses it applies to, and how often it can be used.
 
 Illustrative example: you spend ₹20,000 on Meta ads in a month and get 400 leads, so your CPL is ₹50. Twenty leads buy your ₹3,000 course, so your CPA is ₹1,000. If the average student buys 1.5 courses over time, lifetime value is ₹4,500, or 4.5 times the CPA. If instead only five leads bought, CPA would be ₹4,000, more than the course price, and the right move is to fix the offer or the page before spending more.
 
@@ -158,8 +160,6 @@ The pattern is simple: below about ₹4 lakh of yearly sales, yearly Starter usu
 
 Choose a plan by what the stage needs first, seats, storage, live hours and iOS, and then by cost: yearly Starter usually fits 50 to 150 students, a monthly plan fits once sales pass about ₹4 lakh a year, and Pro fits a larger team that needs iOS and 4K. You can upgrade any time, and the unused value you paid is credited.
 
-One way to match plans to stages, at an illustrative ₹3,000 a student. Prices exclude 18% GST.
-
 - **50 to 150 students:** yearly Starter, ₹6,999 a year plus 10% per sale. Three team seats, 512 GB storage, your own Android app and iOS app.
 - **150 to 400 students:** a monthly plan at 0% commission. Starter at ₹3,999 a month costs least of the three; Growth at ₹5,999 a month adds 10 seats, 1 TB storage and 50 hours of built-in live classroom a month.
 - **400 to 1,000 students:** monthly Pro at ₹7,999 a month: 20 seats, 2 TB storage, 4K video, 90 hours of built-in live classroom and your own iOS app. If sales are lower than your team size suggests, yearly Pro at ₹24,999 a year plus 5% includes iOS too.
@@ -178,7 +178,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 **Hire a second teacher when your live classes crowd out new content and tests, and hire a support person when doubts, fee questions and WhatsApp messages take two or more hours of your day.** Hire at a clear signal, not at a student count.
 
-Who to hire and when. The signals are a practical guide, not rules.
+Doubts: every student question is tied to the lesson and the minute in the video, with an Answer button.
 
 ### The second teacher
 

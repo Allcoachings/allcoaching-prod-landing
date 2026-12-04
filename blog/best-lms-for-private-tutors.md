@@ -53,7 +53,7 @@ If your main problem today is keeping track of who owes you money, start with ou
 
 A private tutor needs nine things from an LMS: live classes for small batches, recordings, notes and PDFs, tests with results, fee collection by UPI, something parents can see, your own brand and app, certificates for skill courses, and bulk import of the students you already have. Check these nine and ignore the rest of the feature list.
 
-The nine needs. Numbers 1 to 5 are daily work; 6 to 9 decide whether the platform grows with you.
+Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
 
 | Need | Why a tutor needs it | What to check |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ If none apply, wait, and spend the month writing better notes.
 
 On AllCoaching, a tutor just starting usually pays least on yearly Starter at ₹6,999 a year plus 10% of each sale; once sales through the academy pass about ₹4 lakh a year, monthly Starter at ₹3,999 a month with 0% commission usually leaves more. Prices exclude 18% GST. The table uses three illustrative tutors.
 
-Illustrative tutors, platform cost for a year before GST and payment-gateway charges.
+Transactions: every order with its payment method, status and what reaches you. Sample data.
 
 | Illustrative tutor | Sales through the academy in a year | Starter yearly (₹6,999 + 10%) | Starter monthly (₹3,999 × 12, 0%) | Lower |
 | --- | --- | --- | --- | --- |
@@ -162,8 +162,6 @@ If you already run a batch on WhatsApp, our step-by-step guide to moving a [What
 
 AllCoaching gives a private tutor their own academy: a website on your own domain and your own Android app on every plan, with courses that hold video, PDFs and tests, live classes and UPI checkout in one studio. It works like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling.
 
-AllCoaching Studio preview · sample data.
-
 For the tutor's nine needs: live classes run on YouTube Live or Zoom from inside the course, unlimited on every plan, plus built-in live classroom hours (20, 50 or 90 hours a month on monthly plans and 5, 10 or 15 on yearly plans). Test series have auto-grading, all-India rank and percentile, a full-screen anti-cheat lock and random question order. Certificates are branded, auto-issued and carry a unique ID. You can bulk-import your students from Excel or a Google Sheet. Students pay by UPI or card, with automatic Razorpay payouts to your bank. The iOS app comes on Growth and Pro, after 30 days. For parents, use the update routine above.
 
 Pricing is published: a 7-day free trial with no card needed, then monthly plans at 0% commission (Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month) or yearly plans with a fee per sale (Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%), all + 18% GST. A tutor just starting usually fits yearly Starter; move to monthly when your sales pass about ₹4 lakh a year. More than 500 educators already sell on AllCoaching. The [pricing page](https://allcoaching.in/pricing) lists every plan.
@@ -179,6 +177,8 @@ No card needed · Cancel anytime in the trial · Export your data any time
 ## How to move your tuition onto an LMS in one week: 7 steps
 
 Start a trial and set up your brand, upload one batch's notes, recordings and a test, set fees and payouts, import your students, run one live class from the course, then tell parents the switch date. Keep WhatsApp as an announcement channel; move the teaching.
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 1. **Start a trial and name your academy** Sign up, choose your academy name and web address, and note what each plan includes before the trial ends.
 2. **Add your brand and first course** Upload your logo and colours, then create one course for one batch, for example Class 10 Maths 2026-27.

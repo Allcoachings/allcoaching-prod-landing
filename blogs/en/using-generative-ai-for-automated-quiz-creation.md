@@ -47,6 +47,8 @@ This is the same architectural reframe that runs through every operational layer
 
 A credible AI quiz generation engine for Indian competitive-exam coaching must support ten capabilities. Tools missing more than two of these are not production-ready — they are demos in marketing skin. The capabilities are not negotiable. They are the difference between an item bank a student can trust and an item bank that loses your institute three batches of students the first time a wrong answer key surfaces in a WhatsApp group.
 
+The test as a student sees it: countdown timer, question palette and marks for each question.
+
 1. **Exam-pattern templates as a first-class input.** NEET 1/4 negative marking with 4 options and Class 11–12 NCERT boundary. JEE Main 1/4 single-correct + numerical. JEE Advanced multi-correct + matrix-match. UPSC Prelims 1/3 assertion-reason. SSC CGL 1/4 quant + reasoning + GS. CA Foundation 1/4 theory + application. State board 0/0 chapter-aligned. Each template encodes the marking scheme, the option count, and the chapter boundary the AI must stay inside.
 2. **Bloom's-taxonomy distribution control across the six levels** — Remember, Understand, Apply, Analyze, Evaluate, Create. The educator targets a distribution (e.g., 20-30-25-15-7-3 for an early-stage chapter test) and the AI generates to that distribution rather than defaulting to medium-difficulty recall items.
 3. **Item-response-theory difficulty calibration with target P-value bands** — 0.3–0.5 for high-stakes selection items, 0.5–0.7 for diagnostic, 0.7–0.85 for confidence-building practice. After publish, real attempt data recalibrates the items.
@@ -155,6 +157,8 @@ Students still have to find your tests. Your YouTube, WhatsApp groups and existi
 ## The 7-day rollout playbook.
 
 Most institutes that try AI quiz generation fail at the rollout, not at the technology. The technology works. The rollout typically breaks because the institute attempts to flip from manual to AI overnight without a parallel-run validation week and without a stabilised prompt stack. The seven-day playbook below sequences the rollout so that AI becomes the default authoring workflow without any student-facing disruption and without the institute losing pedagogical control of the bank.
+
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
 1. **Day 1. Inventory the question-bank gap and exam patterns** List every paid offering — full courses, test series, chapter tests, daily quizzes, mock-exam packages. For each, record exam pattern, current bank size, target bank size, refresh cadence, language requirements. This becomes the prioritised AI-generation backlog ranked by student-impact.
 2. **Day 2. Build the verified source library** Upload NCERT chapters, lecture notes, previously-vetted banks, curated current-affairs feeds. This is the RAG corpus. The discipline matters — every passage in the source library is content the institute is willing to stand behind in a parent grievance call.

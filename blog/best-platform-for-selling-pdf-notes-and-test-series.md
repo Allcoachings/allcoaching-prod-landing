@@ -27,6 +27,8 @@ Selling PDF notes and test series is no longer just about uploading files — it
 
 Selling PDF notes and test series in 2026 is not the problem most educators think it is. The conventional framing — "I need a platform to host my content and accept payments" — describes the problem of 2018, not 2026. Hosting is a solved problem. Payments are a solved problem. Course delivery infrastructure is a solved problem. Every credible LMS in India can do these things competently. So why are most independent educators selling notes and test series still struggling to grow their revenue past the same plateau they hit in their first year?
 
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
+
 The answer is not in the tools. It is in the part of the problem that LMS platforms quietly leave to the educator: **discoverability**. The fact that you have uploaded twelve beautifully designed PDF chapter notes, eight chapter tests, three full-length mock series, and one revision course — and yet most of the students who would benefit from your content do not know you exist. Your content is excellent. Your content is also invisible. And the gap between excellence and visibility is now the single most important variable in an Indian educator's business outcomes.
 
 This article is for educators who already have content — who are not asking where can I host my notes? but the harder, more honest question: where will my notes actually be found, sold, and scaled by students who genuinely need them? What follows is a strategic, distribution-first analysis of that question — and why the answer in 2026 is structurally different from the answer in 2020. The stakes are not small: India's edtech market is projected to reach **₹2,50,850 crore (US$ 29 billion) by 2030**[1] — and the educators who will capture a meaningful slice of that are not the ones with the most polished upload panel, but the ones whose content the market can actually find.
@@ -104,6 +106,8 @@ None of these are storage features. All of them are distribution features. And a
 ## How AllCoaching Approaches Notes and Test Series
 
 AllCoaching is an LMS you build yourself — it works like Shopify for coaching. You sign up, choose a plan, upload your notes and tests, connect your domain and start selling, and the platform runs payments, access, apps and hosting underneath. The distribution argument above still holds: no platform removes the need to market. What the right platform does is give you an academy you own plus the tools to market it, and a marketplace listing as an extra.
+
+Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
 Your Academy
 

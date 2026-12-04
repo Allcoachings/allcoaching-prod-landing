@@ -32,7 +32,12 @@ Classplus ab apni website par price dikhata hai: ₹29,999 ek saal ke liye aur �
 
 Classplus ka koi ek best alternative nahi hai. Har tarah ke institute ke liye alag best fit hai. Pehle yeh dekhiye ki aap kaunsi problem solve karna chahte ho.
 
-Jo line aap jaisi lage, wahi pakdiye. Baaki guide har choice ko detail mein samjhati hai.
+| Aapki situation | Chuniye | Kyun |
+| --- | --- | --- |
+| Apni website aur app khud banana hai | **AllCoaching** | Har plan mein apna domain aur Android app (iOS Growth aur Pro par, 30 din baad), 7 din free trial |
+| Saal ki ₹2.3 lakh se zyada sales, flat price chahiye | **Classplus (rahiye)** | ₹29,999 saal listed; GST aur sales fee ke baare mein poochhiye |
+| Aap creator ho, apni audience ko bechte ho | **Graphy** | Creator-focused selling; rupee plans graphy.com par check kariye |
+| Academy mein zyada tar mock tests hain | **Learnyst** | Test-series focus; Launcher ₹27,000/saal + 10%, ya monthly plans par 0% fee |
 
 Agar abhi pakka nahi hai, to agle do section batate hain ki humne compare kaise kiya aur institutes doosra option kyun dhoondhte hain.
 
@@ -70,7 +75,7 @@ Aam taur par dono nahi. Classplus wahi karta hai jo kehta hai: institute ko app 
 
 Aaj bahut owners apni website khud edit karna, naya course jodna ya price badalna minuton mein chahte hain, bina request daale. 2026 mein self-serve platforms, jahan academy aap studio mein khud banate ho, isi wajah se badhe hain.
 
-Aap jo bhi chuno, goal ek hi hai: courses, students aur payments ke liye ek jagah.
+Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
 ## Classplus ke 6 alternatives, fair comparison
 
@@ -194,7 +199,7 @@ Kiske liye best
 
 Owners jinhe done-for-you setup pasand hai aur sales process se dikkat nahi.
 
-Har official pricing page ka sabse chhota plan, saal ke hisaab se. Sales par fee har bar ke neeche.
+Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 ## Classplus vs alternatives: ek saath table mein
 
@@ -213,9 +218,9 @@ Graphy, Teachmint aur AppX upar ke cards mein hain. English mein poora compariso
 
 ## Badhte hue har option ka asli kharcha
 
-Jab platform percentage bhi leta hai, to sirf saal ka price aadhi kahani batata hai. Chart har published plan price mein uski published sales fee jodta hai, paanch sales levels par, aur har baar sabse kam kharche wala plan chunta hai.
+Jab platform percentage bhi leta hai, to sirf saal ka price aadhi kahani batata hai. Table har published plan price mein uski published sales fee jodta hai, paanch sales levels par, aur har baar sabse kam kharche wala plan chunta hai.
 
-GST se pehle. Classplus ki line sirf uska listed price hai, kyunki uske pricing page par sales fee nahi likhi.
+One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Edmingle |
 | --- | --- | --- | --- | --- |

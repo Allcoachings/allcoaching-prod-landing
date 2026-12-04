@@ -43,6 +43,8 @@ Two things matter for an educator reading this. First, **nothing about the order
 
 It is worth conceding, plainly, why so many Indian educators built on Telegram in the first place — because the appeal was genuine. Telegram offered **free, unlimited file sharing, large channels, and instant broadcast to thousands**, with none of WhatsApp's group-size friction. For a teacher with a few hundred students, dropping a PDF of notes, a recorded lecture, or a daily current-affairs digest into a channel was effortless and cost nothing. For exam categories where material moves fast — UPSC current affairs, banking practice sets, NEET and JEE doubt-clearing — that speed felt like a superpower.
 
+PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded.
+
 But the appeal and the liability are the same property viewed from two sides. The thing that made Telegram effortless for a teacher — **no payment wall, no identity, no ownership, infinite forwarding** — is the thing that made it perfect for a leak racket and impossible for you to monetise or protect. A channel that anyone can join and from which any file can be forwarded forever is, by construction, not a place where you can reliably charge for access or stop your paid notes from being passed around for free. Educators who tried to sell on Telegram learned this the slow way, through manual UPI-screenshot collection and content that leaked the day it was posted — the same friction that drives teachers to [a real platform for selling PDF notes and test series](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series).
 
 Question Often Asked
@@ -82,6 +84,8 @@ The point for students is the mirror image of the point for educators. **If your
 ## A broadcast channel vs an owned platform.
 
 The cleanest way to understand the whole episode is the distinction between a **tool** and an **ecosystem**. Telegram is a tool — a general-purpose broadcast utility that does one thing, sending messages and files to many people, extremely well. It was never built to be the operating system of a teaching business, and asking it to be one is the original error. A tool does not owe you ownership, payments, protection, discovery, or guaranteed access; it owes you the single function it advertises, and Telegram delivered that until the day it could not.
+
+Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
 An owned platform is a different category of thing. It is the place where your courses, your payments, your access rules, your student data, and your brand all live under your control, with a platform engine running underneath. **The difference that matters in a week like this one is sovereignty**: when you own the platform, a block aimed at a different app does not touch you, because your students reach you through your own app and your own account system, not through a shared broadcast surface that a fraud ring also used. The same logic underlies why a teacher should [convert a borrowed YouTube audience into an owned app](https://allcoaching.in/blog/monetize-youtube-teaching-channel-via-personal-app) rather than leave their livelihood on rented reach.
 

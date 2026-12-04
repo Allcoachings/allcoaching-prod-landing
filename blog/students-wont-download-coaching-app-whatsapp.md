@@ -47,6 +47,8 @@ No — and reading it as disrespect will lead you to the wrong fix. A student ch
 
 If the app is friction, the tempting conclusion is to surrender and run the whole business on WhatsApp — and that is a trap of its own, just a quieter one. **WhatsApp is unbeatable at reach and conversation and structurally unfit to be the home of a paid course.** It has no structured course library, so lessons scatter across a scroll no student can navigate two weeks later. It has no protected video, so a paid recording sent to a group is one forward away from a hundred non-payers. It has no ranked tests, no way to tie a payment to access, and no record of who bought what — every enrolment becomes a manual note and every renewal a memory test. Run everything here and you cap your business at the people you already know, while the content you sell leaks out the side.
 
+In the student app: the timed test, the result with rank and percentile, and the leaderboard.
+
 Concede what WhatsApp genuinely earns, because the answer depends on using it for exactly that. **For announcing a class, collecting doubts, running a batch community and reaching students instantly, nothing beats it** — which is why the plan keeps WhatsApp, rather than replacing it. The mistake is not using WhatsApp; it is asking WhatsApp to be a payment gateway, a DRM system, a test engine and a course catalogue at once. The content-protection half of that problem — why paid video cannot safely live in a chat — is covered in [how to protect your course content from piracy for free](https://allcoaching.in/blog/protect-course-content-from-piracy-for-free).
 
 | What you need it to do | WhatsApp only | Your private app | No-install studio |
@@ -85,6 +87,8 @@ Not when it looks like what it is — a branded checkout on your own studio, usi
 ## Why a self-serve studio removes the install wall.
 
 AllCoaching is built precisely for the educator whose students prefer WhatsApp, because it removes the install wall by design rather than by persuasion. **Students reach your studio on the web with no install, or through one shared student app used across every educator on the marketplace — so they install once at most, never once per teacher**, which is the objection that sinks a standalone private app. WhatsApp stays your reach layer; the studio holds the structured course, protected video, ranked tests and UPI checkout with instant access. Plans start at ₹3,999 a month at 0% commission (keep 100%) or ₹6,999 a year with a 10% fee per sale (keep 90%), after a 7-day free trial, and you own your brand, students and content.
+
+Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
 The studio also does the one thing neither WhatsApp nor a private app can: it can bring you students you do not already know. **Marketplace discovery can route students searching your exam, subject and language to your studio by name** — the growth engine a chat app structurally lacks, because a chat can only reach people already in it. That is the difference between a tool and an ecosystem: WhatsApp and a private app are both tools that hold the audience you bring; a marketplace-backed studio adds an audience of its own, the argument made in full in [the EdTech marketplace and app-fatigue essay](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue). Build your name on ground you own while a network sends you strangers — the case for that is [a personal brand for educators in India](https://allcoaching.in/blog/personal-brand-for-educators-india).
 
