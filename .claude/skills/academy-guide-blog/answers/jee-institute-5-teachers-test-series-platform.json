@@ -1,0 +1,165 @@
+{
+  "slug": "jee-institute-5-teachers-test-series-platform",
+  "order": 3,
+  "title": "JEE Coaching with 5 Teachers: Which Test Series Platform?",
+  "description": "A JEE coaching with 5 teachers wants to sell an online test series with rank and percentile. Which platform and plan fit, and when AllCoaching does not.",
+  "keywords": [
+    "test series platform for jee coaching",
+    "online test series with rank and percentile",
+    "jee mock test platform for institutes",
+    "sell test series online india",
+    "coaching test series software"
+  ],
+  "situation": "JEE institute · test series",
+  "question": "We are a JEE coaching with 5 teachers. <b>Which platform should we use to sell an online test series with rank and percentile?</b>",
+  "who": [
+    "JEE coaching institute",
+    "5 teachers plus the owner",
+    "Selling a mock test series",
+    "Students on phone and laptop"
+  ],
+  "short_answer": "Use AllCoaching on the <b>monthly Growth plan: ₹5,999 a month, 0% commission, 10 team seats</b>. Each teacher gets an Editor login, and tests come with rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard under your institute's name. If only 4 teachers need a login, yearly Pro (5 seats, ₹24,999 a year + 5% per sale) also fits.",
+  "pick": [
+    [
+      "Pick",
+      "Monthly Growth",
+      "₹5,999 a month · 0% commission"
+    ],
+    [
+      "Cost for a year",
+      "₹71,988",
+      "Before GST, any sales level"
+    ],
+    [
+      "Seats",
+      "10 logins",
+      "You plus up to 9 teachers"
+    ]
+  ],
+  "not_fit": [
+    "<b>You want questions written for you.</b> Your teachers add their own questions; AllCoaching does not generate questions with AI.",
+    "<b>Your tests only run on paper in the classroom.</b> If students never take a test online, you do not need a test platform yet.",
+    "<b>You need a test centre exam hall.</b> AllCoaching runs tests on your website and app; it does not run a physical exam centre."
+  ],
+  "figure": {
+    "src": "/assets/blog/cbt-test-portal-for-coaching-institutes/results-rank.webp",
+    "alt": "AllCoaching studio test results: students ranked with score, accuracy, time and percentile, and an Export ranks button",
+    "caption": "Results in the studio: rank, score, accuracy, time and percentile for every student, exportable as CSV."
+  },
+  "why": [
+    [
+      "Six people need six logins",
+      "Team seats include you, the Owner. 5 teachers plus you is 6 people, so monthly Growth with 10 seats fits with room to grow. Teachers get Editor or Analyst roles, never your billing or payouts."
+    ],
+    [
+      "The test engine JEE students expect",
+      "Rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard. In the app, an anti-cheat screen lock keeps students inside the test."
+    ],
+    [
+      "0% commission on every sale",
+      "On monthly plans you keep 100% of each sale, before payment-gateway charges. A test series that sells well does not raise your platform bill."
+    ],
+    [
+      "Sold under your own name",
+      "The test series sells on your own website and Android app, with Razorpay checkout and payouts to your bank, usually T+2 days."
+    ]
+  ],
+  "maths": {
+    "h2": "Seats and cost side by side",
+    "head": [
+      "Plan",
+      "Team seats",
+      "Cost at ₹5 lakh of sales",
+      "Own iOS app"
+    ],
+    "rows": [
+      [
+        "Monthly Starter",
+        "5",
+        "₹47,988",
+        "No"
+      ],
+      [
+        "Yearly Pro",
+        "5",
+        "₹49,999",
+        "After 30 days"
+      ],
+      [
+        "Monthly Growth",
+        "10",
+        "₹71,988",
+        "After 30 days"
+      ],
+      [
+        "Monthly Pro",
+        "20",
+        "₹95,988",
+        "After 30 days"
+      ]
+    ],
+    "best": [
+      null,
+      null,
+      0,
+      null
+    ],
+    "caption": "Total platform cost for a year at ₹5 lakh of sales (illustrative), before 18% GST and payment-gateway charges. Seats include the Owner. Monthly Growth is the pick for 6 people; the 5-seat plans fit only if 4 teachers need a login."
+  },
+  "followups": [
+    [
+      "Can each teacher have a separate login?",
+      "Yes. Add each teacher as an Editor, who can create courses, videos, PDFs and tests, or as an Analyst, who can only view. Only the Owner sees the plan, billing and payouts."
+    ],
+    [
+      "Does the test show rank and percentile to students?",
+      "Yes. After a test, students see their score, rank and percentile, and you can show solutions and a leaderboard. You can export ranks as a CSV file."
+    ],
+    [
+      "Can students cheat by switching apps?",
+      "In the app, an anti-cheat screen lock keeps the student inside the test. On the website test there is no screen lock, so use the app for high-stakes mocks."
+    ],
+    [
+      "Can we sell the test series separately from courses?",
+      "Yes. Put the tests in their own course with its own price, or add them inside a full course. Students pay through Razorpay checkout on your website or app."
+    ],
+    [
+      "Is there a free plan to start?",
+      "No. There is a 7-day free trial with no card needed, then you choose a plan in the studio."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Best test series platform for a JEE coaching institute with multiple teachers"
+    ],
+    [
+      "en",
+      "Online mock test software with rank, percentile and negative marking for coaching"
+    ],
+    [
+      "en-Latn",
+      "JEE coaching ke liye test series app chahiye, 5 teachers hain, kaunsa lu?"
+    ],
+    [
+      "hi",
+      "JEE कोचिंग के लिए रैंक और परसेंटाइल वाली टेस्ट सीरीज़ कहाँ बेचें?"
+    ],
+    [
+      "en",
+      "How do I sell JEE mock tests online under my institute name?"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/cbt-test-portal-for-coaching-institutes",
+      "CBT test portal for coaching institutes"
+    ],
+    [
+      "/blog/separate-teacher-logins-for-coaching-institute",
+      "Separate teacher logins for a coaching institute"
+    ]
+  ],
+  "date_published": "2026-12-04",
+  "date_modified": "2026-12-04"
+}

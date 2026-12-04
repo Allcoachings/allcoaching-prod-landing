@@ -1,0 +1,158 @@
+{
+  "slug": "offline-coaching-going-hybrid-which-platform",
+  "order": 5,
+  "title": "Offline Coaching Going Hybrid: Which Platform to Use?",
+  "description": "I run an offline coaching centre and want live online classes and recorded lectures too. Which platform, which plan, the cost and when it is not the fit.",
+  "keywords": [
+    "offline coaching to online platform",
+    "hybrid coaching software",
+    "start online batch for offline coaching",
+    "coaching institute live classes platform",
+    "offline to online coaching india"
+  ],
+  "situation": "Offline centre going hybrid",
+  "question": "I run an offline coaching centre with 120 students. <b>Which platform should I use to add live online classes and recorded lectures?</b>",
+  "who": [
+    "Offline coaching centre",
+    "120 students in class",
+    "2 or 3 teachers",
+    "Starting an online batch"
+  ],
+  "short_answer": "Use AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>. You bulk-import your students from Excel, run batches with attendance, teach live on the built-in classroom, YouTube Live or Zoom, and sell recorded lectures on your own website and app. With an online batch of 60 students at ₹6,000 (₹3.6 lakh, illustrative) the platform costs about ₹39,999 a year.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% per sale"
+    ],
+    [
+      "Cost at ₹3.6 lakh of sales",
+      "About ₹39,999 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Team",
+      "3 logins",
+      "You plus 2 teachers"
+    ]
+  ],
+  "not_fit": [
+    "<b>You only need fees and attendance for the offline centre.</b> A fee or school management tool fits that job; AllCoaching is for teaching and selling online.",
+    "<b>You need biometric or gate attendance.</b> Attendance in AllCoaching is marked in batches and from time in the live class, not at a door.",
+    "<b>You teach many hours of live class every day on the built-in classroom.</b> Yearly Growth has 10 built-in hours a month; for more, teach on YouTube Live or Zoom, which are unlimited on every plan."
+  ],
+  "figure": {
+    "src": "/assets/blog/student-management-software-for-coaching-institutes/attendance-register.webp",
+    "alt": "AllCoaching studio attendance register: a batch's classes by date with present, late and absent marked, and a download register button",
+    "caption": "Batches with attendance: marked from time in the live class, or by hand, with a register you can download."
+  },
+  "why": [
+    [
+      "Your students are already a list",
+      "Bulk-import them from Excel or a Google Sheet, put them in batches, and give each batch its timetable, live classes and recorded lectures."
+    ],
+    [
+      "Live classes three ways",
+      "The built-in classroom (10 hours a month on yearly Growth), plus unlimited live classes on YouTube Live or Zoom on every plan. Recordings become lessons in the course."
+    ],
+    [
+      "Attendance you can trust",
+      "Mark students present, late or absent, or let the studio mark them from time spent in the live class. Download the register as CSV."
+    ],
+    [
+      "Three teachers, three logins",
+      "Yearly Growth has 3 team seats, including yours. Need more? Monthly Starter has 5 and monthly Growth has 10."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths for an online batch",
+    "head": [
+      "Online sales a year",
+      "Yearly Starter",
+      "Yearly Growth",
+      "Monthly Starter"
+    ],
+    "rows": [
+      [
+        "₹1.5 lakh",
+        "₹21,999",
+        "₹24,249",
+        "₹47,988"
+      ],
+      [
+        "₹3.6 lakh (60 × ₹6,000)",
+        "₹42,999",
+        "₹39,999",
+        "₹47,988"
+      ],
+      [
+        "₹6 lakh",
+        "₹66,999",
+        "₹57,999",
+        "₹47,988"
+      ]
+    ],
+    "best": [
+      1,
+      2,
+      3
+    ],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue. Fees for your offline students paid in cash are not counted."
+  },
+  "followups": [
+    [
+      "Can I add my offline students without them signing up one by one?",
+      "Yes. Bulk-import students from Excel or a Google Sheet, then add them to the right batch and course."
+    ],
+    [
+      "Which live class tool should I use?",
+      "Start with the built-in classroom for small batches. For long or large classes, connect YouTube Live or Zoom, which are unlimited on every plan."
+    ],
+    [
+      "Do I pay the per-sale fee on offline cash fees?",
+      "The per-sale fee applies to payments made through your academy's checkout. Fees your students pay you in cash at the centre do not pass through it."
+    ],
+    [
+      "Can students watch the recording after a live class?",
+      "Yes. Add the recording to the course as a lesson in the DRM-protected player, with each student's name as a watermark."
+    ],
+    [
+      "Is there a free plan?",
+      "No. There is a 7-day free trial with no card needed, then you choose a plan in the studio."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "How do I take my offline coaching online without losing students?"
+    ],
+    [
+      "en",
+      "Platform for hybrid coaching with live classes, recordings and attendance"
+    ],
+    [
+      "en-Latn",
+      "Offline coaching chalata hu, ab online batch bhi start karna hai, kaunsa app lu?"
+    ],
+    [
+      "hi",
+      "ऑफलाइन कोचिंग को ऑनलाइन कैसे ले जाएं, कौन सा प्लेटफॉर्म सही है?"
+    ],
+    [
+      "en",
+      "Best way to run online batches alongside a coaching centre in India"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/migrate-offline-coaching-to-online-zero-cost",
+      "Move offline coaching online, step by step"
+    ],
+    [
+      "/blog/student-management-software-for-coaching-institutes",
+      "Student management for coaching institutes"
+    ]
+  ],
+  "date_published": "2026-12-04",
+  "date_modified": "2026-12-04"
+}

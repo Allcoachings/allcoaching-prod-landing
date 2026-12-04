@@ -1,0 +1,165 @@
+{
+  "slug": "keep-100-percent-of-course-sales-zero-commission",
+  "order": 8,
+  "title": "My Platform Takes a Cut of Every Sale: How Do I Keep 100%?",
+  "description": "My course platform takes a cut of every sale. How do I keep 100%? The monthly 0% plan, where it starts paying off, and when a yearly plan costs less.",
+  "keywords": [
+    "zero commission course platform",
+    "keep 100% of course sales",
+    "lms without commission india",
+    "stop paying commission on course sales",
+    "0% commission teaching platform"
+  ],
+  "situation": "Leaving a commission platform",
+  "question": "My course platform takes a cut of every sale. <b>How do I keep 100% of what students pay?</b>",
+  "who": [
+    "Educator already selling",
+    "Platform takes a share per sale",
+    "Sales of ₹5 lakh+ a year",
+    "Wants a fixed monthly cost"
+  ],
+  "short_answer": "Move to an AllCoaching <b>monthly plan at 0% commission, from ₹3,999 a month for Starter</b>. You keep 100% of every sale before payment-gateway charges, so at ₹6 lakh of yearly sales (illustrative) the platform costs ₹47,988 a year instead of a share that grows with every sale. Below about ₹4.1 lakh a year, yearly Starter with its 10% fee costs less.",
+  "pick": [
+    [
+      "Pick",
+      "Monthly Starter",
+      "₹3,999 a month · 0% commission"
+    ],
+    [
+      "Cost for a year",
+      "₹47,988",
+      "Before GST, any sales level"
+    ],
+    [
+      "Need iOS or 10 seats",
+      "Monthly Growth",
+      "₹5,999 a month · 0%"
+    ]
+  ],
+  "not_fit": [
+    "<b>Your sales are under about ₹4 lakh a year.</b> Then yearly Starter, ₹6,999 plus 10% per sale, costs less than any monthly plan.",
+    "<b>Most of your students come from the old platform's marketplace.</b> On AllCoaching you bring students through your own channels; the marketplace listing is only an extra channel.",
+    "<b>You need an iPhone app.</b> Monthly Starter has no iOS app; monthly Growth does, after 30 days."
+  ],
+  "figure": {
+    "src": "/assets/blog/yearly-vs-monthly-lms-plan-for-coaching/order-breakdown.webp",
+    "alt": "AllCoaching studio order breakdown on a yearly plan: subtotal, platform fee, GST on the fee, gateway charge and net to the educator",
+    "caption": "One order on a yearly plan, line by line. On a monthly plan the platform fee line is ₹0; the gateway charge stays."
+  },
+  "why": [
+    [
+      "A fixed bill instead of a share",
+      "A monthly plan costs the same whether you sell ₹1 lakh or ₹20 lakh, so every extra sale is yours."
+    ],
+    [
+      "Same academy, your own name",
+      "Website on your own domain, your own Android app, test series, live classes and Razorpay checkout, on every plan."
+    ],
+    [
+      "Stop any month",
+      "Monthly plans run on autopay with no lock-in. You can stop in any month."
+    ],
+    [
+      "Know your break-even",
+      "Monthly Starter (₹47,988 a year) costs less than yearly Starter once sales pass about ₹4.1 lakh a year."
+    ]
+  ],
+  "maths": {
+    "h2": "Where 0% starts to pay off",
+    "head": [
+      "Your yearly sales",
+      "Yearly Starter (10%)",
+      "Monthly Starter (0%)",
+      "Monthly Growth (0%)"
+    ],
+    "rows": [
+      [
+        "₹2 lakh",
+        "₹26,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹4 lakh",
+        "₹46,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹6 lakh (illustrative)",
+        "₹66,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹10 lakh",
+        "₹1,06,999",
+        "₹47,988",
+        "₹71,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "caption": "Total platform cost for a year, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Is 0% commission on every AllCoaching plan?",
+      "0% commission is on every monthly plan. Yearly plans have a lower fixed price and a fee per sale of 10%, 7.5% or 5%."
+    ],
+    [
+      "Do I really keep 100%?",
+      "You keep 100% of each sale on a monthly plan, before payment-gateway charges, which the gateway sets."
+    ],
+    [
+      "How do I move my students from the old platform?",
+      "Ask the old platform for your student list and payment records, then bulk-import students from Excel or a Google Sheet into the studio."
+    ],
+    [
+      "Is there a sales limit on monthly plans?",
+      "No. There is no sales limit on any plan."
+    ],
+    [
+      "Can I switch from monthly to yearly later?",
+      "Yes. Stop autopay first, then choose a yearly plan in the studio."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Course platform with zero commission on sales in India"
+    ],
+    [
+      "en",
+      "How do I stop paying a percentage of every course sale?"
+    ],
+    [
+      "en-Latn",
+      "Har sale pe platform cut leta hai, 0% commission wala app kaunsa hai?"
+    ],
+    [
+      "hi",
+      "हर बिक्री पर कमीशन नहीं देना, कौन सा प्लेटफॉर्म लूं?"
+    ],
+    [
+      "en",
+      "Fixed monthly price LMS instead of revenue share"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/best-zero-commission-teaching-platform-india",
+      "Zero-commission teaching platforms in India"
+    ],
+    [
+      "/blog/yearly-vs-monthly-lms-plan-for-coaching",
+      "Yearly or monthly plan: which costs less?"
+    ]
+  ],
+  "date_published": "2026-12-04",
+  "date_modified": "2026-12-04"
+}

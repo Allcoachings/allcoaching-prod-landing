@@ -1,0 +1,67 @@
+{
+  "slug": "youtube-teacher-40-paying-students-which-platform",
+  "order": 1,
+  "title": "YouTube Teacher with 40 Paying Students: Which Platform?",
+  "description": "I teach on YouTube and about 40 students pay me on UPI. Which platform to sell my course on? The plan, the cost and when AllCoaching is not the fit.",
+  "keywords": ["best lms for youtube teacher", "sell course to youtube subscribers", "platform to sell course for small youtuber india", "which app to sell my course", "youtube teacher own app", "allcoaching starter plan"],
+  "situation": "Solo YouTube teacher",
+  "question": "I teach on YouTube and about 40 students pay me on UPI. <b>Which platform should I use to sell my course?</b>",
+  "who": ["Solo teacher", "YouTube channel brings students", "About 40 paying students", "Paid by UPI and WhatsApp today"],
+  "short_answer": "Start on AllCoaching's <b>yearly Starter plan: ₹6,999 a year plus a 10% fee per sale</b>. At 40 students paying ₹1,500 each (₹60,000 a year, illustrative) your platform cost is about ₹12,999 a year, and you get your own website, your own Android app, checkout and a protected video player under your own name. Move to Growth when sales pass about ₹2.4 lakh a year or when you need an iPhone app.",
+  "pick": [
+    ["Pick", "Yearly Starter", "₹6,999 a year + 10% per sale"],
+    ["Cost at ₹60,000 of sales", "About ₹12,999 a year", "Illustrative, before GST"],
+    ["Move up when", "Sales pass ~₹2.4 lakh", "Or you need an iOS app: Growth"]
+  ],
+  "not_fit": [
+    "<b>You have not sold anything yet.</b> If every video is free, YouTube already does the job. Come back when the first students ask to pay you.",
+    "<b>You want a platform to find students for you.</b> AllCoaching gives you your own academy; your YouTube channel brings the students. The marketplace listing is an extra channel, not the main one.",
+    "<b>You want someone to build and run it for you.</b> You set up the academy yourself in the studio. There is no agency doing it on your behalf.",
+    "<b>You need an iPhone app from day one.</b> The iOS app is on Growth and Pro, after 30 days on the plan, not on Starter."
+  ],
+  "figure": {
+    "src": "/assets/blog/agency-built-coaching-app-who-owns-it/student-app.webp",
+    "alt": "Student app screens of an academy on AllCoaching: academy home, a course page and the student's library, with the academy's own name on every screen",
+    "caption": "What your students see: your academy's name on the home screen, the course page and their library. Shown with a demo academy."
+  },
+  "why": [
+    ["Your students already know you", "You do not need discovery; you need checkout and delivery. Students pay on your own website by UPI or card through Razorpay checkout, and payouts reach your bank on Razorpay's settlement cycle, usually T+2 days, with instant settlement available."],
+    ["Your YouTube videos keep working", "Every plan plays unlimited YouTube video inside your branded player. Paid lessons go on the DRM-protected player with each student's name as a watermark, so a shared link is not a free copy."],
+    ["One teacher needs one seat", "Yearly Starter has 1 team seat, 512 GB of video storage, 1080p and 5 hours a month of built-in live classroom. Unlimited live classes on YouTube Live or Zoom are on every plan."],
+    ["A small fixed cost while you are small", "Below about ₹2.4 lakh of yearly sales, yearly Starter costs least. Above that, yearly Growth does; above about ₹4.7 lakh, monthly Starter at 0% commission costs least."]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": ["Your yearly sales", "Yearly Starter", "Yearly Growth", "Monthly Starter"],
+    "rows": [
+      ["₹60,000 (40 × ₹1,500)", "₹12,999", "₹17,499", "₹47,988"],
+      ["₹2.4 lakh", "₹30,999", "₹30,999", "₹47,988"],
+      ["₹4 lakh", "₹46,999", "₹42,999", "₹47,988"],
+      ["₹6 lakh", "₹66,999", "₹57,999", "₹47,988"]
+    ],
+    "best": [1, 2, 2, 3],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue; at ₹2.4 lakh Starter and Growth cost the same and Growth adds iOS and 3 seats."
+  },
+  "followups": [
+    ["Can I keep my videos on YouTube?", "Yes. Every AllCoaching plan plays unlimited YouTube video inside your own branded player. For paid lessons, upload the video to the DRM-protected player, which shows each student's name as a watermark."],
+    ["Do my students have to download an app?", "No. Students can buy and watch on your website. Your own Android app is on every plan and is published on your own Google Play Console account, which costs $25 once to Google."],
+    ["How do students pay me and when does the money arrive?", "Students pay by UPI, card or net banking through Razorpay checkout. Payouts go to your bank automatically on Razorpay's settlement cycle, usually T+2 days, and instant settlement is available. Payment-gateway charges are separate."],
+    ["Is the 10% fee on top of GST?", "The plan price and the 10% per-sale fee on yearly Starter are both plus 18% GST. Monthly plans have 0% commission instead, from ₹3,999 a month plus GST."],
+    ["Is there a free plan?", "No. There is a 7-day free trial with no card needed, then you choose a plan in the studio."],
+    ["What happens if I stop paying?", "Your academy goes offline at the end of the paid period. You then have 30 days to export your content and data or come back; after that, uploaded videos are deleted."]
+  ],
+  "variants": [
+    ["en", "Best LMS for a YouTube teacher with a few paid students"],
+    ["en", "Which app should I use to sell my course to my YouTube subscribers in India?"],
+    ["en-Latn", "Mere YouTube channel pe 40 bacche paid hain, course bechne ke liye kaunsa app lu?"],
+    ["hi", "मेरे YouTube चैनल से 40 छात्र पैसे देते हैं, कोर्स बेचने के लिए कौन सा प्लेटफॉर्म लूं?"],
+    ["en", "Small YouTuber, want my own coaching app, which platform costs least?"],
+    ["en-Latn", "UPI pe fees leta hu WhatsApp group me padhata hu, apna app kaise banau?"]
+  ],
+  "next": [
+    ["/blog/monetize-youtube-teaching-channel-via-personal-app", "Monetise your YouTube teaching channel with your own app"],
+    ["/blog/yearly-vs-monthly-lms-plan-for-coaching", "Yearly or monthly plan: which costs less at your sales?"]
+  ],
+  "date_published": "2026-12-04",
+  "date_modified": "2026-12-04"
+}

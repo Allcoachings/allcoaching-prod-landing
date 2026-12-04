@@ -1,0 +1,165 @@
+{
+  "slug": "neet-tutor-own-ios-app-which-plan",
+  "order": 4,
+  "title": "NEET Tutor Wants an iPhone App: Which Plan Includes iOS?",
+  "description": "Many of my NEET students use iPhones. Which AllCoaching plan gives me my own iOS app, what it costs, and what Apple charges separately.",
+  "keywords": [
+    "own ios app for coaching",
+    "iphone app for my coaching",
+    "lms with ios app india",
+    "coaching app on app store",
+    "neet tutor own app"
+  ],
+  "situation": "NEET tutor · iPhone app",
+  "question": "Many of my NEET students use iPhones. <b>Which plan gives me my own iOS app?</b>",
+  "who": [
+    "NEET tutor or small team",
+    "Students on iPhone and Android",
+    "About ₹2 lakh of yearly sales",
+    "Wants an App Store listing"
+  ],
+  "short_answer": "Pick AllCoaching's <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>. Your own iOS app comes on Growth and Pro after 30 days on the plan; it is not on Starter. You publish it on your own Apple Developer account, which Apple charges US$99 a year for. At ₹2 lakh of sales (illustrative) the platform costs about ₹27,999 a year.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% per sale"
+    ],
+    [
+      "Cost at ₹2 lakh of sales",
+      "About ₹27,999 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "iOS app",
+      "After 30 days",
+      "On your own App Store account"
+    ]
+  ],
+  "not_fit": [
+    "<b>You need the iPhone app this week.</b> The iOS app is available after 30 days on Growth or Pro. Until then iPhone students use your website in the browser.",
+    "<b>You do not want an Apple Developer account.</b> The app is published only on your own account, at US$99 a year to Apple. Without it, stay on the website and the Android app.",
+    "<b>You want to stay on Starter.</b> Starter, monthly or yearly, has no iOS app."
+  ],
+  "figure": {
+    "src": "/assets/blog/student-management-software-for-coaching-institutes/plans-by-team-size.webp",
+    "alt": "AllCoaching plans with price, fee per sale, team seats and own iOS app: no on Starter, after 30 days on Growth and Pro",
+    "caption": "The iOS column: no on Starter, after 30 days on Growth and Pro, on both monthly and yearly billing."
+  },
+  "why": [
+    [
+      "Growth is the lowest plan with iOS",
+      "Yearly Growth includes your own iOS app after 30 days on the plan, plus the Android app, 3 team seats and 1 TB of video storage."
+    ],
+    [
+      "The app is yours",
+      "It is published on your own App Store Connect and Google Play Console accounts, in your academy's name. Apple reviews every app, so approval is Apple's decision."
+    ],
+    [
+      "iPhone students are not stuck meanwhile",
+      "Your website works in the iPhone browser from day one, with the same courses, tests and checkout."
+    ],
+    [
+      "Cost grows slowly with sales",
+      "Past about ₹4.8 lakh of yearly sales, yearly Pro costs less than Growth; past about ₹9.4 lakh, monthly Growth at 0% commission does."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths with an iOS app",
+    "head": [
+      "Your yearly sales",
+      "Yearly Growth",
+      "Yearly Pro",
+      "Monthly Growth"
+    ],
+    "rows": [
+      [
+        "₹2 lakh (illustrative)",
+        "₹27,999",
+        "₹34,999",
+        "₹71,988"
+      ],
+      [
+        "₹4.8 lakh",
+        "₹48,999",
+        "₹48,999",
+        "₹71,988"
+      ],
+      [
+        "₹8 lakh",
+        "₹72,999",
+        "₹64,999",
+        "₹71,988"
+      ],
+      [
+        "₹12 lakh",
+        "₹1,02,999",
+        "₹84,999",
+        "₹71,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      2,
+      3
+    ],
+    "caption": "Total platform cost for a year on the plans that include iOS, before 18% GST, payment-gateway charges and Apple's US$99 a year. Sales figures are illustrative. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Which AllCoaching plans include an iOS app?",
+      "Growth and Pro, on monthly or yearly billing, after 30 days on the plan. Starter does not include an iOS app."
+    ],
+    [
+      "Who pays Apple?",
+      "You do. The app is published on your own Apple Developer account, which costs US$99 a year, paid to Apple."
+    ],
+    [
+      "Can iPhone students use my academy before the app is live?",
+      "Yes. Your website works in the iPhone browser, with the same courses, tests and checkout."
+    ],
+    [
+      "Is App Store approval guaranteed?",
+      "No. Apple reviews every app and decides. The app is submitted from your own App Store Connect account."
+    ],
+    [
+      "Can I start on Starter and move to Growth later?",
+      "Yes. You can upgrade any time in the studio and the unused value of your current plan is credited. The 30 days for iOS count from when you are on Growth or Pro."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Which coaching app platform in India gives my own iPhone app?"
+    ],
+    [
+      "en",
+      "LMS with own iOS and Android app for NEET tutor"
+    ],
+    [
+      "en-Latn",
+      "Mere aadhe bacche iPhone use karte hain, apna iOS app kaise milega?"
+    ],
+    [
+      "hi",
+      "मेरा खुद का iPhone ऐप चाहिए, कौन सा प्लान लूं?"
+    ],
+    [
+      "en",
+      "Does AllCoaching Starter include an iOS app?"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/agency-built-coaching-app-who-owns-it",
+      "Who owns your coaching app?"
+    ],
+    [
+      "/pricing",
+      "See every plan side by side"
+    ]
+  ],
+  "date_published": "2026-12-04",
+  "date_modified": "2026-12-04"
+}
