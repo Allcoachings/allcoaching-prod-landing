@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/google-business-profile-for-coaching-centre · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 1 Nov 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 18 min read
 
 **On this page**
 

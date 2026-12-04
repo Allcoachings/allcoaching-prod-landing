@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/students-wont-download-coaching-app-whatsapp · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 20 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 20 min read
 
 **On this page**
 

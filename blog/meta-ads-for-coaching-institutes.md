@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/meta-ads-for-coaching-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 29 Oct 2026 · 23 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 23 min read
 
 **On this page**
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/lms-with-mobile-app · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Nov 2026 · 20 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 20 min read
 
 **On this page**
 

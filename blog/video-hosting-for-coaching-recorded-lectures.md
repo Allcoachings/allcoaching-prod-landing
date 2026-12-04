@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 1 Dec 2026 · 24 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 24 min read
 
 **On this page**
 
