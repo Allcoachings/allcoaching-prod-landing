@@ -20,7 +20,7 @@ The best app for an IBPS or SBI PO coach to sell sectional mocks under their own
 - **Sectional mocks beat full-length-only series** — quant, reasoning, English and general awareness, each timed, is how aspirants fix one weak section at a time.
 - **Speed-accuracy analytics are the retention engine** — per-section timing and accuracy tell an aspirant exactly what to fix, and bring them back for the next series.
 - **General awareness must stay fresh** — a rolling current-affairs and banking-awareness module is why aspirants return between mocks.
-- **Own the brand, get the discovery** — aspirants search "IBPS PO mock test"; a marketplace routes them to you by name instead of to an aggregator.
+- **Own the brand, bring your aspirants** — aspirants search "IBPS PO mock test"; your free mocks, YouTube and WhatsApp send them to your own studio instead of an aggregator.
 - **From ₹3,999/mo or ₹6,999/yr on AllCoaching** — no setup fee, no card, 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keep 90% or 100%.
 
 ## Bank exams reward speed, not lectures.
@@ -65,19 +65,19 @@ Reframe the sale: you are not selling questions, you are selling **a diagnosis a
 
 Here is the honest reason bank-exam coaches drift toward aggregators: **discovery.** A bank aspirant does not browse — they search, with high intent, for exactly "IBPS PO prelims mock test" or "SBI PO sectional test series in Hindi". The aggregator's real value is that it sits on that search, not that its test engine is special — a good engine is now commoditised. A brilliant sectional series on a standalone app no aspirant can find loses to an average series inside the app aspirants already open. Software was never the bottleneck for a coach; being found was.
 
-A marketplace resolves the false choice between reach and ownership. On AllCoaching, aspirants arrive searching by exam, subject and language — and the discovery layer routes them to coaches who teach exactly that, under those coaches' own names. **You capture the high-intent search an aggregator monetises, without surrendering your brand or your aspirant to do it.** Your series stops being a link you have to push in WhatsApp groups and becomes a listing aspirants find at the moment they are looking to buy. The cold-start mechanics — converting your first searches into your first paying cohort — are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
+Your own academy plus your own channels resolves the false choice between reach and ownership. On AllCoaching, your series lives under your own name, and your free mocks, Telegram and YouTube bring aspirants to it; a marketplace listing by exam and language is an extra place to be seen. **You go after the high-intent search an aggregator monetises, without surrendering your brand or your aspirant to do it.** Your series becomes a branded product you share in WhatsApp groups, on YouTube and in search, instead of a free test you give away. The cold-start mechanics — converting your first searches into your first paying cohort — are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
 
 ## The AllCoaching model, stated plainly.
 
 AllCoaching's model, without adornment: **0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale.** Your branded bank-exam app — sectional and full-length mocks, sectional timers and cut-offs, negative marking, all-India ranks, speed-accuracy analytics, a current-affairs module, live classes, UPI checkout — is included in every plan, from ₹3,999 a month or ₹6,999 a year. On Starter the platform is paid **a 10% platform fee on paid sales only, so you keep 90%; on monthly plans the commission is 0%, so you keep 100%.** Your own custom domain is included in every plan (from ₹3,999 a month or ₹6,999 a year), along with courses, tests, notes, student logins and an installable phone app; the plan fee is all you pay to start.
 
-What makes it the right app for a bank-exam coach specifically is that the test engine is built for exactly this exam shape — per-section timing, cut-offs and speed-accuracy analytics — rather than being a generic quiz tool. And two things stay on your side of the line. **Ownership:** your questions, your current-affairs notes and your aspirant relationship remain yours; the platform supplies the engine and the discovery, not a claim on your work. **Discovery:** the marketplace can bring aspirants searching your exam under your own name. Many coaches start with a sectional series and add live strategy sessions and a current-affairs subscription from the same studio — one aspirant account, one payout, the same 10%. The broader zero-commission economics are argued in [selling courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription) and [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
+What makes it the right app for a bank-exam coach specifically is that the test engine is built for exactly this exam shape — per-section timing, cut-offs and speed-accuracy analytics — rather than being a generic quiz tool. And two things stay on your side of the line. **Ownership:** your questions, your current-affairs notes and your aspirant relationship remain yours; the platform supplies the engine and the tools, not a claim on your work. **Discovery:** a marketplace listing can add an extra place to be seen under your own name; bringing aspirants stays your job. Many coaches start with a sectional series and add live strategy sessions and a current-affairs subscription from the same studio — one aspirant account, one payout, the same 10%. The broader zero-commission economics are argued in [selling courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription) and [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
 
 Question Often Asked
 
 ### What's the catch — what do I actually pay for the engine, the analytics and the marketplace listing?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The limits worth knowing are disclosed, not buried: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), and the built-in live classroom has monthly hours. **What does not exist: a setup fee, a sales limit, or any claim on your questions and aspirants.** The marketplace listing is an extra that can add aspirants; it is not a promise of sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The limits worth knowing are disclosed, not buried: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), and the built-in live classroom has monthly hours. **What does not exist: a setup fee, a sales limit, or any claim on your questions and aspirants.** The marketplace listing is an extra place to be seen; it is not a promise of aspirants or sales.
 
 ## Launch your sectional-mock app in a weekend.
 
@@ -90,13 +90,13 @@ In the student app: the timed test, the result with rank and percentile, and the
 3. **Set sectional timers and cut-offs** Add questions with detailed solutions, mirror the per-section timer of the real exam, and apply negative marking and sectional cut-offs so every attempt feels like the actual test.
 4. **Turn on speed-accuracy analytics and rank** Enable an all-India rank and per-section speed-and-accuracy analytics, so aspirants see not just their score but whether they were fast and accurate enough to clear each cut-off.
 5. **Add current affairs and a live session** Publish a rolling current-affairs and banking-awareness module and run a weekly live strategy session — the recurring hooks that keep aspirants opening your app between mocks.
-6. **Publish a free mock, price it, get discovered** Release one full sectional mock free as proof of quality, price the series, and list it so aspirants searching your exam and language find it — under your own brand, no advertising.
+6. **Publish a free mock, price it, share it** Release one full sectional mock free as proof of quality, price the series, and share it on Telegram, YouTube and WhatsApp under your own brand, with a marketplace listing as an extra.
 
 If you plan to move an existing offline batch onto this, the full zero-cost sequence is in [migrating offline coaching online at zero cost](https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost).
 
 ## The verdict.
 
-So — which app should a bank-exam coach use to sell sectional mocks under their own brand? The honest answer is the one built for how bank exams are actually won: an app with per-section timers, cut-offs, all-India ranks and speed-accuracy analytics, where the aspirant, the brand and the data stay yours. On AllCoaching you build that product — sectional and full-length mocks, a current-affairs module, live strategy — from ₹3,999 a month or ₹6,999 a year, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, and the marketplace can add aspirants searching your exam by name. You stop giving away "one more sectional test" in a WhatsApp group and start selling the mirror only you can hold up.
+So — which app should a bank-exam coach use to sell sectional mocks under their own brand? The honest answer is the one built for how bank exams are actually won: an app with per-section timers, cut-offs, all-India ranks and speed-accuracy analytics, where the aspirant, the brand and the data stay yours. On AllCoaching you build that product — sectional and full-length mocks, a current-affairs module, live strategy — from ₹3,999 a month or ₹6,999 a year, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, and a marketplace listing as an extra place to be seen. You stop giving away "one more sectional test" in a WhatsApp group and start selling the mirror only you can hold up.
 
 From the bank-exam coaches we have watched make this move, the ones who win share a pattern:
 
@@ -158,7 +158,7 @@ The software that delivers a mock — timed sections, cut-offs, negative marking
 
 Marketplace Discovery
 
-Aspirants finding a coach by searching an exam, subject or language on a shared platform. **It supplies the audience an aggregator offers, but under the coach's own brand** rather than the platform's.
+Aspirants browsing coaches by exam, subject or language on the AllCoaching marketplace app. **It is an extra place to be seen, not a supply of aspirants, and it stays under the coach's own brand** rather than the platform's.
 
 Revenue-Share Model
 
@@ -184,11 +184,11 @@ Speed-and-accuracy analytics break an aspirant's attempt down by section, showin
 
 **Do I own my questions and student data if I sell my own bank-exam series?**
 
-On your own branded platform, yes — your questions, solutions, current-affairs notes and the aspirant relationship stay yours, which is the core reason to leave an aggregator. On AllCoaching you own your content and your students; the platform provides the test engine, the analytics and the discovery, not ownership of your intellectual property. Inside an aggregator, your mocks become part of the aggregator's library and the aspirant is the aggregator's account — exactly the asset an independent bank-exam coach is trying to build for themselves.
+On your own branded platform, yes — your questions, solutions, current-affairs notes and the aspirant relationship stay yours, which is the core reason to leave an aggregator. On AllCoaching you own your content and your students; the platform provides the test engine and the analytics, not ownership of your intellectual property. Inside an aggregator, your mocks become part of the aggregator's library and the aspirant is the aggregator's account — exactly the asset an independent bank-exam coach is trying to build for themselves.
 
 **How do aspirants find my bank-exam mocks if I am not on a big aggregator?**
 
-Through marketplace discovery. On AllCoaching, aspirants arrive searching by exam, subject and language — IBPS PO, SBI PO, RRB, bank clerk — and the discovery layer routes them to coaches who teach exactly that, under those coaches' own names. That supplies the audience an aggregator offers without requiring you to hand over the brand or the aspirant. A bank-exam series with no distribution is invisible however good the questions are, so the marketplace is what turns a search for "IBPS PO mock test" into a paid attempt on your series.
+Mostly through your own channels. Free sectional mocks shared on Telegram and YouTube, your WhatsApp groups and referrals bring most aspirants; on AllCoaching, a marketplace listing by exam — IBPS PO, SBI PO, RRB, bank clerk — adds an extra place to be seen, under your own name. You keep the brand and the aspirant either way. A bank-exam series with no distribution is invisible however good the questions are, so your own reach is what turns a search for "IBPS PO mock test" into a paid attempt on your series.
 
 **Can I sell my bank-exam mocks with no setup fee and no commission upfront?**
 
@@ -200,7 +200,7 @@ Yes — the same studio runs sectional mocks, live strategy classes and a rollin
 
 **How long does it take to launch my own bank-exam mock app?**
 
-The studio is set up in a few clicks; a first sellable sectional series is realistically a weekend of work — mostly loading questions you already use in class and writing solutions. The recommended sequence is to publish one full sectional mock free as proof of quality, then price the series, then list it for marketplace discovery, and add the current-affairs module and a live session once the series is selling. Because every plan starts with a 7-day free trial, you can build and publish before paying anything.
+The studio is set up in a few clicks; a first sellable sectional series is realistically a weekend of work — mostly loading questions you already use in class and writing solutions. The recommended sequence is to publish one full sectional mock free as proof of quality, then price the series, then share it and switch on your marketplace listing, and add the current-affairs module and a live session once the series is selling. Because every plan starts with a 7-day free trial, you can build and publish before paying anything.
 
 ## Sources
 

@@ -22,7 +22,7 @@
    {
     "need": "Own app and website, built and changed by you",
     "pick": "AllCoaching",
-    "why": "Android app (iOS on Pro or yearly) and own domain on every plan, 7-day free trial",
+    "why": "Android app (iOS on Growth and Pro, after 30 days) and own domain on every plan, 7-day free trial",
     "icon": "globe",
     "us": true
    },
@@ -192,7 +192,7 @@
    "*Your academy.*"
   ],
   "checks": [
-   "Your own Android app (iOS on Pro or yearly)",
+   "Your own Android app (iOS on Growth and Pro, after 30 days)",
    "Website on your domain",
    "Live classes, unlimited",
    "UPI and card checkout",

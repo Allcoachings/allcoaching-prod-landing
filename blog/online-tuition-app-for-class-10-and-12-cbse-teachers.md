@@ -141,7 +141,7 @@ A CBSE teacher has four realistic ways to earn from their subject, and they diff
 
 The column that matters is the last one. **Three years of teaching on someone else's platform leaves you with three years of someone else's growth**, because the student relationship, the brand and the reviews accrue to whoever owns the surface. The same three years on your own studio leaves you with a name that parents recommend, a library of tests and notes that sells to each new cohort, and a list of past students who send you their younger siblings. That is not a small difference in a market where referral is the dominant acquisition channel.
 
-The honest qualification is that owning the surface means owning the discovery problem too — which is precisely where a standalone app or website fails a board teacher. A custom build runs **₹4–11 lakh in year one** and produces silence, because no parent has a reason to visit it. The structural answer is a branded studio that you own on a marketplace where board families are already searching by class, subject and language — the ownership of the first route with the demand of the third. The comparison against the big K-12 apps specifically is laid out in [Toppr and Extramarks alternative for K-12 educators](https://allcoaching.in/blog/toppr-extramarks-alternative-for-educators).
+The honest qualification is that owning the surface means owning the discovery problem too — which is precisely where a standalone app or website fails a board teacher. A custom build runs **₹4–11 lakh in year one** and produces silence, because no parent has a reason to visit it. The structural answer is a branded studio that you own, filled through your own reach — school groups, parents, results and referrals — with a marketplace listing by class, subject and language as an extra. The comparison against the big K-12 apps specifically is laid out in [Toppr and Extramarks alternative for K-12 educators](https://allcoaching.in/blog/toppr-extramarks-alternative-for-educators).
 
 ## AllCoaching for CBSE Teachers
 
@@ -158,11 +158,11 @@ What a Class 10 or 12 teacher gets from ₹3,999 a month or ₹6,999 a year
 - **Live doubt sessions** with attendance, plus recorded lectures for repeat cohorts.
 - **Student records** holding test history and fee history together.
 - **Fee collection** by UPI, card, net-banking and EMI,.
-- **Marketplace discovery** — board students searching by class, subject and language matched to you.
+- **Marketplace listing (extra)** — board students browsing by class, subject and language may come across you.
 
 The economics are predictable for a teacher who has not started earning online yet. After a 7-day free trial you pick one plan: monthly from ₹3,999 at 0% commission, so every fee you collect stays yours, or yearly from ₹6,999 with a 10% fee only on what you sell through it. The batch and test machinery is part of the plan, with no setup fee. Connecting your own custom domain is included in every plan, with courses, tests, notes and an installable phone app included for teachers who grow into wanting them, and nothing in the six-point test above requires it.
 
-The part that compounds is the marketplace. A board teacher's hardest year is the first, because your reputation is local, your student list is short, and referral has not started working yet. **Marketplace discovery can reduce the advertising you would otherwise have to fund** — a Class 12 Chemistry teacher in Hindi is surfaced to students searching for exactly that — and by the second session, referrals from your own results begin to carry the growth. The free channels that compound alongside it are in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
+The part that compounds is your reputation. A board teacher's hardest year is the first, because your reputation is local, your student list is short, and referral has not started working yet. **A marketplace listing is a small extra, not a replacement for your own outreach** — a Class 12 Chemistry teacher in Hindi may be seen by students browsing for exactly that — and by the second session, referrals from your own results begin to carry the growth. The free channels that compound alongside it are in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
 
 ## The Strategic Conclusion
 
@@ -270,7 +270,7 @@ There are three predictable moments in a board session, and they matter more tha
 
 **Do I need my own app to teach CBSE tuition online?**
 
-No. A custom app costs roughly ₹4–11 lakh in the first year once development, hosting and maintenance are counted, and it does nothing about your actual constraint, which is that board families do not know you exist. A branded studio gives you the same ownership — your name, your batches, your students, your fees — without the build cost, and adds a marketplace where students searching for Class 10 or Class 12 help by subject and language can find you. Build your own only after demand is proven.
+No. A custom app costs roughly ₹4–11 lakh in the first year once development, hosting and maintenance are counted, and it does nothing about your actual constraint, which is that board families do not know you exist. A branded studio gives you the same ownership — your name, your batches, your students, your fees — without the build cost, and adds a marketplace listing by subject and language as an extra place for Class 10 or Class 12 students to find you. Build your own only after demand is proven.
 
 ## Sources
 

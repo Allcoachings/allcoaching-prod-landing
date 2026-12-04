@@ -106,7 +106,7 @@ The Team screen offers Owner, Editor and Analyst. It does not show a way to buil
 | Your situation | Pick | Why |
 | --- | --- | --- |
 | You and 4 teachers, online course sales above about ₹39,000 a month | AllCoaching Starter monthly: ₹3,999 a month, 0% commission | 5 team seats cover all of you, and at that sales level a flat fee costs less than a fee per sale. |
-| You and 4 teachers, online sales still small, or you want your own iOS app | AllCoaching Pro yearly: ₹24,999 a year + 5% per sale | Also 5 seats, with a lower fixed cost for the year. The iOS app comes after 30 days on the plan. |
+| You and 4 teachers, online sales still small | AllCoaching Pro yearly: ₹24,999 a year + 5% per sale | Also 5 seats, with a lower fixed cost for the year. The iOS app comes after 30 days on the plan. |
 | You and 5 to 8 teachers, or 4 teachers plus an accountant | AllCoaching Growth monthly: ₹5,999 a month, 0% commission | 10 team seats. It is the smallest plan with more than 5. |
 | You and 2 teachers, online sales under about ₹39,000 a month | AllCoaching Growth yearly: ₹12,999 a year + 7.5% per sale | 3 seats, the lowest fixed fee that covers three logins. |
 | More than 9 teachers and staff besides you | AllCoaching Pro monthly: ₹7,999 a month, 0% commission | 20 team seats, the most on any plan. |

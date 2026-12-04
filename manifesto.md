@@ -152,7 +152,7 @@ Pain 06
 
 #### Alone after launch
 
-A standalone academy is visible only to people who already know you exist. No shared discovery, no network, no new students arriving on their own.
+A standalone academy is visible only to people who already know you exist. Every new student still has to be brought in by the educator's own reach.
 
 The cost of the trap is not only money. It is attention. Teaching well needs long, unbroken hours: reading, preparing, solving, rehearsing an explanation until it lands. The trap breaks those hours into pieces and hands them to vendors, feeds and spreadsheets.
 
@@ -203,7 +203,7 @@ Let us be precise about what we are arguing. This is not about any one company, 
 | Your own brand: domain, logo, app | Yes | No | Yes |
 | Build and change it yourself, no developer | No | Partly | Yes |
 | Start without a sales call or demo | No | Partly | Yes |
-| Discovery beyond your own followers | No | Partly | Yes |
+| An extra listing beyond your own followers | No | Partly | Yes, as an extra |
 | Keep your student relationships | Yes | No | Yes |
 | Fees published before you start | Partly | No | Yes |
 | Export your courses, students and data | Partly | No | Yes |
@@ -222,11 +222,11 @@ We think that choice was never real. It came from how the tools were built and h
 
 Look at how good shopkeepers work. A shop owner has their own signboard, their own counter, their own regular customers who come straight to them. They also sit in a market where new customers walk past every day. Nobody asks them to choose between their shop and the market. The shop is theirs. The market brings footfall. And the more good shops a market has, the more people come to it, which helps every shop in it.
 
-Educators deserve the same arrangement. **Their own academy, on their own domain, under their own name, built and run by them.** And alongside it, **a shared marketplace where students who are looking for a teacher can find them**, so that every educator who joins makes it a little easier for every other educator to be discovered.
+Educators deserve the same arrangement. **Their own academy, on their own domain, under their own name, built and run by them.** And alongside it, **a marketplace listing where students who are looking for a teacher may come across them** — an extra, never the main road to students.
 
 The academy is the star; discovery is the sky around it. Illustration with sample labels.
 
-Notice the order. The academy comes first. Discovery supports it. A marketplace that replaces the academy is just another platform. A marketplace that sends students to academies is a public good for teachers.
+Notice the order. The academy comes first. Discovery supports it. A marketplace that replaces the academy is just another platform. A marketplace listing that points students to academies is a useful extra for teachers.
 
 That is the layer Indian education has been missing. Not another app. Not another platform. A foundation that lets each educator build their own academy, and quietly connects all of them.
 
@@ -449,7 +449,7 @@ No sales call, no demo, no agency, no waiting. If an educator can teach a class,
 
 ### We believe ownership and reach should not be a trade-off.
 
-An educator should have their own academy and still be found by students who don't know them yet. Every educator who joins AllCoaching makes the marketplace stronger for every other educator.
+An educator should have their own academy and still be found by students who don't know them yet. The marketplace listing is a small extra on top of that, never a promise of students.
 
 05
 

@@ -21,7 +21,7 @@ Instagram se course bechne ka asli matlab Reels banana nahi, reach ko sale me co
 - **Instagram sirf ek clickable link deta hai, link-in-bio.** Use waste mat karo; bio link aur har Reel/Story CTA ko ek hi destination, aapke app, par point karo.
 - **App par payment event hi access event hai.** Student pay karta hai to access turant milta hai; lapse hote hi auto-expire. Koi DM UPI verify, koi Google Drive link manually bhejna nahi.
 - **Owned app par aap yearly Starter par 90% aur monthly plans par 100% revenue rakhte hain.** AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%.
-- **AllCoaching ka marketplace discovery aapko sirf algorithm par dependent nahi rakhta.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
+- **Sirf algorithm par dependent mat raho.** YouTube, WhatsApp aur apni student list bhi banao; AllCoaching marketplace listing sirf ek extra channel hai, guarantee nahi.
 
 ## Asli problem reels nahi, reach-to-sale gap hai.
 
@@ -82,7 +82,7 @@ Yeh woh exact sequence hai jo reach ko sale me convert karta hai, koi reach loss
 3. **Payment gateway on karein, access automate karein** UPI, card aur net-banking checkout on karein. Ab pay karte hi access turant milta hai aur lapse hote hi access auto-expire ho jaata hai. Koi DM UPI verify nahi, koi manual Drive-link nahi.
 4. **Link-in-bio ko ek hi destination par point karein** Bio link aur har Reel ya Story ka CTA ek hi jagah bhejein: aapka owned app. Ek clickable link Instagram deta hai, use waste nahi karna, use sale ki taraf point karna.
 5. **Existing buyers ko migrate karein** Jo log already aapse DM par course khareed chuke hain, unke liye ek early-bird ya bonus launch offer announce karein. Yeh sabse aasaan first automated batch hai.
-6. **Marketplace discovery on karein** App ka AllCoaching marketplace listing on rakhein, taaki naye students exam ya subject search karke bhi aapko dhoondh sakein, sirf Instagram algorithm par dependency na rahe.
+6. **Apni student list banayein** Har buyer ka contact app me rakhein aur WhatsApp aur YouTube par bhi audience banayein, taaki sirf Instagram algorithm par dependency na rahe; marketplace listing sirf ek extra hai.
 
 ## Kya Instagram par rakhein, kya app par le jaaye.
 
@@ -120,22 +120,22 @@ Owned app par equation badal jaati hai: collection ka time **zero** ho jaata hai
 
 ## Sirf algorithm par mat raho.
 
-Instagram educator ka asli dar yeh hota hai: "Agar algorithm ne meri reach kam kar di to?" Yeh valid concern hai, kyunki ek rented audience par poora business khada karna risky hai. Ek isolated personal app bhi iska poora ilaaj nahi, kyunki usme apni koi discovery nahi hoti. Yahi reason hai ki [India ki app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) itni real hai: bahut saare alag-alag personal apps, par koi shared discovery nahi.
+Instagram educator ka asli dar yeh hota hai: "Agar algorithm ne meri reach kam kar di to?" Yeh valid concern hai, kyunki ek rented audience par poora business khada karna risky hai. Ek isolated personal app bhi iska poora ilaaj nahi, kyunki usme apni koi discovery nahi hoti. Yahi reason hai ki [India ki app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) itni real hai: bahut saare alag-alag personal apps, jinke baare me students ko kisi ne bataya hi nahi.
 
-AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi student apne exam, subject ya language ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Matlab, aapko sirf Instagram algorithm par depend nahi karna padta; **naye students bhi aapko dhoondh sakte hain jo kabhi aapke followers the hi nahi**. Instagram educator ke liye yeh khaas hai: aapki growth ab sirf ek rented algorithm par nahi, ek merit-based discovery engine par bhi chalti hai. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
+AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi student apne exam, subject ya language ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Algorithm par dependency kam karne ka asli tareeka hai **apni student list, WhatsApp aur YouTube banana**; marketplace listing usme ek chhota extra hai. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
 
-> Algorithm aapki reach udhaar deta hai. Owned app aur marketplace usko aapka bana dete hain.
+> Algorithm aapki reach udhaar deta hai. Owned app aur apni student list usko aapka bana dete hain.
 
 ## Sale ka asli answer.
 
 To "Instagram se course kaise beche" ka honest answer yeh hai: **sale ka asli point reels viral karna nahi, reach ko ek owned, automatic sale me convert karna hai**. Instagram ko free discovery ke liye chalu rakhein, bio ka link ek clear sale destination, aapke app, par point karein, aur uske upar payment-to-access automatic chalne dein, jaha pay karte hi access milta hai aur monthly plans par 100% revenue aapka rehta hai (yearly plans par 90–95%). Manual DM ka dar tab khatm ho jaata hai jab sale aapka kaam nahi, ek background system ban jaata hai.
 
-As a structural pattern, hum dekhte hain ki jo Instagram educators sabse smoothly convert karte hain woh teen cheezein karte hain: woh Instagram band nahi karte, woh bio aur har Reel CTA ko ek hi app destination par point karte hain, aur woh marketplace discovery on rakhte hain taaki growth sirf algorithm par dependent na rahe. Pattern saaf hai:
+As a structural pattern, hum dekhte hain ki jo Instagram educators sabse smoothly convert karte hain woh teen cheezein karte hain: woh Instagram band nahi karte, woh bio aur har Reel CTA ko ek hi app destination par point karte hain, aur woh WhatsApp aur YouTube par bhi audience banate hain taaki growth sirf algorithm par dependent na rahe. Pattern saaf hai:
 
 - **Instagram reach ke liye, app payment aur access ke liye**, donon, ek nahi.
 - **Ek link-in-bio, ek clear sale destination**, scattered link-tree nahi.
 - **Pay karte hi access, login-gated content**, taaki sale automatic ho aur leak na ho.
-- **Marketplace discovery on**, taaki rented algorithm par poora bharosa na ho.
+- **Apni student list aur WhatsApp banao**, taaki rented algorithm par poora bharosa na ho.
 
 Aapko apna business kal nahi badalna, aaj shuru ho sakta hai. Mobile lijiye, studio.allcoaching.in par jaayein, kuch clicks me apna branded studio set ho jaayega, bio link update kijiye, aur agli viral Reel ki saari sale automatic capture ho sakti hai, bina ek bhi DM handle kiye.
 
@@ -192,9 +192,9 @@ Payment Gateway
 
 Woh checkout layer (UPI, card, net-banking, EMI) jo payment ko seedha access provisioning se jodta hai. App par yeh Razorpay-powered hota hai, isliye **successful payment turant entitlement bana deta hai**, manual confirmation ke bina.
 
-Marketplace Discovery
+Marketplace Listing
 
-AllCoaching ka marketplace app jaha students exam, subject ya language search karke educators ko dhoondh sakte hain, **educator ke Instagram algorithm par dependency kam karta hai** aur naye students tak pahunchne ka ek extra raasta deta hai, guarantee nahi.
+AllCoaching ka marketplace app jaha aapke courses extra listing ke roop me dikh sakte hain; **yeh ek extra raasta hai**, naye students ki guarantee nahi.
 
 ## Frequently asked questions
 

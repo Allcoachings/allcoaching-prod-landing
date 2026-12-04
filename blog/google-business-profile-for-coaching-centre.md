@@ -217,7 +217,7 @@ From the map to the classroom to your academy. Studio preview · sample data.
 
 List the online courses as services on the profile too, each linked to its course page.
 
-This is what AllCoaching is built for: your own academy website and app on your own domain, with recorded courses, live classes and a test series with all-India rank and percentile, anti-cheat lock and random question order. Every plan starts with a 7-day free trial, no card needed. After that, monthly plans take 0% commission, from ₹3,999 a month, or yearly plans start at ₹6,999 a year with a fee per sale; prices exclude GST. See the [pricing page](https://allcoaching.in/pricing) for every plan.
+This is what AllCoaching is built for: your own academy website and app on your own domain, with recorded courses, live classes and a test series with all-India rank and percentile, anti-cheat screen lock in the app and random question order. Every plan starts with a 7-day free trial, no card needed. After that, monthly plans take 0% commission, from ₹3,999 a month, or yearly plans start at ₹6,999 a year with a fee per sale; prices exclude GST. See the [pricing page](https://allcoaching.in/pricing) for every plan.
 
 Build your own academy. Try it free for 7 days.
 

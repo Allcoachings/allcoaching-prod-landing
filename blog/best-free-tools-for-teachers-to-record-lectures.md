@@ -21,7 +21,7 @@ A no-fluff guide to 18 genuinely useful free tools — across screen recording, 
 - **OBS Studio is the most powerful free option** — same software professional broadcasters use, with no watermarks or time limits. Steeper learning curve, but unbeaten for multi-source recording.
 - **Audio matters more than software.** A ₹500 lapel mic improves perceived production quality more than any upgrade in recording or editing tools.
 - **Free editors are enough for 99% of teaching content.** CapCut for speed and AI auto-captions; DaVinci Resolve for broadcast-grade polish. Paid editors are unnecessary for the vast majority of teachers.
-- **The real bottleneck is distribution, not recording.** YouTube has no payment mechanism, Drive has no access control, WhatsApp leaks content. AllCoaching hosts paid lectures with secure streaming, payment-linked enrolment, and marketplace discovery — closing the gap between pressing stop and getting paid.
+- **The real bottleneck is distribution, not recording.** YouTube has no payment mechanism, Drive has no access control, WhatsApp leaks content. AllCoaching hosts paid lectures with secure streaming and payment-linked enrolment on your own academy — closing the gap between pressing stop and getting paid.
 
 ## What Lecture Recording Tools Actually Need to Do
 
@@ -199,7 +199,7 @@ Tools are only half the battle. The other half is avoiding the predictable produ
 - **Recording in a noisy room.** Background fans, traffic, neighbors. Audio cleanup software helps but cannot rescue a recording made in a bad room. Record in the quietest room you have, with curtains and soft furnishings to absorb echo.
 - **Filming vertical when horizontal would be better.** Phones default to vertical; laptops and lectures look right in horizontal. Match orientation to where students will watch — most coaching app players are landscape-optimized.
 - **Recording 90-minute monologues.** The largest study of online-video engagement — Guo, Kim and Rubin's analysis of **6.9 million viewing sessions across 862 edX lecture videos**[1] — found that median engagement stays near 100% only for videos under six minutes, then falls to roughly half for 9–12 minute videos and under a quarter beyond twelve. Long lectures should be split into chapter-sized chunks, each with a clear topic. Students complete more chunks than they complete monoliths — and this is also why the [how to conduct live classes on mobile apps](https://allcoaching.in/blog/how-to-conduct-live-classes-on-mobile-apps) playbook insists on segmented teaching even in the live format.
-- **Forgetting captions.** 30–40% of students watch on commute or in shared spaces with sound off. Captions are not accessibility theatre — they are completion-rate infrastructure. Use CapCut auto-captions (free) at minimum.
+- **Forgetting captions.** many students watch on a commute or in shared spaces with the sound off. Captions are not accessibility theatre — they are completion-rate infrastructure. Use CapCut auto-captions (free) at minimum.
 - **Over-editing.** Cleaning up "ums" is good. Adding flashy transitions, sound effects, and music is usually counterproductive — it signals YouTube creator, not subject expert. Most successful Indian educators record and lightly trim. That is it.
 - **Treating the first lecture as the final lecture.** Your tenth lecture will be dramatically better than your first. Publish the first one anyway. Students learn from the content, not the production.
 
@@ -211,7 +211,7 @@ The Real Workflow
 
 ### Recording Is One of Six Steps — and Not the Hardest One
 
-The full workflow for monetized lectures is: **(1) record, (2) edit, (3) host securely, (4) accept payments, (5) control access, (6) get discovered by students**. Free tools cover steps 1 and 2 — and that is where most "tools for teachers" articles end. Steps 3–6 are where the actual teaching business gets built or lost. They are not solved by recording software.
+The full workflow for monetized lectures is: **(1) record, (2) edit, (3) host securely, (4) accept payments, (5) control access, (6) reach students**. Free tools cover steps 1 and 2 — and that is where most "tools for teachers" articles end. Steps 3–6 are where the actual teaching business gets built or lost. They are not solved by recording software.
 
 The honest test for any teacher who has just finished their first lecture is to ask, before doing anything else: where is this going to live in 90 days, when I have 30 lectures, 200 students, and 4 different content formats? If your answer is "Google Drive plus WhatsApp groups plus YouTube unlisted plus a UPI QR code on my Instagram bio," you have not yet built a teaching business. You have built a fragile improvised workflow that will start failing the moment you cross your first hundred students.
 
@@ -239,7 +239,7 @@ WhatsApp · Built for Messaging, Not Content Delivery
 
 **Content leaks instantly.** Any student can forward any lecture to any group with one tap. **No structured access.** New students joining mid-batch cannot see prior content. **No analytics.** No idea who is engaging, who is at risk, who needs follow-up. **Coordinator chaos.** The educator's phone becomes the operational layer. Useful for student communication. Disastrous as the primary content distribution channel.
 
-This is why the answer is not "use one of these as your platform." The answer is to use a platform built specifically for paid, secure, scalable lecture distribution — with payments, access control, multi-format catalog support, marketplace discovery, and engagement analytics integrated by default. **That platform, for Indian educators in 2026, is AllCoaching.**
+This is why the answer is not "use one of these as your platform." The answer is to use a platform built specifically for paid, secure, scalable lecture distribution — with payments, access control, multi-format catalog support and engagement analytics integrated by default. **That platform, for Indian educators in 2026, is AllCoaching.**
 
 ### How secure is paid lecture streaming on AllCoaching compared to uploading the file to Drive or YouTube?
 
@@ -271,7 +271,7 @@ Recorded lectures live alongside **PDFs, handwritten notes, chapter-wise test se
 
 Discovery
 
-### Marketplace Distribution — Built In
+### Marketplace Listing — An Extra
 
 Every plan includes a listing in the AllCoaching marketplace, where students browse by exam category and language. **It is an extra route for students to find your courses**, alongside your own YouTube, WhatsApp and search traffic — not a replacement for it.
 
@@ -287,7 +287,7 @@ Economics
 
 No development cost and no separate hosting bill: monthly plans are ₹3,999, ₹5,999 or ₹7,999 at 0% commission (keep 100%), and yearly plans are ₹6,999, ₹12,999 or ₹24,999 with a 10%, 7.5% or 5% fee per sale, excluding GST. Uploaded video has storage and streaming limits per plan; YouTube video is unlimited. **You record the lectures with free tools. You publish them on AllCoaching. The platform handles everything in between.**
 
-> "Free recording tools handle the production. AllCoaching handles everything that turns those recordings into a teaching business — hosting, payments, access, distribution, analytics, and student discovery. The combination is what most Indian educators in 2026 actually need."
+> "Free recording tools handle the production. AllCoaching handles everything that turns those recordings into a teaching business — hosting, payments, access, distribution and analytics, with a marketplace listing as an extra. The combination is what most Indian educators in 2026 actually need."
 
 For a complete view of how AllCoaching's full educator OS works, see our companion guide [how to start an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps). For the operational layer that runs after a student enrolls, see our [student onboarding automation playbook](https://allcoaching.in/blog/automate-student-onboarding-for-coaching-app).
 
@@ -360,7 +360,7 @@ HLS+AES-128 Streaming
 
 The Distribution Gap
 
-The **structural problem most teachers hit between pressing stop on a recording and a student paying for it**. Free tools solve recording; YouTube/Drive/WhatsApp do not solve hosting, payments, access control, or discovery. Closing this gap is what a payment-enabled marketplace like AllCoaching does.
+The **structural problem most teachers hit between pressing stop on a recording and a student paying for it**. Free tools solve recording; YouTube/Drive/WhatsApp do not solve hosting, payments, access control, or discovery. Closing this gap is what an own-academy platform like AllCoaching does.
 
 ## Frequently asked questions
 
@@ -390,19 +390,19 @@ Free editors are more than enough for 99% of teaching content. DaVinci Resolve i
 
 **Where should I host my recorded lectures so students can pay for them?**
 
-Free recording tools solve production. They do not solve hosting, payments, access control, or student discovery — which is where most teachers get stuck. YouTube is free but offers no payment mechanism, no access control, and no student discovery for paid courses. Google Drive can host files but cannot collect payments or manage enrollments. WhatsApp groups leak content and create access chaos. AllCoaching is built specifically for this — secure lecture hosting, payment-linked enrollment, multi-format catalog (recorded videos + PDFs + test series + live classes), marketplace student discovery, and automatic payouts, all from one educator login.
+Free recording tools solve production. They do not solve hosting, payments, access control, or student discovery — which is where most teachers get stuck. YouTube is free but offers no payment mechanism, no access control, and no student discovery for paid courses. Google Drive can host files but cannot collect payments or manage enrollments. WhatsApp groups leak content and create access chaos. AllCoaching is built specifically for this — secure lecture hosting, payment-linked enrollment, multi-format catalog (recorded videos + PDFs + test series + live classes), an optional marketplace listing, and automatic payouts, all from one educator login.
 
 **Can I sell my recorded lectures on AllCoaching?**
 
-Yes. AllCoaching is built specifically for educators who want to sell recorded lectures — along with PDFs, test series, mock tests, MCQ banks, and live classes — under a unified educator profile. The platform handles secure video streaming, piracy protection, payment processing, automatic course unlock on payment, batch management, student communication, and marketplace discovery. Plans start at ₹3,999 a month or ₹6,999 a year. Educators keep 90–100% of revenue, to their accounts.
+Yes. AllCoaching is built specifically for educators who want to sell recorded lectures — along with PDFs, test series, mock tests, MCQ banks, and live classes — under a unified educator profile. The platform handles secure video streaming, piracy protection, payment processing, automatic course unlock on payment, batch management, student communication, and an optional marketplace listing. Plans start at ₹3,999 a month or ₹6,999 a year. Educators keep 90–100% of revenue, to their accounts.
 
 **Why is AllCoaching better than YouTube for hosting paid lectures?**
 
-YouTube is built for free advertising-supported content, not for paid courses. It offers no per-student access control, no payment integration for course pricing, no protection against unauthorized downloads, no integration with PDFs or test series, and no marketplace discovery for educators specifically. AllCoaching is built end-to-end for paid course delivery — secure streaming, payment-linked enrollment, multi-format catalogs, marketplace discovery, and educator-first economics. YouTube remains useful as a free promotional channel; AllCoaching is where the actual teaching business runs.
+YouTube is built for free advertising-supported content, not for paid courses. It offers no per-student access control, no payment integration for course pricing, no protection against unauthorized downloads, no integration with PDFs or test series, and no course storefront for educators specifically. AllCoaching is built end-to-end for paid course delivery — secure streaming, payment-linked enrollment, multi-format catalogs, an optional marketplace listing, and educator-first economics. YouTube remains useful as a free promotional channel; AllCoaching is where the actual teaching business runs.
 
 **How long does it take to set up lecture hosting on AllCoaching?**
 
-Most educators sign up, upload their first recorded lecture, set pricing, and become discoverable to students in 30 to 60 minutes. There is no developer setup, no LMS configuration, no integration work. The platform ships secure streaming, payment processing, course access control, and marketplace listing as default infrastructure. The full setup — multi-format catalog, pricing tiers, batch structure, and welcome flows — typically takes one to three working days for a focused educator launching their first course.
+Most educators sign up, upload their first recorded lecture, set pricing, and have a course ready to sell on their own academy in 30 to 60 minutes. There is no developer setup, no LMS configuration, no integration work. The platform ships secure streaming, payment processing, course access control, and marketplace listing as default infrastructure. The full setup — multi-format catalog, pricing tiers, batch structure, and welcome flows — typically takes one to three working days for a focused educator launching their first course.
 
 ## Sources
 

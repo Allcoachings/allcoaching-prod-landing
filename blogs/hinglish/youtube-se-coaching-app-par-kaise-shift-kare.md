@@ -19,9 +19,9 @@ YouTube subscribers aapke nahi hain, woh ek rented audience hain. Yeh honest Hin
 - **YouTube se coaching app par shift karne ka matlab YouTube chhodna nahi hai.** Sahi approach: YouTube ko top-of-funnel discovery rakho, aur serious learners ko owned branded app par convert karte raho. Donon saath chalte hain.
 - **YouTube subscribers ek rented audience hain.** Algorithm reach decide karta hai, aapke paas student ka contact ya data nahi, aur ad-revenue ka bada hissa platform leta hai. Ownership aur direct relationship missing hai.
 - **Owned branded coaching app par aap 90% revenue rakhte hain.** AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%, YouTube ke low-RPM ad model ke ulta.
-- **Migration ka 6-step playbook:** branded studio launch (60 sec), best free lessons mirror, paid depth layer, har video par single CTA, loyal-subscriber launch offer, aur marketplace discovery on. Pehla paid batch usually 2 weeks me.
+- **Migration ka 6-step playbook:** branded studio launch (60 sec), best free lessons mirror, paid depth layer, har video par single CTA, loyal-subscriber launch offer, aur marketplace listing on (extra). Pehla paid batch usually 2 weeks me.
 - **Rule simple hai, free hook YouTube par, paid depth owned app par.** Shorts aur concept clips discovery ke liye; full course, live doubt classes, test series, notes app par jiske liye students paisa dete hain.
-- **AllCoaching ka marketplace discovery aapko sirf apne YouTube subscribers par dependent nahi rakhta.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
+- **AllCoaching ka marketplace listing ek extra darwaza hai.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
 
 ## Asli sawal 'subscribers' nahi, ownership hai.
 
@@ -57,7 +57,7 @@ Kyunki YouTube ad revenue views par based hai, learning-value par nahi, aur Indi
 
 Shift ko "ya YouTube ya app" ki tarah sochna sabse badi galti hai. Sahi mental model ek **funnel** hai. YouTube top-of-funnel hai, jaha naye log aapko free me discover karte hain aur trust build hoti hai. App bottom-of-funnel hai, jaha serious learners depth, structure aur personal attention ke liye paisa dete hain, aur aap unhe own karte hain.
 
-Iss model me YouTube band karna utna hi bewakoofi hai jitna apna sabse bada free billboard tod dena. Aap shorts banate rahein, concept clips daalte rahein, woh aapka discovery engine hai. Lekin har piece of content ab ek **clear destination** ki taraf ishaara karta hai: aapka owned app. Yeh wahi distribution-first soch hai jo [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) ke peeche hai.
+Iss model me YouTube band karna utna hi bewakoofi hai jitna apna sabse bada free billboard tod dena. Aap shorts banate rahein, concept clips daalte rahein, woh aapka discovery engine hai. Lekin har piece of content ab ek **clear destination** ki taraf ishaara karta hai: aapka owned app. Marketplace listing iske upar sirf ek extra hai, jaise [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) me samjhaya hai.
 
 > YouTube par aapko dhoondha jaata hai. App par aap yaad rakhe jaate hain. Pehla discovery hai, doosra business.
 
@@ -78,7 +78,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 3. **Paid depth layer banayein** App par woh rakhein jo YouTube de hi nahi sakta, full structured course, live doubt classes, test series with ranks, downloadable notes, mentorship. Yeh aapka revenue layer hai.
 4. **Har video par single CTA** End-screen, description aur pinned comment me ek hi clear message: "Full course aur live classes app par." Shorts banate rahein discovery ke liye, YouTube band nahi karna.
 5. **Loyal-subscriber launch offer** Apne trusting subscribers ke liye ek early-bird price ya bonus announce karein. Yeh log already aap par bharosa karte hain, sabse aasaan first paid batch yahi se aata hai.
-6. **Marketplace discovery on karein** App ka AllCoaching marketplace listing on rakhein, taaki naye students exam ya subject search karke bhi aapko dhoondh sakein, sirf aapke YouTube subscribers par dependency na rahe.
+6. **Marketplace listing on karein** App ka AllCoaching marketplace listing on rakhein, taaki naye students exam ya subject search karke bhi aapko dhoondh sakein, sirf aapke YouTube subscribers par dependency na rahe.
 
 ## Kya YouTube par rakhein, kya app par le jaaye.
 
@@ -123,11 +123,11 @@ AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy 
 
 To "YouTube se coaching app par kaise shift karein" ka honest answer yeh hai: **shift ek replacement nahi, ek layer addition hai**. YouTube ko discovery engine ki tarah chalu rakhein, aur uske upar ek owned layer banayein jaha relationship, depth, aur 90% revenue aapke control me ho. Subscribers khone ka dar tab khatm ho jaata hai jab aap unhe kuch chheenne ke bajaye kuch dene ke liye app par bulate hain, woh value jo YouTube de hi nahi sakta.
 
-As a structural pattern, hum dekhte hain ki jo educators sabse smoothly shift karte hain woh teen cheezein karte hain: woh YouTube band nahi karte, woh paid layer ko clearly "more depth" ke roop me position karte hain (na ki "ab paisa do"), aur woh marketplace discovery on rakhte hain taaki growth sirf subscriber count par dependent na rahe. Pattern saaf hai:
+As a structural pattern, hum dekhte hain ki jo educators sabse smoothly shift karte hain woh teen cheezein karte hain: woh YouTube band nahi karte, woh paid layer ko clearly "more depth" ke roop me position karte hain (na ki "ab paisa do"), aur woh marketplace listing bhi ek extra ki tarah on rakhte hain taaki growth sirf subscriber count par dependent na rahe. Pattern saaf hai:
 
 - **YouTube discovery ke liye, app revenue ke liye**, donon, ek nahi.
 - **Free hook bahar, paid depth owned app par**, clear line.
-- **Marketplace discovery on**, taaki naye students bhi aayein.
+- **Marketplace listing on**, ek extra darwaze ki tarah, guarantee nahi.
 - **Owned student data aur automatic payouts**, business aapke control me.
 
 Aapko apni audience kal nahi shift karni, aaj shuru ho sakti hai. Mobile lijiye, studio.allcoaching.in par jaayein, kuch clicks me branded studio set ho jaayega, aur pehla loyal-subscriber batch isi hafte chal sakta hai.

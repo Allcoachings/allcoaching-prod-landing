@@ -16,7 +16,7 @@ Most coaching businesses don't lose students at admission — they lose them in 
 
 ## Key takeaways
 
-- **Manual student onboarding takes 4–7 days** and consumes 15–30 minutes of staff time per student at the median Indian coaching institute. Automated onboarding compresses this to under 90 seconds from payment confirmation to first lesson access.
+- **Manual student onboarding takes 4–7 days** and consumes 15–30 minutes of staff time per student in a typical manual setup. Automated onboarding compresses this to under 90 seconds from payment confirmation to first lesson access.
 - **Payment-linked enrollment is the architectural foundation** — successful payment auto-creates the student record in the corresponding batch, eliminating the manual reconciliation step that consumes most of the legacy onboarding cycle.
 - **OTP-anchored login eliminates the password-creation step** that causes 20–35% of paid students to abandon login on first attempt in legacy username-password workflows.
 - **Multi-channel welcome communication (WhatsApp + SMS + email)** reaches paid students through whichever channel they actively monitor. WhatsApp typically captures 70–85% engagement; SMS and email serve as fallbacks for the remaining audience.
@@ -162,7 +162,7 @@ The educators who treat AI as "something to figure out next year" are the educat
 
 ## The Biggest Mistakes Coaching Institutes Make
 
-After working with educators across the marketplace across NEET, JEE, UPSC, SSC, banking, CAT, and state-board categories, the same onboarding mistakes repeat with remarkable consistency. None of them are exotic. All of them are fixable. And every one of them is silently costing your coaching business paid students you have already won.
+After working with educators on AllCoaching across NEET, JEE, UPSC, SSC, banking, CAT, and state-board categories, the same onboarding mistakes repeat with remarkable consistency. None of them are exotic. All of them are fixable. And every one of them is silently costing your coaching business paid students you have already won.
 
 #### The Mistake
 
@@ -272,7 +272,7 @@ The practical implication: an educator who joins AllCoaching gets the payment-to
 
 ## The Mobile-First Student Experience
 
-Any conversation about student onboarding in India must begin and end with one fact: **over 90% of coaching app sessions happen on mobile**, and the vast majority of students complete the entire onboarding flow on a phone — often on a slower or intermittent network, often on an entry-level Android device, often in Hindi or a regional language. This is not a coaching-app quirk; it is the shape of the entire Indian internet — TRAI's telecom data shows that of the country's ~1.02 billion internet subscribers, roughly **95% access the web through mobile devices** rather than wired broadband[1]. An onboarding flow that does not respect this reality is broken before it begins.
+Any conversation about student onboarding in India must begin and end with one fact: **most students use a coaching app on a phone**, and the vast majority of students complete the entire onboarding flow on a phone — often on a slower or intermittent network, often on an entry-level Android device, often in Hindi or a regional language. This is not a coaching-app quirk; it is the shape of the entire Indian internet — TRAI's telecom data shows that of the country's ~1.02 billion internet subscribers, roughly **95% access the web through mobile devices** rather than wired broadband[1]. An onboarding flow that does not respect this reality is broken before it begins.
 
 What Mobile-First Actually Means
 

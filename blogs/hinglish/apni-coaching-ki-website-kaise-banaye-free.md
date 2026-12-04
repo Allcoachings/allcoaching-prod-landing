@@ -56,7 +56,7 @@ Ek coaching website ek normal business website se alag hoti hai. Ek restaurant k
 | Student login | Owned student relationship | ✗ | ✓ |
 | Payment gateway | Fees direct collect karna | ± | ✓ |
 | Content protection | Videos aur notes ki anti-piracy | ✗ | ✓ |
-| Student discovery | Naye students aana | ✗ | ✓ |
+| Student discovery | Marketplace listing (extra) | ✗ | ✓ |
 
 Question Often Asked
 
@@ -75,7 +75,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 3. **Courses ya batches add karein** Apne course, batch, ya ek demo lesson daalein, schedule aur description ke saath, taaki website par aate hi student ko clear value dikhe, khaali pages nahi.
 4. **Pricing aur payment on karein** Apni fees set karein aur UPI ya card payment enable karein. Student website se hi direct enroll aur pay kar sakta hai, paisa aapke account me.
 5. **Website publish karein** Publish dabate hi aapki coaching website turant live ho jaati hai, ek ready-to-share link ke saath, bina alag hosting, domain ya SSL setup ke.
-6. **Link share karein aur marketplace discovery on karein** Website link WhatsApp aur social par share karein, aur AllCoaching marketplace listing on rakhein taaki naye students aapko dhoondh sakein, sirf aapke share par dependency na rahe.
+6. **Link share karein aur marketplace listing on rakhein** Website link WhatsApp, YouTube aur social par share karein; AllCoaching marketplace listing extra raaste ki tarah on rakhein, par naye students zyada tar aapke share se hi aayenge.
 
 ## "Free" ka asli (hidden) cost.
 
@@ -101,7 +101,7 @@ AllCoaching par jab aap apna studio banate hain, to wahi ek studio web par aapki
 
 Yeh sabse important baat hai jo "website kaise banaye" guides aksar chhod deti hain: **ek website ban jaane se students nahi aate**. Website ek dukaan hai; agar woh ek aisi gali me hai jaha koi aata-jaata nahi, to kitni bhi sundar ho, khaali rahegi. Ek standalone website ko aapko khud market karna padta hai, jiske liye ya to time lagta hai ya paid ads ka budget.
 
-Yahi par ek **marketplace** sabse bada farak laata hai. AllCoaching par aapki academy AllCoaching marketplace app par bhi list hoti hai, jaha students apne exam, subject ya bhasha search karke educators dhoondh sakte hain; yeh extra channel hai, guarantee nahi. Matlab website ke saath naye students bhi aapko dhoondh sakte hain, jo aapko pehle se jaante hi nahi the. Yeh wahi structural soch hai jo [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) ke peeche hai, merit se discovery, budget se nahi.
+Yahi par ek **marketplace listing** thodi madad kar sakti hai. AllCoaching par aapki academy AllCoaching marketplace app par bhi list hoti hai, jaha students apne exam, subject ya bhasha search karke educators dhoondh sakte hain; yeh extra channel hai, guarantee nahi. Matlab website ke saath naye students bhi aapko dhoondh sakte hain, jo aapko pehle se jaante hi nahi the. Detail ke liye padhein: [AllCoaching marketplace listing kaise kaam karti hai](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) — yeh extra raasta hai, apne promotion ka replacement nahi.
 
 > Sabse sundar website bhi bekaar hai agar usse koi dhoondh nahi raha. Pehle discovery, phir design.
 
@@ -117,12 +117,12 @@ Teesra, domain authority. Ek naye solo domain ko Google aur AI engines ka bharos
 
 To "apni coaching ki website kaise banaye free" ka honest answer yeh hai: **website banana kuch clicks ka kaam hona chahiye, aur woh website ek brochure nahi, ek chalta-phirta coaching business honi chahiye**, jisme content, payments aur discovery saath aayein. Ek general builder par sirf pages mat banao jise baad me students laane ke liye alag se mehnat karni pade; ek integrated studio choose karo jaha website ke saath business pehle se juda ho.
 
-Jo teachers sabse fast grow karte hain, woh perfect design ke peeche nahi bhaagte, woh apni website jaldi live karke usse share aur marketplace discovery se students tak pahunchate hain. Hamare experience me jo teachers website jaldi live karke turant share karte hain, woh aksar perfect design ka intezaar karne walon se pehle pehla student paate hain. Pattern saaf hai:
+Jo teachers sabse fast grow karte hain, woh perfect design ke peeche nahi bhaagte, woh apni website jaldi live karke usse YouTube, WhatsApp aur referrals ke through students tak pahunchate hain. Hamare experience me jo teachers website jaldi live karke turant share karte hain, woh aksar perfect design ka intezaar karne walon se pehle pehla student paate hain. Pattern saaf hai:
 
 - **Website ko business banao, brochure nahi**, payments aur courses built-in ho.
 - Jaldi launch karo, perfection ka intezaar mat karo.
 - **Hidden costs se bacho**, integrated Rs 6,999/year (Starter plan) DIY ke chhipe kharchon se sasta hai.
-- **Marketplace discovery on rakho**, website akele students nahi laati.
+- **Link khud share karo**, website akele students nahi laati; marketplace listing sirf extra hai.
 - **Clear, specific content**, taaki Google aur AI search me surface ho.
 
 Aapko kal nahi, aaj shuru karna chahiye. Mobile lijiye, studio.allcoaching.in par jaayein, kuch clicks me aapki branded coaching website live ho jaayegi, aur pehle student ki fees automatic payout se aapke account me aayegi.
@@ -200,7 +200,7 @@ AllCoaching koi free plan nahi deta: 7 din free trial ke baad har plan (monthly 
 
 **Sirf website banane se students aa jaayenge?**
 
-Nahi. Ek website apne aap students nahi laati, woh ek brochure hai jise pehle log dhoondhne chahiye. Asli kaam discovery hai. Isliye ek aisa platform behtar hai jisme website ke saath marketplace discovery ho, jaha students exam ya subject search karke aapko dhoondh sakte hain, sirf ek standalone website ke bharose nahi.
+Nahi. Ek website apne aap students nahi laati, woh ek brochure hai jise pehle log dhoondhne chahiye. Asli kaam discovery hai. Isliye website ko YouTube, WhatsApp aur Google Business Profile se jodiye; marketplace listing ek extra raasta hai jaha students exam ya subject search karke aapko dekh sakte hain, students ki guarantee nahi.
 
 **Coaching website banane ka cost kya hai?**
 

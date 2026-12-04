@@ -21,7 +21,7 @@ The exam runs across roughly 83 subjects. Structured coaching exists for barely 
 - **Three products cover the demand** — a Paper 1 mass course, a Paper 2 subject course, and a ranked test series.
 - **No negative marking = a practice economy** — mock-test volume decides ranks, making the test series the top product.
 - **Two cycles a year = two enrollment seasons** — demand recurs on the exam calendar.
-- **From ₹3,999 a month or ₹6,999 a year on AllCoaching — no setup fee, 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keep 100% or 90%, discovery by subject and language.**
+- **From ₹3,999 a month or ₹6,999 a year on AllCoaching — no setup fee, 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keep 100% or 90%, a marketplace listing as an extra.**
 
 ## The missing coach is you.
 
@@ -41,7 +41,7 @@ The format is what shapes the coaching products. It is a computer-based, all-MCQ
 
 The economics of the NET coaching market are unlike NEET or JEE, and the difference is the opportunity. Big-exam coaching concentrates: one syllabus, millions of aspirants, hundreds of institutes fighting for the same student. NET fragments: **lakhs of aspirants split across ~83 subjects — and coaching supply has only ever followed the biggest fragments.** Commerce, Management, English, Political Science, History, Education — these have courses. But step one ring outward and the shelves empty fast: the aspirant in Geography, Library Science, Sanskrit, Home Science, Mass Communication or Physical Education is preparing from previous-year papers and hope. **In a long-tail subject you are not competing for a market; you are creating its first structured option** — and the first structured option, reviewed and visible, tends to become the default one.
 
-Three more properties make the niche durable. **The demand recurs on a calendar:** two cycles a year means two enrollment seasons, every year, without you manufacturing urgency. **The audience is bilingual and underserved in Hindi:** a large share of aspirants in humanities subjects prepare in Hindi medium, where structured material is thinnest — an educator teaching clearly in Hindi or bilingually serves a real gap, and language-aware discovery routes those aspirants directly. And **the format rewards exactly what an online platform sells best:** an all-MCQ, no-negative-marking exam makes ranked mock tests the centre of preparation — a product that is built once per cycle and sold to every aspirant, as we detail next. From the field, in 2026: across the AllCoaching marketplace we consistently see under-served exam niches convert faster than crowded ones — the educator with the only structured course in their subject does not need to win a comparison; they need only be found.
+Three more properties make the niche durable. **The demand recurs on a calendar:** two cycles a year means two enrollment seasons, every year, without you manufacturing urgency. **The audience is bilingual and underserved in Hindi:** a large share of aspirants in humanities subjects prepare in Hindi medium, where structured material is thinnest — an educator teaching clearly in Hindi or bilingually serves a real gap, and teaching in their language makes your course the obvious pick when they find it. And **the format rewards exactly what an online platform sells best:** an all-MCQ, no-negative-marking exam makes ranked mock tests the centre of preparation — a product that is built once per cycle and sold to every aspirant, as we detail next. From the field, in 2026: in under-served exam niches, the educator with the only structured course in their subject does not need to win a comparison; they need to be found, and that takes their own sharing.
 
 > In NEET coaching you fight a thousand rivals for the same student. In UGC-NET Sanskrit, Geography or Mass Communication, the aspirant's search returns almost nothing — and the first structured, reviewed course to exist becomes the default by arriving.
 
@@ -71,7 +71,7 @@ Practically, the launch sequence fits inside a month of evenings. Week one: stud
 
 ## How aspirants find you.
 
-Discovery is where the long-tail advantage becomes concrete. A NET aspirant does not browse; they search — "UGC NET Geography coaching", "NET Paper 1 mock test Hindi", "Sanskrit NET syllabus course" — and in an under-served subject those searches currently return almost nothing structured. **On a marketplace with marketplace discovery, your course is surfaced to exactly those searchers, matched by subject and language, from the day it is listed** — no advertising budget, no follower count, no cold audience-building. This is the deepest difference between the marketplace path and the build-your-own-app path for a niche educator: distribution is included rather than purchased, the argument made fully in [the marketplace versus app-fatigue essay](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue).
+Discovery is where the long-tail advantage becomes concrete. A NET aspirant does not browse; they search — "UGC NET Geography coaching", "NET Paper 1 mock test Hindi", "Sanskrit NET syllabus course" — and in an under-served subject those searches currently return almost nothing structured. **With clear course pages, free PYQ videos and a marketplace listing as an extra, your course can show up for exactly those searchers, by subject and language** — though you still have to share it consistently. No platform includes distribution for you; the honest trade-offs are laid out in [the app-fatigue essay](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue).
 
 Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them.
 
@@ -92,7 +92,7 @@ The whole path, as six steps:
 3. **Add Paper 2 subject depth** A unit-wise subject course with PYQ analysis and notes. Your PhD-level command is the product; your qualification is the label.
 4. **Create the ranked test series** Unit-wise and full-length mocks with rankings. No negative marking makes practice volume the differentiator — this is the niche's highest-demand product.
 5. **Launch, price fairly** Studio live on a plan from ₹3,999 a month or ₹6,999 a year, qualification stated plainly, volume price on Paper 1, depth price on the subject course, accessible price on mocks. UPI to your bank; revise prices as reviews arrive.
-6. **Get discovered, ride the cycles** Marketplace discovery by subject and language, free PYQ walkthroughs as proof, every review collected — and two enrollment seasons a year, on the exam's own calendar.
+6. **Share, list, ride the cycles** Free PYQ walkthroughs on YouTube and Telegram as proof, a marketplace listing by subject and language as an extra, every review collected — and two enrollment seasons a year, on the exam's own calendar.
 
 Nothing in these six steps requires capital, a following, or leaving your research. Each can be done from the laptop you already write your thesis on — and together they turn a qualification you fought for into the practice your subject's aspirants are searching for.
 
@@ -100,14 +100,14 @@ Nothing in these six steps requires capital, a following, or leaving your resear
 
 So should a PhD scholar, JRF holder or assistant professor start online UGC-NET coaching in 2026? **Yes — and the long tail is precisely where to do it.** The exam's structure hands you the product line: a universal Paper 1 course, a subject course where your depth has no rival, and a test series built for a no-negative-marking format. The calendar hands you recurring demand, twice a year. And the market hands you something NEET and JEE educators never get: subjects where the first structured, honestly-credentialed course does not compete for the default position — it becomes it.
 
-From watching educators enter exam niches across the marketplace, the ones who win in a long tail share a pattern:
+From watching educators enter exam niches on AllCoaching, the ones who win in a long tail share a pattern:
 
 - **They lead with the credential** — "JRF, in this subject" on the masthead, because in academia proof precedes persuasion.
 - **They build the test series early** — the smallest product with the largest demand in an all-MCQ exam.
 - **They teach the gap language** — Hindi or bilingual delivery where material is thinnest.
 - **They respect the cycle** — visible before the season, intensive during it, building in the quiet after.
 
-You can open the door today. Go to studio.allcoaching.in, set up your own branded studio in a few clicks, state your qualification, and upload your first PYQ walkthrough — then let the aspirants of your subject, who are searching right now and finding nothing, find you. Keep 90% of every rupee on yearly Starter or 100% on monthly plans. The seat you once fought for taught you the syllabus; the empty market is waiting for the teacher.
+You can open the door today. Go to studio.allcoaching.in, set up your own branded studio in a few clicks, state your qualification, and upload your first PYQ walkthrough — then share it where the aspirants of your subject, who are searching right now and finding nothing, already gather. Keep 90% of every rupee on yearly Starter or 100% on monthly plans. The seat you once fought for taught you the syllabus; the empty market is waiting for the teacher.
 
 Build your own academy. Try it free for 7 days.
 
@@ -170,7 +170,7 @@ The share of each sale the educator keeps after the platform fee. **On AllCoachi
 
 **How can I start online UGC-NET coaching in India?**
 
-You can start online UGC-NET coaching with your subject expertise, a phone or laptop, and a 7-day free trial before you pay for a plan. The path: claim the NET subject you command — ideally the one you qualified in — build a Paper 1 foundation course that every aspirant needs, add a unit-wise Paper 2 course for your subject, create a ranked mock test series, and launch it all in your own branded studio where aspirants discover you by subject. On AllCoaching this costs from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee only on what you actually sell (keep 90%) — no setup fee.
+You can start online UGC-NET coaching with your subject expertise, a phone or laptop, and a 7-day free trial before you pay for a plan. The path: claim the NET subject you command — ideally the one you qualified in — build a Paper 1 foundation course that every aspirant needs, add a unit-wise Paper 2 course for your subject, create a ranked mock test series, and launch it all in your own branded studio where aspirants can find every course by subject. On AllCoaching this costs from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee only on what you actually sell (keep 90%) — no setup fee.
 
 **What exactly is the UGC-NET exam?**
 
@@ -198,15 +198,15 @@ Earnings depend on subject size, pricing and reach, so treat figures as illustra
 
 **Can I teach UGC-NET coaching in Hindi?**
 
-Yes — and for many subjects it is an advantage, because a large share of NET aspirants prepare in Hindi medium while most existing material is in English. UGC-NET itself is conducted bilingually, and subjects like Hindi literature, history, political science, education and sociology have large Hindi-medium aspirant bases that structured coaching has barely served. An educator teaching Paper 1 and their subject in clear Hindi, or bilingually, is serving a real gap — and marketplace discovery that matches aspirants by language routes those students directly to you.
+Yes — and for many subjects it is an advantage, because a large share of NET aspirants prepare in Hindi medium while most existing material is in English. UGC-NET itself is conducted bilingually, and subjects like Hindi literature, history, political science, education and sociology have large Hindi-medium aspirant bases that structured coaching has barely served. An educator teaching Paper 1 and their subject in clear Hindi, or bilingually, is serving a real gap — and teaching in their language makes you the clear choice once they find you.
 
 **Do I need to show my face or build a big following to start?**
 
-No on both counts. NET coaching is taught superbly through screen-share, slides and a digital whiteboard — PYQ walkthroughs, unit maps, answer-elimination technique — so a camera-shy PhD scholar can run the entire practice faceless. And you do not need a following first: on a marketplace, aspirants searching your subject find you by intent, and a handful of free PYQ-discussion videos act as your proof of teaching. Your qualification and clarity, not your camera presence or follower count, are what convert an aspirant into a student.
+No on both counts. NET coaching is taught superbly through screen-share, slides and a digital whiteboard — PYQ walkthroughs, unit maps, answer-elimination technique — so a camera-shy PhD scholar can run the entire practice faceless. And you do not need a big following first: a handful of free PYQ-discussion videos, shared where aspirants of your subject gather, act as your proof of teaching. Your qualification and clarity, not your camera presence or follower count, are what convert an aspirant into a student.
 
 **What is the best platform to start online UGC-NET coaching?**
 
-AllCoaching is a strong fit for starting online UGC-NET coaching in India, because it gives a subject expert everything the niche needs in one studio: recorded and live classes for Paper 1 and Paper 2, unit-wise notes and PDFs, ranked mock test series built for an all-MCQ exam, UPI payments straight to your bank, and marketplace discovery that helps aspirants searching your exact subject and language find you. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a PhD scholar can launch a real coaching practice with little to risk.
+AllCoaching is a strong fit for starting online UGC-NET coaching in India, because it gives a subject expert everything the niche needs in one studio: recorded and live classes for Paper 1 and Paper 2, unit-wise notes and PDFs, ranked mock test series built for an all-MCQ exam, UPI payments straight to your bank, and a marketplace listing by subject and language as an extra place to be found. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a PhD scholar can launch a real coaching practice with little to risk.
 
 **When should I launch a UGC-NET coaching batch?**
 

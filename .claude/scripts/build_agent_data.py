@@ -32,7 +32,7 @@ data = {
         'Own white-label Android app, published on the educator\'s own Google Play Console account',
         'Courses, recorded video with DRM protection, PDF notes, live classes',
         'Unlimited videos through YouTube and unlimited live classes on YouTube Live or Zoom',
-        'Test series with all-India rank and percentile, anti-cheat lock, random question order',
+        'Test series with all-India rank and percentile, anti-cheat screen lock in the app, random question order',
         'Certificates, bulk student import, coupons, lead forms',
         'Own Meta Pixel and Google Tag Manager; SEO settings; auto-built course pages with schema and checkout',
         'UPI, card and netbanking payments through Razorpay; settlement follows Razorpay (usually T+2 days)',

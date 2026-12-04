@@ -65,7 +65,7 @@
    "bullets": [
     "All-India rank and percentile on the leaderboard",
     "Filter by 24 hours, 7 days or all time, and export ranks",
-    "Full-screen anti-cheat lock while the test is running",
+    "Anti-cheat screen lock in the app while the test is running",
     "Questions in random order for each student"
    ],
    "img": "/assets/x/f/test-series-3.webp",
@@ -114,7 +114,7 @@
   },
   {
    "q": "Can students cheat during a test?",
-   "a": "Tests run with a full-screen anti-cheat lock and can show questions in random order, which makes copying much harder."
+   "a": "Tests run with an anti-cheat screen lock in the app and can show questions in random order, which makes copying much harder."
   }
  ]
 }

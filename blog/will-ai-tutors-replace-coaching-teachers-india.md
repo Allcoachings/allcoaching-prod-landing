@@ -96,7 +96,7 @@ AI-proofing your teaching is not about resisting AI; it is about repositioning o
 3. **Build a brand students choose** Become an educator a student trusts by name, not an interchangeable explainer. A brand is the one asset AI cannot replicate, because it is built on accumulated trust.
 4. **Own the student relationship** Keep your students, their contact and their data on a platform you control — not a borrowed channel or someone else's app. The relationship is the moat.
 5. **Package outcomes, not explanations** Sell results — structured courses, ranked test series, accountability, community — not raw information, which is now free. Students pay for the outcome and the path.
-6. **Reach more with the time AI frees** Use the hours AI gives back to teach more students through an owned studio on a marketplace — turning efficiency into income instead of redundancy.
+6. **Reach more with the time AI frees** Use the hours AI gives back to teach more students through an owned studio — turning efficiency into income instead of redundancy.
 
 Done in that order, AI stops being a threat and becomes the reason one good educator can now do the work of ten — for ten times the students, at no extra hours.
 
@@ -206,7 +206,7 @@ AI tutoring is increasingly capable for the explanation and practice layer of NE
 
 **How does AllCoaching help educators in the AI era?**
 
-AllCoaching lets an educator compete on what AI cannot replace — the relationship, the brand and the outcome. It gives a branded studio under the educator's own name, an owned student relationship you can export while your plan runs, visible reviews and outcomes, and marketplace discovery that surfaces the educator to students searching by exam, subject and language. So the educator uses the time AI frees to reach and mentor more students, keeping 100% of every sale on monthly plans from Rs 3,999 or 90% on yearly Starter at Rs 6,999 — turning AI's efficiency into income rather than redundancy.
+AllCoaching lets an educator compete on what AI cannot replace — the relationship, the brand and the outcome. It gives a branded studio under the educator's own name, an owned student relationship you can export while your plan runs, visible reviews and outcomes, and a marketplace listing as an extra place where students searching by exam, subject and language may find the educator. So the educator uses the time AI frees to reach and mentor more students, keeping 100% of every sale on monthly plans from Rs 3,999 or 90% on yearly Starter at Rs 6,999 — turning AI's efficiency into income rather than redundancy.
 
 **Will AI make coaching cheaper or put teachers out of work?**
 

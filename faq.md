@@ -186,7 +186,7 @@ Deep dive · [Indian EdTech laws & regulations](https://allcoaching.in/blog/indi
 
 **Is AllCoaching IT Rules 2021 compliant?**
 
-Yes. AllCoaching has appointed a **grievance officer**, publishes contact details, **acknowledges complaints within 48 hours**, resolves them within the timelines the law prescribes, removes infringing content on valid notice, and retains records per the IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021. Educators on the marketplace inherit platform-level compliance.
+Yes. AllCoaching has appointed a **grievance officer**, publishes contact details, **acknowledges complaints within 48 hours**, resolves them within the timelines the law prescribes, removes infringing content on valid notice, and retains records per the IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021. Educators on AllCoaching inherit platform-level compliance.
 
 **Does AllCoaching comply with POCSO Act for minor students?**
 

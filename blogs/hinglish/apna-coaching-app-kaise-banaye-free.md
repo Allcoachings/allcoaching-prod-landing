@@ -111,7 +111,7 @@ Strategic Definition
 
 Multi-educator platform jaha har educator ka apna branded studio hota hai aur courses ek shared marketplace app par bhi list ho sakte hain. **AllCoaching ek self-serve LMS hai jisme educator apni branded academy khud banata hai, saath me AllCoaching marketplace app par listing bhi milti hai** — combining the branding advantages of white-label apps with an extra discovery channel. From ₹3,999/mo or ₹6,999/yr, 0% commission on every monthly plan, monthly plans stop any month. (Full glossary entry: see below.)
 
-Yeh model isliye kaam ka hai kyunki bahut saare isolated personal apps ban gaye hain aur students "app fatigue" face kar rahe hain. Ek shared marketplace jaha educators discoverable hain, student ke liye comparison-friendly hai, aur educator ke liye ek extra channel. [EdTech marketplace India app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) me iss thesis ka full architectural analysis hai.
+Yeh model isliye kaam ka hai kyunki students aksar ek bharosemand teacher ko follow karte hain, kisi app ko nahi. Marketplace listing ek extra jagah hai jaha students compare kar sakte hain — educator ke liye extra channel, main raasta nahi. [EdTech marketplace India app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) me app fatigue par poora analysis hai.
 
 ## 7 infrastructure layers jo har coaching app ko chahiye.
 
@@ -444,7 +444,7 @@ Har plan par aapko free.allcoaching.in address milta hai — production-ready au
 
 **Kya AllCoaching ka coaching app Play Store aur App Store par list hota hai?**
 
-AllCoaching ki single Student App Play Store par live hai (org.student.allcoaching) — saare educators ke courses iss app ke andar accessible hain. Iske alawa har plan me aapka apna white-label Android app milta hai, jo aapke apne Google Play Console account par publish hota hai (iOS app Growth aur Pro par, 30 din ke baad). Saath me aapka branded studio URL (web + mobile responsive) aur AllCoaching ke shared student app par aapka full storefront bhi list hota hai.
+AllCoaching ki single Student App Play Store par live hai (org.student.allcoaching) — saare educators ke courses iss app ke andar accessible hain. Iske alawa har plan me aapka apna white-label Android app milta hai, jo aapke apne Google Play Console account par publish hota hai (iOS app Growth aur Pro par, 30 din ke baad). Saath me aapka branded studio URL (web + mobile responsive) milta hai, aur AllCoaching marketplace app par aapke courses extra listing ki tarah bhi dikh sakte hain.
 
 **Free coaching app par main apni branding (logo, colors, name) kar sakta hu?**
 

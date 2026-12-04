@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-For most independent educators, it is better to build your own academy first, with a website on your own domain and your own Android app (iOS app on Growth and Pro, after 30 days), and to treat marketplaces as extra reach rather than the foundation. Your own academy keeps your brand, your prices and your student list with you. A marketplace or big platform can bring students you would not find alone, but on its terms. Teaching only on a big platform is still the right call for some educators, and this guide says when.
+For most independent educators, it is better to build your own academy first, with a website on your own domain and your own Android app (iOS app on Growth and Pro, after 30 days), and to treat marketplaces as extra reach rather than the foundation. Your own academy keeps your brand, your prices and your student list with you. A marketplace or big platform can put you in front of learners you would not reach alone, but on its terms. Teaching only on a big platform is still the right call for some educators, and this guide says when.
 
 In 2026, "build your own app" no longer means hiring developers. Academy platforms let you set up a website and a branded app yourself, the way Shopify lets a seller open a store without writing code. That changes the old build-or-join trade-off, because building is now a few days of setup, not a lakh-rupee project.
 
@@ -72,7 +72,7 @@ The benefit is reach without marketing. The cost is control: the platform sets t
 
 Question educators ask
 
-### If a marketplace brings students, why build my own academy at all?
+### If a marketplace already has learners, why build my own academy at all?
 
 Because the students belong to the platform's brand, not yours. If the platform changes its terms or its ranking, your income changes with it. Your own academy is the one place where the student relationship, the price and the brand stay with you.
 
@@ -249,7 +249,7 @@ Your own academy grows while your current income continues.
 1. **Build your academy** Start the 7-day trial, connect your domain and upload one complete course with a free demo lesson.
 2. **Keep teaching where you are** Continue on your current platform; ask whether your agreement allows you to run your own academy too.
 3. **Bring your own audience home** Put your academy and app link in YouTube descriptions, Instagram bio and WhatsApp groups.
-4. **Add marketplace discovery** Let your courses also appear on the AllCoaching app, so new students can find you there.
+4. **Add a marketplace listing** Let your courses also appear on the AllCoaching marketplace app, as an extra, not a guarantee.
 
 We built AllCoaching because we kept seeing the same split: educators had to pick between owning their brand and being found. In our experience, the educators who do best treat the marketplace as a shop window and their own academy as the shop. If you later move fully from one platform to another, follow our checklist on [switching coaching apps without losing students](https://allcoaching.in/blog/switch-coaching-apps-without-losing-students).
 
@@ -269,7 +269,7 @@ An Android or iOS app that carries your institute's name and logo, built on a pl
 
 Marketplace discovery
 
-Being listed in a marketplace app or site used by many educators, where new students can find your courses, in addition to your own website and app.
+Being listed in a marketplace app or site used by many educators, where some students browsing may find your courses, as an extra to your own website and app.
 
 Revenue share
 
@@ -279,7 +279,7 @@ The split of each sale between the educator and a platform, set by the platform'
 
 **Is it better to build your own app or join a marketplace?**
 
-For most independent educators, build your own academy first and use marketplaces as extra reach. Your own website and app keep your brand, prices and student list with you, while a marketplace brings students on its terms. If you are new and have no audience, starting on a marketplace is reasonable.
+For most independent educators, build your own academy first and use marketplaces as extra reach. Your own website and app keep your brand, prices and student list with you, while a marketplace offers reach on its terms. If you are new and have no audience, starting on a marketplace is reasonable.
 
 **How much does it cost to build your own coaching app in India?**
 

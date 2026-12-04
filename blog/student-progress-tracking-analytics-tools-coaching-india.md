@@ -274,7 +274,7 @@ Question Often Asked
 
 ### What threshold should I configure for the drop-off risk score?
 
-The default 0.6 threshold is calibrated for the median Indian coaching institute and typically generates an intervention queue of 8–14% of the active paid roster — a workload the institute's coordinator team can realistically work through every week. **Institutes with stronger faculty bandwidth can lower the threshold to 0.5** and treat more students proactively, at the cost of more false positives. Institutes with thin operations teams can raise the threshold to 0.7 and focus on the highest-risk segment only, at the cost of catching fewer students in time. The threshold is not a clinical value — it is an operational dial that should be tuned against the institute's intervention capacity, not against an abstract model accuracy target.
+The 0.6 threshold is a starting point, not a measured benchmark; check how many students it flags in your first week and adjust it until the queue is a workload the institute's coordinator team can realistically work through every week. **Institutes with stronger faculty bandwidth can lower the threshold to 0.5** and treat more students proactively, at the cost of more false positives. Institutes with thin operations teams can raise the threshold to 0.7 and focus on the highest-risk segment only, at the cost of catching fewer students in time. The threshold is not a clinical value — it is an operational dial that should be tuned against the institute's intervention capacity, not against an abstract model accuracy target.
 
 ## Revenue, ARPS, and Learner Lifetime Value
 

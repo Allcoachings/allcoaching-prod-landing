@@ -21,7 +21,7 @@ SSC is one of India's largest exam-coaching opportunities — and one of its mos
 - **The test series is the product SSC aspirants pay for most** — PYQ-based mock tests with speed practice and ranks, usually a bigger earner than the concept course itself.
 - **Market where SSC aspirants already are:** free PYQ PDF or sectional test as a lead magnet, concept shorts on YouTube and Telegram, and pushes timed to notification, admit-card, and result dates.
 - **SSC earns through volume, not premium pricing.** Keep an accessible price (batch ₹199–999, test series ₹149–799) and win on reaching many price-sensitive aspirants; a large Hindi-medium audience is often underserved.
-- **AllCoaching is from ₹3,999 a month or ₹6,999 a year with 90% revenue to the educator, or 0% commission on every monthly plan**, and its marketplace lists your studio for aspirants searching for SSC CGL, CHSL or a subject — an extra channel that needs no ad budget.
+- **AllCoaching is from ₹3,999 a month or ₹6,999 a year with 90% revenue to the educator, or 0% commission on every monthly plan**, and a listing on its marketplace app is an extra channel, not a guarantee of aspirants.
 
 ## Found and trusted — not just present.
 
@@ -73,7 +73,7 @@ This is the exact sequence from zero to first paying aspirant, with no capital:
 2. **Launch your own branded studio (a few clicks)** Sign up on studio.allcoaching.in with a mobile OTP and set your name, logo, and SSC subject. No coding, no setup fee, no card needed to start.
 3. **Build the SSC stack: concepts + test series** Pair a concept course with a PYQ-based mock test series. The test series is what SSC aspirants pay for most — speed, accuracy, and ranks against peers.
 4. **Price for SSC aspirants** Aspirants are price-sensitive but high-volume. Keep an accessible monthly batch (₹199–999) or test series (₹149–799) and win on volume, not premium pricing.
-5. **Acquire aspirants where they are** Use a free PYQ PDF or sectional test as a lead magnet, post concept shorts on YouTube and Telegram, time pushes to notification and result dates, and switch on marketplace discovery.
+5. **Acquire aspirants where they are** Use a free PYQ PDF or sectional test as a lead magnet, post concept shorts on YouTube and Telegram, and time pushes to notification and result dates; a marketplace listing is only an extra.
 6. **Scale with recurring test series** SSC runs many exams a year. Refresh your test series each cycle, add current affairs, and reuse a recorded course so income recurs without proportional extra hours.
 
 ## Meet SSC aspirants where they are.
@@ -102,13 +102,13 @@ Even with the best lead magnet and channels, your own reach has a ceiling — an
 
 The test as a student sees it: countdown timer, question palette and marks for each question.
 
-A **marketplace** changes the maths. On AllCoaching, your courses are also listed in the AllCoaching student app, where aspirants search for "SSC CGL Maths," "CHSL test series," or a subject in their language and can find your studio. So **you can earn from aspirants who never knew you existed, with no ad spend.** New SSC educators usually find their first paying aspirants through a free PYQ lead magnet, their own network and channels like this listing — not from a large social following they do not have. This is the structural idea explained in [how the marketplace model solves discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+A **marketplace listing** is an extra, not the maths. On AllCoaching, your courses can also be listed in the AllCoaching marketplace app, where aspirants browse SSC courses by exam and language, but **it is not a guarantee of aspirants or sales.** New SSC educators usually find their first paying aspirants through a free PYQ lead magnet, their own network with a listing only as an extra — not from a large social following they do not have. Where the listing fits is explained in [the AllCoaching marketplace listing, explained](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
 
 > The best SSC test series in India is worthless if no aspirant finds it. For a price-sensitive niche, discovery is the whole game.
 
 ## The case for starting this cycle.
 
-So the honest answer to "how to teach SSC online and earn money in India" is this: **SSC is a large, recurring, and far-from-saturated niche, but you win it by being the obvious choice for a specific aspirant — not a generic alternative to a big brand.** Pick one sub-niche, build the test series aspirants actually pay for, market where they already gather, and add a marketplace that can bring aspirants your own reach cannot. None of it requires capital, coding, or a following.
+So the honest answer to "how to teach SSC online and earn money in India" is this: **SSC is a large, recurring, and far-from-saturated niche, but you win it by being the obvious choice for a specific aspirant — not a generic alternative to a big brand.** Pick one sub-niche, build the test series aspirants actually pay for, market where they already gather, and keep a marketplace listing only as an extra. None of it requires capital, coding, or a following.
 
 The SSC educators who earn are not the most famous — they are the most specific and the most consistent. The pattern is clear:
 
@@ -116,7 +116,7 @@ The SSC educators who earn are not the most famous — they are the most specifi
 - **Lead with the test series** — it is what aspirants pay for most.
 - **Use a free PYQ lead magnet** — give what they already want first.
 - **Price for volume** — accessible beats premium for SSC.
-- **Let the marketplace find aspirants** — discovery over ad budget.
+- **Find aspirants where they gather** — Telegram, YouTube and free PYQ lead magnets over ad budget.
 
 SSC's next exam cycle is always around the corner, and that is your launch window. Take your phone, go to studio.allcoaching.in, and your branded studio is live in a few clicks — the first paying aspirant can come this cycle, and the money reaches your account automatically.
 
@@ -165,9 +165,9 @@ Branded Studio
 
 An educator's own name-and-logo coaching space (web and mobile) where courses, test series, payments, and aspirants are managed. On a white-label studio, **aspirants see the educator's SSC brand while AllCoaching runs as the engine**.
 
-Marketplace Discovery
+Marketplace Listing
 
-AllCoaching's multi-educator marketplace where aspirants search by exam, subject, or language and are matched to educators organically — **bringing SSC aspirants to a new educator without paid ads or a following**.
+An optional listing of your courses on the AllCoaching marketplace app, where aspirants can browse by exam, subject or language — **an extra on top of your own channels, not a guarantee of aspirants**.
 
 Revenue Share Model
 
@@ -181,7 +181,7 @@ A free, valuable resource (such as a PYQ PDF or a free sectional test) offered t
 
 **How do I teach SSC online and earn money in India?**
 
-Pick one SSC sub-niche you are strongest in (for example SSC CGL Maths or SSC English), launch your own branded studio, and build a product stack of a concept course plus a Previous-Year-Question-based test series — the test series is what SSC aspirants pay for most. Price it for a price-sensitive, high-volume audience, acquire aspirants where they gather (Telegram, YouTube, free PYQ lead magnets) plus marketplace discovery. On AllCoaching it is from ₹3,999 a month or ₹6,999 a year and the educator keeps 90% on yearly Starter or 100% on monthly plans.
+Pick one SSC sub-niche you are strongest in (for example SSC CGL Maths or SSC English), launch your own branded studio, and build a product stack of a concept course plus a Previous-Year-Question-based test series — the test series is what SSC aspirants pay for most. Price it for a price-sensitive, high-volume audience, acquire aspirants where they gather (Telegram, YouTube, free PYQ lead magnets), with a marketplace listing only as an extra. On AllCoaching it is from ₹3,999 a month or ₹6,999 a year and the educator keeps 90% on yearly Starter or 100% on monthly plans.
 
 **Is teaching SSC online profitable given the competition?**
 
@@ -201,7 +201,7 @@ It depends on price and volume, so honest figures are ranges. As a model: a test
 
 **How do I market SSC coaching online without a big budget?**
 
-Meet SSC aspirants where they already are: share a free Previous-Year-Question PDF or a free sectional test as a lead magnet, post concept shorts and shortcuts on YouTube and Telegram, and time your pushes around SSC notification, admit-card, and result dates when aspirant attention spikes. Add AllCoaching marketplace discovery so aspirants searching for your exam find you organically — no ad budget required.
+Meet SSC aspirants where they already are: share a free Previous-Year-Question PDF or a free sectional test as a lead magnet, post concept shorts and shortcuts on YouTube and Telegram, and time your pushes around SSC notification, admit-card, and result dates when aspirant attention spikes. A listing on the AllCoaching marketplace app can be an extra, but it is not a guarantee of aspirants.
 
 **Should I teach SSC in Hindi or English?**
 
@@ -213,11 +213,11 @@ On AllCoaching it is ₹6,999/year (Starter plan) — no setup fee, no coding. Y
 
 **How will SSC aspirants find my coaching if I am new?**
 
-Two ways: your own reach (a free PYQ lead magnet shared on Telegram and YouTube, and your existing network), and AllCoaching marketplace discovery, where aspirants can find you when searching for SSC CGL, CHSL, or a specific subject to your studio. This brings aspirants who never knew you existed, without paid ads.
+Two ways: your own reach (a free PYQ lead magnet shared on Telegram and YouTube, and your existing network), and referrals from aspirants you have already helped. A listing on the AllCoaching marketplace app is an extra on top of these, not a guarantee of aspirants.
 
 **Do I need to be a celebrity SSC educator to start?**
 
-No. Aspirants buy clarity, good test series, and results, not fame. A new educator with a sharp niche, a strong free demo or PYQ resource, and honest reviews can build a paying audience. The marketplace levels the field so a focused niche educator competes on fit and quality, not on a marketing budget.
+No. Aspirants buy clarity, good test series, and results, not fame. A new educator with a sharp niche, a strong free demo or PYQ resource, and honest reviews can build a paying audience. Free, useful content levels the field so a focused niche educator competes on fit and quality, not on a marketing budget.
 
 **Will AllCoaching keep my own SSC brand?**
 

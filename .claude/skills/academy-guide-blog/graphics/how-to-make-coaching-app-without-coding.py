@@ -35,7 +35,7 @@ for i, (t, ic) in enumerate([('Sign up and choose a plan', 'check'), ('Upload co
 b += text(1010, 120, 'Studio preview · sample data', 15, MUTED)
 b += phone(1030, 140, 300, 'studio-mobile.jpg')
 b += pill_card(830, 330, 300, 'Android app', 'On every plan', 'phone', title_size=26)
-b += pill_card(1250, 620, 300, 'iOS app', 'Pro or yearly', 'phone', title_size=26)
+b += pill_card(1250, 620, 300, 'iOS app', 'Growth and Pro', 'phone', title_size=26)
 save('cover', svg(1600, 900, b, 'How to make a coaching app without coding in India: courses, tests, live classes and payments in your own branded Android app'))
 
 # 2. three routes -----------------------------------------------------------------
@@ -99,7 +99,7 @@ save('app-needs', svg(W, H, b, 'What a coaching app needs: student login, course
 W, H = 1220, 1000
 b = headline(60, 100, ['Your app in *six steps*'], 56)
 b += lines(62, 150, ['No code at any step. Payments, access and hosting run on their own.'], 22)
-st = [('Sign up', 'Start the 7-day free trial, no card', 'check'), ('Choose a plan', 'Android on all; iOS on Pro or yearly', 'tag'),
+st = [('Sign up', 'Start the 7-day free trial, no card', 'check'), ('Choose a plan', 'Android on all; iOS on Growth and Pro, after 30 days', 'tag'),
       ('Upload your course', 'Videos via YouTube, PDFs, tests', 'layers'), ('Brand it', 'Academy name, logo and colours', 'sparkle'),
       ('Connect your domain', 'youracademy.in for the website', 'globe'), ('Share with students', 'Link on YouTube, WhatsApp, Instagram', 'users')]
 for i, (t, s, ic) in enumerate(st):
@@ -139,8 +139,8 @@ save('brand-kit', svg(W, H, b, 'Branding a coaching app: academy name, square lo
 W, H = 1220, 900
 b = headline(60, 100, ['Which app comes with *which plan*'], 52)
 b += lines(62, 150, ['Every plan: website on your own domain + your own Android app.'], 22)
-plans = [('Starter', '₹3,999', '₹6,999/yr + 10%', '512 GB storage + streaming', 'iOS app: yearly plan'),
-         ('Growth', '₹5,999', '₹12,999/yr + 7.5%', '1 TB storage + streaming', 'iOS app: yearly plan'),
+plans = [('Starter', '₹3,999', '₹6,999/yr + 10%', '512 GB storage + streaming', 'iOS app: Growth and Pro'),
+         ('Growth', '₹5,999', '₹12,999/yr + 7.5%', '1 TB storage + streaming', 'iOS app: Growth and Pro'),
          ('Pro', '₹7,999', '₹24,999/yr + 5%', '2 TB monthly, 3 TB yearly, 4K', 'iOS app')]
 for i, (n, p, yearly, lim, ios) in enumerate(plans):
     x = 60 + i * 370
@@ -158,7 +158,7 @@ for i, (n, p, yearly, lim, ios) in enumerate(plans):
 b += text(60, 810, 'All plans start with a 7-day free trial, no card. No sales limit on any plan; monthly billing has no lock-in.', 18, INK, 600)
 b += text(60, 840, 'Prices exclude GST. Monthly: 0% commission. Yearly: fee on each sale, iOS app included. Gateway charges separate.', 16, MUTED)
 b += signature(W, H)
-save('plans-apps', svg(W, H, b, 'Which coaching app comes with which AllCoaching plan: own Android app on every plan, iOS app on Pro monthly and every yearly plan'))
+save('plans-apps', svg(W, H, b, 'Which coaching app comes with which AllCoaching plan: own Android app on every plan, iOS app on Growth and Pro, after 30 days'))
 
 # 7. install path ------------------------------------------------------------------
 W, H = 1220, 960

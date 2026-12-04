@@ -265,7 +265,7 @@ b += lines(64, 380, ['Course pages on your domain, UPI', 'checkout and Meta Pixe
 b += laptop(560, 120, 520, 'studio-desktop.jpg')
 b += phone(1010, 220, 170, 'studio-mobile.jpg')
 for k, (lab, ic, sub) in enumerate([('Own domain', 'globe', 'Every plan'), ('Meta Pixel', 'chart', 'Every plan'), ('GTM', 'layers', 'Every plan'),
-                                     ('UPI checkout', 'card', 'Razorpay'), ('Your app', 'phone', 'iOS: Pro or yearly')]):
+                                     ('UPI checkout', 'card', 'Razorpay'), ('Your app', 'phone', 'iOS: Growth and Pro')]):
     b += feature_tile(150 + k * 230, 600, lab, ic, sub, 88)
 b += button(60, 850, 540, 'Start your academy', 92, 36)
 b += text(640, 890, '0% commission on monthly plans', 28, INK, 800, font=F_HEAD, ls=-0.8) + text(640, 926, '7 days free · no card needed', 21, MUTED)

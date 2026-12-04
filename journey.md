@@ -340,7 +340,7 @@ Results show attempts, the average score and the top score, with a graph of the 
 
 - All-India rank and percentile on the leaderboard
 - Filter by 24 hours, 7 days or all time, and export ranks
-- Full-screen anti-cheat lock while the test is running
+- Anti-cheat screen lock in the app while the test is running
 - Questions in random order for each student
 
 studio.allcoaching.in

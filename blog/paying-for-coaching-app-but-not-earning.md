@@ -37,7 +37,7 @@ This guide walks the decision honestly: the break-even arithmetic, the sunk-cost
 
 Every subscription has a break-even student count — the number of sales you need each month just to reach zero — and it resets on the first of every month. Illustratively: **a ₹2,000–4,000 monthly plan against a ₹499 course means roughly 4–8 sales every single month before you have earned your first rupee.** Miss it in March, and April does not remember your effort — the counter starts again at the full fee. Compare the same educator on AllCoaching: beyond the annual plan fee, **the platform-fee break-even student count is zero**, because the first sale of the month is already profit on that part, and a month with no sales adds no extra platform fee.
 
-The bleed compounds through seasonality, which almost all Indian coaching has: exam cycles, school calendars, admission windows, festival months. **A flat fee charges the same in your emptiest month as in your fullest** — so the off-season quietly consumes the surplus the season built, a pattern we call fixed-cost bleed and unpack across the subscription landscape in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription). Attribution honesty makes it worse: most subscription platforms bring no students of their own, so the earnings you *are* making usually came from students you found yourself — meaning the fee is buying infrastructure only, infrastructure that in 2026 is available on a far more predictable plan.
+The bleed compounds through seasonality, which almost all Indian coaching has: exam cycles, school calendars, admission windows, festival months. **A flat fee charges the same in your emptiest month as in your fullest** — so the off-season quietly consumes the surplus the season built, a pattern we call fixed-cost bleed and unpack across the subscription landscape in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription). Attribution honesty makes it worse: no subscription platform guarantees you students, so the earnings you *are* making usually came from students you found yourself — meaning the fee is buying infrastructure only, infrastructure that in 2026 is available on a far more predictable plan.
 
 Question Often Asked
 
@@ -55,15 +55,15 @@ The mistake to avoid has a precise shape: **renewing out of momentum after the y
 
 ## When a subscription honestly is worth it.
 
-This is not a claim that every subscription is a scam — there is a crossover point at which a flat fee genuinely wins, and honesty requires naming it. **At high, stable revenue, a fixed fee is arithmetically cheaper than a percentage:** 10% of ₹50,000 in monthly sales is ₹5,000, which is more than a ₹3,000 flat plan. If your revenue is large, reliable, and — crucially — **entirely self-supplied**, meaning you need the platform for infrastructure only and never for students, then a flat fee can be the rational choice, the same fee-taxonomy argument we make from the institute side in [a Winuall alternative for coaching institutes](https://allcoaching.in/blog/winuall-alternative-for-coaching-institutes).
+This is not a claim that every subscription is a scam — there is a crossover point at which a flat fee genuinely wins, and honesty requires naming it. **At high, stable revenue, a fixed fee is arithmetically cheaper than a percentage:** 10% of ₹50,000 in monthly sales is ₹5,000, which is more than a ₹3,000 flat plan. If your revenue is large, reliable, and — crucially — **entirely self-supplied**, meaning your own channels bring every student and the platform is only infrastructure to you, then a flat fee can be the rational choice, the same fee-taxonomy argument we make from the institute side in [a Winuall alternative for coaching institutes](https://allcoaching.in/blog/winuall-alternative-for-coaching-institutes).
 
-But look at how many conditions that took. Stable — most coaching income is seasonal. Large — most educators asking "should I cancel" are precisely the ones not yet earning the fee back. Self-supplied — a flat fee never includes discovery, so it presumes you already have all the students you need. **The percentage model costs more only in the exact months you can most afford it, and costs nothing in the months you can't** — that risk asymmetry, not the raw arithmetic, is why the fee-after-income model is the safer default for a growing practice. The educator for whom a subscription truly wins already knows it, because their earnings statement says so; if you are asking the question, the statement is probably saying the opposite.
+But look at how many conditions that took. Stable — most coaching income is seasonal. Large — most educators asking "should I cancel" are precisely the ones not yet earning the fee back. Self-supplied — it presumes your own channels already bring all the students you need, every month. **The percentage model costs more only in the exact months you can most afford it, and costs nothing in the months you can't** — that risk asymmetry, not the raw arithmetic, is why the fee-after-income model is the safer default for a growing practice. The educator for whom a subscription truly wins already knows it, because their earnings statement says so; if you are asking the question, the statement is probably saying the opposite.
 
 Question Often Asked
 
 ### Won't I end up paying more than a subscription once I grow big on the 10% model?
 
-At high, steady revenue — arithmetically, yes, and it would be dishonest to pretend otherwise. But hold the comparison to both of its legs. The flat fee buys infrastructure; the 10% on AllCoaching's yearly Starter also comes with marketplace discovery that can bring students you could not reach alone. And the asymmetry never goes away: the 10% falls to zero in a slow month, the flat fee does not. When your sales are large and steady, AllCoaching's monthly plans switch you to 0% commission, so you are not stuck paying a percentage at scale.
+At high, steady revenue — arithmetically, yes, and it would be dishonest to pretend otherwise. But hold the comparison to both of its legs. The flat fee buys infrastructure; so does the 10% — the difference is when you pay it, not what it buys. And the asymmetry never goes away: the 10% falls to zero in a slow month, the flat fee does not. When your sales are large and steady, AllCoaching's monthly plans switch you to 0% commission, so you are not stuck paying a percentage at scale.
 
 ## Cancelling the app is not quitting teaching.
 
@@ -75,7 +75,7 @@ Reframe the decision in one line: you are not choosing between paying and quitti
 
 ## The fee that arrives after the income.
 
-AllCoaching is built to point most of the money the other way: **the Starter plan is one predictable annual plan, ₹6,999 a year**, and the platform is paid **a further 10% on paid sales only, so you keep 90%**. Beyond that annual plan fee there is no further fixed cost; a slow month adds no extra platform fee; and the platform-fee portion can never run ahead of the income because it is defined as a fraction of it. And unlike the subscription it replaces, the 10% funds something no flat fee includes: **marketplace discovery, where students searching your exam, subject and language find you by name** — the economics argued in full in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india). And when your sales are high and steady, the crossover works in your favour: **Monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) charge 0% commission, so you keep 100% of every sale**; above about ₹4 lakh of yearly sales, a monthly plan usually leaves you more than yearly Starter (illustrative, before GST).
+AllCoaching is built to point most of the money the other way: **the Starter plan is one predictable annual plan, ₹6,999 a year**, and the platform is paid **a further 10% on paid sales only, so you keep 90%**. Beyond that annual plan fee there is no further fixed cost; a slow month adds no extra platform fee; and the platform-fee portion can never run ahead of the income because it is defined as a fraction of it. What it buys is the same infrastructure a subscription buys — **your own academy website, your own Android app, checkout and test series, paid for after the sale instead of before it**; finding students stays your job, and an optional marketplace listing is an extra, not a promise — the economics argued in full in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india). And when your sales are high and steady, the crossover works in your favour: **Monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) charge 0% commission, so you keep 100% of every sale**; above about ₹4 lakh of yearly sales, a monthly plan usually leaves you more than yearly Starter (illustrative, before GST).
 
 One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
@@ -85,7 +85,7 @@ Question Often Asked
 
 ### What's the catch — how does a platform survive on an annual fee and 10%?
 
-On alignment: on yearly Starter part of the platform's income is the 10% fee per sale, so its machinery — the studio, the test engine, the discovery layer — is built to increase enrolments. The disclosed limits are each plan's video storage and streaming allowance for uploaded video (YouTube video is unlimited) and the monthly hours of the built-in live classroom (live classes on YouTube Live or Zoom are unlimited). What does not exist on yearly Starter: a monthly charge, an extra platform fee in a slow month, or any claim on your students and content. If you prefer a fixed monthly fee with 0% commission, monthly plans are that choice, with no lock-in.
+On alignment: on yearly Starter part of the platform's income is the 10% fee per sale, so the platform has a reason to keep the studio, the test engine and the checkout working for your sales. The disclosed limits are each plan's video storage and streaming allowance for uploaded video (YouTube video is unlimited) and the monthly hours of the built-in live classroom (live classes on YouTube Live or Zoom are unlimited). What does not exist on yearly Starter: a monthly charge, an extra platform fee in a slow month, or any claim on your students and content. If you prefer a fixed monthly fee with 0% commission, monthly plans are that choice, with no lock-in.
 
 ## The cancel-and-move sequence.
 
@@ -160,7 +160,7 @@ Money already paid that no future decision can recover — like the used months 
 
 Crossover Point
 
-The monthly revenue at which a flat fee becomes arithmetically cheaper than a percentage of sales. **It only favours the flat fee when revenue is high, stable, and self-supplied** — because a flat fee never includes discovery.
+The monthly revenue at which a flat fee becomes arithmetically cheaper than a percentage of sales. **It only favours the flat fee when revenue is high, stable, and self-supplied** — brought in by the educator's own channels, month after month.
 
 Parallel Run
 
@@ -186,7 +186,7 @@ It is the number of sales you need every month just to reach zero — the fee di
 
 **Is it ever worth paying a monthly fee for a coaching platform?**
 
-Honestly, yes — at high, stable revenue. A flat fee is a fixed cost, so once your monthly sales are large and reliable enough, a fixed fee can work out cheaper on paper than a percentage of sales. The two conditions that must both hold are stability and self-supplied students: the revenue must not swing month to month, and you must not need the platform to bring you students, because a flat fee never includes discovery. For educators still growing, still seasonal, or still dependent on being found, the percentage model is safer, because it scales to zero in a slow month.
+Honestly, yes — at high, stable revenue. A flat fee is a fixed cost, so once your monthly sales are large and reliable enough, a fixed fee can work out cheaper on paper than a percentage of sales. The two conditions that must both hold are stability and self-supplied students: the revenue must not swing month to month, and your own channels must already bring enough students to cover the fee every month. For educators still growing, still seasonal, or still building their reach, the percentage model is safer, because it scales to zero in a slow month.
 
 **I already paid for a yearly plan — should I still switch or wait for renewal?**
 
@@ -198,11 +198,11 @@ No — this is the false binary that keeps educators paying. Cancelling the subs
 
 **Won't I end up paying more than a subscription if I grow big on a 10% model?**
 
-At high, steady revenue, arithmetically yes — 10% of Rs 50,000 in monthly sales is Rs 5,000, which is more than a Rs 3,000 flat fee. But the comparison is only fair if the flat fee also brought the students, and it does not: a subscription buys infrastructure, while the 10% on AllCoaching's yearly Starter also comes with marketplace discovery that can bring students you could not reach alone. The deeper difference is risk: the 10% scales down to zero in a slow month, while the flat fee does not — so the percentage model costs more only in the exact months you can most afford it. On AllCoaching you can make that switch yourself: Monthly plans (Rs 3,999, Rs 5,999 or Rs 7,999 a month) charge 0% commission, and above about Rs 4 lakh of yearly sales a monthly plan usually leaves you more than yearly Starter (illustrative, before GST).
+At high, steady revenue, arithmetically yes — 10% of Rs 50,000 in monthly sales is Rs 5,000, which is more than a Rs 3,000 flat fee. But compare like with like: both models buy infrastructure, and on either one finding students stays your job. The real difference is risk: the 10% scales down to zero in a slow month, while the flat fee does not — so the percentage model costs more only in the exact months you can most afford it. On AllCoaching you can make that switch yourself: Monthly plans (Rs 3,999, Rs 5,999 or Rs 7,999 a month) charge 0% commission, and above about Rs 4 lakh of yearly sales a monthly plan usually leaves you more than yearly Starter (illustrative, before GST).
 
 **What does AllCoaching cost compared to a monthly-fee coaching app?**
 
-Starter is Rs 6,999/year, renewing annually, with a 10% fee only on actual sales, so the educator keeps 90% and a month with no sales adds no platform fee. Monthly plans (Rs 3,999, Rs 5,999 or Rs 7,999 a month) charge 0% commission, so the educator keeps 100% of every sale. Every plan starts with a 7-day free trial, no card needed. Connecting your own custom domain is included in every plan, along with courses, tests, notes, student logins and an installable phone app — marketplace discovery is included on every plan.
+Starter is Rs 6,999/year, renewing annually, with a 10% fee only on actual sales, so the educator keeps 90% and a month with no sales adds no platform fee. Monthly plans (Rs 3,999, Rs 5,999 or Rs 7,999 a month) charge 0% commission, so the educator keeps 100% of every sale. Every plan starts with a 7-day free trial, no card needed. Connecting your own custom domain is included in every plan, along with courses, tests, notes, student logins and an installable phone app — and an optional marketplace listing is an extra, not a promise of students.
 
 **How do I move without losing the students I already have?**
 

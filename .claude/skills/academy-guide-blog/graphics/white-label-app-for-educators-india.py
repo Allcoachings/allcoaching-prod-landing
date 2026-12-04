@@ -178,7 +178,7 @@ for i, (n, p, f, ios) in enumerate(plans):
 b += text(60, H - 54, 'Prices exclude 18% GST. 7-day free trial, no card needed. No sales limit, no setup fee.', 17, MUTED)
 b += text(60, H - 28, 'Store fees are paid by you: Google Play US$25 once, Apple Developer Program US$99 a year.', 17, MUTED)
 b += signature(W, H)
-save('android-ios-by-plan', svg(W, H, b, 'AllCoaching plans and white-label apps: own Android app on every plan, own iOS app on Pro monthly and every yearly plan, with monthly and yearly prices'))
+save('android-ios-by-plan', svg(W, H, b, 'AllCoaching plans and white-label apps: own Android app on every plan, own iOS app on Growth and Pro, after 30 days, with monthly and yearly prices'))
 
 # 7. store fees and rules ----------------------------------------------------------
 W, H = 1220, 860

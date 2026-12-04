@@ -270,7 +270,7 @@ for i, (n, p, f, ios) in enumerate(plans):
     b += yes(1060, y + 39) if ios else no(1060, y + 39)
 b += text(60, 856, 'Prices exclude 18% GST. 7-day free trial, no card needed. Google Play US$25 once and Apple US$99 a year are paid', 17, MUTED)
 b += text(60, 882, 'by you to Google and Apple. Store review is done by Google and Apple.', 17, MUTED)
-save('ios-by-plan', svg(W, H, b + signature(W, H), 'LMS with Android and iOS app by AllCoaching plan: own Android app on every plan, own iOS app on Pro monthly and every yearly plan, prices excluding GST'))
+save('ios-by-plan', svg(W, H, b + signature(W, H), 'LMS with Android and iOS app by AllCoaching plan: own Android app on every plan, own iOS app on Growth and Pro, after 30 days, prices excluding GST'))
 
 # 8. mistakes ---------------------------------------------------------------------
 W, H = 1220, 900

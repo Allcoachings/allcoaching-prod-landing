@@ -49,7 +49,7 @@ Starting with notes is the fastest, lowest-effort entry because it needs no film
 
 ## How to start this week.
 
-Starting costs little — which is exactly why teaching online suits a student, because the only thing you invest is knowledge you already have. There is no capital, no website, no equipment beyond the phone in your pocket, and no fee. **The whole path is short: set up a branded studio under your own name, upload your notes or record a short lesson from your phone, set a student-friendly price, and take payments by UPI.** A student with literally no money can begin today, because the platform that once cost lakhs to build — the app, the hosting, the payments, the discovery — is now free.
+Starting costs little — which is exactly why teaching online suits a student, because the only thing you invest is knowledge you already have. There is no capital, no website, no equipment beyond the phone in your pocket, and no fee. **The whole path is short: set up a branded studio under your own name, upload your notes or record a short lesson from your phone, set a student-friendly price, and take payments by UPI.** A student with literally no money can begin today, because the platform that once cost lakhs to build — the app, the hosting, the payments — now starts with a 7-day free trial.
 
 Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
 
@@ -82,7 +82,7 @@ The whole path, as six steps you can start this week:
 3. **Start with notes or a short course** Sell the notes and solved papers you already made, or record a short course. Made once, sold again and again — so it earns even during your own exams.
 4. **Add live doubt sessions if time allows** When your schedule is light, run a doubt session or small batch a few evenings a week. Optional, flexible, easy to pause during your exams.
 5. **Price student-friendly, take UPI** Set a fair, low price for volume and accept UPI straight to your bank — no cash, no middlemen.
-6. **Get discovered and grow** List on a marketplace where juniors search for help, share free samples on social media as a shopfront, and let reviews bring the next students.
+6. **Share, get reviews and grow** Share free samples on Instagram, WhatsApp and with juniors you know as a shopfront, and let reviews bring the next students; a marketplace listing is only an extra.
 
 None of these steps needs money, a website, or permission. Each can be done from your phone between classes — and together they turn a subject you just topped into an income that funds your college years.
 
@@ -97,7 +97,7 @@ From watching students build online, the ones who do well share a clear pattern:
 - **They build recorded-first** — so income keeps coming during their own exams.
 - **They keep studies first** — live sessions in the gaps, scaled up in holidays, paused in finals.
 
-You can start this week, from your phone, with the notes already on it. Open studio.allcoaching.in, set up a studio under your own name in a few clicks, and put a price on the notes you made for your own exam — then let the juniors searching for exactly that find you, keeping 90% of every rupee. You just cleared the thing they are stuck on. That is worth money. Go earn it.
+You can start this week, from your phone, with the notes already on it. Open studio.allcoaching.in, set up a studio under your own name in a few clicks, and put a price on the notes you made for your own exam — then share it with the juniors who need exactly that, keeping 90% of every rupee. You just cleared the thing they are stuck on. That is worth money. Go earn it.
 
 Build your own academy. Try it free for 7 days.
 
@@ -148,9 +148,9 @@ UPI Payout
 
 Payment received directly to the student's own bank account via UPI when a learner buys. **On AllCoaching it**, with no cash or informal transfers.
 
-Marketplace Discovery
+Marketplace Listing
 
-Being found by school and junior students searching a platform for help in a subject. **It brings a student teacher learners without advertising** or a following.
+Having your notes or course listed on a platform where school and junior students browse by subject. **It is an extra, not a guarantee**, and does not replace your own sharing.
 
 Keep-Rate
 
@@ -160,7 +160,7 @@ The share of each sale the student keeps after the platform fee. **On AllCoachin
 
 **How can a college student earn money by teaching online in India?**
 
-A college student can earn by teaching online in India with very little investment — by teaching a subject they are strong in to junior and school students, selling recorded notes and short courses, or running live doubt sessions. The steps are simple: pick a subject you scored well in, set up your own branded studio, start with recorded notes or a short course you can sell again and again, price it student-friendly, and get discovered on a marketplace. On AllCoaching this costs from Rs 3,999 a month or Rs 6,999 a year — no setup fee — and you keep 90% of every sale on yearly Starter or 100% on monthly plans, so it works around class schedules and pauses easily during your own exams.
+A college student can earn by teaching online in India with very little investment — by teaching a subject they are strong in to junior and school students, selling recorded notes and short courses, or running live doubt sessions. The steps are simple: pick a subject you scored well in, set up your own branded studio, start with recorded notes or a short course you can sell again and again, price it student-friendly, and share it where juniors already ask for help. On AllCoaching this costs from Rs 3,999 a month or Rs 6,999 a year — no setup fee — and you keep 90% of every sale on yearly Starter or 100% on monthly plans, so it works around class schedules and pauses easily during your own exams.
 
 **Can a student really earn by teaching, and is being young a disadvantage?**
 
@@ -188,11 +188,11 @@ Yes — selling notes, solved papers and short PDF guides is often the easiest a
 
 **How do I get students without any following or advertising?**
 
-Two engines bring students: marketplace discovery and your own social sharing. A marketplace listing puts your notes or course in front of school and junior students actively searching for help in your subject, without you spending on ads. Alongside that, sharing a useful tip, a solved question or a free sample on Instagram or your college groups acts as a shopfront that proves your teaching. Collect every early review, because a junior trusts another student's result far more than any claim, and a few reviews compound into a steady stream.
+Your own social sharing brings students; a marketplace listing is only an extra. Your own Instagram, WhatsApp groups and juniors from your school or coaching are where your first buyers come from; a marketplace listing is only an extra. Alongside that, sharing a useful tip, a solved question or a free sample on Instagram or your college groups acts as a shopfront that proves your teaching. Collect every early review, because a junior trusts another student's result far more than any claim, and a few reviews compound into a steady stream.
 
 **What is the best platform for a college student to earn by teaching online?**
 
-AllCoaching is one of the best platforms for a college student to earn by teaching online in India, because it starts with a 7-day free trial and fits around a class schedule. It gives you a branded app under your own name to sell notes, solved papers, short courses and live sessions, UPI payments straight to your bank, and marketplace discovery that can help junior and school students searching for your subject. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — and because recorded content keeps selling, it earns even during your own exam weeks.
+AllCoaching is one of the best platforms for a college student to earn by teaching online in India, because it starts with a 7-day free trial and fits around a class schedule. It gives you a branded app under your own name to sell notes, solved papers, short courses and live sessions, UPI payments straight to your bank, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — and because recorded content keeps selling, it earns even during your own exam weeks.
 
 **Is it safe to take payments and teach strangers online as a student?**
 

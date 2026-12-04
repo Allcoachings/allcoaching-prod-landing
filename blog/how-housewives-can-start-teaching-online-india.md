@@ -47,11 +47,11 @@ But academic subjects are far from the only option. Skills you may have built ov
 
 ## How to start this week.
 
-Starting costs little, and the setup is genuinely simple enough to do from a phone in an afternoon. You do not build a website, you do not buy software, and you do not pay any fee to begin. The practical sequence is short: **set up a branded studio under your own name, add your first lessons — recorded or scheduled live — set a fair price, switch on UPI payments to your own bank, and list so students can find you.** That is the whole of it; there is no large, frightening step hidden in the middle.
+Starting costs little, and the setup is genuinely simple enough to do from a phone in an afternoon. You do not build a website, you do not buy software, and you do not pay any fee to begin. The practical sequence is short: set up a branded studio under your own name, add your first lessons — recorded or scheduled live — set a fair price, switch on UPI payments to your own bank, and share it with people who already know you. That is the whole of it; there is no large, frightening step hidden in the middle.
 
 Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
-The reason this is possible without large upfront costs is that the infrastructure that once required lakhs — an app, video hosting, a payment system, a way to be discovered — is now available from educator platforms at a published plan price. On AllCoaching there is no setup fee and no card needed at signup; you set up your studio in a few clicks, and you pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keeping 90% or 100%. This means a homemaker risks absolutely nothing to begin — if no one buys, she has paid nothing; when someone does, the platform takes its small share and the rest comes to her bank by UPI. The honest starting playbook for any educator is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
+The reason this is possible without large upfront costs is that the infrastructure that once required lakhs — an app, video hosting, a payment system, a website of your own — is now available from educator platforms at a published plan price. On AllCoaching there is no setup fee and no card needed at signup; you set up your studio in a few clicks, and you pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keeping 90% or 100%. This means a homemaker risks absolutely nothing to begin — if no one buys, she has paid nothing; when someone does, the platform takes its small share and the rest comes to her bank by UPI. The honest starting playbook for any educator is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
 
 Question Often Asked
 
@@ -71,7 +71,7 @@ The hardest part of starting is rarely the teaching or the technology — it is 
 
 What students see in your app: your academy home, the lesson player and their library. Shown with a demo academy.
 
-On the first students: you get them by being findable and by offering a small, honest sample of your teaching, not by having years of experience. Teach one thing clearly in a short free lesson so a stranger can judge you directly, list where students are searching so they discover you, and collect every early review — even from a friend's child you helped genuinely. The first few honest reviews are worth more than any advertisement, because a new student trusts another student far more than a teacher's own claims. On a marketplace, learners looking for your subject find you without you spending a rupee on advertising, which is how a first-time teacher gets her first ten students — and ten satisfied students, telling others, become a steady stream. The deeper guide to building that trust is in [building a personal brand as an educator](https://allcoaching.in/blog/personal-brand-for-educators-india).
+On the first students: you get them by being findable and by offering a small, honest sample of your teaching, not by having years of experience. Teach one thing clearly in a short free lesson so a stranger can judge you directly, share it in your own WhatsApp groups and with neighbours and relatives, and collect every early review — even from a friend's child you helped genuinely. The first few honest reviews are worth more than any advertisement, because a new student trusts another student far more than a teacher's own claims. A marketplace listing can add a few searchers on top, as an extra and not a guarantee; most first-time teachers get their first ten students from their own circle — and ten satisfied students, telling others, become a steady stream. The deeper guide to building that trust is in [building a personal brand as an educator](https://allcoaching.in/blog/personal-brand-for-educators-india).
 
 ## What you can realistically earn.
 
@@ -87,7 +87,7 @@ Here is the whole path as six simple steps, doable from a phone, starting today:
 2. **Set up a studio in minutes** Create a branded studio under your own name with a 7-day free trial — no website to build, just a phone. This becomes the home of your courses, students and payments.
 3. **Teach around your family time** Record short lessons when the house is quiet, or schedule a live class in a slot that suits you. The work fits your day, not the other way round.
 4. **Price fairly and take UPI payments** Set a fair price and accept payment by UPI straight to your own bank, so the money comes to you without cash or middlemen.
-5. **Get discovered by students** List on a marketplace where students search for what you teach, so they find you without you spending on advertising. Discovery can bring your first students.
+5. **Bring your first students** Share a free lesson in your WhatsApp groups and with parents you know, and add a marketplace listing as an extra. Your own circle usually brings the first students.
 6. **Grow steadily as your reviews build** Teach well, collect every honest review, and let your reputation bring the next students. A few become a steady, growing income over time.
 
 None of these steps needs money, equipment or permission. Each one can be done from the phone already in your hand — and together they turn a skill you have into an income that is entirely your own.
@@ -103,7 +103,7 @@ From watching homemakers build real teaching incomes, the pattern in the ones wh
 - **They use recorded lessons** — earning again and again from work done in a quiet hour.
 - **They let reviews do the rest** — the first honest testimonials bring the next students.
 
-You can take the first step right now, from where you are sitting. Open studio.allcoaching.in on your phone, set up a studio under your own name in a few clicks, and record one lesson on the thing you know best — then let students searching for it find you, keeping 90% of every rupee you earn. You already have what it takes. The only thing left is to begin.
+You can take the first step right now, from where you are sitting. Open studio.allcoaching.in on your phone, set up a studio under your own name in a few clicks, and record one lesson on the thing you know best — then share it with the people who already trust you, keeping 90% of every rupee you earn. You already have what it takes. The only thing left is to begin.
 
 Build your own academy. Try it free for 7 days.
 
@@ -148,7 +148,7 @@ Payment received directly to the educator's own bank account via UPI when a stud
 
 Marketplace Discovery
 
-Being found by students who are searching a platform for a subject or skill. **It is how a new homemaker-educator gets her first students** without spending on advertising.
+Being found by students who are searching a platform for a subject or skill. **It is an extra, not a guarantee**; most first students still come from the educator's own circle.
 
 Keep-Rate
 
@@ -166,7 +166,7 @@ Earnings from work that fits around family responsibilities and can be done from
 
 **How can a housewife start teaching online from home in India?**
 
-A housewife can start teaching online from home in India with just a phone and a skill she already has, and with no money to begin. The steps are simple: choose one subject or skill you know well, set up your own branded studio in minutes, record short lessons or schedule a live class around your family time, price it fairly and take payment by UPI, and get discovered by students on a marketplace. On AllCoaching this costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial — no setup fee, no card needed to start — and you keep 90% of what you earn on yearly Starter or 100% on monthly plans, and the 10% fee per sale applies only on yearly Starter.
+A housewife can start teaching online from home in India with just a phone and a skill she already has, and with no money to begin. The steps are simple: choose one subject or skill you know well, set up your own branded studio in minutes, record short lessons or schedule a live class around your family time, price it fairly and take payment by UPI, and share it with your own circle, with a marketplace listing as an extra. On AllCoaching this costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial — no setup fee, no card needed to start — and you keep 90% of what you earn on yearly Starter or 100% on monthly plans, and the 10% fee per sale applies only on yearly Starter.
 
 **Do I need money or a degree to start teaching online from home?**
 
@@ -190,15 +190,15 @@ Online teaching can be done safely and privately, and you control how visible yo
 
 **How do I get my first students with no experience?**
 
-You get your first students by being findable and by proving your teaching with a small free sample, not by waiting for experience. Teach one thing clearly and visibly — a short free lesson or a solved doubt — so a stranger can judge you directly, and list where students are searching so they discover you. Collect every early review, however small, because the first few honest testimonials build the trust that brings the next students. On a marketplace, students looking for your subject find you without any advertising, which is how a new teacher gets started.
+You get your first students by being findable and by proving your teaching with a small free sample, not by waiting for experience. Teach one thing clearly and visibly — a short free lesson or a solved doubt — so a stranger can judge you directly, and share it where people already know you. Collect every early review, however small, because the first few honest testimonials build the trust that brings the next students. A marketplace listing can add a few searchers, but it is an extra, not a guarantee; your own circle is how a new teacher gets started.
 
 **How does AllCoaching help a housewife start teaching online?**
 
-AllCoaching removes the exact barriers a homemaker faces — capital, commute, fixed hours and finding students. It gives a branded app and studio under your own name from Rs 3,999 a month or Rs 6,999 a year, with recorded and live classes, UPI payments straight to your bank, the flexibility to teach around family time, and marketplace discovery that can help students searching for what you teach. You keep 100% of every sale on a monthly plan, or 90% on yearly Starter, with no setup fee. In effect it turns a skill you already have into a flexible income from home, with a 7-day free trial to begin.
+AllCoaching removes the exact barriers a homemaker faces — capital, commute and fixed hours. It gives a branded app and studio under your own name from Rs 3,999 a month or Rs 6,999 a year, with recorded and live classes, UPI payments straight to your bank, the flexibility to teach around family time, and a marketplace listing as an extra place to be found. You keep 100% of every sale on a monthly plan, or 90% on yearly Starter, with no setup fee. In effect it turns a skill you already have into a flexible income from home, with a 7-day free trial to begin.
 
 **What is the best platform for a housewife to teach online and earn from home?**
 
-AllCoaching is the most suitable platform for a housewife starting to teach online from home, because it is built to remove the exact barriers a homemaker faces and costs little to begin. It gives you a branded app under your own name, recorded and live classes, UPI payments straight to your bank, and marketplace discovery that can help students searching for what you teach — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans. You can begin from a phone today and pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
+AllCoaching is the most suitable platform for a housewife starting to teach online from home, because it is built to remove the exact barriers a homemaker faces and costs little to begin. It gives you a branded app under your own name, recorded and live classes, UPI payments straight to your bank, and a marketplace listing as an extra place to be found — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans. You can begin from a phone today and pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
 
 **Can I start with just a smartphone?**
 

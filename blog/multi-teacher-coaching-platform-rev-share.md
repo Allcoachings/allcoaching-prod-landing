@@ -81,7 +81,7 @@ Courses in the studio: each card shows its status, students, revenue and price. 
 3. **Let each teacher own their batches** Hand each teacher ownership of their own courses, batches, recorded lessons and test series, so subject experts run their own content while the institute keeps one unified, branded student experience.
 4. **Set prices and take payments** Set course and batch prices and collect fees through UPI and card checkout. Payouts reach the institute's bank automatically.
 5. **Keep up to 100%, settle teacher payments yourself** On a monthly plan the institute keeps 100% of each sale; on a yearly plan, 90–95%. How the institute pays its teachers is its own internal arrangement.
-6. **Switch on marketplace discovery** Turn on the AllCoaching marketplace listing so students browsing by exam, subject or language can find your courses — an extra channel alongside the institute's own marketing.
+6. **Switch on your marketplace listing** Turn on the AllCoaching marketplace listing so students browsing by exam, subject or language can find your courses — an extra channel alongside the institute's own marketing.
 
 This is the same no-code path an individual uses to [launch an online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding) — extended so a faculty operates under one institute brand.
 
@@ -101,9 +101,9 @@ Often, yes. **On a yearly plan the fee per sale applies only when students pay**
 
 Pricing decides what an institute keeps; discovery decides whether there is anything to keep. On a standalone app, individual teachers stay invisible behind the brand. With **course pages per teacher and a marketplace listing, students can find the course for the exact exam, subject or language they need** — a strong physics teacher and a strong history teacher are each found by the aspirants looking for them.
 
-An institute that depends only on its own ad budget caps its growth at what it can spend. Adding search-friendly course pages, teacher-led YouTube content and a marketplace listing gives it more routes to students — none of them guaranteed, all of them compounding. The broader argument is in [how the AllCoaching marketplace model solves discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+An institute that depends only on its own ad budget caps its growth at what it can spend. Adding search-friendly course pages, teacher-led YouTube content and a marketplace listing gives it more routes to students — none of them guaranteed, all of them building over time. The broader argument is in [how the AllCoaching marketplace listing fits in](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
 
-> A subscription tool leaves the institute to find every student itself. Teacher-level course pages and a marketplace listing let each teacher be found for what they actually teach.
+> No tool finds students for the institute by itself. Teacher-level course pages and a marketplace listing let each teacher be found for what they actually teach.
 
 ## The verdict.
 

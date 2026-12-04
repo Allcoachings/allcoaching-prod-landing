@@ -73,7 +73,7 @@ Two structural properties make the math kinder than most exam niches. **The cata
 
 AllCoaching's model, without adornment: **0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 with a fee per sale (10% on Starter).** Your branded GATE studio — branch-wise recorded courses, the topic-to-full-length test ladder with NAT questions and all-India ranks, PYQ modules, live doubt sessions, UPI checkout — is included in every plan, from ₹3,999 a month or ₹6,999 a year. On monthly plans the commission is 0%, so you keep 100%; on yearly Starter the platform takes a 10% fee on paid sales, so you keep 90%. Connecting your own custom domain is included in every plan (you buy the domain from any registrar), along with courses, tests, notes, student logins and an installable phone app; the plan fee is all you pay to start.
 
-Two things stay on your side of the line. **Ownership:** your recorded subjects, your question bank, your solutions and your aspirant relationships remain yours — the platform supplies the engine and the discovery, not a claim on your work. **Discovery by branch:** aspirants search GATE with their paper attached, and the marketplace routes exactly those searches to the educator who teaches exactly that branch — under the educator's own name, with a free full-length mock converting discovery into proof. The cold-start mechanics of a first season are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app), and the broader case for selling without a calendar-billed platform in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription).
+Two things stay on your side of the line. **Ownership:** your recorded subjects, your question bank, your solutions and your aspirant relationships remain yours — the platform supplies the engine and a marketplace listing as an extra, not a claim on your work. **Discovery by branch:** aspirants search GATE with their paper attached, so branch-specific YouTube lessons, college groups and a marketplace listing as an extra put you in front of them under your own name, with a free full-length mock converting interest into proof. The cold-start mechanics of a first season are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app), and the broader case for selling without a calendar-billed platform in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription).
 
 Question Often Asked
 
@@ -90,13 +90,13 @@ Because the studio costs one predictable annual fee and the syllabus lives in yo
 3. **Build the test ladder** Topic tests, subject tests and full-length mocks with all-India ranks — including NAT questions without options, exactly as GATE asks them.
 4. **Record the flagship subject course** Your strongest subject first — concept lectures plus solved PYQs — selling while the rest of the branch builds out.
 5. **Publish a free full-length mock** Serious aspirants attempt it, see their rank and your solution quality, and buy the series and course behind it — proof before price.
-6. **Get discovered by branch** List your courses and series so aspirants searching GATE and your branch find you — discovery under your own name, no catalogue in between.
+6. **Get found by branch** Share branch-specific free lessons and a free mock in college groups and on YouTube, and list your courses on the marketplace app as an extra — under your own name.
 
 Recording setup for the flagship course? The ₹0-to-modest-budget guide is in [a budget home studio setup for online teaching](https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching).
 
 ## The verdict.
 
-So — what platform can a GATE educator use to sell branch-wise courses and full-length mock tests? The honest answer starts with the exam's own shape: GATE is thirty parallel markets, and the right platform is the one that lets you own one of them completely — courses, test ladder, NAT-faithful mocks, PYQ solutions — under your own name, on one predictable plan, with 0% commission on a monthly plan. On AllCoaching the branch practice is yours: your recorded subjects re-selling every season, your ranks proving your teaching, your aspirants returning across the three-year life of their scores — with 0% commission on every monthly plan (or a 10% fee per sale on yearly Starter) and marketplace discovery routing your branch's searches to you.
+So — what platform can a GATE educator use to sell branch-wise courses and full-length mock tests? The honest answer starts with the exam's own shape: GATE is thirty parallel markets, and the right platform is the one that lets you own one of them completely — courses, test ladder, NAT-faithful mocks, PYQ solutions — under your own name, on one predictable plan, with 0% commission on a monthly plan. On AllCoaching the branch practice is yours: your recorded subjects re-selling every season, your ranks proving your teaching, your aspirants returning across the three-year life of their scores — with 0% commission on every monthly plan (or a 10% fee per sale on yearly Starter) and a marketplace listing as an extra place to be found.
 
 From the engineering educators we have watched build branch studios, the ones who win share a pattern:
 
@@ -158,7 +158,7 @@ Public-sector undertakings recruiting engineers through GATE scores, alongside M
 
 Marketplace Discovery
 
-Aspirants finding an educator by searching an exam and branch on a shared platform. **It supplies the student flow a big coaching brand offers, but under the educator's own name.**
+Aspirants finding an educator by searching an exam and branch on a shared platform. **It is an extra place to be found, not a guarantee; the educator's own channels still bring most aspirants.**
 
 Keep-Rate
 
@@ -168,7 +168,7 @@ The share of each sale the educator keeps after the platform fee. **On AllCoachi
 
 **What platform can a GATE educator use to sell branch-wise courses and full-length mock tests?**
 
-AllCoaching is a platform a GATE educator can use to sell branch-wise courses and full-length mock tests in 2026. You structure your branch subject-wise, record concept courses with solved previous-year questions, and build a topic-to-subject-to-full-length test ladder with NAT numerical-answer questions and all-India ranks — all under your own brand, from Rs 3,999 a month or Rs 6,999 a year, keeping 100% on monthly plans (0% commission) or 90% on yearly Starter (10% fee per sale). Marketplace discovery helps aspirants searching GATE and your specific branch find you, so one deeply-taught branch can become a complete business.
+AllCoaching is a platform a GATE educator can use to sell branch-wise courses and full-length mock tests in 2026. You structure your branch subject-wise, record concept courses with solved previous-year questions, and build a topic-to-subject-to-full-length test ladder with NAT numerical-answer questions and all-India ranks — all under your own brand, from Rs 3,999 a month or Rs 6,999 a year, keeping 100% on monthly plans (0% commission) or 90% on yearly Starter (10% fee per sale). A marketplace listing is an extra place where aspirants searching GATE and your branch may find you; one deeply-taught branch, shared in your own channels, can become a complete business.
 
 **Is one GATE branch really enough to build a coaching business on?**
 
@@ -188,7 +188,7 @@ Four layers. Subject-wise recorded courses covering the branch syllabus with wei
 
 **How do aspirants find my branch-specific courses without a big coaching brand?**
 
-Branch-wise search is precisely where marketplace discovery works hardest. GATE aspirants search with their paper attached — their branch plus test series, their subject plus lectures — and on AllCoaching the discovery layer routes those searches to educators who teach exactly that branch, under their own names. A free full-length mock converts that discovery into proof: the aspirant sees their rank and your solution quality before paying. From there, branch communities — college groups, PSU-aspirant forums — carry results by word-of-mouth faster than advertising could.
+Branch-wise search is precisely where a specific niche helps. GATE aspirants search with their paper attached — their branch plus test series, their subject plus lectures — so branch-specific YouTube lessons, college groups and a marketplace listing as an extra put you in front of them, under your own name. A free full-length mock converts that interest into proof: the aspirant sees their rank and your solution quality before paying. From there, branch communities — college groups, PSU-aspirant forums — carry results by word-of-mouth faster than advertising could.
 
 **What does it cost to run a GATE coaching studio on AllCoaching?**
 

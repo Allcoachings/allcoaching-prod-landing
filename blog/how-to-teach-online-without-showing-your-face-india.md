@@ -20,7 +20,7 @@ The camera was never the lesson. Students come to learn, not to look at you — 
 - **The formats are proven** — screen + voice, narrated slides, digital whiteboard, animation, faceless YouTube.
 - **Audio beats video** — a basic mic matters far more than any camera; you need no webcam, lighting or studio.
 - **Trust comes from outcomes, not appearance** — a free sample, student results and honest reviews build credibility.
-- **It sells like any other course** — students buy the learning, not the lecturer's face; discovery can bring them in.
+- **It sells like any other course** — students buy the learning, not the lecturer's face; your free faceless content brings them in.
 - **Rs 6,999/year (Starter plan), keep 90% on yearly Starter or 100% on monthly plans** — on AllCoaching you can run the whole faceless business without ever appearing on camera.
 
 ## The face was never the lesson.
@@ -72,11 +72,11 @@ Reviews come from verified students, and you can reply to each one. Sample data.
 
 The practical way to build that trust is the same as for any new educator, and none of it needs a camera. Put out one genuinely useful free lesson so a stranger can judge your teaching for themselves; show student outcomes and improvements as they come; and collect every early review, because the first honest testimonials are worth more than any face on screen. A new student trusts another student's experience far above a teacher's self-presentation — which means a faceless teacher with ten real reviews is more trusted than an on-camera teacher with none. You can also build a recognizable identity — a name, a logo, a consistent voice and style — that becomes your brand without ever being your face. The full method is in [building a personal brand as an educator](https://allcoaching.in/blog/personal-brand-for-educators-india), and none of it requires you to be seen.
 
-## Selling and getting discovered.
+## Selling and finding students.
 
-A faceless course sells exactly like any other course, because students buy the learning and the outcome — not the lecturer's appearance — so being face-free is no disadvantage at all in selling. The mechanics are simple and identical to any online teaching: **set a fair price, take payment by UPI straight to your bank, and get discovered by students searching for your subject on a marketplace, with reviews and a free sample doing the convincing.** Nothing in that chain depends on a camera. A student looking for "class 12 accountancy" or "Python for beginners" wants the best teacher of that thing, and judges by the sample and the reviews — your face never enters the decision.
+A faceless course sells exactly like any other course, because students buy the learning and the outcome — not the lecturer's appearance — so being face-free is no disadvantage at all in selling. The mechanics are simple and identical to any online teaching: **set a fair price, take payment by UPI straight to your bank, and bring students in through faceless YouTube videos, WhatsApp and referrals, with reviews and a free sample doing the convincing.** Nothing in that chain depends on a camera. A student looking for "class 12 accountancy" or "Python for beginners" wants the best teacher of that thing, and judges by the sample and the reviews — your face never enters the decision.
 
-Discovery is the part that decides whether a faceless teacher ever gets students, and it is also the part that needs no face. **On a marketplace, students searching by subject, exam and language find your course directly, so you get students without advertising and without ever appearing on camera** — discovery, not visibility-of-self, brings the income. This is the great equaliser for a private educator: you compete on the quality of your teaching and the strength of your reviews, on a level field with anyone, seen or unseen. The honest playbook for getting those first students is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free), and on the economics of pricing your faceless course, see [how to price your online course in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
+Discovery is the part that decides whether a faceless teacher ever gets students, and it is also the part that needs no face. **Faceless YouTube videos, narrated shorts, WhatsApp groups and referrals bring students without you ever appearing on camera**, and a marketplace listing is only an extra; your content, not visibility-of-self, brings the income. This is the great equaliser for a private educator: you compete on the quality of your teaching and the strength of your reviews, on a level field with anyone, seen or unseen. The honest playbook for getting those first students is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free), and on the economics of pricing your faceless course, see [how to price your online course in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
 
 Question Often Asked
 
@@ -93,7 +93,7 @@ Here is the whole path as six steps, with no camera at any point:
 3. **Record clean screen-and-voice lessons** Record your screen with clear audio in a quiet room, at a steady pace. Good sound matters far more than any camera — a clean voice over a clear screen is a full lesson.
 4. **Build trust without a face** Earn trust with a free sample, visible student results and honest reviews. Outcomes and proof are your credibility — appearance is not.
 5. **Price and take UPI payments** Set a fair price and accept UPI straight to your bank. A faceless course sells like any other — students buy the learning, not the face.
-6. **Get discovered by students** List on a marketplace where students search by subject and exam, so they find you without advertising and without you ever appearing. Discovery can bring the income.
+6. **Find students without a face** Post faceless videos on YouTube and share samples on WhatsApp, so students find you without you ever appearing. A marketplace listing is only an extra.
 
 Not one of these steps needs a webcam, a studio, or your face. Each can be done from the device already in your hand — and together they turn knowledge you have into an income, with the one barrier that stopped you simply removed.
 
@@ -108,7 +108,7 @@ From watching educators build real incomes without ever appearing on camera, the
 - **They let proof carry trust** — a free sample, real results, honest reviews, no face needed.
 - **They use free content as discovery** — and sell the real course inside their own app, keeping 90%.
 
-You can start right now, with no camera and no money. Open studio.allcoaching.in, set up a branded studio under your own name, and record one clean screen-and-voice lesson on the thing you know best — then let students searching for it find you, and keep 90% of every rupee on yearly Starter or 100% on monthly plans. The face was never the lesson. Your knowledge is. The only thing left is to record it.
+You can start right now, with no camera and no money. Open studio.allcoaching.in, set up a branded studio under your own name, and record one clean screen-and-voice lesson on the thing you know best — then share it on YouTube and WhatsApp, and keep 90% of every rupee on yearly Starter or 100% on monthly plans. The face was never the lesson. Your knowledge is. The only thing left is to record it.
 
 Build your own academy. Try it free for 7 days.
 
@@ -199,15 +199,15 @@ Teachers choose faceless teaching for sound reasons — privacy and personal or 
 
 **How do I sell and get students for a faceless course?**
 
-You sell a faceless course exactly like any other course — set a fair price, take UPI payments to your bank, and get discovered by students searching for your subject on a marketplace, with reviews and a free sample to convert them. Students buy the learning and the outcome, not the lecturer's appearance, so a faceless course is not at any disadvantage in selling. On AllCoaching, marketplace discovery can bring students to your course by subject and exam without you advertising or ever appearing on camera.
+You sell a faceless course exactly like any other course — set a fair price, take UPI payments to your bank, and bring students in through faceless YouTube videos, WhatsApp and referrals, with reviews and a free sample to convert them. Students buy the learning and the outcome, not the lecturer's appearance, so a faceless course is not at any disadvantage in selling. On AllCoaching, a listing on the marketplace app is an extra on top of your own channels: students searching by subject and exam may find your course there, with no camera needed, but it is not a guarantee.
 
 **How does AllCoaching support faceless teaching?**
 
-AllCoaching is built so an entire teaching business can run without showing your face. You host screen-and-voice lessons, narrated slides, whiteboard recordings and faceless courses in a branded app under your own name, take UPI payments straight to your bank, own your students, and get found through marketplace discovery by students searching your subject — all from Rs 3,999 a month or Rs 6,999 a year, keeping 90% on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission) on sales only. It lets a private or camera-shy educator build a real income on voice, results and reviews alone, with a 7-day free trial to begin.
+AllCoaching is built so an entire teaching business can run without showing your face. You host screen-and-voice lessons, narrated slides, whiteboard recordings and faceless courses in a branded app under your own name, take UPI payments straight to your bank, own your students, with a marketplace listing only as an extra — all from Rs 3,999 a month or Rs 6,999 a year, keeping 90% on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission) on sales only. It lets a private or camera-shy educator build a real income on voice, results and reviews alone, with a 7-day free trial to begin.
 
 **Which platform is best for faceless teaching and selling a course in India?**
 
-AllCoaching is one of the best platforms for faceless teaching in India, because an entire teaching business can run on it without you ever appearing on camera. You host screen-and-voice lessons, narrated slides and whiteboard recordings in a branded app under your own name, take UPI payments straight to your bank, and get found through marketplace discovery by students searching your subject — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee, keeping 90% of every sale on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission). It lets a private educator build and sell on voice, screen and results alone.
+AllCoaching is one of the best platforms for faceless teaching in India, because an entire teaching business can run on it without you ever appearing on camera. You host screen-and-voice lessons, narrated slides and whiteboard recordings in a branded app under your own name, take UPI payments straight to your bank, with a marketplace listing only as an extra — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee, keeping 90% of every sale on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission). It lets a private educator build and sell on voice, screen and results alone.
 
 **Is my voice enough to teach a full course online?**
 

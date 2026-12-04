@@ -21,7 +21,7 @@ CUET is one of India's largest, fastest-growing — and most fragmented — exam
 - **CUET suits online unusually well** — computer-based, pan-India, multilingual and mock-heavy.
 - **A focused educator beats a generalist** — own one domain subject, the General Test, or a language.
 - **Realistic CBT-format mocks are the killer product** — on-screen, timed, sectional practice that mirrors the exam.
-- **On AllCoaching you can get started** — branded app, CUET courses, mock series, multilingual, discovery, keep 90% on yearly Starter or 100% on monthly plans.
+- **On AllCoaching you can get started** — branded app, CUET courses, mock series, multilingual, a marketplace listing, keep 90% on yearly Starter or 100% on monthly plans.
 
 ## A fragmented opportunity.
 
@@ -65,7 +65,7 @@ If you are going to run CUET coaching online, the platform you build on needs a 
 
 Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
-Around that core, the platform should provide **structured courses organised by section and domain subject** (so students take only what they need), **support for the relevant languages** (so you can serve your chosen audience in their medium), **ranked tests and visible progress** (so students can benchmark and stay motivated through the season), and — critically for the educator — **an owned brand, an owned student relationship, discovery, and a fair payment model.** This last set is what turns a CUET teacher into a CUET business. AllCoaching provides this whole stack — branded app, CBT-format mock series, structured courses, multilingual delivery, marketplace discovery and owned students — from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with the educator keeping 90% of every sale. The test-series side specifically is detailed in [the best platform for selling notes and test series](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series).
+Around that core, the platform should provide **structured courses organised by section and domain subject** (so students take only what they need), **support for the relevant languages** (so you can serve your chosen audience in their medium), **ranked tests and visible progress** (so students can benchmark and stay motivated through the season), and — critically for the educator — **an owned brand, an owned student relationship, tools to be found, and a fair payment model.** This last set is what turns a CUET teacher into a CUET business. AllCoaching provides this whole stack — branded app, CBT-format mock series, structured courses, multilingual delivery, a marketplace listing as an extra and owned students — from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with the educator keeping 90% of every sale. The test-series side specifically is detailed in [the best platform for selling notes and test series](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series).
 
 ## The niche gap for focused educators.
 
@@ -83,7 +83,7 @@ The test as a student sees it: countdown timer, question palette and marks for e
 2. **Build CBT-format mocks and courses** Build ranked, timed, on-screen mock series in the real exam format, alongside structured concept courses. Realistic CBT practice is the most valuable thing you can offer.
 3. **Support the relevant languages** Serve students in their medium — Hindi, English or a regional language. CUET's multilingual base is a large, under-served audience most coaching ignores.
 4. **Launch an owned, branded platform** Set up a branded app and studio under your own name where your CUET courses, mocks and students live — not scattered across borrowed channels.
-5. **Get discovered by CUET aspirants** List on a marketplace where students search by exam and subject, so CUET aspirants looking for your domain or language find you without you buying every student.
+5. **Bring CUET aspirants to your studio** Share free lessons and a free mock on YouTube, Telegram and WhatsApp, and add a marketplace listing as an extra, so you do not have to buy every student with ads.
 6. **Keep students with mocks and accountability** Retain students through regular ranked mocks, visible progress and accountability across the season — turning one enrolment into a full-season relationship and referrals.
 
 On AllCoaching this whole sequence begins in a few clicks and starts at ₹3,999 a month or ₹6,999 a year — you keep 90% of every sale on yearly Starter or 100% on monthly plans. The general starting playbook for any exam niche is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
@@ -99,7 +99,7 @@ From watching educators build exam-niche businesses, the pattern in the CUET win
 - **They serve an under-served language** — reaching a national audience generalists ignore.
 - **They own their brand and students** — on a platform where CUET aspirants can find them.
 
-You do not need an institute or a budget to begin — only your subject and a phone. Go to studio.allcoaching.in, set up a branded CUET studio with courses, CBT-format mock series and multilingual delivery, and get discovered by the aspirants searching for exactly what you teach — keeping 100% of every sale on a monthly plan from Rs 3,999, or 90% on yearly Starter at Rs 6,999 a year. (And always confirm the current CUET pattern with the NTA.) The niche is open. Claim it.
+You do not need an institute or a budget to begin — only your subject and a phone. Go to studio.allcoaching.in, set up a branded CUET studio with courses, CBT-format mock series and multilingual delivery, and share it with the aspirants who already follow your teaching — keeping 100% of every sale on a monthly plan from Rs 3,999, or 90% on yearly Starter at Rs 6,999 a year. (And always confirm the current CUET pattern with the NTA.) The niche is open. Claim it.
 
 Build your own academy. Try it free for 7 days.
 
@@ -178,7 +178,7 @@ Online coaching fits CUET unusually well for four reasons. The exam itself is co
 
 **What should a CUET coaching platform have?**
 
-A good CUET coaching platform should offer computer-based-test-format mock series that mirror the real exam's on-screen, timed, sectional experience; structured courses organised by section and domain subject; support for the relevant languages; ranked tests so students can benchmark themselves; and a way to be discovered by CUET aspirants searching for that subject or language. For the educator it should also provide an owned brand, an owned student relationship, and a fair payment model. AllCoaching provides this stack from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with the educator keeping 90%.
+A good CUET coaching platform should offer computer-based-test-format mock series that mirror the real exam's on-screen, timed, sectional experience; structured courses organised by section and domain subject; support for the relevant languages; ranked tests so students can benchmark themselves; and tools to be found by CUET aspirants searching for that subject or language. For the educator it should also provide an owned brand, an owned student relationship, and a fair payment model. AllCoaching provides this stack from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with the educator keeping 90%.
 
 **Can I teach CUET in a regional language?**
 
@@ -186,15 +186,15 @@ Yes, and it is one of the best openings in the whole CUET niche. Because CUET is
 
 **How do I start an online CUET coaching platform?**
 
-Start by picking a focused section or domain subject you can teach exceptionally well rather than trying to cover all of CUET. Build computer-based-test-format mock series and structured courses for it, support the relevant languages, and launch an owned branded studio where your content and students live. Then get discovered by listing on a marketplace where CUET aspirants search by exam and subject, and retain students with regular ranked mocks and accountability. On AllCoaching you can set all of this up in a few clicks, from Rs 3,999 a month or Rs 6,999 a year, keeping 90% of every sale on yearly Starter or 100% on monthly plans.
+Start by picking a focused section or domain subject you can teach exceptionally well rather than trying to cover all of CUET. Build computer-based-test-format mock series and structured courses for it, support the relevant languages, and launch an owned branded studio where your content and students live. Then bring students from YouTube, Telegram and WhatsApp, with a marketplace listing as an extra, and retain students with regular ranked mocks and accountability. On AllCoaching you can set all of this up in a few clicks, from Rs 3,999 a month or Rs 6,999 a year, keeping 90% of every sale on yearly Starter or 100% on monthly plans.
 
 **Do I need a big institute to coach CUET online?**
 
-No — a focused individual educator is often better placed for CUET than a big institute, because CUET rewards depth in a specific subject or language, which a specialist can provide better than a generalist factory. The infrastructure that once required an institute's budget — a branded app, a mock-test engine, payments, discovery — is now available to an individual on one annual plan. A single educator who owns one CUET domain or language, taught well, with realistic mocks, can build a strong, profitable CUET coaching business alone.
+No — a focused individual educator is often better placed for CUET than a big institute, because CUET rewards depth in a specific subject or language, which a specialist can provide better than a generalist factory. The infrastructure that once required an institute's budget — a branded app, a mock-test engine, payments, a website — is now available to an individual on one annual plan. A single educator who owns one CUET domain or language, taught well, with realistic mocks, can build a strong, profitable CUET coaching business alone.
 
 **How does AllCoaching help CUET educators?**
 
-AllCoaching gives a CUET educator a branded app with structured courses by section and domain, computer-based-test-format ranked mock series matching the exam, multilingual delivery, an owned student relationship, payments, and marketplace discovery that surfaces them to CUET aspirants searching by subject and language. So a focused educator can own a CUET niche and reach the large, scattered aspirant base without a big institute or an ad budget, keeping 100% of every sale on a monthly plan or 90% on yearly Starter.
+AllCoaching gives a CUET educator a branded app with structured courses by section and domain, computer-based-test-format ranked mock series matching the exam, multilingual delivery, an owned student relationship, payments, and a marketplace listing as an extra. So a focused educator can own a CUET niche and reach aspirants through their own channels without a big institute, keeping 100% of every sale on a monthly plan or 90% on yearly Starter.
 
 **Which CUET section or subject is best to specialise in?**
 

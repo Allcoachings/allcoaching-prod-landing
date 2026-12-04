@@ -269,7 +269,7 @@ Faculty Review Gate
 
 The mandatory human-approval step between AI generation and student publish. The reviewer scans every generated item against its source citation, edits or rejects as needed, and approves the final bank. Some dedicated AI quiz tools build the review gate in; when you draft in a general AI assistant such as ChatGPT, Gemini or Claude, it is your own discipline — no item is uploaded to your test series until you have approved it.
 
-Marketplace-Integrated AI Quiz
+Academy-Integrated AI Quiz
 
 A workflow where questions are drafted and reviewed with AI tools and then published as tests inside the educator's own academy, next to courses, payments and student records. Contrasts with standalone AI quiz tools that handle authoring and leave hosting, payments and students elsewhere.
 
@@ -293,7 +293,7 @@ Hallucination is when a large language model produces a question, answer, or cit
 
 **Which LLM is best for quiz creation — ChatGPT, Claude, or Gemini?**
 
-As of mid-2026, the practical hierarchy for Indian competitive-exam quiz authoring is Claude 4.x (best at long-form structured reasoning, NEET Biology multi-step physiology MCQs, and UPSC GS analytical items), GPT-5/GPT-4.x family (best at tabular extraction, numerical JEE Physics/Chemistry, and rapid distractor variation), and Gemini 2.x (best at multimodal — diagrams, graphs, lab-experiment images, native Hindi/regional language output). For 90% of educators the right answer is a multi-LLM workflow: Claude for the question stem and explanation, GPT for distractor calibration, Gemini for image-anchored Physics/Chemistry items. A good workflow routes by item type rather than locking the educator into one model.
+As of mid-2026, the practical hierarchy for Indian competitive-exam quiz authoring is Claude 4.x (best at long-form structured reasoning, NEET Biology multi-step physiology MCQs, and UPSC GS analytical items), GPT-5/GPT-4.x family (best at tabular extraction, numerical JEE Physics/Chemistry, and rapid distractor variation), and Gemini 2.x (best at multimodal — diagrams, graphs, lab-experiment images, native Hindi/regional language output). For most educators the right answer is a multi-LLM workflow: Claude for the question stem and explanation, GPT for distractor calibration, Gemini for image-anchored Physics/Chemistry items. A good workflow routes by item type rather than locking the educator into one model.
 
 **How do AI-drafted questions get to students on AllCoaching?**
 

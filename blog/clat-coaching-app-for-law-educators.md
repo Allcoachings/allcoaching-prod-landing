@@ -73,13 +73,13 @@ The structural point: **none of this carries a cost beyond the plan price.** On 
 
 AllCoaching's model, without adornment: **0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale.** Your branded law-entrance app — passage-based drills, full-length mocks with negative marking and all-India ranks, the legal GK compendium, discussion-led live classes with recordings, UPI checkout, student CRM — is included in every plan, from ₹3,999 a month or ₹6,999 a year. On Starter the platform is paid **a 10% platform fee on paid sales only, so you keep 90%; on monthly plans the commission is 0%, so you keep 100%.** Your own custom domain is included in every plan (from ₹3,999 a month or ₹6,999 a year), along with courses, tests, notes, student logins and an installable phone app; the plan fee is all you pay to start.
 
-Two things stay on your side of the line. **Ownership:** your passages, your explanations, your compendium and your student relationships remain yours — the platform supplies the engine and the discovery, never a claim on the craft. **Discovery:** aspirants and parents searching CLAT, law entrance and your language are routed to you by name, with a free full mock converting the search into experienced proof. The cold-start mechanics of a first boutique cohort are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
+Two things stay on your side of the line. **Ownership:** your passages, your explanations, your compendium and your student relationships remain yours — the platform supplies the engine and a marketplace listing as an extra, never a claim on the craft. **Discovery:** school groups, Telegram communities and your own channels bring most aspirants, a marketplace listing can add a few searching CLAT, and a free full mock converts interest into experienced proof. The cold-start mechanics of a first boutique cohort are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
 
 Question Often Asked
 
 ### What's the catch — what do I actually pay to run a boutique niche?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). **What does not exist: a setup fee, a sales limit, or any claim on your passages and students.** The marketplace listing is an extra that can add students; it is not a promise of sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). **What does not exist: a setup fee, a sales limit, or any claim on your passages and students.** The marketplace listing is an extra that may help some students find you; it is not a promise of students or sales.
 
 ## Launch your practice in a weekend.
 
@@ -90,7 +90,7 @@ Because the studio has a published plan price and the passage craft lives in you
 3. **Build full-length mocks with ranks** Exam-faithful full mocks with negative marking and all-India ranks — every attempt teaches time discipline and returns a position.
 4. **Start the legal GK compendium** A monthly legal GK and current-affairs module — the fastest-dating section, and the reason aspirants return between mocks.
 5. **Schedule discussion-led live classes** Evening sessions built around argument — passage walkthroughs, answer defence, mock post-mortems — every class recorded.
-6. **Publish a free mock and get discovered** One full mock free as proof of passage quality, then the series and batch listed so aspirants searching CLAT find you by name.
+6. **Publish a free mock and get discovered** One full mock free as proof of passage quality, shared in school groups and Telegram, then the series and batch listed on the marketplace app as an extra.
 
 Recording setup for walkthroughs and the compendium? The ₹0-to-modest-budget guide is in [a budget home studio setup for online teaching](https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching).
 
@@ -158,7 +158,7 @@ Admission to the National Law Universities through the CLAT consortium, with AIL
 
 Marketplace Discovery
 
-Aspirants and parents finding a coach by searching an exam or language on a shared platform. **It supplies the student flow a famous brand offers, but under the coach's own name.**
+Aspirants and parents finding a coach by searching an exam or language on a shared platform. **It is an extra place to be found, not a guarantee; the coach's own channels still bring most aspirants.**
 
 Keep-Rate
 
@@ -168,7 +168,7 @@ The share of each sale the coach keeps after the platform fee. **On AllCoaching 
 
 **Which app is best for a CLAT or law-entrance coach to run legal-reasoning tests and live classes?**
 
-AllCoaching is one of the best apps for a CLAT or law-entrance coach in 2026, because it carries both halves of the job under the coach's own brand: a test engine for passage-based sectional drills and full-length mocks with negative marking and all-India ranks, and live classes with recordings for the discussion-led teaching law entrances demand. The launch costs a plan fee from Rs 3,999 a month or Rs 6,999 a year — no setup fee — with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the coach keeps 90% or 100% while marketplace discovery can bring aspirants searching CLAT and law entrance.
+AllCoaching is one of the best apps for a CLAT or law-entrance coach in 2026, because it carries both halves of the job under the coach's own brand: a test engine for passage-based sectional drills and full-length mocks with negative marking and all-India ranks, and live classes with recordings for the discussion-led teaching law entrances demand. The launch costs a plan fee from Rs 3,999 a month or Rs 6,999 a year — no setup fee — with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the coach keeps 90% or 100% while a marketplace listing is an extra place where aspirants searching CLAT and law entrance may find them.
 
 **What makes modern CLAT different from other entrance exams?**
 
@@ -188,7 +188,7 @@ Mostly class 11 and 12 students, plus droppers, aiming at the National Law Unive
 
 **How do aspirants find my law-entrance coaching without a big brand?**
 
-Through marketplace discovery first and results second. On AllCoaching, aspirants and parents arrive searching by exam and language — CLAT, law entrance, AILET — and the discovery layer routes them to coaches who teach exactly that, under those coaches' own names. A free full-length mock converts the search into proof: the aspirant experiences your passage quality and explanation depth before paying. Law-aspirant circles are small and talkative — school groups, Telegram communities — so visible rank improvements and NLU admits travel fast once the first cohort lands.
+Through your own channels first and results second. School groups, Telegram communities, YouTube and referrals bring most aspirants, and on AllCoaching a marketplace listing can add a few searching CLAT, law entrance or AILET, as an extra, not a guarantee. A free full-length mock converts the search into proof: the aspirant experiences your passage quality and explanation depth before paying. Law-aspirant circles are small and talkative — school groups, Telegram communities — so visible rank improvements and NLU admits travel fast once the first cohort lands.
 
 **What does it cost to run a CLAT coaching practice on AllCoaching?**
 

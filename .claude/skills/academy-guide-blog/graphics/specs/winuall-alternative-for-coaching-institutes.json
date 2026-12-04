@@ -24,7 +24,7 @@
    {
     "need": "Rebuild your own website and app yourself",
     "pick": "AllCoaching",
-    "why": "Own domain, Android app (iOS on Pro or yearly) and teacher logins on every plan",
+    "why": "Own domain, Android app (iOS on Growth and Pro, after 30 days) and teacher logins on every plan",
     "icon": "globe",
     "us": true
    },
@@ -178,7 +178,7 @@
   ],
   "checks": [
    "Website on your domain",
-   "Your own Android app (iOS on Pro or yearly)",
+   "Your own Android app (iOS on Growth and Pro, after 30 days)",
    "Separate teacher logins",
    "UPI and card checkout",
    "Your data, exportable"
