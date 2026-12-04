@@ -1,0 +1,618 @@
+{
+ "slug": "yearly-vs-monthly-lms-plan-for-coaching",
+ "figures": [
+  {
+   "name": "cover",
+   "bg": "dark",
+   "glows": [
+    [
+     72,
+     60,
+     0.55,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "LMS plan · yearly or monthly",
+     "x": 56,
+     "y": 64,
+     "size": 11,
+     "ls": "0.16em",
+     "color": "rgba(255,255,255,.6)",
+     "w": 360,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "text",
+     "html": "Yearly with a fee, or <span class=bl>monthly at 0%?</span>",
+     "x": 56,
+     "y": 92,
+     "size": 38,
+     "weight": 700,
+     "lh": 1.08,
+     "ls": "-0.03em",
+     "w": 330
+    },
+    {
+     "type": "text",
+     "html": "The break-even maths for an LMS plan, worked out at your own course sales.",
+     "x": 56,
+     "y": 244,
+     "size": 14,
+     "weight": 300,
+     "lh": 1.45,
+     "color": "rgba(255,255,255,.72)",
+     "w": 300
+    },
+    {
+     "type": "window",
+     "src": "studio/transactions-detail",
+     "crop": [
+      416,
+      322,
+      690,
+      280
+     ],
+     "x": 398,
+     "y": 62,
+     "w": 380
+    },
+    {
+     "type": "window",
+     "src": "studio/plan-picker-yearly",
+     "crop": [
+      1204,
+      125,
+      272,
+      62
+     ],
+     "chrome": false,
+     "x": 412,
+     "y": 290,
+     "w": 196,
+     "z": 2,
+     "style": "border-radius:17px"
+    },
+    {
+     "type": "phone",
+     "src": "student/course-buy-m",
+     "crop": [
+      0,
+      790
+     ],
+     "x": 608,
+     "y": 236,
+     "w": 172,
+     "z": 3,
+     "sb": "#FBFAF3"
+    }
+   ]
+  },
+  {
+   "name": "worked-30k",
+   "h": 454,
+   "glows": [
+    [
+     50,
+     50,
+     0.16,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "card",
+     "x": 28,
+     "y": 26,
+     "w": 554,
+     "pad": 22,
+     "html": "<div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#6B7080;margin-bottom:14px\">₹3,60,000 of course sales in a year</div><div style=\"display:flex;gap:16px;margin:-2px 0 16px;font:500 10.5px/1 Inter;color:#6B7080\"><span style=\"display:flex;align-items:center;gap:6px\"><i style=\"width:10px;height:10px;border-radius:3px;background:#151515;display:block\"></i>Plan price</span><span style=\"display:flex;align-items:center;gap:6px\"><i style=\"width:10px;height:10px;border-radius:3px;background:#2B44FF;display:block\"></i>Fee on your sales</span></div><div style=\"display:grid;grid-template-columns:130px 260px 1fr;align-items:center;padding:10px 0;\"><div><div style=\"font:700 12.5px/1.2 Inter;letter-spacing:-.01em\">Growth yearly</div><div style=\"font:400 10.5px/1.3 Inter;color:#6B7080;margin-top:2px\">₹12,999 + 7.5%</div></div><div style=\"display:flex;height:14px\"><i style=\"display:block;width:33.9px;background:#151515;border-radius:4px 0 0 4px;\"></i><i style=\"display:block;width:70.3px;background:#2B44FF;border-radius:0 4px 4px 0\"></i></div><div style=\"text-align:right;display:flex;justify-content:flex-end;align-items:center;gap:8px\"><span style=\"font:600 9.5px/1 Inter;padding:4px 7px;border-radius:9px;background:#EEF0FF;color:#2B44FF\">lowest</span><span style=\"font:700 14px/1 Inter;letter-spacing:-.01em;color:#2B44FF\">₹39,999</span></div></div><div style=\"display:grid;grid-template-columns:130px 260px 1fr;align-items:center;padding:10px 0;border-top:1px solid #F1F2F5\"><div><div style=\"font:700 12.5px/1.2 Inter;letter-spacing:-.01em\">Starter yearly</div><div style=\"font:400 10.5px/1.3 Inter;color:#6B7080;margin-top:2px\">₹6,999 + 10%</div></div><div style=\"display:flex;height:14px\"><i style=\"display:block;width:18.2px;background:#151515;border-radius:4px 0 0 4px;\"></i><i style=\"display:block;width:93.8px;background:#2B44FF;border-radius:0 4px 4px 0\"></i></div><div style=\"text-align:right;display:flex;justify-content:flex-end;align-items:center;gap:8px\"><span style=\"font:700 14px/1 Inter;letter-spacing:-.01em;color:#151515\">₹42,999</span></div></div><div style=\"display:grid;grid-template-columns:130px 260px 1fr;align-items:center;padding:10px 0;border-top:1px solid #F1F2F5\"><div><div style=\"font:700 12.5px/1.2 Inter;letter-spacing:-.01em\">Pro yearly</div><div style=\"font:400 10.5px/1.3 Inter;color:#6B7080;margin-top:2px\">₹24,999 + 5%</div></div><div style=\"display:flex;height:14px\"><i style=\"display:block;width:65.1px;background:#151515;border-radius:4px 0 0 4px;\"></i><i style=\"display:block;width:46.9px;background:#2B44FF;border-radius:0 4px 4px 0\"></i></div><div style=\"text-align:right;display:flex;justify-content:flex-end;align-items:center;gap:8px\"><span style=\"font:700 14px/1 Inter;letter-spacing:-.01em;color:#151515\">₹42,999</span></div></div><div style=\"display:grid;grid-template-columns:130px 260px 1fr;align-items:center;padding:10px 0;border-top:1px solid #F1F2F5\"><div><div style=\"font:700 12.5px/1.2 Inter;letter-spacing:-.01em\">Starter monthly</div><div style=\"font:400 10.5px/1.3 Inter;color:#6B7080;margin-top:2px\">₹3,999 × 12, 0%</div></div><div style=\"display:flex;height:14px\"><i style=\"display:block;width:125.0px;background:#151515;border-radius:4px 0 0 4px;border-radius:4px\"></i></div><div style=\"text-align:right;display:flex;justify-content:flex-end;align-items:center;gap:8px\"><span style=\"font:700 14px/1 Inter;letter-spacing:-.01em;color:#151515\">₹47,988</span></div></div><div style=\"display:grid;grid-template-columns:130px 260px 1fr;align-items:center;padding:10px 0;border-top:1px solid #F1F2F5\"><div><div style=\"font:700 12.5px/1.2 Inter;letter-spacing:-.01em\">Growth monthly</div><div style=\"font:400 10.5px/1.3 Inter;color:#6B7080;margin-top:2px\">₹5,999 × 12, 0%</div></div><div style=\"display:flex;height:14px\"><i style=\"display:block;width:187.5px;background:#151515;border-radius:4px 0 0 4px;border-radius:4px\"></i></div><div style=\"text-align:right;display:flex;justify-content:flex-end;align-items:center;gap:8px\"><span style=\"font:700 14px/1 Inter;letter-spacing:-.01em;color:#151515\">₹71,988</span></div></div><div style=\"display:grid;grid-template-columns:130px 260px 1fr;align-items:center;padding:10px 0;border-top:1px solid #F1F2F5\"><div><div style=\"font:700 12.5px/1.2 Inter;letter-spacing:-.01em\">Pro monthly</div><div style=\"font:400 10.5px/1.3 Inter;color:#6B7080;margin-top:2px\">₹7,999 × 12, 0%</div></div><div style=\"display:flex;height:14px\"><i style=\"display:block;width:250.0px;background:#151515;border-radius:4px 0 0 4px;border-radius:4px\"></i></div><div style=\"text-align:right;display:flex;justify-content:flex-end;align-items:center;gap:8px\"><span style=\"font:700 14px/1 Inter;letter-spacing:-.01em;color:#151515\">₹95,988</span></div></div><div style=\"margin-top:8px;font:400 10.5px/1.45 Inter;color:#6B7080\">Illustrative, before 18% GST and payment-gateway charges.</div>"
+    }
+   ]
+  },
+  {
+   "name": "plan-picker",
+   "h": 398,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/plan-picker-yearly",
+     "crop": [
+      455,
+      212,
+      1020,
+      230
+     ],
+     "x": 22,
+     "y": 40,
+     "w": 480
+    },
+    {
+     "type": "window",
+     "src": "studio/plan-picker-monthly",
+     "crop": [
+      455,
+      212,
+      1020,
+      230
+     ],
+     "x": 108,
+     "y": 222,
+     "w": 480,
+     "z": 2
+    },
+    {
+     "type": "window",
+     "src": "studio/plan-picker-yearly",
+     "crop": [
+      1204,
+      125,
+      272,
+      62
+     ],
+     "chrome": false,
+     "x": 380,
+     "y": 22,
+     "w": 170,
+     "z": 3,
+     "style": "border-radius:15px"
+    },
+    {
+     "type": "window",
+     "src": "studio/plan-picker-monthly",
+     "crop": [
+      1204,
+      125,
+      272,
+      62
+     ],
+     "chrome": false,
+     "x": 30,
+     "y": 206,
+     "w": 170,
+     "z": 3,
+     "style": "border-radius:15px"
+    }
+   ]
+  },
+  {
+   "name": "order-breakdown",
+   "h": 346,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/transactions-detail",
+     "crop": [
+      416,
+      325,
+      690,
+      280
+     ],
+     "x": 22,
+     "y": 50,
+     "w": 500
+    },
+    {
+     "type": "pill",
+     "text": "Your plan’s fee: 7.5% here",
+     "x": 384,
+     "y": 24,
+     "tone": "blue",
+     "z": 3
+    },
+    {
+     "type": "pill",
+     "text": "GST: 18% of the fee, not the sale",
+     "x": 330,
+     "y": 292,
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "payouts",
+   "h": 414,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/payouts",
+     "crop": [
+      438,
+      545,
+      1039,
+      405
+     ],
+     "x": 22,
+     "y": 130,
+     "w": 500
+    },
+    {
+     "type": "window",
+     "src": "studio/payouts",
+     "crop": [
+      456,
+      192,
+      1020,
+      236
+     ],
+     "chrome": false,
+     "x": 150,
+     "y": 22,
+     "w": 438,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "Razorpay settlement, usually T+2",
+     "x": 330,
+     "y": 368,
+     "tone": "blue",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "formula",
+   "h": 386,
+   "glows": [
+    [
+     50,
+     55,
+     0.16,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "card",
+     "x": 28,
+     "y": 26,
+     "w": 554,
+     "pad": 22,
+     "html": "<div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#6B7080;margin-bottom:14px\">Break-even sales in a year</div><div style=\"font:700 22px/1.25 Inter;letter-spacing:-.025em\">Price gap in a year <span style=\"color:#2B44FF\">÷</span> fee % <span style=\"color:#2B44FF\">=</span> break-even sales</div><div style=\"margin-top:10px;font:400 12px/1.4 Inter;color:#6B7080\">Price gap = 12 × monthly price − yearly price</div>"
+    },
+    {
+     "type": "card",
+     "x": 28,
+     "y": 162,
+     "w": 178,
+     "h": 160,
+     "pad": 18,
+     "tone": "",
+     "html": "<div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#2B44FF;margin-bottom:12px\">Starter</div><div style=\"font:500 11.5px/1.45 Inter;color:#6B7080;margin-bottom:16px\">(₹47,988 − ₹6,999)<br>÷ 10%</div><div style=\"font:700 22px/1 Inter;letter-spacing:-.025em;white-space:nowrap\">₹34,158<span style=\"font:500 11px Inter;letter-spacing:0;margin-left:5px;color:#6B7080\">a month</span></div><div style=\"font:500 11px/1.3 Inter;margin-top:6px;color:#6B7080\">₹4,09,890 a year</div>"
+    },
+    {
+     "type": "card",
+     "x": 216,
+     "y": 162,
+     "w": 178,
+     "h": 160,
+     "pad": 18,
+     "tone": "blue",
+     "html": "<div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:12px\">Growth</div><div style=\"font:500 11.5px/1.45 Inter;color:rgba(255,255,255,.8);margin-bottom:16px\">(₹71,988 − ₹12,999)<br>÷ 7.5%</div><div style=\"font:700 22px/1 Inter;letter-spacing:-.025em;white-space:nowrap\">₹65,543<span style=\"font:500 11px Inter;letter-spacing:0;margin-left:5px;color:rgba(255,255,255,.8)\">a month</span></div><div style=\"font:500 11px/1.3 Inter;margin-top:6px;color:rgba(255,255,255,.8)\">₹7,86,520 a year</div>"
+    },
+    {
+     "type": "card",
+     "x": 404,
+     "y": 162,
+     "w": 178,
+     "h": 160,
+     "pad": 18,
+     "tone": "",
+     "html": "<div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#2B44FF;margin-bottom:12px\">Pro</div><div style=\"font:500 11.5px/1.45 Inter;color:#6B7080;margin-bottom:16px\">(₹95,988 − ₹24,999)<br>÷ 5%</div><div style=\"font:700 22px/1 Inter;letter-spacing:-.025em;white-space:nowrap\">₹1,18,315<span style=\"font:500 11px Inter;letter-spacing:0;margin-left:5px;color:#6B7080\">a month</span></div><div style=\"font:500 11px/1.3 Inter;margin-top:6px;color:#6B7080\">₹14,19,780 a year</div>"
+    },
+    {
+     "type": "text",
+     "x": 30,
+     "y": 340,
+     "w": 550,
+     "size": 11,
+     "lh": 1.45,
+     "color": "#6B7080",
+     "html": "Below that figure, the yearly plan of that tier costs less. Above it, the monthly plan does. Before 18% GST and payment-gateway charges."
+    }
+   ]
+  },
+  {
+   "name": "cost-chart",
+   "h": 430,
+   "glows": [
+    [
+     50,
+     50,
+     0.16,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "card",
+     "x": 28,
+     "y": 24,
+     "w": 554,
+     "pad": 18,
+     "html": "<div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#6B7080;margin-bottom:10px\">Plan price + fee on sales, in a year · no iOS app needed</div><svg width=\"520\" height=\"300\" viewBox=\"0 0 520 300\" style=\"display:block;font-family:Inter\"><line x1=\"52\" x2=\"370\" y1=\"262.0\" y2=\"262.0\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"265.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹0</text><line x1=\"52\" x2=\"370\" y1=\"200.5\" y2=\"200.5\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"204.0\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹20,000</text><line x1=\"52\" x2=\"370\" y1=\"139.0\" y2=\"139.0\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"142.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹40,000</text><line x1=\"52\" x2=\"370\" y1=\"77.5\" y2=\"77.5\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"81.0\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹60,000</text><line x1=\"52\" x2=\"370\" y1=\"16.0\" y2=\"16.0\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"19.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹80,000</text><text x=\"52.0\" y=\"278\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">₹0</text><text x=\"158.0\" y=\"278\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">₹20,000</text><text x=\"264.0\" y=\"278\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">₹40,000</text><text x=\"370.0\" y=\"278\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">₹60,000</text><text x=\"211.0\" y=\"296\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"500\" fill=\"#6B7080\">Course sales in a month</text><line x1=\"52.0\" y1=\"240.5\" x2=\"370.0\" y2=\"19.1\" stroke=\"#C3C6D1\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"222.0\" x2=\"370.0\" y2=\"56.0\" stroke=\"#C3C6D1\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"185.1\" x2=\"370.0\" y2=\"74.4\" stroke=\"#C3C6D1\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"114.4\" x2=\"370.0\" y2=\"114.4\" stroke=\"#C3C6D1\" stroke-width=\"1.6\"/><polyline fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" points=\"52.0,240.5 158.0,166.7 258.0,114.4 370.0,114.4\"/><line x1=\"158.0\" x2=\"158.0\" y1=\"166.7\" y2=\"262\" stroke=\"#2B44FF\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><circle cx=\"158.0\" cy=\"166.7\" r=\"4.5\" fill=\"#fff\" stroke=\"#2B44FF\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"225.1\" font-size=\"10.5\" font-weight=\"700\" fill=\"#151515\">₹20,000 a month</text><text x=\"165.0\" y=\"238.1\" font-size=\"9.5\" fill=\"#6B7080\">Growth yearly</text><text x=\"165.0\" y=\"251.1\" font-size=\"9.5\" fill=\"#6B7080\">takes over</text><line x1=\"258.0\" x2=\"258.0\" y1=\"114.4\" y2=\"262\" stroke=\"#2B44FF\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><circle cx=\"258.0\" cy=\"114.4\" r=\"4.5\" fill=\"#fff\" stroke=\"#2B44FF\" stroke-width=\"2.2\"/><text x=\"265.0\" y=\"182.1\" font-size=\"10.5\" font-weight=\"700\" fill=\"#151515\">about ₹39,000 a month</text><text x=\"265.0\" y=\"195.1\" font-size=\"9.5\" fill=\"#6B7080\">Starter monthly</text><text x=\"265.0\" y=\"208.1\" font-size=\"9.5\" fill=\"#6B7080\">takes over</text><text x=\"380\" y=\"22.6\" font-size=\"10.5\" font-weight=\"700\" fill=\"#151515\">Starter yearly</text><text x=\"466\" y=\"22.6\" font-size=\"10\" fill=\"#6B7080\">₹78,999</text><text x=\"380\" y=\"54.5\" font-size=\"10.5\" font-weight=\"700\" fill=\"#151515\">Growth yearly</text><text x=\"466\" y=\"54.5\" font-size=\"10\" fill=\"#6B7080\">₹66,999</text><text x=\"380\" y=\"84.9\" font-size=\"10.5\" font-weight=\"700\" fill=\"#151515\">Pro yearly</text><text x=\"466\" y=\"84.9\" font-size=\"10\" fill=\"#6B7080\">₹60,999</text><text x=\"380\" y=\"117.9\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B44FF\">Starter monthly</text><text x=\"472\" y=\"117.9\" font-size=\"10\" fill=\"#6B7080\">₹47,988</text></svg><div style=\"display:flex;gap:18px;align-items:center;margin-top:6px;font:500 10.5px/1.3 Inter;color:#6B7080\"><span style=\"display:flex;align-items:center;gap:7px\"><i style=\"width:18px;height:3.4px;border-radius:2px;background:#2B44FF;display:block\"></i>Lowest-cost plan at that sales level</span><span style=\"display:flex;align-items:center;gap:7px\"><i style=\"width:18px;height:1.6px;background:#C3C6D1;display:block\"></i>Cost in a year · value at ₹60,000</span></div><div style=\"margin-top:6px;font:400 10.5px/1.45 Inter;color:#6B7080\">Before 18% GST and gateway charges.</div>"
+    }
+   ]
+  },
+  {
+   "name": "cash-flow",
+   "h": 410,
+   "glows": [
+    [
+     50,
+     50,
+     0.16,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "card",
+     "x": 28,
+     "y": 24,
+     "w": 554,
+     "pad": 18,
+     "html": "<div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#6B7080;margin-bottom:10px\">Paid so far, month by month · ₹30,000 of sales a month</div><svg width=\"520\" height=\"280\" viewBox=\"0 0 520 280\" style=\"display:block;font-family:Inter\"><line x1=\"52\" x2=\"392\" y1=\"244.0\" y2=\"244.0\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"247.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹0</text><line x1=\"52\" x2=\"392\" y1=\"198.0\" y2=\"198.0\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"201.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹10,000</text><line x1=\"52\" x2=\"392\" y1=\"152.0\" y2=\"152.0\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"155.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹20,000</text><line x1=\"52\" x2=\"392\" y1=\"106.0\" y2=\"106.0\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"109.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹30,000</text><line x1=\"52\" x2=\"392\" y1=\"60.0\" y2=\"60.0\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"63.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹40,000</text><line x1=\"52\" x2=\"392\" y1=\"14.0\" y2=\"14.0\" stroke=\"#ECEDF1\"/><text x=\"44\" y=\"17.5\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#8A8F9E\">₹50,000</text><text x=\"52.0\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">1</text><text x=\"82.9\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">2</text><text x=\"113.8\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">3</text><text x=\"144.7\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">4</text><text x=\"175.6\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">5</text><text x=\"206.5\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">6</text><text x=\"237.5\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">7</text><text x=\"268.4\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">8</text><text x=\"299.3\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">9</text><text x=\"330.2\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">10</text><text x=\"361.1\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">11</text><text x=\"392.0\" y=\"260\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#8A8F9E\">12</text><text x=\"222.0\" y=\"277\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"500\" fill=\"#6B7080\">Month</text><polyline fill=\"none\" stroke=\"#151515\" stroke-width=\"2.4\" stroke-linejoin=\"round\" points=\"52.0,225.6 82.9,207.2 113.8,188.8 144.7,170.4 175.6,152.0 206.5,133.6 237.5,115.2 268.4,96.8 299.3,78.4 330.2,60.0 361.1,41.7 392.0,23.3\"/><polyline fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"3.2\" stroke-linejoin=\"round\" points=\"52.0,173.9 82.9,163.5 113.8,153.2 144.7,142.8 175.6,132.5 206.5,122.1 237.5,111.8 268.4,101.4 299.3,91.1 330.2,80.7 361.1,70.4 392.0,60.0\"/><circle cx=\"52.0\" cy=\"173.9\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"82.9\" cy=\"163.5\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"113.8\" cy=\"153.2\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"144.7\" cy=\"142.8\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"175.6\" cy=\"132.5\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"206.5\" cy=\"122.1\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"237.5\" cy=\"111.8\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"268.4\" cy=\"101.4\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"299.3\" cy=\"91.1\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"330.2\" cy=\"80.7\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"361.1\" cy=\"70.4\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"392.0\" cy=\"60.0\" r=\"2.6\" fill=\"#2B44FF\"/><circle cx=\"52.0\" cy=\"225.6\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"82.9\" cy=\"207.2\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"113.8\" cy=\"188.8\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"144.7\" cy=\"170.4\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"175.6\" cy=\"152.0\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"206.5\" cy=\"133.6\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"237.5\" cy=\"115.2\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"268.4\" cy=\"96.8\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"299.3\" cy=\"78.4\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"330.2\" cy=\"60.0\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"361.1\" cy=\"41.7\" r=\"2.4\" fill=\"#151515\"/><circle cx=\"392.0\" cy=\"23.3\" r=\"2.4\" fill=\"#151515\"/><rect x=\"255.4\" y=\"14\" width=\"26\" height=\"230\" rx=\"6\" fill=\"#2B44FF\" opacity=\".07\"/><text x=\"268.4\" y=\"167.4\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#151515\">From month 8,</text><text x=\"268.4\" y=\"180.4\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#151515\">yearly has cost less</text><text x=\"404\" y=\"64.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B44FF\">Growth yearly</text><text x=\"404\" y=\"77.0\" font-size=\"10\" fill=\"#6B7080\">₹39,999 by month 12</text><text x=\"404\" y=\"17.3\" font-size=\"10.5\" font-weight=\"700\" fill=\"#151515\">Starter monthly</text><text x=\"404\" y=\"30.3\" font-size=\"10\" fill=\"#6B7080\">₹47,988 by month 12</text><text x=\"54.0\" y=\"135.9\" font-size=\"10\" font-weight=\"700\" fill=\"#2B44FF\">₹12,999</text><text x=\"54.0\" y=\"147.9\" font-size=\"9.5\" fill=\"#2B44FF\">on day one</text></svg><div style=\"margin-top:4px;font:400 10.5px/1.45 Inter;color:#6B7080\">Illustrative: ₹12,999 once + ₹2,250 a month in fees, against ₹3,999 every month. Before 18% GST and payment-gateway charges.</div>"
+    }
+   ]
+  },
+  {
+   "name": "plan-differences",
+   "h": 446,
+   "glows": [
+    [
+     50,
+     50,
+     0.16,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "card",
+     "x": 22,
+     "y": 22,
+     "w": 566,
+     "pad": 18,
+     "html": "<div style=\"display:grid;grid-template-columns:118px repeat(6,1fr);align-items:stretch;padding-bottom:8px\"><span></span><span style=\"grid-column:span 2;text-align:center;font:700 13px/1 Inter;letter-spacing:-.01em;\">Starter</span><span style=\"grid-column:span 2;text-align:center;font:700 13px/1 Inter;letter-spacing:-.01em;color:#2B44FF\">Growth</span><span style=\"grid-column:span 2;text-align:center;font:700 13px/1 Inter;letter-spacing:-.01em;\">Pro</span></div><div style=\"display:grid;grid-template-columns:118px repeat(6,1fr);align-items:stretch;padding:0 0 9px;border-bottom:1px solid #ECEDF1\"><span></span><span style=\"text-align:center;font:500 8.5px/1 JetBrains Mono;letter-spacing:.08em;text-transform:uppercase;color:#8A8F9E\">Yearly</span><span style=\"text-align:center;font:500 8.5px/1 JetBrains Mono;letter-spacing:.08em;text-transform:uppercase;color:#8A8F9E\">Monthly</span><span style=\"text-align:center;font:500 8.5px/1 JetBrains Mono;letter-spacing:.08em;text-transform:uppercase;color:#8A8F9E\">Yearly</span><span style=\"text-align:center;font:500 8.5px/1 JetBrains Mono;letter-spacing:.08em;text-transform:uppercase;color:#8A8F9E\">Monthly</span><span style=\"text-align:center;font:500 8.5px/1 JetBrains Mono;letter-spacing:.08em;text-transform:uppercase;color:#8A8F9E\">Yearly</span><span style=\"text-align:center;font:500 8.5px/1 JetBrains Mono;letter-spacing:.08em;text-transform:uppercase;color:#8A8F9E\">Monthly</span></div><div style=\"display:grid;grid-template-columns:118px repeat(6,1fr);align-items:stretch;border-bottom:1px solid #F1F2F5\"><span style=\"display:flex;align-items:center;font:500 11.5px/1.25 Inter;color:#151515\">Plan price</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">₹6,999</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">₹3,999</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">₹12,999</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">₹5,999</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">₹24,999</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">₹7,999</span></div><div style=\"display:grid;grid-template-columns:118px repeat(6,1fr);align-items:stretch;border-bottom:1px solid #F1F2F5\"><span style=\"display:flex;align-items:center;font:500 11.5px/1.25 Inter;color:#151515\">Fee per sale</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">10%</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">0%</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">7.5%</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">0%</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">5%</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">0%</span></div><div style=\"display:grid;grid-template-columns:118px repeat(6,1fr);align-items:stretch;border-bottom:1px solid #F1F2F5\"><span style=\"display:flex;align-items:center;font:500 11.5px/1.25 Inter;color:#151515\">Private video hosting</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;background:#F6F6F7;padding:11px 2px;border-radius:0\">512 GB</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;padding:11px 2px;border-radius:0\">512 GB</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;background:#F6F6F7;padding:11px 2px;border-radius:0\">1 TB</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;padding:11px 2px;border-radius:0\">1 TB</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">3 TB</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">2 TB</span></div><div style=\"display:grid;grid-template-columns:118px repeat(6,1fr);align-items:stretch;border-bottom:1px solid #F1F2F5\"><span style=\"display:flex;align-items:center;font:500 11.5px/1.25 Inter;color:#151515\">Video quality</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;background:#F6F6F7;padding:11px 2px;border-radius:0\">1080p</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;padding:11px 2px;border-radius:0\">1080p</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;background:#F6F6F7;padding:11px 2px;border-radius:0\">1080p</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;padding:11px 2px;border-radius:0\">1080p</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;background:#F6F6F7;padding:11px 2px;border-radius:0\">4K</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;padding:11px 2px;border-radius:0\">4K</span></div><div style=\"display:grid;grid-template-columns:118px repeat(6,1fr);align-items:stretch;border-bottom:1px solid #F1F2F5\"><span style=\"display:flex;align-items:center;font:500 11.5px/1.25 Inter;color:#151515\">Built-in live room</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">5 h</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">20 h</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">10 h</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">50 h</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">15 h</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">90 h</span></div><div style=\"display:grid;grid-template-columns:118px repeat(6,1fr);align-items:stretch;border-bottom:1px solid #F1F2F5\"><span style=\"display:flex;align-items:center;font:500 11.5px/1.25 Inter;color:#151515\">Team seats</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">1</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">5</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">3</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">10</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;background:#F6F6F7;padding:11px 2px;border-radius:0\">5</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:700 11.5px/1.2 Inter;color:#151515;padding:11px 2px;border-radius:0\">20</span></div><div style=\"display:grid;grid-template-columns:118px repeat(6,1fr);align-items:stretch;\"><span style=\"display:flex;align-items:center;font:500 11.5px/1.25 Inter;color:#151515\">Own iOS app</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;background:#F6F6F7;padding:11px 2px;border-radius:0\">No</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 11.5px/1.2 Inter;color:#8A8F9E;padding:11px 2px;border-radius:0\">No</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 9.5px/1.2 Inter;color:#8A8F9E;background:#F6F6F7;padding:11px 2px;border-radius:0\">After<br>30 days</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 9.5px/1.2 Inter;color:#8A8F9E;padding:11px 2px;border-radius:0\">After<br>30 days</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 9.5px/1.2 Inter;color:#8A8F9E;background:#F6F6F7;padding:11px 2px;border-radius:0\">After<br>30 days</span><span style=\"display:flex;align-items:center;justify-content:center;text-align:center;font:400 9.5px/1.2 Inter;color:#8A8F9E;padding:11px 2px;border-radius:0\">After<br>30 days</span></div><div style=\"margin-top:12px;font:400 10.5px/1.45 Inter;color:#6B7080\">Bold = differs between yearly and monthly of the same plan. Live room in hours a month. Prices + 18% GST. Storage can be extended on any plan.</div>"
+    }
+   ]
+  },
+  {
+   "name": "plan-usage",
+   "h": 372,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/plan-usage",
+     "crop": [
+      455,
+      172,
+      560,
+      284
+     ],
+     "x": 22,
+     "y": 26,
+     "w": 400
+    },
+    {
+     "type": "window",
+     "src": "studio/plan-usage",
+     "crop": [
+      1300,
+      232,
+      170,
+      170
+     ],
+     "chrome": false,
+     "x": 446,
+     "y": 70,
+     "w": 130,
+     "z": 2
+    },
+    {
+     "type": "window",
+     "src": "studio/plan-usage",
+     "crop": [
+      455,
+      540,
+      1022,
+      106
+     ],
+     "chrome": false,
+     "x": 50,
+     "y": 272,
+     "w": 538,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "name": "which-plan-fits",
+   "h": 388,
+   "glows": [
+    [
+     50,
+     50,
+     0.16,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "card",
+     "x": 28,
+     "y": 24,
+     "w": 554,
+     "pad": 20,
+     "html": "<div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#6B7080;margin-bottom:10px\">No iOS app needed</div><div style=\"display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px\"><div style=\"position:relative;border-radius:12px;padding:13px 13px 12px;background:#F6F6F7\"><div style=\"font:500 9.5px/1.3 Inter;white-space:nowrap;letter-spacing:-.01em;color:#6B7080;margin-bottom:8px\">Under about ₹20,000 a month</div><div style=\"font:700 14px/1.15 Inter;letter-spacing:-.015em\">Starter yearly</div><div style=\"font:500 10.5px/1.3 Inter;margin-top:4px;color:#6B7080\">₹6,999 a year + 10%</div></div><div style=\"position:relative;border-radius:12px;padding:13px 13px 12px;background:#2B44FF;color:#fff\"><div style=\"font:500 9.5px/1.3 Inter;white-space:nowrap;letter-spacing:-.01em;color:rgba(255,255,255,.8);margin-bottom:8px\">₹20,000 to ₹39,000 a month</div><div style=\"font:700 14px/1.15 Inter;letter-spacing:-.015em\">Growth yearly</div><div style=\"font:500 10.5px/1.3 Inter;margin-top:4px;color:rgba(255,255,255,.85)\">₹12,999 a year + 7.5%</div><div style=\"position:absolute;top:-9px;right:10px;background:#151515;color:#fff;font:600 9.5px/1 Inter;padding:5px 8px;border-radius:9px\">₹30,000 here</div></div><div style=\"position:relative;border-radius:12px;padding:13px 13px 12px;background:#F6F6F7\"><div style=\"font:500 9.5px/1.3 Inter;white-space:nowrap;letter-spacing:-.01em;color:#6B7080;margin-bottom:8px\">Above about ₹39,000 a month</div><div style=\"font:700 14px/1.15 Inter;letter-spacing:-.015em\">Starter monthly</div><div style=\"font:500 10.5px/1.3 Inter;margin-top:4px;color:#6B7080\">₹3,999 a month, 0%</div></div></div><div style=\"height:22px\"></div><div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#6B7080;margin-bottom:10px\">Own iOS app needed</div><div style=\"display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px\"><div style=\"position:relative;border-radius:12px;padding:13px 13px 12px;background:#2B44FF;color:#fff\"><div style=\"font:500 9.5px/1.3 Inter;white-space:nowrap;letter-spacing:-.01em;color:rgba(255,255,255,.8);margin-bottom:8px\">Under about ₹40,000 a month</div><div style=\"font:700 14px/1.15 Inter;letter-spacing:-.015em\">Growth yearly</div><div style=\"font:500 10.5px/1.3 Inter;margin-top:4px;color:rgba(255,255,255,.85)\">₹12,999 a year + 7.5%</div><div style=\"position:absolute;top:-9px;right:10px;background:#151515;color:#fff;font:600 9.5px/1 Inter;padding:5px 8px;border-radius:9px\">₹30,000 here</div></div><div style=\"position:relative;border-radius:12px;padding:13px 13px 12px;background:#F6F6F7\"><div style=\"font:500 9.5px/1.3 Inter;white-space:nowrap;letter-spacing:-.01em;color:#6B7080;margin-bottom:8px\">₹40,000 to ₹78,000 a month</div><div style=\"font:700 14px/1.15 Inter;letter-spacing:-.015em\">Pro yearly</div><div style=\"font:500 10.5px/1.3 Inter;margin-top:4px;color:#6B7080\">₹24,999 a year + 5%</div></div><div style=\"position:relative;border-radius:12px;padding:13px 13px 12px;background:#F6F6F7\"><div style=\"font:500 9.5px/1.3 Inter;white-space:nowrap;letter-spacing:-.01em;color:#6B7080;margin-bottom:8px\">Above about ₹78,000 a month</div><div style=\"font:700 14px/1.15 Inter;letter-spacing:-.015em\">Growth monthly</div><div style=\"font:500 10.5px/1.3 Inter;margin-top:4px;color:#6B7080\">₹5,999 a month, 0%</div></div></div><div style=\"display:flex;align-items:center;gap:8px;margin-top:18px;font:500 10px/1 Inter;color:#8A8F9E\"><span>Lower sales</span><i style=\"flex:1;height:1px;background:linear-gradient(90deg,#D5D7E0,#2B44FF);display:block\"></i><span>Higher sales</span></div><div style=\"margin-top:12px;font:400 10.5px/1.45 Inter;color:#6B7080\">Approximate, before 18% GST and payment-gateway charges. The yearly platform fee is plus GST. Own iOS app: Growth and Pro, after 30 days.</div>"
+    }
+   ]
+  },
+  {
+   "name": "get-paid",
+   "h": 338,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/payments-get-paid",
+     "crop": [
+      440,
+      40,
+      1050,
+      450
+     ],
+     "x": 22,
+     "y": 30,
+     "w": 566
+    },
+    {
+     "type": "pill",
+     "text": "Same on yearly and monthly",
+     "x": 380,
+     "y": 14,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "studio-home",
+   "h": 430,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/dashboard-home",
+     "crop": [
+      528,
+      104,
+      780,
+      425
+     ],
+     "x": 22,
+     "y": 74,
+     "w": 520
+    },
+    {
+     "type": "window",
+     "src": "studio/dashboard-home",
+     "crop": [
+      712,
+      18,
+      464,
+      60
+     ],
+     "chrome": false,
+     "x": 236,
+     "y": 22,
+     "w": 352,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "Use your real sales, not a guess",
+     "x": 330,
+     "y": 380,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "transactions",
+   "h": 322,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/transactions-list",
+     "crop": [
+      600,
+      190,
+      950,
+      318
+     ],
+     "x": 22,
+     "y": 82,
+     "w": 540
+    },
+    {
+     "type": "window",
+     "src": "studio/transactions-list",
+     "crop": [
+      585,
+      66,
+      965,
+      68
+     ],
+     "chrome": false,
+     "x": 70,
+     "y": 24,
+     "w": 518,
+     "z": 2
+    }
+   ]
+  }
+ ]
+}

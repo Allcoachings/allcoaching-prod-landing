@@ -40,7 +40,7 @@ For your library, the choice comes down to two numbers you can check today: the 
 
 All prices are plus 18% GST, and payment-gateway charges on student payments are separate. Storage is not billed per GB or per view; it is part of the plan, and it can be extended on any plan.
 
-Left: how most lecture libraries are shared today. Right: what private hosting inside your own academy changes.
+Left: how most lecture libraries are shared today. Right: the same lecture inside your own academy, playing only after login and enrolment, with the student's name as a watermark. Student view · sample data.
 
 ## What does "only paid students can watch" actually need?
 
@@ -139,7 +139,7 @@ Only if the files are far larger than they need to be, for example camera footag
 - **Streaming is counted separately from storage.** Each plan carries a monthly streaming allowance of the same size as its storage. As an illustration, one hour watched at 1 Mbps is about 0.45 GB, so 1,000 student-hours in a month at that rate is about 450 GB. A large batch that watches heavily should look at Growth even if the files fit in Starter. In the studio it appears as Bandwidth, next to Storage, under Settings, Plan.
 - **YouTube lessons use no storage.** Free and demo lessons can sit on your own YouTube channel and still appear inside your course, which leaves the plan's storage for the lectures students pay for.
 
-The Usage tiles: storage and monthly bandwidth against the plan, with Extend on the storage tile. The figures are placeholders. Studio preview · sample data.
+The Usage tiles: storage with Extend, and monthly bandwidth for streaming, each against the plan. The figures are placeholders. Studio preview · sample data.
 
 The yearly-or-monthly question is a separate one and depends on sales, not on storage. Our guide on [yearly vs monthly LMS plans for a coaching](https://allcoaching.in/blog/yearly-vs-monthly-lms-plan-for-coaching) has the full working, and the [pricing page](https://allcoaching.in/pricing) has every plan line.
 
@@ -173,7 +173,7 @@ If two rows fit you, let the folder size decide the plan and let sales decide ye
 
 **On AllCoaching, a lecture you upload to the platform is stored encrypted and plays in a DRM-protected player, with each student's name as a watermark while they watch and your logo on the video.** DRM and watermarking are part of every plan, not an add-on.
 
-The Upload a video window, with its three choices numbered. Studio preview · sample data.
+The Upload a video window: 1 is protected hosting for paid lectures, 2 sends a video to your own YouTube channel. Studio preview · sample data.
 
 The upload window gives three choices, and the choice is the whole decision in miniature:
 
@@ -192,9 +192,9 @@ We say this on our own courses page too: a YouTube video can also be opened outs
 
 Switch the logo watermark on before you start uploading. The setting says it plainly: the logo is added to new uploads, and it cannot be removed from a video later. You drag it to its place in the frame and pick a small, medium or large size.
 
-The Video watermark setting: your logo, its position and its size. Studio preview · sample data.
+The Video watermark setting: drag your logo into place, pick its size, and switch it on before you upload. Studio preview · sample data.
 
-The Content tab of a course: one module with its video, document and test lessons, and the Upload video button. Studio preview · sample data.
+The Content tab of a course: modules holding lessons in order, with Upload video and the Add to this module row. Studio preview · sample data.
 
 Your 200 hours do not go in as one long list. Each course has modules, one for a chapter, a week or a subject, and each module holds videos, PDFs, tests and live classes in the order you drag them. A full walk-through of this screen is on the [courses feature page](https://allcoaching.in/features/courses).
 
@@ -206,7 +206,7 @@ An academy website with its courses and prices, and a lecture playing on a phone
 
 The price and the access period are set once, when you create the course. In the studio's New course screen you choose Paid or Free, enter your price and an optional MRP, and pick how long a student keeps access. The course page, its web address and the checkout are then created for you.
 
-Three parts of the New course screen: price and MRP, access period, and what is made for you. Studio preview · sample data.
+Price and MRP, access period, and what is made for you, from the New course screen. Studio preview · sample data.
 
 - **Payment:** students pay by UPI or card at checkout, and payouts follow Razorpay settlement, usually T+2 days.
 - **Android app:** on every plan, published on your own Google Play Console account.

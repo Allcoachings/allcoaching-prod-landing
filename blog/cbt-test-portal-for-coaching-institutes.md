@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/cbt-test-portal-for-coaching-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 1 Dec 2026 · 26 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 1 Dec 2026 · 25 min read
 
 **On this page**
 
@@ -54,7 +54,7 @@ A PDF has no timer and no checking. A Google Form in quiz mode does better: Goog
 
 A CBT test portal for a coaching institute needs twelve things: exam-pattern tests, a timer, negative marking, auto-grading, rank and percentile, a leaderboard, topic-wise analysis, cheating control, question paper upload, your own brand and domain, your own app, and a way to sell the test series. Run every option you shortlist through this list and ask for the answers in writing.
 
-The 12-point list. The blue tiles are the two that PDFs and form tools cannot give you.
+The 12-point list to run every option through before you pay.
 
 | Need | Why it matters | Ask the vendor |
 | --- | --- | --- |
@@ -155,19 +155,19 @@ In the AllCoaching studio you open Content, then Test series, upload your questi
 
 The New test screen asks for a title and description, then your question paper: "A Word (.docx) or CSV file written like the sample", from which questions, options, answers and explanations come in on their own. A sample file shows the format, and you can also add questions one at a time. On the right you choose the type (full-length mock, chapter test, sprint or olympiad), the level, the language and tags for topic, exam or chapter.
 
-The New test screen: the paper upload on the left; type, level, language, tags and rules on the right. Studio preview · sample data.
+The New test screen: drop the question paper, then set time, marks and the wrong answer rule. Studio preview · sample data.
 
 ### 2. Set the exam pattern and check every question
 
 Under Rules you set the time in minutes, the marks for each question and what a wrong answer costs; the New test screen above uses the option labelled "-1 (JEE Main, NEET)", and the chapter test shown here uses "-0.5 · half". You decide how many attempts a student gets (one, three, or unlimited for practice). Each imported question shows its marks, its minus marks, its options and the correct answer, so you can check the paper before it goes live and change the order.
 
-Questions with their correct option, the Rules panel and the two "After the test" switches. Studio preview · sample data.
+Imported questions with their correct option, the rules, and the two "After the test" switches. Studio preview · sample data.
 
 ### 3. Results, rank and percentile
 
 The Results tab shows attempts, the average score and the top score, then the top three students and a table of every student with rank, city, score, accuracy, time and percentile. You can filter by 24 hours, 7 days or all time, search a student, and export the ranks. Two switches sit under "After the test": show explanations, and a public leaderboard whose top 100 is visible to everyone who took the test.
 
-The Results tab: top three, the rank table with percentile, Export ranks, and the "After the test" switches. Studio preview · sample data. Student names and scores are placeholders.
+The rank table with score, accuracy, time and percentile, and Export ranks. Studio preview · sample data. Student names and scores are placeholders.
 
 Each test has its own time limit and the paper submits itself when the time ends, you decide how many attempts a student gets, and a student who tries to leave mid-test is asked to confirm first. In the app, the test runs with an anti-cheat screen lock. Tags on a test feed topic-wise analytics, so you can see which chapter the batch is losing marks in. All of this is listed on the [test series feature page](https://allcoaching.in/features/test-series).
 
@@ -175,7 +175,7 @@ Each test has its own time limit and the paper submits itself when the time ends
 
 A published test belongs to one or more courses, and students enrolled in those courses can take it. The same polity test can sit inside an SSC foundation course and a banking crash course without being built twice.
 
-A published test: its status and course on the right, and the top of its Results tab. Studio preview · sample data.
+A published test: its Results tab, and the course it sits in. Studio preview · sample data.
 
 ### 5. What your students see
 
@@ -197,7 +197,7 @@ One thing the studio does not do is write the questions. There is no AI question
 
 You sell a test series by putting the tests in a course, giving the course a price and sharing its page: the course page, its web address and its checkout are made for you when you save the course, and students pay by UPI or card. The test series can be its own course, or one part of a larger batch with videos and notes.
 
-The Price and Access period fields of a new course in the studio, and a test series course as a student sees it on a phone. Studio preview and student view · sample data.
+Price, MRP and access period of a new course in the studio, and the course as a student sees it on a phone. Studio preview and student view · sample data.
 
 On the New course screen you set your price, an optional MRP shown struck through, and an access period, for example 12 months for a full exam cycle. Students see the course on your academy website, on your own domain, and in your own Android app; on a phone, Tests sits in the bottom bar next to Courses and Library. Payments go through Razorpay checkout and are paid out to your bank on Razorpay's settlement cycle, usually T+2 days, with instant settlement available. See [payments](https://allcoaching.in/features/payments) and [your own app](https://allcoaching.in/features/mobile-app) for how each works.
 

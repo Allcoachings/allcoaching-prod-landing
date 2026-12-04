@@ -61,7 +61,7 @@ Also check the smaller accounts that grow up around an app: the Google account t
 
 You can usually take your domain, your student list, your content and your brand; you usually cannot take the source code, student passwords, or the app listing unless the agency agrees to transfer it. Knowing which is which keeps your request short and hard to refuse.
 
-Left: what usually stays with the builder. Right: what is yours to take.
+Left: what usually stays with the builder, unless they agree to transfer it. Right: what is yours to take.
 
 #### Usually yours to take
 
@@ -173,7 +173,7 @@ Top: Settings, Get paid, shown before set-up with the bank account steps. Below:
 
 Your records stay exportable. The Sales register report lists every order with the student's name and email, the course and the amount, and its Export button downloads that table as a file; transactions, test ranks and batch attendance export as CSV too.
 
-The Sales register report under Analytics, Reports, with its Export button. Studio preview · sample data
+The Sales register report under Analytics, Reports: every order, the columns it can include and the Export button. Studio preview · sample data
 
 If you ever stop, you get 30 days to export your content and data before uploaded videos are deleted. More on the two product pages: [your own app](https://allcoaching.in/features/mobile-app) and [academy website](https://allcoaching.in/features/academy-website).
 

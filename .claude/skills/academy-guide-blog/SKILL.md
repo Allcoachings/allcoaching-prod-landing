@@ -1,6 +1,6 @@
 ---
 name: academy-guide-blog
-description: THE blog-writing skill for AllCoaching. Apply it whenever the owner says "blog likho", "post likho", "article" or "guide", or gives a keyword/topic to write, and for refreshing old posts, blog graphics and the content calendar. Writes Shopify-style "guide" posts (English) that teach Indian educators to build, sell, market and grow their OWN academy, in the v3 reading layout (Inter, three-column grid, sticky "On this page", CTA cards) with branded Apple-style graphics (real studio screenshots in MacBook/iPhone frames, real Google/YouTube/Instagram/WhatsApp marks, lavender canvas, black + electric-blue headlines). Built for every search surface at once: Google rankings, featured snippets, People Also Ask, AI Overviews and AI Mode, ChatGPT Search, Perplexity, Gemini and Claude. Always loads the allcoaching master skill first for pricing and claims.
+description: THE blog-writing skill for AllCoaching. Apply it whenever the owner says "blog likho", "post likho", "article" or "guide", or gives a keyword/topic to write, and for refreshing old posts, blog graphics and the content calendar. Writes Shopify-style "guide" posts (English) that teach Indian educators to build, sell, market and grow their OWN academy, in the v3 reading layout (Inter, three-column grid, sticky "On this page", CTA cards) with premium figures built from real studio and student screens (large, legible crops in soft windows and phones, few labels, charcoal covers, electric-blue accent). Built for every search surface at once: Google rankings, featured snippets, People Also Ask, AI Overviews and AI Mode, ChatGPT Search, Perplexity, Gemini and Claude. Always loads the allcoaching master skill first for pricing and claims.
 ---
 
 # AllCoaching guide blog (v3) — the Shopify playbook for educators
@@ -72,7 +72,7 @@ The educator app is called the **studio** and looks like Shopify admin: sidebar 
 | One consistent, calm reading template on every post | `blog-v3.css` layout on every new post |
 | Product appears as the obvious next step, 3–5 soft CTAs, never the topic | Promo strip, left CTA card, 1–2 inline CTA cards, final dark band. Product named in 1–3 body paragraphs, by mechanism |
 | Free trial CTA everywhere ("Start for free") | "Start free trial" → studio.allcoaching.in, "7 days free · No card needed" |
-| Clean product screenshots on soft gradient panels | Studio screenshots in Apple-style device frames on the lavender canvas |
+| Clean product screenshots on soft gradient panels | Real studio and student screens, cropped large, in soft windows and phones on a light canvas (§5) |
 | Free tools as SEO magnets (business name generator, logo maker, calculators) | Build: academy name generator, course price calculator, title-tag/SERP preview tool, earnings calculator, syllabus-to-course outline tool |
 | Encyclopedia/glossary pages for every term | Glossary section in every post (+ later a /glossary hub) |
 | Exact-match H2 questions + FAQ at the end | Same, matched 1:1 to FAQPage JSON-LD |
@@ -118,29 +118,25 @@ Body components (all in `blog-v3.css`, no inline styles):
 
 ---
 
-## 5. Graphics: branded, minimal, Apple-style
+## 5. Graphics: premium figures from real screens (owner, 2026-12-04)
 
-Every post ships a cover + 6–12 in-article graphics. They are generated, never stock photos.
+Every post ships a cover + 6–12 in-article figures. The owner rejected the older SVG collages (tape labels, handwriting, mini cards, tiny unreadable screenshots, headlines inside images) as cluttered: "make aesthetic and premium". The current system is below; the old `brand_graphics.py` / `graphics/<slug>.py` path is legacy, for reference only.
 
-**Style rules (from the owner's approved creatives):**
-- Lavender-white canvas; a grey left half only for "before / problem" comparisons.
-- Heavy Inter headline, tight tracking, near-black with ONE phrase in electric blue `#2B44FF`.
-- White pill cards with soft shadow + dark navy icon tile and white line icon; light-lavender tiles with blue icons for feature rows.
-- Real product: AllCoaching Studio screenshots inside MacBook + iPhone frames (`laptop()`, `phone()`).
-- Real brand marks for the tools being discussed: `logo_google`, `logo_youtube`, `logo_instagram`, `logo_whatsapp` inside white app-icon tiles (`logo_tile`). Add "Logos belong to their owners" in the caption line when used.
-- Handwritten Caveat notes + hand-drawn arrows + beige tape labels only on the problem side ("Plugin conflict again?", "Too many tools!").
-- AllCoaching signature bottom-right on every in-article graphic; full lockup with tagline on cover and promo graphics.
-- Blue CTA button "Start your academy →" only on promo graphics. Price line "0% commission from ₹3,999/month + GST".
-- Example data is labelled ("Illustrative", "sample data"). Fictional sites use `youracademy.in`.
+**What a figure looks like**
+- One real screen, shown large and legible: a tight crop of one studio panel (≤ ~650 source px wide) in a soft browser window, or 1–2 phones with the top of each screen large, bleeding off the bottom edge. A second cropped panel may float over the first (for example the Rules card over the New test screen).
+- Soft light canvas (`#F6F6F7` with a faint blue glow and dot grid); covers are charcoal `#151515` with a blue glow.
+- At most 2–3 short floating pills (white or electric blue, a dot or check icon). Pills never cover the content they point at.
+- No headline inside an in-article image; the caption carries it. Captions end "Studio preview · sample data" / "Student view · sample data".
+- Where no real screen exists (comparisons, checklists, cost and plan tables, timelines): a clean illustration of white cards, big Inter type and very few words. Words and numbers come only from the claim-checked article.
+- The CBT / test blogs use the student CBT screens (runner, palette, result, leaderboard, analysis, solution). Never show the "SECURE" / "Proctored · secure" chips, the shuffle line, "Lifetime access", storage prices, or anything in the not-claimed list.
+- Cover: mono eyebrow, Inter 700 title with one blue phrase, one short line, a screen window plus a phone. 1600×900.
 
-**How to make them:**
-1. Copy `graphics/seo-for-online-academy-beginners-guide.py` to `graphics/<slug>.py`, keep the imports, write one block per graphic using the primitives in `scripts/brand_graphics.py` (`svg`, `headline`, `lockup`, `signature`, `pill_card`, `feature_tile`, `white_panel`, `search_bar`, `result`, `check_row`, `tape`, `hand`, `arrow`, `button`, `num_badge`, `laptop`, `phone`, `logo_*`, `icon` with 35 line icons).
-2. `python .claude/skills/academy-guide-blog/graphics/<slug>.py` writes SVG sources to `assets/blog/<slug>/`.
-3. `python .claude/skills/academy-guide-blog/scripts/export_graphics.py assets/blog/<slug>` renders WebP with real fonts (cover 1600×900, in-article 1220 px wide = 2× the 610 px column).
-4. Look at every WebP before using it (overlaps, cut text). Fix and re-export.
-5. In HTML: `<img src="/assets/blog/<slug>/<name>.webp" alt="<describes the content and includes the keyword naturally>" width="1220" height="<h>" loading="lazy" decoding="async">`; the cover gets `fetchpriority="high"` and a preload.
-
-**Graphic menu (pick what the post needs):** cover · "before vs after" split · how-it-works 3-step cards · formula/matrix · annotated screenshot or page anatomy with numbered callouts · tree/structure · cluster/hub · timeline/roadmap · tools grid with real logos · mistakes with tape labels · product promo (devices + feature tiles + CTA).
+**How to make them**
+1. Screens: `assets/x/shots/studio/` (studio, 1600×1000 css) and `assets/x/shots/student/` (`-d` desktop, `-m` phone 390×844 css). Read the README in each.
+2. Write `figures/<slug>.json` (best generated by a small `figures/_<short>_build.py`, see `figures/_cbt_build.py`). Layers: `window` (crop in 1600-wide coordinates), `phone` (crop `[y,h]` in 390-wide coordinates), `pill`, `text`, `card`, `html`.
+3. `python3 .claude/skills/academy-guide-blog/scripts/premium_figures.py .claude/skills/academy-guide-blog/figures/<slug>.json [names]` renders WebP straight into `assets/blog/<slug>/` (1220 px wide = 2× the 610 px column; cover 1600×900). Needs node Playwright (pre-installed).
+4. Look at every WebP. Fix overlaps, covered content, empty space, unreadable text. Re-render.
+5. Keep the `{{fig:name|alt|caption}}` names; make alt and caption describe the new image. `build_v3_post.py` reads real sizes for width/height.
 
 ---
 

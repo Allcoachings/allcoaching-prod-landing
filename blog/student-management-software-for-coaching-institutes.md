@@ -32,7 +32,7 @@ Below: what student management really means for a coaching institute, what an ER
 
 For a coaching institute that sells courses, student management means six connected records: who the student is, which course they are enrolled in and can open, which batch they study in, what they paid, which staff member can see or change what, and reports that sum it all up. If any one of the six lives in a different file, somebody has to match them by hand.
 
-The six parts. Enrolment and payment are the two an Excel sheet cannot do on its own.
+The six parts. The two in blue, enrolment and payment, are the ones an Excel sheet cannot do on its own.
 
 - **Student list.** One row per student: name, phone, email, and the courses they hold.
 - **Enrolment and access per course.** A student is enrolled in a course, and only then can open its videos, notes and tests.
@@ -76,7 +76,7 @@ A school ERP manages the institution: admissions, fee instalments and dues, atte
 
 Typical coverage by category, illustrative. Products differ, so read each one's own feature list.
 
-The same comparison as a picture. Typical by category, illustrative.
+The same comparison as a table. Typical by category, illustrative.
 
 Read the table by your own pain. If the problem is "who paid for which course and who has access", you need the LMS half. If it is "who owes the third instalment and which bus route", you need the ERP half. Some institutes need both, and running an academy platform for courses next to a simple ERP or accounts ledger for the campus is a normal set-up.
 

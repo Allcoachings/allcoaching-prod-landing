@@ -101,7 +101,7 @@ Domains work the same way. ICANN, the body that coordinates domain names, tells 
 
 **You should hold both: the domain in your own registrar account and the app on your own Google Play Console and App Store Connect accounts, with the platform only connected to them.** A platform needs permission to serve your site and publish your build. It does not need to own the address or the listing.
 
-The studio's Domains screen: your own domain as the primary address, the free address under it, and "Connect existing domain". Studio preview · sample data
+The studio's Domains screen: your own domain as the primary address, with the free address under it. Studio preview · sample data
 
 **The domain.** Buy it yourself from any registrar, with your own email and phone number on the account. Then connect it to the platform. If you leave, you point the same address at your next website and your students, your printed banners and your Google results keep working. A free address on the platform's own domain is useful on day one, but it is the platform's, and it does not move. The step-by-step is in our guide to an [LMS with a custom domain](https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india), and choosing the name is covered in [domain name for a coaching institute](https://allcoaching.in/blog/domain-name-for-coaching-institute).
 

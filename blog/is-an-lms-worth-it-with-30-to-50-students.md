@@ -58,7 +58,7 @@ None of this means you must buy software. It means you now have a real choice be
 
 If parents and students already pay you by UPI or a payment link, the habit you need exists. A checkout on your own academy does the same thing and adds what a UPI screenshot cannot: the student gets access the moment they pay, and you get one list of who paid for what.
 
-A course page on a phone: the student sees your price and pays from the Enroll now button. Student view · sample data
+Your academy in your name, and a course page where the student sees your price and pays from the Enroll now button. Student view · sample data
 
 ### Signal 2: you have something to sell more than once
 
@@ -72,7 +72,7 @@ A test is built from a Word or CSV question paper you upload; in Rules you set t
 
 Test series suit small batches well. Your students already trust your questions, and the studio grades each attempt and shows rank and percentile. You set the time, the marks, the negative marking and how many attempts a student gets. You write or collect the questions yourself; there is no AI question generation. For the exam-pattern side, see [the CBT test portal guide](https://allcoaching.in/blog/cbt-test-portal-for-coaching-institutes).
 
-What a student sees on a phone: a timed question during the test, then rank, percentile and a marks breakdown after submitting. Student view · sample data
+What a student sees on a phone: a timed question during the test, then the score, percentile and a correct, wrong and skipped count after submitting. Student view · sample data
 
 ### Signal 3: you want your own brand
 
