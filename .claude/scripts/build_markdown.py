@@ -3,6 +3,7 @@
 
 Why: AI agents that send "Accept: text/markdown" get the .md from .htaccess (far fewer tokens than
 HTML). The copy is the page's <main> (or <article>/<body>) without header, footer, scripts or forms.
+Each HTML page also gets <link rel="alternate" type="text/markdown"> to its copy.
 Run after any page change:  python3 .claude/scripts/build_markdown.py
 """
 import glob, os, re, sys
@@ -161,6 +162,23 @@ def convert(path):
     return '\n\n'.join(h for h in head[:3] if h) + '\n\n' + text + '\n'
 
 
+MD_LINK = re.compile(r'\n?[ \t]*<link rel="alternate" type="text/markdown"[^>]*>')
+
+
+def link_markdown(html_path, md_path):
+    """Point agents that read the HTML at the clean Markdown copy (idempotent)."""
+    h = open(html_path, encoding='utf-8').read()
+    tag = f'<link rel="alternate" type="text/markdown" href="/{md_path}" title="Markdown version for AI agents" />'
+    if tag in h:
+        return
+    h2 = MD_LINK.sub('', h)
+    i = h2.lower().find('</head>')
+    if i < 0:
+        return
+    h2 = h2[:i] + '  ' + tag + '\n' + h2[i:]
+    open(html_path, 'w', encoding='utf-8').write(h2)
+
+
 def main():
     n = 0
     for f in sorted(glob.glob('**/*.html', recursive=True)):
@@ -175,6 +193,7 @@ def main():
         if target == 'landing/README.md':
             continue
         open(target, 'w', encoding='utf-8').write(md)
+        link_markdown(f, target)
         n += 1
     print('markdown pages written:', n)
 

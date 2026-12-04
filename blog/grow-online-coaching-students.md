@@ -87,7 +87,7 @@ From 150 to 400 students, scaling online coaching means turning your personal ef
 
 A ladder gives every student a next step at a price that fits their commitment. Illustrative ladder for a NEET biology educator: free chapter notes and one free mock test → a test series at ₹499 → the full course at ₹3,000 → a crash course or mentorship batch before the exam. A spoken English coach might go free 7-day practice plan → 30-day course → advanced speaking batch. Our guide to [pricing online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india) covers how to set each rung.
 
-On AllCoaching, these systems are part of the studio. You can bulk-import your existing students from Excel or a Google Sheet, run test series with auto-grading, all-India rank and percentile, a full-screen anti-cheat lock and random question order, issue branded certificates automatically on completion, each with a unique ID, and give your team their own logins: 3 seats on Starter, 5 on Growth and 7 on Pro, you included. Free content sits in its own section, so the first rung of your ladder lives on your own academy, not on a borrowed platform.
+On AllCoaching, these systems are part of the studio. You can bulk-import your existing students from Excel or a Google Sheet, run test series with auto-grading, all-India rank and percentile, attempt limits and an anti-cheat screen lock in the app, and give your team their own logins: 1, 3 or 5 seats on yearly Starter, Growth or Pro, and 5, 10 or 20 on monthly, you included. Free content sits in its own section, so the first rung of your ladder lives on your own academy, not on a borrowed platform.
 
 ## Stage 3, 400 to 1,000 students: add channels at scale
 
@@ -161,8 +161,8 @@ Choose a plan by what the stage needs first, seats, storage, live hours and iOS,
 One way to match plans to stages, at an illustrative ₹3,000 a student. Prices exclude 18% GST.
 
 - **50 to 150 students:** yearly Starter, ₹6,999 a year plus 10% per sale. Three team seats, 512 GB storage, your own Android app and iOS app.
-- **150 to 400 students:** a monthly plan at 0% commission. Starter at ₹3,999 a month costs least of the three; Growth at ₹5,999 a month adds 5 seats, 1 TB storage and 50 hours of built-in live classroom a month.
-- **400 to 1,000 students:** monthly Pro at ₹7,999 a month: 7 seats, 2 TB storage, 4K video, 90 hours of built-in live classroom and your own iOS app. If sales are lower than your team size suggests, yearly Pro at ₹24,999 a year plus 5% includes iOS too.
+- **150 to 400 students:** a monthly plan at 0% commission. Starter at ₹3,999 a month costs least of the three; Growth at ₹5,999 a month adds 10 seats, 1 TB storage and 50 hours of built-in live classroom a month.
+- **400 to 1,000 students:** monthly Pro at ₹7,999 a month: 20 seats, 2 TB storage, 4K video, 90 hours of built-in live classroom and your own iOS app. If sales are lower than your team size suggests, yearly Pro at ₹24,999 a year plus 5% includes iOS too.
 
 Every plan starts with a 7-day free trial, no card needed, and has no sales limit and no setup fee. Monthly plans take 0% commission: Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month. Yearly plans are Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% and Pro ₹24,999 + 5% per sale. Prices exclude GST. Every plan includes unlimited live classes on YouTube Live or Zoom and your own domain. Full details are on the [pricing page](https://allcoaching.in/pricing).
 

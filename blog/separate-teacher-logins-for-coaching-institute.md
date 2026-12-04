@@ -47,7 +47,7 @@ Security people call the fix least privilege. The US National Institute of Stand
 
 In the AllCoaching studio a teacher gets the Editor role: they can create and edit courses, videos, PDFs and tests, post in the community and see analytics. They cannot see plan, billing or payouts, and cannot add or remove people. There are three roles in total, and you pick one when you add the person.
 
-The three role cards in Settings, then Team. Studio preview · sample data
+The Editor and Analyst role cards from Settings, then Team. The Owner, you, can do everything. Studio preview · sample data
 
 | What | Owner | Editor | Analyst |
 | --- | --- | --- | --- |
@@ -135,7 +135,7 @@ Three things decide between the plans that fit your headcount:
 - **iOS.** Your own Android app is on every plan. Your own iOS app comes on Growth and Pro, after 30 days on the plan, and Starter does not include it.
 - **Who else needs a seat.** An accountant or a partner with an Analyst login uses a seat just like a teacher. The Team screen shows how many of your plan's seats are in use, and so does the Usage panel under Settings, then Plan.
 
-The Usage panel under Settings, then Plan, with the Team seats tile. Studio preview · sample data
+Settings, then Plan: your plan and the Team seats tile from the Usage panel. Studio preview · sample data
 
 Seats are the only part that changes with team size. Students, courses and tests are not limited by plan, and there is no sales limit and no setup fee. There is no free plan after the 7-day trial and paid plans are not refunded, so add two teachers during the trial and watch them work before you pay. You can move to a bigger plan when the team grows. Full details are on the [pricing page](https://allcoaching.in/pricing).
 

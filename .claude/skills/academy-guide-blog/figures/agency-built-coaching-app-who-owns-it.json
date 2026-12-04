@@ -1,0 +1,630 @@
+{
+ "slug": "agency-built-coaching-app-who-owns-it",
+ "figures": [
+  {
+   "name": "cover",
+   "bg": "dark",
+   "glows": [
+    [
+     72,
+     60,
+     0.55,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "Agency-built app · ownership",
+     "x": 56,
+     "y": 64,
+     "size": 11,
+     "ls": "0.16em",
+     "color": "rgba(255,255,255,.6)",
+     "w": 360,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "text",
+     "html": "An agency built your app. <span class=bl>Who owns it?</span>",
+     "x": 56,
+     "y": 92,
+     "size": 38,
+     "weight": 700,
+     "lh": 1.08,
+     "ls": "-0.03em",
+     "w": 320
+    },
+    {
+     "type": "text",
+     "html": "Domain, Play Console, students, payments, content and code: check whose name is on each one.",
+     "x": 56,
+     "y": 244,
+     "size": 14,
+     "weight": 300,
+     "lh": 1.45,
+     "color": "rgba(255,255,255,.72)",
+     "w": 300
+    },
+    {
+     "type": "window",
+     "src": "studio/app-build-steps",
+     "crop": [
+      432,
+      92,
+      1022,
+      620
+     ],
+     "x": 400,
+     "y": 70,
+     "w": 450
+    },
+    {
+     "type": "phone",
+     "src": "student/home-m",
+     "crop": [
+      0,
+      700
+     ],
+     "x": 372,
+     "y": 196,
+     "w": 166,
+     "z": 3,
+     "sb": "#FBF9F4"
+    }
+   ]
+  },
+  {
+   "name": "ownership-map",
+   "h": 376,
+   "glows": [
+    [
+     50,
+     50,
+     0.16,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "card",
+     "x": 24,
+     "y": 24,
+     "w": 178,
+     "h": 158,
+     "pad": 16,
+     "html": "<div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:14px\"><span style=\"font:500 9.5px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.08em\">01</span><span style=\"font:500 8.5px/1 JetBrains Mono;color:#8A8F9E;letter-spacing:.08em;border:1px dashed #D5D7E0;border-radius:6px;padding:4px 6px\">Whose name?</span></div><div style=\"font:700 14px/1.2 Inter;letter-spacing:-.015em;margin-bottom:6px\">Domain registration</div><div style=\"font:400 11px/1.4 Inter;color:#6B7080\">The registrant name and email in the registrar account that holds it.</div>"
+    },
+    {
+     "type": "card",
+     "x": 214,
+     "y": 24,
+     "w": 178,
+     "h": 158,
+     "pad": 16,
+     "html": "<div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:14px\"><span style=\"font:500 9.5px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.08em\">02</span><span style=\"font:500 8.5px/1 JetBrains Mono;color:#8A8F9E;letter-spacing:.08em;border:1px dashed #D5D7E0;border-radius:6px;padding:4px 6px\">Whose name?</span></div><div style=\"font:700 14px/1.2 Inter;letter-spacing:-.015em;margin-bottom:6px\">Google Play Console</div><div style=\"font:400 11px/1.4 Inter;color:#6B7080\">The developer name under your app on Google Play, and who can log in.</div>"
+    },
+    {
+     "type": "card",
+     "x": 404,
+     "y": 24,
+     "w": 178,
+     "h": 158,
+     "pad": 16,
+     "html": "<div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:14px\"><span style=\"font:500 9.5px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.08em\">03</span><span style=\"font:500 8.5px/1 JetBrains Mono;color:#8A8F9E;letter-spacing:.08em;border:1px dashed #D5D7E0;border-radius:6px;padding:4px 6px\">Whose name?</span></div><div style=\"font:700 14px/1.2 Inter;letter-spacing:-.015em;margin-bottom:6px\">App Store account</div><div style=\"font:400 11px/1.4 Inter;color:#6B7080\">The Apple developer Account Holder, if you also have an iOS app.</div>"
+    },
+    {
+     "type": "card",
+     "x": 24,
+     "y": 194,
+     "w": 178,
+     "h": 158,
+     "pad": 16,
+     "html": "<div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:14px\"><span style=\"font:500 9.5px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.08em\">04</span><span style=\"font:500 8.5px/1 JetBrains Mono;color:#8A8F9E;letter-spacing:.08em;border:1px dashed #D5D7E0;border-radius:6px;padding:4px 6px\">Whose name?</span></div><div style=\"font:700 14px/1.2 Inter;letter-spacing:-.015em;margin-bottom:6px\">Students and payments</div><div style=\"font:400 11px/1.4 Inter;color:#6B7080\">Who can export the student list, and whose gateway account takes the fees.</div>"
+    },
+    {
+     "type": "card",
+     "x": 214,
+     "y": 194,
+     "w": 178,
+     "h": 158,
+     "pad": 16,
+     "html": "<div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:14px\"><span style=\"font:500 9.5px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.08em\">05</span><span style=\"font:500 8.5px/1 JetBrains Mono;color:#8A8F9E;letter-spacing:.08em;border:1px dashed #D5D7E0;border-radius:6px;padding:4px 6px\">Whose name?</span></div><div style=\"font:700 14px/1.2 Inter;letter-spacing:-.015em;margin-bottom:6px\">Content</div><div style=\"font:400 11px/1.4 Inter;color:#6B7080\">Your videos, PDFs and tests: do you hold the original files yourself?</div>"
+    },
+    {
+     "type": "card",
+     "x": 404,
+     "y": 194,
+     "w": 178,
+     "h": 158,
+     "pad": 16,
+     "html": "<div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:14px\"><span style=\"font:500 9.5px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.08em\">06</span><span style=\"font:500 8.5px/1 JetBrains Mono;color:#8A8F9E;letter-spacing:.08em;border:1px dashed #D5D7E0;border-radius:6px;padding:4px 6px\">Whose name?</span></div><div style=\"font:700 14px/1.2 Inter;letter-spacing:-.015em;margin-bottom:6px\">Source code</div><div style=\"font:400 11px/1.4 Inter;color:#6B7080\">Usually stays with the builder unless your contract says otherwise.</div>"
+    }
+   ]
+  },
+  {
+   "name": "take-or-leave",
+   "h": 330,
+   "glows": [
+    [
+     72,
+     50,
+     0.22,
+     420
+    ]
+   ],
+   "layers": [
+    {
+     "type": "card",
+     "x": 30,
+     "y": 40,
+     "w": 262,
+     "h": 250,
+     "pad": 22,
+     "html": "<div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#6B7080;margin-bottom:16px\">Usually stays behind</div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#6B7080;margin:0 0 13px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#F1F2F5;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#8A8F9E\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>Source code</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#6B7080;margin:0 0 13px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#F1F2F5;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#8A8F9E\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>The listing in their account</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#6B7080;margin:0 0 13px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#F1F2F5;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#8A8F9E\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>Old app installs</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#6B7080;margin:0 0 13px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#F1F2F5;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#8A8F9E\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>Student passwords</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#6B7080;margin:0 0 0px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#F1F2F5;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#8A8F9E\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>Their gateway account</span></div><div style=\"margin-top:18px;padding-top:14px;border-top:1px solid #F1F2F5;font:400 11px/1.4 Inter;color:#8A8F9E\">Unless they agree to transfer it.</div>"
+    },
+    {
+     "type": "card",
+     "x": 312,
+     "y": 40,
+     "w": 270,
+     "h": 250,
+     "pad": 24,
+     "tone": "blue",
+     "html": "<div style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:16px\">Yours to take</div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#fff;margin:0 0 13px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span>Your domain, once it is moved</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#fff;margin:0 0 13px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span>Your student list, as a sheet</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#fff;margin:0 0 13px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span>Your videos, PDFs and tests</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#fff;margin:0 0 13px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span>Your name, logo and channels</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#fff;margin:0 0 0px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span>Your students’ trust in you</span></div><div style=\"margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2);font:400 11px/1.4 Inter;color:rgba(255,255,255,.75)\">Ask for them in writing, with a date.</div>",
+     "style": "box-shadow:0 24px 50px -18px rgba(43,68,255,.55)"
+    }
+   ]
+  },
+  {
+   "name": "studio-domain",
+   "h": 444,
+   "glows": [
+    [
+     60,
+     45,
+     0.2,
+     500
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/domain-list",
+     "crop": [
+      408,
+      78,
+      1008,
+      240
+     ],
+     "x": 22,
+     "y": 28,
+     "w": 540
+    },
+    {
+     "type": "window",
+     "src": "studio/domain-dns-records",
+     "crop": [
+      510,
+      700,
+      875,
+      290
+     ],
+     "chrome": false,
+     "x": 128,
+     "y": 214,
+     "w": 460,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "Bought at any registrar, in your name",
+     "x": 24,
+     "y": 392,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    },
+    {
+     "type": "pill",
+     "text": "Two DNS records",
+     "x": 446,
+     "y": 192,
+     "z": 3,
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "name": "own-app",
+   "h": 432,
+   "glows": [
+    [
+     60,
+     45,
+     0.2,
+     500
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/app-build-steps",
+     "crop": [
+      370,
+      380,
+      724,
+      330
+     ],
+     "x": 22,
+     "y": 40,
+     "w": 440
+    },
+    {
+     "type": "window",
+     "src": "studio/app-google-play-steps",
+     "crop": [
+      432,
+      100,
+      662,
+      82
+     ],
+     "chrome": false,
+     "x": 110,
+     "y": 284,
+     "w": 460,
+     "z": 2
+    },
+    {
+     "type": "window",
+     "src": "studio/app-google-play-steps",
+     "crop": [
+      432,
+      615,
+      662,
+      82
+     ],
+     "chrome": false,
+     "x": 110,
+     "y": 352,
+     "w": 460,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "Own Android app on every plan",
+     "x": 386,
+     "y": 22,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "student-app",
+   "h": 440,
+   "glows": [
+    [
+     50,
+     55,
+     0.22,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "phone",
+     "src": "student/home-m",
+     "crop": [
+      0,
+      700
+     ],
+     "x": 30,
+     "y": 62,
+     "w": 180,
+     "sb": "#FBF9F4"
+    },
+    {
+     "type": "phone",
+     "src": "student/course-buy-m",
+     "crop": [
+      0,
+      700
+     ],
+     "x": 215,
+     "y": 26,
+     "w": 180,
+     "z": 2,
+     "sb": "#FBF9F4"
+    },
+    {
+     "type": "phone",
+     "src": "student/my-library-m",
+     "crop": [
+      0,
+      700
+     ],
+     "x": 400,
+     "y": 62,
+     "w": 180,
+     "sb": "#FBF9F4"
+    },
+    {
+     "type": "pill",
+     "text": "Your academy’s name on every screen",
+     "x": 178,
+     "y": 396,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "connect-yours",
+   "h": 432,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/payments-get-paid",
+     "crop": [
+      440,
+      40,
+      680,
+      410
+     ],
+     "x": 22,
+     "y": 24,
+     "w": 420
+    },
+    {
+     "type": "window",
+     "src": "studio/integrations",
+     "crop": [
+      376,
+      82,
+      1082,
+      268
+     ],
+     "chrome": false,
+     "x": 166,
+     "y": 300,
+     "w": 424,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "Each sale to your own bank",
+     "x": 396,
+     "y": 64,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    },
+    {
+     "type": "pill",
+     "text": "Disconnect any time",
+     "x": 446,
+     "y": 262,
+     "z": 3,
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "name": "export",
+   "h": 344,
+   "glows": [
+    [
+     60,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/analytics-sales-register-export",
+     "crop": [
+      284,
+      186,
+      960,
+      420
+     ],
+     "x": 22,
+     "y": 40,
+     "w": 460
+    },
+    {
+     "type": "window",
+     "src": "studio/analytics-sales-register-export",
+     "crop": [
+      1250,
+      110,
+      300,
+      410
+     ],
+     "chrome": false,
+     "x": 424,
+     "y": 92,
+     "w": 164,
+     "z": 2
+    },
+    {
+     "type": "window",
+     "src": "studio/analytics-sales-register-export",
+     "crop": [
+      1390,
+      12,
+      166,
+      44
+     ],
+     "chrome": false,
+     "x": 440,
+     "y": 30,
+     "w": 132,
+     "z": 3
+    },
+    {
+     "type": "pill",
+     "text": "Your records, as a file",
+     "x": 36,
+     "y": 286,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "move-plan",
+   "h": 352,
+   "glows": [
+    [
+     50,
+     50,
+     0.16,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "card",
+     "x": 24,
+     "y": 24,
+     "w": 276,
+     "h": 66,
+     "pad": 14,
+     "html": "<div style=\"display:flex;gap:12px;align-items:center\"><span style=\"flex:none;width:34px;height:34px;border-radius:50%;background:#F1F2F6;color:#151515;display:grid;place-items:center;font:700 13px/1 Inter\">1</span><div><div style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em;margin-bottom:3px\">List every asset</div><div style=\"font:400 11px/1.3 Inter;color:#6B7080\">and whose name is on each one</div></div></div>"
+    },
+    {
+     "type": "card",
+     "x": 24,
+     "y": 102,
+     "w": 276,
+     "h": 66,
+     "pad": 14,
+     "html": "<div style=\"display:flex;gap:12px;align-items:center\"><span style=\"flex:none;width:34px;height:34px;border-radius:50%;background:#F1F2F6;color:#151515;display:grid;place-items:center;font:700 13px/1 Inter\">2</span><div><div style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em;margin-bottom:3px\">Read the contract</div><div style=\"font:400 11px/1.3 Inter;color:#6B7080\">and every invoice you have paid</div></div></div>"
+    },
+    {
+     "type": "card",
+     "x": 24,
+     "y": 180,
+     "w": 276,
+     "h": 66,
+     "pad": 14,
+     "html": "<div style=\"display:flex;gap:12px;align-items:center\"><span style=\"flex:none;width:34px;height:34px;border-radius:50%;background:#2B44FF;color:#fff;display:grid;place-items:center;font:700 13px/1 Inter\">3</span><div><div style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em;margin-bottom:3px\">Open accounts</div><div style=\"font:400 11px/1.3 Inter;color:#6B7080\">registrar, Play Console, Razorpay</div></div></div>"
+    },
+    {
+     "type": "card",
+     "x": 24,
+     "y": 258,
+     "w": 276,
+     "h": 66,
+     "pad": 14,
+     "html": "<div style=\"display:flex;gap:12px;align-items:center\"><span style=\"flex:none;width:34px;height:34px;border-radius:50%;background:#F1F2F6;color:#151515;display:grid;place-items:center;font:700 13px/1 Inter\">4</span><div><div style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em;margin-bottom:3px\">Ask in writing</div><div style=\"font:400 11px/1.3 Inter;color:#6B7080\">for transfers and a student export</div></div></div>"
+    },
+    {
+     "type": "card",
+     "x": 310,
+     "y": 24,
+     "w": 276,
+     "h": 66,
+     "pad": 14,
+     "html": "<div style=\"display:flex;gap:12px;align-items:center\"><span style=\"flex:none;width:34px;height:34px;border-radius:50%;background:#2B44FF;color:#fff;display:grid;place-items:center;font:700 13px/1 Inter\">5</span><div><div style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em;margin-bottom:3px\">Build in your name</div><div style=\"font:400 11px/1.3 Inter;color:#6B7080\">your academy, on a 7-day free trial</div></div></div>"
+    },
+    {
+     "type": "card",
+     "x": 310,
+     "y": 102,
+     "w": 276,
+     "h": 66,
+     "pad": 14,
+     "html": "<div style=\"display:flex;gap:12px;align-items:center\"><span style=\"flex:none;width:34px;height:34px;border-radius:50%;background:#F1F2F6;color:#151515;display:grid;place-items:center;font:700 13px/1 Inter\">6</span><div><div style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em;margin-bottom:3px\">Run both</div><div style=\"font:400 11px/1.3 Inter;color:#6B7080\">and move students in a parallel run</div></div></div>"
+    },
+    {
+     "type": "card",
+     "x": 310,
+     "y": 180,
+     "w": 276,
+     "h": 66,
+     "pad": 14,
+     "html": "<div style=\"display:flex;gap:12px;align-items:center\"><span style=\"flex:none;width:34px;height:34px;border-radius:50%;background:#F1F2F6;color:#151515;display:grid;place-items:center;font:700 13px/1 Inter\">7</span><div><div style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em;margin-bottom:3px\">Point and close</div><div style=\"font:400 11px/1.3 Inter;color:#6B7080\">switch the domain, keep the records</div></div></div>"
+    },
+    {
+     "type": "card",
+     "tone": "dark",
+     "x": 310,
+     "y": 258,
+     "w": 276,
+     "h": 66,
+     "pad": 14,
+     "html": "<div style=\"display:flex;align-items:center;justify-content:space-between;height:100%\"><span style=\"font:500 9.5px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)\">Result</span><span style=\"font:700 16px/1 Inter;letter-spacing:-.02em\">All in <span style=\"color:#7C8CFF\">your name.</span></span></div>"
+    }
+   ]
+  },
+  {
+   "name": "plans",
+   "h": 296,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/plan-picker-yearly",
+     "crop": [
+      455,
+      212,
+      1020,
+      330
+     ],
+     "x": 22,
+     "y": 46,
+     "w": 566
+    },
+    {
+     "type": "window",
+     "src": "studio/plan-picker-yearly",
+     "crop": [
+      1204,
+      125,
+      272,
+      62
+     ],
+     "chrome": false,
+     "x": 398,
+     "y": 18,
+     "w": 178,
+     "z": 2,
+     "style": "border-radius:16px"
+    },
+    {
+     "type": "pill",
+     "text": "7-day free trial, no card",
+     "x": 30,
+     "y": 22,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  }
+ ]
+}

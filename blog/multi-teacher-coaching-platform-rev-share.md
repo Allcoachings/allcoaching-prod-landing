@@ -41,7 +41,7 @@ Fixed cost Rises with teacher count ₹3,999–₹7,999 a month, or ₹6,999–�
 
 Fee on sales Varies 0% monthly; 10%, 7.5% or 5% yearly Monthly suits steady sales; yearly suits uneven ones
 
-Teacher seats Billed per seat 3, 5 or 7 included by plan Know your seat needs before choosing
+Teacher seats Billed per seat 1–5 yearly, 5–20 monthly, by plan Know your seat needs before choosing
 
 Slow season Still charged in full Monthly: stop any month. Yearly: fee per sale only on sales Cost should track revenue
 
@@ -101,7 +101,7 @@ Step 02
 
 ### Add each teacher with a separate login
 
-Give each faculty member their own login under the institute brand, within your plan's seats (3, 5 or 7), so teachers manage their own work without sharing one account.
+Give each faculty member their own login under the institute brand, within your plan's seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly), so teachers manage their own work without sharing one account.
 
 3
 
@@ -192,7 +192,7 @@ Get Started
 
 Run your faculty under one brand — from ₹3,999 a month or ₹6,999 a year.
 
-Set up your branded studio on AllCoaching and add your teachers under one institute brand — 3, 5 or 7 seats by plan. Course hosting, live classes, UPI and card payments, a student CRM and a marketplace listing. 0% commission on every monthly plan, or a yearly plan with a 10%, 7.5% or 5% fee per sale. No per-teacher fee.
+Set up your branded studio on AllCoaching and add your teachers under one institute brand — 1, 3 or 5 seats on yearly plans, 5, 10 or 20 on monthly. Course hosting, live classes, UPI and card payments, a student CRM and a marketplace listing. 0% commission on every monthly plan, or a yearly plan with a 10%, 7.5% or 5% fee per sale. No per-teacher fee.
 
 [Launch your institute studio](https://studio.allcoaching.in/) [See the plans](https://allcoaching.in/pricing)
 
@@ -218,7 +218,7 @@ Term
 
 ### Multi-Teacher Institute Support
 
-One branded studio that carries separate logins for each teacher, with individual content management and batch ownership under a single institute brand. **On AllCoaching it is included on every plan, with 3, 5 or 7 team seats and no per-teacher fee.**
+One branded studio that carries separate logins for each teacher, with individual content management and batch ownership under a single institute brand. **On AllCoaching it is included on every plan, with 1, 3 or 5 team seats on yearly plans and 5, 10 or 20 on monthly, and no per-teacher fee.**
 
 Term
 
@@ -256,7 +256,7 @@ FAQ
 
 **What is a multi-teacher coaching platform on revenue share?**
 
-It is a platform where a coaching institute runs several teachers under one branded studio and pays by plan or by sale rather than per teacher seat. **On AllCoaching the institute pays from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale on yearly Starter, keeping 100% or 90%**, with separate teacher logins and batch ownership on every plan (3, 5 or 7 seats). The pricing tracks the plan and sales, not the number of logins.
+It is a platform where a coaching institute runs several teachers under one branded studio and pays by plan or by sale rather than per teacher seat. **On AllCoaching the institute pays from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale on yearly Starter, keeping 100% or 90%**, with separate teacher logins and batch ownership on every plan (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). The pricing tracks the plan and sales, not the number of logins.
 
 **Is revenue share or subscription better for an institute with 5 or more teachers?**
 
@@ -276,7 +276,7 @@ Multi-teacher support is included on every plan — separate teacher logins, ind
 
 **How much does a multi-teacher coaching platform cost?**
 
-On AllCoaching it is from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale, with team seats included and no per-teacher fee. **By contrast, a self-built or white-label app can run several lakh in Year 1, and a per-seat subscription platform bills a fixed fee that grows with teacher count** regardless of how much each teacher earns. Once the institute sells steadily, monthly plans (₹3,999, ₹5,999 or ₹7,999 a month, with 3, 5 or 7 seats) charge a flat fee with 0% commission; below about ₹4 lakh of yearly sales yearly Starter usually suits the institute best, above that a monthly plan usually leaves the institute more (illustrative, before GST).
+On AllCoaching it is from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale, with team seats included and no per-teacher fee. **By contrast, a self-built or white-label app can run several lakh in Year 1, and a per-seat subscription platform bills a fixed fee that grows with teacher count** regardless of how much each teacher earns. Once the institute sells steadily, monthly plans (₹3,999, ₹5,999 or ₹7,999 a month, with 5, 10 or 20 seats) charge a flat fee with 0% commission; below about ₹4 lakh of yearly sales yearly Starter usually suits the institute best, above that a monthly plan usually leaves the institute more (illustrative, before GST).
 
 **Can each teacher manage their own batches and content?**
 
@@ -284,7 +284,7 @@ Yes. Multi-teacher institute support gives each teacher a separate login with in
 
 **What happens when I add a teacher who has not started earning yet?**
 
-Within your plan's seats (3, 5 or 7), adding a teacher does not raise the bill, and on a yearly plan a teacher who has not sold yet adds no fee per sale. **Beyond your seats, you move up a plan — still not a per-teacher charge.**
+Within your plan's seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly), adding a teacher does not raise the bill, and on a yearly plan a teacher who has not sold yet adds no fee per sale. **Beyond your seats, you move up a plan — still not a per-teacher charge.**
 
 **Can students discover individual teachers, or only the institute?**
 

@@ -100,7 +100,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom and UPI checkout. Institutes add separate teacher logins (3, 5 or 7 team seats by plan) and batch ownership in the same studio.
+An academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom and UPI checkout. Institutes add separate teacher logins (1, 3 or 5 team seats on yearly plans, 5, 10 or 20 on monthly) and batch ownership in the same studio.
 
 Published price
 
@@ -375,7 +375,7 @@ A solo educator teaches and sells their own courses; an institute runs several t
 
 **Can the same platform serve both solo educators and institutes?**
 
-Yes, if it lets you start alone and add teachers and batches later without moving students. AllCoaching includes separate teacher logins on every plan: 3, 5 or 7 team seats on Starter, Growth or Pro.
+Yes, if it lets you start alone and add teachers and batches later without moving students. AllCoaching includes separate teacher logins on every plan: 1, 3 or 5 team seats on yearly Starter, Growth or Pro, and 5, 10 or 20 on monthly.
 
 **When should a solo educator move to an institute setup?**
 
