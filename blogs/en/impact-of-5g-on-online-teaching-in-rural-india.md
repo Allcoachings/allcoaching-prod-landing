@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blogs/en/impact-of-5g-on-online-teaching-in-rural-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — the impact of 5G on rural online teaching, in six facts:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 33 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+5G & Rural Reach · Fixed Wireless · The Digital Divide · Low-Bandwidth Design
+
+## Key takeaways
 
 - **5G improves the connection, not the whole stack.** Where it reaches, it delivers low-latency live classes, buffer-free HD video, and fixed wireless broadband — real gains that change the pipe, not the barriers around it.
 - **Bandwidth was never the only bottleneck.** Device cost, deep-rural coverage lag, unreliable power, digital literacy, and English-only content keep rural students offline regardless of network speed.
@@ -12,14 +22,6 @@ Source: https://allcoaching.in/blogs/en/impact-of-5g-on-online-teaching-in-rural
 - **Fixed Wireless Access is 5G's most useful rural gift.** FWA brings shareable broadband to homes and schools fibre never reached, attacking the last-mile problem directly — more than a single phone on mobile data ever could.
 - **Design low-bandwidth-first, vernacular, offline-tolerant.** Build for the worst connection and modest device your students have — adaptive bitrate, downloads, regional languages — and let 5G simply make it smoother where it exists.
 - **Discovery is the bottleneck no network fixes.** A rural student must find a teacher who teaches their syllabus, in their language, at a price they can afford. That is a distribution problem — which is why reach belongs inside an ecosystem.
-
-Where we are · 2026
-
-**AllCoaching is an LMS you build yourself** — drag and drop your courses, tests, notes and live classes, then make it your brand with your own domain, logo and Android app (iOS app on Growth and Pro, after 30 days). 500+ educators across India already sell through it. Every plan starts with a 7-day free trial, and the price is on the page before you sign up.
-
-[Start your 7-day free trial](https://studio.allcoaching.in/) No card needed · 0% commission on every monthly plan, from ₹3,999 · Yearly from ₹6,999
-
-Section 01
 
 ## The real question is access, not speed.
 
@@ -37,11 +39,7 @@ Strategic Definition
 
 In our experience talking to rural educators in 2026, the pattern is consistent: where students drop off, the cause is almost never a network too slow for a well-designed lesson — it is a phone too modest for a heavy app, a language barrier, a power cut, or simply never having found the right teacher at all. The reframe from "faster network" to "reachable education" is the whole subject of this guide, and it is both more sobering and more actionable than the 5G headline implies.
 
-A faster connection to content a student cannot afford, cannot find, or cannot understand in their own language teaches exactly as many students as no connection at all. The network is the easiest part of rural education to upgrade, and the least likely to have been the thing that was broken.
-
-· · ·
-
-Section 02
+> A faster connection to content a student cannot afford, cannot find, or cannot understand in their own language teaches exactly as many students as no connection at all. The network is the easiest part of rural education to upgrade, and the least likely to have been the thing that was broken.
 
 ## What 5G genuinely changes — five real wins.
 
@@ -99,10 +97,6 @@ The extra bandwidth makes content that was too heavy for rural delivery practica
 
 These five are real, and an honest case for 5G in rural education rests on them. But notice what they have in common: every one is an improvement to the connection, conditional on a student already possessing everything else in the chain. **5G makes a good lesson arrive faster and smoother — it does not make the lesson affordable, understandable, or findable.** That is the boundary between what 5G changes and what it cannot touch, and it is where the next section lives. The educators who benefit most from these wins are the ones who built teaching that works without them first — the kind of [future-ready delivery that adapts to the student's conditions](https://allcoaching.in/blogs/en/future-ready-features-for-online-teaching-apps) rather than demanding the newest network.
 
-· · ·
-
-Section 03
-
 ## What 5G does NOT fix — the constraints that remain.
 
 For every genuine win, there is a barrier 5G leaves exactly where it found it. These are the constraints that actually determine whether a rural student learns, and a network upgrade touches none of them directly. Naming them is not pessimism — it is the only way to spend effort where it changes an outcome.
@@ -119,57 +113,37 @@ Not necessarily — coverage is only the first of several conditions that all ha
 
 The synthesis is uncomfortable but clarifying: **5G removes the bandwidth excuse and, in doing so, exposes how little of the rural education problem was ever about bandwidth.** The binding constraints — affordable devices, reliable power, digital literacy, vernacular low-bandwidth content, and a findable teacher — sit entirely outside the network. An educator, government programme, or NGO that pours its energy into celebrating coverage while ignoring these will have built a faster road to the same closed door. The work that actually moves rural access is unglamorous: design cheap, design vernacular, design offline-tolerant, and work on discovery — how rural students will actually find you (see [what actually brings students](https://allcoaching.in/blogs/en/free-coaching-app-for-tutors-with-student-traffic)).
 
-· · ·
-
-Section 04
-
 ## 5G vs 4G vs FWA vs offline-first — scorecard.
 
 There is no single "the network" in rural India — there are several delivery realities a student might be on, with very different economics and reach. A property-by-property scorecard across 5G mobile, 4G mobile (the workhorse), Fixed Wireless Access, and offline-first delivery (downloads for use without a live connection). For rural reach, the verdict is clear: **design for 4G and offline-first as the baseline, treat FWA as the best shared-access bridge, and let 5G be the upgrade that smooths everything where it exists.**
 
-Property 5G mobile ★ 4G / offline-first Fixed Wireless Access
-
-Rural availability Partial, growing Widest today Expanding
-
-Device needed 5G phone (costlier) Existing 4G phone Any device via receiver
-
-Live-class quality Best Good if adaptive Good, shareable
-
-Works when offline No Yes, by design No
-
-Shared access Per-device Per-device Home / centre for many
-
-Right role for rural Upgrade layer Design baseline Last-mile bridge
+| Property | 5G mobile | ★ 4G / offline-first | Fixed Wireless Access |
+| --- | --- | --- | --- |
+| Rural availability | Partial, growing | Widest today | Expanding |
+| Device needed | 5G phone (costlier) | Existing 4G phone | Any device via receiver |
+| Live-class quality | Best | Good if adaptive | Good, shareable |
+| Works when offline | No | Yes, by design | No |
+| Shared access | Per-device | Per-device | Home / centre for many |
+| Right role for rural | Upgrade layer | Design baseline | Last-mile bridge |
 
 The scorecard isolates the real choice. 5G wins on raw quality and loses on availability and device cost — which is why it is the upgrade, not the baseline. 4G with offline-first design wins on reach: it runs on the phone the rural student already owns, works through dead zones and power cuts via downloads, and delivers excellent learning when content is built to adapt. Fixed Wireless Access is the standout bridge, turning a tower into shareable home or village broadband. The pragmatic rural stack is therefore offline-tolerant 4G as the floor, FWA where a shared connection helps, and 5G as the accelerant for those who have it — precisely the inverse of a 5G-first plan. This is the same "design for the device and conditions the audience actually has" discipline that separates real reach from theatre across [the platform choices educators face at every stage](https://allcoaching.in/blogs/en/best-platforms-for-individual-course-creators-vs-institutes).
 
-"We're 5G-ready" is the rural-edtech version of building a showroom no one in the village can enter. If a teaching experience requires the newest network and a new phone to work at all, it has quietly decided that the students who most need online education are not its audience.
-
-· · ·
-
-Section 05
+> "We're 5G-ready" is the rural-edtech version of building a showroom no one in the village can enter. If a teaching experience requires the newest network and a new phone to work at all, it has quietly decided that the students who most need online education are not its audience.
 
 ## The infrastructure reality of rural India.
 
 Whatever 5G achieves in a connected city, its impact in a village is bounded by four ground realities that no slide deck can wish away. Ignoring them is how programmes build for a rural India that exists in projections; naming them is how you build for the one that exists now.
 
-Reality The situation on the ground What it rules out ★ The workaround
-
-Coverage gap Deep-rural 5G lags years 5G-dependent design 4G baseline + FWA where present
-
-Device penetration Entry-level, shared 4G phones Heavy apps, 5G-only features Lightweight, low-end-Android-first
-
-Power reliability Intermittent electricity Always-online live-only model Offline downloads, resumable
-
-Data & language Cost-conscious, vernacular need English-only, heavy streaming Adaptive bitrate + regional languages
+| Reality | The situation on the ground | What it rules out | ★ The workaround |
+| --- | --- | --- | --- |
+| Coverage gap | Deep-rural 5G lags years | 5G-dependent design | 4G baseline + FWA where present |
+| Device penetration | Entry-level, shared 4G phones | Heavy apps, 5G-only features | Lightweight, low-end-Android-first |
+| Power reliability | Intermittent electricity | Always-online live-only model | Offline downloads, resumable |
+| Data & language | Cost-conscious, vernacular need | English-only, heavy streaming | Adaptive bitrate + regional languages |
 
 The second reality — device penetration — is the one most often confused with coverage, and the confusion is consequential. Coverage is where a signal exists; penetration is how many people can actually use it on a capable device — and rural 5G can have rising coverage while penetration stays low, because the handset remains unaffordable. A village inside a 5G footprint is not a village of 5G users. The same gap appears with power: a region can be covered and yet a student's device sits dead through the evening study hours because the electricity did not hold. These are not edge cases; they are the default texture of rural infrastructure, and a design that assumes coverage equals usable, always-on access will reach a fraction of its intended students.
 
 The fourth reality binds the rest together. Even with a signal and a charged device, a rural student priced-sensitive about data and most comfortable in a regional language is poorly served by heavy, English-only, always-streaming content. The workaround is not exotic — it is **adaptive-bitrate video that drops to low resolution or audio, downloadable lessons that survive a dead zone or a power cut, lightweight pages, and content in Hindi and regional languages** — but it has to be designed in deliberately, because the default of most online content is the opposite. Government efforts like BharatNet and the spread of Fixed Wireless Access are steadily improving the connectivity floor; the educator's job is to meet that improving floor with teaching built for the conditions, not against them. This is the same hard-won discipline behind every serious attempt to [move offline coaching online without leaving students behind](https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost).
-
-· · ·
-
-Section 06
 
 ## The distribution truth — a fast pipe to nothing.
 
@@ -187,10 +161,6 @@ No — better connectivity makes good teaching reachable, but it does not make i
 
 None of this argues against 5G or rural connectivity — it argues for sequence and for context. **Welcome every improvement to the pipe; but put the teaching inside an ecosystem that makes it affordable, understandable, and findable, because those are what convert a connection into a learner.** The programmes and educators who genuinely move rural numbers in 2026 treat the network as one input and distribution as the lever — not the reverse. Build for the rural conditions, then make the teaching discoverable to the students living in them. This is also why so many educators are reconsidering [where their reach and effort actually compound](https://allcoaching.in/blogs/en/why-educators-are-leaving-subscription-platforms).
 
-· · ·
-
-Section 07
-
 ## What 5G in rural teaching is NOT — three honest concessions.
 
 An honest piece names the limits of its own subject. 5G is a genuine advance for rural connectivity, but three concessions keep the enthusiasm in proportion — and keep a programme from mistaking a network upgrade for an education strategy:
@@ -206,10 +176,6 @@ Question Often Asked
 ### Is 5G the most important factor for the future of rural online education?
 
 No — it is one important factor, but not the decisive one, and treating it as decisive misallocates effort. The factors that most determine rural educational outcomes are affordable devices, content in regional languages designed for modest connections, reliable enough power and connectivity, digital literacy, and discovery that connects a learner to the right teacher. 5G improves connectivity, which helps several of these indirectly, but it cannot by itself deliver any of the others. The future of rural online education will be decided less by which generation of network reaches a village and more by whether the teaching reaching that village is cheap enough, understandable enough, resilient enough, and findable enough to be used. Network progress is welcome; it is not the lever that moves the outcome on its own.
-
-· · ·
-
-Section 08
 
 ## Decision framework — design for the real network.
 
@@ -247,43 +213,15 @@ Eight diagnostic prompts. If most of your answers point to "design for the condi
 
 **Either — but first, solve discovery**However good your rural-ready content, its reach is capped by whether students can find you. [Being discoverable on a platform with traffic and in AI search](https://allcoaching.in/blogs/en/how-to-optimize-coaching-website-for-ai-agents) decides whether any of this is seen.
 
-· · ·
-
-Section 09
-
 ## Playbook — make your teaching rural-ready in 30 days.
 
 If you want your teaching to reach rural students — and 5G is a tailwind, not a prerequisite — here is the concrete sequence to make one course rural-ready without waiting for any network to arrive. Three phases, about thirty days, designed for the hardest conditions first.
 
-1
-
-Days 1-7 · Design for the lowest common device & network
-
-### Build for the entry-level phone on a weak connection — and test it there.
-
-Assume your rural student is on a shared, entry-level or mid-range Android over weak 4G or intermittent connectivity, not 5G. Make your video adaptive so it drops to low bitrate or audio, keep pages and files light, and provide downloadable lessons and notes for offline study. Then do the step most skip: test the real experience on an actual low-end phone over a throttled connection, not on a fast desktop, to confirm it works for the student you are trying to reach. If it fails there, it fails where it matters.
-
-2
-
-Days 8-21 · Add vernacular & offline-tolerant delivery
-
-### Make it speak the student's language — and survive a dead zone.
-
-Offer the course in the regional language of your target rural audience, not only English, and keep the interface simple for varying digital literacy. Ensure the core learning — lectures, notes, practice — works without a constant live connection, using downloads and lightweight formats so a power cut or a dead zone does not end the lesson. Where 5G or Fixed Wireless Access is available it will make all of this smoother, but the design must stand on its own at the worst connection your students have, not the best.
-
-3
-
-Days 22-30 · Ship inside a platform with rural discovery & measure
-
-### Publish where rural learners can actually find you, then measure reach.
-
-Publish the rural-ready course on a platform that connects rural learners searching by subject, exam, and language to teachers who offer it — because discovery, not bandwidth, is the bottleneck a network upgrade cannot fix. Measure who actually enrols and completes from rural locations, and whether the low-bandwidth, vernacular design reduced drop-off. Keep and extend the approach only if it measurably widens reach, and let distribution and results — not the arrival of a faster network — decide what you build next.
+1. **Days 1-7 · Design for the lowest common device & network. Build for the entry-level phone on a weak connection — and test it there.** Assume your rural student is on a shared, entry-level or mid-range Android over weak 4G or intermittent connectivity, not 5G. Make your video adaptive so it drops to low bitrate or audio, keep pages and files light, and provide downloadable lessons and notes for offline study. Then do the step most skip: test the real experience on an actual low-end phone over a throttled connection, not on a fast desktop, to confirm it works for the student you are trying to reach. If it fails there, it fails where it matters.
+2. **Days 8-21 · Add vernacular & offline-tolerant delivery. Make it speak the student's language — and survive a dead zone.** Offer the course in the regional language of your target rural audience, not only English, and keep the interface simple for varying digital literacy. Ensure the core learning — lectures, notes, practice — works without a constant live connection, using downloads and lightweight formats so a power cut or a dead zone does not end the lesson. Where 5G or Fixed Wireless Access is available it will make all of this smoother, but the design must stand on its own at the worst connection your students have, not the best.
+3. **Days 22-30 · Ship inside a platform with rural discovery & measure. Publish where rural learners can actually find you, then measure reach.** Publish the rural-ready course on a platform that connects rural learners searching by subject, exam, and language to teachers who offer it — because discovery, not bandwidth, is the bottleneck a network upgrade cannot fix. Measure who actually enrols and completes from rural locations, and whether the low-bandwidth, vernacular design reduced drop-off. Keep and extend the approach only if it measurably widens reach, and let distribution and results — not the arrival of a faster network — decide what you build next.
 
 Honest concession The 30-day timeline assumes you deliver through a platform that already handles video hosting, streaming and payments, so you are not building that infrastructure yourself. Before you rely on any platform for rural students, test it yourself on a slow connection and a modest phone, and check whether it offers the low-bandwidth options and downloads your students need. Discovery is still your job: no platform can promise you a rural audience, so plan how students in your region will find you.
-
-· · ·
-
-Strategic Conclusion
 
 ## The impact of 5G — structural answer.
 
@@ -299,133 +237,68 @@ The practical step is modest and within reach today, with or without 5G. Design 
 
 2026 is not the year a network upgrade closed the rural education gap, and no single generation of network ever will. The educators and programmes who genuinely reach rural India are not the ones waiting for 5G to arrive — they are the ones teaching well, cheaply, and in the right language, on the device and connection the village student already has, inside a platform that lets that student find them. Use 5G as the tailwind it is. Build for access, not speed. That is what the impact of 5G on rural online teaching actually means.
 
-"A signal at the tower is not a student in a classroom. Between the two lies everything that actually matters — a phone the family can afford, power that holds, a lesson in a language the child reads, and a teacher they can find. Build a faster network and you have moved the easiest of those. Build for the rest, and the network becomes a gift rather than an excuse. Speed was never the thing standing between a village and an education. Access was."
+Build your own academy. Try it free for 7 days.
 
-— Amit Ratan, Founder & CEO, AllCoaching
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-About the Author
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-Amit Ratan
+No card needed · Cancel anytime in the trial · Export your data any time
 
-Founder & CEO, AllCoaching
+Why educators choose AllCoaching
 
-"I am wary of any pitch that tells a village its problems will be solved by the next upgrade. 5G is the latest version of that promise — genuinely useful, and genuinely oversold. A rural student does not stay out of school because their network is 4G instead of 5G; they stay out because the phone is shared, the power is unreliable, the content is in a language they do not read, and no one they can afford is teaching what they need. Educators reach that student by teaching on the device and connection they actually have, in their language. The network is the easy part."
+## Build it yourself. Own it fully.
 
-Amit Ratan is the founder and CEO of AllCoaching, where Indian educators build their own online academy. He has spent over a decade watching educators and programmes get sold technology for problems they do not have, and building infrastructure that solves the problems they actually do. AllCoaching is built on the conviction that reach should be designed for the device and connection a student already owns, that vernacular and offline-tolerant delivery is non-negotiable for rural India, and that the discovery which connects a learner to the right teacher is something a platform must supply — because no network speed will.
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Get Started
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Reach the rural student on the phone and connection they already have.
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-The fastest way to reach rural India is not to wait for 5G — it is to design for the phone and connection a rural student has today. Build your academy on AllCoaching with a 7-day free trial (no card): video (including YouTube in your own branded player), live classes, PDF notes and tests in Hindi or your language, on your own website and Android app, with a listing on the AllCoaching marketplace app. Then choose monthly from ₹3,999 at 0% commission or yearly Starter at ₹6,999 + 10% per sale. A faster network simply makes the same experience smoother.
+## Glossary
 
-[Start your 7-day free trial](https://studio.allcoaching.in/) [Talk to the team](https://allcoaching.in/contact)
-
-Low-bandwidth-first · Works on 4G · Vernacular & offline · Built-in rural discovery
-
-References
-
-## References & sources.
-
-1. Telecom Regulatory Authority of India (TRAI) — telecom, broadband, and rural/urban subscription data and reports. [trai.gov.in](https://www.trai.gov.in/)
-2. Department of Telecommunications, Government of India — BharatNet rural broadband programme. [dot.gov.in](https://www.dot.gov.in/)
-3. Ministry of Education, Government of India — National Education Policy 2020, on technology, equity, and access in education. [education.gov.in](https://www.education.gov.in/)
-
-Glossary
-
-## Key terms — from this guide.
-
-Term
-
-### 5G
+5G
 
 The **fifth generation of mobile network technology**, offering higher speed, greater capacity, and much lower latency than 4G. For education it improves the quality of the connection where it reaches, but does not by itself address device cost, coverage, or content.
 
-Term
-
-### Latency
+Latency
 
 The **delay between sending and receiving data** over a network. Low latency is what makes live, two-way interaction feel real-time; high latency breaks the responsiveness of live online classes.
 
-Term
-
-### Bandwidth vs Throughput
+Bandwidth vs Throughput
 
 **Bandwidth is the maximum capacity of a connection; throughput is the real data rate actually achieved**, which is usually lower. A rural connection may be advertised as fast yet deliver low throughput in practice.
 
-Term
-
-### Fixed Wireless Access (FWA)
+Fixed Wireless Access (FWA)
 
 **Broadband delivered to a home or school over a mobile network instead of fibre or cable**, via a small receiver. It bridges the rural last mile far faster than laying physical lines.
 
-Term
-
-### Digital Divide
+Digital Divide
 
 The **gap between those who have effective access to digital technology and those who do not**. It is made of stacked barriers — connectivity, device, affordability, literacy, and content — not connectivity alone.
 
-Term
-
-### Low-Bandwidth-First Design
+Low-Bandwidth-First Design
 
 **Designing learning content to work well on slow, intermittent connections and modest devices** — adaptive bitrate, downloads for offline study, lightweight pages — and to simply run smoother where the network is fast.
 
-Term
-
-### Coverage vs Penetration
+Coverage vs Penetration
 
 **Coverage is where a network signal is available; penetration is how many people actually use it on a capable device**. Rural 5G can have growing coverage but low penetration because devices remain unaffordable.
 
-Term
-
-### Vernacular Content
+Vernacular Content
 
 **Learning content produced in Hindi and India's regional languages** rather than only English. It is essential for rural reach, where English-only material excludes most learners regardless of network speed.
 
-Term
-
-### Last-Mile Connectivity
+Last-Mile Connectivity
 
 The **final link that connects a network to the individual home, school, or student**. It is the hardest and most expensive part of rural connectivity, and the part Fixed Wireless Access most directly helps solve.
 
-More from AllCoaching Blog
-
-## Continue reading
-
-Future of Learning · 2026
-
-### Future-Ready Features for Online Teaching Apps
-
-Which next-generation features actually matter — and which are demos in search of a need.
-
-By Amit Ratan 19 min read
-
-Read guide
-
-Distribution · 2026
-
-### Free Coaching App for Tutors with Student Traffic
-
-Why distribution — not another empty app — is the thing rural and urban educators actually need.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-AI & Search · 2026
-
-### How AI Search Will Change Student-Teacher Discovery
-
-Why discovery is moving from search results to AI recommendations — and how educators stay visible.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-FAQ
-
-## Frequently Asked Questions
+## Frequently asked questions
 
 **What is the impact of 5G on online teaching in rural India?**
 
@@ -466,3 +339,15 @@ Educators should design for the lowest common denominator of device and network,
 **How can an educator reach rural students online?**
 
 By designing for the device and network students actually have: short videos, downloadable PDF notes, live classes that work on 4G, and teaching in Hindi or the local language. Test every course on an entry-level Android phone over a weak connection. Then solve discovery: share through WhatsApp groups, YouTube and local schools, and list where learners search by subject, exam and language — on AllCoaching every plan includes a marketplace listing as an extra channel, not a guarantee — so the focus stays on teaching and being found, while the platform handles the device, bandwidth, language, and distribution realities of rural India.
+
+## Sources
+
+1. Telecom Regulatory Authority of India (TRAI) — telecom, broadband, and rural/urban subscription data and reports. [trai.gov.in](https://www.trai.gov.in/)
+2. Department of Telecommunications, Government of India — BharatNet rural broadband programme. [dot.gov.in](https://www.dot.gov.in/)
+3. Ministry of Education, Government of India — National Education Policy 2020, on technology, equity, and access in education. [education.gov.in](https://www.education.gov.in/)
+
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
+
+Founder & CEO, AllCoaching
+
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

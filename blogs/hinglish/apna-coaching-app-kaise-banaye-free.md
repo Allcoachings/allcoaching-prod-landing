@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blogs/hinglish/apna-coaching-app-kaise-banaye-free · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — the entire guide in six facts:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 26 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+Apna coaching app kaise banaye free in 2026? Honest Hinglish mega guide — 3 real paths (DIY, white-label SaaS, apni academy ready platform par), the hidden costs most educators don't see, and how AllCoaching gives full app infrastructure after a 7-day free trial, from ₹3,999/month at 0% commission or ₹6,999/year + 10%.
+
+## Key takeaways
 
 - 2026 me poori tarah free coaching app (hosting, payments, apps ke saath) koi serious platform nahi deta, par 7 din free trial par bina card ke banana shuru kar sakte hain. AllCoaching jaise self-serve LMS full app infrastructure — branded studio, course hosting, live classes, payments, student records, marketplace listing — monthly ₹3,999 se ya yearly ₹6,999 se deti hai. Starter par 10% fee (90% educator ko); har monthly plan par 0% commission (100% educator ko).
 - **3 real paths hain coaching app banane ke — aur teeno ki economics alag hai.** DIY (Flutter/hire developer) = mahino ka kaam aur agency quote par kaafi kharcha. White-label SaaS (Classplus/Teachmint type) = vendor ka plan, aur sales fee, GST, renewal jaise sawaal (Classplus ₹29,999 saal listed karta hai; Teachmint price publish nahi karta). Self-serve LMS (AllCoaching) = monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10% fee per sale.
@@ -13,19 +23,9 @@ Source: https://allcoaching.in/blogs/hinglish/apna-coaching-app-kaise-banaye-fre
 - **7 infrastructure layers jo har coaching app me chahiye:** live class server, video hosting, payment gateway, student CRM, fee management, marketing/discovery surface, aur GST invoicing. Alag-alag assemble karne par har layer ka alag bill aur maintenance aata hai. AllCoaching ka har plan inme se zyaadatar layers ek saath deta hai.
 - **har monthly plan par 0% commission — educator 100% revenue rakhta hai, aur monthly plan kisi bhi mahine rok sakte hain.** Starter par 10% platform fee sirf paid sales par lagti hai (90% aapka). Har plan 7 din ke free trial se shuru hota hai; Starter saal me ek baar renew hota hai, Growth aur Pro mahine ke hisaab se.
 
-Watch the 4-minute demo
-
-Build Your Own LMS in a Few Clicks | Website & App | AllCoaching Demo 2026 AllCoaching · YouTube
-
-Hum abhi kahan hain · 2026
-
-**AllCoaching ek LMS hai jo aap khud banate hain** — courses, tests, notes aur live classes drag-and-drop karein, phir apne domain, logo aur Android app (iOS app Growth aur Pro par, 30 din ke baad) ke saath ise apna brand banayein. India bhar me 500+ educators already isse courses bech rahe hain. Har plan 7 din ke free trial se shuru hota hai, aur price signup se pehle page par likha hai.
-
-[7 din free try karein](https://studio.allcoaching.in/) Card nahi chahiye · Har monthly plan par 0% commission, ₹3,999 se · Yearly ₹6,999/saal se
-
-Section 01
-
 ## "Free" ka asli matlab — aur 3 honest paths.
+
+Build Your Own LMS in a Few Clicks | Website & App | AllCoaching Demo 2026 · AllCoaching on YouTube
 
 "Apna coaching app kaise banaye free?" — yeh sawal bahut se Indian educators Google par poochhte hain. Aur sawal galat nahi hai. Galat sirf yeh hai ki jab aap iska answer dhundhte hain, aapko teen tarah ke jawab milte hain, aur teeno me se ek bhi **poori honesty se nahi diya gaya**.
 
@@ -41,11 +41,7 @@ Asal me "free" coaching app ka matlab hota hai: shuru karne ke liye card nahi, s
 
 2026 ka [app-fatigue pattern](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) consistent hai — **educators jo DIY route ya white-label route lete hain woh Phase 2 me ruk jaate hain**. App ban gayi, lekin students aaye nahi. Kyunki "app banana" problem ka chhota hissa hai. Bada hissa — students kahaan se aayenge — har route me aapko khud solve karna hota hai. Marketplace listing ek extra channel deti hai, par main kaam aapke content aur audience ka hai.
 
-Aapko app banani nahi hai. Aapko ek system banana hai — teaching + payments + discovery — jo automatically chalein. App us system ka ek surface hai, problem nahi.
-
-· · ·
-
-Section 02
+> Aapko app banani nahi hai. Aapko ek system banana hai — teaching + payments + discovery — jo automatically chalein. App us system ka ek surface hai, problem nahi.
 
 ## Path 1 · DIY — the 6-month timesink.
 
@@ -67,11 +63,7 @@ Theoretically yes — agar aapke pass 6-12 months full-time hain aur software en
 
 DIY ke liye sirf ek scenario justified hai — aap large coaching institute hain (5,000+ students), aapke pass dedicated tech team hai, aur aapko absolute customization chahiye. Solo educator ya 50-500 student institutes ke liye yeh route aam taur par bahut mehenga aur dheema padta hai. [White-label coaching app development cost India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india) guide me iss math ka line-by-line breakdown hai.
 
-"Mai khud app banwa lunga" wala thought bahut se educators ka pehla sapna hota hai. Aur aksar wahi sabse mehenga mod bhi ban jaata hai.
-
-· · ·
-
-Section 03
+> "Mai khud app banwa lunga" wala thought bahut se educators ka pehla sapna hota hai. Aur aksar wahi sabse mehenga mod bhi ban jaata hai.
 
 ## Path 2 · White-label SaaS — hidden costs ka sawal.
 
@@ -101,12 +93,6 @@ Kaun si lines poochhni hain? Pehla — setup ya migration fee. Doosra — custom
 
 Isliye har quote ko same sales level par jod kar compare kariye. [Best zero-commission teaching platform India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india) me iss hidden cost analysis ka detailed financial decomposition diya gaya hai.
 
-The honest pattern. Headline price aur saal ka poora kharcha alag ho sakte hain. Isme kuch galat nahi, par signup se pehle poora total dekhna aapki zimmedari hai.
-
-· · ·
-
-Section 04
-
 ## Path 3 · Self-serve LMS — production-ready, ₹6,999/saal se.
 
 Teesra raasta sabse naya hai aur sabse misunderstood. Self-serve LMS woh model hai jaha har educator apna branded studio khud banata hai, aur courses ek shared marketplace app par bhi list ho sakte hain. AllCoaching ek self-serve LMS hai jisme educator apni branded academy khud banata hai, saath me AllCoaching marketplace app par listing bhi milti hai. Architecture ki teen baatein important hain:
@@ -124,10 +110,6 @@ Strategic Definition
 Multi-educator platform jaha har educator ka apna branded studio hota hai aur courses ek shared marketplace app par bhi list ho sakte hain. **AllCoaching ek self-serve LMS hai jisme educator apni branded academy khud banata hai, saath me AllCoaching marketplace app par listing bhi milti hai** — combining the branding advantages of white-label apps with an extra discovery channel. From ₹3,999/mo or ₹6,999/yr, 0% commission on every monthly plan, monthly plans stop any month. (Full glossary entry: see below.)
 
 Yeh model isliye kaam ka hai kyunki bahut saare isolated personal apps ban gaye hain aur students "app fatigue" face kar rahe hain. Ek shared marketplace jaha educators discoverable hain, student ke liye comparison-friendly hai, aur educator ke liye ek extra channel. [EdTech marketplace India app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) me iss thesis ka full architectural analysis hai.
-
-· · ·
-
-Section 05
 
 ## 7 infrastructure layers jo har coaching app ko chahiye.
 
@@ -174,10 +156,6 @@ Yeh saat layers ko ek-ek karke unpack karte hain:
 7. **GST + invoicing.** India me coaching services par 18% GST applicable hai (specific exemptions ke alawa). Invoicing aur GST filing ke liye CA ki madad lagti hai. Apni GST position apne CA se confirm karein; AllCoaching par har payment ka record ek jagah milta hai.
 
 Alag-alag tools jodne ka total aapke quotes par depend karta hai. AllCoaching ke har plan me zyaadatar layers built-in milti hain — monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10%. Yeh sirf cost ki baat nahi — time ki bhi hai. DIY route me yeh layers wire karne me mahine lagte hain; AllCoaching par studio kuch clicks me set hota hai.
-
-· · ·
-
-Section 06
 
 ## AllCoaching ka signup — 6 steps se branded studio.
 
@@ -257,10 +235,6 @@ Aapka branded studio ab live hai — ek public URL ke saath jo aap students ko s
 
 Honest concession Jaldi setup ka matlab "turant paid student" nahi hai. Setup kuch clicks ka hai — pehla paid student aapke course aur audience par depend karta hai. Yeh time content creation ka hai, infrastructure ka nahi. Technology bottleneck nahi rehti.
 
-· · ·
-
-Section 07
-
 ## AllCoaching free hai ya baad me paise lagte hain?
 
 Yeh sabse common question hai jo educators puchhte hain signup ke time. Aur valid hai — bahut SaaS platforms par "free trial" sirf signup hook hota hai, 30 din baad credit card auto-charge ho jata hai, cancel karna mushkil hota hai. AllCoaching ka model seedha hai — har plan 7 din ke free trial se shuru hota hai, card ki zaroorat nahi, aur uske baad aap khud monthly ya yearly plan chunte hain. AllCoaching free nahi hai — yeh honestly batana zaroori hai.
@@ -293,35 +267,22 @@ Growth / Pro me extra
 
 Yearly Starter ki philosophy yeh hai — kam sales par fixed kharcha chhota rahe. Iss period me educator validate karta hai ki content kaisa kaam karta hai, students kaise respond karte hain, revenue kaise build hoti hai. Jab sales badhti hai, tab monthly plan (0% commission) par jaana ek informed decision hota hai — speculation nahi. Rough guide (illustrative, GST se pehle): lagbhag ₹4 lakh saalana sales ke upar monthly plan aksar yearly Starter se zyada bachata hai.
 
-· · ·
-
-Section 08
-
 ## Cost reality — aap kya bachate hain.
 
 Three paths ki side-by-side comparison aakhir me ek table me daalein. Yeh table ek ₹10 lakh annual revenue wale solo educator ke liye illustrative scenario hai; DIY aur white-label ke number aapke quotes par depend karte hain:
 
-Cost line DIY · Flutter / hire dev White-label SaaS ★ AllCoaching
-
-Upfront cash outlay Agency quote par (aksar lakhs me) Vendor par depend (jaise Classplus ₹29,999/saal listed) ₹3,999/mahina (0%) ya ₹6,999/saal + 10%
-
-Year-1 hidden infra cost Hosting, CDN, gateway alag Plan me kya hai, likhit me poochhiye Included
-
-Time to launch 4–9 months 3–7 days Studio kuch clicks me
-
-Discovery / marketing Aap khud Aap khud Aap khud + marketplace listing
-
-Revenue retained (₹10L scenario) Build kharche par depend Plan aur sales fee par depend ~₹9.3 lakh · Growth monthly, 0% (illustrative)
-
-Lock-in Sunk cost · developer hire Plan term poochhiye Monthly: kabhi bhi band
+| Cost line | DIY · Flutter / hire dev | White-label SaaS | ★ AllCoaching |
+| --- | --- | --- | --- |
+| Upfront cash outlay | Agency quote par (aksar lakhs me) | Vendor par depend (jaise Classplus ₹29,999/saal listed) | ₹3,999/mahina (0%) ya ₹6,999/saal + 10% |
+| Year-1 hidden infra cost | Hosting, CDN, gateway alag | Plan me kya hai, likhit me poochhiye | Included |
+| Time to launch | 4–9 months | 3–7 days | Studio kuch clicks me |
+| Discovery / marketing | Aap khud | Aap khud | Aap khud + marketplace listing |
+| Revenue retained (₹10L scenario) | Build kharche par depend | Plan aur sales fee par depend | ~₹9.3 lakh · Growth monthly, 0% (illustrative) |
+| Lock-in | Sunk cost · developer hire | Plan term poochhiye | Monthly: kabhi bhi band |
 
 Yeh number scenario specific hain, lekin pattern consistent rehta hai. ₹10 lakh annual revenue scenario me AllCoaching ke monthly plan par (0% commission, Growth ₹5,999/mahina yaani ₹71,988/saal) educator lagbhag ₹9.3 lakh retain karta hai, aur yearly Starter par (₹6,999 plan + 10% fee ke baad) lagbhag ₹8.9 lakh (illustrative). DIY aur white-label routes me bacha hua paisa aapke build kharche, plan aur sales fee par depend karta hai, isliye unke quotes isi tarah jod kar dekhiye. [Affordable LMS for independent educators](https://allcoaching.in/blog/affordable-lms-for-independent-educators) guide me iss compounding ki long-run math hai.
 
-Kam risk me shuru karna sahi architecture choose karne ka result hai: free trial, published plan aur koi setup fee nahi.
-
-· · ·
-
-Section 09
+> Kam risk me shuru karna sahi architecture choose karne ka result hai: free trial, published plan aur koi setup fee nahi.
 
 ## Decision criteria — do's & don'ts.
 
@@ -359,10 +320,6 @@ Marketing layer ko pehle din se sochiyeStudents laana har route me aapka kaam ha
 
 **Custom domain pehle 6 mahine mat lijiye**Free.allcoaching.in address se shuru kar sakte hain; apna domain kabhi bhi free me connect hota hai.
 
-· · ·
-
-Section 10
-
 ## From the field — real educator stories (2026).
 
 Theory aur math thik hai — lekin real educators ke saath kya hota hai? Teen illustrative scenarios dekhiye (educators hypothetical hain, numbers sirf example hain, promise nahi):
@@ -374,12 +331,6 @@ Priya ma'am, UPSC GS. Agar unki saalana sales ₹3 lakh hai (illustrative), to A
 Anil sir, CA Foundation. Agar woh khud Flutter seekhne me 3 mahine lagate, to woh 3 mahine teaching ke nahi hote. Ready platform par signup kuch clicks ka hai, aur unka time course aur students par lagta hai.
 
 Yeh teen patterns ek hi structural truth dikhate hain — **educator ka asli bottleneck technology nahi, time hai**. Aur har raasta jo educator ka time consume karta hai (DIY, white-label setup, marketing) — woh same educator ki teaching opportunity cost increase karta hai. Ready platform iss equation ko badalta hai — technology kam time leti hai, isliye educator ka zyada time teaching aur students par jaata hai.
-
-Cross-cutting pattern. Teeno cases me asli sawal technology nahi, time aur students hain.
-
-· · ·
-
-Strategic Conclusion
 
 ## Apna coaching app banane ka asli answer.
 
@@ -400,85 +351,64 @@ Teesra layer — **execution sequence**. AllCoaching par signup karein → pehla
 
 Aapka coaching business kal nahi banega — aaj ban sakta hai. Mobile lijiye, studio.allcoaching.in pe jaayein, aur kuch clicks me studio set ho jaayega. Pehla paid student kab aayega, yeh aapke course aur audience par depend karta hai.
 
-"Free coaching app banane ka sabse honest answer yeh hai — poora free kuch nahi hota; sahi architecture chuniye, free trial se shuru kijiye, aur published plan par chaliye."
+Build your own academy. Try it free for 7 days.
 
-— Amit Ratan, Founder & CEO, AllCoaching
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-About the Author
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-Amit Ratan
+No card needed · Cancel anytime in the trial · Export your data any time
 
-Founder & CEO, AllCoaching
+Why educators choose AllCoaching
 
-"Coaching businesses are not held back by the quality of their questions. They are held back by the surface on which those questions are attempted. Replace the surface and the same content compounds engagement 4–7x without a single new mock being written."
+## Build it yourself. Own it fully.
 
-Amit Ratan is the founder and CEO of AllCoaching, where Indian educators build their own online academy. He has spent over a decade studying the operational reasons coaching businesses plateau — and the architectural shifts that allow them to scale smoothly past those plateaus. AllCoaching is built around the conviction that in 2026, the engagement infrastructure of a coaching business — onboarding, communication, content delivery, and most of all, interactive testing — should run itself, so educators can do what they actually signed up for: teach.
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Get Started
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Aaj apna branded coaching app banana shuru karein — 7 din free trial, no card.
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-Sirf ek mobile number chahiye — na credit card, na signup pe KYC, aur 7 din free trial. Signup ke baad aapka branded studio apne public URL ke saath set ho jaata hai. ₹6,999/year (Starter plan) par 10% fee sirf sale par (90% aapka), ya har monthly plan par 0% commission (100% aapka), aur monthly plan kisi bhi mahine rok sakte hain. Aap padhaayein — app, payments aur hosting AllCoaching handle karta hai.
+## Glossary
 
-[7 din free try karein](https://studio.allcoaching.in/) [WhatsApp pe poochein](https://api.whatsapp.com/send/?phone=919889977262&text=Mujhe%20apna%20coaching%20app%20free%20me%20launch%20karna%20hai%20%E2%80%94%20thoda%20guide%20karein)
-
-No card, no KYC · 0% commission on every monthly plan · Automatic payouts · Annual plan, no monthly bill
-
-Glossary
-
-## Key terms — iss guide ke.
-
-Term
-
-### Coaching App
+Coaching App
 
 Mobile + web platform jaha educator apne students ko courses, live classes, tests, aur study material deliver karta hai. Modern coaching apps me **payment gateway, student CRM, live classes, aur discovery layer integrated** hote hain — sirf "video upload" platform nahi.
 
-Term
-
-### White-Label SaaS (Coaching)
+White-Label SaaS (Coaching)
 
 SaaS platform jaha educator apne logo + brand name pe ek pre-built coaching app ka access leta hai. Headline price ke upar setup, domain, gateway, DRM, GST aur renewal jaise kharche ho sakte hain, isliye likhit me poochhiye. Classplus, Teachmint type platforms iss category me aate hain.
 
-Term
-
-### Revenue Share Model
+Revenue Share Model
 
 Educator paisa kamaata hai tabhi platform commission leta hai (typically 10–20%). AllCoaching par setup fee nahi; plan fee alag hai. AllCoaching me **10% rev-share on yearly Starter (0% on monthly plans) on paid earnings only — educator yearly Starter par 90% aur monthly plans par 100% rakhta hai**. Yeh model educator aur platform ke incentives align karta hai.
 
-Term
-
-### Video DRM (Anti-Piracy)
+Video DRM (Anti-Piracy)
 
 Digital Rights Management — **encrypted video streaming (HLS+AES) + forensic watermarking + device-binding + screen-record blocking**. Coaching apps me critical layer hai kyunki recorded lectures asset hain jo easily pirated ho jaate hain agar plain MP4 hosting kiya jaaye. AllCoaching ke har plan me DRM aur watermarking included hain.
 
-Term
-
-### Payment Gateway (Coaching)
+Payment Gateway (Coaching)
 
 Software layer jo student se UPI/card/net-banking/EMI me payment accept karta hai aur educator ke bank account me transfer karta hai. India me Razorpay aur Cashfree dominant hain. Gateway ki apni transaction fee lagti hai; AllCoaching me checkout built-in hai (gateway charges alag).
 
-Term
-
-### Student CRM (Coaching)
+Student CRM (Coaching)
 
 Tooling for tracking student attendance, fee payment status, course progress, communication history, aur engagement signals. **20+ active students par WhatsApp + Excel breakdown ho jaata hai** — Excel formulas tut-te hain, WhatsApp groups overflow karte hain. AllCoaching me student records built-in hain.
 
-Term
-
-### Educator Marketplace
+Educator Marketplace
 
 Multi-educator platform jaha har educator ka apna branded studio hota hai aur courses ek shared marketplace app par bhi list ho sakte hain. **AllCoaching ek self-serve LMS hai jisme educator apni branded academy khud banata hai, saath me AllCoaching marketplace app par listing bhi milti hai** — combining the branding advantages of white-label apps with an extra discovery channel.
 
-Term
-
-### Marketplace Listing (AllCoaching)
+Marketplace Listing (AllCoaching)
 
 Educator ka discoverable profile AllCoaching ke marketplace app me, jaha students exam, subject ya bhasha search karke educators dhoondh sakte hain. Ek extra channel, students ki guarantee nahi.
 
-FAQ
-
-## Aksar puche jaane wale sawaal.
+## Frequently asked questions
 
 **Apna coaching app free me kaise banaye 2026 me?**
 
@@ -486,7 +416,7 @@ Poori tarah free coaching app koi serious platform nahi deta. Sabse practical ra
 
 **Kya AllCoaching par ₹6,999/year me coaching app milta hai?**
 
-Haan. **AllCoaching ka Starter plan ₹6,999/saal ka predictable annual plan hai**. Signup par credit card nahi chahiye aur pehle 7 din free trial hai. Plan me core teaching features included hain. Growth aur Pro me zyada storage aur streaming milti hai aur 0% commission hota hai; custom domain har plan me included hai. Starter par paid sales par 10% platform fee lagti hai — yearly Starter par 90%, monthly plans par 100% educator ko.
+Haan. AllCoaching ka Starter plan ₹6,999/saal ka predictable annual plan hai. Signup par credit card nahi chahiye aur pehle 7 din free trial hai. Plan me core teaching features included hain. Growth aur Pro me zyada storage aur streaming milti hai aur 0% commission hota hai; custom domain har plan me included hai. Starter par paid sales par 10% platform fee lagti hai — yearly Starter par 90%, monthly plans par 100% educator ko.
 
 **Free coaching app aur paid coaching app me kya farak hai?**
 
@@ -510,7 +440,7 @@ Har plan par aapko free.allcoaching.in address milta hai — production-ready au
 
 **Kya AllCoaching ka coaching app Play Store aur App Store par list hota hai?**
 
-AllCoaching ki single Student App Play Store par live hai (org.student.allcoaching) — saare educators ke courses iss app ke andar accessible hain. Iske alawa har plan me aapka apna white-label Android app milta hai, jo aapke apne Google Play Console account par publish hota hai (iOS app Growth aur Pro par, 30 din ke baad). **Saath me aapka branded studio URL (web + mobile responsive)** aur AllCoaching ke shared student app par aapka full storefront bhi list hota hai.
+AllCoaching ki single Student App Play Store par live hai (org.student.allcoaching) — saare educators ke courses iss app ke andar accessible hain. Iske alawa har plan me aapka apna white-label Android app milta hai, jo aapke apne Google Play Console account par publish hota hai (iOS app Growth aur Pro par, 30 din ke baad). Saath me aapka branded studio URL (web + mobile responsive) aur AllCoaching ke shared student app par aapka full storefront bhi list hota hai.
 
 **Free coaching app par main apni branding (logo, colors, name) kar sakta hu?**
 
@@ -518,38 +448,12 @@ Haan — har plan par educator studio fully white-labeled hai. Aap apna logo upl
 
 **Kya AllCoaching pe automatic payouts hote hain ya monthly?**
 
-AllCoaching pe **payouts automatic hote hain** — student ne payment ki, educator ke registered bank account me yearly Starter par 90% (10% fee per sale) aur monthly plans par 100% (0% commission) credit ho jaata hai. Payment-gateway charges alag hote hain, aur settlement gateway ke schedule par hota hai.
+AllCoaching pe payouts automatic hote hain — student ne payment ki, educator ke registered bank account me yearly Starter par 90% (10% fee per sale) aur monthly plans par 100% (0% commission) credit ho jaata hai. Payment-gateway charges alag hote hain, aur settlement gateway ke schedule par hota hai.
 
-More from AllCoaching Blog
+## Sources
 
-## Continue reading
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
-Platform Economics · 2026
+Founder & CEO, AllCoaching
 
-### White Label Coaching App Development Cost in India
-
-What a coaching app really costs in year one, and the questions to ask before you sign.
-
-By Amit Ratan 20 min read
-
-Read guide
-
-Educator Guide · Hinglish
-
-### Bina Coding ke Online Coaching Academy
-
-Practical, emotionally honest Hinglish guide — niche se trust tak. No coding, no developers, no ₹2 lakh upfront.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Platform Economics · 2026
-
-### EdTech Marketplace India & "App Fatigue"
-
-Lots of personal apps, little comparison. How a shared EdTech marketplace helps fragmented online education.
-
-By Amit Ratan 16 min read
-
-Read guide
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

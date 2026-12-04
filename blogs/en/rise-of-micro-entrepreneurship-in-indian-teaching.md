@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blogs/en/rise-of-micro-entrepreneurship-in-indian-teaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — the rise of micro-entrepreneurship in Indian teaching in six facts:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 7 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+Creator Economy · One-Person Business · Low Fixed Cost · Distribution-First
+
+## Key takeaways
 
 - **A teaching micro-entrepreneur** is one educator who owns the subject, the brand, the students and the income, without an institute.
 - **What changed:** UPI payments, cheap smartphones and data, free distribution on YouTube and WhatsApp, AI tools that speed up content work, and platforms that remove the need for developers.
@@ -13,21 +23,9 @@ Source: https://allcoaching.in/blogs/en/rise-of-micro-entrepreneurship-in-indian
 - **No income is guaranteed.** Treat the first months as building an audience.
 - **On AllCoaching:** your own website, app, courses, tests and live classes. 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
 
-Where we are · 2026
-
-**AllCoaching is an LMS you build yourself** — drag and drop your courses, tests, notes and live classes, then make it your brand with your own domain, logo and Android app (iOS app on Growth and Pro, after 30 days). 500+ educators across India already sell through it. Every plan starts with a 7-day free trial, and the price is on the page before you sign up.
-
-[Start your 7-day free trial](https://studio.allcoaching.in/) No card needed · 0% commission on every monthly plan, from ₹3,999 · Yearly from ₹6,999
-
-Section 01
-
 ## Micro-entrepreneurship is a re-pricing, not a side hustle.
 
 For decades, teaching independently meant either private tuition at home or the capital to open a centre. What has changed is the price of running a teaching business. A single educator can now take payments, deliver classes and keep students in one place without rent, a developer or a sales team. That makes a one-person teaching business a real option, not a hobby.
-
-· · ·
-
-Section 02
 
 ## Six forces that made it possible.
 
@@ -38,10 +36,6 @@ Section 02
 5. **Self-serve platforms:** website, app, checkout and hosting without a developer.
 6. **Vernacular demand:** students want teachers in their own language and exam, a niche large institutes often ignore.
 
-· · ·
-
-Section 03
-
 ## Institute vs salaried teacher vs micro-entrepreneur.
 
 - **Institute:** high fixed costs (rent, staff, marketing), more reach, more risk.
@@ -50,25 +44,13 @@ Section 03
 
 Many educators start as micro-entrepreneurs alongside a job and move full time once income is steady.
 
-· · ·
-
-Section 04
-
 ## The real costs of a one-person business.
 
 Expect four costs: a platform plan, equipment (phone or laptop, microphone, light), payment-gateway charges on student payments, and your time. On AllCoaching the plan is monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale (GST extra; 7-day free trial, no card). Below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that, a monthly plan usually leaves you more.
 
-· · ·
-
-Section 05
-
 ## Why good educators still fail: distribution.
 
 A course nobody finds earns nothing. Successful one-person businesses spend as much effort on reaching students as on teaching: regular YouTube or Instagram content, a WhatsApp or Telegram community, referrals from past students, and listings on marketplaces. On AllCoaching your courses can also be listed on the AllCoaching marketplace app, as an extra channel; it does not guarantee students.
-
-· · ·
-
-Section 06
 
 ## What it is not: three honest concessions.
 
@@ -76,17 +58,9 @@ Section 06
 - **Not guaranteed income.** Many educators earn little in the first months.
 - **Not only teaching.** You also do marketing, support and accounts.
 
-· · ·
-
-Section 07
-
 ## Go now or wait?
 
 Go now if you have a clear subject and exam, can create content consistently, and already reach some students. Wait, and build an audience with free content first, if you have no audience yet or cannot give it regular time.
-
-· · ·
-
-Section 08
 
 ## A 21-day launch plan.
 
@@ -94,103 +68,52 @@ Section 08
 2. **Days 8–14:** start the 7-day free trial at studio.allcoaching.in, set up your academy, upload the first lessons and a test, set a price.
 3. **Days 15–21:** run a free demo class, share it on YouTube and WhatsApp, open enrolment, then choose a plan before the trial ends.
 
-· · ·
-
-Strategic Conclusion
-
 ## The rise of the teacherpreneur — the short answer.
 
 A one-person teaching business is now realistic in India because payments, delivery and hosting no longer need capital or a developer. It still costs money, needs consistent work and depends on reaching students. Start small, own your brand and students, and build distribution from day one. On AllCoaching: 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
 
-"The tools are now cheap. Trust is still earned one student at a time."
+Build your own academy. Try it free for 7 days.
 
-— Amit Ratan, Founder & CEO, AllCoaching
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-About the Author
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-Amit Ratan
+No card needed · Cancel anytime in the trial · Export your data any time
 
-Founder & CEO, AllCoaching
+Why educators choose AllCoaching
 
-"Educators should own their academy, their app and their students, and see the full price before they sign up."
+## Build it yourself. Own it fully.
 
-Amit Ratan is the founder and CEO of AllCoaching, where Indian educators build their own online academy. He focuses on helping educators own their brand, app and student data.
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Get Started
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Build your academy on a 7-day free trial — no card needed.
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-Set up your studio, upload one course and run one live class. Then choose monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
+## Glossary
 
-[Start your 7-day free trial](https://studio.allcoaching.in/) [Talk to the team](https://allcoaching.in/contact)
-
-7-day free trial · 0% commission on monthly plans · Own domain and app · Marketplace listing included
-
-Glossary
-
-## Key terms — from this investigation.
-
-Term
-
-### Teaching micro-entrepreneur
+Teaching micro-entrepreneur
 
 One educator who runs a teaching business on their own: product, brand, students and income.
 
-Term
-
-### Own academy
+Own academy
 
 Your own website and app on your domain where you sell courses under your brand.
 
-Term
-
-### Distribution
+Distribution
 
 The channels through which students find you: YouTube, social media, communities, referrals and marketplaces.
 
-Term
-
-### Fee per sale
+Fee per sale
 
 The percentage a platform takes from each sale; 0% on AllCoaching monthly plans, 10%, 7.5% or 5% on yearly Starter, Growth or Pro.
 
-More from AllCoaching Blog
-
-## Continue reading
-
-Platforms · 2026
-
-### Why Educators Are Leaving Subscription Platforms
-
-What a coaching app really costs in year one, and how to compare fixed fees with fees per sale.
-
-By Amit Ratan 20 min read
-
-Read guide
-
-Distribution · 2026
-
-### Free Coaching App for Tutors with Student Traffic
-
-What is free, what actually brings students, and what a coaching app costs in 2026.
-
-By Amit Ratan 19 min read
-
-Read guide
-
-Platforms · 2026
-
-### Individual Creators vs Institutes — Platform Guide
-
-Which platform fits the solo micro-entrepreneur versus the multi-teacher institute — the 2026 segmentation guide.
-
-By Amit Ratan 21 min read
-
-Read guide
-
-FAQ
-
-## Frequently Asked Questions
+## Frequently asked questions
 
 **What is micro-entrepreneurship in Indian teaching?**
 
@@ -231,3 +154,11 @@ Making simple videos, writing clear course pages, posting consistently, handling
 **What happens if I stop my AllCoaching plan?**
 
 Your academy goes offline at the end of the paid period. You then have 30 days to export your content and data or come back; after that, uploaded videos are deleted.
+
+## Sources
+
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
+
+Founder & CEO, AllCoaching
+
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

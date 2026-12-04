@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blogs/hinglish/apni-coaching-ki-website-kaise-banaye-free · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — poori guide chh facts me:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 14 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+Free coaching website banana aasaan hai, mushkil hai aisi website jo students bhi laaye. Yeh step-by-step guide batati hai ki apni coaching ki website bina coding kaise banaye (free options aur 7 din free trial ke saath), aur kaise website ke saath payments aur marketplace listing ek hi jagah aaye.
+
+## Key takeaways
 
 - **Free coaching website banana aasaan hai; aisi website jo students laaye, woh mushkil hai.** Asli challenge pages banana nahi, balki discovery, payments aur content delivery ek saath laana hai.
 - **Free website ke teen honest options hain:** general builders (Wix, WordPress, Google Sites free tier), social bio link, aur ek integrated coaching studio. Pehle do sirf pages dete hain; teesra website + business deta hai.
@@ -13,19 +23,9 @@ Source: https://allcoaching.in/blogs/hinglish/apni-coaching-ki-website-kaise-ban
 - **"Free" DIY website ka asli cost chhipa hota hai:** domain (Rs 800-1,500 per saal), hosting, SSL, payment plugin (1.5-3% + fees), aur maintenance milakar Rs 10,000-50,000+ per saal tak ja sakta hai.
 - **Website akele students nahi laati.** Ek standalone website ko khud market karna padta hai; marketplace discovery se students exam ya subject search karke aapko dhoondh sakte hain (extra channel, guarantee nahi).
 
-Watch the 4-minute demo
-
-Build Your Own LMS in a Few Clicks | Website & App | AllCoaching Demo 2026 AllCoaching · YouTube
-
-Hum abhi kahan hain · 2026
-
-**AllCoaching ek LMS hai jo aap khud banate hain** — courses, tests, notes aur live classes drag-and-drop karein, phir apne domain, logo aur Android app (iOS app Growth aur Pro par, 30 din ke baad) ke saath ise apna brand banayein. India bhar me 500+ educators already isse courses bech rahe hain. Har plan 7 din ke free trial se shuru hota hai, aur price signup se pehle page par likha hai.
-
-[7 din free try karein](https://studio.allcoaching.in/) Card nahi chahiye · Har monthly plan par 0% commission, ₹3,999 se · Yearly ₹6,999/saal se
-
-The reframe
-
 ## Asli sawal brochure nahi, business hai.
+
+Build Your Own LMS in a Few Clicks | Website & App | AllCoaching Demo 2026 · AllCoaching on YouTube
 
 Apni coaching ki website kaise banaye free, iska honest jawab 2026 me yeh hai: **free website banana aasaan hai, par aisi website banana jo students bhi laaye, fees bhi le, aur padhaai bhi deliver kare, woh alag cheez hai**. Jo teacher sirf "website kaise banaye" poochta hai, woh aadha sawal poochta hai. Pura sawal hai: aisi website kaise banaye jo ek khaali brochure na ban kar ek chalta-phirta coaching business ban jaaye.
 
@@ -33,41 +33,30 @@ Yeh distinction zaroori hai kyunki ek static website, jisme sirf "About", "Cours
 
 Iss guide me hum dono cover karenge: apni coaching website bina coding banane ka exact tareeka (free options aur 7 din free trial), aur usse ek aisa asset banane ka tareeka jo students laaye, na ki sirf dikhe. Yeh wahi distribution-first soch hai jo [apna coaching app free me banane](https://allcoaching.in/blogs/hinglish/apna-coaching-app-kaise-banaye-free) wale har educator ke liye kaam aati hai.
 
-The options
-
 ## Free website ke 3 honest options.
 
 Ek coaching teacher ke paas free website ke teen practical raaste hain, aur teeno ka trade-off alag hai. Inhe samajhna zaroori hai, kyunki "free" ka matlab har option me alag hota hai:
 
-Option Kya milta hai Payments + courses Students laata hai?
-
-General builder (Wix, WordPress, Google Sites) Basic pages, design ± (paid plugins) ✗
-
-Social bio / Linktree Ek link page ✗ ✗
-
-Integrated coaching studio (AllCoaching) Branded website + courses + login ✓ built-in ✓ marketplace
+| Option | Kya milta hai | Payments + courses | Students laata hai? |
+| --- | --- | --- | --- |
+| General builder (Wix, WordPress, Google Sites) | Basic pages, design | ± (paid plugins) | ✗ |
+| Social bio / Linktree | Ek link page | ✗ | ✗ |
+| Integrated coaching studio (AllCoaching) | Branded website + courses + login | ✓ built-in | ✓ marketplace |
 
 General builders aur social links shuru me theek lagte hain, par coaching ke liye unme do badi kami hai. **Pehla, woh sirf pages dete hain**, course delivery, student login, aur payment ke liye aapko alag tools aur paid plugins jodne padte hain. **Doosra, woh discovery nahi dete**, website to ban jaati hai par usse dhoondhega kaun? Ek integrated coaching studio in dono problems ko ek hi jagah solve karta hai; woh free nahi hai (7 din free trial ke baad plan), par coaching ke liye sabse practical option hai.
-
-The checklist
 
 ## Coaching website me sach me kya chahiye.
 
 Ek coaching website ek normal business website se alag hoti hai. Ek restaurant ko sirf menu aur location chahiye, par ek coaching ko poora teaching aur payment system chahiye. Sirf pages kaafi nahi, ek coaching website me yeh sab hona chahiye:
 
-Zaroorat Kyun zaroori hai Plain website Coaching studio
-
-Branded pages Pehchaan aur trust ✓ ✓
-
-Course / video hosting Padhaai deliver karna ✗ ✓
-
-Student login Owned student relationship ✗ ✓
-
-Payment gateway Fees direct collect karna ± ✓
-
-Content protection Videos aur notes ki anti-piracy ✗ ✓
-
-Student discovery Naye students aana ✗ ✓
+| Zaroorat | Kyun zaroori hai | Plain website | Coaching studio |
+| --- | --- | --- | --- |
+| Branded pages | Pehchaan aur trust | ✓ | ✓ |
+| Course / video hosting | Padhaai deliver karna | ✗ | ✓ |
+| Student login | Owned student relationship | ✗ | ✓ |
+| Payment gateway | Fees direct collect karna | ± | ✓ |
+| Content protection | Videos aur notes ki anti-piracy | ✗ | ✓ |
+| Student discovery | Naye students aana | ✗ | ✓ |
 
 Question Often Asked
 
@@ -75,61 +64,16 @@ Question Often Asked
 
 Ek brochure-type website ke liye theek hai, par coaching ke liye usme **course delivery, student login aur payment alag se jodne padte hain**, jo aksar paid plugins aur monthly subscriptions maangte hain. Aur sabse badi kami, woh website apne aap students nahi laati. Ek coaching studio yeh sab pehle se integrated deta hai, isliye coaching ke liye woh aasaan aur sasta padta hai. Detailed cost ke liye [white-label coaching app development cost](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india) dekhein.
 
-The build
-
 ## No-code build, 6-step playbook.
 
 Yeh woh exact flow hai jo aapko zero se ek live, branded coaching website tak le jaata hai, kuch clicks me, bina coding ya developer ke:
 
-1
-
-Step 01
-
-### Studio kholein (mobile OTP se, 30 sec)
-
-studio.allcoaching.in par jaakar apne mobile number aur OTP se sign up karein. No coding, no card, 7 din ka free trial, sirf ek number se shuruaat.
-
-2
-
-Step 02
-
-### Apni branding set karein
-
-Apni coaching ka naam, logo, colors aur subject add karein. Yeh aapki website ka branded look ban jaata hai, students ko aapka brand dikhta hai, kisi generic platform ka nahi.
-
-3
-
-Step 03
-
-### Courses ya batches add karein
-
-Apne course, batch, ya ek demo lesson daalein, schedule aur description ke saath, taaki website par aate hi student ko clear value dikhe, khaali pages nahi.
-
-4
-
-Step 04
-
-### Pricing aur payment on karein
-
-Apni fees set karein aur UPI ya card payment enable karein. Student website se hi direct enroll aur pay kar sakta hai, paisa aapke account me.
-
-5
-
-Step 05
-
-### Website publish karein
-
-Publish dabate hi aapki coaching website turant live ho jaati hai, ek ready-to-share link ke saath, bina alag hosting, domain ya SSL setup ke.
-
-6
-
-Step 06
-
-### Link share karein aur marketplace discovery on karein
-
-Website link WhatsApp aur social par share karein, aur AllCoaching marketplace listing on rakhein taaki naye students aapko dhoondh sakein, sirf aapke share par dependency na rahe.
-
-The real cost
+1. **Studio kholein (mobile OTP se, 30 sec)** studio.allcoaching.in par jaakar apne mobile number aur OTP se sign up karein. No coding, no card, 7 din ka free trial, sirf ek number se shuruaat.
+2. **Apni branding set karein** Apni coaching ka naam, logo, colors aur subject add karein. Yeh aapki website ka branded look ban jaata hai, students ko aapka brand dikhta hai, kisi generic platform ka nahi.
+3. **Courses ya batches add karein** Apne course, batch, ya ek demo lesson daalein, schedule aur description ke saath, taaki website par aate hi student ko clear value dikhe, khaali pages nahi.
+4. **Pricing aur payment on karein** Apni fees set karein aur UPI ya card payment enable karein. Student website se hi direct enroll aur pay kar sakta hai, paisa aapke account me.
+5. **Website publish karein** Publish dabate hi aapki coaching website turant live ho jaati hai, ek ready-to-share link ke saath, bina alag hosting, domain ya SSL setup ke.
+6. **Link share karein aur marketplace discovery on karein** Website link WhatsApp aur social par share karein, aur AllCoaching marketplace listing on rakhein taaki naye students aapko dhoondh sakein, sirf aapke share par dependency na rahe.
 
 ## "Free" ka asli (hidden) cost.
 
@@ -137,19 +81,11 @@ DIY route par "free website" aksar free se shuru hoti hai aur phir bill banti ja
 
 Ek integrated studio is liye structurally aasaan padta hai: hosting, SSL, payments aur course delivery pehle se included hote hain, aur cost Rs 6,999/year (Starter plan) rehta hai, plus Starter par sirf paid sales par 10% platform fee (har monthly plan par 0% commission), yearly Starter par 90%, monthly plans par 100% educator ko. Risk kam rehta hai, kyunki pehle 7 din free trial hai aur kharcha published hai. Yahi simple-pricing logic hai jo [bina coding online coaching academy](https://allcoaching.in/blog/online-coaching-academy-without-coding) banane ko itna practical banata hai.
 
-Rs 10k-50k+
+**Rs 10k-50k+** DIY website ka chhipa Year-1 cost
 
-DIY website ka chhipa Year-1 cost
+**Rs 6,999/yr** Integrated studio, upfront cost
 
-Rs 6,999/yr
-
-Integrated studio, upfront cost
-
-~2 min
-
-Branded website live hone me
-
-The shape
+**~2 min** Branded website live hone me
 
 ## Website vs studio vs app.
 
@@ -157,9 +93,7 @@ Bahut se teachers confuse hote hain ki website banaye, app banaye, ya dono. Sach
 
 AllCoaching par jab aap apna studio banate hain, to wahi ek studio web par aapki coaching website ki tarah kaam karta hai aur mobile par app ki tarah. Ek hi jagah content, payments, student login aur discovery, alag-alag tools jodne ki zaroorat nahi. Iska matlab kam maintenance, kam kharcha, aur students ke liye ek consistent experience. Agar aap app side me deep jaana chahte hain to [apna coaching app kaise banaye](https://allcoaching.in/blogs/hinglish/apna-coaching-app-kaise-banaye-free) guide saath me padhein.
 
-Teen alag cheezein mat banao, banao aur sambhalo. Ek branded studio website, app aur business, teeno ek saath deta hai.
-
-The discovery
+> Teen alag cheezein mat banao, banao aur sambhalo. Ek branded studio website, app aur business, teeno ek saath deta hai.
 
 ## Website akele students nahi laati.
 
@@ -167,17 +101,13 @@ Yeh sabse important baat hai jo "website kaise banaye" guides aksar chhod deti h
 
 Yahi par ek **marketplace** sabse bada farak laata hai. AllCoaching par aapki academy AllCoaching marketplace app par bhi list hoti hai, jaha students apne exam, subject ya bhasha search karke educators dhoondh sakte hain; yeh extra channel hai, guarantee nahi. Matlab website ke saath naye students bhi aapko dhoondh sakte hain, jo aapko pehle se jaante hi nahi the. Yeh wahi structural soch hai jo [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) ke peeche hai, merit se discovery, budget se nahi.
 
-Sabse sundar website bhi bekaar hai agar usse koi dhoondh nahi raha. Pehle discovery, phir design.
-
-The visibility
+> Sabse sundar website bhi bekaar hai agar usse koi dhoondh nahi raha. Pehle discovery, phir design.
 
 ## Website ko Google aur AI search me kaise laaye.
 
 2026 me students sirf Google par nahi, AI answer-engines (ChatGPT, Perplexity, Gemini) par bhi teachers dhoondte hain. Apni coaching website ko in dono me laane ke liye teen cheezein matter karti hain. **Pehla, clear aur specific content**, "NEET biology Hindi me droppers ke liye" ek generic "best coaching" se behtar surface hota hai. **Doosra, honest, structured information**, courses, fees aur FAQ saaf likhe ho.
 
 Teesra, domain authority. Ek naye solo domain ko Google aur AI engines ka bharosa jeetne me mahine ya saal lagte hain, isliye pages par clear, specific content rakhiye aur marketplace listing ko ek extra raasta samjhiye. Iss par detail me [online courses ke liye SEO strategies](https://allcoaching.in/blog/seo-strategies-for-online-course-creators) padhein, par yaad rakhein, technology aapka bottleneck nahi honi chahiye, discovery hai.
-
-The verdict
 
 ## Sahi website ka asli answer.
 
@@ -193,85 +123,64 @@ Jo teachers sabse fast grow karte hain, woh perfect design ke peeche nahi bhaagt
 
 Aapko kal nahi, aaj shuru karna chahiye. Mobile lijiye, studio.allcoaching.in par jaayein, kuch clicks me aapki branded coaching website live ho jaayegi, aur pehle student ki fees automatic payout se aapke account me aayegi.
 
-"Ek website banana kabhi asli problem nahi tha. Asli problem yeh hai ki woh website ek business bane aur use students dhoond payein. Sahi platform yeh dono ek saath, bina coding de deta hai."
+Build your own academy. Try it free for 7 days.
 
-— Amit Ratan, Founder & CEO, AllCoaching
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-About the Author
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-Amit Ratan
+No card needed · Cancel anytime in the trial · Export your data any time
 
-Founder & CEO, AllCoaching
+Why educators choose AllCoaching
 
-"Teachers ko ek aur website builder nahi chahiye. Unhe ek aisi jagah chahiye jaha website bante hi students, payments aur padhaai sab kaam karne lagein, bina kisi technical deewar ke."
+## Build it yourself. Own it fully.
 
-Amit Ratan is the founder and CEO of AllCoaching, where Indian educators build their own online academy. He has spent over a decade studying why teachers spend so much energy on tools and websites that never bring them students, and how an integrated, discovery-first studio closes that gap. AllCoaching is built so the best educator, not the one with the fanciest website or the biggest ad budget, is the one who gets found.
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Get Started
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Apni coaching ki website banayein, 7 din ke free trial se.
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-Mobile aur ek subject, bus itna chahiye. AllCoaching par sign up karke kuch clicks me apni branded coaching website banaiye; jab student enroll karke pay karta hai, fees automatic payouts se aapke account me aati hai. 7 din ka free trial, phir monthly ₹3,999 se 0% commission (100% aapka) ya yearly ₹6,999 + 10% per sale. Hosting aur marketplace listing included.
+## Glossary
 
-[7 din free try karein](https://studio.allcoaching.in/) [Demo book karein](https://allcoaching.in/contact)
-
-2-min setup · 0% commission on every monthly plan · No coding · Automatic payouts
-
-Glossary
-
-## Key terms, iss guide ke.
-
-Term
-
-### Coaching Website
+Coaching Website
 
 Ek teacher ya institute ki online presence jaha courses, batches, fees aur contact dikhte hain. **Ek achhi coaching website sirf pages nahi, balki enrolment, payment aur content delivery bhi handle karti hai**.
 
-Term
-
-### Website Builder
+Website Builder
 
 Ek tool jisse bina coding website banti hai. General builders (Wix, WordPress) pages dete hain par **coaching ke liye course hosting, payments aur student login alag se jodne padte hain**.
 
-Term
-
-### Branded Studio
+Branded Studio
 
 Educator ke apne naam aur logo wala platform jo website (web) aur app (mobile) dono ki tarah kaam karta hai, jaha content, payments aur students manage hote hain. **White-label studio par students ko teacher ka brand dikhta hai**.
 
-Term
-
-### Custom Domain
+Custom Domain
 
 Aapke apne naam wala web address, jaise aapkacoaching.in. AllCoaching par apna domain connect karna har plan me included hai (domain aap kisi registrar se khareedte hain); tab tak free.allcoaching.in address milta hai.
 
-Term
-
-### Payment Gateway
+Payment Gateway
 
 Woh system jisse students website se direct UPI, card ya net-banking se fees bharte hain. **AllCoaching par yeh built-in hai aur educator ko yearly Starter par 90% aur monthly plans par 100% revenue automatic payouts par deta hai**.
 
-Term
-
-### Marketplace Discovery
+Marketplace Discovery
 
 AllCoaching ka marketplace app jaha students exam, subject ya bhasha search karke teachers ko dhoondh sakte hain. Ek standalone website ke ulta, yeh ek extra discovery channel hai, guarantee nahi.
 
-Term
-
-### Revenue Share Model
+Revenue Share Model
 
 Monetization model jaha platform har sale ka ek percentage leta hai. AllCoaching par ₹6,999/saal ke yearly Starter plan par paid sales par 10% platform fee lagti hai, har monthly plan par 0% commission, teacher yearly Starter par 90% aur monthly plans par 100% rakhta hai.
 
-Term
-
-### No-Code
+No-Code
 
 Aisa tareeka jisme software ya website bina programming banaye jaate hain, forms aur ready blocks se. **No-code coaching website builder teacher ko developer ke bina apni website launch karne deta hai**.
 
-FAQ
-
-## Aksar puche jaane wale sawaal.
+## Frequently asked questions
 
 **Apni coaching ki website free me kaise banaye?**
 
@@ -279,7 +188,7 @@ Sabse aasaan tarika ek integrated coaching studio use karna hai, na ki ek khaali
 
 **Kya bina coding ke coaching website banayi ja sakti hai?**
 
-Haan. AllCoaching ek no-code platform hai, isliye aapko HTML, hosting, ya developer ki zaroorat nahi. Aap form bharte ho, content daalte ho aur publish karte ho, baaki sab platform handle karta hai. **Yeh ek general website builder se behtar hai kyunki isme course hosting, payments aur student login pehle se jude hote hain**.
+Haan. AllCoaching ek no-code platform hai, isliye aapko HTML, hosting, ya developer ki zaroorat nahi. Aap form bharte ho, content daalte ho aur publish karte ho, baaki sab platform handle karta hai. Yeh ek general website builder se behtar hai kyunki isme course hosting, payments aur student login pehle se jude hote hain.
 
 **Free coaching website aur paid me kya farak hai?**
 
@@ -287,15 +196,15 @@ AllCoaching koi free plan nahi deta: 7 din free trial ke baad har plan (monthly 
 
 **Sirf website banane se students aa jaayenge?**
 
-Nahi. Ek website apne aap students nahi laati, woh ek brochure hai jise pehle log dhoondhne chahiye. **Asli kaam discovery hai**. Isliye ek aisa platform behtar hai jisme website ke saath marketplace discovery ho, jaha students exam ya subject search karke aapko dhoondh sakte hain, sirf ek standalone website ke bharose nahi.
+Nahi. Ek website apne aap students nahi laati, woh ek brochure hai jise pehle log dhoondhne chahiye. Asli kaam discovery hai. Isliye ek aisa platform behtar hai jisme website ke saath marketplace discovery ho, jaha students exam ya subject search karke aapko dhoondh sakte hain, sirf ek standalone website ke bharose nahi.
 
 **Coaching website banane ka cost kya hai?**
 
-DIY route par "free" website ka asli cost domain (Rs 800-1,500 per saal), hosting, SSL, payment plugin (1.5-3% + fees), aur maintenance milakar **Rs 10,000-50,000+ per saal** tak ja sakta hai. AllCoaching par branded website ke saath plan Rs 3,999/mahina (0% commission, 100% aapka) ya Rs 6,999/year (yearly Starter, 10% fee per sale) se hai; hosting included hai, free.allcoaching.in address milta hai aur apna domain bhi connect kar sakte hain.
+DIY route par "free" website ka asli cost domain (Rs 800-1,500 per saal), hosting, SSL, payment plugin (1.5-3% + fees), aur maintenance milakar Rs 10,000-50,000+ per saal tak ja sakta hai. AllCoaching par branded website ke saath plan Rs 3,999/mahina (0% commission, 100% aapka) ya Rs 6,999/year (yearly Starter, 10% fee per sale) se hai; hosting included hai, free.allcoaching.in address milta hai aur apna domain bhi connect kar sakte hain.
 
 **Coaching website me kya kya hona chahiye?**
 
-Sirf pages kaafi nahi. Ek coaching website me chahiye: branded home aur course pages, course/video hosting, downloadable notes, student login, payment gateway, live class support, content protection (anti-piracy), aur sabse zaroori, student discovery. **Ek plain website me sirf pages hote hain; ek coaching studio me yeh sab pehle se jude hote hain**.
+Sirf pages kaafi nahi. Ek coaching website me chahiye: branded home aur course pages, course/video hosting, downloadable notes, student login, payment gateway, live class support, content protection (anti-piracy), aur sabse zaroori, student discovery. Ek plain website me sirf pages hote hain; ek coaching studio me yeh sab pehle se jude hote hain.
 
 **Coaching website itni jaldi kaise ban sakti hai?**
 
@@ -307,7 +216,7 @@ Nahi. AllCoaching par hosting, SSL aur ek free.allcoaching.in address pehle se i
 
 **Coaching website ya coaching app, kaunsa banaye?**
 
-Dono alag nahi hone chahiye. AllCoaching ek hi branded studio deta hai jo website (web) aur app (mobile) dono ki tarah kaam karta hai, ek hi jagah content, payments aur students manage hote hain. **Isliye aapko website aur app alag-alag banane ki zaroorat nahi, ek studio dono surfaces cover karta hai**.
+Dono alag nahi hone chahiye. AllCoaching ek hi branded studio deta hai jo website (web) aur app (mobile) dono ki tarah kaam karta hai, ek hi jagah content, payments aur students manage hote hain. Isliye aapko website aur app alag-alag banane ki zaroorat nahi, ek studio dono surfaces cover karta hai.
 
 **Apni coaching website ko Google aur AI search me kaise laaye?**
 
@@ -315,38 +224,12 @@ Website par clear, specific content rakhein (subject, exam, language), apne cour
 
 **Kya AllCoaching website par mera apna branding rahega?**
 
-Haan. Har plan par website white-labeled hai, aapka naam, logo aur colors student-facing experience me dikhte hain, AllCoaching engine ki tarah neeche chalta hai. **Students aapki coaching ke saath relationship banate hain, kisi generic platform ke saath nahi**.
+Haan. Har plan par website white-labeled hai, aapka naam, logo aur colors student-facing experience me dikhte hain, AllCoaching engine ki tarah neeche chalta hai. Students aapki coaching ke saath relationship banate hain, kisi generic platform ke saath nahi.
 
-More from AllCoaching Blog
+## Sources
 
-## Continue reading
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
-Educator Guide · Hinglish
+Founder & CEO, AllCoaching
 
-### Apna Coaching App Kaise Banaye Free
-
-Bina coding, bina developer, apna branded coaching app banane ki practical Hinglish guide (₹3,999/mahina ya ₹6,999/saal se).
-
-By Amit Ratan 16 min read
-
-Read guide
-
-Educator Guide · 2026
-
-### Online Coaching Academy Without Coding
-
-Niche se trust tak, the practical way to launch a coaching academy with no developers, from ₹6,999 a year.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Conversion · 2026
-
-### How to Create a Landing Page for an Online Course
-
-The page that turns visitors into paid students — structure, copy, and the conversion essentials.
-
-By Amit Ratan 15 min read
-
-Read guide
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

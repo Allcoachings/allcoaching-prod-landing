@@ -1,0 +1,201 @@
+{
+ "slug": "integrate-zoom-in-teaching-app-tutorial",
+ "dir": "blogs/en",
+ "lang": "en-IN",
+ "title": "How to Integrate Zoom in a Teaching App (2026 Tutorial)",
+ "description": "Three ways to run Zoom live classes in your teaching business — Zoom API, a bundled platform, or your own academy — with honest costs and limits.",
+ "og_description": "Integrate Zoom in a teaching app: three paths, seven layers you need, and how live classes work on AllCoaching.",
+ "keywords": [
+  "integrate zoom in teaching app tutorial",
+  "how to integrate zoom in coaching app",
+  "zoom api integration for educators india",
+  "zoom oauth setup teaching platform",
+  "zoom webhook integration tutorial",
+  "zoom recording sync coaching app",
+  "zoom attendance tracking integration",
+  "branded zoom waiting room coaching",
+  "zoom vs hls live class coaching",
+  "live class integration tutorial india 2026",
+  "allcoaching live class integrated stack",
+  "zoom fragmentation problem coaching"
+ ],
+ "h1": "How to Integrate Zoom in a Teaching App (2026 Tutorial): Three Paths, Honest Costs",
+ "dek": "Three ways to run Zoom live classes in your teaching business — Zoom API, a bundled platform, or your own academy — with honest costs and limits.",
+ "category": "Platforms & Tools",
+ "date_published": "2026-05-20",
+ "date_modified": "2026-10-30",
+ "cover_alt": "How to Integrate Zoom in a Teaching App (2026 Tutorial): Three Paths, Honest Costs",
+ "audience": "Indian educators, tutors and coaching institute owners",
+ "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
+ "intro": [
+  "Three ways to run Zoom live classes inside your teaching business — build it yourself with the Zoom API, use a platform that bundles it, or connect Zoom to your own academy — with the work, costs and limits of each."
+ ],
+ "takeaways": [
+  "<strong>What you need is not \"Zoom inside an app\"</strong> but paid access, one join link, recordings and attendance in one place.",
+  "<strong>Building it yourself</strong> with the Zoom API (Meeting SDK, OAuth, webhooks) takes developer time and ongoing maintenance.",
+  "<strong>Platforms that bundle live classes</strong> save that work; check their price, fees and which live tool they use.",
+  "<strong>On AllCoaching</strong> you can run unlimited live classes on YouTube Live or Zoom (via the Zoom plugin), plus a built-in live classroom with monthly hours: 20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly.",
+  "<strong>Pricing:</strong> 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra). Your own Zoom account is billed by Zoom.",
+  "<strong>Test it first:</strong> run one paid live class end to end in the trial before moving a batch."
+ ],
+ "sections": [
+  {
+   "id": "ch1",
+   "h2": "\"Integrate Zoom\" — what you actually need.",
+   "toc": "\"Integrate Zoom\" — what you actually need",
+   "html": "<p>Most educators asking how to integrate Zoom want four things: only paid students can join, joining takes one click, recordings stay with the course, and attendance is visible. Zoom provides the video; the rest depends on where your courses and payments live.</p>"
+  },
+  {
+   "id": "ch2",
+   "h2": "Path 1 · Build it with the Zoom API.",
+   "toc": "Path 1 · Build it with the Zoom API",
+   "html": "<p>Developers can embed Zoom with the Meeting SDK, create meetings through the API with OAuth, and listen to webhooks for attendance and recordings. It gives full control, but it needs a developer, a Zoom Marketplace app review, hosting, payment integration and ongoing updates when Zoom changes its APIs. Budget in developer time, not just Zoom fees.</p>"
+  },
+  {
+   "id": "ch3",
+   "h2": "Path 2 · A platform that bundles live classes.",
+   "toc": "Path 2 · A platform that bundles live classes",
+   "html": "<p>Many coaching platforms bundle live classes. Before you sign, ask: which live tool runs underneath, how many hours or participants are included, how recordings are stored, what the plan and any fee on sales cost, and whether you get your own app and domain. Get answers in writing.</p>"
+  },
+  {
+   "id": "ch4",
+   "h2": "Path 3 · Connect Zoom to your own academy.",
+   "toc": "Path 3 · Connect Zoom to your own academy",
+   "html": "<p>The simplest path for most educators: keep courses, payments and students in your own academy, and connect your Zoom account (or use YouTube Live) for the live sessions. Paid students see the class link inside the course; others do not.</p>"
+  },
+  {
+   "id": "ch5",
+   "h2": "Seven layers every live-class setup needs.",
+   "toc": "Seven layers every live-class setup needs",
+   "html": "<ol><li>A live tool (Zoom, YouTube Live or a built-in classroom).</li><li>Paid access control so only enrolled students join.</li><li>A course page and schedule.</li><li>Payments (UPI and card).</li><li>Recordings attached to the course.</li><li>Attendance or participation records.</li><li>Content protection for recordings (DRM, watermarking).</li></ol>\n      <p>Building these yourself takes months; on a platform most are built in.</p>"
+  },
+  {
+   "id": "ch6",
+   "h2": "Setting up live classes on AllCoaching.",
+   "toc": "Setting up live classes on AllCoaching",
+   "html": "<ol><li>Start the 7-day free trial at studio.allcoaching.in with your mobile number.</li><li>Create a course or batch and set its price.</li><li>Connect your Zoom account through the Zoom plugin, use YouTube Live, or use the built-in live classroom.</li><li>Schedule the class; enrolled students see it in the course.</li><li>Attach the recording to the course afterwards.</li></ol>\n      <p>The built-in live classroom has monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly); live classes on YouTube Live or Zoom are unlimited on every plan, subject to your own Zoom plan.</p>"
+  },
+  {
+   "id": "ch7",
+   "h2": "Is AllCoaching free, or do you pay later?",
+   "toc": "Is AllCoaching free?",
+   "html": "<p>AllCoaching is not free. Every plan starts with a 7-day free trial and no card is needed. After that: monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale. Prices exclude GST; payment-gateway charges are separate; there is no setup fee.</p>"
+  },
+  {
+   "id": "ch8",
+   "h2": "Do’s and don’ts.",
+   "toc": "Do’s and don’ts",
+   "html": "<ul><li><strong>Do</strong> run a free demo class before charging.</li><li><strong>Do</strong> keep recordings inside the paid course, not in shared links.</li><li><strong>Do</strong> check your Zoom plan’s participant and duration limits.</li><li><strong>Don’t</strong> build a custom Zoom integration before you have paying students.</li><li><strong>Don’t</strong> share one meeting link in public WhatsApp groups.</li></ul>"
+  },
+  {
+   "id": "ch9",
+   "h2": "Three illustrative educators.",
+   "toc": "Three illustrative educators",
+   "html": "<p>Illustrative (hypothetical) examples: a JEE Physics teacher with 40 students keeps using his Zoom account but moves payments and recordings into his own academy. A spoken-English tutor runs small daily batches in the built-in live classroom within her plan’s hours. A UPSC mentor streams weekly sessions on YouTube Live, with paid notes and tests in his academy.</p>"
+  },
+  {
+   "id": "ch10",
+   "h2": "Which path fits you.",
+   "toc": "Which path fits you",
+   "html": "<ul><li><strong>Large institute with developers:</strong> Path 1 may be worth it.</li><li><strong>Want everything done for you:</strong> Path 2 — compare plans in writing.</li><li><strong>Solo educator or small institute:</strong> Path 3 — your own academy with Zoom or YouTube Live connected.</li></ul>"
+  },
+  {
+   "id": "conclusion",
+   "h2": "Integrating Zoom — the honest answer.",
+   "toc": "The honest answer",
+   "html": "<p>You rarely need to build a Zoom integration. Keep courses, payments and students in your own academy, connect Zoom or YouTube Live for the class itself, and keep recordings inside the paid course. Test one paid class end to end in a free trial before moving a batch.</p>\n      {{cta}}"
+  }
+ ],
+ "faq": [
+  [
+   "How do I integrate Zoom into my teaching app?",
+   "You can build it with the Zoom API and Meeting SDK (needs a developer), use a platform that bundles live classes, or connect your Zoom account to your own academy so only paid students see the class link. For most educators the third path is simplest."
+  ],
+  [
+   "Does AllCoaching support Zoom?",
+   "Yes. You can run unlimited live classes on YouTube Live or Zoom through the plugins, or use the built-in live classroom, which has monthly hours by plan (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly). Your Zoom plan’s own limits still apply."
+  ],
+  [
+   "Is AllCoaching free?",
+   "No. Every plan starts with a 7-day free trial and no card is needed. Then monthly plans are ₹3,999, ₹5,999 or ₹7,999 at 0% commission, or yearly plans ₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5% per sale. Prices exclude GST."
+  ],
+  [
+   "Do I need my own Zoom account?",
+   "To use Zoom, yes — it is billed by Zoom. You can also use YouTube Live or the built-in live classroom instead."
+  ],
+  [
+   "How do I stop non-paying students joining?",
+   "Keep the class link inside the paid course in your academy, not in public groups, and attach recordings to the course rather than sharing files."
+  ],
+  [
+   "How long does setup take?",
+   "Creating the studio and a course takes a few clicks; how long the rest takes depends on your content. Test one paid live class end to end during the trial."
+  ]
+ ],
+ "glossary": [
+  [
+   "zoom-meeting-sdk",
+   "Zoom Meeting SDK",
+   "Zoom’s developer kit for embedding meetings in your own app or website; needs development and a Zoom Marketplace app."
+  ],
+  [
+   "paid-access",
+   "Paid access",
+   "Only enrolled, paying students can see and join a class or recording."
+  ],
+  [
+   "built-in-live-classroom",
+   "Built-in live classroom",
+   "AllCoaching’s own live room, with monthly hours by plan (20/50/90 on monthly plans, 5/10/15 on yearly)."
+  ],
+  [
+   "drm",
+   "DRM and watermarking",
+   "Protection that makes recorded lectures harder to copy or share."
+  ]
+ ],
+ "references": [],
+ "citations": [],
+ "about": [],
+ "mentions": [],
+ "related": [
+  "/blog/how-to-conduct-live-classes-on-mobile-apps",
+  "/blog/secure-video-hosting-for-educational-content",
+  "/blogs/en/cloud-lms-vs-self-hosted-for-coaching"
+ ],
+ "legacy": {
+  "hreflang": [
+   "<link href=\"https://allcoaching.in/blogs/en/integrate-zoom-in-teaching-app-tutorial\" hreflang=\"en-IN\" rel=\"alternate\"/>",
+   "<link href=\"https://allcoaching.in/blogs/en/integrate-zoom-in-teaching-app-tutorial\" hreflang=\"x-default\" rel=\"alternate\"/>"
+  ],
+  "extra_ld": [],
+  "from": "legacy-mast-dark"
+ },
+ "steps": {
+  "name": "How to run Zoom live classes from your own academy",
+  "description": "Connect Zoom or YouTube Live to a paid course in your own academy.",
+  "total_time": "P7D",
+  "items": [
+   [
+    "Start the trial",
+    "Sign up at studio.allcoaching.in; 7-day free trial, no card."
+   ],
+   [
+    "Create a course",
+    "Create a course or batch and set its price."
+   ],
+   [
+    "Connect a live tool",
+    "Connect Zoom, use YouTube Live, or use the built-in classroom."
+   ],
+   [
+    "Schedule",
+    "Schedule the class inside the course."
+   ],
+   [
+    "Attach recordings",
+    "Add the recording to the course after class."
+   ]
+  ]
+ }
+}

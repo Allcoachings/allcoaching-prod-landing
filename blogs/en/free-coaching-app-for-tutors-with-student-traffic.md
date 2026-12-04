@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blogs/en/free-coaching-app-for-tutors-with-student-traffic · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — the free-with-traffic decision in six facts:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 9 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+No serious coaching app is free to run, and no app can promise students. This guide separates free tools, free trials and paid platforms, explains where student traffic really comes from, and shows what AllCoaching costs after its 7-day free trial.
+
+## Key takeaways
 
 - **No serious coaching app is free to run.** Free tools (YouTube, WhatsApp, Telegram, Google Forms) cost nothing; hosted platforms charge a plan, a fee per sale, or both.
 - **AllCoaching starts with a 7-day free trial, no card needed.** After that you choose a plan: monthly from ₹3,999 at 0% commission, or yearly Starter at ₹6,999 plus a 10% fee per sale (GST extra). A trial is not a free tier.
@@ -12,14 +22,6 @@ Source: https://allcoaching.in/blogs/en/free-coaching-app-for-tutors-with-studen
 - **A marketplace listing is an extra door.** Every AllCoaching plan includes a listing on the AllCoaching marketplace app, where students can search by subject, exam and language.
 - **A specific niche** (subject + exam + language) helps both search and marketplace discovery.
 - **Your academy stays yours:** own domain, own Android app (iOS on Growth and Pro, after 30 days), and student data you can export while your plan runs and for 30 days after you stop.
-
-Where we are · 2026
-
-**AllCoaching is an LMS you build yourself** — drag and drop your courses, tests, notes and live classes, then make it your brand with your own domain, logo and Android app (iOS app on Growth and Pro, after 30 days). 500+ educators across India already sell through it. Every plan starts with a 7-day free trial, and the price is on the page before you sign up.
-
-[Start your 7-day free trial](https://studio.allcoaching.in/) No card needed · 0% commission on every monthly plan, from ₹3,999 · Yearly from ₹6,999
-
-Section 01
 
 ## The "free coaching app" misconception — hosting is the easy part.
 
@@ -33,10 +35,6 @@ Strategic Definition
 
 Free tools (YouTube, WhatsApp, Telegram, Google Forms and UPI) cost nothing but leave payments, access and records manual. Hosted platforms charge a plan, a fee on sales, or both, often after a free trial. AllCoaching gives 7 days free with no card, then a published plan: monthly from ₹3,999 at 0% commission, or yearly from ₹6,999 plus a 10% fee per sale (GST extra).
 
-· · ·
-
-Section 02
-
 ## What "student traffic" actually means — and where it comes from.
 
 Student traffic is people who could buy your course arriving at your academy. It is not the same as page visits: a visit only matters if the person is looking for what you teach, in the language you teach it, at a price they can pay.
@@ -47,39 +45,24 @@ Student traffic is people who could buy your course arriving at your academy. It
 - **Marketplace listings** — places where students already browse, such as the AllCoaching marketplace app. An extra source, rarely the main one.
 - **Paid ads** — optional; test them once you know which course converts.
 
-· · ·
-
-Section 03
-
 ## How a marketplace listing helps — and its limits.
 
 On AllCoaching, every plan lists your courses on the AllCoaching marketplace app on Android, iOS and web. Students can search by subject, exam and language and find your academy there, alongside other educators.
 
 What helps a listing: a specific niche ("NEET Biology, Hindi medium"), a clear course page with price and outcome, a free demo lesson, and honest reviews from real students. What it cannot do: guarantee visits, enrolments or income. Treat it as one more door next to your own channels.
 
-Students find educators, not platforms. The platform decides how easy it is to find you, trust you and pay.
-
-· · ·
-
-Section 04
+> Students find educators, not platforms. The platform decides how easy it is to find you, trust you and pay.
 
 ## Free tools vs free trial vs paid platform — an honest comparison.
 
-Free tools Free plan elsewhere ★ AllCoaching
-
-Cost ₹0 Check limits and fee per sale 7-day free trial, then ₹3,999/mo (0%) or ₹6,999/yr + 10%
-
-Payments and access Manual Varies Automatic checkout, access and payouts
-
-Own brand Channel or group name Often the platform's Own domain and Android app; iOS on Growth and Pro
-
-Where students come from Your channels Your channels Your channels + marketplace listing
+|  | Free tools | Free plan elsewhere | ★ AllCoaching |
+| --- | --- | --- | --- |
+| Cost | ₹0 | Check limits and fee per sale | 7-day free trial, then ₹3,999/mo (0%) or ₹6,999/yr + 10% |
+| Payments and access | Manual | Varies | Automatic checkout, access and payouts |
+| Own brand | Channel or group name | Often the platform's | Own domain and Android app; iOS on Growth and Pro |
+| Where students come from | Your channels | Your channels | Your channels + marketplace listing |
 
 Some platforms advertise a free plan; read the limits and the fee taken on each sale before you build on it. AllCoaching has no free plan: the trial is for building and testing, and the plan starts after it.
-
-· · ·
-
-Section 05
 
 ## Three illustrative tutors — how the pieces fit.
 
@@ -91,10 +74,6 @@ Three illustrative tutors (hypothetical; figures are examples, not promises):
 
 **A CA Foundation tutor with no audience** starts with free lessons on YouTube and a WhatsApp group, builds her academy during the trial, and keeps the listing on as an extra channel while her audience grows.
 
-· · ·
-
-Section 06
-
 ## 7-day setup playbook — from signup to first course.
 
 1. **Day 1 — pin your niche** in one line: subject + exam + language.
@@ -105,10 +84,6 @@ Section 06
 6. **Day 6 — share the link** with your existing students, groups and followers; turn on your marketplace listing.
 7. **Day 7 — choose a plan**: yearly Starter (₹6,999 + 10%) at low sales, or monthly from ₹3,999 at 0% commission. Your own Android app is published on your Google Play Console account; Google reviews it.
 
-· · ·
-
-Section 07
-
 ## Decision framework — which route fits your tutoring?
 
 - **You have no audience yet:** start with free tools and free content; build the academy when you have a first course to sell.
@@ -116,115 +91,60 @@ Section 07
 - **You sell under about ₹4 lakh a year:** yearly Starter usually costs least on AllCoaching.
 - **You sell more:** a monthly plan at 0% commission usually leaves you more.
 
-· · ·
-
-Strategic Conclusion
-
 ## The honest answer — free tools, a trial, and your own channels.
 
 There is no free coaching app that brings students on its own. Free tools are a fine start; a hosted academy saves time once you sell; and student traffic comes mainly from your own content and channels, with a marketplace listing as an extra door. On AllCoaching you can build everything in a 7-day free trial, then choose a published plan.
 
-"An app is a house. Students still need a road to it — your teaching, your channels, and one more door on a marketplace."
+Build your own academy. Try it free for 7 days.
 
-— Amit Ratan, Founder & CEO, AllCoaching
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-About the Author
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-Amit Ratan
+No card needed · Cancel anytime in the trial · Export your data any time
 
-Founder & CEO, AllCoaching
+Why educators choose AllCoaching
 
-"We want every educator to own their academy, their app and their students, and to see the full price before they sign up."
+## Build it yourself. Own it fully.
 
-Amit Ratan is the founder and CEO of AllCoaching, where Indian educators build their own online academy. He focuses on helping educators own their brand, app and student data.
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Get Started
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Build your academy on a 7-day free trial — no card needed.
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-Sign up with your mobile number, brand your studio, upload a course and turn on your marketplace listing. After the trial, choose monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10%.
+## Glossary
 
-[Launch your tutor studio](https://studio.allcoaching.in/) [Talk to migration team](https://allcoaching.in/contact)
-
-7-day free trial · 0% commission on monthly plans · Marketplace listing included · Automatic payouts
-
-Glossary
-
-## Key terms — from this guide.
-
-Term
-
-### Free tools
+Free tools
 
 YouTube, WhatsApp, Telegram, Google Forms and UPI: no platform fee, but payments, access and records stay manual.
 
-Term
-
-### Free trial
+Free trial
 
 A set period to build before paying. AllCoaching gives 7 days with no card; it is not a free plan.
 
-Term
-
-### Student traffic
+Student traffic
 
 People who could buy your course arriving at your academy, mostly from your own audience, YouTube, Instagram, WhatsApp, search and marketplace listings.
 
-Term
-
-### Marketplace listing
+Marketplace listing
 
 Your courses listed on the AllCoaching marketplace app, where students can search by subject, exam and language. An extra channel, not a guarantee.
 
-Term
-
-### Niche
+Niche
 
 The subject, exam and language you teach, stated in one line, such as "NEET Biology, Hindi medium".
 
-Term
-
-### Platform fee
+Platform fee
 
 The share of each sale a platform keeps. AllCoaching takes 0% on monthly plans and 10%, 7.5% or 5% on yearly Starter, Growth or Pro.
 
-More from AllCoaching Blog
-
-## Continue reading
-
-Alternative · 2026
-
-### Graphy Alternative with Organic Marketplace Traffic
-
-Why Indian creators are choosing distribution-first platforms in 2026 — the website-vs-marketplace category distinction.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Zero Investment · Hinglish
-
-### Zero Investment Online Teaching Business India
-
-Kam kharche me shuruaat — mobile, ek subject aur ek published plan. 2026 Hinglish guide.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Segmentation · 2026
-
-### Course Creators vs Institutes — Segmentation Guide
-
-Individual creators and institutes have different platform needs. Eight Indian platforms mapped — and why dual-mode architecture is the structural answer.
-
-By Amit Ratan 19 min read
-
-Read guide
-
-FAQ
-
-## Frequently Asked Questions
+## Frequently asked questions
 
 **Is there a free coaching app for tutors with student traffic?**
 
@@ -257,3 +177,11 @@ You can export your content and data any time while your plan runs. If you stop,
 **Which plan should a new tutor choose?**
 
 At low sales, yearly Starter (₹6,999 + 10% per sale) usually costs least. Above roughly ₹4 lakh of yearly sales, a monthly plan at 0% commission usually leaves more (illustrative, before GST and gateway charges).
+
+## Sources
+
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
+
+Founder & CEO, AllCoaching
+
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blogs/hinglish/coaching-marketplace-india-teachers-join-free · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — puri guide 7 facts me:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 10 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+Coaching marketplace par listing se students mil sakte hain? Honest jawab: listing ek extra channel hai. Apni academy, apna app aur marketplace listing ek saath — price, fee aur kya expect karein, sab saaf.
+
+## Key takeaways
 
 - **Coaching marketplace par listing ek extra channel hai, students ki guarantee nahi.** Main raaste aapka YouTube, WhatsApp, Instagram, Google search aur offline batch rehte hain.
 - **AllCoaching par marketplace listing alag se join nahi hoti** — har plan me included hai, aapki apni academy (website + app) ke saath.
@@ -12,14 +22,6 @@ Source: https://allcoaching.in/blogs/hinglish/coaching-marketplace-india-teacher
 - **Big EdTech par padhane me reach milti hai, par students platform ke rehte hain** aur terms platform tay karta hai.
 - **Apni academy me brand, price aur student data aapke paas rehte hain.** Plan chalte hue data kabhi bhi export kar sakte ho; band karne par 30 din tak.
 - **Specific niche aur saaf listing** (subject, exam, bhasha) marketplace aur Google dono me dikhne me madad karti hai.
-
-Hum abhi kahan hain · 2026
-
-**AllCoaching ek LMS hai jo aap khud banate hain** — courses, tests, notes aur live classes drag-and-drop karein, phir apne domain, logo aur Android app (iOS app Growth aur Pro par, 30 din ke baad) ke saath ise apna brand banayein. India bhar me 500+ educators already isse courses bech rahe hain. Har plan 7 din ke free trial se shuru hota hai, aur price signup se pehle page par likha hai.
-
-[7 din free try karein](https://studio.allcoaching.in/) Card nahi chahiye · Har monthly plan par 0% commission, ₹3,999 se · Yearly ₹6,999/saal se
-
-Section 01
 
 ## "Free coaching app kaise banayein?" — sahi sawaal kya hai.
 
@@ -33,21 +35,13 @@ Strategic Definition
 
 Ek app ya site jaha bahut se educators ke courses list hote hain aur students subject, exam ya bhasha search karke educators dhoondh sakte hain. Educator ke liye yeh ek extra discovery channel hai, students ki guarantee nahi.
 
-· · ·
-
-Section 02 · Reality Check
-
 ## Apps bahut, students kam — distribution ki problem.
 
 Pichhle kuch saalon me bahut se educators ne apne apps banaye. Kai apps me students kam hain — content kharab hone ki wajah se nahi, balki isliye ki app khud students nahi laata. Student ko pehle aapke baare me pata hona chahiye: YouTube video, WhatsApp message, Google search, kisi purane student ki salah.
 
 Isliye app banane se pehle distribution ka plan banaiye: kaun se 2–3 channel aap har hafte chalayenge. Marketplace listing un channels me ek aur jod sakti hai.
 
-App banana aur audience banana do alag kaam hain. Pehla kuch clicks ka hai; doosra mahino ki consistent teaching ka.
-
-· · ·
-
-Section 03 · The Structural Distinction
+> App banana aur audience banana do alag kaam hain. Pehla kuch clicks ka hai; doosra mahino ki consistent teaching ka.
 
 ## Coaching app vs coaching marketplace — do alag cheezein.
 
@@ -62,10 +56,6 @@ Strategic Definition
 ### Own Academy
 
 Educator ki apni website aur app, apne naam, logo aur domain par, jaha price, students aur data educator ke paas rehte hain.
-
-· · ·
-
-Section 04 · The Six Pains
 
 ## Reach vs revenue vs ownership — teen trade-offs.
 
@@ -83,17 +73,9 @@ Strategic Definition
 
 Har sale ka woh percentage jo platform rakhta hai. AllCoaching par monthly plans par 0%, yearly Starter, Growth ya Pro par 10%, 7.5% ya 5%.
 
-· · ·
-
-Section 05 · The Other Side
-
 ## Student ki taraf se — bahut saare apps.
 
 Student ke phone me pehle se bahut saare apps hain. Har naye teacher ka alag app download karna unhe bhaari lagta hai. Isliye do cheezein madad karti hain: ek website jo bina download khul jaaye, aur ek shared marketplace app jaha woh alag-alag educators ko ek jagah dekh sakein. AllCoaching par aapki website, aapka Android app (iOS Growth aur Pro par, 30 din ke baad) aur marketplace listing — teeno milte hain.
-
-· · ·
-
-Section 06 · The Other Option
 
 ## Big EdTech par padhana — kya trade-off hai.
 
@@ -101,17 +83,9 @@ Bade EdTech platforms par teacher banne ka matlab hai unke brand ke neeche padha
 
 Agar aap yeh raasta lete hain, agreement padhiye: kya aap saath me apni academy chala sakte ho, recordings kiske hain, aur revenue share kya hai. Kai educators dono karte hain — platform par padhate hain aur apni academy bhi banate hain.
 
-· · ·
-
-Section 07 · The Missing Layer
-
 ## Network effects — kya madad karta hai, kya nahi.
 
 Ek shared marketplace me jitne zyada achhe educators hote hain, utne zyada students wahan browse karne aate hain — yeh network effect hai. Par isse har educator ko automatically students nahi milte. Jo madad karta hai: specific niche, saaf course page, honest reviews, aur aapka apna content (YouTube, notes) jo trust banata hai.
-
-· · ·
-
-Section 08 · The Operating System
 
 ## AllCoaching — apni academy plus marketplace listing.
 
@@ -121,10 +95,6 @@ AllCoaching ek LMS hai jo aap khud banate ho, coaching ke liye Shopify jaisa: si
 - Courses, tests, PDF notes, YouTube Live ya Zoom par unlimited live classes, plus built-in live classroom ke monthly hours.
 - UPI aur card checkout, automatic payouts, DRM aur watermarking.
 - AllCoaching marketplace app par listing — ek extra channel, guarantee nahi.
-
-· · ·
-
-Section 09 · The Economics
 
 ## Join karne ka asli kharcha — honest economics.
 
@@ -137,10 +107,6 @@ AllCoaching par marketplace listing ke liye alag se "join" fee nahi hai — list
 
 Rough guide (illustrative, GST se pehle): lagbhag ₹4 lakh saalana sales tak yearly Starter aksar kam padta hai; uske upar monthly plan zyada bachata hai. Plan band karne par academy paid period ke end me offline hoti hai, aur 30 din tak content aur data export kar sakte ho.
 
-· · ·
-
-Section 10 · The Decision Matrix
-
 ## Kis teacher ke liye kaunsa choice — 2026 ka honest verdict.
 
 - **Naye teacher, audience nahi:** apni academy trial me banaiye, marketplace listing on rakhiye, aur YouTube/WhatsApp par free content se trust banaiye.
@@ -148,15 +114,13 @@ Section 10 · The Decision Matrix
 - **Offline institute online aa raha hai:** apne existing students ko apni website aur app par laaiye; team seats (3, 5 ya 7) plan ke hisaab se.
 - **Bade platform par padhane wale teacher:** agreement check karke apni academy saath me shuru kariye.
 
-Verdict
+Build your own academy. Try it free for 7 days.
 
-App hai par students nahi, to sirf app badalna kaafi nahi.
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-Distribution ka plan banaiye — apna content, apne channels, aur marketplace listing ek extra darwaze ki tarah.
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-· · ·
-
-Strategic Conclusion
+No card needed · Cancel anytime in the trial · Export your data any time
 
 ## Coaching marketplace join karne ka asli answer.
 
@@ -167,67 +131,36 @@ Strategic Conclusion
 - **Published pricing** — monthly ₹3,999 se 0% commission, ya yearly ₹6,999 + 10%.
 - **Distribution aapka kaam** — YouTube, WhatsApp, Google aur offline.
 
-"App hai par students nahi — yeh aksar distribution ki problem hai. Apni academy ko ghar banaiye, marketplace listing ko ek extra darwaza, aur apne channels ko main raasta."
+Why educators choose AllCoaching
 
-— Amit Ratan, Founder & CEO, AllCoaching
+## Build it yourself. Own it fully.
 
-About the Author
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Amit Ratan
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Founder & CEO, AllCoaching
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-"Educators ko apni academy apne naam se chalani chahiye, aur saath me ek aisi jagah bhi honi chahiye jaha naye students unhe dhoondh sakein."
+## Glossary
 
-Amit Ratan is the founder and CEO of AllCoaching, where Indian educators build their own online academy. He has spent over a decade studying the operational reasons coaching businesses plateau — and the architectural shifts that allow them to scale smoothly past those plateaus. AllCoaching is built around the conviction that in 2026, the engagement infrastructure of a coaching business — onboarding, communication, content delivery, and most of all, interactive testing — should run itself, so educators can do what they actually signed up for: teach.
+Coaching Marketplace
 
-Get Started
+Ek app ya site jaha bahut se educators ke courses list hote hain aur students subject, exam ya bhasha search karke educators dhoondh sakte hain. Educator ke liye yeh ek extra discovery channel hai, students ki guarantee nahi.
 
-Apni academy aaj banana shuru karein — 7 din free trial, card nahi.
+Own Academy
 
-Mobile, WhatsApp aur ek subject. Signup ke baad apna branded studio set kariye, ek course upload kariye, aur marketplace listing on kariye. Trial ke baad monthly ₹3,999 se 0% commission, ya yearly ₹6,999 + 10%.
+Educator ki apni website aur app, apne naam, logo aur domain par, jaha price, students aur data educator ke paas rehte hain.
 
-[7 din free try karein](https://studio.allcoaching.in/) [Pricing dekhein](https://allcoaching.in/pricing)
+Platform Fee
 
-From ₹3,999/mo or ₹6,999/yr · 0% commission on monthly plans · Monthly: stop any month · Marketplace listing included
+Har sale ka woh percentage jo platform rakhta hai. AllCoaching par monthly plans par 0%, yearly Starter, Growth ya Pro par 10%, 7.5% ya 5%.
 
-More from AllCoaching Blog
-
-## Continue reading
-
-Founder's Mega Guide · Hinglish
-
-### Apna Coaching App Kaise Banaye Free
-
-3 real paths — DIY, white-label SaaS, ya ready platform. Hidden costs aur 7 din free trial se shuruaat.
-
-By Amit Ratan 20 min read
-
-Read guide
-
-Comparison · Hinglish
-
-### Teachers Ke Liye Best Coaching App 2026
-
-Top 5 coaching apps ka architectural verdict — Classplus, Teachmint, Graphy, Unacademy, AllCoaching. 6 profile-based decision matrix.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Platform Economics · 2026
-
-### EdTech Marketplace India & "App Fatigue"
-
-Lots of personal apps, little comparison. Why discovery is hard in Indian online education.
-
-By Amit Ratan 16 min read
-
-Read guide
-
-FAQ
-
-## Frequently Asked Questions
+## Frequently asked questions
 
 **Coaching marketplace kya hai?**
 
@@ -260,3 +193,11 @@ Haan. Har plan me apna Android app, aapke Google Play Console account par ($25 e
 **Plan band karne par mere students aur data ka kya hoga?**
 
 Plan chalte hue content aur data kabhi bhi export kar sakte ho. Plan band karne par academy paid period ke end me offline hoti hai, aur 30 din tak export kar sakte ho ya wapas aa sakte ho; uske baad uploaded videos delete hote hain. Monthly plans kabhi bhi band kar sakte ho.
+
+## Sources
+
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
+
+Founder & CEO, AllCoaching
+
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

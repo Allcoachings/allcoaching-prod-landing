@@ -4,13 +4,17 @@
 
 Source: https://allcoaching.in/blog/student-progress-tracking-analytics-tools-coaching-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-Student progress tracking and analytics tools for Indian coaching institutes in 2026 are not the attendance register dressed in a dashboard. They are a six-layer operational system — individual proficiency, batch health, faculty effectiveness, content performance, revenue and lifetime value, and predictive drop-off risk — that converts raw classroom signals into the Monday morning decisions a coaching manager actually makes. Most institutes still confuse the first layer with the entire system, and that confusion is the reason their retention curves bend the wrong way every quarter no matter how good the teaching is.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 41 min read
 
-If you run a coaching institute with 200, 500, or 2,000 paid students, you already know the management ceiling. The owner can hold the whole picture in their head when there are 40 students. By 300, the owner is asking coordinators questions and getting confident-sounding answers that turn out to be wrong. By 800, the institute is flying blind in slow motion — payments are coming in, classes are running, results are being published, and yet every quarter feels harder to grow than the last. The cause is almost never teaching quality. The cause is the absence of a management-grade analytics layer that surfaces what is actually happening across batches, faculty, content, and individual students.
+**On this page**
 
-This article is the advanced operational guide for owners, academic managers, and operations heads who are ready to graduate from attendance-only tracking to decision-grade student analytics. It is not a beginner's overview — it is the architecture, the metrics, the dashboards, the workflows, and the decisions, written for the manager who has felt the ceiling and is looking for the structural fix. The stakes are not small — India's edtech market is already valued at roughly **₹64,875 crore (about US$7.5 billion)** and is projected to reach **₹2,50,850 crore (US$29 billion) by 2030** per IBEF, and the institutes that capture a disproportionate share of that growth will be the ones whose management decisions compound on a real analytics layer rather than a spreadsheet.[1] Institutes that move from attendance-only tracking to advanced six-layer analytics can recover a share of at-risk paid students and lift Learner Lifetime Value; the size of the gain varies by institute, so measure your own baseline first. The numbers are not magical — they are what happens when management starts seeing the institute the way the data already saw it.
+Start your online academy today. **7 days free.**
 
-**Key Takeaways** — the entire post in six facts:
+[Start free trial](https://studio.allcoaching.in/)
+
+Most Indian coaching institute managers track attendance and call it analytics. The advanced 2026 operational guide for owners and operations heads who want to scale past that ceiling — six analytics layers, cohort retention curves, Faculty Effectiveness Index, drop-off risk scoring, and the decisions that actually move retention and revenue.
+
+## Key takeaways
 
 - **Attendance tracking captures 1 signal per student; advanced analytics captures 25–50** — watch time, lesson completion, test trends, doubt velocity, weak-topic proficiency, drop-off probability, exam-readiness. The signal count alone is the difference between describing the past and predicting the future.
 - **Six analytics layers define management-grade tracking** — individual proficiency, batch health, Faculty Effectiveness Index, content performance heatmap, cohort retention curves, and drop-off risk scoring. Missing any one layer leaves a class of operational decisions unmade.
@@ -19,17 +23,13 @@ This article is the advanced operational guide for owners, academic managers, an
 - **Faculty Effectiveness Index normalises across exam categories and batch sizes** — combining proficiency improvement, doubt-resolution velocity, retention rate, and student satisfaction into one fair, comparable per-teacher score that drives batch allocation decisions.
 - **Learner Lifetime Value (LLV) can be a multiple of the initial fee** for Indian competitive-exam coaching institutes when test series, revision packages, and longitudinal upgrades are operationally surfaced. Optimising for LLV instead of ARPS can lift annual revenue on the same student base.
 
-Where we are · 2026
-
-**AllCoaching is an LMS you build yourself** — drag and drop your courses, tests, notes and live classes, then make it your brand with your own domain, logo and Android app (iOS app on Growth and Pro, after 30 days). 500+ educators across India already sell through it. Every plan starts with a 7-day free trial, and the price is on the page before you sign up.
-
-[Start your 7-day free trial](https://studio.allcoaching.in/) No card needed · 0% commission on every monthly plan, from ₹3,999 · Yearly from ₹6,999
-
-"Most coaching managers measure students. Advanced coaching managers measure the gap between where each student is and where they need to be — and then organise the institute around closing that gap."
-
-— The strategic principle behind every six-layer analytics studio
-
 ## What Advanced Student Analytics Actually Is
+
+Student progress tracking and analytics tools for Indian coaching institutes in 2026 are not the attendance register dressed in a dashboard. They are a six-layer operational system — individual proficiency, batch health, faculty effectiveness, content performance, revenue and lifetime value, and predictive drop-off risk — that converts raw classroom signals into the Monday morning decisions a coaching manager actually makes. Most institutes still confuse the first layer with the entire system, and that confusion is the reason their retention curves bend the wrong way every quarter no matter how good the teaching is.
+
+If you run a coaching institute with 200, 500, or 2,000 paid students, you already know the management ceiling. The owner can hold the whole picture in their head when there are 40 students. By 300, the owner is asking coordinators questions and getting confident-sounding answers that turn out to be wrong. By 800, the institute is flying blind in slow motion — payments are coming in, classes are running, results are being published, and yet every quarter feels harder to grow than the last. The cause is almost never teaching quality. The cause is the absence of a management-grade analytics layer that surfaces what is actually happening across batches, faculty, content, and individual students.
+
+This article is the advanced operational guide for owners, academic managers, and operations heads who are ready to graduate from attendance-only tracking to decision-grade student analytics. It is not a beginner's overview — it is the architecture, the metrics, the dashboards, the workflows, and the decisions, written for the manager who has felt the ceiling and is looking for the structural fix. The stakes are not small — India's edtech market is already valued at roughly **₹64,875 crore (about US$7.5 billion)** and is projected to reach **₹2,50,850 crore (US$29 billion) by 2030** per IBEF, and the institutes that capture a disproportionate share of that growth will be the ones whose management decisions compound on a real analytics layer rather than a spreadsheet.[1] Institutes that move from attendance-only tracking to advanced six-layer analytics can recover a share of at-risk paid students and lift Learner Lifetime Value; the size of the gain varies by institute, so measure your own baseline first. The numbers are not magical — they are what happens when management starts seeing the institute the way the data already saw it.
 
 Ask ten coaching institute managers what "student analytics" means and you will get ten different versions of the same answer: attendance, test marks, and maybe a parent meeting at the end of the term. This is not analytics. This is record-keeping with a dashboard skin. Advanced student analytics is the structured capture of multi-signal data per student per week, the cross-aggregation of that data across batch, faculty, content, and cohort dimensions, and the surfacing of the resulting patterns as actionable management decisions. Each of those three steps — capture, aggregate, decide — is a separate engineering problem most coaching institutes have never explicitly solved.
 
@@ -43,13 +43,11 @@ In 2026 India, an advanced student analytics system captures at minimum the foll
 
 The aggregation problem is harder. Once you have 15–50 signals per student per week and you run 12 batches, 8 faculty, and 4 exam categories, the number of cross-cuts a manager might want to look at is in the hundreds. Which batches have engagement scores below 65? Which teachers have FEI below 70? Which lessons in the JEE Foundation track have content-abandonment above 40%? Which May-2026 cohort students have crossed the 0.6 drop-off threshold this week? Pre-computed aggregations across all of these axes — refreshed every few minutes — are the difference between a manager who sees the institute and a manager who guesses at it. The third step, decision, is the easy one once the first two are solved properly: the dashboard surfaces a ranked intervention queue, and the manager works it.
 
-· · ·
-
 ## Why Excel and Whiteboard Tracking Fail at Management Scale
 
 Excel works at 40 students. It is mostly intact at 80. By 150 it starts cracking in ways the manager rarely notices. By 300, the institute is making meaningful operational decisions from data that is partially wrong, frequently late, and structurally incapable of surfacing the patterns that actually matter. The failure is not Excel's fault — it is the fault of using a single-user, sheet-based tool for a multi-user, time-series, cross-aggregated operational problem.
 
-"The spreadsheet that ran your institute at 100 students is the spreadsheet that will hide your retention crisis at 400. The tool does not warn you when it has outgrown its job — the manager only learns when a quarter's numbers come in lower than expected and there is no audit trail to diagnose why."
+> "The spreadsheet that ran your institute at 100 students is the spreadsheet that will hide your retention crisis at 400. The tool does not warn you when it has outgrown its job — the manager only learns when a quarter's numbers come in lower than expected and there is no audit trail to diagnose why."
 
 The specific failure modes of spreadsheet-based tracking at a 200–500 student coaching institute are predictable, and they show up in roughly this order:
 
@@ -67,8 +65,6 @@ Honest Calculation
 Manager and coordinator time spent on weekly data reconciliation: **8–14 hours/week × 4.3 weeks = ₹86,000–₹2,15,000/year** at typical loaded staff cost. Paid students lost to undetected drop-off (12–18% of cohort, ₹8,000 average fee): **₹17–35 lakh/year** in revenue not collected. Faculty under-utilisation from unmeasured effectiveness (10–15% of total faculty cost spent on misallocated assignments): **₹4–9 lakh/year**. Parent churn from unanswered "how is my child doing?" queries: hard to quantify directly, but **5–9% of renewals annually**. Total invisible annual cost for a ₹2.4 Cr institute: **₹22–46 lakh** — none of which appears as a line item on the P&L.
 
 This is not an argument that spreadsheets are bad. They are excellent at what they were designed for. **The argument is that an Indian coaching institute past 150 active students has operational requirements that exceed the design envelope of any single-user, sheet-based tool** — and the cost of staying inside that envelope is paid in revenue and retention, not in software licenses.
-
-· · ·
 
 ## The Six Layers of Student Progress Analytics
 
@@ -118,37 +114,35 @@ Per-student drop-off probability score (0.0–1.0) derived from 10–20 engageme
 
 The six layers are not interchangeable. They are not "pick three." They are the minimum operational picture of a coaching institute past the 150-student threshold. **An institute running with fewer layers is not running with less data — it is running with less management capability.**
 
-· · ·
-
 ## Vanity Metrics vs. Decision Metrics
 
 A common failure mode among coaching managers transitioning to advanced analytics is to confuse more metrics with better metrics. The new dashboard arrives with 80 numbers visible at once, and the manager dutifully studies all 80 every Monday, learns nothing, and concludes the new system is no better than Excel. The diagnosis is wrong — the system is fine; the management discipline of separating vanity metrics from decision metrics is missing.
 
-"A vanity metric makes the board deck look good. A decision metric makes the manager act. The job of an analytics studio is not to surface every number it can measure — it is to filter to the small set of numbers each role actually decides from."
+> "A vanity metric makes the board deck look good. A decision metric makes the manager act. The job of an analytics studio is not to surface every number it can measure — it is to filter to the small set of numbers each role actually decides from."
 
 The rule for distinguishing them is mechanical: **for every metric on the management dashboard, write down the decision it triggers. If you cannot write the decision in one sentence, the metric is vanity.** "Total minutes watched this week" is vanity — the manager does nothing different whether the number is 4,200 or 6,800. "Batches with engagement score below 65" is decision — the manager opens those batches' student lists and assigns interventions.
 
-Vanity Metric
+#### Vanity Metric
 
 **Total logins this week.** Looks impressive in a board update. Triggers no operational decision — a 15,000 number versus a 22,000 number does not change what the manager does on Monday morning.
 
-Decision Metric
+#### Decision Metric
 
 **Students whose login frequency dropped >40% versus their own 4-week baseline.** Triggers immediate inclusion in the at-risk queue, automated WhatsApp nudge, and faculty alert.
 
-Vanity Metric
+#### Vanity Metric
 
 **Average test score across the institute.** A single aggregate number that hides every operational signal — strong batches mask weak batches, strong students mask weak students, recent recoveries mask early-quarter losses.
 
-Decision Metric
+#### Decision Metric
 
 **Score-delta per student per topic versus the previous 3 tests.** Identifies regressions immediately, surfaces topic-level weakness, and feeds the personalised revision plan that the faculty actually uses.
 
-Vanity Metric
+#### Vanity Metric
 
 **Total WhatsApp messages sent.** A pure activity count. The fact that an institute sent 14,000 messages last week tells the manager nothing — the messages could be all noise.
 
-Decision Metric
+#### Decision Metric
 
 **Intervention-message response rate by template and segment.** Tells the manager which intervention copy is working, which is being ignored, and which segments need a different channel entirely.
 
@@ -159,8 +153,6 @@ Question Often Asked
 ### How do I tell my management team which metrics are vanity if they have been celebrating them for years?
 
 The honest path is the mechanical test. For each metric currently celebrated — total logins, total watch hours, total messages — ask the team to articulate the decision the metric triggers and the threshold at which the decision changes. **Most "celebrated" metrics fail the test the moment it is asked** — they are growth indicators, not management instruments. Reframe them as institutional vanity (perfectly fine on the website hero or the investor update) and move the operational review to decision metrics. As a structural pattern, this single re-framing exercise cuts the average management dashboard from 35–50 metrics to 7–12 — and the institute's Monday review goes from 90 minutes of skimming to 30 minutes of acting.
-
-· · ·
 
 ## What an Integrated Analytics Layer Should Show
 
@@ -216,11 +208,9 @@ View 7
 
 The ranked list of students above the drop-off threshold, each with their risk score, the engagement signals driving the score, and the next action for each (WhatsApp nudge, parent call, faculty alert, a 1:1 doubt session). This is usually the highest-return view of all — the institute moves from reactive churn management to proactive retention every week.
 
-"Analytics should not be a BI tool bolted onto an LMS. It should be the management layer of the same record that runs onboarding, fees and content — which is how the manager comes to see an institute, not a database."
+> "Analytics should not be a BI tool bolted onto an LMS. It should be the management layer of the same record that runs onboarding, fees and content — which is how the manager comes to see an institute, not a database."
 
 The practical implication is that analytics is less a purchase than a habit. Wherever your students, fees and tests already live together, the manager's job is to pick the seven decision metrics, set a drop-off threshold and intervention routine, and run the Monday review off that one record instead of scattered Excel sheets. **The technical setup takes hours; the management discipline takes a quarter to fully internalise.**
-
-· · ·
 
 ## Reading the Cohort Retention Curve
 
@@ -238,59 +228,26 @@ The retention curve plots the percentage of a single enrollment cohort (for exam
 
 **The mid-course collapse** — stable retention through weeks 4–6 followed by a sharp week 7–9 decline — is usually a content or pacing problem. The course got harder, the test scores got worse, the students lost confidence, and a critical mass disengaged together. The diagnostic is in the content performance heatmap (which lessons in that window have high abandonment?) and the faculty effectiveness view (is one teacher's batch showing the collapse while others are not?). The collapse rarely repairs itself; the manager must intervene in content or faculty assignment before the next cohort hits the same window.
 
-**The retention curve discipline.** Every Monday, the manager should compare the current week of every active cohort against the same week of the previous 2–3 cohorts on the same exam category. **Divergence of more than 8–12 percentage points** at any single week is an investigation trigger — open the batch list, check the engagement scores, identify the students who churned, and trace back to which intervention should have fired but didn't.
-
-· · ·
-
 ## Faculty Effectiveness Index in Practice
 
 The most consequential operational decision a coaching manager makes every quarter is which teacher gets which batch. Get the allocation right and retention compounds, test scores rise, parent renewals come in early. Get it wrong and the institute loses a quarter's revenue from a misalignment that nobody can articulate but everybody senses. **The Faculty Effectiveness Index exists to make this decision data-driven instead of intuition-driven** — and to do so fairly, in a way that does not penalise teachers running harder batches.
 
 FEI combines four signals into a single 0–100 score:
 
-1
-
-Signal · 35% weight
-
-### Proficiency Improvement Delta
-
-Average proficiency-score improvement of students during the teacher's classes, measured across test deltas and topic-level mastery. **Normalised against the cohort's entry-level proficiency** — a teacher who lifts a weak batch by 15 points is structurally compared against a teacher who lifts a strong batch by 8 points on the same scale.
-
-2
-
-Signal · 25% weight
-
-### Doubt-Resolution Velocity
-
-Median time from doubt raised to doubt resolved across the teacher's assigned students. Low velocity tightly correlates with student confidence, lesson completion, and retention. **A teacher with 2-hour median resolution outperforms one with 28-hour median on every downstream metric** — and the FEI surfaces this even when test-score differences are statistically thin.
-
-3
-
-Signal · 25% weight
-
-### Retention Rate of Assigned Batches
-
-Percentage of paid students in the teacher's batches still actively engaged at the end of each measurement window (typically 90 days). **The most direct measure of whether the teacher is keeping students in the learning relationship** — distinct from raw teaching quality, which a teacher with poor retention may also score well on in isolation.
-
-4
-
-Signal · 15% weight
-
-### Student Satisfaction Rating
-
-Aggregated rating from in-app student feedback at lesson-completion and end-of-course checkpoints. **Weighted lowest of the four signals because ratings are noisier and more sensitive to recency and selection bias** than the behavioural signals — but still essential as a counterweight to faculty who optimise for test scores at the cost of student experience.
+1. **Signal · 35% weight. Proficiency Improvement Delta** Average proficiency-score improvement of students during the teacher's classes, measured across test deltas and topic-level mastery. **Normalised against the cohort's entry-level proficiency** — a teacher who lifts a weak batch by 15 points is structurally compared against a teacher who lifts a strong batch by 8 points on the same scale.
+2. **Signal · 25% weight. Doubt-Resolution Velocity** Median time from doubt raised to doubt resolved across the teacher's assigned students. Low velocity tightly correlates with student confidence, lesson completion, and retention. **A teacher with 2-hour median resolution outperforms one with 28-hour median on every downstream metric** — and the FEI surfaces this even when test-score differences are statistically thin.
+3. **Signal · 25% weight. Retention Rate of Assigned Batches** Percentage of paid students in the teacher's batches still actively engaged at the end of each measurement window (typically 90 days). **The most direct measure of whether the teacher is keeping students in the learning relationship** — distinct from raw teaching quality, which a teacher with poor retention may also score well on in isolation.
+4. **Signal · 15% weight. Student Satisfaction Rating** Aggregated rating from in-app student feedback at lesson-completion and end-of-course checkpoints. **Weighted lowest of the four signals because ratings are noisier and more sensitive to recency and selection bias** than the behavioural signals — but still essential as a counterweight to faculty who optimise for test scores at the cost of student experience.
 
 The composite score gives the manager a ranked, comparable view of the entire faculty roster — visible alongside each teacher's batch assignments, exam category, and student-count load. The allocation logic that follows is straightforward: strong concept teachers (high improvement delta, high satisfaction) go to foundation batches where mastery building is the job. Strong revision teachers (high doubt velocity, high retention) go to revision batches where momentum maintenance is the job. Misalignment is what the FEI surfaces, and re-allocation is the corrective action.
 
 A common manager concern is that FEI will demotivate faculty by reducing them to a single number. The honest answer is that the number is private to the manager and the teacher — faculty see their own FEI breakdown and the four signals driving it, but not the leaderboard against peers. **The point of the metric is operational allocation, not public ranking**, and the teachers we have observed in our experience generally find the four-signal breakdown more actionable than the legacy "student feedback survey" format because it tells them which specific behaviour to adjust.
 
-· · ·
-
 ## Drop-off Risk Scoring and Intervention
 
 Of the six analytics layers, the predictive drop-off layer is the one most institutes have never operationalised — and the one with the highest ROI when they finally do. The mechanic is simple to describe and operationally transformative once it runs: for every paid student, every day, compute a probability score (0.0 to 1.0) that the student will disengage in the next 14 to 28 days, and route every student above the threshold into an automated intervention queue before the legacy 60-day churn window opens.
 
-"Reactive retention is the practice of finding out a student has churned and trying to win them back. Predictive retention is the practice of finding out a student is about to churn and acting before they do. The economics of the two are not comparable — predictive recovery costs a fraction of reactive win-back and works on 3–5× the population."
+> "Reactive retention is the practice of finding out a student has churned and trying to win them back. Predictive retention is the practice of finding out a student is about to churn and acting before they do. The economics of the two are not comparable — predictive recovery costs a fraction of reactive win-back and works on 3–5× the population."
 
 The model that produces the risk score ingests 10–20 engagement signals per student. The specific signals matter less than their structure — they are all **deltas, not absolutes**. A student watching 4 hours per week is not at risk in isolation; a student whose watch time dropped from 12 hours per week to 4 in three weeks is at risk. A student attempting 2 tests in a month is not at risk in isolation; a student whose test attempt rate dropped 60% from their own baseline is at risk. The model's job is to learn the personal baseline for each student and flag deviation from that baseline, not to apply institute-wide thresholds.
 
@@ -309,31 +266,21 @@ Typical input signals include:
 
 The intervention workflow that fires when a student crosses the threshold is configurable but typically follows a four-step cascade. **First, a personalised WhatsApp nudge from the institute** — not a generic broadcast, but a message that references the specific signal that triggered the alert ("we noticed you haven't watched the new physics revision lesson — here is the direct link"). **Second, a parent notification** when the risk score remains elevated 72 hours after the first nudge. **Third, a faculty alert** routing the student into the next 1:1 doubt session. **Fourth, a manager-level review** when the score remains above threshold after 7 days of intervention — at which point the case becomes a structural retention concern, not a re-engagement one.
 
-**The recovery effect.** In practice, institutes that operationalise drop-off risk scoring with the four-step intervention cascade recover **a share of at-risk paid students within the first quarter** compared to legacy reactive-only workflows. The recovery is concentrated in the 0.6–0.8 risk band — students above 0.85 are typically already past the realistic recovery point and require a different operational treatment (often a refund and post-mortem rather than a re-engagement attempt).
-
 Question Often Asked
 
 ### What threshold should I configure for the drop-off risk score?
 
 The default 0.6 threshold is calibrated for the median Indian coaching institute and typically generates an intervention queue of 8–14% of the active paid roster — a workload the institute's coordinator team can realistically work through every week. **Institutes with stronger faculty bandwidth can lower the threshold to 0.5** and treat more students proactively, at the cost of more false positives. Institutes with thin operations teams can raise the threshold to 0.7 and focus on the highest-risk segment only, at the cost of catching fewer students in time. The threshold is not a clinical value — it is an operational dial that should be tuned against the institute's intervention capacity, not against an abstract model accuracy target.
 
-· · ·
-
 ## Revenue, ARPS, and Learner Lifetime Value
 
 The single most under-instrumented layer in most Indian coaching institutes is revenue analytics at the student and cohort level. Owners track total revenue, monthly collections, and pending fees — and stop there. The result is that the institute's most valuable operational lever, **Learner Lifetime Value**, remains invisible. Two institutes with identical ₹2.4 Cr annual revenue can have wildly different LLV profiles — and the one with the higher LLV is structurally more profitable, more retention-stable, and more growth-resilient even though the headline number looks the same.
 
-1.8×
+**1.8×** 1.8× LLV multiple lower bound for Indian competitive-exam coaching
 
-LLV multiple lower bound for Indian competitive-exam coaching
+**3.4×** 3.4× LLV multiple upper bound with structured cross-sell + revision packages
 
-3.4×
-
-LLV multiple upper bound with structured cross-sell + revision packages
-
-LLV
-
-The metric to optimise alongside ARPS; measure your own uplift
+**LLV** LLV The metric to optimise alongside ARPS; measure your own uplift
 
 Average Revenue Per Student (ARPS) captures what the institute earns per student in the current accounting period. **Learner Lifetime Value (LLV) captures the projected total rupee revenue across the student's entire relationship with the institute** — initial course, renewals into the next academic year, cross-sells of test series and PDFs and revision packages, sibling enrollments, and longitudinal upgrades from foundation to advanced. For a student who joined a NEET Foundation batch at ₹35,000 and over 18 months also purchased a ₹12,000 test series, an ₹8,000 revision package, referred a younger sibling at ₹35,000, and renewed into the advanced batch at ₹48,000, the LLV is ₹1,38,000 — almost 4× the headline ARPS. This is exactly why the choice of the [best platform for selling PDF notes and test series](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) is an analytics decision as much as a commerce one — the cross-sell surfaces that lift LLV only work when the studio can see which student is ready to buy what, and when.
 
@@ -347,119 +294,65 @@ First, test series cross-sell to students completing core content, which raises 
 
 The honest framing for a coaching manager is that **revenue analytics is not a finance function — it is the back-half of the retention story**. The student who retains is the student who buys again. The student who buys again is the student who refers. The institute that instruments LLV alongside drop-off risk is the institute that compounds revenue on the same student base while a peer institute keeps acquiring new students to replace the ones it quietly lost.
 
-· · ·
-
 ## The 7-Day Analytics Adoption Playbook
 
 The transition from attendance-only tracking to advanced six-layer analytics takes seven working days at a 200–500 student institute on an integrated platform — and 8 to 16 weeks plus ₹4–10 lakh on a standalone BI stack. The seven-day playbook below assumes an integrated platform where students, fees, tests and content already live together; timelines stretch where data has to traverse separate systems. These timelines are illustrative.
 
-1
-
-Day 1
-
-### Inventory Current Metrics and the Decisions They Drive
-
-Document every metric the management team currently looks at weekly and monthly. **For each metric, write down the decision it actually drives in one sentence.** Metrics that fail the test are vanity. The output is a shortlist of 6–10 decision-grade metrics worth instrumenting in the new system.
-
-2
-
-Day 2
-
-### Bring 90 Days of Historical Data Into One Place
-
-Bring students, batches, fee records and the last 90 days of attendance and test scores into one place, from your existing sheets. **Record a baseline batch health snapshot** against which all future weekly reviews are compared.
-
-3
-
-Day 3
-
-### Configure Batches, Cohorts, and Exam-Category Mappings
-
-Map every active batch to its exam category (NEET Foundation, JEE Advanced, UPSC Mains, SSC CGL Tier-1, etc.) and tag each cohort with its enrollment month. **This is the data spine that retention curves and FEI are computed against** — about 30–45 minutes of manager review for a typical 200–500 student institute.
-
-4
-
-Day 4
-
-### Set Drop-off Risk Thresholds and Intervention Workflows
-
-Configure the risk threshold (default 0.6). Define the WhatsApp nudge templates, parent notification rules, and faculty alert routing. **Test the workflow with a manually-flagged student to verify end-to-end delivery** — typically 30 minutes of configuration plus a 2-hour observation window.
-
-5
-
-Day 5
-
-### Roll Out Faculty and Parent Dashboards
-
-Faculty receive a read-only per-batch view of their assigned students and the at-risk queue scoped to their batches. Parents start receiving the weekly WhatsApp progress summary for their child. **This is the day analytics stops being a manager-only tool and becomes operational across the institute.**
-
-6
-
-Day 6
-
-### Parallel Run for Two Days
-
-The management team reviews both the legacy reports and the new studio for two days. **Reconcile discrepancies** — most are edge cases around student name variants, overlapping fee plans, and cross-batch faculty assignment. This validation prevents the cutover from creating new chaos.
-
-7
-
-Day 7
-
-### Cutover and Retire Manual Reports
-
-Retire the Excel sheets, the whiteboard, and the WhatsApp-group reporting. **Monday review now runs off the integrated view.** Set a recurring monthly audit to confirm the seven decision metrics are still driving action and adjust risk thresholds based on observed cohort behaviour over the next quarter.
+1. **Day 1. Inventory Current Metrics and the Decisions They Drive** Document every metric the management team currently looks at weekly and monthly. **For each metric, write down the decision it actually drives in one sentence.** Metrics that fail the test are vanity. The output is a shortlist of 6–10 decision-grade metrics worth instrumenting in the new system.
+2. **Day 2. Bring 90 Days of Historical Data Into One Place** Bring students, batches, fee records and the last 90 days of attendance and test scores into one place, from your existing sheets. **Record a baseline batch health snapshot** against which all future weekly reviews are compared.
+3. **Day 3. Configure Batches, Cohorts, and Exam-Category Mappings** Map every active batch to its exam category (NEET Foundation, JEE Advanced, UPSC Mains, SSC CGL Tier-1, etc.) and tag each cohort with its enrollment month. **This is the data spine that retention curves and FEI are computed against** — about 30–45 minutes of manager review for a typical 200–500 student institute.
+4. **Day 4. Set Drop-off Risk Thresholds and Intervention Workflows** Configure the risk threshold (default 0.6). Define the WhatsApp nudge templates, parent notification rules, and faculty alert routing. **Test the workflow with a manually-flagged student to verify end-to-end delivery** — typically 30 minutes of configuration plus a 2-hour observation window.
+5. **Day 5. Roll Out Faculty and Parent Dashboards** Faculty receive a read-only per-batch view of their assigned students and the at-risk queue scoped to their batches. Parents start receiving the weekly WhatsApp progress summary for their child. **This is the day analytics stops being a manager-only tool and becomes operational across the institute.**
+6. **Day 6. Parallel Run for Two Days** The management team reviews both the legacy reports and the new studio for two days. **Reconcile discrepancies** — most are edge cases around student name variants, overlapping fee plans, and cross-batch faculty assignment. This validation prevents the cutover from creating new chaos.
+7. **Day 7. Cutover and Retire Manual Reports** Retire the Excel sheets, the whiteboard, and the WhatsApp-group reporting. **Monday review now runs off the integrated view.** Set a recurring monthly audit to confirm the seven decision metrics are still driving action and adjust risk thresholds based on observed cohort behaviour over the next quarter.
 
 The seven days are technical. The harder transition is the management discipline that follows — the manager who has spent five years opening Excel on Monday morning must learn to open the studio instead and trust that the seven decision metrics in front of them are sufficient. **That cultural transition typically takes one full quarter**, and it is the rate-limiting step on the entire analytics adoption, not the technical rollout.
-
-· · ·
 
 ## Mistakes Coaching Managers Make with Analytics
 
 After working with hundreds of Indian coaching institute managers across NEET, JEE, UPSC, SSC, banking, CAT, and state-board categories, a small number of mistakes repeat with painful consistency. They are not exotic; they are predictable — and every one of them is silently costing the institute retention and revenue that the analytics system was supposed to surface.
 
-The Mistake
+#### The Mistake
 
 **Treating the analytics dashboard as a board-reporting tool.** The manager opens it once a month for the owner update, sees the green numbers, closes it. The intervention queue sits unworked.
 
-The Fix
+#### The Fix
 
 Monday-morning operational ritual: open the studio first, work the at-risk queue, review batch health, then open email. **The studio is a work surface, not a report.**
 
-The Mistake
+#### The Mistake
 
 **Importing every legacy metric into the new dashboard.** The studio ends up with 60+ metrics, the manager scans none of them, and the institute concludes "analytics doesn't work for us."
 
-The Fix
+#### The Fix
 
 Start with the seven curated decision metrics. **Demote vanity metrics to a "diagnostics" tab** that the manager opens only when investigating a specific issue.
 
-The Mistake
+#### The Mistake
 
 **Treating FEI as a public faculty ranking.** Teachers feel surveilled, gaming behaviours emerge (over-resolving easy doubts, soft-grading tests), and the metric loses signal.
 
-The Fix
+#### The Fix
 
 FEI is private to the manager and the individual teacher. **Faculty see their own four-signal breakdown for self-correction**, never the leaderboard against peers.
 
-The Mistake
+#### The Mistake
 
 **Setting the drop-off risk threshold and never revisiting it.** The threshold drifts out of calibration as the institute grows, intervention queues balloon or collapse, and the workflow loses operational rigour.
 
-The Fix
+#### The Fix
 
 Monthly threshold audit against intervention capacity. **Tune to keep the queue at 8–14% of active roster** — large enough to matter, small enough to actually work.
 
-The Mistake
+#### The Mistake
 
 **Tracking revenue at the institute level only.** ARPS and total revenue make the board update, LLV is never computed, and the manager misses the cross-sell levers that compound on the same student base.
 
-The Fix
+#### The Fix
 
 LLV by cohort as a standing weekly metric. **Three cross-sell surfaces instrumented** — test series, revision packages, sibling referrals — with explicit conversion targets.
 
 Each of these mistakes is individually small. The compound effect over a year is the difference between a coaching institute that compounds retention and revenue and one that runs faster every quarter to grow at the same rate. **The analytics studio is only as good as the management discipline that operates it** — and the discipline is what most institutes under-invest in when they buy the tool.
-
-· · ·
 
 ## The Future of Predictive Coaching Operations
 
@@ -491,13 +384,13 @@ Question Often Asked
 
 For under 100 active students, a manager can still hold the full operational picture in their head — attendance, test scores, and a coordinator's weekly informal report are sufficient because the population is small enough for pattern recognition without instrumentation. **Above 120–150 students, advanced analytics starts paying for itself within a single quarter** through proactive at-risk recovery alone. The right time to adopt is just before the institute crosses the threshold, not after — the institute that adopts at 200 students is recovering students; the institute that adopts at 400 students is also recovering institutional memory of what good operational discipline used to feel like. The growth-velocity check matters more than the headcount check — if the institute is adding 15+ paid students per month, adopt now and skip the painful 400-student transition crisis where Excel collapses publicly.
 
-Strategic Outlook
+Build your own academy. Try it free for 7 days.
 
-Analytics is the management layer where the AI era will reshape coaching operations first.
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-The institutes that build their analytics discipline today on platforms with AI-native predictive architectures will compound their retention and revenue advantage for the next decade. The ones who delay will spend the second half of the 2020s trying to catch up to operational standards that the leaders set in 2026 — without the cohort data, the model calibration, and the management muscle memory that the early adopters will have already built.
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-· · ·
+No card needed · Cancel anytime in the trial · Export your data any time
 
 ## The Strategic Conclusion
 
@@ -517,109 +410,72 @@ The future of coaching institute growth in India belongs to managers who treat a
 
 AllCoaching exists to give every Indian coaching institute one studio where students, fees, tests and content live together — the record this six-layer discipline runs on — without BI-engineer hiring or data-warehouse capital expenditure. You teach. The manager works the queue.
 
-"The institute that compounds on its analytics layer compounds on every layer. The institute that doesn't, runs faster every quarter to grow at the same rate."
+Why educators choose AllCoaching
 
-— Amit Ratan, Founder & CEO, AllCoaching
+## Build it yourself. Own it fully.
 
-About the Author
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Amit Ratan
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Founder & CEO, AllCoaching
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-"The job of a coaching manager is not to look at data. It is to make decisions from it. Every analytics tool that confuses the two has misunderstood the job — and most do."
+## Glossary
 
-Amit Ratan is the founder and CEO of AllCoaching, India's educator-first LMS and marketplace. He has spent over a decade studying the operational reasons coaching businesses plateau — and the architectural shifts that allow them to scale smoothly past those plateaus. AllCoaching is built around the conviction that in 2026, the management layer of running a coaching institute should be proactive, not reactive — and that an Indian coaching manager should be able to see the institute on a Monday morning the way the data already sees it on a Sunday night.
-
-Get Started
-
-Ready to graduate from attendance tracking to six-layer student analytics?
-
-Stop running the institute on spreadsheets that hide what's actually happening. AllCoaching keeps students, batches, tests, fees and course access in one studio, with an Analytics section included in every plan — monthly from ₹3,999 at 0% commission or yearly from ₹6,999. No BI engineer. No data warehouse. No separate analytics subscription. Start with the 7-day free trial and see which views it gives you.
-
-[Start your 7-day free trial](https://studio.allcoaching.in/) [See the plans](https://allcoaching.in/pricing)
-
-From ₹3,999/mo or ₹6,999/yr · Keep up to 100% · No lock-in · Automatic payouts
-
-## Glossary — Key Terms
-
-Term
-
-### Student Progress Tracking
+Student Progress Tracking
 
 The structured capture, storage, and surfacing of multi-signal data about how individual students are learning, engaging, and progressing toward their target outcome. **Advanced progress tracking captures 25–50 signals per student per week** across attendance, watch time, lesson completion, test scores, doubt activity, and behavioural pattern — distinct from attendance tracking, which captures one binary signal.
 
-Term
-
-### Learning Analytics
+Learning Analytics
 
 The discipline of measuring, collecting, analysing, and reporting data about learners and their contexts for the purpose of understanding and optimising learning. In an Indian coaching institute, learning analytics translates into **per-student, per-batch, and per-faculty decision dashboards that drive intervention, batch restructuring, and curriculum adjustment**.
 
-Term
-
-### Cohort Retention Curve
+Cohort Retention Curve
 
 A time-series chart plotting the percentage of students from a single enrollment cohort who remain actively engaged at each subsequent week. **The shape of the curve — steep early drop, flat plateau, mid-course erosion — diagnoses operational failure modes more accurately than any aggregate retention number.** The single most important chart in a coaching manager's weekly review.
 
-Term
-
-### Batch Engagement Score
+Batch Engagement Score
 
 A composite per-batch metric combining attendance rate, average watch time, lesson completion rate, and test attempt rate into a single 0–100 score. **Batches below the configured engagement threshold (typically 65) enter the management review queue** for intervention. Distinct from per-student engagement, which is used for individual drop-off risk scoring.
 
-Term
-
-### Faculty Effectiveness Index (FEI)
+Faculty Effectiveness Index (FEI)
 
 A composite per-teacher score combining four signals — average student proficiency improvement, doubt-resolution velocity, retention rate of assigned batches, and student satisfaction. **Normalised across exam categories and batch sizes so comparison across teachers is structurally fair.** The primary metric for faculty allocation decisions.
 
-Term
-
-### Drop-off Risk Score
+Drop-off Risk Score
 
 A per-student probability score (0.0 to 1.0) that the student will disengage within the next 14–28 days, computed from 10–20 engagement signals. Students above the configured threshold (default 0.6) trigger an automated intervention workflow. **Can recover some paid students who would otherwise silently churn** in legacy workflows.
 
-Term
-
-### Proficiency Mapping
+Proficiency Mapping
 
 A subject-and-topic-level breakdown of a student's mastery — strong topics, weak topics, untouched topics, regression alerts — derived from test scores, lesson completion, and time-on-task. **Drives personalised revision plans, targeted doubt sessions, and content recommendation decisions** for each student.
 
-Term
-
-### Learner Lifetime Value (LLV)
+Learner Lifetime Value (LLV)
 
 The projected total rupee revenue from a single student across their entire relationship with the institute — initial course, renewals, cross-sells (test series, PDFs, revision packages), sibling referrals, and longitudinal upgrades. **For Indian competitive-exam coaching, LLV is often a multiple of the headline initial fee.** The operational metric coaching managers should optimise for, distinct from the lagging ARPS.
 
-Term
-
-### Vanity Metric
+Vanity Metric
 
 A metric that looks impressive in a board deck but does not drive an operational decision — total logins, total minutes watched, total messages sent, total notifications delivered. **Distinct from decision metrics, which directly trigger a manager's action.** Advanced studios deprioritise vanity metrics from the default management view.
 
-Term
-
-### Content Performance Heatmap
+Content Performance Heatmap
 
 A visualisation of which lessons, tests, and content modules students are engaging with, completing, abandoning, or revisiting. **Reveals which content is structurally weak and needs re-recording, which is structurally strong and should be cross-sold, and which is being silently skipped.** A faster route to content quality improvement than student feedback surveys.
 
-References & Sources
-
-## References & sources.
-
-1. IBEF (India Brand Equity Foundation) — India's edtech market valued at ₹64,875 crore (US$7.5 billion), projected to reach ₹2,50,850 crore (US$29 billion) by 2030. [ibef.org](https://www.ibef.org/news/india-s-edtech-market-likely-to-reach-rs-2-50-850-crore-us-29-billion-by-2030-report)
-2. Ministry of Education, Government of India — All India Survey on Higher Education (AISHE) 2021-22: total higher-education enrollment crossed 4.33 crore. [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1999713)
-3. IBEF (India Brand Equity Foundation) — Indian edtech funding nearly tripled to ₹5,259.20 crore (US$608 million) in 2024 from ₹1,790.55 crore in 2023. [ibef.org](https://www.ibef.org/news/india-s-edtech-market-likely-to-reach-rs-2-50-850-crore-us-29-billion-by-2030-report)
-
-## Frequently Asked Questions
+## Frequently asked questions
 
 **What are student progress tracking and analytics tools for coaching institutes in India?**
 
-Student progress tracking and analytics tools are software systems that capture, structure, and surface decision-grade information about how students inside a coaching institute are learning, engaging, and progressing toward their target exam. In 2026 India, an advanced system covers six analytics layers: **individual proficiency, batch health, faculty effectiveness, content performance, revenue and lifetime value, and predictive drop-off risk**. On AllCoaching, students, fees, tests and content live in one studio with an Analytics section included in every plan, so there is no separate analytics subscription or data-warehouse setup; check during the free trial which views it shows directly.
+Student progress tracking and analytics tools are software systems that capture, structure, and surface decision-grade information about how students inside a coaching institute are learning, engaging, and progressing toward their target exam. In 2026 India, an advanced system covers six analytics layers: individual proficiency, batch health, faculty effectiveness, content performance, revenue and lifetime value, and predictive drop-off risk. On AllCoaching, students, fees, tests and content live in one studio with an Analytics section included in every plan, so there is no separate analytics subscription or data-warehouse setup; check during the free trial which views it shows directly.
 
 **How is advanced student analytics different from basic attendance tracking?**
 
-Basic attendance tracking captures one binary signal — present or absent — and tells the manager nothing about why a student is or isn't progressing. **Advanced student analytics captures 25 to 50 structured signals per student per week** — watch time, lesson completion rate, test score trends, doubt-resolution velocity, weak-topic proficiency, session length, drop-off probability, predicted exam-readiness — and surfaces them as decisions (who to intervene with, which batch to restructure, which faculty to deploy where) rather than raw metrics. The architectural difference is the move from describing the past to predicting the future.
+Basic attendance tracking captures one binary signal — present or absent — and tells the manager nothing about why a student is or isn't progressing. Advanced student analytics captures 25 to 50 structured signals per student per week — watch time, lesson completion rate, test score trends, doubt-resolution velocity, weak-topic proficiency, session length, drop-off probability, predicted exam-readiness — and surfaces them as decisions (who to intervene with, which batch to restructure, which faculty to deploy where) rather than raw metrics. The architectural difference is the move from describing the past to predicting the future.
 
 **What metrics should a coaching institute manager actually look at every week?**
 
@@ -631,19 +487,19 @@ Technically yes up to about 80–120 students. Practically no above that. Excel 
 
 **What is a cohort retention curve and how do coaching managers use it?**
 
-A cohort retention curve plots the percentage of students from a single enrollment cohort (for example, the May 2026 NEET Foundation batch) who remain actively engaged at week 1, week 2, week 3, and so on through the course duration. **The shape of the curve tells a manager more about the institute's operational health than any other single chart** — a steep early drop signals onboarding failure, a steep middle drop signals content or faculty mismatch, and a low plateau signals a structural retention problem that no amount of marketing can fix.
+A cohort retention curve plots the percentage of students from a single enrollment cohort (for example, the May 2026 NEET Foundation batch) who remain actively engaged at week 1, week 2, week 3, and so on through the course duration. The shape of the curve tells a manager more about the institute's operational health than any other single chart — a steep early drop signals onboarding failure, a steep middle drop signals content or faculty mismatch, and a low plateau signals a structural retention problem that no amount of marketing can fix.
 
 **What is a Faculty Effectiveness Index and how is it calculated?**
 
-The Faculty Effectiveness Index (FEI) is a composite per-teacher score that combines four signals: **average student proficiency improvement during the teacher's classes, doubt-resolution velocity, retention rate of students assigned to that teacher's batches, and student satisfaction rating**. FEI normalises across exam categories and batch size so that comparing a teacher running a 30-student JEE Advanced batch and one running a 200-student NEET Foundation batch is structurally fair. Managers use FEI to allocate teachers to batches where their effectiveness signature matches the batch's needs.
+The Faculty Effectiveness Index (FEI) is a composite per-teacher score that combines four signals: average student proficiency improvement during the teacher's classes, doubt-resolution velocity, retention rate of students assigned to that teacher's batches, and student satisfaction rating. FEI normalises across exam categories and batch size so that comparing a teacher running a 30-student JEE Advanced batch and one running a 200-student NEET Foundation batch is structurally fair. Managers use FEI to allocate teachers to batches where their effectiveness signature matches the batch's needs.
 
 **How does drop-off risk prediction work for paid coaching students?**
 
-Drop-off risk prediction is a model that ingests 10 to 20 engagement signals per student (login frequency trend, session length trend, lesson completion velocity, test attempt rate, doubt activity, watch time delta versus cohort median, payment pattern, and others) and produces a probability score that the student will disengage in the next 14 to 28 days. **Students above a configured threshold (typically 0.6) trigger an automated intervention workflow** — personalised WhatsApp nudge, parent notification, faculty alert, optional 1:1 doubt session. As a structural pattern, institutes that act on drop-off risk lists recover 18 to 32 percent of at-risk paid students before the legacy 60-day churn window.
+Drop-off risk prediction is a model that ingests 10 to 20 engagement signals per student (login frequency trend, session length trend, lesson completion velocity, test attempt rate, doubt activity, watch time delta versus cohort median, payment pattern, and others) and produces a probability score that the student will disengage in the next 14 to 28 days. Students above a configured threshold (typically 0.6) trigger an automated intervention workflow — personalised WhatsApp nudge, parent notification, faculty alert, optional 1:1 doubt session. As a structural pattern, institutes that act on drop-off risk lists recover 18 to 32 percent of at-risk paid students before the legacy 60-day churn window.
 
 **What is Learner Lifetime Value (LLV) and how is it different from Average Revenue Per Student?**
 
-Average Revenue Per Student (ARPS) is the average rupee revenue the institute earns from a student across the current accounting period. **Learner Lifetime Value (LLV) is the projected total rupee revenue from a single student across their entire relationship** with the institute — including renewals, cross-sells of test series and PDFs, sibling referrals, and longitudinal upgrades from foundation to advanced courses. LLV is the operational metric coaching managers should optimise for; ARPS is a lagging indicator. For an Indian competitive-exam coaching institute, LLV is typically 1.8 to 3.4 times the headline fee for the initial course.
+Average Revenue Per Student (ARPS) is the average rupee revenue the institute earns from a student across the current accounting period. Learner Lifetime Value (LLV) is the projected total rupee revenue from a single student across their entire relationship with the institute — including renewals, cross-sells of test series and PDFs, sibling referrals, and longitudinal upgrades from foundation to advanced courses. LLV is the operational metric coaching managers should optimise for; ARPS is a lagging indicator. For an Indian competitive-exam coaching institute, LLV is typically 1.8 to 3.4 times the headline fee for the initial course.
 
 **How long does it take to roll out advanced student analytics at a coaching institute?**
 
@@ -652,3 +508,15 @@ On an integrated platform where students, fees and tests already live together, 
 **Does analytics cost extra on AllCoaching?**
 
 No. The studio's Analytics section is included in every AllCoaching plan (monthly from ₹3,999 at 0% commission, or yearly from ₹6,999), with no separate analytics subscription, data-warehouse fee or per-seat BI licence. The same login that publishes content and collects fees holds the student, test and fee records your analytics runs on. The deeper layers in this guide, such as a Faculty Effectiveness Index or drop-off risk scoring, are management practices you can run on that data, not separate modules we sell.
+
+## Sources
+
+1. IBEF (India Brand Equity Foundation) — India's edtech market valued at ₹64,875 crore (US$7.5 billion), projected to reach ₹2,50,850 crore (US$29 billion) by 2030. [ibef.org](https://www.ibef.org/news/india-s-edtech-market-likely-to-reach-rs-2-50-850-crore-us-29-billion-by-2030-report)
+2. Ministry of Education, Government of India — All India Survey on Higher Education (AISHE) 2021-22: total higher-education enrollment crossed 4.33 crore. [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1999713)
+3. IBEF (India Brand Equity Foundation) — Indian edtech funding nearly tripled to ₹5,259.20 crore (US$608 million) in 2024 from ₹1,790.55 crore in 2023. [ibef.org](https://www.ibef.org/news/india-s-edtech-market-likely-to-reach-rs-2-50-850-crore-us-29-billion-by-2030-report)
+
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
+
+Founder & CEO, AllCoaching
+
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

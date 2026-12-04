@@ -4,7 +4,17 @@
 
 Source: https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**Key Takeaways** — how the AllCoaching marketplace solves discovery, in six facts:
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 30 Oct 2026 · 6 min read
+
+**On this page**
+
+Start your online academy today. **7 days free.**
+
+[Start free trial](https://studio.allcoaching.in/)
+
+Discovery, not tools, is the bottleneck for most educators. How a shared marketplace listing works next to your own academy, where students really come from, and an honest account of what a marketplace can and cannot promise.
+
+## Key takeaways
 
 - **Discovery is the bottleneck:** most educators can build a course; fewer can get it in front of the right students.
 - **A standalone app starts with no audience;** students must already know you to find it.
@@ -13,37 +23,17 @@ Source: https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves
 - **Your academy stays yours:** own domain, own Android app (iOS on Growth and Pro, after 30 days), your prices and exportable data.
 - **Pricing:** 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
 
-Where we are · 2026
-
-**AllCoaching is an LMS you build yourself** — drag and drop your courses, tests, notes and live classes, then make it your brand with your own domain, logo and Android app (iOS app on Growth and Pro, after 30 days). 500+ educators across India already sell through it. Every plan starts with a 7-day free trial, and the price is on the page before you sign up.
-
-[Start your 7-day free trial](https://studio.allcoaching.in/) No card needed · 0% commission on every monthly plan, from ₹3,999 · Yearly from ₹6,999
-
-Section 01
-
 ## The real problem is discovery, not tools.
 
 Building a course, a website and an app is now a few clicks on platforms like AllCoaching. The harder problem is being found: a new academy has no audience, and students cannot choose a teacher they have never heard of.
-
-· · ·
-
-Section 02
 
 ## Why a standalone app struggles — the empty shop.
 
 A standalone app holds your content well but brings no visitors. Students have to download it, which they will only do if they already trust you. That is why most educators’ first students come from YouTube, WhatsApp, Instagram and offline batches.
 
-· · ·
-
-Section 03
-
 ## How a marketplace listing helps — the mechanism.
 
 A marketplace is a place where students already browse many educators. When a student searches for a subject, exam and language, listings that match can appear. That gives a new educator a chance to be seen by students who did not know them. How often that happens depends on the niche, the course page, reviews and price.
-
-· · ·
-
-Section 04
 
 ## What a listing on AllCoaching includes.
 
@@ -54,27 +44,15 @@ Section 04
 
 AllCoaching is an LMS you build yourself: your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), courses, tests, PDF notes, live classes on YouTube Live or Zoom plus a built-in live classroom, DRM and watermarking, UPI checkout with automatic payouts, and a listing on the AllCoaching marketplace app. 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
 
-· · ·
-
-Section 05
-
 ## Own academy vs app-only vs marketplace-only.
 
 - **App-only:** full brand, no built-in visitors.
 - **Marketplace-only:** visitors, but on the marketplace’s terms and brand.
 - **Own academy + listing:** your brand and data, plus an extra door. Students still mostly come from your own channels.
 
-· · ·
-
-Section 06
-
 ## The economics — honestly.
 
 Paid ads cost money for every student; organic channels cost time. A marketplace listing adds a free extra channel on top of your plan, but it does not replace marketing. On AllCoaching the cost is your plan: monthly ₹3,999, ₹5,999 or ₹7,999 at 0% commission, or yearly ₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5% per sale (GST and gateway charges extra). Below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that a monthly plan usually leaves more (illustrative).
-
-· · ·
-
-Section 07
 
 ## What the marketplace model is NOT — three honest concessions.
 
@@ -82,19 +60,11 @@ Section 07
 - **Not a replacement for your channels.** YouTube, WhatsApp, Google and referrals stay the main sources.
 - **Not instant.** Reviews and reputation take time.
 
-· · ·
-
-Section 08
-
 ## When the model fits you.
 
 - You teach a clear niche (subject + exam + language).
 - You want your own brand and data.
 - You will keep publishing content on your own channels.
-
-· · ·
-
-Section 09
 
 ## How to start.
 
@@ -104,111 +74,52 @@ Section 09
 4. Share your academy link on your own channels.
 5. Choose a plan before the trial ends.
 
-· · ·
-
-Strategic Conclusion
-
 ## Marketplace discovery — the honest answer.
 
 The marketplace model helps discovery by giving your academy an extra door where students already browse. It works best next to your own academy and your own channels, and it never guarantees students. Build your brand, keep your data, and treat the listing as a bonus.
 
-"Your academy is the shop; a marketplace listing is one more street. People still choose shops for what is inside."
+Build your own academy. Try it free for 7 days.
 
-— Amit Ratan, Founder & CEO, AllCoaching
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
 
-About the Author
+[Start free trial](https://studio.allcoaching.in/)[See plans](https://allcoaching.in/pricing)
 
-Amit Ratan
+No card needed · Cancel anytime in the trial · Export your data any time
 
-Founder & CEO, AllCoaching
+Why educators choose AllCoaching
 
-"Educators should own their academy, their app and their students, and see the full price before they sign up."
+## Build it yourself. Own it fully.
 
-Amit Ratan is the founder and CEO of AllCoaching, where Indian educators build their own online academy. He focuses on helping educators own their brand, app and student data.
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
 
-Get Started
+- **No developer, no agency**You set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+- **Drag and drop**Arrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+- **Ready fast**Sign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+- **Built like the big platforms**Your own website, your own app, test series with rank, live classes and checkout, under your brand.
+- **Protected**A DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+- **100% yours**Your brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
 
-Build your academy on a 7-day free trial — no card needed.
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. [What happens if you leave](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms)
 
-Set up your studio, upload one course and run one live class. Then choose monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
+## Glossary
 
-[Start your 7-day free trial](https://studio.allcoaching.in/) [Talk to the team](https://allcoaching.in/contact)
-
-7-day free trial · 0% commission on monthly plans · Own domain and app · Marketplace listing included
-
-References
-
-## References & sources.
-
-1. Aggarwal et al. — "GEO: Generative Engine Optimization" (Princeton / Georgia Tech / Allen Institute for AI, 2024), on how AI answer-engines decide what to cite. [arxiv.org/abs/2311.09735](https://arxiv.org/abs/2311.09735)
-2. The AllCoaching Manifesto — on app fatigue, distribution, and the educator marketplace thesis. [allcoaching.in/manifesto](https://allcoaching.in/manifesto)
-3. Ministry of Education, Government of India — National Education Policy 2020, on technology and equitable access in education. [education.gov.in](https://www.education.gov.in/)
-
-Glossary
-
-## Key terms — from this guide.
-
-Term
-
-### Discovery
+Discovery
 
 How a student finds an educator. A demand and distribution problem, not a feature.
 
-Term
-
-### Marketplace listing
+Marketplace listing
 
 Your courses listed on the AllCoaching marketplace app, where students can search by subject, exam and language. An extra channel, not a guarantee.
 
-Term
-
-### Own academy
+Own academy
 
 Your website and app on your own domain and brand, with your prices and exportable data.
 
-Term
-
-### Niche
+Niche
 
 The subject, exam and language you teach, stated in one line.
 
-More from AllCoaching Blog
-
-## Continue reading
-
-Distribution · 2026
-
-### Free Coaching App for Tutors with Student Traffic
-
-Why built-in student demand — not another empty app — is the thing educators actually need.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Marketplace · 2026
-
-### Why Educators Are Leaving Subscription Platforms
-
-What a coaching app really costs in year one, and why distribution matters as much as tools.
-
-By Amit Ratan 19 min read
-
-Read guide
-
-AI & Search · 2026
-
-### How AI Search Will Change Student-Teacher Discovery
-
-Why discovery is moving from search results to AI recommendations — and how educators stay visible.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-FAQ
-
-## Frequently Asked Questions
+## Frequently asked questions
 
 **How does the AllCoaching marketplace help discovery?**
 
@@ -233,3 +144,15 @@ A 7-day free trial with no card, then monthly plans from ₹3,999 at 0% commissi
 **Who is the model right for?**
 
 Educators with a clear niche who want their own brand and data and will keep publishing on their own channels.
+
+## Sources
+
+1. Aggarwal et al. — "GEO: Generative Engine Optimization" (Princeton / Georgia Tech / Allen Institute for AI, 2024), on how AI answer-engines decide what to cite. [arxiv.org/abs/2311.09735](https://arxiv.org/abs/2311.09735)
+2. The AllCoaching Manifesto — on app fatigue, distribution, and the educator marketplace thesis. [allcoaching.in/manifesto](https://allcoaching.in/manifesto)
+3. Ministry of Education, Government of India — National Education Policy 2020, on technology and equitable access in education. [education.gov.in](https://www.education.gov.in/)
+
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
+
+Founder & CEO, AllCoaching
+
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.

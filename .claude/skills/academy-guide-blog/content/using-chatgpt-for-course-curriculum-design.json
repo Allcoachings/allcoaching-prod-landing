@@ -1,0 +1,241 @@
+{
+ "slug": "using-chatgpt-for-course-curriculum-design",
+ "dir": "blog",
+ "lang": "en-IN",
+ "title": "ChatGPT for Course Curriculum Design: 2026 Educator Guide",
+ "description": "Use ChatGPT for course curriculum design: a 5-step workflow, the prompts to use, and the checks to run before you teach from an AI-drafted syllabus.",
+ "og_description": "Use ChatGPT for course curriculum design: a 5-step workflow, the prompts to use, and the checks to run before you teach from an AI-drafted syllabus., and a hallucination checklist for Indian educators in 2026.",
+ "keywords": [
+  "using chatgpt for course curriculum design",
+  "ai tools for educators 2026",
+  "chatgpt for teachers India",
+  "claude for course design",
+  "gemini for lesson planning",
+  "perplexity for educators",
+  "notebooklm curriculum",
+  "ai curriculum generator",
+  "ai tools for online teachers",
+  "ai workflow educator 2026",
+  "AllCoaching marketplace",
+  "course planning with ai"
+ ],
+ "h1": "Using ChatGPT for<br/>\n      Course Curriculum<br/>\n<em>Design.</em>",
+ "dek": "Use ChatGPT for course curriculum design: a 5-step workflow, the prompts to use, and the checks to run before you teach from an AI-drafted syllabus.",
+ "category": "EdTech Workflow",
+ "date_published": "2026-05-13",
+ "date_modified": "2026-10-30",
+ "cover_alt": "Editorial visual: an Indian educator's curriculum workflow showing ChatGPT, Claude, Gemini, Perplexity, NotebookLM, and ElevenLabs feeding into one structured course outline ready for publishing on the AllCoaching marketplace.",
+ "audience": "Indian educators, coaching institute owners, independent teachers, and content creators using AI tools (ChatGPT, Claude, Gemini, Perplexity, NotebookLM, ElevenLabs) for curriculum design and lesson planning in 2026",
+ "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
+ "intro": [
+  "A scannable guide to the <strong class=\"text-[#14161F]\">six AI tools every Indian educator should know in 2026</strong> — what each one is good at, the practical curriculum-design workflow that uses all of them, and the five things you must verify before publishing anything an AI helped you write."
+ ],
+ "takeaways": [
+  "<strong>AI compresses curriculum design from 40 hours to 4 hours per course</strong> — but only when paired with the rigorous 5-point hallucination verification checklist. AI accelerates drafting; it does not replace the educator's judgement on factual accuracy and pedagogical fit.",
+  "<strong>Six AI tools cover the educator's curriculum stack</strong> — ChatGPT (first-draft generation), Claude (long-form reasoning and learning outcomes), Gemini (multimodal), Perplexity (cited research), NotebookLM (private PDF synthesis), and ElevenLabs (Hindi/regional voice synthesis).",
+  "<strong>The 5-step curriculum workflow</strong> — Claude defines learning outcomes → ChatGPT generates outline and quizzes → Perplexity verifies citation-grade facts → NotebookLM synthesises private syllabus PDFs → AllCoaching publishes and distributes.",
+  "<strong>Hallucination is the single largest risk</strong> in AI-assisted curriculum design — LLMs generate fluent, confident, factually-wrong content that mid-confidence reviewers miss. The 5-point verification checklist is the structural mitigation, not an optional polish step.",
+  "<strong>In our experience in 2026</strong>, educators using the AI-curriculum workflow publish 4–6 new courses per year versus 1–2 on manual workflows — without sacrificing factual quality, because the saved time gets reinvested into verification and pedagogical refinement.",
+  "<strong>The publish-and-grow layer matters as much as the design layer</strong> — AllCoaching's marketplace surfaces AI-designed curriculum to relevant students through marketplace discovery, closing the loop from AI-curriculum-creation to AI-driven-distribution in one educator login."
+ ],
+ "sections": [
+  {
+   "id": "why-ai",
+   "h2": "Why AI changed curriculum design in 2026.",
+   "toc": "Why AI changed curriculum design in 2026",
+   "html": "<p>Five years ago, an Indian educator designing a new course spent <strong>30 to 50 hours</strong> on the parts that come before teaching — researching syllabus alignment, writing module outlines, drafting learning outcomes, generating quizzes, sourcing diagrams, drafting lesson plans. None of that work was the teaching itself; it was the scaffolding around teaching. In 2026, AI has compressed that scaffolding work from <strong>40 hours to roughly 4 hours</strong>. The educator's job has shifted — not been replaced — to judgement, verification, and pedagogical refinement.</p>\n      <p>The right framing is that AI does not design curriculum. <strong>It accelerates the drafting layer.</strong> The educator still owns the pedagogy, the contextual fit for Indian students, the verification of every factual claim, and the decision about what to actually publish. This is not a fringe shift — India's edtech market, currently valued at <strong>₹64,875 crore (about US$7.5 billion)</strong>, is projected by an IAMAI–Grant Thornton Bharat report to reach <strong>₹2,50,850 crore (US$29 billion) by 2030</strong>, with generative AI named explicitly as one of the technologies driving the next leg of growth<sup><a href=\"#ref-1\">[1]</a></sup> — so the educators who learn this workflow now are not early adopters of a curiosity; they are early to a structural change in how Indian course content gets built. The point of this guide is to show you which AI tool is best for which scaffolding task — and which five checks you must perform before pressing publish. As a structural pattern, educators who follow the structured workflow below publish 4–6 new courses per year against 1–2 on legacy manual workflows — without sacrificing factual quality, because the saved time gets reinvested into verification and pedagogical refinement.</p>\n      <div class=\"v3-q\">\n<p class=\"l\">Question Often Asked</p>\n<h3>Is it ethical for a teacher to use ChatGPT to design course content?</h3>\n<p>Yes — when the educator owns the verification, pedagogy, and publication decision. <strong>The misconception is that AI authorship is a binary</strong>. In practice, every well-designed curriculum has always been a layered product: research material from textbooks, structural inspiration from syllabus authorities, lesson-design templates from teacher-training programmes, and the educator's own pedagogical judgement on top. AI is a faster research and drafting layer, not a replacement for the educator's authority. The ethical line is clear: <strong>AI-drafted content that the educator has verified, contextualised, and stands behind is the educator's content</strong>. AI-generated content published without verification is irresponsible — not because AI was used, but because the verification step was skipped. The skill is using AI well; the responsibility is the educator's regardless.</p>\n</div>"
+  },
+  {
+   "id": "six-tools",
+   "h2": "The 6 AI tools every educator should know.",
+   "toc": "The 6 AI tools every educator should know",
+   "html": "<p>Awareness is already high — a 2025 study published in NCERT's Indian Journal of Educational Technology found that <strong>75% of surveyed teachers</strong> already know ChatGPT can assist with lesson planning and content generation<sup><a href=\"#ref-2\">[2]</a></sup>; the gap is no longer awareness, it is workflow. Each tool has one or two things it does better than the others. The mistake most educators make is trying to do everything in one tool. The mistake is structural — you would not use a single hammer to build a house. Use the right tool for each part — and if your students learn in Hindi or a regional language, the same drafting stack feeds directly into a <a href=\"/blog/multi-language-lms-for-regional-indian-languages\">multi-language LMS for regional Indian languages</a> at the publishing end.</p>\n      <div class=\"v3-table\"><table>\n<thead>\n\n<div class=\"v3-table\"><table><tbody></tbody></table></div></thead>\n<tbody>\n\n\n\n\n\n\n<div class=\"v3-table\"><table><tbody><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr></tbody></table></div></tbody>\n</table></div>\n      <div>\n<strong>The strategic point.</strong> The educators producing the best AI-assisted curriculum in 2026 use <em>three or four</em> tools in one workflow — never one. ChatGPT structures, Perplexity verifies, NotebookLM synthesises private sources, Claude polishes the long-form notes, and the educator's own brain decides what to keep.\n    </div>"
+  },
+  {
+   "id": "chatgpt-cases",
+   "h2": "ChatGPT — 4 specific curriculum use cases.",
+   "toc": "ChatGPT — 4 specific curriculum use cases",
+   "html": "<p>ChatGPT is the workhorse of the AI stack for educators. These are the four jobs it does better than anything else right now.</p>\n      <ol class=\"v3-steps\" id=\"howto-steps\" data-total-time=\"PT4H\"><li><b>Use Case 01 — Module Outline. Generate chapter-wise module outlines</b><span>Give ChatGPT your syllabus, exam category, target student level, and total course duration. Ask for a module-wise breakdown with topics, subtopics, time allocation, and prerequisite chain. <strong>Output a full course outline in 5 minutes that would take 3–4 hours manually.</strong> Edit pedagogical sequence in your own head before accepting.</span></li><li><b>Use Case 02 — Learning Outcomes. Write Bloom's taxonomy-aligned outcomes</b><span>For each chapter, prompt ChatGPT to write <strong>3–5 learning outcomes using Bloom's verbs</strong> (\"define\", \"apply\", \"evaluate\", \"create\"). Specify the cognitive level required for your target exam. This output drops directly into your course profile metadata, NEP 2020 documentation, and parent communication.</span></li><li><b>Use Case 03 — Quiz Generation. Generate MCQs, true/false, and short-answer banks</b><span>Give ChatGPT the chapter content and ask for a graded MCQ bank — easy, medium, hard — with correct answers, explanations, and distractor analysis. <strong>A typical chapter quiz of 30 MCQs takes 7 minutes with ChatGPT vs 90 minutes manually.</strong> Verify every numerical answer yourself before publishing.</span></li><li><b>Use Case 04 — Lesson Plan Drafting. Draft 45-minute lesson plans</b><span>Tell ChatGPT the lesson topic, student level, and available time. Ask for a structured plan with opener (5 min), concept (15 min), worked example (10 min), guided practice (10 min), and recap (5 min). Refine the worked-example sequence yourself — that is where pedagogical craft matters most.</span></li></ol>"
+  },
+  {
+   "id": "workflow",
+   "h2": "The 5-step curriculum design workflow.",
+   "toc": "The 5-step curriculum design workflow",
+   "html": "<p>This is the full workflow most efficient educators converge on. Each step uses the tool that does it best, with the educator's judgement as the connecting tissue between steps.</p>\n      <ol class=\"v3-steps\"><li><b>Step 1: Claude: write learning outcomes</b><span>Start with Claude because long-form reasoning is its strongest mode. Give it the syllabus and ask for chapter-level learning outcomes aligned to your exam and Bloom's taxonomy. Output ~30 outcomes for a typical 10-chapter course.</span></li><li><b>Step 2: ChatGPT: expand into module structure</b><span>Hand the outcomes to ChatGPT. Ask it to expand each outcome into a module with topics, subtopics, time estimates, and prerequisites. <strong>Output a complete course-level structural map in under an hour.</strong></span></li><li><b>Step 3: Perplexity: fact-check and source-ground</b><span>For every numerical claim, formula, date, or exam-pattern detail in the draft, run a Perplexity query. <strong>Save the cited source for every check.</strong> This is the single highest-leverage step — it is where AI hallucinations are caught before students see them.</span></li><li><b>Step 4: NotebookLM: combine your own sources</b><span>Upload your existing notes, the official syllabus PDF, previous-year papers, and your textbook references into NotebookLM. Ask it to <strong>generate a unified curriculum draft using only your sources</strong> — this eliminates hallucination risk because the model is grounded to documents you trust.</span></li><li><b>Step 5: AllCoaching: distribute the finished course</b><span>Upload the verified curriculum to your AllCoaching educator profile. The marketplace AI handles distribution — surfacing your course to relevant students through exam category, language, and engagement signals. <strong>You designed it with AI. The marketplace's AI delivers it.</strong></span></li></ol>"
+  },
+  {
+   "id": "verify",
+   "h2": "What AI gets wrong — 5-point verification.",
+   "toc": "What AI gets wrong — 5-point verification",
+   "html": "<p>Every educator using AI must run this 5-point check before publishing. Skipping it is the single most common reason AI-generated curriculum fails student outcomes.</p>\n      <div class=\"v3-box\">\n<p class=\"l\">Risk · 01</p>\n<h3>Factual hallucinations</h3>\n<p>AI confidently states wrong dates, fabricated case laws, made-up formulas, and invented citations. <strong>Verify every numerical, name, and date claim against a primary source</strong> (NCERT, board syllabus, official exam handbook).</p>\n</div>\n      <div class=\"v3-box\">\n<p class=\"l\">Risk · 02</p>\n<h3>Outdated syllabus alignment</h3>\n<p>AI training data lags real-world updates by 6–18 months. Exam patterns and syllabi change. <strong>Cross-check the current year's syllabus document</strong> from CBSE, NTA, UPSC, or your relevant board before locking the curriculum.</p>\n</div>\n      <div class=\"v3-box\">\n<p class=\"l\">Risk · 03</p>\n<h3>Copyright leakage</h3>\n<p>AI sometimes reproduces near-verbatim copyrighted passages. <strong>Run AI output through a plagiarism checker</strong> (free options exist) before publishing. Originality protects you and your students.</p>\n</div>\n      <div class=\"v3-box\">\n<p class=\"l\">Risk · 04</p>\n<h3>Cultural / contextual misfit</h3>\n<p>AI defaults to US/global examples — dollar amounts, foreign names, foreign exam patterns. <strong>Replace every example with a recognisable Indian one</strong>: ₹ amounts, NEET/JEE/UPSC anchors, regional examples your students live with.</p>\n</div>\n      <div class=\"v3-q\">\n<p class=\"l\">Question Often Asked</p>\n<h3>How do I know if a specific ChatGPT or Claude output is a hallucination?</h3>\n<p>Two reliable tests. <strong>First, run the same factual claim through Perplexity AI</strong> — if Perplexity cannot produce an inline-cited source for the claim, treat the claim as a possible hallucination requiring further verification. Perplexity's grounding-against-web behaviour catches many of the hallucinations that pure ChatGPT or Claude outputs contain. <strong>Second, ask the LLM to cite a specific source — title, author, publication date, page number</strong>. Hallucinated claims typically produce fabricated citations that crumble when you actually look up the named source. The cost of running both tests on every load-bearing factual claim is roughly 30 seconds; the cost of publishing a single hallucinated fact to a 1,000-student paid course is the credibility of the entire course. The discipline is not paranoia — it is professional verification, the same way a textbook author would cross-check before publication.</p>\n</div>"
+  },
+  {
+   "id": "bridge",
+   "h2": "From AI curriculum to AllCoaching distribution.",
+   "toc": "From AI curriculum to AllCoaching distribution",
+   "html": "<p>A great curriculum reaches zero students if it sits on a hard drive. The same AI shift that compressed curriculum design also created a shift in distribution — students search for content through AI surfaces (ChatGPT, Perplexity, Gemini, Google AI Overviews) and through marketplaces. <strong>The educator who designs with AI and distributes through an AI marketplace compounds two AI advantages in the same workflow</strong> — which is exactly the playbook in our guide on <a href=\"/blog/how-to-get-first-500-students-for-coaching-app\">how to get first 500 students for coaching app</a>.</p>\n      <div class=\"v3-pair\"><div class=\"no\"><h4>Old workflow (pre-2024)</h4><p>Design curriculum manually over 40 hours → upload to personal app → spend ₹50,000–₹2L per month on Meta and Google Ads to find students → wait 6–12 months to reach 500 students. <strong>The entire stack is manual, expensive, and slow.</strong></p></div><div class=\"yes\"><h4>New AI workflow (2026)</h4><p>Design curriculum with AI in a few hours → publish on your own AllCoaching academy, also listed on the marketplace → students searching your exam and subject can find it → grow with your own channels, reviews and, if you choose, ads. The drafting end of the workflow is AI-accelerated; finding students still takes work.<strong></strong></p></div></div>\n      <div>\n\n{{cta}}\n\n</div>"
+  }
+ ],
+ "faq": [
+  [
+   "Can ChatGPT actually design a course curriculum?",
+   "Yes for the structural and drafting layers — ChatGPT is strong at generating module outlines, learning outcomes, topic hierarchies, quiz questions, and lesson plans. It is not strong at factual recall for fast-changing exam patterns, regional board specifics, or recent regulatory updates. The right workflow is to use ChatGPT for structure and drafting, and to use Perplexity or NotebookLM for verified facts and source-grounded content before publishing."
+  ],
+  [
+   "Which AI tools should Indian educators learn in 2026?",
+   "The core six are ChatGPT (general drafting), Claude (long-form reasoning and exam-strategy notes), Gemini (multimodal research and Google Workspace integration), Perplexity (citation-backed research), NotebookLM (synthesising multiple PDFs and sources into one curriculum), and ElevenLabs (voice generation for multilingual audio lessons). Together they cover almost every educator workflow except actual teaching and distribution."
+  ],
+  [
+   "What can ChatGPT not do well for curriculum design?",
+   "ChatGPT struggles with three things — recent factual recall (anything that changed after its training cutoff), citing real sources rather than plausible-sounding ones, and adapting to specific Indian board syllabus structures without explicit guidance. It also tends to over-generalise when asked for region-specific or exam-specific detail. The fix is to provide the source material yourself (syllabus PDF, previous-year papers, your own notes) and use ChatGPT as a structuring engine, not a knowledge source."
+  ],
+  [
+   "Is it ethical for teachers to use AI for curriculum design?",
+   "Yes, with the same standards that apply to any other professional tool. The teacher's responsibility is to verify factual accuracy, ensure no copyrighted material was used without permission, edit the AI output for pedagogical quality, and not pass off AI-generated work as expert-original where that distinction matters to students. Used this way, AI is no different from using textbooks, reference manuals, or other instructional resources."
+  ],
+  [
+   "How long does AI-assisted curriculum design take?",
+   "A complete chapter-level curriculum draft for a single subject (8–12 chapters with learning outcomes, module outlines, quizzes, and visual prompts) typically takes 3–5 hours with AI assistance — compared with 20–40 hours of fully manual work . The teacher's job shifts from raw drafting to verification, pedagogical refinement, and contextual editing for the specific student audience."
+  ],
+  [
+   "What should I verify before publishing AI-generated curriculum?",
+   "Verify five things before publishing — factual correctness of every numerical claim, alignment with the current syllabus version of your target exam or board, originality (no inadvertent reproduction of copyrighted text), pedagogical sequence (does the order actually teach well?), and cultural fit for your specific student demographic. Skipping verification is the single most common reason AI-generated curriculum content fails student outcomes."
+  ]
+ ],
+ "glossary": [
+  [
+   "ai-curriculum",
+   "AI Curriculum Design",
+   "The use of large language models (ChatGPT, Claude, Gemini) and AI-powered research tools (Perplexity, NotebookLM) to generate, refine, and verify course structures, learning outcomes, lesson plans, and assessments. <strong>Reduces typical curriculum design time from 40 hours to 4 hours per course</strong> when paired with rigorous verification."
+  ],
+  [
+   "chatgpt",
+   "ChatGPT (OpenAI)",
+   "OpenAI's conversational large language model. <strong>Strong for first-draft generation</strong> of course outlines, quiz questions, and lesson summaries. Weakest at citation-grade factual accuracy — outputs require verification before publishing."
+  ],
+  [
+   "claude",
+   "Claude (Anthropic)",
+   "Anthropic's large language model. <strong>Strong for long-form reasoning, multi-step pedagogical scaffolding</strong>, and producing thoughtful learning-outcome specifications. The recommended starting point for serious curriculum architecture work."
+  ],
+  [
+   "perplexity",
+   "Perplexity AI",
+   "AI-powered research tool that produces inline-cited summaries of web content. <strong>Critical for the fact-verification step in curriculum workflows</strong> — surfaces contradictory sources that pure LLMs would hallucinate past."
+  ],
+  [
+   "notebooklm",
+   "NotebookLM",
+   "Google's research synthesis tool that ingests user-supplied source documents (PDFs, articles, transcripts) and produces grounded summaries with citations back to the source material. <strong>The right tool for synthesising private syllabus PDFs</strong> or proprietary teaching material into curriculum outlines."
+  ],
+  [
+   "elevenlabs",
+   "ElevenLabs",
+   "AI voice synthesis tool with strong Hindi and Indian-English voice support. Used to convert curriculum text into multilingual audio for Hindi-medium and regional-language student segments. <strong>Critical for educators serving non-English-speaking student segments</strong>."
+  ],
+  [
+   "hallucination",
+   "Hallucination (AI)",
+   "The phenomenon where an LLM generates content that is fluent, confident, and factually wrong. <strong>The single largest risk in AI-assisted curriculum design</strong> — particularly for competitive exam content where a hallucinated fact can mislead hundreds of students before correction. Requires structural verification."
+  ],
+  [
+   "verification-checklist",
+   "5-Point Verification Checklist",
+   "A structural workflow step that mitigates hallucination risk in AI-generated curriculum — <strong>verify against the official syllabus, cross-check at least one factual claim against a Perplexity-cited source, sanity-test sample quiz questions with a domain expert, check date-anchored references against current curriculum revisions, and apply a final human read-through</strong>. Skipping any step leaves a fail surface."
+  ]
+ ],
+ "references": [
+  "IBEF (India Brand Equity Foundation) — India's edtech market, currently valued at ₹64,875 crore (US$7.5 billion), is projected to reach ₹2,50,850 crore (US$29 billion) by 2030, per an IAMAI–Grant Thornton Bharat report, with generative AI cited as a key growth technology. <a href=\"https://www.ibef.org/news/india-s-edtech-market-likely-to-reach-rs-2-50-850-crore-us-29-billion-by-2030-report\" rel=\"noopener nofollow\" target=\"_blank\">ibef.org</a>",
+  "Indian Journal of Educational Technology (NCERT), Vol. 7, Issue 2, July 2025 — survey finding that 75% of surveyed teachers know ChatGPT can be used to assist in lesson planning and content generation. <a href=\"https://ojs.ncert.org.in/IJET/article/download/1424/381\" rel=\"noopener nofollow\" target=\"_blank\">ojs.ncert.org.in</a>"
+ ],
+ "citations": [],
+ "about": [
+  {
+   "name": "AI Curriculum Design"
+  },
+  {
+   "name": "ChatGPT",
+   "sameAs": "https://en.wikipedia.org/wiki/ChatGPT"
+  },
+  {
+   "name": "Large Language Model",
+   "sameAs": "https://en.wikipedia.org/wiki/Large_language_model"
+  },
+  {
+   "name": "Prompt Engineering",
+   "sameAs": "https://en.wikipedia.org/wiki/Prompt_engineering"
+  },
+  {
+   "name": "Hallucination (Artificial Intelligence)",
+   "sameAs": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)"
+  },
+  {
+   "name": "AllCoaching"
+  }
+ ],
+ "mentions": [
+  {
+   "name": "AllCoaching Educator Platform",
+   "url": "https://allcoaching.in"
+  },
+  {
+   "name": "OpenAI"
+  },
+  {
+   "name": "Anthropic"
+  },
+  {
+   "name": "Claude (Anthropic)"
+  },
+  {
+   "name": "Google Gemini"
+  },
+  {
+   "name": "Perplexity AI"
+  },
+  {
+   "name": "NotebookLM"
+  },
+  {
+   "name": "ElevenLabs"
+  }
+ ],
+ "related": [
+  "/blog/best-ai-tools-for-teachers-india",
+  "/blog/will-ai-tutors-replace-coaching-teachers-india",
+  "/blog/future-of-edtech-india-after-byjus-independent-educator",
+  "/blog/how-to-conduct-live-classes-on-mobile-apps"
+ ],
+ "legacy": {
+  "hreflang": [],
+  "extra_ld": [],
+  "from": "legacy-mast-dark"
+ },
+ "steps": {
+  "name": "How to Design Course Curriculum Using ChatGPT and AI Tools",
+  "description": "A practical 5-step workflow Indian educators can use to design a complete course curriculum in 2026 by combining ChatGPT with other AI tools.",
+  "total_time": "PT4H",
+  "items": [
+   [
+    "Define learning outcomes",
+    "Use Claude to write detailed learning outcomes for each chapter, aligned to your target exam syllabus and student level."
+   ],
+   [
+    "Generate module outline",
+    "Use ChatGPT to expand each outcome into a structured module with topics, subtopics, and time estimates."
+   ],
+   [
+    "Verify facts and recency",
+    "Use Perplexity to fact-check key claims, dates, formulas, and exam-pattern details against cited sources."
+   ],
+   [
+    "Synthesise multiple sources",
+    "Use NotebookLM to combine your existing notes, board syllabus PDFs, and previous-year papers into a unified curriculum draft."
+   ],
+   [
+    "Publish on AllCoaching",
+    "Upload the verified curriculum to your AllCoaching educator profile, where the marketplace AI distributes the course to relevant students automatically."
+   ]
+  ]
+ }
+}
