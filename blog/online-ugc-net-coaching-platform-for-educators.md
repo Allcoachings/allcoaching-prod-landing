@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The exam runs across roughly 83 subjects. Structured coaching exists for barely a dozen. If you hold a JRF or a PhD in one of the rest, the market is not crowded — it is empty, and waiting for you. Here is how to fill it, from ₹3,999 a month or ₹6,999 a year, keeping 90–100%.
+The exam runs across roughly 85 subjects. Structured coaching exists for barely a dozen. If you hold a JRF or a PhD in one of the rest, the market is not crowded — it is empty, and waiting for you. Here is how to fill it, from ₹3,999 a month or ₹6,999 a year, keeping 90–100%.
 
 ## Key takeaways
 
-- **UGC-NET runs across ~83 subjects; structured coaching exists for barely a dozen** — the long tail is an open market.
+- **UGC-NET runs across ~85 subjects; structured coaching exists for barely a dozen** — the long tail is an open market.
 - **Your qualification is the credential** — a JRF or PhD in the subject you coach is proof no marketing can fake.
 - **Three products cover the demand** — a Paper 1 mass course, a Paper 2 subject course, and a ranked test series.
 - **No negative marking = a practice economy** — mock-test volume decides ranks, making the test series the top product.
@@ -25,7 +25,7 @@ The exam runs across roughly 83 subjects. Structured coaching exists for barely 
 
 ## The missing coach is you.
 
-Starting online UGC-NET coaching in India in 2026 means entering one of the most underserved coaching niches in the country — an exam with lakhs of registrations across its two yearly cycles and roughly 83 subjects, where organised, structured coaching exists for barely a dozen of them. The instinctive question — "is there space for me in coaching?" — is the wrong one here. In NEET or JEE, space is the problem. In UGC-NET Geography, Sanskrit, Home Science, Mass Communication, Philosophy, Anthropology, Social Work, Physical Education — **the problem is the opposite: an aspirant searching for a structured course in their subject finds scattered YouTube fragments, a decade-old guidebook, and no coach at all.**
+Starting online UGC-NET coaching in India in 2026 means entering one of the most underserved coaching niches in the country — an exam with lakhs of registrations across its two yearly cycles and roughly 85 subjects, where organised, structured coaching exists for barely a dozen of them. The instinctive question — "is there space for me in coaching?" — is the wrong one here. In NEET or JEE, space is the problem. In UGC-NET Geography, Sanskrit, Home Science, Mass Communication, Philosophy, Anthropology, Social Work, Physical Education — **the problem is the opposite: an aspirant searching for a structured course in their subject finds scattered YouTube fragments, a decade-old guidebook, and no coach at all.**
 
 And the person best placed to fill that gap already exists: the JRF qualifier, the PhD scholar, the NET-qualified assistant professor — someone who has personally cleared the very exam their students face, in the very subject. That is a credential no advertising budget can imitate, and in the academic world it is currency aspirants instinctively trust. What has been missing is not the expert; it is the **infrastructure and the discovery** — a way for a scholar with no business experience to host courses, run test series, take payments and, crucially, be found by the aspirants of their subject. That infrastructure is now a plan, not a capital project, which changes the calculation entirely: the cost of becoming your subject's first structured coach has fallen to a small, predictable plan price,**while the seat you might otherwise wait years for has not become any less scarce.** This guide maps the whole path — the exam, the opportunity, the product line, and the launch.
 
@@ -35,11 +35,11 @@ It extends the exam-vertical series we have built for other educators — [CUET 
 
 Before building coaching for an exam, state it exactly — because your teaching credibility begins with getting the mechanics right. **UGC-NET is the National Eligibility Test, conducted by the National Testing Agency (NTA) on behalf of the University Grants Commission, in two cycles a year.** Qualifying determines eligibility for Assistant Professor positions in Indian universities and colleges; the top tier of qualifiers is additionally awarded the Junior Research Fellowship (JRF), which funds research toward a PhD; and NET scores are also used in PhD admissions. For a huge population of postgraduates, this single exam is the gate to an academic career — which is why its demand is structural, not seasonal fashion.
 
-The format is what shapes the coaching products. It is a computer-based, all-MCQ exam taken in one sitting: Paper 1, common to every candidate — teaching and research aptitude, reasoning, reading comprehension, communication, ICT, higher-education systems — and Paper 2, specific to the candidate's subject, chosen from roughly 83 subjects ranging from Commerce and English to Sanskrit, Anthropology and Performing Arts. And one property matters above all for preparation strategy: **there is no negative marking.** Every question should be attempted; ranks are decided by accuracy built through practice volume. Hold those three facts together — a universal Paper 1, a fragmented 83-subject Paper 2, and a no-penalty MCQ format — and the entire product line of a NET coaching practice writes itself, as the next sections show.
+The format is what shapes the coaching products. It is a computer-based, all-MCQ exam taken in one sitting: Paper 1, common to every candidate — teaching and research aptitude, reasoning, reading comprehension, communication, ICT, higher-education systems — and Paper 2, specific to the candidate's subject, chosen from roughly 85 subjects ranging from Commerce and English to Sanskrit, Anthropology and Performing Arts. And one property matters above all for preparation strategy: **there is no negative marking.** Every question should be attempted; ranks are decided by accuracy built through practice volume. Hold those three facts together — a universal Paper 1, a fragmented 85-subject Paper 2, and a no-penalty MCQ format — and the entire product line of a NET coaching practice writes itself, as the next sections show.
 
 ## Why NET is an underserved goldmine.
 
-The economics of the NET coaching market are unlike NEET or JEE, and the difference is the opportunity. Big-exam coaching concentrates: one syllabus, millions of aspirants, hundreds of institutes fighting for the same student. NET fragments: **lakhs of aspirants split across ~83 subjects — and coaching supply has only ever followed the biggest fragments.** Commerce, Management, English, Political Science, History, Education — these have courses. But step one ring outward and the shelves empty fast: the aspirant in Geography, Library Science, Sanskrit, Home Science, Mass Communication or Physical Education is preparing from previous-year papers and hope. **In a long-tail subject you are not competing for a market; you are creating its first structured option** — and the first structured option, reviewed and visible, tends to become the default one.
+The economics of the NET coaching market are unlike NEET or JEE, and the difference is the opportunity. Big-exam coaching concentrates: one syllabus, millions of aspirants, hundreds of institutes fighting for the same student. NET fragments: **lakhs of aspirants split across ~85 subjects — and coaching supply has only ever followed the biggest fragments.** Commerce, Management, English, Political Science, History, Education — these have courses. But step one ring outward and the shelves empty fast: the aspirant in Geography, Library Science, Sanskrit, Home Science, Mass Communication or Physical Education is preparing from previous-year papers and hope. **In a long-tail subject you are not competing for a market; you are creating its first structured option** — and the first structured option, reviewed and visible, tends to become the default one.
 
 Three more properties make the niche durable. **The demand recurs on a calendar:** two cycles a year means two enrollment seasons, every year, without you manufacturing urgency. **The audience is bilingual and underserved in Hindi:** a large share of aspirants in humanities subjects prepare in Hindi medium, where structured material is thinnest — an educator teaching clearly in Hindi or bilingually serves a real gap, and teaching in their language makes your course the obvious pick when they find it. And **the format rewards exactly what an online platform sells best:** an all-MCQ, no-negative-marking exam makes ranked mock tests the centre of preparation — a product that is built once per cycle and sold to every aspirant, as we detail next. From the field, in 2026: in under-served exam niches, the educator with the only structured course in their subject does not need to win a comparison; they need to be found, and that takes their own sharing.
 
@@ -87,7 +87,7 @@ Yes — and the exam's own structure is what makes it feasible. **The heavy lift
 
 The whole path, as six steps:
 
-1. **Claim your subject niche** Pick the NET subject you genuinely command — ideally the one you qualified in. In a ~83-subject long tail, owning one empty subject beats fighting in a crowded one.
+1. **Claim your subject niche** Pick the NET subject you genuinely command — ideally the one you qualified in. In a ~85-subject long tail, owning one empty subject beats fighting in a crowded one.
 2. **Build the Paper 1 foundation course** Aptitude, reasoning, comprehension, ICT — every aspirant needs it regardless of subject. Your mass-market product and the top of your ladder.
 3. **Add Paper 2 subject depth** A unit-wise subject course with PYQ analysis and notes. Your PhD-level command is the product; your qualification is the label.
 4. **Create the ranked test series** Unit-wise and full-length mocks with rankings. No negative marking makes practice volume the differentiator — this is the niche's highest-demand product.
@@ -148,7 +148,7 @@ The fellowship awarded to top NET qualifiers, funding research toward a PhD. **A
 
 Long-Tail Subject
 
-One of the many NET subjects — of roughly 83 — with substantial aspirant demand but little or no structured coaching supply. **The core opportunity of this niche: being the first serious coach in an under-served subject.**
+One of the many NET subjects — of roughly 85 — with substantial aspirant demand but little or no structured coaching supply. **The core opportunity of this niche: being the first serious coach in an under-served subject.**
 
 PYQ Analysis
 
@@ -174,11 +174,11 @@ You can start online UGC-NET coaching with your subject expertise, a phone or la
 
 **What exactly is the UGC-NET exam?**
 
-UGC-NET is the National Eligibility Test conducted by the National Testing Agency on behalf of the University Grants Commission, held in two cycles a year, which determines eligibility for Assistant Professor positions and for the award of Junior Research Fellowship (JRF) in Indian universities and colleges; NET scores are also used in PhD admissions. It is a computer-based, all-MCQ exam taken in one sitting: Paper 1 covers teaching and research aptitude, reasoning, comprehension and ICT and is common to all candidates, while Paper 2 is subject-specific — the exam is offered across roughly 83 subjects — and there is no negative marking.
+UGC-NET is the National Eligibility Test conducted by the National Testing Agency on behalf of the University Grants Commission, held in two cycles a year, which determines eligibility for Assistant Professor positions and for the award of Junior Research Fellowship (JRF) in Indian universities and colleges; NET scores are also used in PhD admissions. It is a computer-based, all-MCQ exam taken in one sitting: Paper 1 covers teaching and research aptitude, reasoning, comprehension and ICT and is common to all candidates, while Paper 2 is subject-specific — the exam is offered across roughly 85 subjects — and there is no negative marking.
 
 **Why is UGC-NET a good coaching niche for educators?**
 
-Because demand is large and structured supply is thin outside a dozen popular subjects. Lakhs of aspirants register across the two yearly cycles, but organised coaching concentrates on subjects like commerce, management, English and political science — leaving most of the ~83 subjects with almost no quality structured preparation. If you hold a JRF or PhD in one of those long-tail subjects, you are not entering a crowded market; you are often the first serious coach an aspirant in your subject can find. Add twice-yearly enrollment seasons and a test-series-heavy format, and the niche has both recurring demand and a natural product line.
+Because demand is large and structured supply is thin outside a dozen popular subjects. Lakhs of aspirants register across the two yearly cycles, but organised coaching concentrates on subjects like commerce, management, English and political science — leaving most of the ~85 subjects with almost no quality structured preparation. If you hold a JRF or PhD in one of those long-tail subjects, you are not entering a crowded market; you are often the first serious coach an aspirant in your subject can find. Add twice-yearly enrollment seasons and a test-series-heavy format, and the niche has both recurring demand and a natural product line.
 
 **Who is qualified to teach UGC-NET coaching?**
 
@@ -213,6 +213,11 @@ AllCoaching is a strong fit for starting online UGC-NET coaching in India, becau
 Work backwards from the exam calendar: UGC-NET runs in two cycles a year, so there are two natural enrollment seasons, each building in the months before a cycle's exam window. The practical rhythm: launch or refresh your courses and test series a few months before each cycle, run intensive revision and mock-test phases as the exam approaches, and use the quieter weeks after results to build content and collect testimonials from successful students. Starting today is always right — the structured educator who is already visible when the next season begins captures it.
 
 ## Sources
+
+1. National Testing Agency, Information Bulletin UGC-NET June 2025: CBT mode, eligibility for JRF, Assistant Professor and Ph.D. admission, "no negative marking", 85 subjects listed in Appendix II, [ugcnet.nta.ac.in (PDF)](https://ugcnet.nta.ac.in/images/information-bulletin-for-ugc-net-june-2025-16042025.pdf), checked 4 Dec 2026.
+2. National Testing Agency, press release on UGC-NET June 2025 results (21 July 2025): 85 subjects, 10,19,751 candidates registered, [ugcnet.nta.ac.in (PDF)](https://ugcnet.nta.ac.in/images/press_release_ugc_net_june_2025.pdf), checked 4 Dec 2026.
+3. National Testing Agency, UGC-NET official website: June and December cycle information bulletins, [ugcnet.nta.ac.in](https://ugcnet.nta.ac.in/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

@@ -248,6 +248,12 @@ You do not start over — you re-home your existing teaching. Your courses, note
 
 ## Sources
 
+1. YouTube, "How YouTube search works", [youtube.com/howyoutubeworks](https://www.youtube.com/howyoutubeworks/product-features/search/), checked 4 Dec 2026.
+2. Google Business Profile Help, "Get started with Google Business Profile", [support.google.com/business](https://support.google.com/business/answer/3038063), checked 4 Dec 2026.
+3. Google Search Central, "Creating helpful, reliable, people-first content", [developers.google.com/search](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), checked 4 Dec 2026.
+4. Google Play Console Help, developer account registration (US$25 one-time fee), [support.google.com/googleplay](https://support.google.com/googleplay/android-developer/answer/6112435), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

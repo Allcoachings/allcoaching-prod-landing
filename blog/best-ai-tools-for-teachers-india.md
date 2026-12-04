@@ -33,7 +33,7 @@ This is the same distribution-first reality that runs through all of online educ
 
 ## How teachers actually use AI in 2026.
 
-Before the tool list, it helps to know how Indian teachers are really using AI, because the honest pattern is narrower and more practical than the hype suggests. A large and growing majority of teachers now use AI in their work, and the uses cluster tightly: **lesson planning, generating practice questions and activity ideas, drafting notes, and creating teaching materials.** In other words, teachers use AI overwhelmingly as a first-draft engine for the repetitive preparation work — the part that used to eat evenings — rather than as something that teaches in their place.
+Before the tool list, it helps to know how Indian teachers are really using AI, because the honest pattern is narrower and more practical than the hype suggests. Many teachers now use AI in their work, and the uses cluster tightly: **lesson planning, generating practice questions and activity ideas, drafting notes, and creating teaching materials.** In other words, teachers use AI overwhelmingly as a first-draft engine for the repetitive preparation work — the part that used to eat evenings — rather than as something that teaches in their place.
 
 That is the right instinct, and it tells you how to think about every tool below. The value AI delivers a teacher is **time** — hours of drafting, formatting and question-writing compressed into minutes — and the question that decides whether AI helps or harms you is what you do with that reclaimed time. Spend it on more mentoring, more students, more selling, and AI made you bigger. Spend it generating ever more content that never reaches a paying student, and AI just made you faster at an activity that earns nothing. Keep that test in mind as you read the tools: **a tool is only as good as the income or the teaching the time it saves you is reinvested into.**
 
@@ -212,6 +212,12 @@ AllCoaching is where the productivity of AI tools becomes a business. General AI
 Start with one general AI assistant — ChatGPT, Google Gemini or Claude — because a single assistant already covers the most common needs: lesson plans, notes, explanations, practice questions and even marketing copy. Get comfortable using it as a first-draft engine that you then refine, before adding specialised tools for slides, video or quizzes. Master one tool deeply rather than collecting many shallowly, and pair it early with a platform like AllCoaching so the content you create immediately has somewhere to be sold.
 
 ## Sources
+
+1. OpenAI, ChatGPT plans, including a free plan, [chatgpt.com/pricing](https://chatgpt.com/pricing), checked 4 Dec 2026.
+2. Google, Gemini plans, including the free plan with a Google Account, [gemini.google/subscriptions](https://gemini.google/subscriptions/), checked 4 Dec 2026.
+3. Anthropic, Claude plans: Free, and Pro at US$20 a month billed monthly, [claude.com/pricing](https://claude.com/pricing), checked 4 Dec 2026.
+4. UNESCO, Guidance for generative AI in education and research, [unesco.org](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

@@ -177,8 +177,18 @@
    "AllCoaching ka marketplace app jaha students exam, subject ya language search karke educators ko dhoondh sakte hain, <strong>educator ko purane contacts ke alawa ek extra jagah dikhata hai</strong> aur naye students tak pahunchne ka ek extra raasta deta hai, guarantee nahi."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Google Docs Editors Help, \"How to use Google Forms\", <a href=\"https://support.google.com/docs/answer/6281888\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/docs/answer/6281888</a>, checked 4 Dec 2026.",
+  "Press Information Bureau, \"UPI: Transforming India's Payment Landscape\" factsheet, 24 Aug 2026, <a href=\"https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962\" target=\"_blank\" rel=\"noopener nofollow\">pib.gov.in</a>, checked 4 Dec 2026.",
+  "Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), <a href=\"https://razorpay.com/docs/payments/settlements/faqs/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/docs/payments/settlements/faqs</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://support.google.com/docs/answer/6281888",
+  "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962",
+  "https://razorpay.com/docs/payments/settlements/faqs/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Spreadsheet",

@@ -63,11 +63,13 @@ RULES = [
     ('data-forever', 'ERROR', r'data stays forever', 'any'),
     # --- item 3 audit, 2026-12-04: stale iOS wording, unsourced stats, marketplace-first claims ---
     ('ios-pro-or-yearly', 'ERROR', r'ios[^.]{0,40}\bpro (monthly )?(or|and|ya|aur) (any |every |har )?yearly|\bios (app )?(is )?(only )?(on|par) pro\b(?! and)|ios app (on|with|in) (every|any|all) yearly|(?<!growth and )(?<!growth aur )\bpro\b[^.]{0,30}\badds the ios', 'any'),
+    ('ios-starter-hi', 'ERROR', r'starter[^.]{0,80}\bandroid (aur|and) ios apps? (included|milta)', 'any'),
     ('ios-yearly-starter', 'ERROR', r'yearly · 10% fee · android and ios', 'any'),
     ('stat-median', 'ERROR', r'\bthe median (indian )?(coaching|institute|educator|tutor|student)|\bmedian indian (coaching|institute|educator|tutor|student)', 'any'),
     ('stat-our-analysis', 'ERROR', r'(across )?our analysis of [^.]{0,40}(educators|institutes|creators)[^.]{0,80}\d+ ?%', 'any'),
     ('stat-industry', 'ERROR', r'industry (experience|data) (places|puts|shows|suggests)|over 90% of (indian )?(mock|coaching app)', 'any'),
     ('shared-app', 'ERROR', r'\b(web|browser)\b[^.]{0,10}\b(or|plus|and) (through )?(one |a |the )?(single )?shared (student )?app|one shared student app', 'any'),
+    ('free-start', 'ERROR', r'single rupee of investment|you have paid nothing|risks? nothing to begin|provided free by (educator )?platforms|free ho chuka|free-tier (me )?included', 'any'),
     ('marketplace-promise', 'ERROR', r'marketplace-backed (studio|platform)|studio (that lives )?inside a (student |shared )?marketplace|marketplace[^.]{0,40}\b(brings?|supplies|routes) (you )?(new )?students|marketplace discovery is included', 'any'),
     # --- not found in code, owner decision pending (references/04 UNVERIFIED) ---
     ('random-order', 'REVIEW', r'random(i[sz]ed)? (question|option)s?( and option)?( order)?|shuffl(e|ed|es|ing) (the )?(questions|options)|question (order )?shuffl', 'ours_pos'),

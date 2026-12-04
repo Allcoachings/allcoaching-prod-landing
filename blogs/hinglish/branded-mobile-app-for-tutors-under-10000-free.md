@@ -33,7 +33,7 @@ Strategic Definition
 
 ### "Under ₹10,000" — Honest Decoding
 
-"Under ₹10,000" ka asli matlab hona chahiye: **saal ka fixed fee ₹10,000 se kam, aur uske upar ke kharche saaf likhe hon**. AllCoaching ka yearly Starter ₹6,999/saal (GST alag) + sales par 10% fee hai, apna Android aur iOS app included. Iske upar Google Play ($25 ek baar) aur Apple ($99 saal) developer account educator ka hota hai, aur apna domain chahiye to registrar se lagbhag ₹600–1,200 saal. Payment-gateway charges alag hote hain.
+"Under ₹10,000" ka asli matlab hona chahiye: **saal ka fixed fee ₹10,000 se kam, aur uske upar ke kharche saaf likhe hon**. AllCoaching ka yearly Starter ₹6,999/saal (GST alag) + sales par 10% fee hai, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Iske upar Google Play ($25 ek baar) aur Apple ($99 saal) developer account educator ka hota hai, aur apna domain chahiye to registrar se lagbhag ₹600–1,200 saal. Payment-gateway charges alag hote hain.
 
 > Sasta headline price dhundne se zyada zaroori hai poora kharcha dekhna — aur yeh ki app, students aur data aapke rahein.
 
@@ -114,7 +114,7 @@ Apni situation ke hisaab se chuniye. Honest answers, fast answers nahi:
 
 +
 
-**Yearly Starter — agar aap shuru kar rahe hain aur sales ₹4 lakh saal se kam hain**₹6,999/saal + 10% fee per sale, apna Android aur iOS app included. Kam sales par sabse kam fixed kharcha.
+**Yearly Starter — agar aap shuru kar rahe hain aur sales ₹4 lakh saal se kam hain**₹6,999/saal + 10% fee per sale, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Kam sales par sabse kam fixed kharcha.
 
 +
 
@@ -122,7 +122,7 @@ Apni situation ke hisaab se chuniye. Honest answers, fast answers nahi:
 
 +
 
-**Pro — agar 4K video, zyada storage ya monthly billing par iOS app chahiye**₹7,999 mahina (0%) ya ₹24,999 saal + 5%.
+**Pro — agar 4K video ya zyada storage chahiye (iOS app Growth aur Pro dono par, 30 din ke baad)**₹7,999 mahina (0%) ya ₹24,999 saal + 5%.
 
 —
 
@@ -142,7 +142,7 @@ Safe tareeka hai dono platform saath chalana: current students apne batch ke end
 
 ## "Branded app under ₹10,000" — seedha jawab.
 
-"Branded mobile app for tutors under ₹10,000" ka seedha jawab: haan, fixed fee ₹10,000 se kam me mil sakta hai — AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, apna Android aur iOS app included. Iske upar store accounts, domain aur gateway charges jodiye.
+"Branded mobile app for tutors under ₹10,000" ka seedha jawab: haan, fixed fee ₹10,000 se kam me mil sakta hai — AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Iske upar store accounts, domain aur gateway charges jodiye.
 
 Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata hai. Aur kisi bhi platform par, students laana aapka kaam rehta hai — marketplace listing sirf ek extra channel hai.
 
@@ -240,6 +240,13 @@ Haan. Aapka apna Android app aapke Google Play Console account par publish hota 
 Contract ke aakhri mahino me AllCoaching par trial shuru kariye, ek course upload kariye, aur naye admissions nayi academy par bhejiye. Current students ko batch end tak purane platform par rehne dijiye, records export kariye, aur purana plan renewal par khatam hone dijiye. Renewal ki notice date pehle se note kariye.
 
 ## Sources
+
+1. Play Console Help, "Get started with Play Console" (US$25 one-time registration fee), [support.google.com/googleplay](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en), checked 4 Dec 2026.
+2. Apple Developer, "Enrollment" (Apple Developer Program, 99 USD per membership year), [developer.apple.com/programs/enroll](https://developer.apple.com/programs/enroll/), checked 4 Dec 2026.
+3. Classplus, pricing page (Classplus Plan ₹29,999 for 1 year, ₹39,999 for 2 years), [classplusapp.com/new-web](https://www.classplusapp.com/new-web), checked 4 Dec 2026.
+4. Teachmint, website (no published price; leads with Teachmint X), [teachmint.com](https://www.teachmint.com/), checked 4 Dec 2026.
+5. Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), [razorpay.com/pricing](https://razorpay.com/pricing/), checked 4 Dec 2026.
+6. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

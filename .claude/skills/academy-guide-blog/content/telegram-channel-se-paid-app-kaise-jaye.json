@@ -29,6 +29,7 @@
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
+  "<strong>Update, 4 Dec 2026:</strong> 16 June 2026 se Telegram India me Section 69A ke tahat block hai, isliye bahut se students ise VPN ke bina khol nahi paate. Neeche jahan Telegram ko free funnel kaha gaya hai, wahan aaj WhatsApp Channel, YouTube ya Instagram ko wahi role dijiye; poori baat <a href=\"/blog/telegram-ban-india-educators-students\">Telegram ban guide</a> me hai.",
   "Telegram channel se paid app par jaane ka asli matlab monetize karna nahi, har payment ka manual kaam band karna hai. Telegram par aap content broadcast karte hain, par har payment aap <em>haath se</em> collect karte hain aur har member <em>haath se</em> add-remove karte hain. Yeh honest Hinglish guide batati hai ki us manual treadmill ko kaise khatm karein, ek branded paid app par jaha pay karte hi access milta hai aur lapse hote hi access expire ho jaata hai."
  ],
  "takeaways": [
@@ -179,8 +180,18 @@
    "AllCoaching ka marketplace app jaha students exam, subject ya language search karke educators ko dhoondh sakte hain, <strong>educator ke Telegram member base par dependency kam karta hai</strong> aur naye students tak pahunchne ka ek extra raasta deta hai, guarantee nahi."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Telegram, Channels FAQ (public and private channels, invite links), <a href=\"https://telegram.org/faq_channels\" target=\"_blank\" rel=\"noopener nofollow\">telegram.org/faq_channels</a>, checked 4 Dec 2026.",
+  "Razorpay Docs, \"About Payment Links\" (share a payment link with customers), <a href=\"https://razorpay.com/docs/payments/payment-links/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/docs</a>, checked 4 Dec 2026.",
+  "Razorpay Docs, Settlements (payments settled to your bank account on a settlement cycle), <a href=\"https://razorpay.com/docs/payments/settlements/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/docs</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://telegram.org/faq_channels",
+  "https://razorpay.com/docs/payments/payment-links/",
+  "https://razorpay.com/docs/payments/settlements/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Telegram",

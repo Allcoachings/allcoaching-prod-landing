@@ -233,6 +233,12 @@ Haan. Student ne payment ki, to automatic payout se paisa educator ke bank accou
 
 ## Sources
 
+1. YouTube Help, "YouTube Partner Program overview & eligibility" (1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days), [support.google.com/youtube/answer/72851](https://support.google.com/youtube/answer/72851), checked 4 Dec 2026.
+2. YouTube Help, "YouTube partner earnings overview" (creators receive 55% of net revenue from Watch Page ads), [support.google.com/youtube/answer/72902](https://support.google.com/youtube/answer/72902), checked 4 Dec 2026.
+3. YouTube Help, "YouTube channel monetization policies", [support.google.com/youtube/answer/1311392](https://support.google.com/youtube/answer/1311392), checked 4 Dec 2026.
+4. YouTube Help, "Community Guidelines strike basics on YouTube", [support.google.com/youtube/answer/2802032](https://support.google.com/youtube/answer/2802032), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

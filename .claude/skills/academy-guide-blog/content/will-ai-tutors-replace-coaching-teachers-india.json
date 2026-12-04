@@ -178,8 +178,18 @@
    "The trust and recognition attached to an educator's name that makes a student choose them over an interchangeable alternative, including a free AI tutor. <strong>Built on accumulated outcomes and relationship, it is the one asset AI cannot replicate.</strong>"
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "OpenAI, \"Introducing study mode in ChatGPT\" (29 Jul 2025): \"step by step guidance instead of quick answers\", <a href=\"https://openai.com/index/chatgpt-study-mode/\" target=\"_blank\" rel=\"noopener nofollow\">openai.com</a>, checked 4 Dec 2026.",
+  "UNESCO, \"Guidance for generative AI in education and research\" (2023): a human-centred approach to generative AI in teaching, <a href=\"https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research\" target=\"_blank\" rel=\"noopener nofollow\">unesco.org</a>, checked 4 Dec 2026.",
+  "UNESCO, \"AI competency framework for teachers\" (2024): rethinking teachers' roles in a teacher-AI-student classroom, grounded in human agency, <a href=\"https://www.unesco.org/en/articles/ai-competency-framework-teachers\" target=\"_blank\" rel=\"noopener nofollow\">unesco.org</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://openai.com/index/chatgpt-study-mode/",
+  "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+  "https://www.unesco.org/en/articles/ai-competency-framework-teachers",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Artificial intelligence in education",

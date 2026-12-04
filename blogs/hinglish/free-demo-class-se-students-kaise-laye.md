@@ -237,6 +237,9 @@ AllCoaching par aap ek hi branded app me free demo class ya free chapter aur pai
 
 ## Sources
 
+1. YouTube Help, "Get started with live streaming", [support.google.com/youtube](https://support.google.com/youtube/answer/2474026?hl=en), checked 4 Dec 2026.
+2. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

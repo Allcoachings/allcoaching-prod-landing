@@ -251,6 +251,9 @@ Haan. AllCoaching par aap apna course price khud set karte hain, jitne chahe tie
 
 ## Sources
 
+1. Kellogg School of Management, Anderson and Simester, "Effects of $9 Price Endings on Retail Sales: Evidence from Field Experiments", Quantitative Marketing and Economics (2003): a $9 price ending increased demand in all three field experiments, [kellogg.northwestern.edu](https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/), checked 4 Dec 2026.
+2. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

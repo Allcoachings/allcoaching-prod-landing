@@ -200,6 +200,11 @@ Plan chalte hue content aur data kabhi bhi export kar sakte ho. Plan band karne 
 
 ## Sources
 
+1. Google, Play Console Help, "Get started with Play Console": "There is a US$25 one-time registration fee", [support.google.com/googleplay](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en), checked 4 Dec 2026.
+2. Apple Developer, "Program enrollment": "The Apple Developer Program annual fee is 99 USD", [developer.apple.com/support/enrollment](https://developer.apple.com/support/enrollment/), checked 4 Dec 2026.
+3. Razorpay, "Payment Gateway Pricing": standard per-transaction payment gateway fees, [razorpay.com/pricing](https://razorpay.com/pricing/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

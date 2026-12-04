@@ -176,8 +176,18 @@
    "AllCoaching's marketplace listing, where students browse by exam, subject or language and can find an institute's courses. <strong>An extra channel alongside the institute's own marketing, not a promise of students.</strong>"
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), <a href=\"https://razorpay.com/docs/payments/settlements/faqs/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/docs/payments/settlements/faqs</a>, checked 4 Dec 2026.",
+  "Google, Play Console Help, \"Get started with Play Console\" (your own developer account, US$25 one-time registration fee), <a href=\"https://support.google.com/googleplay/android-developer/answer/6112435\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/googleplay/android-developer</a>, checked 4 Dec 2026.",
+  "Apple, Apple Developer Program (US$99 annual membership to distribute apps on Apple platforms), <a href=\"https://developer.apple.com/programs/\" target=\"_blank\" rel=\"noopener nofollow\">developer.apple.com/programs</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://razorpay.com/docs/payments/settlements/faqs/",
+  "https://support.google.com/googleplay/android-developer/answer/6112435",
+  "https://developer.apple.com/programs/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Online tutoring",

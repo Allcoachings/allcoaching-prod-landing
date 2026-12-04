@@ -456,6 +456,11 @@ AllCoaching pe payouts automatic hote hain — student ne payment ki, educator k
 
 ## Sources
 
+1. Classplus, pricing page: plan listed at Rs 29,999 for 1 year, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 4 Dec 2026.
+2. Razorpay, "Payment Gateway Pricing": standard per-transaction payment gateway fees, [razorpay.com/pricing](https://razorpay.com/pricing/), checked 4 Dec 2026.
+3. GST Council, "GST on Education Services" flyer: training by private coaching institutes is not exempt; education services under heading 9992 at 18% (9% CGST + 9% SGST), [gstcouncil.gov.in (PDF)](https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/GST_Education_Services.pdf), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

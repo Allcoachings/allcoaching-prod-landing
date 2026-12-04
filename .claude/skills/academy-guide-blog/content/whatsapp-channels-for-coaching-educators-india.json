@@ -178,8 +178,18 @@
    "The share of each sale the educator keeps after the platform fee. <strong>On AllCoaching the keep-rate is 90% on yearly Starter or 100% on monthly plans</strong>, with a 10% platform fee on yearly Starter or 0% commission on every monthly plan charged only on paid sales."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "WhatsApp Blog, \"Introducing WhatsApp Channels\" (Channels are a one-way broadcast tool), <a href=\"https://blog.whatsapp.com/introducing-whatsapp-channels-a-private-way-to-follow-what-matters\" target=\"_blank\" rel=\"noopener nofollow\">blog.whatsapp.com</a>, checked 4 Dec 2026.",
+  "WhatsApp Help Center, \"About WhatsApp Channels\", <a href=\"https://faq.whatsapp.com/549900560675125\" target=\"_blank\" rel=\"noopener nofollow\">faq.whatsapp.com</a>, checked 4 Dec 2026.",
+  "WhatsApp, Channels Guidelines (WhatsApp can suspend updates, remove content or revoke a channel), <a href=\"https://www.whatsapp.com/legal/channels-guidelines\" target=\"_blank\" rel=\"noopener nofollow\">whatsapp.com/legal</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://blog.whatsapp.com/introducing-whatsapp-channels-a-private-way-to-follow-what-matters",
+  "https://faq.whatsapp.com/549900560675125",
+  "https://www.whatsapp.com/legal/channels-guidelines",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "WhatsApp",

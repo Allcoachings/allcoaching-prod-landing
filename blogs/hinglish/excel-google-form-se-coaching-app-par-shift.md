@@ -240,6 +240,11 @@ Signup aur studio setup kuch clicks me ho jaata hai. Student list import karne a
 
 ## Sources
 
+1. Google Docs Editors Help, "How to use Google Forms", [support.google.com/docs/answer/6281888](https://support.google.com/docs/answer/6281888), checked 4 Dec 2026.
+2. Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, [pib.gov.in](https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962), checked 4 Dec 2026.
+3. Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), [razorpay.com/docs/payments/settlements/faqs](https://razorpay.com/docs/payments/settlements/faqs/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

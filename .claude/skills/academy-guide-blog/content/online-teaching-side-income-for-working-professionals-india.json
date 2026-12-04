@@ -168,8 +168,16 @@
    "The share of each sale the professional keeps after the platform fee. <strong>On AllCoaching the keep-rate is 90% on yearly Starter or 100% on monthly plans</strong>, with the 10% yearly-Starter platform fee charged only on paid sales."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Razorpay Docs, \"About Settlements\" (settlement schedules such as T+2), <a href=\"https://razorpay.com/docs/payments/settlements/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/docs/payments/settlements</a>, checked 4 Dec 2026.",
+  "Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), <a href=\"https://razorpay.com/pricing/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/pricing</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://razorpay.com/docs/payments/settlements/",
+  "https://razorpay.com/pricing/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Moonlighting",

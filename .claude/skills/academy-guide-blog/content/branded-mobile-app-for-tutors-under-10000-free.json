@@ -44,7 +44,7 @@
    "id": "ch1",
    "h2": "\"₹10,000 ke under branded app\" — asli question yeh hai.",
    "toc": "\"₹10,000 ke under branded app\" — asli question yeh hai",
-   "html": "<p>\"Branded mobile app for tutors under ₹10,000\" — yeh search zyada tar solo tutors aur chhote institute owners karte hain. Woh apne naam ka coaching app chahte hain, par budget limited hai. Sahi sawal sirf \"₹10,000 se kam kya hai\" nahi, balki \"saal ka poora kharcha kitna hai, aur app ke saath kya-kya milta hai\".</p>\n      <p>Iss guide me hum teen cheezein dekhenge. Pehla — headline price ke upar kaun se kharche aate hain, aur signup se pehle kya poochhna hai. Doosra — AllCoaching ka Starter plan kya deta hai aur kya nahi, honestly. Teesra — practical decision framework aur migration playbook. Hum AllCoaching hain, isliye yeh guide padhte waqt yeh yaad rakhiye; competitor figures unke official pages se hain, 24 Oct 2026 ki date ke saath.</p>\n      <div class=\"v3-q\">\n<p class=\"l\">Strategic Definition</p>\n<h3>\"Under ₹10,000\" — Honest Decoding</h3>\n<p>\"Under ₹10,000\" ka asli matlab hona chahiye: <strong>saal ka fixed fee ₹10,000 se kam, aur uske upar ke kharche saaf likhe hon</strong>. AllCoaching ka yearly Starter ₹6,999/saal (GST alag) + sales par 10% fee hai, apna Android aur iOS app included. Iske upar Google Play ($25 ek baar) aur Apple ($99 saal) developer account educator ka hota hai, aur apna domain chahiye to registrar se lagbhag ₹600–1,200 saal. Payment-gateway charges alag hote hain.</p>\n</div>\n      <blockquote class=\"v3-quote\"><p>Sasta headline price dhundne se zyada zaroori hai poora kharcha dekhna — aur yeh ki app, students aur data aapke rahein.</p></blockquote>"
+   "html": "<p>\"Branded mobile app for tutors under ₹10,000\" — yeh search zyada tar solo tutors aur chhote institute owners karte hain. Woh apne naam ka coaching app chahte hain, par budget limited hai. Sahi sawal sirf \"₹10,000 se kam kya hai\" nahi, balki \"saal ka poora kharcha kitna hai, aur app ke saath kya-kya milta hai\".</p>\n      <p>Iss guide me hum teen cheezein dekhenge. Pehla — headline price ke upar kaun se kharche aate hain, aur signup se pehle kya poochhna hai. Doosra — AllCoaching ka Starter plan kya deta hai aur kya nahi, honestly. Teesra — practical decision framework aur migration playbook. Hum AllCoaching hain, isliye yeh guide padhte waqt yeh yaad rakhiye; competitor figures unke official pages se hain, 24 Oct 2026 ki date ke saath.</p>\n      <div class=\"v3-q\">\n<p class=\"l\">Strategic Definition</p>\n<h3>\"Under ₹10,000\" — Honest Decoding</h3>\n<p>\"Under ₹10,000\" ka asli matlab hona chahiye: <strong>saal ka fixed fee ₹10,000 se kam, aur uske upar ke kharche saaf likhe hon</strong>. AllCoaching ka yearly Starter ₹6,999/saal (GST alag) + sales par 10% fee hai, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Iske upar Google Play ($25 ek baar) aur Apple ($99 saal) developer account educator ka hota hai, aur apna domain chahiye to registrar se lagbhag ₹600–1,200 saal. Payment-gateway charges alag hote hain.</p>\n</div>\n      <blockquote class=\"v3-quote\"><p>Sasta headline price dhundne se zyada zaroori hai poora kharcha dekhna — aur yeh ki app, students aur data aapke rahein.</p></blockquote>"
   },
   {
    "id": "ch2",
@@ -74,7 +74,7 @@
    "id": "ch6",
    "h2": "Decision framework — kis tutor ke liye kya fit hai?",
    "toc": "Decision framework — kis tutor ke liye kya fit hai?",
-   "html": "<p>Apni situation ke hisaab se chuniye. Honest answers, fast answers nahi:</p>\n      <div class=\"v3-box\"><div>+</div><div><strong>Yearly Starter — agar aap shuru kar rahe hain aur sales ₹4 lakh saal se kam hain</strong>₹6,999/saal + 10% fee per sale, apna Android aur iOS app included. Kam sales par sabse kam fixed kharcha.</div></div>\n      <div class=\"v3-box\"><div>+</div><div><strong>Monthly plan — agar sales ₹4 lakh saal se upar hain</strong>0% commission, ₹3,999 mahina se; kabhi bhi band kar sakte hain (paid mahine ke end tak chalta hai).</div></div>\n      <div class=\"v3-box\"><div>+</div><div><strong>Pro — agar 4K video, zyada storage ya monthly billing par iOS app chahiye</strong>₹7,999 mahina (0%) ya ₹24,999 saal + 5%.</div></div>\n      <div class=\"v3-box\"><div>—</div><div><strong>Flat-price vendor — agar sales bahut zyada aur steady hai</strong>Jaise Classplus ₹29,999/saal listed karta hai; GST, sales fee aur renewal likhit me confirm kariye.</div></div>\n      <div class=\"v3-box\"><div>—</div><div><strong>Current platform par rahiye — agar contract beech me hai</strong>Renewal date note kariye; aakhri mahino me AllCoaching par trial chala kar term-end par shift kariye.</div></div>"
+   "html": "<p>Apni situation ke hisaab se chuniye. Honest answers, fast answers nahi:</p>\n      <div class=\"v3-box\"><div>+</div><div><strong>Yearly Starter — agar aap shuru kar rahe hain aur sales ₹4 lakh saal se kam hain</strong>₹6,999/saal + 10% fee per sale, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Kam sales par sabse kam fixed kharcha.</div></div>\n      <div class=\"v3-box\"><div>+</div><div><strong>Monthly plan — agar sales ₹4 lakh saal se upar hain</strong>0% commission, ₹3,999 mahina se; kabhi bhi band kar sakte hain (paid mahine ke end tak chalta hai).</div></div>\n      <div class=\"v3-box\"><div>+</div><div><strong>Pro — agar 4K video ya zyada storage chahiye (iOS app Growth aur Pro dono par, 30 din ke baad)</strong>₹7,999 mahina (0%) ya ₹24,999 saal + 5%.</div></div>\n      <div class=\"v3-box\"><div>—</div><div><strong>Flat-price vendor — agar sales bahut zyada aur steady hai</strong>Jaise Classplus ₹29,999/saal listed karta hai; GST, sales fee aur renewal likhit me confirm kariye.</div></div>\n      <div class=\"v3-box\"><div>—</div><div><strong>Current platform par rahiye — agar contract beech me hai</strong>Renewal date note kariye; aakhri mahino me AllCoaching par trial chala kar term-end par shift kariye.</div></div>"
   },
   {
    "id": "ch7",
@@ -86,7 +86,7 @@
    "id": "conclusion",
    "h2": "\"Branded app under ₹10,000\" — seedha jawab.",
    "toc": "\"Branded app under ₹10,000\" — seedha jawab",
-   "html": "<p>\"Branded mobile app for tutors under ₹10,000\" ka seedha jawab: haan, fixed fee ₹10,000 se kam me mil sakta hai — AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, apna Android aur iOS app included. Iske upar store accounts, domain aur gateway charges jodiye.</p>\n      <p>Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata hai. Aur kisi bhi platform par, students laana aapka kaam rehta hai — marketplace listing sirf ek extra channel hai.</p>\n      <p>Shuru karne ka sabse kam-risk tareeka: 7 din ke free trial me ek course bana kar apne existing students ko dikhaiye, phir plan chuniye.</p>\n      {{cta}}"
+   "html": "<p>\"Branded mobile app for tutors under ₹10,000\" ka seedha jawab: haan, fixed fee ₹10,000 se kam me mil sakta hai — AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Iske upar store accounts, domain aur gateway charges jodiye.</p>\n      <p>Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata hai. Aur kisi bhi platform par, students laana aapka kaam rehta hai — marketplace listing sirf ek extra channel hai.</p>\n      <p>Shuru karne ka sabse kam-risk tareeka: 7 din ke free trial me ek course bana kar apne existing students ko dikhaiye, phir plan chuniye.</p>\n      {{cta}}"
   }
  ],
  "faq": [
@@ -163,8 +163,22 @@
    "AllCoaching par plan chalte hue content aur data kabhi bhi export kar sakte ho. Plan band karne par academy paid period ke end me offline hoti hai, aur 30 din tak export ya wapas aane ka mauka hota hai; uske baad uploaded videos delete hote hain."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Play Console Help, \"Get started with Play Console\" (US$25 one-time registration fee), <a href=\"https://support.google.com/googleplay/android-developer/answer/6112435?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/googleplay</a>, checked 4 Dec 2026.",
+  "Apple Developer, \"Enrollment\" (Apple Developer Program, 99 USD per membership year), <a href=\"https://developer.apple.com/programs/enroll/\" target=\"_blank\" rel=\"noopener nofollow\">developer.apple.com/programs/enroll</a>, checked 4 Dec 2026.",
+  "Classplus, pricing page (Classplus Plan ₹29,999 for 1 year, ₹39,999 for 2 years), <a href=\"https://www.classplusapp.com/new-web\" target=\"_blank\" rel=\"noopener nofollow\">classplusapp.com/new-web</a>, checked 4 Dec 2026.",
+  "Teachmint, website (no published price; leads with Teachmint X), <a href=\"https://www.teachmint.com/\" target=\"_blank\" rel=\"noopener nofollow\">teachmint.com</a>, checked 4 Dec 2026.",
+  "Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), <a href=\"https://razorpay.com/pricing/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/pricing</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en",
+  "https://developer.apple.com/programs/enroll/",
+  "https://www.classplusapp.com/new-web",
+  "https://www.teachmint.com/",
+  "https://razorpay.com/pricing/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [],
  "mentions": [],
  "related": [

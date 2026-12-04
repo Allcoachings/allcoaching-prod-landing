@@ -210,6 +210,12 @@ Move your existing contacts across first, then build discovery. In the first wee
 
 ## Sources
 
+1. YouTube, "How YouTube search works", [youtube.com/howyoutubeworks](https://www.youtube.com/howyoutubeworks/product-features/search/), checked 4 Dec 2026.
+2. Google Business Profile Help, "Get started with Google Business Profile", [support.google.com/business](https://support.google.com/business/answer/3038063), checked 4 Dec 2026.
+3. Google Play Console Help, developer account registration (US$25 one-time fee), [support.google.com/googleplay](https://support.google.com/googleplay/android-developer/answer/6112435), checked 4 Dec 2026.
+4. Apple, Apple Developer Program (US$99 annual membership), [developer.apple.com/programs](https://developer.apple.com/programs/), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

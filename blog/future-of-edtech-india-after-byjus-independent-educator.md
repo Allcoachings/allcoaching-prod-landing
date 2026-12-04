@@ -33,7 +33,7 @@ The structural thesis running underneath is one this blog has argued for years: 
 
 ## What died — the burn-for-growth super app.
 
-What died was a precise model: the venture-funded super app that tried to teach everything to everyone and grew by spending capital faster than it earned revenue. As widely reported, Byju's — once valued at around **22 billion dollars at its peak** — was written down to a fraction of that and fell into insolvency proceedings. The cause was not a lack of students or a lack of demand; it was **unit economics**. When a business spends more to acquire and serve each student than that student ever pays, it does not have a small problem that scale will fix — it has a hole that scale makes deeper. Every new student lost a little more money, and only continuous fresh capital kept the lights on.
+What died was a precise model: the venture-funded super app that tried to teach everything to everyone and grew by spending capital faster than it earned revenue. As widely reported, Byju's — once **India's most valuable edtech startup** — was written down to a fraction of its peak valuation and fell into insolvency proceedings. The cause was not a lack of students or a lack of demand; it was **unit economics**. When a business spends more to acquire and serve each student than that student ever pays, it does not have a small problem that scale will fix — it has a hole that scale makes deeper. Every new student lost a little more money, and only continuous fresh capital kept the lights on.
 
 Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.
 
@@ -172,7 +172,7 @@ No — edtech is not dead; one model of edtech died. What collapsed was the vent
 
 **Why did Byju's collapse?**
 
-As widely reported, Byju's — once India's most valuable edtech startup, valued at around 22 billion dollars at its peak — collapsed into insolvency proceedings after its valuation was written down to a fraction of that. The structural cause was unit economics: a model built on raising large capital and spending heavily on marketing and aggressive sales to acquire students, where the cost of getting and serving a student outran what the student paid. When cheap capital ended, a business that did not work at the level of a single student could not survive at scale.
+As widely reported, Byju's — once India's most valuable edtech startup — collapsed into insolvency proceedings after its valuation was written down to a fraction of its peak. The structural cause was unit economics: a model built on raising large capital and spending heavily on marketing and aggressive sales to acquire students, where the cost of getting and serving a student outran what the student paid. When cheap capital ended, a business that did not work at the level of a single student could not survive at scale.
 
 **What is replacing the big edtech companies?**
 
@@ -207,6 +207,11 @@ AllCoaching is the picks-and-shovels infrastructure for the independent-educator
 Large edtech companies will continue to exist, and some vertical, disciplined ones with honest unit economics will thrive. But the specific model that defined the last decade — the capital-fuelled super app growing at any cost — is unlikely to return, because the cheap capital that funded it has gone and the market has learned its lesson. The durable shape of Indian edtech is many focused players and independent educators, not one giant trying to own everything.
 
 ## Sources
+
+1. Insolvency and Bankruptcy Board of India, corporate process orders for Think and Learn Private Limited (Byju's), including the NCLT Bengaluru order of 16 July 2024 admitting it into insolvency and later court orders, [ibbi.gov.in/claims/order-process](https://ibbi.gov.in/claims/order-process/U80903KA2011PTC061427), checked 4 Dec 2026.
+2. IBEF, "Education Sector in India": "India's edtech space is in a new era where the emphasis is more on usage than funding expansion", [ibef.org/industry/education-sector-india](https://www.ibef.org/industry/education-sector-india), checked 4 Dec 2026.
+3. Razorpay, "Payment Gateway Pricing": standard per-transaction payment gateway fees, [razorpay.com/pricing](https://razorpay.com/pricing/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

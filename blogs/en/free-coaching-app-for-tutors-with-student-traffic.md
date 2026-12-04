@@ -184,6 +184,12 @@ At low sales, yearly Starter (₹6,999 + 10% per sale) usually costs least. Abov
 
 ## Sources
 
+1. Google, Play Console Help, "Get started with Play Console" (your own developer account, US$25 one-time registration fee), [support.google.com/googleplay/android-developer](https://support.google.com/googleplay/android-developer/answer/6112435), checked 4 Dec 2026.
+2. Apple, App Review (apps are reviewed before they appear on the App Store), [developer.apple.com/distribute/app-review](https://developer.apple.com/distribute/app-review/), checked 4 Dec 2026.
+3. Google Docs Editors Help, "How to use Google Forms", [support.google.com/docs/answer/6281888](https://support.google.com/docs/answer/6281888), checked 4 Dec 2026.
+4. Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, [pib.gov.in](https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

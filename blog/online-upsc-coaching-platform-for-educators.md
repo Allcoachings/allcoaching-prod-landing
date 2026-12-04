@@ -206,6 +206,10 @@ On AllCoaching it starts at Rs 3,999 a month or Rs 6,999 a year — no setup fee
 
 ## Sources
 
+1. Union Public Service Commission, 74th Annual Report 2023-24 (Civil Services Examination 2022: 11,35,697 applicants and 1,020 candidates recommended; the preliminary stage is two objective multiple-choice papers), [upsc.gov.in (PDF)](https://www.upsc.gov.in/uploads/2026/06/74th-Annual-Report.pdf), checked 4 Dec 2026.
+2. Union Public Service Commission, 72nd Annual Report 2021-22 (Civil Services Examination 2020: 10,40,060 applicants), [upsc.gov.in (PDF)](https://www.upsc.gov.in/uploads/2026/06/72nd-Annual-Report.pdf), checked 4 Dec 2026.
+3. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

@@ -178,8 +178,18 @@
    "Maintaining accurate records of income and expenses. Clean records make income-tax and GST compliance easier; <strong>platform earnings and settlement statements plus an expense log cover most of what a tutor needs</strong>."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "GST Council, \"Registration under GST Law\" (threshold of Rs 20 lakh for services, Rs 10 lakh in Manipur, Mizoram, Nagaland and Tripura), <a href=\"https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf\" target=\"_blank\" rel=\"noopener nofollow\">gstcouncil.gov.in</a>, checked 4 Dec 2026.",
+  "GST Council, \"GST on Education Services\" (exemptions for education up to higher secondary and recognised qualifications; other services at the standard 18%), <a href=\"https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/GST_Education_Services.pdf\" target=\"_blank\" rel=\"noopener nofollow\">gstcouncil.gov.in</a>, checked 4 Dec 2026.",
+  "Income Tax Department, \"Individual: business or profession\" (tax slabs, ITR forms, presumptive income under section 44ADA), <a href=\"https://www.incometax.gov.in/iec/foportal/help/individual-business-profession\" target=\"_blank\" rel=\"noopener nofollow\">incometax.gov.in</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf",
+  "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/GST_Education_Services.pdf",
+  "https://www.incometax.gov.in/iec/foportal/help/individual-business-profession",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Goods and Services Tax (India)",

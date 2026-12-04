@@ -221,6 +221,12 @@ No — you keep WhatsApp exactly as it is. Moving the course to a studio does no
 
 ## Sources
 
+1. WhatsApp Help Center, "About WhatsApp Channels", [faq.whatsapp.com](https://faq.whatsapp.com/549900560675125), checked 4 Dec 2026.
+2. WhatsApp, WhatsApp Business app, [business.whatsapp.com](https://business.whatsapp.com/products/business-app), checked 4 Dec 2026.
+3. Razorpay Docs, "About Payment Links" (share a payment link with customers), [razorpay.com/docs](https://razorpay.com/docs/payments/payment-links/), checked 4 Dec 2026.
+4. Razorpay, payment gateway pricing (standard 2% per domestic transaction), [razorpay.com/pricing](https://razorpay.com/pricing/), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

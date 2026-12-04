@@ -156,6 +156,11 @@ Your academy goes offline at the end of the paid period. You then have 30 days t
 
 ## Sources
 
+1. Institute of Banking Personnel Selection, official website (PO, Clerk and RRB recruitment), [ibps.in](https://www.ibps.in/), checked 4 Dec 2026.
+2. State Bank of India, Careers (SBI PO and Clerk recruitment notices), [sbi.bank.in/web/careers](https://sbi.bank.in/web/careers), checked 4 Dec 2026.
+3. Reserve Bank of India, official website (Opportunities@RBI: Assistant and Grade B recruitment), [rbi.org.in](https://www.rbi.org.in/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

@@ -271,6 +271,12 @@ Uploading is only half the job — being found is the other half. Free lessons o
 
 ## Sources
 
+1. Union Public Service Commission, official website: notices and rules for the Civil Services Examination (Prelims, Mains, Interview), [upsc.gov.in](https://upsc.gov.in/), checked 4 Dec 2026.
+2. OBS Project, official website: "Free and open source software for video recording and live streaming", [obsproject.com](https://obsproject.com/), checked 4 Dec 2026.
+3. YouTube Help, "Recommended upload encoding settings" (MP4, H.264 video, 48 kHz audio, bitrate guidance by resolution and frame rate), [support.google.com/youtube](https://support.google.com/youtube/answer/1722171?hl=en), checked 4 Dec 2026.
+4. YouTube Help, "Change video privacy settings": unlisted videos "can be seen and shared by anyone with the link", [support.google.com/youtube](https://support.google.com/youtube/answer/157177?hl=en), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

@@ -232,6 +232,11 @@ Jaise hi pehla student paid batch ya course join karta hai, payment aapke bank a
 
 ## Sources
 
+1. Telecom Regulatory Authority of India, Press Release No. 135/2026, Indian Telecom Services Performance Indicator Report for April to June 2026, [trai.gov.in](https://trai.gov.in/sites/default/files/2026-10/PR_No135of2026.pdf), checked 4 Dec 2026.
+2. YouTube Help, "Get started with live streaming", [support.google.com/youtube](https://support.google.com/youtube/answer/2474026?hl=en), checked 4 Dec 2026.
+3. Razorpay Docs, "About Settlements" (settlement schedules such as T+2), [razorpay.com/docs/payments/settlements](https://razorpay.com/docs/payments/settlements/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

@@ -161,6 +161,10 @@ Your academy goes offline at the end of the paid period. You then have 30 days t
 
 ## Sources
 
+1. Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, [pib.gov.in](https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962), checked 4 Dec 2026.
+2. Telecom Regulatory Authority of India, Press Release No. 135/2026, Indian Telecom Services Performance Indicator Report for April to June 2026 (1,114.17 million internet subscribers), [trai.gov.in (PDF)](https://trai.gov.in/sites/default/files/2026-10/PR_No135of2026.pdf), checked 4 Dec 2026.
+3. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

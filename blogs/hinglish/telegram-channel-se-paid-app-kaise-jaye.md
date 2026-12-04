@@ -12,6 +12,8 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
+**Update, 4 Dec 2026:** 16 June 2026 se Telegram India me Section 69A ke tahat block hai, isliye bahut se students ise VPN ke bina khol nahi paate. Neeche jahan Telegram ko free funnel kaha gaya hai, wahan aaj WhatsApp Channel, YouTube ya Instagram ko wahi role dijiye; poori baat [Telegram ban guide](https://allcoaching.in/blog/telegram-ban-india-educators-students) me hai.
+
 Telegram channel se paid app par jaane ka asli matlab monetize karna nahi, har payment ka manual kaam band karna hai. Telegram par aap content broadcast karte hain, par har payment aap haath se collect karte hain aur har member haath se add-remove karte hain. Yeh honest Hinglish guide batati hai ki us manual treadmill ko kaise khatm karein, ek branded paid app par jaha pay karte hi access milta hai aur lapse hote hi access expire ho jaata hai.
 
 ## Key takeaways
@@ -238,6 +240,11 @@ Haan, dono. Student ne payment ki, to automatic payout se paisa educator ke bank
 Signup aur studio setup kuch clicks me ho jaata hai. Paid content ko course ki tarah structure karne aur payment on karne me 1-2 din. Existing paying members ko launch offer ke saath shift karne me usually ek hafta. Technical setup zero hai; content ko organize karna hi single bottleneck hai, kyunki Telegram me woh bikhra hua hota hai.
 
 ## Sources
+
+1. Telegram, Channels FAQ (public and private channels, invite links), [telegram.org/faq_channels](https://telegram.org/faq_channels), checked 4 Dec 2026.
+2. Razorpay Docs, "About Payment Links" (share a payment link with customers), [razorpay.com/docs](https://razorpay.com/docs/payments/payment-links/), checked 4 Dec 2026.
+3. Razorpay Docs, Settlements (payments settled to your bank account on a settlement cycle), [razorpay.com/docs](https://razorpay.com/docs/payments/settlements/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

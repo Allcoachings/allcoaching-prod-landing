@@ -214,6 +214,11 @@ AI will push the price of raw explanation toward zero, but it will not put good 
 
 ## Sources
 
+1. OpenAI, "Introducing study mode in ChatGPT" (29 Jul 2025): "step by step guidance instead of quick answers", [openai.com](https://openai.com/index/chatgpt-study-mode/), checked 4 Dec 2026.
+2. UNESCO, "Guidance for generative AI in education and research" (2023): a human-centred approach to generative AI in teaching, [unesco.org](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research), checked 4 Dec 2026.
+3. UNESCO, "AI competency framework for teachers" (2024): rethinking teachers' roles in a teacher-AI-student classroom, grounded in human agency, [unesco.org](https://www.unesco.org/en/articles/ai-competency-framework-teachers), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

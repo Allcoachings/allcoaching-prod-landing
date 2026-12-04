@@ -245,6 +245,13 @@ No for the browser, and only partly for iOS. Browsers expose no mechanism that l
 
 ## Sources
 
+1. Google Widevine, DRM overview (supported platforms including Android and Chrome), [developers.google.com/widevine](https://developers.google.com/widevine/drm/overview), checked 4 Dec 2026.
+2. Apple Developer, FairPlay Streaming, [developer.apple.com/streaming/fps](https://developer.apple.com/streaming/fps/), checked 4 Dec 2026.
+3. Android Developers, WindowManager.LayoutParams FLAG_SECURE (keeps window content out of screenshots and non-secure displays), [developer.android.com](https://developer.android.com/reference/android/view/WindowManager.LayoutParams#FLAG_SECURE), checked 4 Dec 2026.
+4. Apple Developer Documentation, UIScreen isCaptured (tells an app when the screen is being recorded or mirrored), [developer.apple.com/documentation/uikit](https://developer.apple.com/documentation/uikit/uiscreen/iscaptured), checked 4 Dec 2026.
+5. Telegram FAQ (copyright complaints about public channels, bots and files go to dmca@telegram.org), [telegram.org/faq](https://telegram.org/faq), checked 4 Dec 2026.
+6. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

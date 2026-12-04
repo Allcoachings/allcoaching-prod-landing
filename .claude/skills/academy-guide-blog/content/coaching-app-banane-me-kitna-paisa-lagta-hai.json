@@ -158,8 +158,16 @@
    "Har sale par platform ka percentage; AllCoaching monthly plans par 0%, yearly Starter, Growth, Pro par 10%, 7.5%, 5%."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Google Play Console Help, developer account registration (US$25 one-time fee), <a href=\"https://support.google.com/googleplay/android-developer/answer/6112435\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/googleplay</a>, checked 4 Dec 2026.",
+  "Apple, Apple Developer Program (US$99 annual membership), <a href=\"https://developer.apple.com/programs/\" target=\"_blank\" rel=\"noopener nofollow\">developer.apple.com/programs</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://support.google.com/googleplay/android-developer/answer/6112435",
+  "https://developer.apple.com/programs/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Mobile app development",

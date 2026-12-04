@@ -148,6 +148,10 @@ A 7-day free trial with no card, then monthly plans from ₹3,999 at 0% commissi
 
 ## Sources
 
+1. Ministry of Electronics and Information Technology, Digital Personal Data Protection Act, 2023 (verifiable parental consent for children's data), [meity.gov.in](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf), checked 4 Dec 2026.
+2. UNESCO, "Guidance for generative AI in education and research" (2023), [unesco.org](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research), checked 4 Dec 2026.
+3. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

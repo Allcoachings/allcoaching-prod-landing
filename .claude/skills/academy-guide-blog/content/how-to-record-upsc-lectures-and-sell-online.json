@@ -187,8 +187,20 @@
    "A monetisation model where the platform takes a percentage of each sale, instead of or alongside a fixed fee. <strong>On AllCoaching it is 0% commission on every monthly plan or a 10% fee per sale on yearly Starter; the educator keeps 90% or 100%, with hosting included in every plan.</strong>"
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Union Public Service Commission, official website: notices and rules for the Civil Services Examination (Prelims, Mains, Interview), <a href=\"https://upsc.gov.in/\" target=\"_blank\" rel=\"noopener nofollow\">upsc.gov.in</a>, checked 4 Dec 2026.",
+  "OBS Project, official website: \"Free and open source software for video recording and live streaming\", <a href=\"https://obsproject.com/\" target=\"_blank\" rel=\"noopener nofollow\">obsproject.com</a>, checked 4 Dec 2026.",
+  "YouTube Help, \"Recommended upload encoding settings\" (MP4, H.264 video, 48 kHz audio, bitrate guidance by resolution and frame rate), <a href=\"https://support.google.com/youtube/answer/1722171?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/youtube</a>, checked 4 Dec 2026.",
+  "YouTube Help, \"Change video privacy settings\": unlisted videos \"can be seen and shared by anyone with the link\", <a href=\"https://support.google.com/youtube/answer/157177?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/youtube</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://upsc.gov.in/",
+  "https://obsproject.com/",
+  "https://support.google.com/youtube/answer/1722171?hl=en",
+  "https://support.google.com/youtube/answer/157177?hl=en",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Union Public Service Commission",

@@ -20633,6 +20633,16 @@ Will I lose the personal WhatsApp connection with my students if I move the cour
 ## Sources
 
 
+- WhatsApp Help Center, "About WhatsApp Channels", faq.whatsapp.com, checked 4 Dec 2026.
+
+- WhatsApp, WhatsApp Business app, business.whatsapp.com, checked 4 Dec 2026.
+
+- Razorpay Docs, "About Payment Links" (share a payment link with customers), razorpay.com/docs, checked 4 Dec 2026.
+
+- Razorpay, payment gateway pricing (standard 2% per domestic transaction), razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -20923,6 +20933,14 @@ My earnings vary by season — which fee model fits a seasonal coaching business
 ## Sources
 
 
+- Razorpay Docs, "About Settlements" (settlement schedules such as T+2), razorpay.com/docs/payments/settlements, checked 4 Dec 2026.
+
+- Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), razorpay.com/pricing, checked 4 Dec 2026.
+
+- YouTube Help, "Get started with live streaming", support.google.com/youtube, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -21211,6 +21229,10 @@ What if some students refuse to move to the new app?A few may lag, and a smaller
 ## Sources
 
 
+- Razorpay Docs, "About Payment Methods": checkout accepts UPI, cards, netbanking and EMI, razorpay.com/docs/payments/payment-methods, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -21498,6 +21520,16 @@ How do I get my first students this week?Move your existing contacts across firs
 
 ## Sources
 
+
+- YouTube, "How YouTube search works", youtube.com/howyoutubeworks, checked 4 Dec 2026.
+
+- Google Business Profile Help, "Get started with Google Business Profile", support.google.com/business, checked 4 Dec 2026.
+
+- Google Play Console Help, developer account registration (US$25 one-time fee), support.google.com/googleplay, checked 4 Dec 2026.
+
+- Apple, Apple Developer Program (US$99 annual membership), developer.apple.com/programs, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -21838,6 +21870,16 @@ How do I fix my coaching app without starting over from scratch?You do not start
 ## Sources
 
 
+- YouTube, "How YouTube search works", youtube.com/howyoutubeworks, checked 4 Dec 2026.
+
+- Google Business Profile Help, "Get started with Google Business Profile", support.google.com/business, checked 4 Dec 2026.
+
+- Google Search Central, "Creating helpful, reliable, people-first content", developers.google.com/search, checked 4 Dec 2026.
+
+- Google Play Console Help, developer account registration (US$25 one-time fee), support.google.com/googleplay, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -22116,6 +22158,14 @@ How long does it take to launch my own railway exam coaching app?The studio is c
 
 ## Sources
 
+
+- Press Information Bureau (Ministry of Railways), "Frequently Asked Questions (FAQs) on Recruitment Process", 27 Jan 2022: 21 RRBs under the Ministry of Railways; CBTs for about 4 crore candidates in three and a half years; two-stage CBT for NTPC, pib.gov.in, checked 4 Dec 2026.
+
+- Press Information Bureau (Ministry of Railways), RRB recruitment review, 12 Jun 2026: Level-1 CEN 08/2024 with 32,438 vacancies and its CBT schedule, pib.gov.in, checked 4 Dec 2026.
+
+- Press Information Bureau (Ministry of Railways), NTPC (Graduate) CEN 06/2026, 11 Oct 2026: posts and a selection process of first-stage CBT, second-stage CBT and document verification, pib.gov.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -22775,6 +22825,14 @@ How long does it take to launch my own defence exam coaching app?The studio is s
 
 ## Sources
 
+
+- Union Public Service Commission, NDA and NA Examination (I), 2027 notice: Mathematics and General Ability Test papers, negative marking, and the two-stage SSB Intelligence and Personality Test assessing Officer Like Qualities, upsc.gov.in/uploads, checked 4 Dec 2026.
+
+- Union Public Service Commission, Combined Defence Services Examination (I), 2027 notice: English, General Knowledge and Elementary Mathematics papers, negative marking, upsc.gov.in/uploads, checked 4 Dec 2026.
+
+- Union Public Service Commission, active examinations (NDA and CDS 2027 cycles), upsc.gov.in/active-examinations, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -23508,7 +23566,7 @@ Start your online academy today. 7 days free.
 Start free trial
 
 
-Apni coaching ka NEET ya JEE test series app bina commission ke banane ka matlab hai: sectional tests, full mocks aur All India rank apne khud ke brand ke naam se bechna — kisi aggregator ke naam se nahi, jo aksar 40-70% revenue-share le leta hai. AllCoaching par yeh Rs 3,999/mahina (0% commission) ya Rs 6,999/saal (10% per sale) se hota hai — 90–100% aapka.
+Apni coaching ka NEET ya JEE test series app bina commission ke banane ka matlab hai: sectional tests, full mocks aur All India rank apne khud ke brand ke naam se bechna — kisi aggregator ke naam se nahi, jo aksar revenue ka bada hissa le leta hai. AllCoaching par yeh Rs 3,999/mahina (0% commission) ya Rs 6,999/saal (10% per sale) se hota hai — 90–100% aapka.
 
 
 
@@ -23518,7 +23576,7 @@ Apni coaching ka NEET ya JEE test series app bina commission ke banane ka matlab
 ## Key takeaways
 
 
-- "Bina commission ke" ka matlab hai — koi aggregator aapki test series ko apne naam se bechkar 40-70% jaisa revenue-share na le, aap seedha apne brand se bechein.
+- "Bina commission ke" ka matlab hai — koi aggregator aapki test series ko apne naam se bechkar bada revenue-share na le, aap seedha apne brand se bechein.
 
 - Ek strong product me 5 layers hain — sectional tests, full mocks with All India rank, negative marking, PYQ bank, aur detailed solutions.
 
@@ -23540,7 +23598,7 @@ Apni coaching ka NEET ya JEE test series app bina commission ke banane ka matlab
 
 Apni coaching ka NEET ya JEE test series app bina commission ke kaise banaye? Sabse honest jawab hai: ek aisa app jo aapki test series ko aapke apne naam se bechta hai, kisi aggregator ke brand ke neeche nahi — jisme sectional tests, full-length mocks with All India rank, PYQ bank aur detailed solutions sab ek jagah ho, Rs 3,999/mahina ya Rs 6,999/saal se, 90–100% aapka rakhna. Lekin sirf "app kaunsa" poochna is decision ko chota kar deta hai. Asli sawal yeh nahi hai ki kaunsa app use karein — asli sawal hai ki test series bikti kiske naam se hai.
 
-Bohot se NEET/JEE teachers ek galat assumption ke saath shuru karte hain: ki test series bechne ke liye kisi bade aggregator platform par jaana padega, jo apna commission le lega — aur "commission" ko woh ek unavoidable cost maan lete hain, jaise UPI ya Razorpay ka processing fee. Yeh galat hai. Ek payment gateway ka processing fee 1-2% hota hai, transaction ko possible banane ke liye. Ek aggregator ka commission alag cheez hai — 40-70% jaisa hissa, aapki test series ko us aggregator ke brand ke naam se bechne ke badle, jisme aapka naam student tak kabhi pahunchta hi nahi.
+Bohot se NEET/JEE teachers ek galat assumption ke saath shuru karte hain: ki test series bechne ke liye kisi bade aggregator platform par jaana padega, jo apna commission le lega — aur "commission" ko woh ek unavoidable cost maan lete hain, jaise UPI ya Razorpay ka processing fee. Yeh galat hai. Ek payment gateway ka processing fee 1-2% hota hai, transaction ko possible banane ke liye. Ek aggregator ka commission alag cheez hai — ek bada hissa, aapki test series ko us aggregator ke brand ke naam se bechne ke badle, jisme aapka naam student tak kabhi pahunchta hi nahi.
 
 Yeh guide is confusion ko clear karti hai. Ek strong NEET ya JEE test series product me kya hona chahiye, dono exams ek hi app se kaise bikte hain, aggregator commission ka structure kaise kaam karta hai, honest illustrative economics, aur ek weekend ka launch roadmap — sab apne naam se, bina kisi aur ko credit diye.
 
@@ -23551,7 +23609,7 @@ Yeh guide is confusion ko clear karti hai. Ek strong NEET ya JEE test series pro
 
 ## Aggregator commission asal me kaam kaise karti hai.
 
-Test-series aggregator ya reseller-style apps ka model do shapes me aata hai. Pehla: revenue-share — aggregator apki test series apne catalogue me list karta hai, apne existing users ko bechta hai, aur collection ka ek bada hissa (aksar 40-70% range me, platform se platform alag) apne paas rakhta hai, aapko baaki deta hai. Doosra: outright content-buyout — aggregator aapse content ek fixed, aksar chhoti, one-time price par khareed leta hai, phir usse jitna chahe utna bech sakta hai, jitni bhi revenue bane, sab uski.
+Test-series aggregator ya reseller-style apps ka model do shapes me aata hai. Pehla: revenue-share — aggregator apki test series apne catalogue me list karta hai, apne existing users ko bechta hai, aur collection ka ek bada hissa (platform se platform alag) apne paas rakhta hai, aapko baaki deta hai. Doosra: outright content-buyout — aggregator aapse content ek fixed, aksar chhoti, one-time price par khareed leta hai, phir usse jitna chahe utna bech sakta hai, jitni bhi revenue bane, sab uski.
 
 Dono shapes me ek common problem hai: aapka naam kabhi student tak nahi pahunchta. Student ko lagta hai woh "XYZ aggregator ki test series" kharid raha hai, na ki "aapki test series" — jabki solutions aapne likhe, questions aapne curate kiye, aur teaching quality aapki hai. Isse do nuksaan hote hain: pehla, aapki revenue share choti ho jaati hai; doosra, jo bhi trust student ne aapke content se banaya, woh aggregator ke brand me chala jaata hai — agla product bhi aggregator hi bechta hai, aapka apna brand kabhi nahi banta.
 
@@ -23588,7 +23646,7 @@ Haan — content-writing aur teaching alag skills hain, aur test series me teach
 
 NEET aur JEE alag subjects test karte hain — NEET Biology, Physics, Chemistry par focused hai; JEE Physics, Chemistry aur Maths par — lekin product ka structure same hai: sectional tests, full mocks with rank, PYQ, detailed solutions. Isliye agar aap dono exams ke liye content bana sakte hain (jaise Physics/Chemistry dono me common hai), ek hi branded studio par NEET series alag product ki tarah aur JEE series alag product ki tarah list kar sakte hain, ek hi student account, ek hi checkout aur ek hi payout ke saath — jaisa NEET coaching platform ke liye best app guide me full coaching ke liye discuss kiya gaya hai, yahan sirf test series ke focused product ke liye.
 
-Multiple subjects ya multiple exams akela handle karna mushkil lage to multi-teacher support free-tier me included hai — ek colleague ko dusre exam ya subject ke liye add kar sakte hain, ek hi brand ke neeche. Yeh option boutique test-series practices ke liye especially useful hai jaha ek teacher NEET Biology me strong hai aur doosra JEE Maths me.
+Multiple subjects ya multiple exams akela handle karna mushkil lage to multi-teacher support (team roles) plans me included hai — ek colleague ko dusre exam ya subject ke liye add kar sakte hain, ek hi brand ke neeche. Yeh option boutique test-series practices ke liye especially useful hai jaha ek teacher NEET Biology me strong hai aur doosra JEE Maths me.
 
 
 
@@ -23648,7 +23706,7 @@ Recording ya explanation-video setup ke liye budget guide ghar se online teachin
 
 ## Is guide ka verdict.
 
-To — apni coaching ka NEET ya JEE test series app bina commission ke kaise banaye? Ek aisa app jo aapki mehnat — sectional tests, full mocks, PYQ, detailed solutions — apne naam se bechta hai, kisi aggregator ke 40-70% commission ke bina, ₹3,999/mahina ya ₹6,999/saal se. AllCoaching par questions, solutions aur students aapke rehte hain; rank aur results teaching prove karte hain; aur platform ka kharcha published plan price hai — monthly par 0% commission, yearly par chhoti fee per sale. Jab aapka naam student ke saath jud jaata hai, agla product bhi aapke naam se hi bikta hai — kisi aur brand ka nahi.
+To — apni coaching ka NEET ya JEE test series app bina commission ke kaise banaye? Ek aisa app jo aapki mehnat — sectional tests, full mocks, PYQ, detailed solutions — apne naam se bechta hai, kisi aggregator ke commission ke bina, ₹3,999/mahina ya ₹6,999/saal se. AllCoaching par questions, solutions aur students aapke rehte hain; rank aur results teaching prove karte hain; aur platform ka kharcha published plan price hai — monthly par 0% commission, yearly par chhoti fee per sale. Jab aapka naam student ke saath jud jaata hai, agla product bhi aapke naam se hi bikta hai — kisi aur brand ka nahi.
 
 Jin NEET/JEE teachers ne is transition ko acche se kiya hai, unme ek pattern dikhta hai:
 
@@ -23729,7 +23787,7 @@ Har sale me se educator ka hissa platform fee ke baad. AllCoaching par yeh month
 
 ## Frequently asked questions
 
-Apni coaching ka NEET ya JEE test series app kaise banaye bina commission ke?AllCoaching par aap apna branded studio banate hain, sectional tests aur full-length mocks with All India rank banate hain, PYQ bank aur detailed solutions add karte hain, UPI checkout on karte hain, aur marketplace listing on karte hain — sab Rs 3,999/mahina ya Rs 6,999/saal se. Yeh 'bina commission ke' hai kyunki koi aggregator aapki test series 40-70% revenue-share par bech nahi raha ; monthly plans par 0% commission hai aur yearly Starter par 10% fee per sale, aap 90–100% rakhte hain.
+Apni coaching ka NEET ya JEE test series app kaise banaye bina commission ke?AllCoaching par aap apna branded studio banate hain, sectional tests aur full-length mocks with All India rank banate hain, PYQ bank aur detailed solutions add karte hain, UPI checkout on karte hain, aur marketplace listing on karte hain — sab Rs 3,999/mahina ya Rs 6,999/saal se. Yeh 'bina commission ke' hai kyunki koi aggregator aapki test series revenue-share par bech nahi raha ; monthly plans par 0% commission hai aur yearly Starter par 10% fee per sale, aap 90–100% rakhte hain.
 
 Test series aggregator apps kitna commission lete hain?Yeh platform se platform alag hota hai, lekin bohot se test-series aggregator ya reseller-style apps ka model ek revenue-share ya outright content-buyout par based hota hai jaha educator ko sirf ek chota hissa milta hai aur test series aggregator ke brand ke naam se bikti hai, educator ke naam se nahi. Isliye educator ka naam kabhi student tak nahi pahunchta , aur agla product bhi aggregator hi bechta hai, aapka brand nahi banta.
 
@@ -23754,6 +23812,14 @@ App banane aur pehla test series launch karne me kitna time lagta hai?Studio ek 
 
 ## Sources
 
+
+- National Testing Agency, official NEET (UG) website: information bulletin and syllabus, neet.nta.nic.in, checked 4 Dec 2026.
+
+- National Testing Agency, official JEE (Main) website: information bulletin and syllabus, jeemain.nta.nic.in, checked 4 Dec 2026.
+
+- Razorpay, payment gateway pricing (standard 2% per domestic transaction), razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -24035,6 +24101,14 @@ How long does it take to launch my own CLAT coaching app?The studio is set up in
 
 ## Sources
 
+
+- Consortium of National Law Universities, CLAT 2027 UG syllabus: passage-based paper, five subjects, 120 questions, 0.25 negative marking, no prior legal knowledge needed, consortiumofnlus.ac.in/clat-2027, checked 4 Dec 2026.
+
+- Consortium of National Law Universities, CLAT 2027 UG question paper format and section weightage, consortiumofnlus.ac.in/clat-2027, checked 4 Dec 2026.
+
+- Consortium of National Law Universities, CLAT 2027 press release, 22 July 2026, consortiumofnlus.ac.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -25034,6 +25108,16 @@ How long does it take to launch a branch-wise GATE studio?The studio is created 
 ## Sources
 
 
+- GATE 2026, IIT Guwahati, official site: 30 test papers, organised by IISc and the IITs for the National Coordination Board, score valid for three years, gate2026.iitg.ac.in, checked 4 Dec 2026.
+
+- GATE 2026, IIT Guwahati, question paper pattern: MCQ, MSQ and NAT questions, negative marking only for MCQs, gate2026.iitg.ac.in, checked 4 Dec 2026.
+
+- GATE 2026, IIT Guwahati, FAQs: on-screen virtual scientific calculator and three-year scorecard validity, gate2026.iitg.ac.in, checked 4 Dec 2026.
+
+- GATE 2026, IIT Guwahati, opportunities: PSUs that use GATE scores in recruitment, gate2026.iitg.ac.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -25135,7 +25219,7 @@ Question Often Asked
 
 ### I'm one trainer — how do I cover VARC, DILR and QA all at premium depth?
 
-You almost certainly should not, and the cap is your permission slip. The honest premium play for a solo trainer is to anchor the cohort in your strongest section and structure the rest — your DILR mastery live and personal, with the other sections carried by the mock series, recorded content and disciplined analysis frameworks. Aspirants buying mentorship are buying your judgement about their preparation as a whole, not three parallel subject lectures; a mock-analysis session naturally spans all sections because an attempt does. Alternatively, two trainers with complementary strengths can run one branded cohort together — the multi-teacher structure is free-tier included, and the split between colleagues stays your own arrangement. What kills premium positioning is pretending to mass-produce depth everywhere; what sustains it is visible honesty about where yours lies.
+You almost certainly should not, and the cap is your permission slip. The honest premium play for a solo trainer is to anchor the cohort in your strongest section and structure the rest — your DILR mastery live and personal, with the other sections carried by the mock series, recorded content and disciplined analysis frameworks. Aspirants buying mentorship are buying your judgement about their preparation as a whole, not three parallel subject lectures; a mock-analysis session naturally spans all sections because an attempt does. Alternatively, two trainers with complementary strengths can run one branded cohort together — team seats come on every plan (1, 3 or 5 on yearly, 5, 10 or 20 on monthly), and the split between colleagues stays your own arrangement. What kills premium positioning is pretending to mass-produce depth everywhere; what sustains it is visible honesty about where yours lies.
 
 
 
@@ -25314,6 +25398,12 @@ How long does it take to launch my own CAT coaching cohort?The studio is set up 
 
 ## Sources
 
+
+- Indian Institute of Management Ahmedabad, PGP admission procedure (shortlisting on CAT 2026 total and VARC, DILR and QA sectional percentiles, then an Analytical Writing Test and Personal Interview), iima.ac.in (PDF), checked 4 Dec 2026.
+
+- Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), razorpay.com/docs/payments/settlements/faqs, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -25758,7 +25848,7 @@ Across the exam coaches we have watched go independent on AllCoaching, the bank-
 
 ## Why a sectional specialist wins.
 
-The bank-exam aspirant pool is one of the largest and most repeat-heavy in Indian competitive exams: IBPS and SBI recruitment cycles draw applicants in the tens of lakhs each year, across PO, clerk and specialist posts, with RRB adding regional volume on top. Crucially, these aspirants attempt multiple exams in a season and re-attempt across years — which means a coach who earns their trust once has a relationship that recurs, not a one-time sale. The demand is not the problem; it never was. Distribution and a sellable product are.
+The bank-exam aspirant pool is one of the largest and most repeat-heavy in Indian competitive exams: IBPS and SBI recruitment cycles draw very large applicant pools each year, across PO, clerk and specialist posts, with RRB adding regional volume on top. Crucially, these aspirants attempt multiple exams in a season and re-attempt across years — which means a coach who earns their trust once has a relationship that recurs, not a one-time sale. The demand is not the problem; it never was. Distribution and a sellable product are.
 
 Against that demand, the large aggregators compete on breadth — thousands of tests across every exam. That is precisely the opening for an independent coach: an aspirant struggling with reasoning speed does not want a catalogue of ten thousand tests; they want the coach whose reasoning shortcuts actually work for them. Depth and identity beat breadth and anonymity in a market where selection turns on a few marks and trust runs person-to-person. A sectional specialist — the coach known for cracking quantitative aptitude, or for banking-awareness accuracy — is a sharper purchase for a serious aspirant than a generic pass. The general form of this niche-depth argument is in the best app for state-PSC coaching educators.
 
@@ -25963,6 +26053,14 @@ How long does it take to launch my own bank-exam mock app?The studio is set up i
 
 ## Sources
 
+
+- Institute of Banking Personnel Selection, CRP PO/MT-XVI detailed notification: separately timed tests, cut-off in each test, 0.25 penalty for wrong answers and a descriptive paper, ibps.in/wp-content/uploads, checked 4 Dec 2026.
+
+- Institute of Banking Personnel Selection, official site for the common recruitment processes (PO/MT, clerks, RRBs), ibps.in, checked 4 Dec 2026.
+
+- State Bank of India, Probationary Officers careers page: main exam with objective tests and an online descriptive test, sbi.bank.in/web/careers, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -26372,7 +26470,7 @@ A NEET teacher can launch their own app — NCERT-anchored recorded lectures, a 
 
 - Biology is 360 of NEET's 720 marks — half the paper, making a dedicated biology educator a complete product, not a partial one.
 
-- 20+ lakh aspirants, ~1 lakh medical seats — competition this brutal makes students seek specialist teachers for their weakest subject.
+- ~20 lakh aspirants, ~1.2 lakh MBBS seats — competition this brutal makes students seek specialist teachers for their weakest subject.
 
 - Hindi-medium aspirants are underserved — language-matched NEET teaching is a moat English-first giants do not contest.
 
@@ -26407,7 +26505,7 @@ This guide maps the NEET-specific version of that move: the shape of the market,
 
 ## The shape of the NEET market in 2026.
 
-The NEET market is defined by one ratio: registrations crossing twenty lakh in recent cycles (as of 2026) of the NTA-administered exam, against only around a lakh MBBS seats. No other Indian exam concentrates this much anxiety into a single day — and anxiety, honestly served, is demand for teaching. Three structural features of this market matter to an independent educator. First, the dropper segment: a large share of NEET qualifiers each year are repeaters, students who have already consumed a giant's package once and are now shopping for whatever was missing — usually personal attention and a sharper test-practice loop. Droppers are the most preparation-serious, test-hungry buyers in Indian coaching, and they actively seek specialists.
+The NEET market is defined by one ratio: close to twenty lakh candidates sitting the NTA-administered exam (as of 2026), against only about 1.2 lakh MBBS seats. No other Indian exam concentrates this much anxiety into a single day — and anxiety, honestly served, is demand for teaching. Three structural features of this market matter to an independent educator. First, the dropper segment: a large share of NEET qualifiers each year are repeaters, students who have already consumed a giant's package once and are now shopping for whatever was missing — usually personal attention and a sharper test-practice loop. Droppers are the most preparation-serious, test-hungry buyers in Indian coaching, and they actively seek specialists.
 
 Second, the language gap: a substantial share of aspirants come from Hindi-medium and regional-language school backgrounds, while the dominant content wave is English-first. An educator who explains NCERT biology in the student's own language is not a lesser alternative to a giant — for that student, they are the only teacher who actually fits, a wedge we detailed in the multi-language LMS for regional Indian languages. Third, the small-town concentration: NEET preparation has spread far beyond the traditional coaching cities, to towns where a physical academy may not exist but a phone does. All three segments — droppers, Hindi-medium, small-town — share one property: they are underserved by breadth and hungry for depth. That is precisely the product an independent educator makes.
 
@@ -26473,7 +26571,7 @@ No — for an independent educator building on reputation, ₹999 a month is usu
 
 The economics of an owned NEET batch are the economics of stacking — three products from one preparation effort — and every figure below is an illustrative example, not a promise; your numbers depend on subject, price, reach and retention. The base: a live doubt batch of 100 aspirants at ₹999 per month is roughly ₹99,900 a month in sales, all of it kept on an AllCoaching monthly plan at 0% commission (the plan itself is from ₹3,999 a month). The second layer: a ranked test series at ₹499, sold to 200 students across a season, adds about ₹1 lakh more, again kept in full on a monthly plan — and test series scale to buyers you never teach live. The third layer: the recorded course keeps selling to each new season's aspirants with no additional live hours.
 
-Compare the same teacher inside a faculty seat: the students pay the company, the reviews build the company's app, and the teacher's number is a salary that does not move when the batch doubles. On your own app the ceiling is your reputation, not your contract — every topper who names you, every honest review, every dropper who recommends your test series raises next season's intake. The keep-rate does the quiet work here: at 100% on a monthly plan (90% on yearly Starter), a modest batch outearns what most seats pay; at a platform that takes 30–40% or charges lakhs upfront, the same teaching feeds someone else's margin first. Pricing itself — where ₹999 sits on the fear-versus-value curve, when to price at ₹499 versus ₹1,999 — has its own full framework in how to price online courses in India.
+Compare the same teacher inside a faculty seat: the students pay the company, the reviews build the company's app, and the teacher's number is a salary that does not move when the batch doubles. On your own app the ceiling is your reputation, not your contract — every topper who names you, every honest review, every dropper who recommends your test series raises next season's intake. The keep-rate does the quiet work here: at 100% on a monthly plan (90% on yearly Starter), a modest batch outearns what most seats pay; at a platform that takes a large revenue share or charges lakhs upfront, the same teaching feeds someone else's margin first. Pricing itself — where ₹999 sits on the fear-versus-value curve, when to price at ₹499 versus ₹1,999 — has its own full framework in how to price online courses in India.
 
 
 
@@ -26595,7 +26693,7 @@ What should a NEET educator's own app include?Four things: an NCERT-anchored rec
 
 How much can a NEET teacher earn from their own online coaching?Earnings depend on batch size, pricing and retention, so treat every figure as illustrative rather than promised. As an example: a live biology batch of 100 aspirants at Rs 999 per month is roughly Rs 99,900 a month in sales, all of it kept on an AllCoaching monthly plan at 0% commission (plan from Rs 3,999 a month); a test series at Rs 499 sold to 200 students over a season adds about Rs 1 lakh more; a recorded course keeps selling on top. The structural advantage is stacking — recorded, live and tests are three products from one preparation effort , and every rupee scales with your reputation because the students and reviews accrue to your own name.
 
-Is there space for a new NEET educator when giant apps already exist?Yes — because the giants' product is breadth and production scale, while the aspirant's scarcest needs are personal: doubts answered by name, copies and mistakes reviewed, a teacher who knows which chapter is weak. With NEET registrations crossing twenty lakh in recent cycles and medical seats numbering only around a lakh, the competition is brutal and students actively seek any edge — including a specialist teacher for their weakest subject. Most successful independent NEET educators are not replacing the giant in a student's phone; they are the trusted specialist alongside it , often in the student's own language, at an accessible price.
+Is there space for a new NEET educator when giant apps already exist?Yes — because the giants' product is breadth and production scale, while the aspirant's scarcest needs are personal: doubts answered by name, copies and mistakes reviewed, a teacher who knows which chapter is weak. With close to twenty lakh candidates sitting NEET (2026) and MBBS seats numbering only about 1.2 lakh, the competition is brutal and students actively seek any edge — including a specialist teacher for their weakest subject. Most successful independent NEET educators are not replacing the giant in a student's phone; they are the trusted specialist alongside it , often in the student's own language, at an accessible price.
 
 How do NEET students find a new educator's app?Mostly through the educator's own channels — YouTube lessons, Telegram and WhatsApp aspirant groups, a free mock and referrals — with a marketplace listing as an extra, not a guarantee. A new educator competes on relevance and reviews, not fame. On AllCoaching, your course pages state the exam, subject and language plainly, so the students you send there know exactly what you teach. Early students leave ratings; ratings compound into trust; and a good ranked test series spreads by word of mouth inside aspirant groups faster than most paid marketing.
 
@@ -26608,6 +26706,14 @@ What does it cost to start a NEET coaching app in 2026?On an academy platform li
 
 ## Sources
 
+
+- National Testing Agency, Information Bulletin NEET (UG) 2026: 180 questions for 720 marks; Biology (Botany and Zoology) 90 questions for 360 marks, cdnbbsr.s3waas.gov.in (NTA PDF), checked 4 Dec 2026.
+
+- National Testing Agency, press release on NEET (UG) 2026 results: "close to 20 lakh candidates appeared", cdnbbsr.s3waas.gov.in (NTA PDF), checked 4 Dec 2026.
+
+- PM India, "Cabinet approves major expansion of postgraduate and undergraduate medical education capacity": 808 medical colleges with "total intake capacity of 1,23,700 MBBS seats", pmindia.gov.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -26889,6 +26995,12 @@ What does it cost to start a UPSC mentorship platform in 2026?On AllCoaching it 
 
 ## Sources
 
+
+- Union Public Service Commission, 74th Annual Report 2023-24 (Civil Services Examination 2022: 11,35,697 applicants and 1,020 candidates recommended; the preliminary stage is two objective multiple-choice papers), upsc.gov.in (PDF), checked 4 Dec 2026.
+
+- Union Public Service Commission, 72nd Annual Report 2021-22 (Civil Services Examination 2020: 10,40,060 applicants), upsc.gov.in (PDF), checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -27877,6 +27989,14 @@ Is teaching online a good way for students to earn in India in 2026?For many col
 ## Sources
 
 
+- Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), razorpay.com/docs/payments/settlements/faqs, checked 4 Dec 2026.
+
+- Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, pib.gov.in, checked 4 Dec 2026.
+
+- Google, Play Console Help, "Get started with Play Console" (your own developer account, US$25 one-time registration fee), support.google.com/googleplay/android-developer, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -27939,7 +28059,7 @@ The classroom asked for your body — the commute, the standing, the crowd. Onli
 
 ## Experience is the asset.
 
-A retired teacher in India can earn a real second income online in 2026 by doing the one thing a whole career prepared them to do — teach a subject well — without a classroom, a commute, or a single rupee of investment. The instinctive worry is "who wants to learn from a retired teacher, and how would I even start?" — and both halves of that worry are backwards. The thing you spent decades building — the exact knowledge of where students stumble, the patience to explain it three different ways, the reputation students' parents remember — is precisely the asset that online teaching rewards most, and it is worth more, not less, now that it is finished being built.
+A retired teacher in India can earn a real second income online in 2026 by doing the one thing a whole career prepared them to do — teach a subject well — without a classroom, a commute, or a big upfront investment. The instinctive worry is "who wants to learn from a retired teacher, and how would I even start?" — and both halves of that worry are backwards. The thing you spent decades building — the exact knowledge of where students stumble, the patience to explain it three different ways, the reputation students' parents remember — is precisely the asset that online teaching rewards most, and it is worth more, not less, now that it is finished being built.
 
 Consider what actually made you a good teacher, and notice how little of it was the room. It was not the blackboard or the bell; it was the judgement earned over years — knowing that this concept always confuses students here, that this exam question is really testing that, that a nervous child needs reassurance before rigour. That judgement is the product, and retirement did not take it; it perfected it. What retirement did take was the tiring part — the travel, the standing, the crowd, the timetable — and online teaching lets you keep the valuable half while shedding the exhausting half. Across the educators who start this way, the pattern is clear: the retired teacher does not compete on energy or trend-chasing; they win on the one thing a lifetime built and a newcomer cannot buy — trust earned through experience.
 
@@ -27980,9 +28100,9 @@ Two instincts to resist, both born of modesty. The first is "my subject is too b
 
 ## How to start — no tech needed.
 
-Starting costs little and needs no technical background — and this is the point most retired teachers get wrong before they begin, assuming a website, software or a computer expert is required. None of it is. The whole setup is doable from a phone in an afternoon: create a branded studio under your own name, record a lesson the way you would record a video message for family, set a price, and share a link. There is no website to build, no software to buy, no code, and no fee. If you can make a WhatsApp video call and receive a UPI payment, you already have every skill this needs.
+Starting costs little and needs no technical background — and this is the point most retired teachers get wrong before they begin, assuming a website, software or a computer expert is required. None of it is. The whole setup is doable from a phone in an afternoon: create a branded studio under your own name, record a lesson the way you would record a video message for family, set a price, and share a link. There is no website to build, no software to install and no code; you pay one plan, after a 7-day free trial. If you can make a WhatsApp video call and receive a UPI payment, you already have every skill this needs.
 
-The reason it is this simple is that the entire infrastructure a teaching business once required — an app, video hosting, a payment system, a way to be found — is now provided free by educator platforms. On AllCoaching there is no setup fee; you set up in a few clicks, and you pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keeping 90% or 100% with the money arriving in your own bank by UPI. This means a retired teacher risks nothing to begin — if no one buys, you have paid nothing; when they do, the rest is yours. And you never handle cash, chase agents, or deal with middlemen, which for many retirees is itself a relief. The honest starting playbook for any educator is in how to get paid students for online coaching free.
+The reason it is this simple is that the entire infrastructure a teaching business once required — an app, video hosting, a payment system, a way to be found — now comes in one plan from educator platforms. On AllCoaching there is no setup fee; you set up in a few clicks, and you pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keeping 90% or 100% with the money arriving in your own bank by UPI. This means a retired teacher can try it first: the 7-day free trial needs no card, and after that the plan is the only fixed cost. And you never handle cash, chase agents, or deal with middlemen, which for many retirees is itself a relief. The honest starting playbook for any educator is in how to get paid students for online coaching free.
 
 
 Question Often Asked
@@ -28027,13 +28147,13 @@ The whole path, as six unhurried steps you can start whenever you wish:
 Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
 
 - Choose the subject you taught bestPick the one topic, class or exam students always came to you for. Your depth there is the asset — you do not need to teach everything, only the thing you know deepest.
-- Set up your own branded studioCreate a studio and app under your own name — no website, no money, no tech background. This becomes the home of your courses, students and payments.
+- Set up your own branded studioCreate a studio and app under your own name — no website to build, no developer, no tech background. This becomes the home of your courses, students and payments.
 - Record a signature course at your paceRecord your best topic once, in short calm lessons on your own schedule. It then sells again and again without you being live — the calm base of your income.
 - Add a small live batch or test series (optional)If you want student contact, add a doubt session a few times a week or a ranked test series. Extras for those who want them — the recorded course alone can earn.
 - Price fairly and take UPI paymentsSet a fair price and accept UPI straight to your bank — no cash, no agents, no middlemen.
 - Reach students through your own circleShare free lessons with former students, parents and WhatsApp groups; a marketplace listing is only an extra. State your experience plainly; reviews bring the next students.
 
-Not one of these steps needs money, a website, or a young person's energy. Each can be done from the phone in your hand, at whatever pace suits you — and together they turn a career of teaching into an income that keeps giving back.
+None of these steps needs a developer, a website build, or a young person's energy. Each can be done from the phone in your hand, at whatever pace suits you — and together they turn a career of teaching into an income that keeps giving back.
 
 
 
@@ -28152,6 +28272,14 @@ Is teaching online a good option for retired teachers in India in 2026?For many 
 
 ## Sources
 
+
+- Razorpay Docs, "About Payment Links" (share a payment link with customers), razorpay.com/docs, checked 4 Dec 2026.
+
+- Razorpay Docs, Settlements (payments settled to your bank account on a settlement cycle), razorpay.com/docs, checked 4 Dec 2026.
+
+- Razorpay, payment gateway pricing (standard 2% per domestic transaction), razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -28417,6 +28545,12 @@ Is teaching online a good side income for working professionals in India in 2026
 
 ## Sources
 
+
+- Razorpay Docs, "About Settlements" (settlement schedules such as T+2), razorpay.com/docs/payments/settlements, checked 4 Dec 2026.
+
+- Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -28717,6 +28851,16 @@ Can I teach international students from India?Yes — online yoga in particular 
 ## Sources
 
 
+- Yoga Certification Board, established by the Ministry of Ayush, Government of India, yogacertificationboard.nic.in, checked 4 Dec 2026.
+
+- Yoga Alliance, credentials for teachers and schools (RYS 200 and RYS 500; graduates register as RYT), yogaalliance.org, checked 4 Dec 2026.
+
+- Google Business Profile Help, "Get started with Google Business Profile", support.google.com/business, checked 4 Dec 2026.
+
+- YouTube, "How YouTube search works", youtube.com/howyoutubeworks, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -28749,7 +28893,7 @@ Start your online academy today. 7 days free.
 Start free trial
 
 
-The exam runs across roughly 83 subjects. Structured coaching exists for barely a dozen. If you hold a JRF or a PhD in one of the rest, the market is not crowded — it is empty, and waiting for you. Here is how to fill it, from ₹3,999 a month or ₹6,999 a year, keeping 90–100%.
+The exam runs across roughly 85 subjects. Structured coaching exists for barely a dozen. If you hold a JRF or a PhD in one of the rest, the market is not crowded — it is empty, and waiting for you. Here is how to fill it, from ₹3,999 a month or ₹6,999 a year, keeping 90–100%.
 
 
 
@@ -28759,7 +28903,7 @@ The exam runs across roughly 83 subjects. Structured coaching exists for barely 
 ## Key takeaways
 
 
-- UGC-NET runs across ~83 subjects; structured coaching exists for barely a dozen — the long tail is an open market.
+- UGC-NET runs across ~85 subjects; structured coaching exists for barely a dozen — the long tail is an open market.
 
 - Your qualification is the credential — a JRF or PhD in the subject you coach is proof no marketing can fake.
 
@@ -28779,7 +28923,7 @@ The exam runs across roughly 83 subjects. Structured coaching exists for barely 
 
 ## The missing coach is you.
 
-Starting online UGC-NET coaching in India in 2026 means entering one of the most underserved coaching niches in the country — an exam with lakhs of registrations across its two yearly cycles and roughly 83 subjects, where organised, structured coaching exists for barely a dozen of them. The instinctive question — "is there space for me in coaching?" — is the wrong one here. In NEET or JEE, space is the problem. In UGC-NET Geography, Sanskrit, Home Science, Mass Communication, Philosophy, Anthropology, Social Work, Physical Education — the problem is the opposite: an aspirant searching for a structured course in their subject finds scattered YouTube fragments, a decade-old guidebook, and no coach at all.
+Starting online UGC-NET coaching in India in 2026 means entering one of the most underserved coaching niches in the country — an exam with lakhs of registrations across its two yearly cycles and roughly 85 subjects, where organised, structured coaching exists for barely a dozen of them. The instinctive question — "is there space for me in coaching?" — is the wrong one here. In NEET or JEE, space is the problem. In UGC-NET Geography, Sanskrit, Home Science, Mass Communication, Philosophy, Anthropology, Social Work, Physical Education — the problem is the opposite: an aspirant searching for a structured course in their subject finds scattered YouTube fragments, a decade-old guidebook, and no coach at all.
 
 And the person best placed to fill that gap already exists: the JRF qualifier, the PhD scholar, the NET-qualified assistant professor — someone who has personally cleared the very exam their students face, in the very subject. That is a credential no advertising budget can imitate, and in the academic world it is currency aspirants instinctively trust. What has been missing is not the expert; it is the infrastructure and the discovery — a way for a scholar with no business experience to host courses, run test series, take payments and, crucially, be found by the aspirants of their subject. That infrastructure is now a plan, not a capital project, which changes the calculation entirely: the cost of becoming your subject's first structured coach has fallen to a small, predictable plan price, while the seat you might otherwise wait years for has not become any less scarce. This guide maps the whole path — the exam, the opportunity, the product line, and the launch.
 
@@ -28794,7 +28938,7 @@ It extends the exam-vertical series we have built for other educators — CUET c
 
 Before building coaching for an exam, state it exactly — because your teaching credibility begins with getting the mechanics right. UGC-NET is the National Eligibility Test, conducted by the National Testing Agency (NTA) on behalf of the University Grants Commission, in two cycles a year. Qualifying determines eligibility for Assistant Professor positions in Indian universities and colleges; the top tier of qualifiers is additionally awarded the Junior Research Fellowship (JRF), which funds research toward a PhD; and NET scores are also used in PhD admissions. For a huge population of postgraduates, this single exam is the gate to an academic career — which is why its demand is structural, not seasonal fashion.
 
-The format is what shapes the coaching products. It is a computer-based, all-MCQ exam taken in one sitting: Paper 1, common to every candidate — teaching and research aptitude, reasoning, reading comprehension, communication, ICT, higher-education systems — and Paper 2, specific to the candidate's subject, chosen from roughly 83 subjects ranging from Commerce and English to Sanskrit, Anthropology and Performing Arts. And one property matters above all for preparation strategy: there is no negative marking. Every question should be attempted; ranks are decided by accuracy built through practice volume. Hold those three facts together — a universal Paper 1, a fragmented 83-subject Paper 2, and a no-penalty MCQ format — and the entire product line of a NET coaching practice writes itself, as the next sections show.
+The format is what shapes the coaching products. It is a computer-based, all-MCQ exam taken in one sitting: Paper 1, common to every candidate — teaching and research aptitude, reasoning, reading comprehension, communication, ICT, higher-education systems — and Paper 2, specific to the candidate's subject, chosen from roughly 85 subjects ranging from Commerce and English to Sanskrit, Anthropology and Performing Arts. And one property matters above all for preparation strategy: there is no negative marking. Every question should be attempted; ranks are decided by accuracy built through practice volume. Hold those three facts together — a universal Paper 1, a fragmented 85-subject Paper 2, and a no-penalty MCQ format — and the entire product line of a NET coaching practice writes itself, as the next sections show.
 
 
 
@@ -28803,7 +28947,7 @@ The format is what shapes the coaching products. It is a computer-based, all-MCQ
 
 ## Why NET is an underserved goldmine.
 
-The economics of the NET coaching market are unlike NEET or JEE, and the difference is the opportunity. Big-exam coaching concentrates: one syllabus, millions of aspirants, hundreds of institutes fighting for the same student. NET fragments: lakhs of aspirants split across ~83 subjects — and coaching supply has only ever followed the biggest fragments. Commerce, Management, English, Political Science, History, Education — these have courses. But step one ring outward and the shelves empty fast: the aspirant in Geography, Library Science, Sanskrit, Home Science, Mass Communication or Physical Education is preparing from previous-year papers and hope. In a long-tail subject you are not competing for a market; you are creating its first structured option — and the first structured option, reviewed and visible, tends to become the default one.
+The economics of the NET coaching market are unlike NEET or JEE, and the difference is the opportunity. Big-exam coaching concentrates: one syllabus, millions of aspirants, hundreds of institutes fighting for the same student. NET fragments: lakhs of aspirants split across ~85 subjects — and coaching supply has only ever followed the biggest fragments. Commerce, Management, English, Political Science, History, Education — these have courses. But step one ring outward and the shelves empty fast: the aspirant in Geography, Library Science, Sanskrit, Home Science, Mass Communication or Physical Education is preparing from previous-year papers and hope. In a long-tail subject you are not competing for a market; you are creating its first structured option — and the first structured option, reviewed and visible, tends to become the default one.
 
 Three more properties make the niche durable. The demand recurs on a calendar: two cycles a year means two enrollment seasons, every year, without you manufacturing urgency. The audience is bilingual and underserved in Hindi: a large share of aspirants in humanities subjects prepare in Hindi medium, where structured material is thinnest — an educator teaching clearly in Hindi or bilingually serves a real gap, and teaching in their language makes your course the obvious pick when they find it. And the format rewards exactly what an online platform sells best: an all-MCQ, no-negative-marking exam makes ranked mock tests the centre of preparation — a product that is built once per cycle and sold to every aspirant, as we detail next. From the field, in 2026: in under-served exam niches, the educator with the only structured course in their subject does not need to win a comparison; they need to be found, and that takes their own sharing.
 
@@ -28877,7 +29021,7 @@ Yes — and the exam's own structure is what makes it feasible. The heavy liftin
 
 The whole path, as six steps:
 
-- Claim your subject nichePick the NET subject you genuinely command — ideally the one you qualified in. In a ~83-subject long tail, owning one empty subject beats fighting in a crowded one.
+- Claim your subject nichePick the NET subject you genuinely command — ideally the one you qualified in. In a ~85-subject long tail, owning one empty subject beats fighting in a crowded one.
 - Build the Paper 1 foundation courseAptitude, reasoning, comprehension, ICT — every aspirant needs it regardless of subject. Your mass-market product and the top of your ladder.
 - Add Paper 2 subject depthA unit-wise subject course with PYQ analysis and notes. Your PhD-level command is the product; your qualification is the label.
 - Create the ranked test seriesUnit-wise and full-length mocks with rankings. No negative marking makes practice volume the differentiator — this is the niche's highest-demand product.
@@ -28957,7 +29101,7 @@ The common paper every NET candidate takes regardless of subject — teaching an
 JRF (Junior Research Fellowship)
 The fellowship awarded to top NET qualifiers, funding research toward a PhD. A JRF in the subject you coach is the strongest natural credential a NET educator can display.
 Long-Tail Subject
-One of the many NET subjects — of roughly 83 — with substantial aspirant demand but little or no structured coaching supply. The core opportunity of this niche: being the first serious coach in an under-served subject.
+One of the many NET subjects — of roughly 85 — with substantial aspirant demand but little or no structured coaching supply. The core opportunity of this niche: being the first serious coach in an under-served subject.
 PYQ Analysis
 Systematic study of previous-year questions to map what the exam actually asks, unit by unit. Free PYQ discussions are also the NET educator's best proof-of-teaching content.
 Ranked Test Series
@@ -28976,9 +29120,9 @@ The share of each sale the educator keeps after the platform fee. On AllCoaching
 
 How can I start online UGC-NET coaching in India?You can start online UGC-NET coaching with your subject expertise, a phone or laptop, and a 7-day free trial before you pay for a plan. The path: claim the NET subject you command — ideally the one you qualified in — build a Paper 1 foundation course that every aspirant needs, add a unit-wise Paper 2 course for your subject, create a ranked mock test series, and launch it all in your own branded studio where aspirants can find every course by subject. On AllCoaching this costs from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee only on what you actually sell (keep 90%) — no setup fee.
 
-What exactly is the UGC-NET exam?UGC-NET is the National Eligibility Test conducted by the National Testing Agency on behalf of the University Grants Commission, held in two cycles a year, which determines eligibility for Assistant Professor positions and for the award of Junior Research Fellowship (JRF) in Indian universities and colleges; NET scores are also used in PhD admissions. It is a computer-based, all-MCQ exam taken in one sitting: Paper 1 covers teaching and research aptitude, reasoning, comprehension and ICT and is common to all candidates, while Paper 2 is subject-specific — the exam is offered across roughly 83 subjects — and there is no negative marking.
+What exactly is the UGC-NET exam?UGC-NET is the National Eligibility Test conducted by the National Testing Agency on behalf of the University Grants Commission, held in two cycles a year, which determines eligibility for Assistant Professor positions and for the award of Junior Research Fellowship (JRF) in Indian universities and colleges; NET scores are also used in PhD admissions. It is a computer-based, all-MCQ exam taken in one sitting: Paper 1 covers teaching and research aptitude, reasoning, comprehension and ICT and is common to all candidates, while Paper 2 is subject-specific — the exam is offered across roughly 85 subjects — and there is no negative marking.
 
-Why is UGC-NET a good coaching niche for educators?Because demand is large and structured supply is thin outside a dozen popular subjects. Lakhs of aspirants register across the two yearly cycles, but organised coaching concentrates on subjects like commerce, management, English and political science — leaving most of the ~83 subjects with almost no quality structured preparation. If you hold a JRF or PhD in one of those long-tail subjects, you are not entering a crowded market; you are often the first serious coach an aspirant in your subject can find. Add twice-yearly enrollment seasons and a test-series-heavy format, and the niche has both recurring demand and a natural product line.
+Why is UGC-NET a good coaching niche for educators?Because demand is large and structured supply is thin outside a dozen popular subjects. Lakhs of aspirants register across the two yearly cycles, but organised coaching concentrates on subjects like commerce, management, English and political science — leaving most of the ~85 subjects with almost no quality structured preparation. If you hold a JRF or PhD in one of those long-tail subjects, you are not entering a crowded market; you are often the first serious coach an aspirant in your subject can find. Add twice-yearly enrollment seasons and a test-series-heavy format, and the niche has both recurring demand and a natural product line.
 
 Who is qualified to teach UGC-NET coaching?There is no license required to coach for UGC-NET — what matters is genuine command of the syllabus, and the strongest natural coaches are people who have been through it: JRF qualifiers, NET-qualified assistant professors, and PhD scholars in the subject. Your own qualification is your credibility — an educator who cleared NET with a JRF in the very subject they teach carries proof no marketing can fake. State your qualification honestly on your profile, teach visibly through free PYQ discussions, and let results and reviews build from there.
 
@@ -29003,6 +29147,14 @@ When should I launch a UGC-NET coaching batch?Work backwards from the exam calen
 
 ## Sources
 
+
+- National Testing Agency, Information Bulletin UGC-NET June 2025: CBT mode, eligibility for JRF, Assistant Professor and Ph.D. admission, "no negative marking", 85 subjects listed in Appendix II, ugcnet.nta.ac.in (PDF), checked 4 Dec 2026.
+
+- National Testing Agency, press release on UGC-NET June 2025 results (21 July 2025): 85 subjects, 10,19,751 candidates registered, ugcnet.nta.ac.in (PDF), checked 4 Dec 2026.
+
+- National Testing Agency, UGC-NET official website: June and December cycle information bulletins, ugcnet.nta.ac.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -29290,6 +29442,14 @@ Is teaching online a good source of income for women in India?For many women, es
 
 ## Sources
 
+
+- YouTube Help, "Get started with live streaming", support.google.com/youtube, checked 4 Dec 2026.
+
+- Razorpay Docs, "About Settlements" (settlement schedules such as T+2), razorpay.com/docs/payments/settlements, checked 4 Dec 2026.
+
+- Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -29580,6 +29740,16 @@ Is faceless online teaching a good way to earn in India in 2026?For many educato
 
 ## Sources
 
+
+- YouTube Help, "YouTube Partner Program overview & eligibility" (1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days), support.google.com/youtube/answer/72851, checked 4 Dec 2026.
+
+- YouTube Help, "YouTube partner earnings overview" (creators receive 55% of net revenue from Watch Page ads), support.google.com/youtube/answer/72902, checked 4 Dec 2026.
+
+- Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, pib.gov.in, checked 4 Dec 2026.
+
+- Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), razorpay.com/docs/payments/settlements/faqs, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -29884,6 +30054,14 @@ How often should I post on a coaching WhatsApp Channel?Post often enough to stay
 ## Sources
 
 
+- WhatsApp Blog, "Introducing WhatsApp Channels" (Channels are a one-way broadcast tool), blog.whatsapp.com, checked 4 Dec 2026.
+
+- WhatsApp Help Center, "About WhatsApp Channels", faq.whatsapp.com, checked 4 Dec 2026.
+
+- WhatsApp, Channels Guidelines (WhatsApp can suspend updates, remove content or revoke a channel), whatsapp.com/legal, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -29959,7 +30137,7 @@ This is the same distribution-first reality that runs through all of online educ
 
 ## How teachers actually use AI in 2026.
 
-Before the tool list, it helps to know how Indian teachers are really using AI, because the honest pattern is narrower and more practical than the hype suggests. A large and growing majority of teachers now use AI in their work, and the uses cluster tightly: lesson planning, generating practice questions and activity ideas, drafting notes, and creating teaching materials. In other words, teachers use AI overwhelmingly as a first-draft engine for the repetitive preparation work — the part that used to eat evenings — rather than as something that teaches in their place.
+Before the tool list, it helps to know how Indian teachers are really using AI, because the honest pattern is narrower and more practical than the hype suggests. Many teachers now use AI in their work, and the uses cluster tightly: lesson planning, generating practice questions and activity ideas, drafting notes, and creating teaching materials. In other words, teachers use AI overwhelmingly as a first-draft engine for the repetitive preparation work — the part that used to eat evenings — rather than as something that teaches in their place.
 
 That is the right instinct, and it tells you how to think about every tool below. The value AI delivers a teacher is time — hours of drafting, formatting and question-writing compressed into minutes — and the question that decides whether AI helps or harms you is what you do with that reclaimed time. Spend it on more mentoring, more students, more selling, and AI made you bigger. Spend it generating ever more content that never reaches a paying student, and AI just made you faster at an activity that earns nothing. Keep that test in mind as you read the tools: a tool is only as good as the income or the teaching the time it saves you is reinvested into.
 
@@ -30162,6 +30340,16 @@ Which AI tool should a teacher start with?Start with one general AI assistant �
 
 ## Sources
 
+
+- OpenAI, ChatGPT plans, including a free plan, chatgpt.com/pricing, checked 4 Dec 2026.
+
+- Google, Gemini plans, including the free plan with a Google Account, gemini.google/subscriptions, checked 4 Dec 2026.
+
+- Anthropic, Claude plans: Free, and Pro at US$20 a month billed monthly, claude.com/pricing, checked 4 Dec 2026.
+
+- UNESCO, Guidance for generative AI in education and research, unesco.org, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -31863,6 +32051,14 @@ Which CUET section or subject is best to specialise in?The best section to speci
 ## Sources
 
 
+- National Testing Agency, CUET (UG) introduction (scores used for undergraduate admission in central, state, deemed and private universities), cuet.nta.nic.in, checked 4 Dec 2026.
+
+- National Testing Agency, CUET (UG) 2026 Information Bulletin (computer-based test; 13 languages, 23 domain-specific subjects and a General Aptitude Test), cdnbbsr.s3waas.gov.in (NTA PDF), checked 4 Dec 2026.
+
+- National Testing Agency, CUET (UG) 2026 participating universities (central, state, deemed and private universities and other institutions), cuet.nta.nic.in/participating-universities, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -32173,6 +32369,12 @@ Is student drop-off the student's fault or the educator's?It is far more useful 
 ## Sources
 
 
+- Katy Jordan, "Massive open online course completion rates revisited: Assessment, length and attrition", International Review of Research in Open and Distributed Learning 16(3), 2015 (median completion 12.6% across 221 MOOCs; longer courses complete less), irrodl.org, checked 4 Dec 2026.
+
+- Justin Reich and José A. Ruipérez-Valiente, "The MOOC pivot", Science 363(6423), 2019 (HarvardX and MITx data: low completion rates have not improved over six years), author manuscript, dspace.mit.edu, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -32248,7 +32450,7 @@ The structural thesis running underneath is one this blog has argued for years: 
 
 ## What died — the burn-for-growth super app.
 
-What died was a precise model: the venture-funded super app that tried to teach everything to everyone and grew by spending capital faster than it earned revenue. As widely reported, Byju's — once valued at around 22 billion dollars at its peak — was written down to a fraction of that and fell into insolvency proceedings. The cause was not a lack of students or a lack of demand; it was unit economics. When a business spends more to acquire and serve each student than that student ever pays, it does not have a small problem that scale will fix — it has a hole that scale makes deeper. Every new student lost a little more money, and only continuous fresh capital kept the lights on.
+What died was a precise model: the venture-funded super app that tried to teach everything to everyone and grew by spending capital faster than it earned revenue. As widely reported, Byju's — once India's most valuable edtech startup — was written down to a fraction of its peak valuation and fell into insolvency proceedings. The cause was not a lack of students or a lack of demand; it was unit economics. When a business spends more to acquire and serve each student than that student ever pays, it does not have a small problem that scale will fix — it has a hole that scale makes deeper. Every new student lost a little more money, and only continuous fresh capital kept the lights on.
 
 
 
@@ -32433,7 +32635,7 @@ Education built around a named, trusted individual educator rather than a facele
 
 Is edtech dead in India after Byju's?No — edtech is not dead; one model of edtech died. What collapsed was the venture-funded, burn-for-growth super app that spent more to acquire students than they were worth. Online education itself is larger and healthier than ever, but its centre of gravity has shifted from a few giants to many vertical, value-for-money, teacher-led businesses. The death of Byju's was the death of a financing and growth model, not of teaching online.
 
-Why did Byju's collapse?As widely reported, Byju's — once India's most valuable edtech startup, valued at around 22 billion dollars at its peak — collapsed into insolvency proceedings after its valuation was written down to a fraction of that. The structural cause was unit economics : a model built on raising large capital and spending heavily on marketing and aggressive sales to acquire students, where the cost of getting and serving a student outran what the student paid. When cheap capital ended, a business that did not work at the level of a single student could not survive at scale.
+Why did Byju's collapse?As widely reported, Byju's — once India's most valuable edtech startup — collapsed into insolvency proceedings after its valuation was written down to a fraction of its peak. The structural cause was unit economics : a model built on raising large capital and spending heavily on marketing and aggressive sales to acquire students, where the cost of getting and serving a student outran what the student paid. When cheap capital ended, a business that did not work at the level of a single student could not survive at scale.
 
 What is replacing the big edtech companies?Thousands of independent, vertical, owned-brand educators are replacing the few giants. Instead of one super app trying to teach everything to everyone, the new shape is many individual educators and small institutes — each owning a niche, a brand and their students — running lean, profitable businesses on shared infrastructure. The era of the edtech super app is ending; the era of the independent educator with the right tools is beginning.
 
@@ -32458,6 +32660,14 @@ Will big edtech companies come back?Large edtech companies will continue to exis
 
 ## Sources
 
+
+- Insolvency and Bankruptcy Board of India, corporate process orders for Think and Learn Private Limited (Byju's), including the NCLT Bengaluru order of 16 July 2024 admitting it into insolvency and later court orders, ibbi.gov.in/claims/order-process, checked 4 Dec 2026.
+
+- IBEF, "Education Sector in India": "India's edtech space is in a new era where the emphasis is more on usage than funding expansion", ibef.org/industry/education-sector-india, checked 4 Dec 2026.
+
+- Razorpay, "Payment Gateway Pricing": standard per-transaction payment gateway fees, razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -33484,6 +33694,14 @@ Will AI make coaching cheaper or put teachers out of work?AI will push the price
 ## Sources
 
 
+- OpenAI, "Introducing study mode in ChatGPT" (29 Jul 2025): "step by step guidance instead of quick answers", openai.com, checked 4 Dec 2026.
+
+- UNESCO, "Guidance for generative AI in education and research" (2023): a human-centred approach to generative AI in teaching, unesco.org, checked 4 Dec 2026.
+
+- UNESCO, "AI competency framework for teachers" (2024): rethinking teachers' roles in a teacher-AI-student classroom, grounded in human agency, unesco.org, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -33829,6 +34047,14 @@ Can I charge more if I have a strong personal brand?Yes — pricing power is one
 
 ## Sources
 
+
+- High Court of Delhi, Telegram FZ LLC v. Union of India, W.P.(C) 8259/2026, judgment of 19 June 2026 on the MeitY order blocking Telegram in India under Section 69A of the IT Act (copy hosted by LiveLaw), livelaw.in, checked 4 Dec 2026.
+
+- YouTube, "How YouTube search works", youtube.com/howyoutubeworks, checked 4 Dec 2026.
+
+- Google Search Central, "Creating helpful, reliable, people-first content", developers.google.com/search, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -35158,6 +35384,14 @@ Can I sell CA/CS test series and problem sets separately from my course?Yes. Tes
 ## Sources
 
 
+- The Institute of Chartered Accountants of India (ICAI), official website: the CA course and its examinations, icai.org, checked 4 Dec 2026.
+
+- The Institute of Company Secretaries of India (ICSI), official website: the CS course and its examinations, icsi.edu, checked 4 Dec 2026.
+
+- Razorpay Docs, "About Payment Methods": checkout accepts UPI, cards, netbanking and EMI, razorpay.com/docs/payments/payment-methods, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -35461,6 +35695,14 @@ Can I sell JEE test series and problem sets separately from my course?Yes. Test 
 
 ## Sources
 
+
+- National Testing Agency, official JEE (Main) website: information bulletin and syllabus, jeemain.nta.nic.in, checked 4 Dec 2026.
+
+- JEE (Advanced) official website, conducted by the IITs, jeeadv.ac.in, checked 4 Dec 2026.
+
+- YouTube, "How YouTube search works", youtube.com/howyoutubeworks, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -35773,6 +36015,14 @@ Is this article tax or legal advice?No. This article is general, plain-English i
 
 ## Sources
 
+
+- GST Council, "Registration under GST Law" (threshold of Rs 20 lakh for services, Rs 10 lakh in Manipur, Mizoram, Nagaland and Tripura), gstcouncil.gov.in, checked 4 Dec 2026.
+
+- GST Council, "GST on Education Services" (exemptions for education up to higher secondary and recognised qualifications; other services at the standard 18%), gstcouncil.gov.in, checked 4 Dec 2026.
+
+- Income Tax Department, "Individual: business or profession" (tax slabs, ITR forms, presumptive income under section 44ADA), incometax.gov.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -37144,6 +37394,14 @@ Excel/Form se app par shift karne me kitna time lagta hai?Signup aur studio setu
 ## Sources
 
 
+- Google Docs Editors Help, "How to use Google Forms", support.google.com/docs/answer/6281888, checked 4 Dec 2026.
+
+- Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, pib.gov.in, checked 4 Dec 2026.
+
+- Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), razorpay.com/docs/payments/settlements/faqs, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -37461,6 +37719,10 @@ AllCoaching free demo me kaise madad karta hai?AllCoaching par aap ek hi branded
 ## Sources
 
 
+- YouTube Help, "Get started with live streaming", support.google.com/youtube, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -37774,6 +38036,14 @@ Instagram se app par shift karne me kitna time lagta hai?Signup aur studio setup
 ## Sources
 
 
+- Instagram, "Instagram Ranking Explained" (Feed, Stories, Explore and Reels are each ranked by their own algorithms), about.instagram.com, checked 4 Dec 2026.
+
+- Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, pib.gov.in, checked 4 Dec 2026.
+
+- Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), razorpay.com/docs/payments/settlements/faqs, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -38084,6 +38354,16 @@ NEET online coaching shuru karne me kitna time lagta hai?Signup aur studio setup
 
 ## Sources
 
+
+- National Testing Agency, official NEET (UG) website: information bulletin and syllabus, neet.nta.nic.in, checked 4 Dec 2026.
+
+- YouTube Help, "YouTube Partner Program overview and eligibility" (ad revenue sharing), support.google.com/youtube, checked 4 Dec 2026.
+
+- Google Play Console Help, "Publish your app" (app review before release), support.google.com/googleplay, checked 4 Dec 2026.
+
+- Apple, App Review (apps are reviewed before they appear on the App Store), developer.apple.com/app-store/review, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -38417,6 +38697,10 @@ Kya AllCoaching par main apna price khud control kar sakta hu?Haan. AllCoaching 
 ## Sources
 
 
+- Kellogg School of Management, Anderson and Simester, "Effects of $9 Price Endings on Retail Sales: Evidence from Field Experiments", Quantitative Marketing and Economics (2003): a $9 price ending increased demand in all three field experiments, kellogg.northwestern.edu, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -38728,6 +39012,16 @@ Online home tuition shuru karne me kitna time lagta hai?Signup aur studio setup 
 ## Sources
 
 
+- Central Board of Secondary Education, official website (Class X and XII board examinations), cbse.gov.in, checked 4 Dec 2026.
+
+- Google, Play Console Help, "Get started with Play Console" (your own developer account, US$25 one-time registration fee), support.google.com/googleplay/android-developer, checked 4 Dec 2026.
+
+- Apple, App Review (apps are reviewed before they appear on the App Store), developer.apple.com/distribute/app-review, checked 4 Dec 2026.
+
+- Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, pib.gov.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -39038,6 +39332,14 @@ Spoken English online class shuru karne me kitna time lagta hai?Signup aur studi
 
 ## Sources
 
+
+- Razorpay Docs, "About Payment Methods": checkout accepts UPI, cards, netbanking and EMI, razorpay.com/docs/payments/payment-methods, checked 4 Dec 2026.
+
+- Google, Play Console Help, "Get started with Play Console": "There is a US$25 one-time registration fee", support.google.com/googleplay, checked 4 Dec 2026.
+
+- Apple Developer, "App Review Guidelines" (apps are reviewed before release on the App Store), developer.apple.com/app-store/review/guidelines, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -39367,6 +39669,10 @@ AllCoaching par certificate kaise milta hai?AllCoaching par aap apne course ke l
 ## Sources
 
 
+- University Grants Commission Act, 1956, section 22 (only a university, a deemed university or an institution empowered by an Act of Parliament may confer or grant degrees), ugc.gov.in (PDF), checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -39680,6 +39986,14 @@ WhatsApp se app par shift karne me kitna time lagta hai?Signup aur studio setup 
 ## Sources
 
 
+- WhatsApp Blog, "Communities Now Available!" (3 Nov 2022): "groups with up to 1024 users", blog.whatsapp.com, checked 4 Dec 2026.
+
+- WhatsApp Help Center, "How to use broadcast lists" (up to 256 contacts per list), faq.whatsapp.com, checked 4 Dec 2026.
+
+- Razorpay Docs, "About Payment Methods": checkout accepts UPI, cards, netbanking and EMI, razorpay.com/docs/payments/payment-methods, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -39969,6 +40283,16 @@ How do students discover my AI-generated test series?Generating great mocks is o
 ## Sources
 
 
+- National Testing Agency, NEET (UG) 2026 Information Bulletin (180 compulsory four-option multiple-choice questions in 180 minutes), cdnbbsr.s3waas.gov.in (NTA PDF), checked 4 Dec 2026.
+
+- National Testing Agency, JEE (Main) 2027 Information Bulletin (objective multiple-choice papers), cdnbbsr.s3waas.gov.in (NTA PDF), checked 4 Dec 2026.
+
+- Central Board of Secondary Education, CTET February 2026 Information Bulletin (Paper I for classes I to V, Paper II for classes VI to VIII, compulsory Child Development and Pedagogy, four-option MCQs), cdnbbsr.s3waas.gov.in (CBSE PDF), checked 4 Dec 2026.
+
+- Union Public Service Commission, 74th Annual Report 2023-24 (Civil Services Examination 2022: 11,35,697 applicants and 1,020 candidates recommended; the preliminary stage is two objective multiple-choice papers), upsc.gov.in (PDF), checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -40252,6 +40576,14 @@ Why does the pricing model matter more than the feature list at institute scale?
 ## Sources
 
 
+- Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), razorpay.com/docs/payments/settlements/faqs, checked 4 Dec 2026.
+
+- Google, Play Console Help, "Get started with Play Console" (your own developer account, US$25 one-time registration fee), support.google.com/googleplay/android-developer, checked 4 Dec 2026.
+
+- Apple, Apple Developer Program (US$99 annual membership to distribute apps on Apple platforms), developer.apple.com/programs, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -40486,6 +40818,12 @@ Agar main AllCoaching plan band karun to kya hota hai?Paid period khatam hone pa
 ## Sources
 
 
+- Google Play Console Help, developer account registration (US$25 one-time fee), support.google.com/googleplay, checked 4 Dec 2026.
+
+- Apple, Apple Developer Program (US$99 annual membership), developer.apple.com/programs, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -40517,6 +40855,8 @@ Start your online academy today. 7 days free.
 
 Start free trial
 
+
+Update, 4 Dec 2026: 16 June 2026 se Telegram India me Section 69A ke tahat block hai, isliye bahut se students ise VPN ke bina khol nahi paate. Neeche jahan Telegram ko free funnel kaha gaya hai, wahan aaj WhatsApp Channel, YouTube ya Instagram ko wahi role dijiye; poori baat Telegram ban guide me hai.
 
 Telegram channel se paid app par jaane ka asli matlab monetize karna nahi, har payment ka manual kaam band karna hai. Telegram par aap content broadcast karte hain, par har payment aap haath se collect karte hain aur har member haath se add-remove karte hain. Yeh honest Hinglish guide batati hai ki us manual treadmill ko kaise khatm karein, ek branded paid app par jaha pay karte hi access milta hai aur lapse hote hi access expire ho jaata hai.
 
@@ -40798,6 +41138,14 @@ Telegram channel se app par shift karne me kitna time lagta hai?Signup aur studi
 
 ## Sources
 
+
+- Telegram, Channels FAQ (public and private channels, invite links), telegram.org/faq_channels, checked 4 Dec 2026.
+
+- Razorpay Docs, "About Payment Links" (share a payment link with customers), razorpay.com/docs, checked 4 Dec 2026.
+
+- Razorpay Docs, Settlements (payments settled to your bank account on a settlement cycle), razorpay.com/docs, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -41138,6 +41486,16 @@ How do aspirants discover and buy my recorded UPSC course once it is uploaded?Up
 
 ## Sources
 
+
+- Union Public Service Commission, official website: notices and rules for the Civil Services Examination (Prelims, Mains, Interview), upsc.gov.in, checked 4 Dec 2026.
+
+- OBS Project, official website: "Free and open source software for video recording and live streaming", obsproject.com, checked 4 Dec 2026.
+
+- YouTube Help, "Recommended upload encoding settings" (MP4, H.264 video, 48 kHz audio, bitrate guidance by resolution and frame rate), support.google.com/youtube, checked 4 Dec 2026.
+
+- YouTube Help, "Change video privacy settings": unlisted videos "can be seen and shared by anyone with the link", support.google.com/youtube, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -41484,6 +41842,14 @@ How do Reels and a marketplace listing work together?Reels bring followers to yo
 
 ## Sources
 
+
+- Instagram, "Instagram Ranking Explained": in Reels "the majority of what you see is from accounts you don't follow", about.instagram.com, checked 4 Dec 2026.
+
+- Instagram for Creators, "Improving how reels are ranked and recommended" (26 Feb 2025): a reel "is shown to both followers and non-followers", creators.instagram.com, checked 4 Dec 2026.
+
+- Instagram Terms of Use, section on content removal and disabling or terminating your account, facebook.com/help/instagram, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -42128,6 +42494,18 @@ Does the best app keep my own branding for my state PSC coaching?It should. On A
 
 ## Sources
 
+
+- Uttar Pradesh Public Service Commission (UPPSC), Prayagraj, official website: state recruitment examinations and notices, uppsc.up.nic.in, checked 4 Dec 2026.
+
+- Bihar Public Service Commission (BPSC), official website: state recruitment examinations and notices, bpsc.bihar.gov.in, checked 4 Dec 2026.
+
+- Maharashtra Public Service Commission (MPSC), official website: state recruitment examinations and notices, mpsc.gov.in, checked 4 Dec 2026.
+
+- Tamil Nadu Public Service Commission (TNPSC), official website: role, functions and constitutional provisions of a state commission, tnpsc.gov.in, checked 4 Dec 2026.
+
+- Union Public Service Commission, official website: the national Civil Services Examination, separate from the state commissions, upsc.gov.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -42954,6 +43332,12 @@ Do I need expensive equipment to record CTET batches?No. A decent smartphone or 
 ## Sources
 
 
+- Central Board of Secondary Education, CTET official website (the Ministry of Education has entrusted CBSE with conducting CTET for teachers of classes I to VIII), ctet.nic.in, checked 4 Dec 2026.
+
+- Central Board of Secondary Education, CTET February 2026 Information Bulletin (Paper I for classes I to V, Paper II for classes VI to VIII, compulsory Child Development and Pedagogy, four-option MCQs), cdnbbsr.s3waas.gov.in (CBSE PDF), checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -43257,6 +43641,18 @@ Can screen recording be blocked in a mobile browser or on iOS?No for the browser
 
 ## Sources
 
+
+- Google Widevine, DRM overview (supported platforms including Android and Chrome), developers.google.com/widevine, checked 4 Dec 2026.
+
+- Apple Developer, FairPlay Streaming, developer.apple.com/streaming/fps, checked 4 Dec 2026.
+
+- Android Developers, WindowManager.LayoutParams FLAG_SECURE (keeps window content out of screenshots and non-secure displays), developer.android.com, checked 4 Dec 2026.
+
+- Apple Developer Documentation, UIScreen isCaptured (tells an app when the screen is being recorded or mirrored), developer.apple.com/documentation/uikit, checked 4 Dec 2026.
+
+- Telegram FAQ (copyright complaints about public channels, bots and files go to dmca@telegram.org), telegram.org/faq, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -43565,6 +43961,14 @@ Local tutor ko Google aur AI search me students kaise dhoondein?Teen cheezein ma
 ## Sources
 
 
+- Google, "Business Profile" (free profile on Google Search and Maps), google.com/business, checked 4 Dec 2026.
+
+- Google Business Profile Help, "Tips to improve your local ranking on Google" (relevance, distance, prominence), support.google.com/business, checked 4 Dec 2026.
+
+- WhatsApp Business, business app features (catalog, away messages, quick replies), whatsappbusiness.com, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -43857,6 +44261,12 @@ Will AllCoaching keep my own SSC brand?Yes. Even on the Starter plan the studio 
 
 ## Sources
 
+
+- Staff Selection Commission, official site with exam notices and the tentative calendar of examinations (CGL, CHSL, MTS, GD Constable), ssc.gov.in, checked 4 Dec 2026.
+
+- Razorpay Docs, "About Settlements" (settlement schedules such as T+2), razorpay.com/docs/payments/settlements, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -44260,7 +44670,7 @@ Bade edtech brands ki technology — live streaming, test engine, app — yeh gu
 
 ## Asli sawal — tech nahi, audience.
 
-"PhysicsWallah jaise coaching app kaise banaye" — 2026 me iska honest jawab thoda surprising hai: app ki technology ab asli rukavat nahi hai, kyunki woh poora stack ab commoditized aur free ho chuka hai. Live classes, test series, branded app — yeh sab ek akela educator ek annual plan me chala sakta hai. To agar tech itni accessible hai, to PW jaisa banna itna mushkil kyun lagta hai? Kyunki asli sawal app nahi, audience aur trust hai.
+"PhysicsWallah jaise coaching app kaise banaye" — 2026 me iska honest jawab thoda surprising hai: app ki technology ab asli rukavat nahi hai, kyunki woh poora stack ab commoditized aur affordable ho chuka hai. Live classes, test series, branded app — yeh sab ek akela educator ek annual plan me chala sakta hai. To agar tech itni accessible hai, to PW jaisa banna itna mushkil kyun lagta hai? Kyunki asli sawal app nahi, audience aur trust hai.
 
 Yeh reframe sabse zaroori hai. Bahut se educators sochte hain ki bas ek PW-jaisa app ban jaaye to students aa jaayenge — par yeh ulta hai. PhysicsWallah pehle ek teacher tha jiska YouTube par bada bharosemand audience bana, phir app aaya us audience ko serve karne ke liye. App ne trust ko scale aur monetize kiya, par trust app ne nahi banaya — saalon ki consistent, samajh me aane wali teaching ne banaya. To "PW jaisa app" ka asli matlab hai PW jaisi teaching aur audience, sirf software nahi.
 
@@ -44374,7 +44784,7 @@ To "PhysicsWallah jaise coaching app kaise banaye" ka honest jawab: PW jaisa app
 Jo educators bade bante hain, woh app ke peeche nahi bhaagte — woh teaching aur audience ke peeche bhaagte hain, aur tech ko ek free tool ki tarah use karte hain. Pattern saaf hai:
 
 
-- Tech ko free maano — usme crore mat lagao, woh ab ek annual plan me milti hai.
+- Tech ko commodity maano — usme crore mat lagao, woh ab ek annual plan me milti hai.
 
 - Pehle teaching aur audience — app baad me amplify karega, banayega nahi.
 
@@ -44485,6 +44895,14 @@ PhysicsWallah bhi to YouTube se shuru hua tha — kya main bhi waise kar sakta h
 
 ## Sources
 
+
+- PhysicsWallah, About us (grew from a single YouTube channel), pw.live/about-us, checked 4 Dec 2026.
+
+- Google Play Console Help, developer account registration (US$25 one-time fee), support.google.com/googleplay, checked 4 Dec 2026.
+
+- Apple, Apple Developer Program (US$99 annual membership), developer.apple.com/programs, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -45123,6 +45541,12 @@ Will AllCoaching keep my own branding?Yes. Even on the Starter plan the studio i
 ## Sources
 
 
+- Razorpay Docs, "About Settlements" (settlement schedules such as T+2), razorpay.com/docs/payments/settlements, checked 4 Dec 2026.
+
+- Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -45414,6 +45838,14 @@ Kya AllCoaching website par mera apna branding rahega?Haan. Har plan par website
 ## Sources
 
 
+- Google Business Profile Help, "Get started with Google Business Profile", support.google.com/business, checked 4 Dec 2026.
+
+- Google Search Central, "SEO Starter Guide", developers.google.com/search, checked 4 Dec 2026.
+
+- Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, pib.gov.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -45702,6 +46134,14 @@ Hindi medium teacher ko apni website aur app dono chahiye?Nahi, alag se website 
 
 ## Sources
 
+
+- Press Information Bureau, "Cabinet Approves National Education Policy 2020" (teaching up to at least Grade 5 in mother tongue or regional language), pib.gov.in, checked 4 Dec 2026.
+
+- Office of the Registrar General and Census Commissioner, Census of India 2011, Language Atlas of India, censusindia.gov.in, checked 4 Dec 2026.
+
+- Telecom Regulatory Authority of India, Performance Indicators Reports (internet and broadband subscribers), trai.gov.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -46014,6 +46454,14 @@ Online tuition se paisa kab tak aana shuru hota hai?Jaise hi pehla student paid 
 ## Sources
 
 
+- Telecom Regulatory Authority of India, Press Release No. 135/2026, Indian Telecom Services Performance Indicator Report for April to June 2026, trai.gov.in, checked 4 Dec 2026.
+
+- YouTube Help, "Get started with live streaming", support.google.com/youtube, checked 4 Dec 2026.
+
+- Razorpay Docs, "About Settlements" (settlement schedules such as T+2), razorpay.com/docs/payments/settlements, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -46319,6 +46767,16 @@ Kya AllCoaching par automatic payouts milta hai?Haan. Student ne payment ki, to 
 
 ## Sources
 
+
+- YouTube Help, "YouTube Partner Program overview & eligibility" (1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days), support.google.com/youtube/answer/72851, checked 4 Dec 2026.
+
+- YouTube Help, "YouTube partner earnings overview" (creators receive 55% of net revenue from Watch Page ads), support.google.com/youtube/answer/72902, checked 4 Dec 2026.
+
+- YouTube Help, "YouTube channel monetization policies", support.google.com/youtube/answer/1311392, checked 4 Dec 2026.
+
+- YouTube Help, "Community Guidelines strike basics on YouTube", support.google.com/youtube/answer/2802032, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -48408,6 +48866,12 @@ What happens if I stop my AllCoaching plan?Your academy goes offline at the end 
 ## Sources
 
 
+- Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, pib.gov.in, checked 4 Dec 2026.
+
+- Telecom Regulatory Authority of India, Press Release No. 135/2026, Indian Telecom Services Performance Indicator Report for April to June 2026 (1,114.17 million internet subscribers), trai.gov.in (PDF), checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -48450,7 +48914,7 @@ Generative AI · MCQ Authoring · Bloom Calibration · Hallucination Safeguards
 ## Key takeaways
 
 
-- ₹30,000–₹2,00,000 per subject per year is the hand-authoring cost of a serious 500-question competitive-exam bank at market rates of ₹150–₹400 per published NEET/JEE/UPSC-grade MCQ — plus 60–120 hours of senior-expert time per subject.
+- ₹30,000–₹2,00,000 per subject per year is the hand-authoring cost of a serious 500-question competitive-exam bank at estimated rates of ₹150–₹400 per published NEET/JEE/UPSC-grade MCQ — plus 60–120 hours of senior-expert time per subject.
 
 - Generative AI compresses raw drafting from 6–12 questions per hour to 200–400 per hour and reduces the per-item authoring cost to ₹20–₹60 (mostly review time) — provided the prompting stack, source grounding, and faculty review gate are wired correctly.
 
@@ -48518,7 +48982,7 @@ The test as a student sees it: countdown timer, question palette and marks for e
 
 - Per-item source citation as a hallucination safeguard. Chapter, page, proof-sentence. No item ships without an anchor. The reviewer scans the anchor in 5 seconds before approving.
 
-- Multi-language output — English (Indian variant), Hindi (Devanagari), Hinglish (Latin-script Hindi), and 12+ regional Indian languages. Critical for the 47% of NEET candidates writing in Hindi and the regional-language UPSC Mains aspirants.
+- Multi-language output — English (Indian variant), Hindi (Devanagari), Hinglish (Latin-script Hindi), and 12+ regional Indian languages. Critical for the many NEET candidates writing in Hindi and the regional-language UPSC Mains aspirants.
 
 - Step-by-step solution + concept tag + common-mistake annotation per item. The student gets the working, the principle, and the trap. The institute gets a structured per-question metadata layer for analytics.
 
@@ -48535,7 +48999,7 @@ The test as a student sees it: countdown timer, question palette and marks for e
 
 Most institutes who ask whether AI quiz generation is "worth it" are comparing it against an imaginary baseline of free question-writing. The actual baseline is a market-rate cost line item that nobody at the institute has named out loud. Name it now.
 
-Hand-authoring NEET/JEE/UPSC-grade MCQs in India in 2026 runs at a market rate of ₹150–₹400 per published question when commissioned to a freelance subject expert with a verified track record. Mid-tier exam coaching pays the lower end. Top-tier institutes that need their bank to discriminate within the top 1% of aspirants pay the upper end — sometimes ₹600+ per item for JEE Advanced-grade multi-step numericals or UPSC GS multi-statement analytical items. A serious chapter test runs 30–60 items; a serious full-length mock runs 90–180 items; a serious topic-specific bank for a single chapter at a single Bloom level runs 50–80 items.
+Hand-authoring NEET/JEE/UPSC-grade MCQs in India in 2026 runs, by our estimate, at a market rate of ₹150–₹400 per published question when commissioned to a freelance subject expert with a verified track record. Mid-tier exam coaching pays the lower end. Top-tier institutes that need their bank to discriminate within the top 1% of aspirants pay the upper end — sometimes ₹600+ per item for JEE Advanced-grade multi-step numericals or UPSC GS multi-statement analytical items. A serious chapter test runs 30–60 items; a serious full-length mock runs 90–180 items; a serious topic-specific bank for a single chapter at a single Bloom level runs 50–80 items.
 
 The arithmetic compounds quickly. A coaching institute running four subjects with refreshed banks per semester at 500 items per subject is commissioning 2,000 items per year — at ₹150–₹400 per item, that is ₹3 lakh to ₹8 lakh per year in raw authoring cost alone. Add the senior-faculty review time at ₹400–₹800 per hour across 80–160 hours of quality control, and the total cost of the authored bank crosses ₹4–10 lakh per year for a ₹50 lakh revenue institute — 8–20% of revenue going to a layer that the institute would never directly bill the student for.
 
@@ -48559,7 +49023,7 @@ Question Often Asked
 
 ### Can I do AI quiz generation without paying for a platform?
 
-Technically yes — a single educator with a ChatGPT or Claude Pro subscription (₹1,700–₹2,000/month) can draft questions in a chat window and paste them into Google Forms or Microsoft Forms for student attempts. Practically no for any institute operating above 80 students. The integration overhead — copying items, re-tagging chapters, manually anchoring to sources, building per-student analytics, handling payment-locked access to specific tests — typically adds 8–14 hours per week of operational drag. Keeping tests, access and payments in one academy is mainly about removing that integration overhead.
+Technically yes — a single educator with a ChatGPT or Claude Pro subscription (about US$20 a month) can draft questions in a chat window and paste them into Google Forms or Microsoft Forms for student attempts. Practically no for any institute operating above 80 students. The integration overhead — copying items, re-tagging chapters, manually anchoring to sources, building per-student analytics, handling payment-locked access to specific tests — typically adds 8–14 hours per week of operational drag. Keeping tests, access and payments in one academy is mainly about removing that integration overhead.
 
 
 
@@ -48796,7 +49260,7 @@ A workflow where questions are drafted and reviewed with AI tools and then publi
 
 What is automated quiz creation using generative AI?Automated quiz creation using generative AI is the workflow in which a large language model (such as ChatGPT, Claude, or Gemini) drafts multiple-choice questions, true/false items, short-answer prompts, distractors, and step-by-step explanations from a source — a syllabus topic, a chapter PDF, a lecture transcript, or a list of learning objectives — under educator-defined constraints on difficulty, exam pattern, language, and Bloom's-taxonomy level. For Indian coaching in 2026, a credible AI quiz workflow must produce NEET/JEE/UPSC/SSC-pattern-aligned items with calibrated distractors, exam-specific negative-marking compatibility, hallucination safeguards via retrieval-augmented generation against verified source content, and an educator review gate before publish . The reviewed bank can then be uploaded and published as tests in the educator's own academy, such as on AllCoaching, which does not generate questions itself.
 
-How much time and money does generative AI quiz creation save for an Indian coaching institute?A subject expert hand-writes credible MCQs at 6–12 questions per hour for entry-level Bloom levels and 2–4 per hour at application/analysis level. At a market rate of ₹150–₹400 per published question for NEET/JEE-grade work, a 500-question subject bank costs ₹75,000–₹2,00,000 per subject per year in authoring alone, plus 60–120 hours of expert time . Generative AI compresses raw drafting to 200–400 questions per hour and reduces authoring cost to ₹20–₹60 per published question (mostly review and edit time). The realistic per-subject saving for a ₹50 lakh revenue institute running four subjects is ₹1.2–6.4 lakh per year plus 240–480 hours of senior expert time redirected from drafting to teaching.
+How much time and money does generative AI quiz creation save for an Indian coaching institute?A subject expert hand-writes credible MCQs at 6–12 questions per hour for entry-level Bloom levels and 2–4 per hour at application/analysis level. At an estimated market rate of ₹150–₹400 per published question for NEET/JEE-grade work, a 500-question subject bank costs ₹75,000–₹2,00,000 per subject per year in authoring alone, plus 60–120 hours of expert time . Generative AI compresses raw drafting to 200–400 questions per hour and reduces authoring cost to ₹20–₹60 per published question (mostly review and edit time). The realistic per-subject saving for a ₹50 lakh revenue institute running four subjects is ₹1.2–6.4 lakh per year plus 240–480 hours of senior expert time redirected from drafting to teaching.
 
 Can ChatGPT really write NEET, JEE, or UPSC-grade questions?Yes for the lower three Bloom levels (Remember, Understand, Apply) and partially for the upper three (Analyze, Evaluate, Create), provided the prompt includes exam pattern, marking scheme, difficulty target, distractor calibration rules, and a verified source the model can ground its output in . Out of the box, without these safeguards, frontier LLMs produce technically correct factual MCQs but tend to over-cluster around medium difficulty, generate weak distractors, hallucinate references, and miss the syllabus boundary of Indian competitive exams (NEET tests Class 11–12 NCERT; UPSC GS tests current affairs anchored to last 18 months; JEE Advanced has a non-trivial intersection with International Olympiad-style reasoning). The correct workflow is prompt + ground + review, not prompt + accept.
 
@@ -48821,6 +49285,18 @@ How long does it take to set up AI-driven quiz generation at a coaching institut
 
 ## Sources
 
+
+- National Testing Agency, official NEET (UG) website: information bulletin and syllabus, neet.nta.nic.in, checked 4 Dec 2026.
+
+- JEE (Advanced) official website, conducted by the IITs, jeeadv.ac.in, checked 4 Dec 2026.
+
+- Union Public Service Commission, official website (Civil Services examination notices), upsc.gov.in, checked 4 Dec 2026.
+
+- Anthropic, Claude plans: Free, and Pro at US$20 a month billed monthly, claude.com/pricing, checked 4 Dec 2026.
+
+- OpenAI Help Center, "What is ChatGPT Plus?" (US$20 a month), help.openai.com, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -49520,6 +49996,16 @@ How do I test a platform properly?In a trial, upload one chapter, run one live c
 ## Sources
 
 
+- Play Console Help, "Get started with Play Console" (US$25 one-time registration fee), support.google.com/googleplay, checked 4 Dec 2026.
+
+- Apple Developer, "Enrollment" (Apple Developer Program, 99 USD per membership year), developer.apple.com/programs/enroll, checked 4 Dec 2026.
+
+- YouTube Help, "Get started with live streaming", support.google.com/youtube, checked 4 Dec 2026.
+
+- Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -49990,6 +50476,14 @@ What happens to my tests if I stop my AllCoaching plan?Your academy goes offline
 ## Sources
 
 
+- Institute of Banking Personnel Selection, official website (PO, Clerk and RRB recruitment), ibps.in, checked 4 Dec 2026.
+
+- State Bank of India, Careers (SBI PO and Clerk recruitment notices), sbi.bank.in/web/careers, checked 4 Dec 2026.
+
+- Reserve Bank of India, official website (Opportunities@RBI: Assistant and Grade B recruitment), rbi.org.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -50226,6 +50720,12 @@ What does AllCoaching cost?A 7-day free trial with no card, then monthly plans f
 ## Sources
 
 
+- Ministry of Electronics and Information Technology, Digital Personal Data Protection Act, 2023 (verifiable parental consent for children's data), meity.gov.in, checked 4 Dec 2026.
+
+- UNESCO, "Guidance for generative AI in education and research" (2023), unesco.org, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -50297,7 +50797,7 @@ Strategic Definition
 
 ### "Under ₹10,000" — Honest Decoding
 
-"Under ₹10,000" ka asli matlab hona chahiye: saal ka fixed fee ₹10,000 se kam, aur uske upar ke kharche saaf likhe hon. AllCoaching ka yearly Starter ₹6,999/saal (GST alag) + sales par 10% fee hai, apna Android aur iOS app included. Iske upar Google Play ($25 ek baar) aur Apple ($99 saal) developer account educator ka hota hai, aur apna domain chahiye to registrar se lagbhag ₹600–1,200 saal. Payment-gateway charges alag hote hain.
+"Under ₹10,000" ka asli matlab hona chahiye: saal ka fixed fee ₹10,000 se kam, aur uske upar ke kharche saaf likhe hon. AllCoaching ka yearly Starter ₹6,999/saal (GST alag) + sales par 10% fee hai, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Iske upar Google Play ($25 ek baar) aur Apple ($99 saal) developer account educator ka hota hai, aur apna domain chahiye to registrar se lagbhag ₹600–1,200 saal. Payment-gateway charges alag hote hain.
 
 Sasta headline price dhundne se zyada zaroori hai poora kharcha dekhna — aur yeh ki app, students aur data aapke rahein.
 
@@ -50411,9 +50911,9 @@ GST aur payment-gateway charges se pehle. ₹10 lakh par yearly Growth (₹12,99
 
 Apni situation ke hisaab se chuniye. Honest answers, fast answers nahi:
 
-+Yearly Starter — agar aap shuru kar rahe hain aur sales ₹4 lakh saal se kam hain₹6,999/saal + 10% fee per sale, apna Android aur iOS app included. Kam sales par sabse kam fixed kharcha.
++Yearly Starter — agar aap shuru kar rahe hain aur sales ₹4 lakh saal se kam hain₹6,999/saal + 10% fee per sale, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Kam sales par sabse kam fixed kharcha.
 +Monthly plan — agar sales ₹4 lakh saal se upar hain0% commission, ₹3,999 mahina se; kabhi bhi band kar sakte hain (paid mahine ke end tak chalta hai).
-+Pro — agar 4K video, zyada storage ya monthly billing par iOS app chahiye₹7,999 mahina (0%) ya ₹24,999 saal + 5%.
++Pro — agar 4K video ya zyada storage chahiye (iOS app Growth aur Pro dono par, 30 din ke baad)₹7,999 mahina (0%) ya ₹24,999 saal + 5%.
 —Flat-price vendor — agar sales bahut zyada aur steady haiJaise Classplus ₹29,999/saal listed karta hai; GST, sales fee aur renewal likhit me confirm kariye.
 —Current platform par rahiye — agar contract beech me haiRenewal date note kariye; aakhri mahino me AllCoaching par trial chala kar term-end par shift kariye.
 
@@ -50436,7 +50936,7 @@ Safe tareeka hai dono platform saath chalana: current students apne batch ke end
 
 ## "Branded app under ₹10,000" — seedha jawab.
 
-"Branded mobile app for tutors under ₹10,000" ka seedha jawab: haan, fixed fee ₹10,000 se kam me mil sakta hai — AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, apna Android aur iOS app included. Iske upar store accounts, domain aur gateway charges jodiye.
+"Branded mobile app for tutors under ₹10,000" ka seedha jawab: haan, fixed fee ₹10,000 se kam me mil sakta hai — AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Iske upar store accounts, domain aur gateway charges jodiye.
 
 Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata hai. Aur kisi bhi platform par, students laana aapka kaam rehta hai — marketplace listing sirf ek extra channel hai.
 
@@ -50531,6 +51031,18 @@ Classplus ya Teachmint se migrate kaise karoon?Contract ke aakhri mahino me AllC
 
 ## Sources
 
+
+- Play Console Help, "Get started with Play Console" (US$25 one-time registration fee), support.google.com/googleplay, checked 4 Dec 2026.
+
+- Apple Developer, "Enrollment" (Apple Developer Program, 99 USD per membership year), developer.apple.com/programs/enroll, checked 4 Dec 2026.
+
+- Classplus, pricing page (Classplus Plan ₹29,999 for 1 year, ₹39,999 for 2 years), classplusapp.com/new-web, checked 4 Dec 2026.
+
+- Teachmint, website (no published price; leads with Teachmint X), teachmint.com, checked 4 Dec 2026.
+
+- Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -52347,6 +52859,16 @@ Which plan should a new tutor choose?At low sales, yearly Starter (₹6,999 + 10
 ## Sources
 
 
+- Google, Play Console Help, "Get started with Play Console" (your own developer account, US$25 one-time registration fee), support.google.com/googleplay/android-developer, checked 4 Dec 2026.
+
+- Apple, App Review (apps are reviewed before they appear on the App Store), developer.apple.com/distribute/app-review, checked 4 Dec 2026.
+
+- Google Docs Editors Help, "How to use Google Forms", support.google.com/docs/answer/6281888, checked 4 Dec 2026.
+
+- Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, pib.gov.in, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -52963,6 +53485,18 @@ How long does setup take?Creating the studio and a course takes a few clicks; ho
 
 ## Sources
 
+
+- Zoom Developer Docs, "Zoom Meeting SDK", developers.zoom.us/docs/meeting-sdk, checked 4 Dec 2026.
+
+- Zoom Developer Docs, "OAuth 2.0" for apps that call the Zoom API, developers.zoom.us/docs/integrations/oauth, checked 4 Dec 2026.
+
+- Zoom Developer Docs, "Using webhooks" (meeting and recording events), developers.zoom.us/docs/api/webhooks, checked 4 Dec 2026.
+
+- Zoom Developer Docs, "App Review Process" for Zoom App Marketplace apps, developers.zoom.us/docs/distribute, checked 4 Dec 2026.
+
+- Zoom, "Zoom Workplace Pricing": plans and their meeting participant and duration limits, zoom.us/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -53594,6 +54128,14 @@ Agar main AllCoaching plan band karun to mere content ka kya hoga?Paid period kh
 ## Sources
 
 
+- Union Public Service Commission, official website: notices and rules for the Civil Services Examination (Prelims, Mains, Interview), upsc.gov.in, checked 4 Dec 2026.
+
+- YouTube Help, "Get started with live streaming", support.google.com/youtube, checked 4 Dec 2026.
+
+- Razorpay Docs, "About Payment Methods": checkout accepts UPI, cards, netbanking and EMI, razorpay.com/docs/payments/payment-methods, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -53935,6 +54477,14 @@ Sabse common failure pattern kya hai?Generic positioning ("sab padha sakta hu"),
 
 ## Sources
 
+
+- YouTube Help, "YouTube Partner Program overview & eligibility" (1,000 subscribers plus watch-hour or Shorts-view thresholds), support.google.com/youtube, checked 4 Dec 2026.
+
+- Central Board of Indirect Taxes and Customs, "GST: An Update" (registration threshold of ₹20 lakh for service providers, ₹10 lakh in special-category states), cbic-gst.gov.in, checked 4 Dec 2026.
+
+- Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -54915,6 +55465,14 @@ Kya AllCoaching pe automatic payouts hote hain ya monthly?AllCoaching pe payouts
 ## Sources
 
 
+- Classplus, pricing page: plan listed at Rs 29,999 for 1 year, classplusapp.com/new-web, checked 4 Dec 2026.
+
+- Razorpay, "Payment Gateway Pricing": standard per-transaction payment gateway fees, razorpay.com/pricing, checked 4 Dec 2026.
+
+- GST Council, "GST on Education Services" flyer: training by private coaching institutes is not exempt; education services under heading 9992 at 18% (9% CGST + 9% SGST), gstcouncil.gov.in (PDF), checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
 
 
 
@@ -55237,6 +55795,14 @@ Plan band karne par mere students aur data ka kya hoga?Plan chalte hue content a
 
 ## Sources
 
+
+- Google, Play Console Help, "Get started with Play Console": "There is a US$25 one-time registration fee", support.google.com/googleplay, checked 4 Dec 2026.
+
+- Apple Developer, "Program enrollment": "The Apple Developer Program annual fee is 99 USD", developer.apple.com/support/enrollment, checked 4 Dec 2026.
+
+- Razorpay, "Payment Gateway Pricing": standard per-transaction payment gateway fees, razorpay.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 
@@ -55663,6 +56229,14 @@ AllCoaching aur baaki coaching apps me sabse bada structural difference kya hai?
 
 ## Sources
 
+
+- Classplus, pricing page (Classplus Plan ₹29,999 for 1 year, ₹39,999 for 2 years), classplusapp.com/new-web, checked 4 Dec 2026.
+
+- Teachmint, website (no published price; leads with Teachmint X), teachmint.com, checked 4 Dec 2026.
+
+- Graphy, pricing page (plans shown by country), graphy.com/pricing, checked 4 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
 
 
 

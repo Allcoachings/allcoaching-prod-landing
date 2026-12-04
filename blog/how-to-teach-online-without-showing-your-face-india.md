@@ -219,6 +219,12 @@ For many educators in India, faceless teaching is one of the best ways to earn f
 
 ## Sources
 
+1. YouTube Help, "YouTube Partner Program overview & eligibility" (1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days), [support.google.com/youtube/answer/72851](https://support.google.com/youtube/answer/72851), checked 4 Dec 2026.
+2. YouTube Help, "YouTube partner earnings overview" (creators receive 55% of net revenue from Watch Page ads), [support.google.com/youtube/answer/72902](https://support.google.com/youtube/answer/72902), checked 4 Dec 2026.
+3. Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, [pib.gov.in](https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962), checked 4 Dec 2026.
+4. Razorpay Docs, Settlements FAQs (standard settlement cycle is T+2 working days), [razorpay.com/docs/payments/settlements/faqs](https://razorpay.com/docs/payments/settlements/faqs/), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

@@ -49,7 +49,7 @@
    "id": "what-died",
    "h2": "What died — the burn-for-growth super app.",
    "toc": "What actually died — the burn-for-growth super app",
-   "html": "<p>What died was a precise model: the venture-funded super app that tried to teach everything to everyone and grew by spending capital faster than it earned revenue. As widely reported, Byju's — once valued at around <strong>22 billion dollars at its peak</strong> — was written down to a fraction of that and fell into insolvency proceedings. The cause was not a lack of students or a lack of demand; it was <strong>unit economics</strong>. When a business spends more to acquire and serve each student than that student ever pays, it does not have a small problem that scale will fix — it has a hole that scale makes deeper. Every new student lost a little more money, and only continuous fresh capital kept the lights on.</p>\n      {{fig:_library/dashboard|AllCoaching studio home with the revenue-over-time chart open: what students paid each day, before AllCoaching's fee, GST and gateway charges|Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.}}\n      <p>That model worked only as long as capital was cheap and patient. The moment funding tightened, a company that did not work at the level of a single student could not survive at the level of millions. The aggressive marketing, the hard-sell distribution, the everything-app sprawl — these were symptoms of a deeper flaw: <strong>the business was financed by investors, not by customers.</strong> A teaching business funded by the students it serves has discipline built in; a teaching business funded by the next round does not, until the rounds stop. The market has now relearned an old truth — that a company must eventually make money on what it sells — and the super app was the most expensive lesson.</p>\n      <div class=\"v3-box\"><p class=\"l\">The fatal pattern, in one line</p><p>Raise huge capital → spend heavily to acquire students → lose money on each one → bet scale fixes it → run out of capital before it does. The model was never about teaching; it was about growth that teaching could not pay for.</p></div>"
+   "html": "<p>What died was a precise model: the venture-funded super app that tried to teach everything to everyone and grew by spending capital faster than it earned revenue. As widely reported, Byju's — once <strong>India's most valuable edtech startup</strong> — was written down to a fraction of its peak valuation and fell into insolvency proceedings. The cause was not a lack of students or a lack of demand; it was <strong>unit economics</strong>. When a business spends more to acquire and serve each student than that student ever pays, it does not have a small problem that scale will fix — it has a hole that scale makes deeper. Every new student lost a little more money, and only continuous fresh capital kept the lights on.</p>\n      {{fig:_library/dashboard|AllCoaching studio home with the revenue-over-time chart open: what students paid each day, before AllCoaching's fee, GST and gateway charges|Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.}}\n      <p>That model worked only as long as capital was cheap and patient. The moment funding tightened, a company that did not work at the level of a single student could not survive at the level of millions. The aggressive marketing, the hard-sell distribution, the everything-app sprawl — these were symptoms of a deeper flaw: <strong>the business was financed by investors, not by customers.</strong> A teaching business funded by the students it serves has discipline built in; a teaching business funded by the next round does not, until the rounds stop. The market has now relearned an old truth — that a company must eventually make money on what it sells — and the super app was the most expensive lesson.</p>\n      <div class=\"v3-box\"><p class=\"l\">The fatal pattern, in one line</p><p>Raise huge capital → spend heavily to acquire students → lose money on each one → bet scale fixes it → run out of capital before it does. The model was never about teaching; it was about growth that teaching could not pay for.</p></div>"
   },
   {
    "id": "what-survived",
@@ -101,7 +101,7 @@
   ],
   [
    "Why did Byju's collapse?",
-   "As widely reported, Byju's — once India's most valuable edtech startup, valued at around 22 billion dollars at its peak — collapsed into insolvency proceedings after its valuation was written down to a fraction of that. The structural cause was unit economics : a model built on raising large capital and spending heavily on marketing and aggressive sales to acquire students, where the cost of getting and serving a student outran what the student paid. When cheap capital ended, a business that did not work at the level of a single student could not survive at scale."
+   "As widely reported, Byju's — once India's most valuable edtech startup — collapsed into insolvency proceedings after its valuation was written down to a fraction of its peak. The structural cause was unit economics : a model built on raising large capital and spending heavily on marketing and aggressive sales to acquire students, where the cost of getting and serving a student outran what the student paid. When cheap capital ended, a business that did not work at the level of a single student could not survive at scale."
   ],
   [
    "What is replacing the big edtech companies?",
@@ -178,8 +178,18 @@
    "Education built around a named, trusted individual educator rather than a faceless brand. <strong>It aligns with how students actually choose — by trusting a teacher</strong> — and is the organising principle of the independent-educator era."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Insolvency and Bankruptcy Board of India, corporate process orders for Think and Learn Private Limited (Byju's), including the NCLT Bengaluru order of 16 July 2024 admitting it into insolvency and later court orders, <a href=\"https://ibbi.gov.in/claims/order-process/U80903KA2011PTC061427\" target=\"_blank\" rel=\"noopener nofollow\">ibbi.gov.in/claims/order-process</a>, checked 4 Dec 2026.",
+  "IBEF, \"Education Sector in India\": \"India's edtech space is in a new era where the emphasis is more on usage than funding expansion\", <a href=\"https://www.ibef.org/industry/education-sector-india\" target=\"_blank\" rel=\"noopener nofollow\">ibef.org/industry/education-sector-india</a>, checked 4 Dec 2026.",
+  "Razorpay, \"Payment Gateway Pricing\": standard per-transaction payment gateway fees, <a href=\"https://razorpay.com/pricing/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/pricing</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://ibbi.gov.in/claims/order-process/U80903KA2011PTC061427",
+  "https://www.ibef.org/industry/education-sector-india",
+  "https://razorpay.com/pricing/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Educational technology",

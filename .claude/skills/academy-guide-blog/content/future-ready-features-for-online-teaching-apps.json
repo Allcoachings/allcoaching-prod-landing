@@ -150,8 +150,20 @@
    "Downloading student and payment records so you can move platforms without losing them."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Play Console Help, \"Get started with Play Console\" (US$25 one-time registration fee), <a href=\"https://support.google.com/googleplay/android-developer/answer/6112435?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/googleplay</a>, checked 4 Dec 2026.",
+  "Apple Developer, \"Enrollment\" (Apple Developer Program, 99 USD per membership year), <a href=\"https://developer.apple.com/programs/enroll/\" target=\"_blank\" rel=\"noopener nofollow\">developer.apple.com/programs/enroll</a>, checked 4 Dec 2026.",
+  "YouTube Help, \"Get started with live streaming\", <a href=\"https://support.google.com/youtube/answer/2474026?hl=en\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/youtube</a>, checked 4 Dec 2026.",
+  "Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), <a href=\"https://razorpay.com/pricing/\" target=\"_blank\" rel=\"noopener nofollow\">razorpay.com/pricing</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en",
+  "https://developer.apple.com/programs/enroll/",
+  "https://support.google.com/youtube/answer/2474026?hl=en",
+  "https://razorpay.com/pricing/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [],
  "mentions": [],
  "related": [

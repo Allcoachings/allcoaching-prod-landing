@@ -240,6 +240,11 @@ Generic positioning ("sab padha sakta hu"), "pehle laptop aur studio" wali soch,
 
 ## Sources
 
+1. YouTube Help, "YouTube Partner Program overview & eligibility" (1,000 subscribers plus watch-hour or Shorts-view thresholds), [support.google.com/youtube](https://support.google.com/youtube/answer/72851?hl=en), checked 4 Dec 2026.
+2. Central Board of Indirect Taxes and Customs, "GST: An Update" (registration threshold of ₹20 lakh for service providers, ₹10 lakh in special-category states), [cbic-gst.gov.in](https://cbic-gst.gov.in/pdf/01052019-GST-An-Update.pdf), checked 4 Dec 2026.
+3. Razorpay, payment gateway pricing (gateway charges are separate from any platform plan), [razorpay.com/pricing](https://razorpay.com/pricing/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

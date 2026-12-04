@@ -178,8 +178,16 @@
    "The ongoing loss of students or subscribers over time. <strong>High churn forces an educator onto a treadmill of replacing lost students</strong>, which is far more expensive than retaining them."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "Katy Jordan, \"Massive open online course completion rates revisited: Assessment, length and attrition\", International Review of Research in Open and Distributed Learning 16(3), 2015 (median completion 12.6% across 221 MOOCs; longer courses complete less), <a href=\"https://www.irrodl.org/index.php/irrodl/article/view/2112\" target=\"_blank\" rel=\"noopener nofollow\">irrodl.org</a>, checked 4 Dec 2026.",
+  "Justin Reich and José A. Ruipérez-Valiente, \"The MOOC pivot\", Science 363(6423), 2019 (HarvardX and MITx data: low completion rates have not improved over six years), author manuscript, <a href=\"https://dspace.mit.edu/handle/1721.1/136215\" target=\"_blank\" rel=\"noopener nofollow\">dspace.mit.edu</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://www.irrodl.org/index.php/irrodl/article/view/2112",
+  "https://dspace.mit.edu/handle/1721.1/136215",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Student retention",

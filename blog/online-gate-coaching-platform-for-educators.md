@@ -204,6 +204,12 @@ The studio is created in a few clicks; a sellable start is realistically a weeke
 
 ## Sources
 
+1. GATE 2026, IIT Guwahati, official site: 30 test papers, organised by IISc and the IITs for the National Coordination Board, score valid for three years, [gate2026.iitg.ac.in](https://gate2026.iitg.ac.in/), checked 4 Dec 2026.
+2. GATE 2026, IIT Guwahati, question paper pattern: MCQ, MSQ and NAT questions, negative marking only for MCQs, [gate2026.iitg.ac.in](https://gate2026.iitg.ac.in/question-paper-pattern.html), checked 4 Dec 2026.
+3. GATE 2026, IIT Guwahati, FAQs: on-screen virtual scientific calculator and three-year scorecard validity, [gate2026.iitg.ac.in](https://gate2026.iitg.ac.in/faqs.html), checked 4 Dec 2026.
+4. GATE 2026, IIT Guwahati, opportunities: PSUs that use GATE scores in recruitment, [gate2026.iitg.ac.in](https://gate2026.iitg.ac.in/opportunities.html), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

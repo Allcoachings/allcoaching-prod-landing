@@ -242,6 +242,13 @@ It should. On AllCoaching, even the Starter plan is white-labeled — your name,
 
 ## Sources
 
+1. Uttar Pradesh Public Service Commission (UPPSC), Prayagraj, official website: state recruitment examinations and notices, [uppsc.up.nic.in](https://uppsc.up.nic.in/), checked 4 Dec 2026.
+2. Bihar Public Service Commission (BPSC), official website: state recruitment examinations and notices, [bpsc.bihar.gov.in](https://bpsc.bihar.gov.in/), checked 4 Dec 2026.
+3. Maharashtra Public Service Commission (MPSC), official website: state recruitment examinations and notices, [mpsc.gov.in](https://mpsc.gov.in/), checked 4 Dec 2026.
+4. Tamil Nadu Public Service Commission (TNPSC), official website: role, functions and constitutional provisions of a state commission, [tnpsc.gov.in](https://www.tnpsc.gov.in/), checked 4 Dec 2026.
+5. Union Public Service Commission, official website: the national Civil Services Examination, separate from the state commissions, [upsc.gov.in](https://upsc.gov.in/), checked 4 Dec 2026.
+6. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

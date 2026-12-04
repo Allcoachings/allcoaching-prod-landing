@@ -204,6 +204,11 @@ The studio is set up in a few clicks; a sellable start is realistically a weeken
 
 ## Sources
 
+1. Consortium of National Law Universities, CLAT 2027 UG syllabus: passage-based paper, five subjects, 120 questions, 0.25 negative marking, no prior legal knowledge needed, [consortiumofnlus.ac.in/clat-2027](https://consortiumofnlus.ac.in/clat-2027/ug-syllabus.html), checked 4 Dec 2026.
+2. Consortium of National Law Universities, CLAT 2027 UG question paper format and section weightage, [consortiumofnlus.ac.in/clat-2027](https://consortiumofnlus.ac.in/clat-2027/ug-question-format.html), checked 4 Dec 2026.
+3. Consortium of National Law Universities, CLAT 2027 press release, 22 July 2026, [consortiumofnlus.ac.in](https://consortiumofnlus.ac.in/clat-2027/notifications/Press_Release_CLAT_2027.pdf), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

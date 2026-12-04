@@ -202,6 +202,11 @@ The best section to specialise in is the one where your expertise is strongest a
 
 ## Sources
 
+1. National Testing Agency, CUET (UG) introduction (scores used for undergraduate admission in central, state, deemed and private universities), [cuet.nta.nic.in](https://cuet.nta.nic.in/about-department/introduction/), checked 4 Dec 2026.
+2. National Testing Agency, CUET (UG) 2026 Information Bulletin (computer-based test; 13 languages, 23 domain-specific subjects and a General Aptitude Test), [cdnbbsr.s3waas.gov.in (NTA PDF)](https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf), checked 4 Dec 2026.
+3. National Testing Agency, CUET (UG) 2026 participating universities (central, state, deemed and private universities and other institutions), [cuet.nta.nic.in/participating-universities](https://cuet.nta.nic.in/participating-universities/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

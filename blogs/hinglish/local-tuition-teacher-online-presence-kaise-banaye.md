@@ -245,6 +245,11 @@ Teen cheezein matter karti hain: clear aur specific content (subject plus area p
 
 ## Sources
 
+1. Google, "Business Profile" (free profile on Google Search and Maps), [google.com/business](https://www.google.com/business/), checked 4 Dec 2026.
+2. Google Business Profile Help, "Tips to improve your local ranking on Google" (relevance, distance, prominence), [support.google.com/business](https://support.google.com/business/answer/7091), checked 4 Dec 2026.
+3. WhatsApp Business, business app features (catalog, away messages, quick replies), [whatsappbusiness.com](https://whatsappbusiness.com/products/business-app-features/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

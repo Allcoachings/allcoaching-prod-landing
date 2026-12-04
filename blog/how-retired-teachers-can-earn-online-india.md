@@ -25,7 +25,7 @@ The classroom asked for your body — the commute, the standing, the crowd. Onli
 
 ## Experience is the asset.
 
-A retired teacher in India can earn a real second income online in 2026 by doing the one thing a whole career prepared them to do — teach a subject well — without a classroom, a commute, or a single rupee of investment. The instinctive worry is "who wants to learn from a retired teacher, and how would I even start?" — and both halves of that worry are backwards. The thing you spent decades building — the exact knowledge of where students stumble, the patience to explain it three different ways, the reputation students' parents remember — is precisely the asset that online teaching rewards most, and it is worth more, not less, now that it is finished being built.
+A retired teacher in India can earn a real second income online in 2026 by doing the one thing a whole career prepared them to do — teach a subject well — without a classroom, a commute, or a big upfront investment. The instinctive worry is "who wants to learn from a retired teacher, and how would I even start?" — and both halves of that worry are backwards. The thing you spent decades building — the exact knowledge of where students stumble, the patience to explain it three different ways, the reputation students' parents remember — is precisely the asset that online teaching rewards most, and it is worth more, not less, now that it is finished being built.
 
 Consider what actually made you a good teacher, and notice how little of it was the room. It was not the blackboard or the bell; it was the judgement earned over years — knowing that this concept always confuses students here, that this exam question is really testing that, that a nervous child needs reassurance before rigour. **That judgement is the product, and retirement did not take it; it perfected it.** What retirement did take was the tiring part — the travel, the standing, the crowd, the timetable — and online teaching lets you keep the valuable half while shedding the exhausting half. Across the educators who start this way, the pattern is clear: the retired teacher does not compete on energy or trend-chasing; they win on the one thing a lifetime built and a newcomer cannot buy — trust earned through experience.
 
@@ -49,9 +49,9 @@ Two instincts to resist, both born of modesty. The first is "my subject is too b
 
 ## How to start — no tech needed.
 
-Starting costs little and needs no technical background — and this is the point most retired teachers get wrong before they begin, assuming a website, software or a computer expert is required. None of it is. The whole setup is doable from a phone in an afternoon: create a branded studio under your own name, record a lesson the way you would record a video message for family, set a price, and share a link. There is no website to build, no software to buy, no code, and no fee. If you can make a WhatsApp video call and receive a UPI payment, you already have every skill this needs.
+Starting costs little and needs no technical background — and this is the point most retired teachers get wrong before they begin, assuming a website, software or a computer expert is required. None of it is. The whole setup is doable from a phone in an afternoon: create a branded studio under your own name, record a lesson the way you would record a video message for family, set a price, and share a link. There is no website to build, no software to install and no code; you pay one plan, after a 7-day free trial. If you can make a WhatsApp video call and receive a UPI payment, you already have every skill this needs.
 
-The reason it is this simple is that the entire infrastructure a teaching business once required — an app, video hosting, a payment system, a way to be found — is now provided free by educator platforms. On AllCoaching there is no setup fee; you set up in a few clicks, and you pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keeping 90% or 100% with the money arriving in your own bank by UPI. This means a retired teacher risks nothing to begin — if no one buys, you have paid nothing; when they do, the rest is yours. And you never handle cash, chase agents, or deal with middlemen, which for many retirees is itself a relief. The honest starting playbook for any educator is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
+The reason it is this simple is that the entire infrastructure a teaching business once required — an app, video hosting, a payment system, a way to be found — now comes in one plan from educator platforms. On AllCoaching there is no setup fee; you set up in a few clicks, and you pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keeping 90% or 100% with the money arriving in your own bank by UPI. This means a retired teacher can try it first: the 7-day free trial needs no card, and after that the plan is the only fixed cost. And you never handle cash, chase agents, or deal with middlemen, which for many retirees is itself a relief. The honest starting playbook for any educator is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
 
 Question Often Asked
 
@@ -78,13 +78,13 @@ The whole path, as six unhurried steps you can start whenever you wish:
 Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
 
 1. **Choose the subject you taught best** Pick the one topic, class or exam students always came to you for. Your depth there is the asset — you do not need to teach everything, only the thing you know deepest.
-2. **Set up your own branded studio** Create a studio and app under your own name — no website, no money, no tech background. This becomes the home of your courses, students and payments.
+2. **Set up your own branded studio** Create a studio and app under your own name — no website to build, no developer, no tech background. This becomes the home of your courses, students and payments.
 3. **Record a signature course at your pace** Record your best topic once, in short calm lessons on your own schedule. It then sells again and again without you being live — the calm base of your income.
 4. **Add a small live batch or test series (optional)** If you want student contact, add a doubt session a few times a week or a ranked test series. Extras for those who want them — the recorded course alone can earn.
 5. **Price fairly and take UPI payments** Set a fair price and accept UPI straight to your bank — no cash, no agents, no middlemen.
 6. **Reach students through your own circle** Share free lessons with former students, parents and WhatsApp groups; a marketplace listing is only an extra. State your experience plainly; reviews bring the next students.
 
-Not one of these steps needs money, a website, or a young person's energy. Each can be done from the phone in your hand, at whatever pace suits you — and together they turn a career of teaching into an income that keeps giving back.
+None of these steps needs a developer, a website build, or a young person's energy. Each can be done from the phone in your hand, at whatever pace suits you — and together they turn a career of teaching into an income that keeps giving back.
 
 ## The verdict.
 
@@ -203,6 +203,11 @@ Yes — this is the biggest advantage of the recorded-course model for a retired
 For many retired teachers, online teaching is one of the best second-income options available, because it pays for experience they already have, costs little to start, is far less tiring than a classroom, and can be done at their own pace from home. It keeps a lifetime of expertise in use, provides a dignified supplement to a pension, and lets the educator keep the great majority of what they earn. Unlike most retirement income ideas, it is not a scheme or an investment risk — it is genuine teaching, paid fairly, on the retiree's own terms.
 
 ## Sources
+
+1. Razorpay Docs, "About Payment Links" (share a payment link with customers), [razorpay.com/docs](https://razorpay.com/docs/payments/payment-links/), checked 4 Dec 2026.
+2. Razorpay Docs, Settlements (payments settled to your bank account on a settlement cycle), [razorpay.com/docs](https://razorpay.com/docs/payments/settlements/), checked 4 Dec 2026.
+3. Razorpay, payment gateway pricing (standard 2% per domestic transaction), [razorpay.com/pricing](https://razorpay.com/pricing/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

@@ -242,6 +242,11 @@ Signup aur studio setup kuch clicks me ho jaata hai; app store par app Google/Ap
 
 ## Sources
 
+1. Razorpay Docs, "About Payment Methods": checkout accepts UPI, cards, netbanking and EMI, [razorpay.com/docs/payments/payment-methods](https://razorpay.com/docs/payments/payment-methods/), checked 4 Dec 2026.
+2. Google, Play Console Help, "Get started with Play Console": "There is a US$25 one-time registration fee", [support.google.com/googleplay](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en), checked 4 Dec 2026.
+3. Apple Developer, "App Review Guidelines" (apps are reviewed before release on the App Store), [developer.apple.com/app-store/review/guidelines](https://developer.apple.com/app-store/review/guidelines/), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

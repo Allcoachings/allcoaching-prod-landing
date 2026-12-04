@@ -242,6 +242,12 @@ Signup aur studio setup kuch clicks me ho jaata hai; app store par app Google/Ap
 
 ## Sources
 
+1. Central Board of Secondary Education, official website (Class X and XII board examinations), [cbse.gov.in](https://www.cbse.gov.in/), checked 4 Dec 2026.
+2. Google, Play Console Help, "Get started with Play Console" (your own developer account, US$25 one-time registration fee), [support.google.com/googleplay/android-developer](https://support.google.com/googleplay/android-developer/answer/6112435), checked 4 Dec 2026.
+3. Apple, App Review (apps are reviewed before they appear on the App Store), [developer.apple.com/distribute/app-review](https://developer.apple.com/distribute/app-review/), checked 4 Dec 2026.
+4. Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, [pib.gov.in](https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962), checked 4 Dec 2026.
+5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
+
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 
 Founder & CEO, AllCoaching

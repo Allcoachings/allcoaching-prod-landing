@@ -33,7 +33,7 @@ Across the exam coaches we have watched go independent on AllCoaching, the bank-
 
 ## Why a sectional specialist wins.
 
-The bank-exam aspirant pool is one of the largest and most repeat-heavy in Indian competitive exams: [IBPS](https://www.ibps.in/) and [SBI](https://sbi.co.in/) recruitment cycles draw applicants in the tens of lakhs each year, across PO, clerk and specialist posts, with RRB adding regional volume on top. Crucially, these aspirants attempt multiple exams in a season and re-attempt across years — which means a coach who earns their trust once has a relationship that recurs, not a one-time sale. **The demand is not the problem; it never was. Distribution and a sellable product are.**
+The bank-exam aspirant pool is one of the largest and most repeat-heavy in Indian competitive exams: [IBPS](https://www.ibps.in/) and [SBI](https://sbi.co.in/) recruitment cycles draw very large applicant pools each year, across PO, clerk and specialist posts, with RRB adding regional volume on top. Crucially, these aspirants attempt multiple exams in a season and re-attempt across years — which means a coach who earns their trust once has a relationship that recurs, not a one-time sale. **The demand is not the problem; it never was. Distribution and a sellable product are.**
 
 Against that demand, the large aggregators compete on breadth — thousands of tests across every exam. That is precisely the opening for an independent coach: **an aspirant struggling with reasoning speed does not want a catalogue of ten thousand tests; they want the coach whose reasoning shortcuts actually work for them.** Depth and identity beat breadth and anonymity in a market where selection turns on a few marks and trust runs person-to-person. A sectional specialist — the coach known for cracking quantitative aptitude, or for banking-awareness accuracy — is a sharper purchase for a serious aspirant than a generic pass. The general form of this niche-depth argument is in [the best app for state-PSC coaching educators](https://allcoaching.in/blog/best-app-for-state-psc-coaching-educators).
 
@@ -203,6 +203,11 @@ Yes — the same studio runs sectional mocks, live strategy classes and a rollin
 The studio is set up in a few clicks; a first sellable sectional series is realistically a weekend of work — mostly loading questions you already use in class and writing solutions. The recommended sequence is to publish one full sectional mock free as proof of quality, then price the series, then share it and switch on your marketplace listing, and add the current-affairs module and a live session once the series is selling. Because every plan starts with a 7-day free trial, you can build and publish before paying anything.
 
 ## Sources
+
+1. Institute of Banking Personnel Selection, CRP PO/MT-XVI detailed notification: separately timed tests, cut-off in each test, 0.25 penalty for wrong answers and a descriptive paper, [ibps.in/wp-content/uploads](https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf), checked 4 Dec 2026.
+2. Institute of Banking Personnel Selection, official site for the common recruitment processes (PO/MT, clerks, RRBs), [ibps.in](https://www.ibps.in/), checked 4 Dec 2026.
+3. State Bank of India, Probationary Officers careers page: main exam with objective tests and an online descriptive test, [sbi.bank.in/web/careers](https://sbi.bank.in/web/careers/probationary-officers), checked 4 Dec 2026.
+4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

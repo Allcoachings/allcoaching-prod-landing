@@ -163,8 +163,20 @@
    "The share of each sale an educator keeps after the platform fee. <strong>On AllCoaching the keep-rate is 90% on yearly Starter or 100% on monthly plans</strong>, with the 10% yearly-Starter platform fee charged only on paid sales."
   ]
  ],
- "references": [],
- "citations": [],
+ "references": [
+  "YouTube, \"How YouTube search works\", <a href=\"https://www.youtube.com/howyoutubeworks/product-features/search/\" target=\"_blank\" rel=\"noopener nofollow\">youtube.com/howyoutubeworks</a>, checked 4 Dec 2026.",
+  "Google Business Profile Help, \"Get started with Google Business Profile\", <a href=\"https://support.google.com/business/answer/3038063\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/business</a>, checked 4 Dec 2026.",
+  "Google Play Console Help, developer account registration (US$25 one-time fee), <a href=\"https://support.google.com/googleplay/android-developer/answer/6112435\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/googleplay</a>, checked 4 Dec 2026.",
+  "Apple, Apple Developer Program (US$99 annual membership), <a href=\"https://developer.apple.com/programs/\" target=\"_blank\" rel=\"noopener nofollow\">developer.apple.com/programs</a>, checked 4 Dec 2026.",
+  "AllCoaching pricing, <a href=\"/pricing\">allcoaching.in/pricing</a>."
+ ],
+ "citations": [
+  "https://www.youtube.com/howyoutubeworks/product-features/search/",
+  "https://support.google.com/business/answer/3038063",
+  "https://support.google.com/googleplay/android-developer/answer/6112435",
+  "https://developer.apple.com/programs/",
+  "https://allcoaching.in/pricing"
+ ],
  "about": [
   {
    "name": "Mobile app",
