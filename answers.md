@@ -952,3 +952,177 @@ URL: https://allcoaching.in/answers/nda-defence-coaching-online-batches
 **Can we sell NDA and CDS batches separately?** Yes. Each batch or test series is its own course with its own price; bundle them, or add a discount code for students who buy both.
 
 **What if we stop after a year?** The academy goes offline at the end of the paid period and you get 30 days to export content and data or come back. Yearly plans have no refund for unused months.
+
+## I teach NEET Biology at a coaching in Kota. How do I start an online batch and app under my own name?
+
+URL: https://allcoaching.in/answers/kota-neet-faculty-own-online-batch
+
+**Short answer:** Start on AllCoaching's yearly Starter plan: ₹6,999 a year plus a 10% fee per sale. You set up an academy in your own name with your own domain and Android app, upload recorded lectures and NEET-pattern tests, and take live doubt classes on YouTube Live or Zoom. At ₹2 lakh of first-year sales (illustrative) the platform costs ₹26,999 a year before GST. AllCoaching is software for your own academy: it is not a Kota coaching and it does not send you students.
+
+- **Pick:** Yearly Starter (₹6,999 a year + 10% per sale · 1 seat)
+- **Cost at ₹2 lakh of sales:** ₹26,999 a year (Illustrative, before GST)
+- **Move up when:** Sales pass ~₹2.4 lakh (Yearly Growth then costs less and adds iOS)
+
+**Not the fit when:**
+
+- Your agreement with the institute limits private teaching. Read your contract with the coaching before you announce a batch. The software cannot settle that for you.
+- You want students handed to you. AllCoaching is not a coaching centre and not a student marketplace. Your first buyers come from your own YouTube, Instagram, Telegram and past students.
+- You will keep teaching only in the classroom. If you have no plan to sell online, you do not need an academy platform.
+- Your students need an iPhone app from day one. Yearly Starter has the Android app only. Yearly Growth, at ₹12,999 + 7.5% per sale, adds your own iOS app after 30 days.
+
+**Also asked as:** "How can a Kota NEET teacher start an online batch under their own name?" · "Platform for a Kota faculty to sell own NEET lectures and tests" · "Kota me NEET padhata hu, apne naam se online batch aur app kaise shuru karu?" · "कोटा में NEET पढ़ाता हूँ, अपने नाम से ऑनलाइन बैच और ऐप कैसे शुरू करूँ?" · "Own app for NEET online classes for a teacher in Kota, which plan?"
+
+**Can I start while I still teach at the institute?** That depends on your agreement with the institute, not on the software. Read your contract first. The studio itself has no rule about it.
+
+**Do I need a team to run it?** No. Yearly Starter has one seat, for you. When you add an assistant or a second teacher, yearly Growth has 3 seats.
+
+**Can students outside Kota join?** Yes. Your academy is online, so students anywhere in India can buy on your website or Android app and pay by UPI or card through Razorpay.
+
+**How do I take doubt classes?** Run unlimited live classes on YouTube Live or Zoom from your academy, or use the built-in live classroom, which has 5 hours a month on yearly Starter.
+
+**When does the money reach me?** Student payments settle to your bank on Razorpay's cycle, usually T+2 days, with instant settlement available. On yearly Starter the 10% platform fee is taken per sale; gateway charges are separate.
+
+## We run offline SSC and railway batches in Patna, mostly in Hindi medium. How do we take these batches online, and which plan?
+
+URL: https://allcoaching.in/answers/patna-ssc-railway-coaching-offline-to-online
+
+**Short answer:** Use AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, which gives the owner and two teachers their own logins. Run each offline batch as an online batch with live classes on YouTube Live or Zoom, recordings, attendance and computer-based mocks like the real SSC and RRB exams. At ₹3 lakh of online sales in the first year (illustrative) the platform costs ₹35,499 before GST. Fees you collect in cash at the centre stay outside the platform.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Cost at ₹3 lakh online:** ₹35,499 a year (Illustrative, before GST)
+- **Move up when:** Online sales pass ~₹4.7 lakh (Monthly Starter (0%, 5 seats) then costs less)
+
+**Not the fit when:**
+
+- You will stay classroom-only. If you have no plan to teach or sell online, a fee register and an attendance sheet may be all you need.
+- You want online students found for you. AllCoaching is software for your own academy, not a Patna coaching or a student marketplace. Your offline students and your own channels are where it starts.
+- You want daily classes inside the built-in classroom. Yearly Growth has 10 hours a month of it. Daily classes run on YouTube Live or Zoom (unlimited), or on monthly Growth with 50 hours.
+- You need a ready-made SSC or RRB question bank. The studio does not supply questions. Your teachers write them and import them from Word or CSV.
+
+**Also asked as:** "How to take offline SSC coaching batches online in Patna" · "Railway RRB coaching app for an offline institute in Bihar" · "Patna me SSC aur railway ki offline coaching hai, online kaise le jaayein?" · "पटना में SSC और रेलवे की ऑफलाइन कोचिंग को ऑनलाइन कैसे करें?" · "Platform for Hindi-medium SSC batches with live classes and mock tests"
+
+**Do we have to stop the offline batches?** No. Keep the classroom batches and add an online batch for students who cannot come to the centre. Both can use the same notes and tests.
+
+**Can our teachers teach in Hindi?** Yes. Live classes, recordings, PDFs and test questions can be in Hindi (Devanagari) or English. Import one full Hindi paper from Word in the 7-day free trial to check it.
+
+**Can students pay a monthly fee online?** Yes. Students pay by UPI or card through Razorpay, the studio sends automatic fee reminders, and access expires when the paid period ends.
+
+**Will students need a new app?** Your academy works on its own website and on your own Android app, published on your own Google Play Console (US$25 once, paid to Google). Students install it once.
+
+**What does the 7.5% apply to?** Only to sales made through your academy. Fees collected in cash at the centre are not on the platform, so no fee is charged on them.
+
+## We run a UPSC coaching in Mukherjee Nagar with eight faculty. How do we get our own app with a test series under our brand?
+
+URL: https://allcoaching.in/answers/delhi-upsc-coaching-own-app-test-series
+
+**Short answer:** Take AllCoaching on the monthly Growth plan: ₹5,999 a month at 0% commission. It gives 10 team seats, your own Android app and, after 30 days, your own iOS app, both under your institute's name. Prelims GS and CSAT mocks run with rank, percentile and negative marking; mains answer writing runs alongside as watermarked PDFs that your faculty evaluate. At ₹18 lakh of yearly sales (illustrative) the platform costs ₹71,988 a year before GST.
+
+- **Pick:** Monthly Growth (₹5,999 a month · 0% · 10 seats)
+- **Cost for a year:** ₹71,988 (Before GST, at any sales level)
+- **Move up when:** Team passes 10, or you want 4K (Monthly Pro: ₹7,999 a month, 20 seats)
+
+**Not the fit when:**
+
+- Your main product is evaluated mains copies. The test engine auto-grades objective papers. Checking descriptive answers stays with your evaluators, outside the studio.
+- You want walk-in students found for you. AllCoaching is software for your own academy, not a Delhi coaching or a student marketplace.
+- You want an agency-style app with custom features. Your team sets up the studio itself. It does not build one-off features for one institute.
+- You teach only in classrooms and will not sell online. Then you do not need an online academy yet.
+
+**Also asked as:** "UPSC coaching in Delhi wants its own app with a test series" · "Own branded app for an Old Rajinder Nagar IAS coaching" · "Mukherjee Nagar me UPSC coaching hai, apna app aur test series kaise banayein?" · "दिल्ली की UPSC कोचिंग के लिए अपना ऐप और टेस्ट सीरीज़ कैसे बनाएं?" · "Platform for an IAS coaching with prelims mocks and an iOS app"
+
+**Can students write mains answers in the app?** Not inside the test engine, which auto-grades objective questions. Share the question and model answer as PDFs and collect and evaluate copies the way your faculty do now.
+
+**Can we run a Hindi-medium batch too?** Yes. Hindi-medium and English-medium courses sit side by side, each with its own price, notes and mocks.
+
+**Can we publish a toppers list from a mock?** Yes. The leaderboard shows the toppers in the app, and you can export ranks as CSV after any test.
+
+**Can students outside Delhi take our mocks?** Yes. The academy is online, so aspirants anywhere can buy and take your mocks on your website or in your app.
+
+**What happens if we stop later?** Your academy goes offline at the end of the paid period, and you get 30 days to export your content and data or come back. After that, uploaded videos are deleted.
+
+## We teach UPPSC in Hindi medium in Prayagraj, the owner and four teachers. How do we sell our classes and tests online under our own name?
+
+URL: https://allcoaching.in/answers/prayagraj-uppsc-hindi-medium-coaching-online
+
+**Short answer:** Take AllCoaching on the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, which seats the owner and four teachers. Sell Hindi-medium GS courses and a prelims test series from your own website and Android app, with mains notes as watermarked PDFs. At ₹4 lakh of yearly sales (illustrative) the platform costs ₹44,999 before GST. AllCoaching is software for your own academy; it does not run a coaching in Prayagraj or send you students.
+
+- **Pick:** Yearly Pro (₹24,999 a year + 5% · 5 seats)
+- **Cost at ₹4 lakh of sales:** ₹44,999 a year (Illustrative, before GST)
+- **Sales above ~₹4.6 lakh:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
+
+**Not the fit when:**
+
+- You want students from Prayagraj sent to you. AllCoaching is software for your own academy, not a coaching centre or a student marketplace.
+- You plan to stay a classroom-only coaching. If you will not teach or sell online, you do not need an academy platform.
+- You want mains copies checked inside the platform. Objective tests are auto-graded; descriptive answers are evaluated by your teachers, outside the test engine.
+- You need a ready-made UPPSC question bank. The studio does not supply questions. Your teachers write them and import them from Word or CSV.
+
+**Also asked as:** "Online platform for a Hindi-medium UPPSC coaching in Prayagraj" · "UP PCS coaching app with Hindi mock tests and notes" · "Prayagraj me UPPSC Hindi medium coaching hai, online kaise padhayein aur bechein?" · "प्रयागराज की हिंदी माध्यम UPPSC कोचिंग को ऑनलाइन कैसे ले जाएं?" · "Allahabad PCS coaching own app and test series, which plan?"
+
+**Will our Hindi questions import correctly?** Yes, if they are typed in Unicode Hindi. Papers in a legacy font such as Kruti Dev show as wrong characters, so convert them first and import one full paper in the 7-day free trial to check.
+
+**Can students outside Prayagraj buy?** Yes. The academy is online, so a student anywhere can buy on your website or Android app and pay by UPI or card.
+
+**Can we add other UP exams on the same academy?** Yes. Courses and tests are unlimited on every plan, so other state exams can sit next to UPPSC, each with its own price.
+
+**Do students get an app in our name?** Yes. Your Android app goes on your own Google Play Console (US$25 once to Google). On Pro, your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
+
+**What if sales pass ₹4.6 lakh?** Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
+
+## We are two teachers in Jaipur selling RAS and REET test series. Which platform suits sales that come in a rush before each exam, and which plan?
+
+URL: https://allcoaching.in/answers/jaipur-ras-reet-coaching-test-series-app
+
+**Short answer:** Take AllCoaching on the monthly Starter plan: ₹3,999 a month at 0% commission. Run RAS and REET as separate test series on your own website and Android app, with timed mocks, rank, percentile and solutions, and keep 100% of each sale before gateway charges. At ₹8 lakh of yearly sales (illustrative) the platform costs ₹47,988 before GST. If your yearly sales stay under about ₹4.7 lakh, yearly Growth costs less.
+
+- **Pick:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
+- **Cost at ₹8 lakh of sales:** ₹47,988 a year (Illustrative, before GST)
+- **Sales under ~₹4.7 lakh:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+
+**Not the fit when:**
+
+- You plan to stop paying between exams. If you stop, the academy goes offline at the end of the paid period and uploaded videos are deleted after 30 days. Keep a plan running all year.
+- You want buyers sent to you. AllCoaching is software for your own academy, not a Jaipur coaching or a student marketplace. Your Telegram, YouTube and past students bring the rush.
+- You run classroom batches only. If you will not sell online, you do not need an academy platform.
+- You want a ready-made RAS or REET question bank. The studio does not supply questions. You write them and import them from Word or CSV.
+
+**Also asked as:** "Test series platform for a RAS and REET coaching in Jaipur" · "Sell REET Level 1 and Level 2 mock tests online under our own brand" · "Jaipur me RAS aur REET ki test series online bechni hai, kaunsa app le?" · "जयपुर में RAS और REET की टेस्ट सीरीज़ ऑनलाइन बेचने के लिए कौन सा प्लेटफॉर्म लें?" · "Rajasthan exam coaching app with mock tests and zero commission"
+
+**Can we sell RAS mains material too?** Yes, as PDF notes and model answers with the student's name as a watermark. The test engine auto-grades objective papers only; mains answers are checked by you.
+
+**Can a REET student buy both levels?** Yes. Level 1 and Level 2 are separate courses; a student can buy either or both, and a coupon can cover the pair.
+
+**Is there a limit on sales in a busy week?** No. No plan has a sales limit. Payments settle to your bank on Razorpay's cycle, usually T+2 days, with instant settlement available.
+
+**Can the tests be in Hindi?** Yes. Questions, options and solutions can be in Hindi (Devanagari) or English. Import one paper from Word in the 7-day free trial to check it.
+
+**Should we take a yearly plan to save in slow months?** Decide from your real yearly sales: under about ₹4.7 lakh, yearly Growth costs less; above it, monthly Starter. To move from monthly to yearly, stop autopay first, then choose yearly.
+
+## I teach CA Foundation in Indore with one assistant. How do I sell my recorded lectures across India, with access that ends after each attempt?
+
+URL: https://allcoaching.in/answers/indore-ca-foundation-faculty-sell-lectures-online
+
+**Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale. It gives you and your assistant your own logins, your own Android app and, after 30 days, your own iOS app. Sell each attempt's lectures as a course with access that expires when you set, played in a DRM player with the student's name as a watermark. At ₹4 lakh of yearly online sales (illustrative) the platform costs ₹42,999 before GST.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · iOS · 3 seats)
+- **Cost at ₹4 lakh of sales:** ₹42,999 a year (Illustrative, before GST)
+- **Sales above ~₹4.8 lakh:** Yearly Pro (₹24,999 a year + 5% · iOS, 4K)
+
+**Not the fit when:**
+
+- Someone else holds the rights to your lectures. If you recorded them for another brand or a distributor, check who owns them before you sell them yourself.
+- You want students found for you outside Indore. AllCoaching is software for your own academy, not a coaching centre or a student marketplace.
+- You only teach the classroom batch. If you will not sell online, you do not need an academy platform.
+- None of your students use iPhones and sales pass ~₹4.7 lakh. Then monthly Starter (₹3,999 a month, 0%, Android app only) costs less.
+
+**Also asked as:** "How can a CA Foundation teacher in Indore sell lectures online across India?" · "Own app for a CA faculty with lecture access per attempt" · "Indore me CA Foundation padhata hu, lectures pure India me online kaise bechu?" · "इंदौर में CA फाउंडेशन पढ़ाता हूँ, रिकॉर्डेड लेक्चर पूरे भारत में ऑनलाइन कैसे बेचूँ?" · "CA coaching platform with DRM and an iOS app, which plan?"
+
+**Can I keep my Indore classroom batch?** Yes. Keep teaching it, and use batches with attendance in the studio for the classroom students if you like.
+
+**Can students watch a sample lecture first?** Yes. Mark a lesson as a free demo; students can watch it without logging in.
+
+**Can I sell MCQ tests along with lectures?** Yes. Objective tests with a timer, negative marking, rank and solutions sit in the same course. Descriptive answers are checked by you, outside the test engine.
+
+**How do students outside Indore pay?** By UPI or card through Razorpay on your website or app. Payments settle to your bank on Razorpay's cycle, usually T+2 days, with instant settlement available.
+
+**What do I need for the iOS app?** An Apple Developer account in your name (US$99 a year, paid to Apple) and 30 days on Growth or Pro. The app is published on your own App Store Connect.

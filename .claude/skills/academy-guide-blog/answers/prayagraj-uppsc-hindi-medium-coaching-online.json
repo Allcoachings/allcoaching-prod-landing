@@ -1,0 +1,166 @@
+{
+  "slug": "prayagraj-uppsc-hindi-medium-coaching-online",
+  "order": 37,
+  "title": "Prayagraj UPPSC Hindi-Medium Coaching: Going Online",
+  "description": "We teach UPPSC in Hindi medium in Prayagraj with five teachers in all. The plan that seats five, what it costs at ₹4 lakh of sales, and the Hindi font check first.",
+  "keywords": [
+    "prayagraj uppsc coaching online",
+    "hindi medium uppsc coaching app",
+    "up pcs coaching online platform",
+    "allahabad pcs coaching own app",
+    "uppsc hindi test series platform"
+  ],
+  "situation": "Prayagraj, Hindi-medium PCS",
+  "question": "We teach UPPSC in Hindi medium in Prayagraj, the owner and four teachers. <b>How do we sell our classes and tests online under our own name?</b>",
+  "who": [
+    "UPPSC (PCS) coaching in Prayagraj",
+    "Owner plus 4 teachers",
+    "Hindi medium",
+    "Students mostly on Android phones"
+  ],
+  "short_answer": "Take AllCoaching on the <b>yearly Pro plan: ₹24,999 a year plus a 5% fee per sale</b>, which seats the owner and four teachers. Sell Hindi-medium GS courses and a prelims test series from your own website and Android app, with mains notes as watermarked PDFs. At ₹4 lakh of yearly sales (illustrative) the platform costs ₹44,999 before GST. AllCoaching is software for your own academy; it does not run a coaching in Prayagraj or send you students.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Pro",
+      "₹24,999 a year + 5% · 5 seats"
+    ],
+    [
+      "Cost at ₹4 lakh of sales",
+      "₹44,999 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Sales above ~₹4.6 lakh",
+      "Monthly Starter",
+      "₹3,999 a month · 0% · 5 seats"
+    ]
+  ],
+  "not_fit": [
+    "<b>You want students from Prayagraj sent to you.</b> AllCoaching is software for your own academy, not a coaching centre or a student marketplace.",
+    "<b>You plan to stay a classroom-only coaching.</b> If you will not teach or sell online, you do not need an academy platform.",
+    "<b>You want mains copies checked inside the platform.</b> Objective tests are auto-graded; descriptive answers are evaluated by your teachers, outside the test engine.",
+    "<b>You need a ready-made UPPSC question bank.</b> The studio does not supply questions. Your teachers write them and import them from Word or CSV."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/pdf-watermark.webp",
+    "alt": "AllCoaching studio PDF upload: preview of a notes PDF with the student's name watermark, category, language and tags, and protection settings for name watermark and blocking copy and print",
+    "caption": "Notes go out as PDFs with the student's name on every page, and copy and print can be blocked in the app."
+  },
+  "why": [
+    [
+      "Built for Hindi medium",
+      "Course pages, PDFs, video titles and test questions can be in Hindi (Devanagari). Type papers in Unicode Hindi; if they are in a legacy font such as Kruti Dev, convert them to Unicode before you import from Word."
+    ],
+    [
+      "Prelims and mains, each in its form",
+      "UPPSC (Uttar Pradesh Public Service Commission) has an objective prelims and a descriptive mains. Prelims mocks run with a timer, negative marking, rank and percentile; mains notes and model answers go out as protected PDFs."
+    ],
+    [
+      "Five people, five logins",
+      "Yearly Pro has 5 seats: the owner and four teachers, each uploading their own subject, with roles that keep reports and settings with the owner."
+    ],
+    [
+      "Lowest cost at your size",
+      "Under about ₹4.6 lakh of yearly sales, yearly Pro costs less than any monthly plan that seats five, and still includes your own iOS app after 30 days and 3 TB of video storage."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": [
+      "Your yearly sales",
+      "Yearly Pro (5%) · 5 seats",
+      "Monthly Starter (0%) · 5 seats",
+      "Monthly Growth (0%) · 10 seats"
+    ],
+    "rows": [
+      [
+        "₹2 lakh",
+        "₹34,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹4 lakh (illustrative)",
+        "₹44,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹6 lakh",
+        "₹54,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹10 lakh",
+        "₹74,999",
+        "₹47,988",
+        "₹71,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 400 students × ₹999 ≈ ₹4 lakh). Yearly Starter (1 seat) and yearly Growth (3 seats) cannot seat five people. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Will our Hindi questions import correctly?",
+      "Yes, if they are typed in Unicode Hindi. Papers in a legacy font such as Kruti Dev show as wrong characters, so convert them first and import one full paper in the 7-day free trial to check."
+    ],
+    [
+      "Can students outside Prayagraj buy?",
+      "Yes. The academy is online, so a student anywhere can buy on your website or Android app and pay by UPI or card."
+    ],
+    [
+      "Can we add other UP exams on the same academy?",
+      "Yes. Courses and tests are unlimited on every plan, so other state exams can sit next to UPPSC, each with its own price."
+    ],
+    [
+      "Do students get an app in our name?",
+      "Yes. Your Android app goes on your own Google Play Console (US$25 once to Google). On Pro, your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple)."
+    ],
+    [
+      "What if sales pass ₹4.6 lakh?",
+      "Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Online platform for a Hindi-medium UPPSC coaching in Prayagraj"
+    ],
+    [
+      "en",
+      "UP PCS coaching app with Hindi mock tests and notes"
+    ],
+    [
+      "en-Latn",
+      "Prayagraj me UPPSC Hindi medium coaching hai, online kaise padhayein aur bechein?"
+    ],
+    [
+      "hi",
+      "प्रयागराज की हिंदी माध्यम UPPSC कोचिंग को ऑनलाइन कैसे ले जाएं?"
+    ],
+    [
+      "en",
+      "Allahabad PCS coaching own app and test series, which plan?"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/best-app-for-state-psc-coaching-educators",
+      "Apps for State PSC coaching"
+    ],
+    [
+      "/blog/separate-teacher-logins-for-coaching-institute",
+      "Separate teacher logins for a coaching institute"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

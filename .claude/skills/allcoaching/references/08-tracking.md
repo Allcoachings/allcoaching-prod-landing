@@ -37,6 +37,9 @@ Values: send ex-GST `value` and a separate `tax`. Dedup Meta browser/CAPI on `ev
 - **P6:** Google Ads enhanced conversions off; Lead needs an order id; add secondary actions "Studio created", "Start trial".
 - **P7:** ex-GST value + `tax` everywhere.
 - **P8:** GA4 scroll at 50/90 only; limit the click tag.
+- **Re-checked 5 Dec 2026 (read-only, ads plan):** P1 still open — the educator dataset still receives events from learn.allcoaching.in, educator academy subdomains/own domains and 680 from localhost; all 10 site-attributed Purchases in 28 days came from student sites, so Purchase cannot be used to optimise or exclude until P1 + the allow-list are done. Lead (182) and StartTrial (79) come only from studio.allcoaching.in and are clean. The "Website visitors" custom audience matches every URL on every host (rebuild it limited to `https://allcoaching.in/`); the "Purchasers" audiences hold students. No Meta campaign is running (last 10 archived); account 1207377554478712 is disabled.
+- **track.js is not loaded on any page** (5 Dec 2026), so `view_pricing`, `cta_signup_click` and `contact_click` never fire; `/` and `/pricing` carry `data-track="join"` with no sender (only `/start` sends). Developer decision.
+- **attribution.js on every page (5 Dec 2026, owner):** the v3 blog builder and the answers builder now add `/assets/attribution.js?v=4` to every page they build; the 163 blog and /answers/ pages that lacked it were swept.
 - Backend: Django CAPI not reaching Meta (`META_CAPI_TOKEN`); a future CAPI must not send student sales as Purchase to the educator dataset.
 
 ## 28-day snapshot (to 2026-10-28, for context only)
@@ -45,6 +48,6 @@ PageView 17,164 · InitiateCheckout 532 · ViewContent 121 · CTAClick 35 · Com
 ## Checklist for any new page, landing page or funnel step
 1. GTM-T3KFKD3G present (via the delayed loader) and no hard-coded pixels.
 2. CTAs carry `data-checkout` / tracked attributes; events match the contract names exactly.
-3. UTMs preserved into checkout (`ac_attribution`).
+3. UTMs preserved into checkout (`ac_attribution`); `/assets/attribution.js?v=4` loaded in the head.
 4. Test in GTM Preview + Meta Test Events with a test code; nothing to production.
 5. Document new events in the developer brief.
