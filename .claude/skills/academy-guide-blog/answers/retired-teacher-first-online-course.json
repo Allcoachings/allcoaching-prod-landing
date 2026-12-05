@@ -1,0 +1,166 @@
+{
+  "slug": "retired-teacher-first-online-course",
+  "order": 24,
+  "title": "Retired Teacher, Not Tech-Savvy: How Do I Teach Online?",
+  "description": "I retired after 30 years of teaching and want to teach one subject online. Which plan, what it costs, how simple the setup is and when not to bother.",
+  "keywords": [
+    "retired teacher teach online",
+    "online teaching for retired teachers india",
+    "simple platform to sell one course",
+    "teach chemistry online after retirement",
+    "easy lms for non technical teacher"
+  ],
+  "situation": "Retired teacher, first course",
+  "question": "I retired after 30 years of teaching Chemistry and I am not good with technology. <b>How do I start teaching one subject online?</b>",
+  "who": [
+    "Retired school or college teacher",
+    "One subject: Class 11–12 Chemistry",
+    "About 30 students in the first year",
+    "At ease with WhatsApp, not with software"
+  ],
+  "short_answer": "Start the 7-day free trial, then take <b>yearly Starter: ₹6,999 a year plus a 10% fee per sale</b>. Record one chapter at a time, upload it, set a price and share the course link on WhatsApp; payment, student login and the app run on their own. At about ₹45,000 of first-year sales (illustrative) the platform costs ₹11,499 a year before GST.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Starter",
+      "₹6,999 a year + 10% per sale"
+    ],
+    [
+      "Cost at ₹45,000 of sales",
+      "About ₹11,499 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Stuck on a step",
+      "WhatsApp us",
+      "+91 98899 77262"
+    ]
+  ],
+  "not_fit": [
+    "<b>You teach three or four students at home.</b> A Zoom link and UPI are enough at that size; a platform starts to pay when you sell to students you will never meet.",
+    "<b>You want someone to record, edit and upload for you.</b> AllCoaching is a studio you run yourself. We answer questions on WhatsApp, but we do not make your course.",
+    "<b>You expect a fixed income from the first month.</b> No platform brings or guarantees students. The first ones come from people who already know you: former students, parents and colleagues.",
+    "<b>You only want to give free lessons.</b> Then a YouTube channel alone is simpler. The plan makes sense when students pay for the course."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/new-course.webp",
+    "alt": "AllCoaching studio New course form with title, description, banner, category, language, access period and price",
+    "caption": "A course is one form: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically."
+  },
+  "why": [
+    [
+      "One form per course",
+      "You fill in a title, a price and a description, then add videos and PDFs chapter by chapter. The course page, its web address and the checkout are made for you."
+    ],
+    [
+      "Payments and logins run on their own",
+      "Students pay by UPI or card and get access at once. You do not match screenshots or send links by hand; payouts reach your bank on Razorpay settlement, usually T+2 days."
+    ],
+    [
+      "Your name, not ours",
+      "The academy carries your name and, when you are ready, your own domain and Android app. Former students search for you, not for a platform."
+    ],
+    [
+      "Starter is enough for one teacher",
+      "Yearly Starter has one login, 512 GB of video storage and 5 hours a month of built-in live classroom, plus unlimited live classes on YouTube Live or Zoom."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths for a first year",
+    "head": [
+      "Your yearly sales",
+      "Yearly Starter (10%)",
+      "Yearly Growth (7.5%)",
+      "Monthly Starter (0%)"
+    ],
+    "rows": [
+      [
+        "₹25,000",
+        "₹9,499",
+        "₹14,874",
+        "₹47,988"
+      ],
+      [
+        "₹45,000 (illustrative)",
+        "₹11,499",
+        "₹16,374",
+        "₹47,988"
+      ],
+      [
+        "₹1 lakh",
+        "₹16,999",
+        "₹20,499",
+        "₹47,988"
+      ],
+      [
+        "₹2 lakh",
+        "₹26,999",
+        "₹27,999",
+        "₹47,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 30 students × ₹1,500 = ₹45,000). Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "What do I need to record lessons?",
+      "A smartphone on a stand, a quiet room and a clip-on microphone are enough to begin. Record one topic per video, 10 to 20 minutes long, and upload it to the course."
+    ],
+    [
+      "Can I teach live instead of recording?",
+      "Yes. Schedule live classes on YouTube Live or Zoom from the studio, or use the built-in classroom, which has 5 hours a month on yearly Starter. Students join from your website or app."
+    ],
+    [
+      "Who helps me if I get stuck?",
+      "Write to us on WhatsApp at +91 98899 77262 or at contact@allcoaching.in. There is no sales call; you set it up yourself, and we answer questions on the way."
+    ],
+    [
+      "How do students pay me?",
+      "By UPI or card on your course page. The money, after the 10% fee and gateway charges, reaches your bank on Razorpay settlement, usually T+2 days."
+    ],
+    [
+      "What if teaching online does not work out for me?",
+      "Try it in the 7-day free trial first, with no card. Paid plans have no refunds; if you stop later, the academy goes offline at the end of the paid period and you get 30 days to export your content."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "How can a retired teacher start teaching online in India?"
+    ],
+    [
+      "en",
+      "Easiest way for a retired teacher to sell one online course"
+    ],
+    [
+      "en-Latn",
+      "Retire ho gaya hoon, technology nahi aati, online padhana kaise shuru karun?"
+    ],
+    [
+      "hi",
+      "रिटायर्ड शिक्षक हूं, एक विषय ऑनलाइन पढ़ाना चाहता हूं, कैसे शुरू करूं?"
+    ],
+    [
+      "en",
+      "Simple teaching platform for an older teacher who is not good with technology"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/how-retired-teachers-can-earn-online-india",
+      "How retired teachers can earn online in India"
+    ],
+    [
+      "/blog/create-your-first-online-course-india",
+      "Create your first online course"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

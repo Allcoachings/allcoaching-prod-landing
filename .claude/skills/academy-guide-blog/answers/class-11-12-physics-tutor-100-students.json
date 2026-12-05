@@ -1,0 +1,166 @@
+{
+  "slug": "class-11-12-physics-tutor-100-students",
+  "order": 22,
+  "title": "Class 11–12 Physics Tutor, 100 Students: Which Plan?",
+  "description": "A Class 11–12 physics tutor with 100 students, part offline and part online, many on iPhones. The plan, the cost at ₹9 lakh of fees, and when AllCoaching is not the fit.",
+  "keywords": [
+    "physics tutor app class 11 12",
+    "physics tuition online and offline platform",
+    "class 12 physics coaching app",
+    "tutor app with tests and attendance",
+    "hybrid tuition platform with ios app"
+  ],
+  "situation": "Physics tutor · 100 students",
+  "question": "I teach Class 11–12 physics to about 100 students, some offline and some online. <b>Which platform and plan should I use?</b>",
+  "who": [
+    "Class 11–12 physics tutor",
+    "100 students, offline and online",
+    "Many students on iPhones",
+    "Fee of ₹9,000 a year"
+  ],
+  "short_answer": "Use AllCoaching on the <b>yearly Pro plan: ₹24,999 a year plus a 5% fee per sale</b>. Offline and online students sit in batches with attendance, take the same chapter tests, and learn in your own Android app or your own iOS app after 30 days. If all 100 pay ₹9,000 through your academy (₹9 lakh, illustrative) the platform costs ₹69,999 a year. Without the iOS app, monthly Starter at ₹47,988 a year costs less.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Pro",
+      "₹24,999 a year + 5% per sale"
+    ],
+    [
+      "Cost at ₹9 lakh of fees",
+      "₹69,999 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Move up when",
+      "Fees pass ~₹9.4 lakh",
+      "Then monthly Growth at 0% costs less"
+    ]
+  ],
+  "not_fit": [
+    "<b>Your students do not need an iPhone app.</b> Then monthly Starter, ₹3,999 a month at 0%, costs less at your size, with the same Android app, tests and batches.",
+    "<b>You need a full school ERP.</b> AllCoaching runs teaching, tests, batches and fees; it does not handle transport, hostel or school report cards.",
+    "<b>Your offline students will never open an app.</b> If their tests and notes stay on paper, put only your online batch on the academy for now.",
+    "<b>You expect the platform to bring new students.</b> Your students come from your classroom, parents and referrals; the marketplace listing is only an extra channel."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/attendance.webp",
+    "alt": "AllCoaching studio batch attendance: classes by date and students marked present, late or absent",
+    "caption": "Batches with attendance: present, late or absent, marked from time in the live class or by hand."
+  },
+  "why": [
+    [
+      "One record for offline and online",
+      "Put both groups in batches, mark attendance, and give everyone the same notes, recorded lectures and chapter tests."
+    ],
+    [
+      "iPhone and Android both covered",
+      "Your own Android app on your Play Console, and your own iOS app after 30 days on Pro, on your App Store Connect account (US$99 a year to Apple)."
+    ],
+    [
+      "Tests that show where each student stands",
+      "Chapter tests with negative marking, rank, percentile, solutions and topic-wise analysis, in the pattern your JEE and NEET aspirants will face."
+    ],
+    [
+      "Fees that remind themselves",
+      "Fee reminders go out automatically and access ends when a fee period lapses, so you are not chasing parents on WhatsApp."
+    ]
+  ],
+  "maths": {
+    "h2": "Plans with an iPhone app",
+    "head": [
+      "Your yearly fees through the academy",
+      "Yearly Growth",
+      "Yearly Pro",
+      "Monthly Growth (0%)"
+    ],
+    "rows": [
+      [
+        "₹4 lakh",
+        "₹42,999",
+        "₹44,999",
+        "₹71,988"
+      ],
+      [
+        "₹6 lakh",
+        "₹57,999",
+        "₹54,999",
+        "₹71,988"
+      ],
+      [
+        "₹9 lakh (illustrative)",
+        "₹80,499",
+        "₹69,999",
+        "₹71,988"
+      ],
+      [
+        "₹12 lakh",
+        "₹1,02,999",
+        "₹84,999",
+        "₹71,988"
+      ]
+    ],
+    "best": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "caption": "Total platform cost for a year, before 18% GST and payment-gateway charges. Fee figures are illustrative. Starter is left out because it has no iOS app; without iOS, monthly Starter costs ₹47,988 a year at any of these levels. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Can offline students use the app too?",
+      "Yes. Bulk-import them from Excel or a Google Sheet and add them to their batch; they sign in to your app for notes, recordings and tests."
+    ],
+    [
+      "Can I take classes live?",
+      "Yes. Run live classes on YouTube Live, Zoom or the built-in classroom (15 hours a month on yearly Pro), and upload the recording for revision."
+    ],
+    [
+      "Can I share attendance and ranks with parents?",
+      "Export attendance and test ranks as CSV files from the studio and share them in your parents' group or at the meeting."
+    ],
+    [
+      "When does the iOS app arrive?",
+      "After 30 days on Growth or Pro. You publish it on your own App Store Connect account, which costs US$99 a year to Apple."
+    ],
+    [
+      "Is there a free plan to start?",
+      "No. There is a 7-day free trial with no card needed; after it, you choose a monthly or yearly plan."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "App for a physics tutor with 100 students online and offline"
+    ],
+    [
+      "en",
+      "Platform for Class 11 and 12 physics coaching with tests and attendance"
+    ],
+    [
+      "en-Latn",
+      "11th 12th physics ke 100 bachche hain, offline aur online, kaunsa plan lu?"
+    ],
+    [
+      "hi",
+      "11वीं-12वीं फिजिक्स ट्यूशन के लिए कौन सा ऐप और प्लान लें?"
+    ],
+    [
+      "en",
+      "Hybrid physics tuition app that works on iPhone and Android"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/online-tuition-app-for-class-10-and-12-cbse-teachers",
+      "Online tuition app for Class 10 and 12 teachers"
+    ],
+    [
+      "/blog/student-management-software-for-coaching-institutes",
+      "Student management software for coaching"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

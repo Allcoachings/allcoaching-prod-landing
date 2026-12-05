@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-upsc-coaching-platform-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -59,7 +59,7 @@ The prelims test series is the volume product beside the capped mentorship — i
 
 Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
-Structure it in two layers on a fixed schedule: **sectional tests** that walk the syllabus subject by subject, then **full-length mocks** at increasing frequency as the exam approaches. Rank and percentile bring aspirants back weekly to see where they stand, as detailed in [how to create interactive mock tests online](https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online). Question drafting can be accelerated with modern tooling under the mentor's final judgement — see [the AI-based mock test generator for Indian exams](https://allcoaching.in/blog/ai-based-mock-test-generator-for-indian-exams) — and the series bundles naturally with PDF notes and current-affairs compilations, the distribution logic covered in [the best platform for selling PDF notes and test series](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series).
+Structure it in two layers on a fixed schedule: **sectional tests** that walk the syllabus subject by subject, then **full-length mocks** at increasing frequency as the exam approaches. Rank and percentile bring aspirants back weekly to see where they stand, as detailed in [how to create interactive mock tests online](https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online). Question drafting can be accelerated with modern tooling under the mentor's final judgement — see [the AI-based mock test generator for Indian exams](https://allcoaching.in/blog/ai-based-mock-test-generator-for-indian-exams) — and the series bundles naturally with PDF notes and current-affairs compilations, the distribution logic covered in [the best platform for selling PDF notes and test series](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series). If the prelims test series is your main product rather than video lectures, see [which plan gives UPSC aspirants rank and percentile under your own name](https://allcoaching.in/answers/upsc-educator-prelims-test-series-platform).
 
 ## The honest mentorship economics.
 

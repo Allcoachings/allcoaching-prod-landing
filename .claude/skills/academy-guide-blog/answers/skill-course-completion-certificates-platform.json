@@ -1,0 +1,166 @@
+{
+  "slug": "skill-course-completion-certificates-platform",
+  "order": 31,
+  "title": "Music Trainer: Completion Certificates in My Own Name?",
+  "description": "I teach guitar online and students ask for a completion certificate in my academy's name. Which platform does it, which plan, what it costs and what it is not.",
+  "keywords": [
+    "course completion certificate platform",
+    "certificate in my academy name",
+    "online music course certificate",
+    "lms with automatic certificates india",
+    "skill course certificate for students"
+  ],
+  "situation": "Skill trainer, certificates",
+  "question": "I teach guitar and music theory online, and my students keep asking for a certificate when they finish. <b>Which platform gives completion certificates in my academy's name?</b>",
+  "who": [
+    "Music, design or skill trainer",
+    "Guitar and music theory courses",
+    "About 60 students a year",
+    "Recorded lessons + a monthly live jam"
+  ],
+  "short_answer": "Run the course on AllCoaching on the <b>yearly Starter plan: ₹6,999 a year plus a 10% fee per sale</b>. When a student completes the course, a certificate with your academy's branding and a unique ID is issued automatically, and the student can download and share it. At ₹1.5 lakh of yearly sales (illustrative) the platform costs ₹21,999 a year before GST.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Starter",
+      "₹6,999 a year + 10% per sale"
+    ],
+    [
+      "Cost at ₹1.5 lakh of sales",
+      "₹21,999 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Move up when",
+      "Sales pass ~₹2.4 lakh",
+      "Then yearly Growth costs less"
+    ]
+  ],
+  "not_fit": [
+    "<b>Students need a graded music exam certificate.</b> An AllCoaching certificate is your academy's completion proof, not a Trinity, ABRSM, government or university qualification.",
+    "<b>You want to judge each student's playing before certifying.</b> The certificate follows course completion, so build your practical check into the course, for example a final test or a live review before the last lesson.",
+    "<b>You teach only live one-to-one lessons.</b> Certificates here follow a course; for pure one-to-one teaching a calendar and UPI may be all you need.",
+    "<b>You expect a marketplace to find students for you.</b> Students come through your own Instagram, YouTube and referrals; the marketplace listing is only an extra channel."
+  ],
+  "figure": {
+    "src": "/assets/blog/course-completion-certificate-for-online-courses/student-side.webp",
+    "alt": "Student app screens of a course with progress module by module, next to an illustrative sample certificate of completion issued by the academy, with student name, course, certificate ID and a line saying it is not a government or university qualification",
+    "caption": "Progress module by module, and the certificate issued on completion with your academy's name and a unique ID. Illustrative sample."
+  },
+  "why": [
+    [
+      "Your name on the certificate",
+      "The certificate carries your academy's branding, the student's name, the course and a unique certificate ID, so anyone can see who issued it."
+    ],
+    [
+      "Issued on its own",
+      "When a student completes the course, the certificate is issued automatically; you do not design and send one per student."
+    ],
+    [
+      "Students share it for you",
+      "Students download it and share it on Instagram, LinkedIn or WhatsApp, which puts your academy's name in front of their friends."
+    ],
+    [
+      "Starter fits one trainer",
+      "Yearly Starter has one login, 512 GB of video storage for recorded lessons and 5 hours a month of built-in live classroom, plus unlimited live sessions on YouTube Live or Zoom."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": [
+      "Your yearly sales",
+      "Yearly Starter (10%)",
+      "Yearly Growth (7.5%)",
+      "Yearly Pro (5%)"
+    ],
+    "rows": [
+      [
+        "₹75,000",
+        "₹14,499",
+        "₹18,624",
+        "₹28,749"
+      ],
+      [
+        "₹1.5 lakh (illustrative)",
+        "₹21,999",
+        "₹24,249",
+        "₹32,499"
+      ],
+      [
+        "₹3 lakh",
+        "₹36,999",
+        "₹35,499",
+        "₹39,999"
+      ],
+      [
+        "₹6 lakh",
+        "₹66,999",
+        "₹57,999",
+        "₹54,999"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      2,
+      3
+    ],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 60 students × ₹2,500 = ₹1.5 lakh). Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "What does the certificate say?",
+      "Your academy's name and branding, the student's name, the course completed and a unique certificate ID. It records completion of your course; it is not a government or university qualification."
+    ],
+    [
+      "When is the certificate issued?",
+      "Automatically, when the student completes the course. Plan the lessons and the final test so that finishing them really means the student has learnt the skill."
+    ],
+    [
+      "Can students download it?",
+      "Yes. Students download and share their certificate from the course."
+    ],
+    [
+      "Is the certificate legally valid?",
+      "It is valid as what it is: proof that a student finished your course. Do not call it accredited or government-recognised unless a recognised body has actually accredited your course."
+    ],
+    [
+      "Can I add music theory tests?",
+      "Yes. Add timed quizzes with solutions to any module, for example on scales, chords and notation."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Online course platform that gives certificates in my academy's name"
+    ],
+    [
+      "en",
+      "How do I give completion certificates for my guitar course?"
+    ],
+    [
+      "en-Latn",
+      "Students certificate maangte hain, apni academy ke naam se certificate kaise dun?"
+    ],
+    [
+      "hi",
+      "अपने म्यूज़िक कोर्स के लिए अपनी अकादमी के नाम से सर्टिफिकेट कैसे दें?"
+    ],
+    [
+      "en",
+      "LMS with automatic completion certificates for skill courses in India"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/course-completion-certificate-for-online-courses",
+      "Course completion certificates in your academy's name"
+    ],
+    [
+      "/blog/how-to-price-online-courses-india",
+      "How to price online courses in India"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

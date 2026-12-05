@@ -195,7 +195,7 @@ Strategic Reframe
 
 ### Standalone Fees vs Checkout-Integrated Fees
 
-A standalone fee product records and chases payments. On a selling platform the payment is the gate: **the student pays first, access opens after, and course, test-series and live-batch payments all flow through one checkout with automatic payouts to your bank**. That removes the chasing for online sales; offline fees still need their own record.
+A standalone fee product records and chases payments. On a selling platform the payment is the gate: **the student pays first, access opens after, and course, test-series and live-batch payments all flow through one checkout with automatic payouts to your bank**. That removes the chasing for online sales; offline fees still need their own record. If you lose the first week of every month chasing fees from a couple of hundred students, see [how to collect coaching fees online with reminders and stop access when fees lapse](https://allcoaching.in/answers/collect-coaching-fees-online-with-reminders).
 
 Collection Stack
 

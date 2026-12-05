@@ -285,3 +285,670 @@ URL: https://allcoaching.in/answers/hindi-medium-home-tutor-first-online-course
 **Do I need my own domain?** No. Every plan includes a free .allcoaching.in address, and you can connect your own domain later.
 
 **Is there a free plan?** No. There is a 7-day free trial with no card needed, then you choose a plan in the studio.
+
+## My Classplus DIY plan renews soon. Where do I move so the app, website and students are in my name?
+
+URL: https://allcoaching.in/answers/classplus-diy-renewal-move-to-own-academy
+
+**Short answer:** Before you renew, set up your academy on AllCoaching's yearly Growth plan: ₹12,999 a year plus 7.5% per sale. The website runs on your own domain, the Android app goes on your own Google Play Console, and the student list sits in your studio. At ₹2.5 lakh of yearly sales (illustrative) it costs about ₹31,749 a year before GST, close to Classplus's listed ₹29,999, whose page does not state GST or any fee per sale.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% per sale)
+- **Cost at ₹2.5 lakh of sales:** About ₹31,749 a year (Illustrative, before GST)
+- **Start before renewal:** 7-day free trial (No card; build while Classplus still runs)
+
+**Not the fit when:**
+
+- Price alone decides, and Classplus's written renewal quote is ₹29,999 all-in. At ₹2.5 lakh of sales that is lower than any AllCoaching plan; move only if owning the app listing, the domain and the student data matters to you.
+- You want a team to set up and run the app for you. In the studio you upload courses, set prices and publish the app yourself.
+- Your renewal date is days away and nothing is exported. Get the student list and payment records from Classplus first; a rushed move loses students.
+- You cannot give the move a few hours a week in the first month. Uploading courses, publishing the app and telling students all take your time.
+
+**Also asked as:** "Classplus DIY renewal is coming, should I renew or move to my own app?" · "Alternative to renewing Classplus DIY for a small coaching institute" · "Classplus DIY ka renewal aa raha hai, apna app aur website apne naam pe kahan banau?" · "Classplus DIY का रिन्यूअल आने वाला है, अपना ऐप और वेबसाइट अपने नाम पर कैसे लूं?" · "Where to move from Classplus so the app is on my own Play Store account"
+
+**Do I have to renew Classplus to finish the move?** Not if you start early. Build the academy in the 7-day free trial and import your students before the renewal date, and keep the Classplus app only for the term you have already paid for.
+
+**Can my Classplus app listing move to my own Play Console?** The Classplus pages we checked do not say whose developer account the app is published on, so ask them in writing. In most cases your AllCoaching app is a new listing on your own Play Console and students install it once.
+
+**Will I lose my 120 students?** Not if you move in order: bulk-import them from Excel or a Google Sheet, share the new app and website link on WhatsApp, and keep the old app until current batches end.
+
+**Do I need my own domain?** Every plan includes a free .allcoaching.in address. Your own domain costs about ₹600 to ₹1,200 a year at any registrar, and connecting it is free on every plan.
+
+**Should I pick a monthly plan instead?** At ₹2.5 lakh of yearly sales, monthly Starter (₹47,988 a year at 0% commission) costs more than yearly Growth. A monthly plan starts costing less once sales pass about ₹4.7 lakh a year.
+
+## How do I move my students from my Classplus app to my own new app without losing them?
+
+URL: https://allcoaching.in/answers/move-students-from-classplus-app-to-own-app
+
+**Short answer:** Move in order: get the student list and payment records from Classplus, bulk-import students into an AllCoaching academy, publish your own app on your own Play Console, then announce it on WhatsApp and run both apps until current batches end. For about 200 students and ₹5 lakh of yearly sales (illustrative), pick monthly Starter: ₹3,999 a month at 0% commission, ₹47,988 a year before GST, which you can stop any month.
+
+- **Pick:** Monthly Starter (₹3,999 a month · 0% commission)
+- **Cost for a year:** ₹47,988 (Before GST, any sales level)
+- **Need an iPhone app:** Yearly Pro (₹24,999 + 5%: ₹49,999 at ₹5 lakh)
+
+**Not the fit when:**
+
+- Classplus will not give you the student list. Without names and phone numbers there is nothing to import; settle that in writing before you build anything.
+- Your sales are under about ₹4 lakh a year. Then yearly Growth or Starter costs less than any monthly plan; see the table.
+- Many of your students use iPhones. Monthly Starter has no iOS app; pick yearly Growth or Pro, and the iOS app comes after 30 days on the plan.
+- You want someone to move the students for you. You import the list, upload the lectures and publish the app yourself in the studio.
+
+**Also asked as:** "How to shift students from Classplus to my own coaching app" · "Switching from a Classplus app without losing paid students" · "Classplus app se apne naye app pe students kaise shift karu bina koi student khoye?" · "Classplus ऐप से अपने नए ऐप पर छात्रों को बिना खोए कैसे लाऊं?" · "Export my student list from Classplus and import it into a new app"
+
+**What exactly should I ask Classplus for?** Ask in writing for a spreadsheet of your students with name, phone number, email, batch and access end date, plus your payment records. Keep a copy of every reply.
+
+**Will students have to install a new app?** Yes, in most cases. Your own app is a new listing on your own Play Console, so each student installs it once. Pin the Play Store link in every WhatsApp group.
+
+**Do I have to re-upload my recorded lectures?** Yes. Use your original files, or download them from Classplus if it allows, and upload them course by course in the studio. Lectures on YouTube can be added through the branded YouTube player.
+
+**What about students halfway through a paid batch?** Import them into the same course in your academy with the same end date, or let them finish on the Classplus app. For later batches, automatic fee reminders and access expiry run in the studio.
+
+**How do I stop new students paying on the old app?** Change the purchase link everywhere you share it, in your YouTube description, Instagram bio and WhatsApp groups, so every new admission enrols in your own academy.
+
+## Classplus DIY costs ₹29,999 a year. Is my own academy on AllCoaching cheaper at my sales?
+
+URL: https://allcoaching.in/answers/classplus-diy-or-own-academy-which-costs-less
+
+**Short answer:** Only at lower sales. Below about ₹2.3 lakh of yearly sales, yearly Starter at ₹6,999 plus 10% per sale costs less than Classplus's listed ₹29,999: ₹21,999 at ₹1.5 lakh (illustrative). Above that, Classplus's listed price is lower than every AllCoaching plan, but its page does not state GST, a fee per sale or a trial, so compare against a written quote, not the headline price.
+
+- **Sales under ~₹2.3 lakh:** Yearly Starter (₹6,999 a year + 10% per sale)
+- **Sales above ~₹2.3 lakh:** Classplus lists less (Before GST and fees its page leaves out)
+- **Our lowest above ~₹4.1 lakh:** Monthly Starter (₹47,988 a year · 0% commission)
+
+**Not the fit when:**
+
+- Your sales are above ₹2.3 lakh and the listed price is all you compare. On listed prices Classplus is lower; AllCoaching makes sense only if your own developer account, your own domain or monthly billing is worth the difference to you.
+- You are happy to pay two years up front. Classplus lists ₹39,999 for 2 years, which works out to ₹19,999.50 a year.
+- You want the app built and delivered for you. On AllCoaching you set up the academy and publish the app yourself.
+- You need an iPhone app on the lowest plan. Starter, yearly or monthly, has no iOS app; it comes on Growth and Pro, after 30 days.
+
+**Also asked as:** "Classplus DIY ₹29,999 vs AllCoaching, which costs less for my coaching?" · "Is Classplus DIY worth ₹29,999 a year for a small coaching?" · "Classplus DIY 29,999 ka hai, apni academy usse sasti padegi kya?" · "Classplus DIY ₹29,999 साल का है, क्या अपनी अकादमी इससे कम में पड़ेगी?" · "Classplus DIY price compared with my own LMS at ₹3 lakh of sales"
+
+**What should I ask Classplus in writing?** Ask five things: is ₹29,999 before or after GST; is any fee taken from each student payment; what does the second year cost; is there a free trial; and whose Google Play developer account publishes the app. Then put their numbers into the table.
+
+**Is Classplus's 2-year plan better value?** Per year, yes: ₹39,999 for 2 years is ₹19,999.50 a year on the listed price. You pay for both years up front, so check the same unstated items before you commit.
+
+**At what sales does yearly Starter stop costing less than ₹29,999?** At about ₹2.3 lakh of yearly sales: ₹6,999 plus 10% of ₹2.3 lakh is ₹29,999. Above that, the 10% fee takes it past Classplus's listed price.
+
+**Does AllCoaching add GST?** Yes. All AllCoaching prices are plus 18% GST, and the yearly per-sale fee is plus GST too. Payment-gateway charges are separate.
+
+**Can I try AllCoaching before I compare quotes?** Yes. Every plan starts with a 7-day free trial, no card needed, so you can set up the academy and test checkout before you decide.
+
+## We run SSC and bank exam coaching with 3 teachers. Which plan gives us mock tests with rank and recorded classes?
+
+URL: https://allcoaching.in/answers/ssc-bank-coaching-3-teachers-which-plan
+
+**Short answer:** Take AllCoaching's monthly Starter plan: ₹3,999 a month, 0% commission, 5 team seats. You and your 3 teachers each get a login, and mock tests come with a timer, negative marking, rank and percentile, solutions and a leaderboard next to your recorded classes. At 500 students paying ₹1,200 (₹6 lakh a year, illustrative) the platform costs ₹47,988 a year; yearly Growth has only 3 seats, so it does not fit four people.
+
+- **Pick:** Monthly Starter (₹3,999 a month · 0% commission)
+- **Cost for a year:** ₹47,988 (Before GST, at any sales level)
+- **Under ~₹4.6 lakh of sales:** Yearly Pro (₹24,999 a year + 5% · 5 seats)
+
+**Not the fit when:**
+
+- You want ready-made SSC and bank question banks. AllCoaching gives you the test engine; your teachers write their own questions or import them from Word or CSV. It does not sell question banks or generate questions with AI.
+- Many of your students want an iPhone app. Monthly Starter has no iOS app. Monthly Growth (₹5,999 a month) or yearly Pro add it after 30 days on the plan.
+- You expect a marketplace to fill your batches. Your students come from your own YouTube, Telegram and classroom; the marketplace listing is only an extra channel.
+- Your sales stay under about ₹4.6 lakh a year. Then yearly Pro, ₹24,999 plus 5% per sale, costs less and also has 5 seats.
+
+**Also asked as:** "Platform for SSC and bank exam coaching with mock tests and rank" · "Which LMS plan for an SSC coaching with 3 teachers?" · "SSC bank coaching hai, 3 teacher hain, mock test aur recorded class ke liye kaunsa plan lu?" · "एसएससी और बैंक कोचिंग के लिए मॉक टेस्ट और रिकॉर्डेड क्लास वाला प्लान कौन सा लें?" · "Online test series platform for a bank PO and clerk coaching institute"
+
+**Can we give one mock test free to attract students?** Yes. Put a mock test or a demo lesson in a free course, share the link on your YouTube or Telegram, and sell the full test series on the same academy.
+
+**Do students see an all-India rank?** They see their rank and percentile among the students who took the same test on your academy, not across other platforms.
+
+**How do we add students who already paid at the centre?** Bulk-import them from Excel or a Google Sheet and add them to the right course or batch.
+
+**Can students take the tests in the app?** Yes, in your own Android app and on your academy website. The anti-cheat screen lock works in the app, not on the website test.
+
+**Can we change plans later?** Yes. You can upgrade any time and the unused paid value is credited. To move from monthly to yearly, stop autopay first, then choose a yearly plan.
+
+## I teach yoga in live morning batches and charge a monthly fee. Which platform should I use for about 60 students?
+
+URL: https://allcoaching.in/answers/yoga-trainer-online-batches-which-platform
+
+**Short answer:** Use AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, with your daily batches on your own Zoom account connected to the academy. Sell each month as a course with a one-month access period: fee reminders go out automatically and access ends if a student does not renew. At 60 students paying ₹600 a month (₹4.32 lakh a year, illustrative) the platform costs ₹45,399 a year.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% per sale)
+- **Cost at ₹4.32 lakh of fees:** ₹45,399 a year (Illustrative, before GST)
+- **Move up when:** Fees pass ~₹4.7 lakh (Then monthly Starter at 0% costs less)
+
+**Not the fit when:**
+
+- You teach mostly one-to-one sessions booked by time slot. A booking calendar fits that better; AllCoaching is built around batches and courses.
+- You want to watch students' posture on YouTube Live. YouTube Live is one-way. For classes where you see students, use Zoom, where Zoom's own plan and price apply.
+- You want every daily batch inside the built-in classroom. Yearly Growth includes 10 hours a month, and an hour every morning needs about 26. Monthly Growth has 50 hours if you would rather not use Zoom.
+- Fewer than about 15 students pay. The fixed price may outweigh what you earn; a WhatsApp group and UPI can carry you until the batch fills.
+
+**Also asked as:** "App for online yoga classes with monthly fees in India" · "Platform to run live yoga batches and collect monthly fees" · "Online yoga batch chalani hai, monthly fees leni hai, kaunsa app use karu?" · "ऑनलाइन योग क्लास और मासिक फीस के लिए कौन सा प्लेटफॉर्म लें?" · "Zoom yoga classes with payments and access for 60 students"
+
+**Can students pay every month?** Yes. Each month a student buys the next month's batch by UPI or card. Fee reminders go out automatically and access ends when the paid period ends.
+
+**Do I need my own Zoom account?** For classes on Zoom, yes: you connect your own Zoom account through the Zoom plugin, and Zoom's own plan applies. You can also use YouTube Live or the built-in classroom hours in your plan.
+
+**Can I sell a recorded 30-day programme too?** Yes. Upload the videos as a separate course with its own price and access period, next to your live batches.
+
+**Can I offer a free trial class?** Yes. Add a free demo lesson that people can open without logging in, and link the paid batch from it.
+
+**What happens if I stop?** Your academy goes offline at the end of the paid period, and you get 30 days to export your content and data or come back. After that, uploaded videos are deleted.
+
+## I teach CA Inter and sell long recorded lecture courses. Which platform gives me my own app and protects my lectures?
+
+URL: https://allcoaching.in/answers/ca-faculty-recorded-lectures-own-app
+
+**Short answer:** Choose AllCoaching on the monthly Growth plan: ₹5,999 a month, 0% commission. Lectures play in a DRM player with each student's name as a watermark, inside your own Android app and your own iOS app after 30 days. At 150 students paying ₹12,000 (₹18 lakh a year, illustrative) the platform costs ₹71,988 a year, where yearly Pro would cost ₹1,14,999.
+
+- **Pick:** Monthly Growth (₹5,999 a month · 0% commission)
+- **Cost for a year:** ₹71,988 (Before GST, at any sales level)
+- **Library outgrows 1 TB:** Monthly Pro (₹7,999 a month · 2 TB)
+
+**Not the fit when:**
+
+- You need a promise that no lecture can ever be copied. No platform can stop a phone camera pointed at a screen. The student's name on the video is the deterrent.
+- You sell lectures on pen drives or Google Drive. The studio streams lectures to signed-in students in your app and website; it does not make pen drives.
+- Your sales stay under about ₹9.4 lakh a year. Then yearly Pro, ₹24,999 plus 5% per sale, costs less and also gets the iOS app after 30 days.
+- You want someone else to upload and arrange your lectures. You or your team do it in the studio; monthly Growth gives 10 logins.
+
+**Also asked as:** "Platform for CA faculty to sell recorded lectures with own app" · "How do I stop CA lecture piracy and sell through my own app?" · "CA Inter ke recorded lectures bechne hain, apna app chahiye aur piracy rokni hai" · "सीए फैकल्टी के लिए अपना ऐप और लेक्चर सुरक्षा वाला प्लेटफॉर्म कौन सा है?" · "Own app for CA Inter video classes with student watermark"
+
+**Can students watch on a laptop?** Yes. Students sign in on your academy website on a laptop or in your app on the phone, and paid lectures play in the same protected player with their name on it.
+
+**Can I set access until a specific attempt?** Yes. Each course has an access period. Set it to cover the attempt, and access ends on its own when it runs out.
+
+**How does this compare with Learnyst?** Learnyst lists its Business plan, which includes Android and iOS apps, at ₹49,999 a month (₹44,999 billed annually) with 0% revenue share, plus GST (learnyst.com/pricing, checked 27 Nov 2026), and says apps are published under Learnyst's developer account. AllCoaching monthly Growth is ₹5,999 a month at 0%, with the iOS app on your own App Store Connect after 30 days. Check their page before you decide.
+
+**How do I move students who bought through Telegram or Drive?** Bulk-import them from Excel or a Google Sheet and add them to the course. From then on they watch only inside your app and website.
+
+**Is there a free plan?** No. There is a 7-day free trial with no card needed; after it, you choose a monthly or yearly plan.
+
+## I have a big free Telegram channel. How do I sell a paid course properly instead of a private group?
+
+URL: https://allcoaching.in/answers/telegram-teacher-paid-course-platform
+
+**Short answer:** Put the paid course on AllCoaching's yearly Starter plan: ₹6,999 a year plus a 10% fee per sale, keep Telegram for free content, and post your academy's course link in the channel. If 200 members buy a ₹1,000 course (₹2 lakh, illustrative) the platform costs ₹26,999 a year. Paid videos and PDFs open only after login, with the student's name on them.
+
+- **Pick:** Yearly Starter (₹6,999 a year + 10% per sale)
+- **Cost at ₹2 lakh of sales:** ₹26,999 a year (Illustrative, before GST)
+- **Move up when:** Sales pass ~₹2.4 lakh (Then yearly Growth costs less)
+
+**Not the fit when:**
+
+- You want buyers to stay inside Telegram. If a paid private group and UPI are enough for you, you do not need an academy; AllCoaching moves paid lessons onto your own website and app.
+- Your members have not shown they will pay. Ask in a poll or sell one paid live class first; the fixed ₹6,999 a year needs some buyers.
+- You want to keep every rupee from the first sale. Yearly Starter keeps 90% of each sale. 0% commission is only on monthly plans from ₹3,999 a month, which pay off past about ₹4.1 lakh a year.
+- You expect the channel to sell without any work. Your channel is your audience; free lessons, regular posts and a clear course page turn members into buyers.
+
+**Also asked as:** "How to sell a paid course to my Telegram channel members" · "Moving from a paid Telegram group to a proper course platform" · "Telegram channel bada hai, ab paid course kaise bechu?" · "टेलीग्राम चैनल के सदस्यों को पेड कोर्स कैसे बेचें?" · "Paid Telegram group alternative for teachers in India"
+
+**Can I keep posting on Telegram?** Yes. Keep the channel for free lessons and announcements, and post the course link when you launch. Only paid lessons move to your academy.
+
+**What if a paid student shares a video?** Paid videos play only after login in the protected player, so there is no file to forward. A screen recording still shows the student's name.
+
+**How do members pay?** By UPI or card on your course page, or with UPI inside your own Android app.
+
+**Should I give channel members a launch price?** If you want to, create a discount code in the studio with an end date and a usage limit, and post it in the channel.
+
+**Do I need my own domain?** No. You start on a free yourname.allcoaching.in address and can connect your own domain later, free on every plan; the domain itself costs about ₹600–1,200 a year at a registrar.
+
+## I teach full time at a school and only have evenings free. How do I start my first paid online course?
+
+URL: https://allcoaching.in/answers/school-teacher-side-income-online-course
+
+**Short answer:** First check your school's service rules, then start the 7-day free trial and stay on the yearly Starter plan: ₹6,999 a year plus a 10% fee per sale. Record lessons in the evenings, and the academy handles payment and access while you teach during the day. With 40 students paying ₹1,500 (₹60,000 a year, illustrative) the platform costs ₹12,999 a year.
+
+- **First step:** Check service rules (Then the 7-day free trial)
+- **Then pick:** Yearly Starter (₹6,999 a year + 10% per sale)
+- **Cost at ₹60,000 of sales:** ₹12,999 a year (Illustrative, before GST)
+
+**Not the fit when:**
+
+- Your service rules forbid it. Section 28 of the Right of Children to Free and Compulsory Education Act, 2009 bars teachers from private tuition, and many schools restrict paid teaching outside. Ask your school in writing before you sell.
+- You cannot find even a few hours a week to record. A course needs lessons first; if term time leaves no evenings, plan the launch for the vacation.
+- Fewer than about 15 students would pay. At ₹1,500 each that is ₹22,500, and ₹6,999 plus 10% would take more than a third of it. Sell one paid doubt session by UPI first.
+- You want students handed to you. Your first buyers are people who already know you: past students, parents and your own social posts. Do not sell to your own school's students without the school's permission.
+
+**Also asked as:** "Online course side income for a full-time school teacher" · "How can a school teacher earn from an online course in the evenings?" · "School me padhata hoon, shaam ko online course bechna hai, kaise shuru karu?" · "स्कूल टीचर शाम के समय ऑनलाइन कोर्स कैसे शुरू करें?" · "Teacher job ke saath online course se side income kaise kamaye?"
+
+**Can a school teacher legally sell an online course?** It depends on your employer. Section 28 of the RTE Act, 2009 bars teachers from private tuition, and many schools have their own rules on outside work. Ask your school in writing before you sell.
+
+**How big should my first course be?** Keep it small: one chapter or one skill, 8 to 12 short lessons and a test. Recording two or three lessons an evening gets you to launch in a few weeks.
+
+**Do I need to show my face?** No. You can record your screen or a notebook with your voice; students need clear teaching, not a camera setup.
+
+**Do I need a laptop?** No. A phone is enough to record lessons, and you can set up the course in the studio on a phone or a laptop.
+
+**Is there a free plan?** No. There is a 7-day free trial with no card needed; after it, you choose a plan. Yearly Starter is ₹6,999 a year plus 10% per sale.
+
+## We run a Hindi-medium competitive exam coaching in a small town. How do we get our own app and website in our name?
+
+URL: https://allcoaching.in/answers/hindi-medium-coaching-own-app-and-website
+
+**Short answer:** Use AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, with 3 logins for you and your two teachers. You get your own Android app on your own Play Console and a website on your own domain, both in your coaching's name, and students short of phone space can study on the website in their browser. At 500 students paying ₹500 (₹2.5 lakh, illustrative) it costs ₹31,749 a year.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 3 logins)
+- **Cost at ₹2.5 lakh of sales:** ₹31,749 a year (Illustrative, before GST)
+- **Move up when:** Sales pass ~₹4.7 lakh (Then monthly Starter costs less)
+
+**Not the fit when:**
+
+- Most of your students have no smartphone. Classroom teaching and printed notes will reach them better than any app.
+- You need every menu and button of the app in Hindi. You write course names, descriptions, notes and videos in Hindi; check how the app's own labels look in the 7-day trial before you pay.
+- You want someone to build and publish the app for you. The studio builds the Android app and you publish it on your own Google Play Console account (US$25 once to Google).
+- Every batch is offline and every fee comes in cash. If no student studies or pays online, a register and a WhatsApp group may be enough for now.
+
+**Also asked as:** "Own coaching app and website for a Hindi-medium institute in a small town" · "How to make a coaching app in my institute's name for Hindi-medium students" · "Hindi medium coaching hai, apne naam ka app aur website kaise banaye?" · "हिंदी मीडियम कोचिंग के लिए अपने नाम का ऐप और वेबसाइट कैसे बनाएं?" · "Chhote shehar ki coaching ka apna app kaise banaye?"
+
+**What does it cost to put our app on the Play Store?** Google charges US$25 once for a Play Console account in your name. The studio builds the app, and there is no setup fee.
+
+**Can students pay ₹500 by UPI?** Yes. Students pay by UPI or card on your course page or in your Android app, and payouts reach your bank through Razorpay, usually T+2 days.
+
+**Which domain should we buy?** A short form of your coaching's name, .in or .com, from any registrar for about ₹600–1,200 a year. Connecting it is free on every plan.
+
+**Can we use our YouTube lectures?** Yes. YouTube video is unlimited on every plan in your branded player, and uploaded lectures use your plan's storage, 1 TB on yearly Growth.
+
+**Can students take exam-style mock tests?** Yes. Tests have a timer, negative marking, rank and percentile, solutions and a leaderboard, and you write the questions in the language you teach.
+
+## I train spoken English in small live batches with recorded practice. Which platform runs both under my own name?
+
+URL: https://allcoaching.in/answers/spoken-english-trainer-batches-platform
+
+**Short answer:** Use AllCoaching on the monthly Starter plan: ₹3,999 a month, 0% commission, 5 team seats. Run speaking batches on your own Zoom account from the academy, keep recorded practice lessons and quizzes in the same course, and give a completion certificate at the end. At 180 learners paying ₹3,000 (₹5.4 lakh a year, illustrative) the platform costs ₹47,988 a year.
+
+- **Pick:** Monthly Starter (₹3,999 a month · 0% commission)
+- **Cost for a year:** ₹47,988 (Before GST, at any sales level)
+- **Under ~₹4.6 lakh of sales:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+
+**Not the fit when:**
+
+- You teach one learner at a time on fixed slots. One-to-one coaching booked by calendar fits a booking tool better; AllCoaching is built around batches and courses.
+- You want every speaking batch in the built-in classroom. Monthly Starter includes 20 hours a month and daily batches need more, so they run on your Zoom account, where Zoom's own plan applies.
+- You need an accredited certificate. The completion certificate shows a learner finished your course; it is not a degree or an exam score.
+- Most of your learners want an iPhone app. Monthly Starter has no iOS app; monthly Growth (₹5,999 a month) adds it after 30 days.
+
+**Also asked as:** "Platform for online spoken English classes with batches" · "Software for a spoken English trainer to run live batches and sell courses" · "Spoken English ke live batch aur recorded practice ke liye kaunsa platform?" · "स्पोकन इंग्लिश के ऑनलाइन बैच चलाने के लिए कौन सा ऐप लें?" · "Spoken English academy app with Zoom classes and certificates"
+
+**Can learners speak in the live class?** On Zoom, yes, as in any Zoom meeting. YouTube Live is one-way, so keep it for talks and demo classes, not speaking practice.
+
+**Can I sell a recorded practice course on its own?** Yes. Make it a separate course with its own price and access period, and offer it to learners who finish a live batch.
+
+**How do learners pay?** By UPI or card on your course page or in your Android app. Payouts reach your bank through Razorpay, usually T+2 days.
+
+**Can I run a free demo class?** Yes. Add a free demo lesson that people can open without logging in, and link the paid batch from it.
+
+**Can I stop the monthly plan in a slow month?** Yes. Monthly plans have no lock-in; you can stop any month and the academy runs to the end of the paid month. If you stop for good, you get 30 days to export your content and data.
+
+## I sell a UPSC prelims test series, not video lectures. Which platform gives aspirants rank and percentile under my name?
+
+URL: https://allcoaching.in/answers/upsc-educator-prelims-test-series-platform
+
+**Short answer:** Use AllCoaching on the monthly Starter plan: ₹3,999 a month, 0% commission. Set each test to the prelims pattern with a timer and negative marking, and aspirants get their rank, percentile, solutions and the leaderboard after every test. At 300 aspirants paying ₹3,500 (₹10.5 lakh, illustrative) the platform costs ₹47,988 a year, where yearly Pro would cost ₹77,499.
+
+- **Pick:** Monthly Starter (₹3,999 a month · 0% commission)
+- **Cost for a year:** ₹47,988 (Before GST, at any sales level)
+- **Under ~₹4.6 lakh of sales:** Yearly Growth (₹12,999 a year + 7.5% per sale)
+
+**Not the fit when:**
+
+- You want questions written for you. You write your own questions or import them from Word or CSV; AllCoaching does not generate questions with AI or sell a question bank.
+- You need an all-India rank across platforms. Rank and percentile are worked out among the aspirants who take the test on your academy.
+- You mainly evaluate Mains answer copies. The test engine marks objective questions automatically; it is built for prelims-style tests, not for checking written answers.
+- You expect a lock that stops copying on the website. The anti-cheat screen lock works in the app, not on the website test that aspirants take on a laptop.
+
+**Also asked as:** "Platform to sell a UPSC prelims test series with rank and percentile" · "Software for a UPSC mock test series under my own brand" · "UPSC prelims test series bechni hai, rank aur percentile wala platform kaunsa hai?" · "यूपीएससी प्रीलिम्स टेस्ट सीरीज बेचने के लिए कौन सा प्लेटफॉर्म लें?" · "Online prelims mock tests with negative marking for UPSC aspirants"
+
+**Can I sell GS and CSAT tests separately?** Yes. Make each one its own course with its own price, or put both in one course for aspirants who want the full series.
+
+**Can I publish a toppers' list?** Yes. Export the test ranks as a CSV from the studio and share the toppers on your Telegram channel or website.
+
+**Can each question have a detailed explanation?** Yes. Add an explanation to each question; aspirants see it in the solutions after they submit.
+
+**Can I import my existing questions?** Yes. Import questions from Word or CSV instead of typing each one into the studio.
+
+**Should I stop the monthly plan after prelims?** You can stop any month, but the academy goes offline when the paid month ends, so keep it running while aspirants still have access to their tests and solutions.
+
+## I teach Class 11–12 physics to about 100 students, some offline and some online. Which platform and plan should I use?
+
+URL: https://allcoaching.in/answers/class-11-12-physics-tutor-100-students
+
+**Short answer:** Use AllCoaching on the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale. Offline and online students sit in batches with attendance, take the same chapter tests, and learn in your own Android app or your own iOS app after 30 days. If all 100 pay ₹9,000 through your academy (₹9 lakh, illustrative) the platform costs ₹69,999 a year. Without the iOS app, monthly Starter at ₹47,988 a year costs less.
+
+- **Pick:** Yearly Pro (₹24,999 a year + 5% per sale)
+- **Cost at ₹9 lakh of fees:** ₹69,999 a year (Illustrative, before GST)
+- **Move up when:** Fees pass ~₹9.4 lakh (Then monthly Growth at 0% costs less)
+
+**Not the fit when:**
+
+- Your students do not need an iPhone app. Then monthly Starter, ₹3,999 a month at 0%, costs less at your size, with the same Android app, tests and batches.
+- You need a full school ERP. AllCoaching runs teaching, tests, batches and fees; it does not handle transport, hostel or school report cards.
+- Your offline students will never open an app. If their tests and notes stay on paper, put only your online batch on the academy for now.
+- You expect the platform to bring new students. Your students come from your classroom, parents and referrals; the marketplace listing is only an extra channel.
+
+**Also asked as:** "App for a physics tutor with 100 students online and offline" · "Platform for Class 11 and 12 physics coaching with tests and attendance" · "11th 12th physics ke 100 bachche hain, offline aur online, kaunsa plan lu?" · "11वीं-12वीं फिजिक्स ट्यूशन के लिए कौन सा ऐप और प्लान लें?" · "Hybrid physics tuition app that works on iPhone and Android"
+
+**Can offline students use the app too?** Yes. Bulk-import them from Excel or a Google Sheet and add them to their batch; they sign in to your app for notes, recordings and tests.
+
+**Can I take classes live?** Yes. Run live classes on YouTube Live, Zoom or the built-in classroom (15 hours a month on yearly Pro), and upload the recording for revision.
+
+**Can I share attendance and ranks with parents?** Export attendance and test ranks as CSV files from the studio and share them in your parents' group or at the meeting.
+
+**When does the iOS app arrive?** After 30 days on Growth or Pro. You publish it on your own App Store Connect account, which costs US$99 a year to Apple.
+
+**Is there a free plan to start?** No. There is a 7-day free trial with no card needed; after it, you choose a monthly or yearly plan.
+
+## I sell my course through Instagram DMs and UPI screenshots. How do I get a proper checkout on my own website?
+
+URL: https://allcoaching.in/answers/instagram-educator-sell-course-own-website
+
+**Short answer:** Build your academy on AllCoaching's yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale and put the course page link in your bio. Saving a course makes its page, web address and UPI or card checkout, and access opens without you checking a screenshot. At 250 buyers paying ₹1,400 (₹3.5 lakh, illustrative) the platform costs ₹39,249 a year.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% per sale)
+- **Cost at ₹3.5 lakh of sales:** ₹39,249 a year (Illustrative, before GST)
+- **Move up when:** Sales pass ~₹4.7 lakh (Then monthly Starter at 0% costs less)
+
+**Not the fit when:**
+
+- You sell one-off calls, not courses. A booking link fits paid calls better; AllCoaching is built for courses, tests and batches.
+- You want followers to pay inside Instagram. Instagram sends people to your link; the checkout happens on your own website or app.
+- Your sales are under about ₹2.4 lakh a year. Then yearly Starter, ₹6,999 plus 10% per sale, costs less.
+- You expect a checkout to sell for you. A course page does not replace content; reels, a free demo lesson and a clear offer still do the selling.
+
+**Also asked as:** "How to sell my course from Instagram with a proper checkout" · "Course platform with UPI checkout and own website for an Instagram educator" · "Instagram DM aur UPI se course bechta hoon, apni website pe checkout kaise lagaun?" · "इंस्टाग्राम से कोर्स बेचने के लिए अपनी वेबसाइट और चेकआउट कैसे बनाएं?" · "Link in bio course checkout for Indian educators"
+
+**What do I put in my Instagram bio?** Your course page link, on your own domain or your free yourname.allcoaching.in address. One course, one clear link.
+
+**Can students pay by UPI?** Yes, by UPI or card through Razorpay. Payouts follow Razorpay's settlement cycle, usually T+2 days, with instant settlement available.
+
+**What about students who already paid me by UPI?** Bulk-import them from Excel or a Google Sheet and add them to the course, so everyone learns in the same place.
+
+**Do I get an invoice for each sale?** Every order has an invoice number in the sales register, which you can export for your accountant.
+
+**Do I need an app as well?** Not at first. Students can buy and learn on your website; your own Android app is included on every plan when you want it.
+
+## I retired after 30 years of teaching Chemistry and I am not good with technology. How do I start teaching one subject online?
+
+URL: https://allcoaching.in/answers/retired-teacher-first-online-course
+
+**Short answer:** Start the 7-day free trial, then take yearly Starter: ₹6,999 a year plus a 10% fee per sale. Record one chapter at a time, upload it, set a price and share the course link on WhatsApp; payment, student login and the app run on their own. At about ₹45,000 of first-year sales (illustrative) the platform costs ₹11,499 a year before GST.
+
+- **Pick:** Yearly Starter (₹6,999 a year + 10% per sale)
+- **Cost at ₹45,000 of sales:** About ₹11,499 a year (Illustrative, before GST)
+- **Stuck on a step:** WhatsApp us (+91 98899 77262)
+
+**Not the fit when:**
+
+- You teach three or four students at home. A Zoom link and UPI are enough at that size; a platform starts to pay when you sell to students you will never meet.
+- You want someone to record, edit and upload for you. AllCoaching is a studio you run yourself. We answer questions on WhatsApp, but we do not make your course.
+- You expect a fixed income from the first month. No platform brings or guarantees students. The first ones come from people who already know you: former students, parents and colleagues.
+- You only want to give free lessons. Then a YouTube channel alone is simpler. The plan makes sense when students pay for the course.
+
+**Also asked as:** "How can a retired teacher start teaching online in India?" · "Easiest way for a retired teacher to sell one online course" · "Retire ho gaya hoon, technology nahi aati, online padhana kaise shuru karun?" · "रिटायर्ड शिक्षक हूं, एक विषय ऑनलाइन पढ़ाना चाहता हूं, कैसे शुरू करूं?" · "Simple teaching platform for an older teacher who is not good with technology"
+
+**What do I need to record lessons?** A smartphone on a stand, a quiet room and a clip-on microphone are enough to begin. Record one topic per video, 10 to 20 minutes long, and upload it to the course.
+
+**Can I teach live instead of recording?** Yes. Schedule live classes on YouTube Live or Zoom from the studio, or use the built-in classroom, which has 5 hours a month on yearly Starter. Students join from your website or app.
+
+**Who helps me if I get stuck?** Write to us on WhatsApp at +91 98899 77262 or at contact@allcoaching.in. There is no sales call; you set it up yourself, and we answer questions on the way.
+
+**How do students pay me?** By UPI or card on your course page. The money, after the 10% fee and gateway charges, reaches your bank on Razorpay settlement, usually T+2 days.
+
+**What if teaching online does not work out for me?** Try it in the 7-day free trial first, with no card. Paid plans have no refunds; if you stop later, the academy goes offline at the end of the paid period and you get 30 days to export your content.
+
+## My coaching runs on five WhatsApp groups: notes, class links, fee screenshots. How do I move everything into my own app?
+
+URL: https://allcoaching.in/answers/whatsapp-group-coaching-move-to-own-app
+
+**Short answer:** Move to AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale. Each WhatsApp group becomes a course or batch in your own Android app, with notes, recordings and class links in one place, and students pay on the course page instead of sending screenshots. At ₹2.5 lakh of yearly sales (illustrative) the platform costs about ₹31,749 a year, with 3 logins for you and your two teachers.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% per sale)
+- **Cost at ₹2.5 lakh of sales:** About ₹31,749 a year (Illustrative, before GST)
+- **Move up when:** Sales pass ~₹4.7 lakh (Then monthly Starter (0%) costs less)
+
+**Not the fit when:**
+
+- Your groups are free communities, not paid batches. If nobody pays, a WhatsApp Channel or a free YouTube playlist does the job.
+- You must switch in the middle of exam season. Move at the start of a new batch, when students expect a change, not a month before their exam.
+- You want WhatsApp to stay the classroom. With AllCoaching, WhatsApp is for announcements only; lessons, notes, tests and fees move into your app.
+- Most of your fees are paid in cash. The studio collects online payments; cash at the counter stays in your own register.
+
+**Also asked as:** "How do I move my coaching from WhatsApp groups to an app?" · "Replace WhatsApp groups with my own coaching app for notes and fees" · "Sab kuch WhatsApp group pe chalta hai, apna app kaise banaun?" · "WhatsApp pe notes aur fees screenshot manage karna band karna hai" · "कोचिंग के WhatsApp ग्रुप से अपने ऐप पर कैसे जाएं?"
+
+**Should I delete the WhatsApp groups?** No. Keep one group or a WhatsApp Channel for announcements and move lessons, notes and fees into the app. For the first few weeks, post each new lesson's link in the group.
+
+**How do students who already paid get access?** Bulk-import them from Excel or a Google Sheet and add them to the right course or batch. They log in with their phone number and see everything you have added.
+
+**Do I have to upload the old notes and recordings again?** Yes, once. Upload the PDFs and videos you want to keep into each course, in order; YouTube videos can be added as links and play in your branded player.
+
+**Will students need a new app?** Yes, your own Android app, which you publish on your own Google Play Console (US$25 once, paid to Google). Students can also open your academy website in a browser.
+
+**How do students ask doubts without the group?** Students ask a doubt on the lesson itself, tied to the minute in the video, and you answer it in the studio.
+
+## I spend the first week of every month chasing fees from 200 students. How do I collect fees online, send reminders automatically and stop access when someone does not pay?
+
+URL: https://allcoaching.in/answers/collect-coaching-fees-online-with-reminders
+
+**Short answer:** Put each batch on AllCoaching as a course with a one-month access period and take the monthly Starter plan: ₹3,999 a month at 0% commission. Students pay by UPI or card, get automatic fee reminders, and lose access when the month runs out until they pay again. At ₹19.2 lakh of yearly fees (illustrative) the platform costs ₹47,988 a year, and you keep 100% of each fee before gateway charges.
+
+- **Pick:** Monthly Starter (₹3,999 a month · 0% commission)
+- **Cost for a year:** ₹47,988 (Before GST, at any fee total)
+- **Fees under ~₹4.7 lakh a year:** Yearly Growth (₹12,999 a year + 7.5% per sale)
+
+**Not the fit when:**
+
+- Most parents pay cash at the counter. The studio collects and records online payments; a cash-first centre is better served by a simple fee register.
+- Every student has a different instalment plan. Check how your fee structure maps to courses and access periods in the free trial before you move every batch.
+- You need parents' bank accounts debited automatically. What the studio does is reminders and access expiry; ask us on WhatsApp first if automatic debit is a must for you.
+- You often let students attend unpaid for weeks. The automatic cut-off will feel strict. Decide your grace rule before you switch it on for a batch.
+
+**Also asked as:** "How do I collect monthly coaching fees online with automatic reminders?" · "Software that stops course access when a student does not pay fees" · "Har mahine fees ke liye call karna padta hai, automatic reminder wala app chahiye" · "कोचिंग की मासिक फीस ऑनलाइन कैसे लें और रिमाइंडर अपने आप कैसे जाएं?" · "Online fee collection for a coaching centre with access expiry"
+
+**Can parents pay by UPI?** Yes. Students and parents pay by UPI or card on the course page or in your app. Payment-gateway charges are separate and set by the gateway.
+
+**What happens when a student pays late?** Access closes when the paid period ends and opens again when the payment comes through.
+
+**Can I see who has paid?** The course's students tab shows each student's status and amount paid, and you can export the student list as CSV.
+
+**Do I get invoices for my accountant?** The sales register lists every order with its invoice number, ready to export. Whether your fees need GST is a question for your CA.
+
+**Is there a limit on how much I can collect?** No. There is no sales limit on any plan, and monthly plans take 0% commission on every fee.
+
+## I teach GATE Mechanical on my own. Where do I sell a mock test series and PDF notes under my own name?
+
+URL: https://allcoaching.in/answers/gate-faculty-sell-test-series-alone
+
+**Short answer:** Sell it on AllCoaching on the yearly Starter plan: ₹6,999 a year plus a 10% fee per sale. You build full-length GATE mocks with timer, negative marking, rank, percentile and solutions, sell PDF notes with your logo and each student's name watermarked, and run it all from one login. At ₹2 lakh of yearly sales (illustrative) the platform costs ₹26,999 a year; past about ₹2.4 lakh, yearly Growth costs less.
+
+- **Pick:** Yearly Starter (₹6,999 a year + 10% per sale)
+- **Cost at ₹2 lakh of sales:** ₹26,999 a year (Illustrative, before GST)
+- **Move up when:** Sales pass ~₹2.4 lakh (Then yearly Growth costs less)
+
+**Not the fit when:**
+
+- Your mocks must copy GATE's exact screen. The tests have a timer, question palette and negative marking; check numerical-answer and multiple-select questions and any calculator need in the free trial before you promise an identical GATE interface.
+- You want students handed to you. Buyers come from your YouTube, Telegram and college contacts; the marketplace listing is only an extra channel.
+- You sell one PDF a year. A UPI link is enough for that.
+- You plan to hire teachers soon. Yearly Starter has one login; with a team, look at yearly Growth (3 seats) or a monthly plan (5 or more).
+
+**Also asked as:** "Platform to sell a GATE test series online as an individual teacher" · "How do I sell my GATE mock tests and notes under my own brand?" · "Main akela GATE padhata hoon, test series kahan bechun?" · "GATE की टेस्ट सीरीज़ और नोट्स अपने नाम से ऑनलाइन कैसे बेचूं?" · "GATE faculty own test series website with rank and percentile"
+
+**Can I import my existing questions?** Yes. Import questions from Word or CSV into the test editor, then set marks, negative marking, time limit and attempts.
+
+**Can I sell the test series and notes separately?** Yes. Each can be its own course with its own price, or put both in one course as a bundle. Discount codes work on either.
+
+**How do I stop students sharing mock answers?** Random question order changes the order for each student, and in your app an anti-cheat screen lock keeps the test on screen.
+
+**Do students need my app to take a test?** No. Tests run on your academy website and in your Android app. The anti-cheat screen lock works in the app only.
+
+**What does a student see after a mock?** Score, rank and percentile, the leaderboard, solutions and section-wise and topic-wise analysis.
+
+## I run an offline coaching with four batches and three teachers. Which software gives me batch timetables, attendance and a student app before I sell anything online?
+
+URL: https://allcoaching.in/answers/offline-coaching-batches-attendance-software
+
+**Short answer:** Take AllCoaching on the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale. It has 5 logins, so you and your three teachers each get your own, and you run batch timetables and attendance while students get your own Android app for notes, tests and class updates. With no online sales the platform costs ₹24,999 a year before GST; the 5% fee applies only once you start selling online.
+
+- **Pick:** Yearly Pro (₹24,999 a year + 5% per sale)
+- **Cost with no online sales:** ₹24,999 a year (Before GST)
+- **Move when:** Online sales pass ~₹4.6 lakh (Then monthly Starter (0%) costs less)
+
+**Not the fit when:**
+
+- You need a full school ERP. Hostel, transport, salaries and board report cards are not what the studio does; it runs batches, attendance, tests, content and online fees.
+- Attendance must come from a biometric or RFID machine. In the studio, attendance is marked by hand or from time in the live class.
+- Only you will ever log in. Then yearly Starter, ₹6,999 a year with one login, is enough; Pro is for a team.
+- The centre will stay offline for good. A plain attendance app may be all you need. AllCoaching pays off when recorded lectures, tests or online fees follow.
+
+**Also asked as:** "Attendance and batch timetable software for an offline coaching centre" · "Coaching management app with a student app for 4 batches" · "Offline coaching ke liye attendance aur timetable app kaunsa lein?" · "ऑफलाइन कोचिंग के बैच, अटेंडेंस और स्टूडेंट ऐप के लिए कौन सा सॉफ्टवेयर लूं?" · "Do I need an LMS if my coaching is not selling online yet?"
+
+**Can I use it without selling courses online?** Yes. Bulk-import students from Excel or a Google Sheet, put them in batches and use attendance, tests, notes and the app. The 5% fee applies only to online sales.
+
+**What can my teachers do with their logins?** Each teacher gets an Editor login to create and edit courses, videos, PDFs and tests. Billing, payouts and adding people stay with you as Owner.
+
+**How do students get the app?** The studio builds your Android app; you publish it on your own Google Play Console (US$25 once, paid to Google) and share the link with each batch.
+
+**Can absent students catch up online?** Yes. Add a live class on YouTube Live, Zoom or the built-in classroom (15 hours a month on yearly Pro) to the batch, and upload the recording to the course afterwards.
+
+**What if I start selling recorded courses later?** Sell them on the same academy. On yearly Pro each online sale has a 5% fee; once online sales pass about ₹4.6 lakh a year, monthly Starter at 0% costs less, though it has no iOS app.
+
+## I sell on Graphy and pay a fee on every sale. My sales have grown to about ₹8 lakh a year. Will switching save me money, and to which plan?
+
+URL: https://allcoaching.in/answers/graphy-fee-per-sale-switch-which-plan
+
+**Short answer:** At that size an AllCoaching monthly Starter plan, ₹3,999 a month at 0% commission, costs ₹47,988 a year before GST. Graphy lists its Launch plan at ₹24,999 a year plus 10% per sale (graphy.com/pricing, checked 27 Nov 2026), which is ₹1,04,999 at ₹8 lakh of sales (illustrative). Check your own invoices first: Graphy's page does not state GST, and gateway charges apply on both sides.
+
+- **Pick:** Monthly Starter (₹3,999 a month · 0% commission)
+- **Cost at ₹8 lakh of sales:** ₹47,988 a year (Illustrative, before GST)
+- **Need an iOS app:** Monthly Growth (₹5,999 a month · 0%)
+
+**Not the fit when:**
+
+- You are mid-way through a paid Graphy year. Run both side by side, move new admissions first, and close the old plan when its term ends.
+- You depend on a feature you have not checked here. List what you use on Graphy, test each one in the 7-day trial, and do not move until it is covered.
+- You do not want students to log in somewhere new. Every student signs in to your new academy and, if you use apps, installs your new Android app once.
+- Your sales fall back under about ₹4 lakh a year. Then a fixed monthly plan is not our lowest cost; yearly Starter or Pro is, with their own fee per sale.
+
+**Also asked as:** "Graphy alternative without a fee on every sale" · "Is it worth switching from Graphy once my course sales grow?" · "Graphy har sale pe fee leta hai, switch karun to kitna bachega?" · "Graphy पर हर बिक्री पर फीस लगती है, दूसरा प्लेटफॉर्म लूं तो कितना बचेगा?" · "Graphy vs AllCoaching cost at ₹8 lakh of sales"
+
+**Where do the Graphy numbers come from?** From Graphy's own pricing page, graphy.com/pricing, read on 27 November 2026. Prices change, so check the page and your last invoice before you decide.
+
+**Does Graphy's ₹10 minimum fee matter?** It matters for low-priced items. Graphy's page says each fee is the percentage or ₹10, whichever is higher, so on a ₹49 item the fee is ₹10, not ₹4.90.
+
+**How do I move my students?** Get your student list from Graphy, bulk-import it from Excel or a Google Sheet into the studio, then share your new website and app link.
+
+**Can I keep my domain?** Yes, if it is registered in your name. Point it to your AllCoaching academy with the DNS records the studio shows; connecting a domain is free on every plan.
+
+**What if my sales drop again?** Monthly plans have no lock-in. Stop autopay and choose a yearly plan in the studio if a per-sale fee costs less at your new level.
+
+## Two of us run the coaching as partners, with four teachers, and we all share one password. Which plan gives each of us a separate login and the right access?
+
+URL: https://allcoaching.in/answers/two-partner-coaching-team-logins
+
+**Short answer:** Take the monthly Growth plan: ₹5,999 a month at 0% commission, with 10 team seats. One partner holds the Owner login with billing and payouts; the other partner and the four teachers get Editor or Analyst logins, and nobody shares a password again. It costs ₹71,988 a year before GST at any sales level, and Growth includes your own iOS app after 30 days.
+
+- **Pick:** Monthly Growth (₹5,999 a month · 10 seats)
+- **Cost for a year:** ₹71,988 (Before GST, at any sales level)
+- **Past 10 people:** Monthly Pro (₹7,999 a month · 20 seats)
+
+**Not the fit when:**
+
+- Both partners need equal control of billing and payouts. The studio has one Owner, and only the Owner sees billing and payouts and adds people. Agree in writing who holds it.
+- Each teacher must see only their own batch. Editor and Analyst work across the academy; check in the free trial whether that is enough separation for you.
+- You want each teacher's share of sales paid out automatically. Payouts go to the academy's bank account; splitting income between partners and teachers stays your own arrangement.
+- Only five of you will ever log in. Then monthly Starter (₹3,999 a month) or yearly Pro, both with 5 seats, costs less.
+
+**Also asked as:** "Coaching platform with separate logins for partners and teachers" · "How do I give teachers their own login without sharing the admin password?" · "Do partner aur 4 teacher hain, sabka alag login chahiye, kaunsa plan lein?" · "कोचिंग में पार्टनर और टीचरों के अलग-अलग लॉगिन कैसे बनाएं?" · "LMS with Owner, Editor and Analyst roles for a coaching team"
+
+**Can both partners be Owners?** No. Each academy has one Owner, who handles the plan, billing, payouts and adding people. Give the second partner an Editor login, or Analyst if they only need sales and reports.
+
+**What happens when a teacher leaves?** Remove their login in the studio. Their access ends at once; the courses stay in the academy.
+
+**Can a teacher see how much we earn?** Analysts see analytics and sales. Neither Editors nor Analysts see billing or payouts.
+
+**Does each teacher need a separate plan?** No. Seats are part of your plan: 10 on monthly Growth. Each teacher signs in with the phone number or email you add.
+
+**How do we split income between partners?** Payouts go to the academy's bank account. Split it as your partnership deed says; the transactions export gives both partners the same numbers.
+
+## I teach guitar and music theory online, and my students keep asking for a certificate when they finish. Which platform gives completion certificates in my academy's name?
+
+URL: https://allcoaching.in/answers/skill-course-completion-certificates-platform
+
+**Short answer:** Run the course on AllCoaching on the yearly Starter plan: ₹6,999 a year plus a 10% fee per sale. When a student completes the course, a certificate with your academy's branding and a unique ID is issued automatically, and the student can download and share it. At ₹1.5 lakh of yearly sales (illustrative) the platform costs ₹21,999 a year before GST.
+
+- **Pick:** Yearly Starter (₹6,999 a year + 10% per sale)
+- **Cost at ₹1.5 lakh of sales:** ₹21,999 a year (Illustrative, before GST)
+- **Move up when:** Sales pass ~₹2.4 lakh (Then yearly Growth costs less)
+
+**Not the fit when:**
+
+- Students need a graded music exam certificate. An AllCoaching certificate is your academy's completion proof, not a Trinity, ABRSM, government or university qualification.
+- You want to judge each student's playing before certifying. The certificate follows course completion, so build your practical check into the course, for example a final test or a live review before the last lesson.
+- You teach only live one-to-one lessons. Certificates here follow a course; for pure one-to-one teaching a calendar and UPI may be all you need.
+- You expect a marketplace to find students for you. Students come through your own Instagram, YouTube and referrals; the marketplace listing is only an extra channel.
+
+**Also asked as:** "Online course platform that gives certificates in my academy's name" · "How do I give completion certificates for my guitar course?" · "Students certificate maangte hain, apni academy ke naam se certificate kaise dun?" · "अपने म्यूज़िक कोर्स के लिए अपनी अकादमी के नाम से सर्टिफिकेट कैसे दें?" · "LMS with automatic completion certificates for skill courses in India"
+
+**What does the certificate say?** Your academy's name and branding, the student's name, the course completed and a unique certificate ID. It records completion of your course; it is not a government or university qualification.
+
+**When is the certificate issued?** Automatically, when the student completes the course. Plan the lessons and the final test so that finishing them really means the student has learnt the skill.
+
+**Can students download it?** Yes. Students download and share their certificate from the course.
+
+**Is the certificate legally valid?** It is valid as what it is: proof that a student finished your course. Do not call it accredited or government-recognised unless a recognised body has actually accredited your course.
+
+**Can I add music theory tests?** Yes. Add timed quizzes with solutions to any module, for example on scales, chords and notation.
+
+## We are a BPSC coaching in Patna and sell prelims test series in Hindi and English medium. Which platform should we use, and which plan?
+
+URL: https://allcoaching.in/answers/state-psc-coaching-hindi-test-series
+
+**Short answer:** Take AllCoaching on the monthly Starter plan: ₹3,999 a month at 0% commission. Sell a Hindi-medium and an English-medium test series as two courses, each with negative marking, rank, percentile and solutions, and give your three faculty their own logins. At ₹6 lakh of yearly sales (illustrative) the platform costs ₹47,988 a year before GST, and you keep 100% of each sale before gateway charges.
+
+- **Pick:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
+- **Cost at ₹6 lakh of sales:** ₹47,988 a year (Illustrative, before GST)
+- **Sales under ~₹4.6 lakh:** Yearly Pro (₹24,999 a year + 5% · 5 seats)
+
+**Not the fit when:**
+
+- You need a Hindi/English switch on every question of one test. Run two separate test series instead, and import a sample Devanagari paper from Word in the free trial before you announce dates.
+- Your main product is mains answer-writing evaluation. The studio's tests are objective and auto-graded; checking descriptive answers stays outside the test engine.
+- Many of your students use iPhones. Monthly Starter has no iOS app; monthly Growth, at ₹5,999 a month, adds it after 30 days.
+- You want a ready-made question bank. AllCoaching does not supply or write questions; your faculty write them and import them from Word or CSV.
+
+**Also asked as:** "Platform to sell a BPSC test series in Hindi and English" · "State PSC coaching app with Hindi-medium mock tests" · "BPSC test series Hindi aur English dono me online kaise bechein?" · "राज्य PSC की हिंदी और अंग्रेज़ी टेस्ट सीरीज़ के लिए कौन सा प्लेटफॉर्म लें?" · "UPPSC, RAS or MPPSC online test series platform for a coaching"
+
+**Can the tests be in Hindi?** Yes. Questions, options and solutions can be in Hindi (Devanagari) or English. Write them in Word, import them, and preview one full paper before you publish.
+
+**Can a student buy both the Hindi and English series?** Yes. They are two courses; a student can buy either or both, and you can offer a discount code on the pair.
+
+**How are rank and percentile worked out?** Among the students who took the same test on your academy. The leaderboard shows the toppers, and you can export ranks as CSV to publish a toppers list.
+
+**Can we run live current-affairs classes too?** Yes. Unlimited live classes on YouTube Live or Zoom, plus 20 hours a month of built-in live classroom on monthly Starter.
+
+**What if sales are lower after the exam?** Monthly plans have no lock-in. If yearly sales settle below about ₹4.6 lakh, yearly Pro (₹24,999 + 5%) costs less and also has 5 seats.
+
+## We run NDA and CDS coaching in Dehradun and want online batches for students across India. Which platform gives us live batches, mock tests and our own app?
+
+URL: https://allcoaching.in/answers/nda-defence-coaching-online-batches
+
+**Short answer:** Take AllCoaching on the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale. You run live batches with timetables, NDA and CDS mocks with negative marking, rank and percentile, and your own Android app, with your iOS app after 30 days. At ₹9 lakh of yearly sales (illustrative) the platform costs ₹69,999 a year before GST; past about ₹9.4 lakh, monthly Growth at 0% costs less.
+
+- **Pick:** Yearly Pro (₹24,999 a year + 5% per sale)
+- **Cost at ₹9 lakh of sales:** ₹69,999 a year (Illustrative, before GST)
+- **Move when:** Sales pass ~₹9.4 lakh (Then monthly Growth (0%) costs less)
+
+**Not the fit when:**
+
+- Your edge is SSB interview and physical training. Group tasks, interviews and fitness happen in person; the studio covers the written exam: classes, notes and tests.
+- No one on your team will teach on camera. Online batches need someone to take live classes or record lectures every week.
+- Your aspirants only use Android. Then you do not need a plan with iOS, and at ₹9 lakh of sales monthly Starter, ₹3,999 a month at 0%, costs less.
+- You expect the app to bring students. Students come from your YouTube, Instagram and past selections; the marketplace listing is only an extra channel.
+
+**Also asked as:** "Online platform for NDA and CDS coaching with live classes and mock tests" · "Defence coaching app for Android and iPhone under our own brand" · "NDA coaching ke liye online batch aur test series wala app kaunsa hai?" · "NDA और CDS कोचिंग के लिए ऑनलाइन बैच, टेस्ट और ऐप कैसे शुरू करें?" · "AFCAT and CDS online coaching platform for a defence academy"
+
+**Can we take attendance for online batches?** Yes. Attendance is marked from time in the live class or by hand, and exports as CSV.
+
+**Can students take mocks on the website too?** Yes. Tests run on your academy website and in your app; the anti-cheat screen lock works in the app only.
+
+**Do we need our own Apple and Google accounts?** Yes. Apps are published only on your own accounts: Google Play Console (US$25 once) and Apple App Store Connect (US$99 a year). The iOS app comes after 30 days on Growth or Pro.
+
+**Can we sell NDA and CDS batches separately?** Yes. Each batch or test series is its own course with its own price; bundle them, or add a discount code for students who buy both.
+
+**What if we stop after a year?** The academy goes offline at the end of the paid period and you get 30 days to export content and data or come back. Yearly plans have no refund for unused months.

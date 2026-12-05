@@ -97,7 +97,7 @@ Question Often Asked
 
 ### Which should a busy teacher start with — recorded or live?
 
-Start with whichever you can deliver consistently. If your evenings are unpredictable, **a recorded mini-course is safer because it does not depend on your being free at a fixed time** — you build it once on a weekend and it sells on its own. If you reliably have one or two free evenings, a small live batch builds trust and reviews faster. Many teachers do a recorded course first, then add a live batch once they see real demand.
+Start with whichever you can deliver consistently. If your evenings are unpredictable, **a recorded mini-course is safer because it does not depend on your being free at a fixed time** — you build it once on a weekend and it sells on its own. If you reliably have one or two free evenings, a small live batch builds trust and reviews faster. Many teachers do a recorded course first, then add a live batch once they see real demand. If you teach full time and only your evenings are free, see [which plan suits a school teacher starting a first paid course in the evenings](https://allcoaching.in/answers/school-teacher-side-income-online-course).
 
 ## Staying ethical alongside a school job.
 

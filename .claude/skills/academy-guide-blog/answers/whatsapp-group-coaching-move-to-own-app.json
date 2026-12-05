@@ -1,0 +1,166 @@
+{
+  "slug": "whatsapp-group-coaching-move-to-own-app",
+  "order": 25,
+  "title": "Coaching Runs on WhatsApp Groups: How Do I Move to an App?",
+  "description": "My coaching runs notes, class links and fees on WhatsApp groups. How do I move to my own app? The plan, the cost at 150 students and when to stay on WhatsApp.",
+  "keywords": [
+    "move coaching from whatsapp to app",
+    "whatsapp group coaching to own app",
+    "replace whatsapp groups for coaching",
+    "coaching app instead of whatsapp",
+    "stop sharing notes on whatsapp"
+  ],
+  "situation": "Moving off WhatsApp groups",
+  "question": "My coaching runs on five WhatsApp groups: notes, class links, fee screenshots. <b>How do I move everything into my own app?</b>",
+  "who": [
+    "Coaching: owner + 2 teachers",
+    "About 150 students in 5 WhatsApp groups",
+    "Notes and links lost in the chat",
+    "Fees paid by UPI screenshot"
+  ],
+  "short_answer": "Move to AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>. Each WhatsApp group becomes a course or batch in your own Android app, with notes, recordings and class links in one place, and students pay on the course page instead of sending screenshots. At ₹2.5 lakh of yearly sales (illustrative) the platform costs about ₹31,749 a year, with 3 logins for you and your two teachers.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% per sale"
+    ],
+    [
+      "Cost at ₹2.5 lakh of sales",
+      "About ₹31,749 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Move up when",
+      "Sales pass ~₹4.7 lakh",
+      "Then monthly Starter (0%) costs less"
+    ]
+  ],
+  "not_fit": [
+    "<b>Your groups are free communities, not paid batches.</b> If nobody pays, a WhatsApp Channel or a free YouTube playlist does the job.",
+    "<b>You must switch in the middle of exam season.</b> Move at the start of a new batch, when students expect a change, not a month before their exam.",
+    "<b>You want WhatsApp to stay the classroom.</b> With AllCoaching, WhatsApp is for announcements only; lessons, notes, tests and fees move into your app.",
+    "<b>Most of your fees are paid in cash.</b> The studio collects online payments; cash at the counter stays in your own register."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/student-buy.webp",
+    "alt": "Student app screens: a course page with the buy button, a live class and a PDF in the viewer",
+    "caption": "In your own app a student buys the batch, joins the live class and reads the notes, instead of scrolling a WhatsApp group. Shown with a demo academy."
+  },
+  "why": [
+    [
+      "One app instead of five groups",
+      "Each group becomes a course: recordings, PDFs, tests and the live-class link sit in order, so a student who joins late finds every past lesson. Announcements go out as push notifications."
+    ],
+    [
+      "Fees without screenshots",
+      "Students pay by UPI or card on the course page and get access at once. Every order is in the studio's transactions list, ready to export."
+    ],
+    [
+      "Bring everyone in one go",
+      "Bulk-import your students from Excel or a Google Sheet, then post the app link in each group once."
+    ],
+    [
+      "Growth fits a small team",
+      "Yearly Growth gives 3 logins (you as Owner, two teachers as Editors), 1 TB of video storage, 10 hours a month of built-in live classroom and your own iOS app after 30 days."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": [
+      "Your yearly sales",
+      "Yearly Growth (7.5%)",
+      "Yearly Pro (5%)",
+      "Monthly Starter (0%)"
+    ],
+    "rows": [
+      [
+        "₹1.5 lakh",
+        "₹24,249",
+        "₹32,499",
+        "₹47,988"
+      ],
+      [
+        "₹2.5 lakh (illustrative)",
+        "₹31,749",
+        "₹37,499",
+        "₹47,988"
+      ],
+      [
+        "₹4 lakh",
+        "₹42,999",
+        "₹44,999",
+        "₹47,988"
+      ],
+      [
+        "₹6 lakh",
+        "₹57,999",
+        "₹54,999",
+        "₹47,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      1,
+      3
+    ],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Yearly Starter is left out because it has one login and this coaching needs three. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Should I delete the WhatsApp groups?",
+      "No. Keep one group or a WhatsApp Channel for announcements and move lessons, notes and fees into the app. For the first few weeks, post each new lesson's link in the group."
+    ],
+    [
+      "How do students who already paid get access?",
+      "Bulk-import them from Excel or a Google Sheet and add them to the right course or batch. They log in with their phone number and see everything you have added."
+    ],
+    [
+      "Do I have to upload the old notes and recordings again?",
+      "Yes, once. Upload the PDFs and videos you want to keep into each course, in order; YouTube videos can be added as links and play in your branded player."
+    ],
+    [
+      "Will students need a new app?",
+      "Yes, your own Android app, which you publish on your own Google Play Console (US$25 once, paid to Google). Students can also open your academy website in a browser."
+    ],
+    [
+      "How do students ask doubts without the group?",
+      "Students ask a doubt on the lesson itself, tied to the minute in the video, and you answer it in the studio."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "How do I move my coaching from WhatsApp groups to an app?"
+    ],
+    [
+      "en",
+      "Replace WhatsApp groups with my own coaching app for notes and fees"
+    ],
+    [
+      "en-Latn",
+      "Sab kuch WhatsApp group pe chalta hai, apna app kaise banaun?"
+    ],
+    [
+      "en-Latn",
+      "WhatsApp pe notes aur fees screenshot manage karna band karna hai"
+    ],
+    [
+      "hi",
+      "कोचिंग के WhatsApp ग्रुप से अपने ऐप पर कैसे जाएं?"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/whatsapp-group-to-online-academy",
+      "From WhatsApp group to online academy"
+    ],
+    [
+      "/blog/students-wont-download-coaching-app-whatsapp",
+      "Students won't download your app: what to do"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

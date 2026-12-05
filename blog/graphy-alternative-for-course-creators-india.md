@@ -66,7 +66,7 @@ Question educators ask
 
 ### Is Graphy too expensive, or am I just not selling enough yet?
 
-Usually it is about stage, not the platform. A yearly plan feels heavy when sales are small and light when they grow. Ask Graphy for the rupee price and fee per sale for your plan, then compare the total at your real sales level, not the headline number.
+Usually it is about stage, not the platform. A yearly plan feels heavy when sales are small and light when they grow. Ask Graphy for the rupee price and fee per sale for your plan, then compare the total at your real sales level, not the headline number. If your Graphy sales have grown to several lakh a year, see [whether switching from a fee-per-sale Graphy plan saves money, and to which plan](https://allcoaching.in/answers/graphy-fee-per-sale-switch-which-plan).
 
 ### 2. Wanting your own app on every plan
 

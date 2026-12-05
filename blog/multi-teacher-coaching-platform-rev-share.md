@@ -89,7 +89,7 @@ This is the same no-code path an individual uses to [launch an online coaching a
 
 The sharpest edge of per-seat pricing shows up when an institute does the right thing: hires a promising new teacher. That seat is billed from day one, while the first batch is still being built — so the institute pays for capacity before it earns from it.
 
-On AllCoaching the plan price covers the plan's seats, so **adding a teacher within your seats does not raise the bill**; moving beyond them means moving up a plan (on monthly plans, 10 seats on Growth and 20 on Pro). Running fee collection across a growing faculty is its own workload, covered in [automated fee management software for teachers](https://allcoaching.in/blog/automated-fee-management-software-for-teachers).
+On AllCoaching the plan price covers the plan's seats, so **adding a teacher within your seats does not raise the bill**; moving beyond them means moving up a plan (on monthly plans, 10 seats on Growth and 20 on Pro). Running fee collection across a growing faculty is its own workload, covered in [automated fee management software for teachers](https://allcoaching.in/blog/automated-fee-management-software-for-teachers). If two partners and a few teachers still share one password, see [which plan gives a partner-run coaching separate logins with the right access](https://allcoaching.in/answers/two-partner-coaching-team-logins).
 
 Question Often Asked
 

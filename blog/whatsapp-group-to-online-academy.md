@@ -86,7 +86,7 @@ You cannot tell who watched yesterday's recording, who opened the PDF or who ski
 
 ## When should you move students from WhatsApp to an app or academy?
 
-Move when you spend more time managing the batch than teaching it: when fee checks take more than an evening a month, when you post the same thing in two groups, or when you want to sell a recorded course to students you will never meet. If you teach one small batch of friends' children, WhatsApp may be all you need for now.
+Move when you spend more time managing the batch than teaching it: when fee checks take more than an evening a month, when you post the same thing in two groups, or when you want to sell a recorded course to students you will never meet. If you teach one small batch of friends' children, WhatsApp may be all you need for now. If your coaching already runs notes, class links and fee screenshots across several groups, see [which plan fits moving a WhatsApp-run coaching into its own app, and when to stay on WhatsApp](https://allcoaching.in/answers/whatsapp-group-coaching-move-to-own-app).
 
 Signs it is time:
 

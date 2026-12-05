@@ -1,0 +1,166 @@
+{
+  "slug": "spoken-english-trainer-batches-platform",
+  "order": 20,
+  "title": "Spoken English Trainer: Platform for Live Batches",
+  "description": "A spoken English trainer runs small live batches plus recorded practice with one co-trainer. The plan, the cost at ₹5.4 lakh a year, and when AllCoaching is not the fit.",
+  "keywords": [
+    "spoken english trainer platform",
+    "spoken english live batches app",
+    "online spoken english academy",
+    "spoken english classes with recorded practice",
+    "platform for english speaking course"
+  ],
+  "situation": "Spoken English · small batches",
+  "question": "I train spoken English in small live batches with recorded practice. <b>Which platform runs both under my own name?</b>",
+  "who": [
+    "Spoken English trainer",
+    "One co-trainer",
+    "Batches of 8 to 12 learners",
+    "About 180 learners a year"
+  ],
+  "short_answer": "Use AllCoaching on the <b>monthly Starter plan: ₹3,999 a month, 0% commission, 5 team seats</b>. Run speaking batches on your own Zoom account from the academy, keep recorded practice lessons and quizzes in the same course, and give a completion certificate at the end. At 180 learners paying ₹3,000 (₹5.4 lakh a year, illustrative) the platform costs ₹47,988 a year.",
+  "pick": [
+    [
+      "Pick",
+      "Monthly Starter",
+      "₹3,999 a month · 0% commission"
+    ],
+    [
+      "Cost for a year",
+      "₹47,988",
+      "Before GST, at any sales level"
+    ],
+    [
+      "Under ~₹4.6 lakh of sales",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% · 3 seats"
+    ]
+  ],
+  "not_fit": [
+    "<b>You teach one learner at a time on fixed slots.</b> One-to-one coaching booked by calendar fits a booking tool better; AllCoaching is built around batches and courses.",
+    "<b>You want every speaking batch in the built-in classroom.</b> Monthly Starter includes 20 hours a month and daily batches need more, so they run on your Zoom account, where Zoom's own plan applies.",
+    "<b>You need an accredited certificate.</b> The completion certificate shows a learner finished your course; it is not a degree or an exam score.",
+    "<b>Most of your learners want an iPhone app.</b> Monthly Starter has no iOS app; monthly Growth (₹5,999 a month) adds it after 30 days."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/timetable.webp",
+    "alt": "AllCoaching studio create batch timetable: subject, days, time, length and teacher, with live classes on the batch",
+    "caption": "A batch timetable: subject, days, time and teacher, with its live classes."
+  },
+  "why": [
+    [
+      "Live and recorded in one course",
+      "A course holds live classes, practice videos, PDFs and quizzes in the order you set, so learners know what to do between batches."
+    ],
+    [
+      "Two trainers, separate logins",
+      "Give your co-trainer an Editor login for batches and content; you keep the Owner login and the money side."
+    ],
+    [
+      "Batches with a timetable and attendance",
+      "Set each batch's days, time and trainer, and see who was present, late or absent."
+    ],
+    [
+      "A certificate learners can share",
+      "Learners get a course completion certificate when they finish, something they are glad to post and show."
+    ]
+  ],
+  "maths": {
+    "h2": "Live hours, seats and cost",
+    "head": [
+      "Plan",
+      "Built-in classroom",
+      "Team seats",
+      "Cost at ₹5.4 lakh of sales"
+    ],
+    "rows": [
+      [
+        "Yearly Growth",
+        "10 h a month",
+        "3",
+        "₹53,499"
+      ],
+      [
+        "Yearly Pro",
+        "15 h a month",
+        "5",
+        "₹51,999"
+      ],
+      [
+        "Monthly Starter",
+        "20 h a month",
+        "5",
+        "₹47,988"
+      ],
+      [
+        "Monthly Growth",
+        "50 h a month",
+        "10",
+        "₹71,988"
+      ]
+    ],
+    "best": [
+      null,
+      null,
+      3,
+      null
+    ],
+    "caption": "Total platform cost for a year at ₹5.4 lakh of sales (180 learners × ₹3,000, illustrative), before 18% GST and payment-gateway charges. Classes on Zoom or YouTube Live are unlimited on every plan; built-in classroom hours are separate. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Can learners speak in the live class?",
+      "On Zoom, yes, as in any Zoom meeting. YouTube Live is one-way, so keep it for talks and demo classes, not speaking practice."
+    ],
+    [
+      "Can I sell a recorded practice course on its own?",
+      "Yes. Make it a separate course with its own price and access period, and offer it to learners who finish a live batch."
+    ],
+    [
+      "How do learners pay?",
+      "By UPI or card on your course page or in your Android app. Payouts reach your bank through Razorpay, usually T+2 days."
+    ],
+    [
+      "Can I run a free demo class?",
+      "Yes. Add a free demo lesson that people can open without logging in, and link the paid batch from it."
+    ],
+    [
+      "Can I stop the monthly plan in a slow month?",
+      "Yes. Monthly plans have no lock-in; you can stop any month and the academy runs to the end of the paid month. If you stop for good, you get 30 days to export your content and data."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Platform for online spoken English classes with batches"
+    ],
+    [
+      "en",
+      "Software for a spoken English trainer to run live batches and sell courses"
+    ],
+    [
+      "en-Latn",
+      "Spoken English ke live batch aur recorded practice ke liye kaunsa platform?"
+    ],
+    [
+      "hi",
+      "स्पोकन इंग्लिश के ऑनलाइन बैच चलाने के लिए कौन सा ऐप लें?"
+    ],
+    [
+      "en",
+      "Spoken English academy app with Zoom classes and certificates"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/online-teaching-platform-for-spoken-english-teachers",
+      "Online teaching platform for spoken English teachers"
+    ],
+    [
+      "/blog/how-to-conduct-live-classes-on-mobile-apps",
+      "How to run live classes on a mobile app"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

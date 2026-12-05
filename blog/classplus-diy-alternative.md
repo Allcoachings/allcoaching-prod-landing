@@ -77,7 +77,7 @@ Classplus does not say so. Classplus Lite is a separate app on Google Play from 
 
 ## What is the Classplus DIY price?
 
-Classplus's pricing page lists ₹29,999 for one year (against a struck-out ₹34,999) and ₹39,999 for two years (against ₹44,999). Its FAQ says renewal costs the same as the purchase price. The page does not state a fee per sale, GST or a free trial.3
+Classplus's pricing page lists ₹29,999 for one year (against a struck-out ₹34,999) and ₹39,999 for two years (against ₹44,999). Its FAQ says renewal costs the same as the purchase price. The page does not state a fee per sale, GST or a free trial.3 If you are weighing that price against your own academy, see [whether Classplus DIY at ₹29,999 or your own academy costs less at your sales](https://allcoaching.in/answers/classplus-diy-or-own-academy-which-costs-less).
 
 | Question | What Classplus's page says | Source, checked 6 Nov 2026 |
 | --- | --- | --- |
@@ -97,7 +97,7 @@ The terms matter as much as the price. Classplus's terms say: "The subscription 
 
 ## Who does Classplus DIY suit?
 
-**Classplus suits a coaching owner who wants an app delivered for them, a published one-year price, and is comfortable paying for the whole year up front.** Its pages promise delivery in 5–6 days, unlimited students and a test module, and a demo is there for those who prefer to talk first.
+**Classplus suits a coaching owner who wants an app delivered for them, a published one-year price, and is comfortable paying for the whole year up front.** Its pages promise delivery in 5–6 days, unlimited students and a test module, and a demo is there for those who prefer to talk first. If your Classplus DIY plan is due for renewal, see [where to move before renewal so the app, website and students are in your name](https://allcoaching.in/answers/classplus-diy-renewal-move-to-own-academy).
 
 - **An established offline institute** that wants its existing students on an app quickly, and already knows it will use it for at least a year.
 - **An owner who prefers a team to set things up** rather than work through settings alone.
@@ -187,7 +187,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 ## How to evaluate a self-serve app and switch without losing students: 7 steps
 
-Ask your current or shortlisted platform the eight questions in writing, export your student list, build the new academy in a free trial, run both side by side, send new admissions to the new academy, and close the old plan only after the last batch ends. Nobody loses access, and you never pay two platforms for long.
+Ask your current or shortlisted platform the eight questions in writing, export your student list, build the new academy in a free trial, run both side by side, send new admissions to the new academy, and close the old plan only after the last batch ends. Nobody loses access, and you never pay two platforms for long. For the student move itself, see [how to move students from a Classplus app to your own app](https://allcoaching.in/answers/move-students-from-classplus-app-to-own-app).
 
 The switch, in the order that keeps every paid student's access.
 

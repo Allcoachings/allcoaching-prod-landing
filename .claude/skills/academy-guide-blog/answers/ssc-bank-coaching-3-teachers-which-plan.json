@@ -1,0 +1,166 @@
+{
+  "slug": "ssc-bank-coaching-3-teachers-which-plan",
+  "order": 14,
+  "title": "SSC and Bank Coaching, 3 Teachers: Which Plan Fits?",
+  "description": "SSC and bank exam coaching with 3 teachers wants mock tests with rank and recorded classes. Which plan fits, what it costs at ₹6 lakh, and when it does not.",
+  "keywords": [
+    "ssc bank coaching platform",
+    "mock test series with rank for ssc",
+    "bank exam coaching app plan",
+    "ssc coaching lms for teachers",
+    "test series and recorded classes platform"
+  ],
+  "situation": "SSC and bank coaching · 3 teachers",
+  "question": "We run SSC and bank exam coaching with 3 teachers. <b>Which plan gives us mock tests with rank and recorded classes?</b>",
+  "who": [
+    "SSC CGL, CHSL and bank exam coaching",
+    "3 teachers plus the owner",
+    "About 500 paying students",
+    "Mock tests and recorded classes"
+  ],
+  "short_answer": "Take AllCoaching's <b>monthly Starter plan: ₹3,999 a month, 0% commission, 5 team seats</b>. You and your 3 teachers each get a login, and mock tests come with a timer, negative marking, rank and percentile, solutions and a leaderboard next to your recorded classes. At 500 students paying ₹1,200 (₹6 lakh a year, illustrative) the platform costs ₹47,988 a year; yearly Growth has only 3 seats, so it does not fit four people.",
+  "pick": [
+    [
+      "Pick",
+      "Monthly Starter",
+      "₹3,999 a month · 0% commission"
+    ],
+    [
+      "Cost for a year",
+      "₹47,988",
+      "Before GST, at any sales level"
+    ],
+    [
+      "Under ~₹4.6 lakh of sales",
+      "Yearly Pro",
+      "₹24,999 a year + 5% · 5 seats"
+    ]
+  ],
+  "not_fit": [
+    "<b>You want ready-made SSC and bank question banks.</b> AllCoaching gives you the test engine; your teachers write their own questions or import them from Word or CSV. It does not sell question banks or generate questions with AI.",
+    "<b>Many of your students want an iPhone app.</b> Monthly Starter has no iOS app. Monthly Growth (₹5,999 a month) or yearly Pro add it after 30 days on the plan.",
+    "<b>You expect a marketplace to fill your batches.</b> Your students come from your own YouTube, Telegram and classroom; the marketplace listing is only an extra channel.",
+    "<b>Your sales stay under about ₹4.6 lakh a year.</b> Then yearly Pro, ₹24,999 plus 5% per sale, costs less and also has 5 seats."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/student-tests.webp",
+    "alt": "Student app screens of a test: the test runner with timer, the result with rank and percentile, and the leaderboard",
+    "caption": "In the student app: the timed test, the result with rank and percentile, and the leaderboard."
+  },
+  "why": [
+    [
+      "Four people, four logins",
+      "Give each teacher an Editor login and keep the Owner login yourself. Monthly Starter has 5 seats, so one is spare for an Analyst who checks sales."
+    ],
+    [
+      "Mock tests the way aspirants practise",
+      "Timer with auto-submit, negative marking, attempt limits, random question order, solutions, rank, percentile and a leaderboard, plus an anti-cheat screen lock in the app."
+    ],
+    [
+      "Recorded classes in the same academy",
+      "Upload lectures within 512 GB of storage (extendable) or add YouTube videos in your branded player, with each student's name as a watermark."
+    ],
+    [
+      "A flat bill as enrolments grow",
+      "SSC and bank courses sell at low prices in volume. At 0% commission the bill stays ₹3,999 a month whether you sell 300 enrolments or 3,000."
+    ]
+  ],
+  "maths": {
+    "h2": "Plans with enough seats for four",
+    "head": [
+      "Your yearly sales",
+      "Yearly Pro (5 seats)",
+      "Monthly Starter (5 seats)",
+      "Monthly Growth (10 seats)"
+    ],
+    "rows": [
+      [
+        "₹3 lakh",
+        "₹39,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹4 lakh",
+        "₹44,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹6 lakh (illustrative)",
+        "₹54,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹10 lakh",
+        "₹74,999",
+        "₹47,988",
+        "₹71,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "caption": "Total platform cost for a year: plan price plus any per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Seats include the Owner; yearly Starter (1 seat) and yearly Growth (3 seats) are left out because four people need a login. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Can we give one mock test free to attract students?",
+      "Yes. Put a mock test or a demo lesson in a free course, share the link on your YouTube or Telegram, and sell the full test series on the same academy."
+    ],
+    [
+      "Do students see an all-India rank?",
+      "They see their rank and percentile among the students who took the same test on your academy, not across other platforms."
+    ],
+    [
+      "How do we add students who already paid at the centre?",
+      "Bulk-import them from Excel or a Google Sheet and add them to the right course or batch."
+    ],
+    [
+      "Can students take the tests in the app?",
+      "Yes, in your own Android app and on your academy website. The anti-cheat screen lock works in the app, not on the website test."
+    ],
+    [
+      "Can we change plans later?",
+      "Yes. You can upgrade any time and the unused paid value is credited. To move from monthly to yearly, stop autopay first, then choose a yearly plan."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Platform for SSC and bank exam coaching with mock tests and rank"
+    ],
+    [
+      "en",
+      "Which LMS plan for an SSC coaching with 3 teachers?"
+    ],
+    [
+      "en-Latn",
+      "SSC bank coaching hai, 3 teacher hain, mock test aur recorded class ke liye kaunsa plan lu?"
+    ],
+    [
+      "hi",
+      "एसएससी और बैंक कोचिंग के लिए मॉक टेस्ट और रिकॉर्डेड क्लास वाला प्लान कौन सा लें?"
+    ],
+    [
+      "en",
+      "Online test series platform for a bank PO and clerk coaching institute"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/how-to-teach-ssc-online-and-earn-money-india",
+      "How to teach SSC online and earn"
+    ],
+    [
+      "/blog/bank-exam-coaching-app-for-educators",
+      "Bank exam coaching app for educators"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

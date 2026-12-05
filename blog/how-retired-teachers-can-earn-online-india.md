@@ -49,7 +49,7 @@ Resist two modest instincts. "My subject is too basic to sell": far more student
 
 ## How to start — no tech needed.
 
-Starting needs no technical background. The setup is doable from a phone in an afternoon: set up your academy under your own name, record a lesson the way you would record a video message for family, set a price, and share a link. There is no website to build and no code; you pay one plan after a 7-day free trial. If you can make a WhatsApp video call and receive a UPI payment, you have every skill this needs.
+Starting needs no technical background. The setup is doable from a phone in an afternoon: set up your academy under your own name, record a lesson the way you would record a video message for family, set a price, and share a link. There is no website to build and no code; you pay one plan after a 7-day free trial. If you can make a WhatsApp video call and receive a UPI payment, you have every skill this needs. If you have retired after decades in the classroom and want to start with one subject, see [which plan suits a retired teacher's first online course and how simple the setup is](https://allcoaching.in/answers/retired-teacher-first-online-course).
 
 On AllCoaching there is no setup fee: you pay the plan price, with 0% commission on monthly plans (keep 100%) or a 10% fee per sale on yearly Starter (keep 90%), and the money arrives in your own bank. The 7-day free trial needs no card, and you never handle cash or deal with middlemen. Finding students is still your job; the honest starting playbook is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
 

@@ -100,7 +100,7 @@ Lined up on the dimensions that decide whether you have a business or just an au
 | Finding new students | Your own marketing | Your own marketing, plus an optional marketplace listing | Still your job on any platform |
 | Cost | Free, fragile | from Rs 6,999/yr, keep up to 100% | 10% fee on yearly Starter, 0% commission on every monthly plan |
 
-A Telegram channel gives you reach you do not own; an owned app gives you a business you do. The economics of a platform with 0% commission on monthly plans are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india), and the build-versus-borrow math in [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
+A Telegram channel gives you reach you do not own; an owned app gives you a business you do. The economics of a platform with 0% commission on monthly plans are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india), and the build-versus-borrow math in [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india). If you run a large free channel and want to charge for a course, see [how a teacher with a big Telegram channel can sell a paid course properly](https://allcoaching.in/answers/telegram-teacher-paid-course-platform).
 
 ## How to move off Telegram, in 6 steps.
 

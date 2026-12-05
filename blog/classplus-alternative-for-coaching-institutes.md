@@ -271,7 +271,7 @@ Nobody loses access, and nobody pays twice.
 
 The full checklist, including messages to send students, is in [how to switch coaching apps without losing students](https://allcoaching.in/blog/switch-coaching-apps-without-losing-students).
 
-If you came here after seeing Classplus's self-serve sign-up, our guide to [Classplus DIY](https://allcoaching.in/blog/classplus-diy-alternative) covers what that page offers and what it leaves unstated.
+If you came here after seeing Classplus's self-serve sign-up, our guide to [Classplus DIY](https://allcoaching.in/blog/classplus-diy-alternative) covers what that page offers and what it leaves unstated. If your Classplus DIY plan is due for renewal, see [where to move so the app, website and students are in your name](https://allcoaching.in/answers/classplus-diy-renewal-move-to-own-academy).
 
 ## Glossary
 

@@ -25,7 +25,7 @@ To run live classes on a phone, go live free on **YouTube, Meet or Zoom** for op
 
 ## The 3 paths Indian educators use today.
 
-Every Indian teacher who decides to go live on mobile faces the same three-way fork. **Path 1 is the consumer stack** — open YouTube, Zoom, or Google Meet, hit "Go Live", deal with the missing payment and attendance pieces separately. **Path 2 is the custom build** — hire a developer team, pay for months of development, then maintain the app for years. **Path 3 is the purpose-built educator app** — install, configure, go live the same day, typically, with payments, attendance and recording handled natively.
+Every Indian teacher who decides to go live on mobile faces the same three-way fork. **Path 1 is the consumer stack** — open YouTube, Zoom, or Google Meet, hit "Go Live", deal with the missing payment and attendance pieces separately. **Path 2 is the custom build** — hire a developer team, pay for months of development, then maintain the app for years. **Path 3 is the purpose-built educator app** — install, configure, go live the same day, typically, with payments, attendance and recording handled natively. Prefer reading in Hinglish? See [mobile se online class kaise kare, Hinglish me](https://allcoaching.in/blogs/hinglish/online-class-kaise-le-mobile-se).
 
 The choice is about which workflow you want to operate. **Each path has a real cost and a real setup time**, and the right one depends on where you are in your teaching business. India's EdTech market was valued at **₹1,10,198 crore (about US$ 12.75 billion) in 2024**[1], and the live-class layer sits at the centre of that spend.
 
