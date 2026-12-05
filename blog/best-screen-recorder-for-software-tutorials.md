@@ -153,7 +153,7 @@ So a 40-hour Excel or Tally course at 1080p sits well inside 512 GB of storage, 
 
 **Post a few free lessons on YouTube to be found, and put the paid course on your own academy, where only enrolled students can play it.** An unlisted YouTube link or a Google Drive folder can be forwarded to anyone; a course on your own academy plays only after login and payment.
 
-On AllCoaching you upload the exported MP4s to the studio, group them into modules, and sell the course on your own website and your own Android app. Each video plays in a DRM player with the student's name as a watermark, and your logo can sit on videos and PDFs. It does not make copying impossible, but it makes casual sharing much harder than a Drive link. See [how video DRM protects course videos](https://allcoaching.in/blog/video-drm-protection-for-indian-course-creators).
+On AllCoaching you upload the exported MP4s to the studio, group them into modules, and sell the course on your own website and your own Android app. Each video plays in a DRM player with the student's name as a watermark, and your logo can sit on videos and PDFs. It does not make copying impossible, but it makes casual sharing much harder than a Drive link. See [how video DRM protects course videos](https://allcoaching.in/blog/video-drm-protection-for-indian-course-creators). For a coding course in particular, see [which plan fits a Python or web development trainer](https://allcoaching.in/answers/coding-trainer-python-web-course-platform).
 
 The video library: every lesson with its course, length and views. Studio preview · sample data.
 

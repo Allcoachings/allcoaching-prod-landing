@@ -1445,3 +1445,293 @@ URL: https://allcoaching.in/answers/instagram-followers-low-course-sales
 **Do I need an app as well?** Not at first. Followers can buy and learn on your website. Your own Android app is on every plan, and your own iOS app is on Growth and Pro after 30 days.
 
 **How do I start?** Take the 7-day free trial, no card needed. Build the course page and demo lesson first, then change your bio link and announce it.
+
+## I run a Bengali-medium WBCS coaching in Kolkata with one other teacher. How do we put our classes, Bengali notes and prelims mocks on our own app, and which plan?
+
+URL: https://allcoaching.in/answers/kolkata-wbcs-bengali-medium-coaching-app
+
+**Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, which gives you and your teacher separate logins. Run each WBCS batch as a course on your own website and Android app, with Bengali video lessons, notes as watermarked PDFs and a prelims test series, and add your own iOS app after 30 days. At ₹3.5 lakh of yearly sales (illustrative) the platform costs ₹39,249 before GST; above about ₹4.7 lakh, monthly Starter costs less.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Cost at ₹3.5 lakh of sales:** ₹39,249 a year (Illustrative, before GST)
+- **Sales above ~₹4.7 lakh:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
+
+**Not the fit when:**
+
+- You need the studio itself in Bengali. What goes in Bengali is your content: course pages, video titles, PDFs and test questions. Look at the studio's own screens in the 7-day free trial before you decide.
+- You want students from Kolkata sent to you. AllCoaching is software for your own academy, not a coaching centre or a student marketplace.
+- You want mains answers checked inside the platform. Objective tests are auto-graded; descriptive answers are checked by you, outside the test engine.
+- You need a ready-made WBCS question bank. The studio does not supply questions. You write them and import them from Word or CSV.
+
+**Also asked as:** "Online platform for a Bengali-medium WBCS coaching in Kolkata" · "WBCS coaching app with Bengali notes and prelims mock tests" · "Kolkata me Bengali medium WBCS coaching hai, apna app aur test series kaise shuru kare?" · "কলকাতায় বাংলা মাধ্যমে WBCS কোচিং চালাই, নিজের অ্যাপে বাংলা নোট আর টেস্ট সিরিজ কীভাবে শুরু করব?" · "कोलकाता की बांग्ला माध्यम WBCS कोचिंग के लिए अपना ऐप और टेस्ट सीरीज़ कैसे शुरू करें?"
+
+**Will our Bengali questions import correctly?** Yes, if they are typed in Unicode Bengali. Papers in an older non-Unicode font show wrong characters, so convert them first and import one full paper from Word in the 7-day free trial to check.
+
+**Can we run a Bengali batch and an English batch?** Yes. Courses and tests are unlimited on every plan, so each batch can be its own course with its own language, timetable and price.
+
+**Can students outside Kolkata buy?** Yes. The academy is online, so a student anywhere in West Bengal can buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+
+**Can we still teach live?** Yes. Live classes on YouTube Live or Zoom are unlimited on every plan, and yearly Growth adds 10 hours a month in the built-in live classroom, with attendance.
+
+**What if sales pass ₹4.7 lakh?** Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
+
+## We run a Telugu-medium coaching in Hyderabad for TGPSC and APPSC Group exams, the owner and five teachers. Which platform takes both states' batches online in our own app, and which plan?
+
+URL: https://allcoaching.in/answers/hyderabad-tgpsc-appsc-telugu-medium-coaching
+
+**Short answer:** Take AllCoaching on the monthly Growth plan: ₹5,999 a month at 0% commission. Its 10 logins seat all six of you, and you keep 100% of each sale before gateway charges. Run TGPSC and APPSC batches as separate courses on your own website and Android app, with Telugu lessons, notes and Group mocks, and add your own iOS app after 30 days. At ₹10 lakh of yearly sales (illustrative) it costs ₹71,988 before GST. If only five people need logins and sales stay under about ₹9.4 lakh, yearly Pro costs less.
+
+- **Pick:** Monthly Growth (₹5,999 a month · 0% · 10 seats)
+- **Cost at ₹10 lakh of sales:** ₹71,988 a year (Illustrative, before GST)
+- **Five logins, sales under ~₹9.4 lakh:** Yearly Pro (₹24,999 a year + 5% · 5 seats)
+
+**Not the fit when:**
+
+- You need the studio itself in Telugu. What goes in Telugu is your content: course pages, video titles, PDFs and test questions. Look at the studio's own screens in the 7-day free trial before you decide.
+- You want students from Hyderabad or Vijayawada sent to you. AllCoaching is software for your own academy, not a coaching centre or a student marketplace.
+- You want mains answers checked inside the platform. Objective tests are auto-graded; descriptive answers are checked by your teachers, outside the test engine.
+- You need a ready-made Group exam question bank. The studio does not supply questions. Your teachers write them and import them from Word or CSV.
+
+**Also asked as:** "Online platform for a Telugu-medium TGPSC and APPSC coaching in Hyderabad" · "TGPSC and APPSC Group 2 coaching app with Telugu mock tests" · "Hyderabad me Telugu medium TGPSC aur APPSC coaching hai, 6 teachers hain, kaunsa app aur plan le?" · "హైదరాబాద్‌లో తెలుగు మీడియం TGPSC, APPSC గ్రూప్స్ కోచింగ్ నడుపుతున్నాం, మా సొంత యాప్ మరియు టెస్ట్ సిరీస్ ఎలా ప్రారంభించాలి?" · "हैदराबाद की तेलुगु माध्यम TGPSC और APPSC कोचिंग के लिए कौन सा ऐप और प्लान लें?"
+
+**Will our Telugu questions import correctly?** Yes, if they are typed in Unicode Telugu. Papers in an older non-Unicode font show wrong characters, so convert them first and import one full paper from Word in the 7-day free trial to check.
+
+**Can a student buy only the APPSC series?** Yes. Courses and tests are unlimited on every plan, so TGPSC and APPSC batches and test series can each have their own price, and a student can buy one or several.
+
+**Can students across both states buy?** Yes. The academy is online, so a student anywhere can buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+
+**Do students get an app in our name?** Yes. Your Android app goes on your own Google Play Console (US$25 once to Google), and on monthly Growth your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
+
+**Can we see each teacher's work?** Each teacher has their own login as an Editor and uploads their own subject. There are no per-course permissions, so an Editor can work on every course; give view-only Analyst access to anyone who only needs to see numbers.
+
+## We are two teachers selling a BPSC TRE test series and recorded Hindi classes to aspirants across Bihar. Which platform should we sell on in our own app, and which plan?
+
+URL: https://allcoaching.in/answers/bihar-bpsc-tre-teacher-exam-test-series
+
+**Short answer:** Take AllCoaching on the monthly Starter plan: ₹3,999 a month at 0% commission, with 5 logins for the two of you. Sell the TRE test series and the recorded classes as separate courses on your own website and Android app, with Hindi questions, solutions, rank and percentile. At ₹7.5 lakh of yearly sales (illustrative) it costs ₹47,988 before GST and you keep 100% of each sale before gateway charges. Under about ₹4.7 lakh, yearly Growth costs less and adds your own iOS app.
+
+- **Pick:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
+- **Cost at ₹7.5 lakh of sales:** ₹47,988 a year (Illustrative, before GST)
+- **Sales under ~₹4.7 lakh:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+
+**Not the fit when:**
+
+- You need a ready-made TRE question bank. The studio does not supply questions. You write them in Hindi and import them from Word or CSV.
+- You want aspirants sent to you. AllCoaching is software for your own academy; students come from your YouTube, Telegram and WhatsApp, and the marketplace listing is only an extra channel.
+- You need mocks to copy BPSC's option E scoring exactly. The studio sets negative marking for wrong answers; check in the 7-day free trial whether a fifth "not attempted" option can be scored the way BPSC scores it. Either way, teach that rule in class and in the solutions.
+- You run offline OMR tests at a centre. The studio runs online tests on your website and app. Paper tests at a hall still need your own OMR process.
+
+**Also asked as:** "Platform to sell a BPSC TRE test series and recorded classes in Hindi" · "Bihar teacher recruitment exam coaching app with mock tests" · "BPSC TRE ki test series aur recorded classes pure Bihar me bechni hai, kaunsa app aur plan le?" · "BPSC TRE की टेस्ट सीरीज़ और रिकॉर्डेड क्लास पूरे बिहार के छात्रों को अपने ऐप से कैसे बेचें?" · "बिहार शिक्षक भर्ती परीक्षा की ऑनलाइन कोचिंग के लिए कौन सा प्लेटफॉर्म और प्लान लें?"
+
+**Can our mocks copy option E?** Check it in the 7-day free trial before you build the series. The studio has negative marking for wrong answers, but we have not confirmed that a fifth "not attempted" option can be scored the way BPSC scores it. If it cannot, keep four options in the mocks and teach BPSC's option E rule in class and in the solutions.
+
+**Will Hindi questions import correctly?** Yes, if they are typed in Unicode Hindi. Papers in Kruti Dev or another non-Unicode font show wrong characters, so convert them first and import one full paper from Word in the 7-day free trial to check.
+
+**Can aspirants across Bihar buy on their phones?** Yes. They buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+
+**Can we stop students sharing the videos?** Recorded classes play in a DRM player with each student's name watermarked, and PDFs carry a name watermark with copy and print blocked in the app. The app also has an anti-cheat screen lock during tests; it does not apply to the website test.
+
+**What if sales stay lower?** Under about ₹4.7 lakh of yearly sales, yearly Growth (₹12,999 a year + 7.5%, 3 seats) costs less and includes your own iOS app after 30 days. To move from monthly to yearly, stop autopay first, then choose yearly.
+
+## I teach Python and web development, and I want to sell a recorded course with projects, live doubt classes and a certificate. Which platform should I sell on under my own name, and which plan?
+
+URL: https://allcoaching.in/answers/coding-trainer-python-web-course-platform
+
+**Short answer:** Take AllCoaching on the yearly Starter plan: ₹6,999 a year plus a 10% fee per sale. Sell the recorded course on your own website and Android app, with project briefs as PDFs, a weekly live doubt class on Zoom or YouTube Live, and completion certificates issued automatically. At ₹2 lakh of yearly sales (illustrative) it costs ₹26,999 before GST. Above about ₹2.4 lakh yearly Growth costs less, and it adds your own iOS app. If you want a marketplace's ready buyers, a Udemy-style site fits better; with no audience yet, start free on YouTube and GitHub.
+
+- **Pick:** Yearly Starter (₹6,999 a year + 10% · 1 seat · no iOS)
+- **Cost at ₹2 lakh of sales:** ₹26,999 a year (Illustrative, before GST)
+- **Sales above ~₹2.4 lakh, or iOS:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+
+**Not the fit when:**
+
+- You want a marketplace's ready buyers. Udemy-style marketplaces put your course in front of their own audience, on their pricing and revenue-share terms. On AllCoaching students come from your own YouTube, GitHub, LinkedIn and community; the marketplace listing is only an extra channel.
+- You have no audience yet. Free tutorials on YouTube and open code on GitHub build trust at no platform cost. Start a paid academy when people ask you for a structured course.
+- You need students to write and run code inside the course. The studio's tests are objective questions; it does not run or grade code. Projects go out as briefs and come back as GitHub links you review.
+- Students need an accredited certificate. The certificate is your academy's completion proof, not a university, government or vendor certification.
+
+**Also asked as:** "Best platform to sell a Python course with projects and certificates in India" · "Where should a coding trainer sell a web development course under their own brand?" · "Udemy or my own website for a programming course?" · "Python aur web development ka recorded course bechna hai live doubt class aur certificate ke saath, kaunsa platform le?" · "Python और वेब डेवलपमेंट का रिकॉर्डेड कोर्स सर्टिफिकेट के साथ अपने नाम से कहाँ बेचें?"
+
+**Which screen recorder should I use for code?** Any recorder that captures your editor and terminal at 1080p works. Record with a large font and a plain theme so code stays readable on a phone, then upload to the studio or use your YouTube in the branded player.
+
+**Can I give a certificate only after the final project?** Certificates follow the completion criteria you set for the course. Put a final test after the project module so the certificate comes after it; reviewing the project itself stays with you.
+
+**Can a teaching assistant answer doubts?** Yearly Starter has 1 seat. Yearly Growth has 3, so an assistant can log in as an Editor; monthly plans have 5 to 20.
+
+**Can I sell Python and web development separately?** Yes. Courses are unlimited on every plan, so each track and a combined bundle can have its own price, with coupons for launches.
+
+**Should I also stay on Udemy?** You can. A marketplace can bring buyers who do not know you yet, while your own academy keeps your price, your student list and your brand. You can use one for discovery and the other for your own students.
+
+## I teach practical Tally and GST to job seekers and small-business staff. Where do I sell the course online with a completion certificate?
+
+URL: https://allcoaching.in/answers/tally-gst-trainer-course-with-certificates
+
+**Short answer:** Use AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale. Upload practical lessons to the DRM player, add practice tests, and when a student meets the completion criteria you set, a certificate in your academy's name with a unique ID is issued automatically. At 150 students paying ₹2,000 (₹3 lakh, illustrative) the platform costs ₹35,499 a year before GST. Be clear with students: it is your course-completion proof, not an official Tally or government certification.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% per sale)
+- **Cost at ₹3 lakh of fees:** ₹35,499 a year (Illustrative, before GST)
+- **Move up when:** Fees pass ~₹4.7 lakh (Then monthly Starter at 0% costs less)
+
+**Not the fit when:**
+
+- Your learners need an official Tally or government certificate. That comes only from Tally Solutions' own programmes or a government skill scheme. A certificate from your academy proves your course was completed, nothing more.
+- You want to promise jobs or placements. AllCoaching runs your courses, tests and payments; it has no job portal and no placement service. Do not promise a job on your course page either.
+- Students must practise inside the software in a browser. There is no built-in accounting simulator. Students practise on their own installed software while they watch your lessons, so check the software's licensing for what they can use.
+- Your fees stay under about ₹2.4 lakh a year. Then yearly Starter, ₹6,999 a year plus 10%, costs a little less than Growth, if you do not need the iOS app or a second login.
+
+**Also asked as:** "Best platform to sell a Tally course online with certificates" · "How do I sell my GST practical training course online?" · "Tally aur GST sikhata hoon, online course certificate ke saath kaise bechu?" · "टैली और जीएसटी का ऑनलाइन कोर्स सर्टिफिकेट के साथ कैसे बेचें?" · "Own app for an accounting trainer"
+
+**Can I call it a Tally certified course?** Only if Tally Solutions has authorised you to. Otherwise call it a practical Tally and GST course and say the certificate is issued by your academy. Do not use another company's logo on your certificate or course page.
+
+**What decides when a certificate is issued?** You set the completion criteria for the course in the studio. When a student meets them, the certificate is issued automatically with a unique ID, and the student can download and share it.
+
+**Can I bring my existing classroom students online?** Yes. Bulk-import them from Excel or a Google Sheet, put them in a batch and mark attendance there. They log in on your website or Android app.
+
+**Can I sell practice files and notes too?** Yes. Add PDFs such as practice data and GST notes to the course. PDFs and videos carry each student's name as a watermark.
+
+**Do my course fees attract GST?** That depends on your turnover and registration. Read our guide on GST for coaching institutes and confirm with your own accountant. AllCoaching plan prices are plus 18% GST.
+
+## I teach on Udemy. Should I move to my own academy, or add one next to Udemy?
+
+URL: https://allcoaching.in/answers/udemy-instructor-add-own-academy
+
+**Short answer:** Add your own academy next to Udemy rather than leaving it. Keep Udemy if it still brings you buyers who find you there, and sell to the students you bring yourself on AllCoaching's yearly Starter plan: ₹6,999 a year plus a 10% fee per sale. At ₹2 lakh of own sales a year (illustrative) that costs ₹26,999 before GST. Do not move students who enrolled through Udemy off the platform; read Udemy's instructor terms first.
+
+- **Pick:** Yearly Starter (₹6,999 a year + 10% per sale)
+- **Cost at ₹2 lakh of own sales:** ₹26,999 a year (Illustrative, before GST)
+- **Move up when:** Own sales near ₹4 lakh (Yearly Growth, then monthly Starter past ~₹4.7 lakh)
+
+**Not the fit when:**
+
+- Udemy brings almost all your buyers and you have no audience of your own. Stay where the learners are. On AllCoaching you bring students through your own channels; it does not send you buyers.
+- Most of your buyers are outside India. AllCoaching is built for Indian educators and students: UPI, cards and netbanking through Razorpay, prices in rupees and GST invoices. A global platform may suit an international audience better.
+- You plan to message Udemy students and move them across. Udemy has its own rules on how instructors may contact and promote to students who enrolled there. Read its instructor terms and promotion rules before you contact anyone; this page does not advise moving them.
+- A course is under an exclusive arrangement. Check your Udemy terms for any course you have agreed to keep exclusive before you sell the same videos anywhere else.
+
+**Also asked as:** "Should I leave Udemy and sell courses on my own website?" · "Udemy instructor wanting an own academy in India" · "Udemy pe course hai, apni academy bhi banani chahiye kya?" · "Udemy पर कोर्स है, क्या अपनी अकादमी भी बनाऊं?" · "Udemy chhod ke apni website pe course bechu ya dono rakhu?"
+
+**What share of a sale does Udemy keep?** It is set by Udemy's instructor terms and its revenue-share support article. We tried to read both on 5 Dec 2026 and could not open them, so we do not quote a figure. Check them in your Udemy account before you compare costs.
+
+**Can I sell the same course on Udemy and on my own academy?** That depends on your Udemy terms for each course. Check whether any course is under an exclusive arrangement before you upload it anywhere else.
+
+**Can I email my Udemy students about my academy?** Udemy has rules on instructor messages and promotions to students who enrolled there. Read them first. Point your own YouTube, Instagram and email audience to your academy instead.
+
+**How fast can I put my course up?** Start the 7-day free trial, no card needed, upload your videos and PDFs, and a course page with SEO, schema and checkout is created when you save the course.
+
+**How do I get paid?** Students pay by UPI, card or netbanking through Razorpay. Payouts go to your bank on Razorpay's settlement cycle, usually T+2 days, with instant settlement available.
+
+## I teach Class 11–12 accountancy, economics and business studies to about 60 students, some offline and some online. Which platform and plan should I use?
+
+URL: https://allcoaching.in/answers/class-11-12-commerce-tutor-60-students
+
+**Short answer:** Use AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale. Put offline and online students in batches with attendance, run chapter tests with timer, rank and solutions, and let fee reminders and access expiry run on their own. If all 60 pay ₹6,000 a year through your academy (₹3.6 lakh, illustrative) the platform costs ₹39,999 a year before GST. Once fees pass about ₹4.7 lakh, monthly Starter at 0% costs less.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% per sale)
+- **Cost at ₹3.6 lakh of fees:** ₹39,999 a year (Illustrative, before GST)
+- **Move up when:** Fees pass ~₹4.7 lakh (Then monthly Starter at 0% costs less)
+
+**Not the fit when:**
+
+- You want written answers checked online. Tests are objective and auto-graded. Journal entries, ledgers, balance sheets and long answers are still checked on paper or in class.
+- All your students are offline and pay in cash. A register and UPI may be enough. Fee reminders and access expiry work when students pay through your academy.
+- You need a whole-school ERP. Report cards, transport and timetables for every class in a school belong in school software. AllCoaching runs your coaching batches, courses and tests.
+- Your fees through the academy stay under about ₹2.4 lakh a year. Then yearly Starter, ₹6,999 a year plus 10%, costs less, if you do not need the iOS app or a second teacher login.
+
+**Also asked as:** "Best app for a Class 11 and 12 commerce tuition with 60 students" · "Platform for accountancy and economics tuition with attendance and fee reminders" · "Commerce ki tuition hai, 60 bachche offline online, kaunsa app lu?" · "कक्षा 11–12 कॉमर्स ट्यूशन के 60 छात्रों के लिए कौन सा ऐप और प्लान लूं?" · "Accountancy tutor own app with tests and batches"
+
+**Can I add my 60 students without typing each one?** Yes. Bulk-import them from Excel or a Google Sheet, then add each student to the right batch.
+
+**Do offline students need the app?** Only for what you put online: tests, recorded lectures, notes and fee payments. Their attendance can be marked by hand in the batch.
+
+**Can absent students catch up?** Yes. Built-in live classes can be recorded, and you can upload recorded lectures to the DRM player with each student's name as a watermark.
+
+**Do parents get reports?** Export ranks and attendance as CSV and share them at parent meetings or on WhatsApp.
+
+**What if I add a third subject teacher?** Yearly Growth has 3 seats, owner included. For more, yearly Pro has 5, and monthly plans have 5, 10 or 20.
+
+## I teach abacus and Vedic maths to children, and I am thinking of leaving my franchise. Which platform gives me my own app for daily practice and collects monthly fees from parents?
+
+URL: https://allcoaching.in/answers/abacus-vedic-maths-teacher-own-app
+
+**Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale. Kids practise short timed drills with random question order and a leaderboard in your own Android app, and parents pay each month by UPI or card with automatic fee reminders. At 35 children paying ₹800 a month (₹3.36 lakh a year, illustrative) it costs ₹38,199 before GST, with your own iOS app after 30 days. If you still teach under a franchise, check your franchise agreement before you start under your own name.
+
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Cost at ₹3.36 lakh of fees:** ₹38,199 a year (Illustrative, before GST)
+- **Fees under ~₹2.4 lakh:** Yearly Starter (₹6,999 a year + 10% · 1 seat · no iOS)
+
+**Not the fit when:**
+
+- Your franchise agreement does not allow it yet. Exit notice, non-compete, territory and who owns the student list and material decide what you can do under your own name. We cannot tell you what your agreement allows; read it, and ask a lawyer if a clause is unclear.
+- You want ready-made abacus levels, worksheets or an on-screen abacus. The studio does not supply a syllabus or an abacus tool. You write the sums and import them from Word or CSV.
+- Parents need their own separate login. Tests, results and fee reminders reach the child's account, which for a young child usually sits on a parent's phone. Check in the 7-day free trial whether that works for your families.
+- All your classes are in person and parents pay in cash. A paper fee register may be all you need. AllCoaching pays off when practice, recordings or fees move online.
+
+**Also asked as:** "App for an abacus teacher to give kids practice and collect fees from parents" · "Leaving an abacus franchise, how do I start my own classes online?" · "Abacus franchise chhod ke apna app banana hai, practice aur fees ke liye kaunsa platform lu?" · "अबेकस और वैदिक मैथ्स क्लास के लिए अपना ऐप और पेरेंट्स से फीस कैसे लूं?" · "Vedic maths classes online with my own app and monthly fees"
+
+**Can I use my franchise's name, books or level names?** Only if your franchise agreement allows it. Check the clauses on brand, material and the student list before you publish anything, and build your own levels and questions under your own name.
+
+**How do the children practise every day?** Publish short timed drills for each level with unlimited attempts and random question order, show the leaderboard after each attempt, and send a push notification from your app when a new drill is up.
+
+**How do parents pay the monthly fee?** Set the course's access period to one month. Parents pay by UPI or card on your website or app, get an automatic reminder before access ends, and access closes until the next fee is paid.
+
+**Can I teach the live classes on the same app?** Yes. Run unlimited live classes on Zoom or YouTube Live, or use the built-in classroom (10 hours a month on yearly Growth) with attendance, and add recordings to the course afterwards.
+
+**I am starting with only a few children. Which plan then?** Below about ₹2.4 lakh of yearly fees, yearly Starter at ₹6,999 a year plus 10% per sale costs less. It has one login and no iOS app. You can upgrade any time, with the unused value of your plan credited.
+
+## I run an offline coaching and want an app only for the students already enrolled with me. Can I keep it private, with no public selling and no marketplace listing, and which plan do I need?
+
+URL: https://allcoaching.in/answers/private-coaching-app-enrolled-students-only
+
+**Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year, which gives you and two teachers a login each. Bulk-import your enrolled students from Excel or a Google Sheet, add them to their batch courses, and use the access lock and crawl settings in Preferences to keep the academy closed to the public; check in the 7-day free trial exactly what a visitor who is not your student sees. With fees still paid at the centre there is no per-sale fee; if you teach alone, yearly Starter at ₹6,999 is enough.
+
+- **Pick for 3 people:** Yearly Growth (₹12,999 a year · 3 seats)
+- **Cost with fees paid at the centre:** ₹12,999 a year (Before GST; no per-sale fee)
+- **Team size decides:** Alone: Starter · 5: Pro (₹6,999 or ₹24,999 a year)
+
+**Not the fit when:**
+
+- You need a full school ERP. Transport, hostel, salaries and board report cards are not what the studio does; it runs batches, attendance, tests, notes, recordings and online fees.
+- Your students rarely use a phone or the internet at home. A private app helps only if students open it. For paper-only batches, a register may be all you need.
+- Each parent needs a separate login. Courses, tests and notices reach the student's account. Check in the 7-day free trial whether that works for your families.
+- You want the app to bring you new admissions. This setup keeps the academy closed. If you want strangers to find and buy courses, leave the access lock off and publish course pages instead.
+
+**Also asked as:** "Coaching app only for my enrolled students, not for public sale" · "How do I make a private app for my coaching institute's students?" · "Sirf apne coaching ke students ke liye private app chahiye, public me courses nahi bechne" · "सिर्फ अपनी कोचिंग के छात्रों के लिए प्राइवेट ऐप कैसे बनाएं?" · "Closed student app for an offline institute, without a marketplace listing"
+
+**Will people who are not my students see or buy my courses?** Turn on the access lock in Preferences and switch off search-engine crawling in the crawl settings. Then use the 7-day free trial to check what a visitor who is not your student sees on the website and in the app before you invite the batch.
+
+**Will my courses appear on the AllCoaching marketplace?** The marketplace listing is an extra channel on every plan, not something your academy needs. If you do not want your courses listed there, ask us on WhatsApp at +91 98899 77262 before you publish.
+
+**How do I add 200 students without each one signing up?** Bulk-import them from Excel or a Google Sheet, then add them to the right batch and course. Export the student list as CSV whenever you need it.
+
+**What if I collect fees through the app later?** Then the 7.5% per-sale fee applies on yearly Growth. Automatic fee reminders and access expiry come with it. Above about ₹4.7 lakh of fees a year through the app, monthly Starter at 0% (5 seats, no iOS app) costs less.
+
+**We have more than 5 teachers. Which plan then?** Monthly Growth at ₹5,999 a month has 10 seats and monthly Pro at ₹7,999 a month has 20, both with 0% commission and your own iOS app after 30 days.
+
+## I run a 3-month crash course for JEE, NEET or board exams, and almost all my sales come in that season. Should I take a yearly plan or pay monthly only for the months I need?
+
+URL: https://allcoaching.in/answers/crash-course-3-months-monthly-or-yearly
+
+**Short answer:** Yearly plans keep your academy open all 12 months for a small fee per sale, but for one crash season a year, monthly Starter at ₹3,999 a month with 0% commission, for about 4 months, costs less: ₹15,996 before GST (one month to set up and enrol, three to teach). At ₹6 lakh of season sales (illustrative), yearly Starter would cost ₹66,999. The trade-off: when you stop, the academy goes offline and students lose access to the recordings.
+
+- **Pick for one season:** Monthly Starter × 4 months (₹3,999 a month · 0% · 5 seats)
+- **Cost at ₹6 lakh of season sales:** ₹15,996 (Illustrative, before GST)
+- **Take yearly when:** Open all year, or sales under ~₹90,000 (Yearly Starter ₹6,999 + 10%)
+
+**Not the fit when:**
+
+- Students need the recordings after the exam. Droppers and repeat attempts often want to revise later. Once a monthly plan stops, the academy goes offline, so keep it open on a yearly plan instead.
+- You need an iOS app for the crash batch. Starter has none. Growth adds iOS only after 30 days on the plan, and Apple's review comes on top, which leaves little of a 3-month window.
+- You do not want to set up again every season. 30 days after the academy goes offline, uploaded videos are deleted. Re-upload each season, keep lectures on YouTube in the branded player, or stay on a yearly plan.
+- You expect the platform to fill the batch. Finding students is your job. The marketplace listing is an extra channel, not a promise of admissions.
+
+**Also asked as:** "Which LMS plan for a 3-month JEE or NEET crash course?" · "Pay monthly only during exam season or take a yearly LMS plan?" · "Sirf 3 mahine ka crash course chalata hu, monthly plan lu ya yearly?" · "तीन महीने के क्रैश कोर्स के लिए मंथली प्लान लूं या ईयरली?" · "Board exam crash batch online: do I need a platform for the whole year?"
+
+**Can I stop the monthly plan when the crash course ends?** Yes. Monthly plans have no lock-in: stop any month and the plan runs to the end of the paid month. Then the academy goes offline, you get 30 days to export your content and data or come back, and after that uploaded videos are deleted.
+
+**What happens to my students after I stop?** They lose access when the academy goes offline. Tell them the end date when they enrol, and set the course's access expiry to match it so nobody is surprised.
+
+**Can I reuse the same lectures next season?** If you come back within 30 days, everything is still there. After that, uploaded videos are deleted, so re-upload them, or keep lectures on YouTube and show them in your branded player. Re-import students from the list you exported.
+
+**When does a yearly plan make more sense?** When you want the academy open all year, for example to sell a test series or recorded lectures off-season and let students keep their recordings. Yearly Starter also costs less than four monthly months when season sales are under about ₹90,000, and less than eight months (two seasons) under about ₹2.5 lakh.
+
+**Can I get a refund for the months I do not use?** No. There are no refunds on paid plans; only duplicate or failed payments are refunded. Use the 7-day free trial to build your course before you pay, and stop the monthly plan when the season ends.

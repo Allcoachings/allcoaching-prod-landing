@@ -1,0 +1,171 @@
+{
+  "slug": "class-11-12-commerce-tutor-60-students",
+  "order": 57,
+  "title": "Class 11–12 Commerce Tutor, 60 Students: Which Plan?",
+  "description": "I teach Class 11–12 commerce to about 60 students, offline and online. The plan, tests, fee reminders, batches with attendance, and the cost at ₹3.6 lakh.",
+  "keywords": [
+    "class 11 12 commerce tuition app",
+    "accountancy tutor online platform",
+    "commerce coaching batches attendance fee reminders",
+    "economics business studies tutor app",
+    "commerce tuition offline and online platform"
+  ],
+  "situation": "Commerce tutor · offline and online",
+  "question": "I teach Class 11–12 accountancy, economics and business studies to about 60 students, some offline and some online. <b>Which platform and plan should I use?</b>",
+  "who": [
+    "Class 11–12 commerce tutor",
+    "About 60 students, offline and online",
+    "Accountancy, economics, business studies",
+    "Monthly fees, ₹6,000 a year each (illustrative)"
+  ],
+  "short_answer": "Use AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>. Put offline and online students in batches with attendance, run chapter tests with timer, rank and solutions, and let fee reminders and access expiry run on their own. If all 60 pay ₹6,000 a year through your academy (₹3.6 lakh, illustrative) the platform costs ₹39,999 a year before GST. Once fees pass about ₹4.7 lakh, monthly Starter at 0% costs less.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% per sale"
+    ],
+    [
+      "Cost at ₹3.6 lakh of fees",
+      "₹39,999 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Move up when",
+      "Fees pass ~₹4.7 lakh",
+      "Then monthly Starter at 0% costs less"
+    ]
+  ],
+  "not_fit": [
+    "<b>You want written answers checked online.</b> Tests are objective and auto-graded. Journal entries, ledgers, balance sheets and long answers are still checked on paper or in class.",
+    "<b>All your students are offline and pay in cash.</b> A register and UPI may be enough. Fee reminders and access expiry work when students pay through your academy.",
+    "<b>You need a whole-school ERP.</b> Report cards, transport and timetables for every class in a school belong in school software. AllCoaching runs your coaching batches, courses and tests.",
+    "<b>Your fees through the academy stay under about ₹2.4 lakh a year.</b> Then yearly Starter, ₹6,999 a year plus 10%, costs less, if you do not need the iOS app or a second teacher login."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/timetable.webp",
+    "alt": "AllCoaching studio Create batch screen, Timetable step: a subject row with weekdays ticked, a 7 AM start, 1 hour length and a teacher field, and a live classes choice that turns every timetabled class into an AllCoaching Live class",
+    "caption": "Each batch gets a fixed timetable, one row per subject. Timetabled classes can run as live classes for that batch only."
+  },
+  "why": [
+    [
+      "One batch, offline and online",
+      "Make an Accountancy batch and an Economics batch. Online students join the live class from the app, offline students sit in your room, and attendance is marked from time in the live class or by hand."
+    ],
+    [
+      "Chapter tests before boards",
+      "Objective chapter tests and case-based questions with a timer, attempt limits, random question order and solutions. Each student sees rank and percentile, and you export ranks and attendance as CSV for parent meetings."
+    ],
+    [
+      "Fees that follow up on their own",
+      "Sell each month as a course with a one-month access period. Fee reminders go out automatically, and access ends if a student does not renew. Students pay by UPI or card through Razorpay."
+    ],
+    [
+      "Room for a second teacher",
+      "Yearly Growth has 3 team seats, so an economics teacher gets an Editor login. You also get your own Android app, your own iOS app after 30 days, and 10 built-in live classroom hours a month; Zoom or YouTube Live are unlimited."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": [
+      "Your yearly fees through the academy",
+      "Yearly Starter",
+      "Yearly Growth",
+      "Yearly Pro",
+      "Monthly Starter (0%)"
+    ],
+    "rows": [
+      [
+        "₹2 lakh",
+        "₹26,999",
+        "₹27,999",
+        "₹34,999",
+        "₹47,988"
+      ],
+      [
+        "₹3.6 lakh (illustrative)",
+        "₹42,999",
+        "₹39,999",
+        "₹42,999",
+        "₹47,988"
+      ],
+      [
+        "₹5 lakh",
+        "₹56,999",
+        "₹50,499",
+        "₹49,999",
+        "₹47,988"
+      ],
+      [
+        "₹7 lakh",
+        "₹76,999",
+        "₹65,499",
+        "₹59,999",
+        "₹47,988"
+      ]
+    ],
+    "best": [
+      1,
+      2,
+      4,
+      4
+    ],
+    "caption": "Total platform cost for a year: plan price plus any per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (60 students × ₹6,000 = ₹3.6 lakh). Lowest cost in blue. Starter has no iOS app and one login on yearly billing."
+  },
+  "followups": [
+    [
+      "Can I add my 60 students without typing each one?",
+      "Yes. Bulk-import them from Excel or a Google Sheet, then add each student to the right batch."
+    ],
+    [
+      "Do offline students need the app?",
+      "Only for what you put online: tests, recorded lectures, notes and fee payments. Their attendance can be marked by hand in the batch."
+    ],
+    [
+      "Can absent students catch up?",
+      "Yes. Built-in live classes can be recorded, and you can upload recorded lectures to the DRM player with each student's name as a watermark."
+    ],
+    [
+      "Do parents get reports?",
+      "Export ranks and attendance as CSV and share them at parent meetings or on WhatsApp."
+    ],
+    [
+      "What if I add a third subject teacher?",
+      "Yearly Growth has 3 seats, owner included. For more, yearly Pro has 5, and monthly plans have 5, 10 or 20."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Best app for a Class 11 and 12 commerce tuition with 60 students"
+    ],
+    [
+      "en",
+      "Platform for accountancy and economics tuition with attendance and fee reminders"
+    ],
+    [
+      "en-Latn",
+      "Commerce ki tuition hai, 60 bachche offline online, kaunsa app lu?"
+    ],
+    [
+      "hi",
+      "कक्षा 11–12 कॉमर्स ट्यूशन के 60 छात्रों के लिए कौन सा ऐप और प्लान लूं?"
+    ],
+    [
+      "en",
+      "Accountancy tutor own app with tests and batches"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/automated-fee-management-software-for-teachers",
+      "Automated fee management for teachers"
+    ],
+    [
+      "/blog/online-tuition-app-for-class-10-and-12-cbse-teachers",
+      "Online tuition app for Class 10 and 12 teachers"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

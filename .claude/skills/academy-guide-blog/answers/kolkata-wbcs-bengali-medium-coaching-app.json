@@ -1,0 +1,166 @@
+{
+  "slug": "kolkata-wbcs-bengali-medium-coaching-app",
+  "order": 51,
+  "title": "Kolkata WBCS Bengali-Medium Coaching: App and Plan",
+  "description": "Two of us teach WBCS in Bengali medium in Kolkata. The plan that seats both, the cost at ₹3.5 lakh of sales, and the Unicode Bengali check before you import tests.",
+  "keywords": [
+    "kolkata wbcs coaching online",
+    "bengali medium wbcs coaching app",
+    "wbcs test series platform",
+    "wbcs prelims mock test app",
+    "bengali medium coaching own app"
+  ],
+  "situation": "Kolkata, Bengali-medium WBCS",
+  "question": "I run a Bengali-medium WBCS coaching in Kolkata with one other teacher. <b>How do we put our classes, Bengali notes and prelims mocks on our own app, and which plan?</b>",
+  "who": [
+    "WBCS coaching in Kolkata",
+    "Owner plus 1 teacher",
+    "Bengali medium",
+    "Classes, notes and mocks"
+  ],
+  "short_answer": "Take AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>, which gives you and your teacher separate logins. Run each WBCS batch as a course on your own website and Android app, with Bengali video lessons, notes as watermarked PDFs and a prelims test series, and add your own iOS app after 30 days. At ₹3.5 lakh of yearly sales (illustrative) the platform costs ₹39,249 before GST; above about ₹4.7 lakh, monthly Starter costs less.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% · 3 seats"
+    ],
+    [
+      "Cost at ₹3.5 lakh of sales",
+      "₹39,249 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Sales above ~₹4.7 lakh",
+      "Monthly Starter",
+      "₹3,999 a month · 0% · 5 seats"
+    ]
+  ],
+  "not_fit": [
+    "<b>You need the studio itself in Bengali.</b> What goes in Bengali is your content: course pages, video titles, PDFs and test questions. Look at the studio's own screens in the 7-day free trial before you decide.",
+    "<b>You want students from Kolkata sent to you.</b> AllCoaching is software for your own academy, not a coaching centre or a student marketplace.",
+    "<b>You want mains answers checked inside the platform.</b> Objective tests are auto-graded; descriptive answers are checked by you, outside the test engine.",
+    "<b>You need a ready-made WBCS question bank.</b> The studio does not supply questions. You write them and import them from Word or CSV."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/pdf-watermark.webp",
+    "alt": "AllCoaching studio PDF upload: preview of a notes PDF with the student's name watermark, category, language and tags, and protection settings for name watermark and blocking copy and print",
+    "caption": "Bengali notes go up as PDFs with each student's name watermarked on every page and copy and print blocked in the app. Sample notes shown."
+  },
+  "why": [
+    [
+      "Your content in Bengali",
+      "Course pages, video titles, PDFs, questions, options and solutions can be in Bengali script. Type them in Unicode Bengali; papers in an older non-Unicode Bengali font show wrong characters, so convert them before you import from Word."
+    ],
+    [
+      "Mocks set to the current notice",
+      "Build prelims mocks with a timer, negative marking, rank, percentile and solutions. Set questions, marks and negative marking to the current notification of WBPSC (West Bengal Public Service Commission) on wbpsc.gov.in, and check it again before each new series."
+    ],
+    [
+      "Two people, two logins",
+      "Yearly Growth has 3 seats: you as Owner and your teacher as Editor, with one to spare. Billing and payouts stay with you."
+    ],
+    [
+      "Lowest cost at your size",
+      "Under about ₹4.7 lakh of yearly sales, yearly Growth costs less than yearly Pro or monthly Starter, and it includes 1 TB of video storage and your own iOS app after 30 days."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": [
+      "Your yearly sales",
+      "Yearly Growth (7.5%) · 3 seats",
+      "Yearly Pro (5%) · 5 seats",
+      "Monthly Starter (0%) · 5 seats"
+    ],
+    "rows": [
+      [
+        "₹1.5 lakh",
+        "₹24,249",
+        "₹32,499",
+        "₹47,988"
+      ],
+      [
+        "₹3.5 lakh (illustrative)",
+        "₹39,249",
+        "₹42,499",
+        "₹47,988"
+      ],
+      [
+        "₹5 lakh",
+        "₹50,499",
+        "₹49,999",
+        "₹47,988"
+      ],
+      [
+        "₹8 lakh",
+        "₹72,999",
+        "₹64,999",
+        "₹47,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      3,
+      3
+    ],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 350 students × ₹999 ≈ ₹3.5 lakh). Yearly Starter has 1 seat, so it cannot seat two people. Monthly Starter has no iOS app. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Will our Bengali questions import correctly?",
+      "Yes, if they are typed in Unicode Bengali. Papers in an older non-Unicode font show wrong characters, so convert them first and import one full paper from Word in the 7-day free trial to check."
+    ],
+    [
+      "Can we run a Bengali batch and an English batch?",
+      "Yes. Courses and tests are unlimited on every plan, so each batch can be its own course with its own language, timetable and price."
+    ],
+    [
+      "Can students outside Kolkata buy?",
+      "Yes. The academy is online, so a student anywhere in West Bengal can buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days."
+    ],
+    [
+      "Can we still teach live?",
+      "Yes. Live classes on YouTube Live or Zoom are unlimited on every plan, and yearly Growth adds 10 hours a month in the built-in live classroom, with attendance."
+    ],
+    [
+      "What if sales pass ₹4.7 lakh?",
+      "Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Online platform for a Bengali-medium WBCS coaching in Kolkata"
+    ],
+    [
+      "en",
+      "WBCS coaching app with Bengali notes and prelims mock tests"
+    ],
+    [
+      "en-Latn",
+      "Kolkata me Bengali medium WBCS coaching hai, apna app aur test series kaise shuru kare?"
+    ],
+    [
+      "bn",
+      "কলকাতায় বাংলা মাধ্যমে WBCS কোচিং চালাই, নিজের অ্যাপে বাংলা নোট আর টেস্ট সিরিজ কীভাবে শুরু করব?"
+    ],
+    [
+      "hi",
+      "कोलकाता की बांग्ला माध्यम WBCS कोचिंग के लिए अपना ऐप और टेस्ट सीरीज़ कैसे शुरू करें?"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/multi-language-lms-for-regional-indian-languages",
+      "Teaching in your own language online"
+    ],
+    [
+      "/blog/best-app-for-state-psc-coaching-educators",
+      "Apps for State PSC coaching"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

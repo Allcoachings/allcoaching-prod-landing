@@ -78,7 +78,7 @@ Typical coverage by category, illustrative. Products differ, so read each one's 
 
 The same comparison as a table. Typical by category, illustrative.
 
-Read the table by your own pain. If the problem is "who paid for which course and who has access", you need the LMS half. If it is "who owes the third instalment and which bus route", you need the ERP half. Some institutes need both, and running an academy platform for courses next to a simple ERP or accounts ledger for the campus is a normal set-up. If your centre teaches offline today and wants to add live online classes and recorded lectures, see [which platform and plan fit an offline coaching going hybrid](https://allcoaching.in/answers/offline-coaching-going-hybrid-which-platform).
+Read the table by your own pain. If the problem is "who paid for which course and who has access", you need the LMS half. If it is "who owes the third instalment and which bus route", you need the ERP half. Some institutes need both, and running an academy platform for courses next to a simple ERP or accounts ledger for the campus is a normal set-up. If your centre teaches offline today and wants to add live online classes and recorded lectures, see [which platform and plan fit an offline coaching going hybrid](https://allcoaching.in/answers/offline-coaching-going-hybrid-which-platform). If the app is only for students you already teach offline, see [a private app for enrolled students only](https://allcoaching.in/answers/private-coaching-app-enrolled-students-only).
 
 For the fee side on its own, see our guide to [fee collection and receipt software for coaching institutes](https://allcoaching.in/blog/automated-fee-management-software-for-teachers).
 

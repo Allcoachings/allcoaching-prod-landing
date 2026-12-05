@@ -28,7 +28,7 @@ We are AllCoaching, so read this knowing who wrote it. Facts about other compani
 
 ## The short answer: stay, or build your own brand when your agreement allows
 
-A franchise tutor has two honest options: stay in the franchise while it works for you, or build a coaching brand of your own when your agreement allows. Which one fits depends on your contract, your local reputation and how much of the marketing you want to own.
+A franchise tutor has two honest options: stay in the franchise while it works for you, or build a coaching brand of your own when your agreement allows. Which one fits depends on your contract, your local reputation and how much of the marketing you want to own. For an abacus or Vedic maths teacher, see [an own app for kids practice and parent fees](https://allcoaching.in/answers/abacus-vedic-maths-teacher-own-app).
 
 | If you | Pick | Why |
 | --- | --- | --- |
