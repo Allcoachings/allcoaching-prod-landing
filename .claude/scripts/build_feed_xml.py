@@ -39,10 +39,11 @@ def xml_escape(text):
     return html.escape(text or '', quote=False)
 
 def main():
-    # Scan both the legacy /blog/ tree and the /blogs/en/ tree.
+    # Scan /blog/, /blogs/en/ and /blogs/hinglish/.
     sources = [
         (os.path.join(ROOT, 'blog', '*.html'), 'https://allcoaching.in/blog/'),
         (os.path.join(ROOT, 'blogs', 'en', '*.html'), 'https://allcoaching.in/blogs/en/'),
+        (os.path.join(ROOT, 'blogs', 'hinglish', '*.html'), 'https://allcoaching.in/blogs/hinglish/'),
     ]
 
     posts = []
