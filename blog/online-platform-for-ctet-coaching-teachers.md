@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-platform-for-ctet-coaching-teachers · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
 
 **On this page**
 
@@ -71,12 +71,6 @@ Recorded-first is not an argument against live classes — for CTET, live has a 
 | Pre-exam strategy | Live (near cycle) | Current, time-sensitive | ✓ |
 | Notes & revision | Downloadable | Quick reference | ✓ |
 
-Question Often Asked
-
-### If I only do live classes for CTET, what am I actually losing?
-
-You lose reuse and reach. A live-only CTET batch means you **re-teach the same evergreen pedagogy syllabus every single cycle**, your income is capped at the hours you can be live, and an aspirant who finds you between cycles has nothing to buy. A recorded backbone fixes all three: the batch is always available to enrol, it earns while you sleep, and your live hours go to high-value doubt-solving instead of repeating CDP basics. A platform that supports only live classes quietly locks you into the lowest-leverage model.
-
 ## What a CTET platform must support.
 
 Once you accept that recorded batches are the backbone, the platform checklist becomes clear. A CTET teacher needs more than a place to upload a video — they need the full product and distribution stack for a recorded-first, cyclical exam:
@@ -104,7 +98,7 @@ Question Often Asked
 
 Because uploading is storage, not distribution. Any app or website starts with zero aspirants and does not bring them by itself — your recording sits in an empty shop until you share it. **A marketplace listing adds one more place to be seen: aspirants browsing CTET by Paper, subject and language can come across your batch.** It is an extra to your own Telegram, YouTube and WhatsApp reach, not a replacement for it. Why a listing helps but never replaces your own marketing is explained in [how the AllCoaching marketplace listing fits in](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
 
-Discovery also makes the cyclical nature of CTET work for you. Each cycle brings a new wave of aspirants searching for the exam; your already-recorded batch is ready for that fresh demand, and a fresh round of free lessons and posts points them to it. **You did the recording once; each cycle you only reshare it to new aspirants.** That compounding of one recording against recurring demand is the whole reason recorded-first beats live-only for CTET — and it is also how exam-niche educators across subjects, from [teaching SSC online](https://allcoaching.in/blog/how-to-teach-ssc-online-and-earn-money-india) to state exams, build durable income.
+Discovery also makes the cycles work for you. Each cycle brings new aspirants searching for the exam; your recorded batch is ready, and a fresh round of free lessons and posts points them to it. Exam-niche educators across subjects, from [teaching SSC online](https://allcoaching.in/blog/how-to-teach-ssc-online-and-earn-money-india) to state exams, build durable income the same way.
 
 ## How to set it up — a 6-step guide.
 
@@ -134,14 +128,6 @@ That is why the model matters as much as the features. On AllCoaching there is n
 ## The verdict.
 
 So which online platform should a CTET coaching teacher choose? The one that treats recorded batches as a first-class product, pairs them with a PYQ test engine, and lets you bring CTET aspirants to them through your own channels — on one predictable, published plan. Judged that way, the winner is not the platform with the slickest live classroom; it is the one that turns your teaching of an evergreen, cyclical exam into a reusable, discoverable asset. For CTET specifically, recorded-first plus discovery is not a preference — it is the structure the exam itself rewards.
-
-As a structural pattern, the CTET educators who build durable income share one habit: **they record the evergreen syllabus once, pair it with a refreshed PYQ test series each cycle, and reshare it to every new wave of aspirants — instead of burning out re-teaching the same content live.** The patterns we see in the ones who win:
-
-- **Record the evergreen core once** — CDP and subject content that stays correct for years.
-- **Make recorded the backbone, live the supplement** — save live hours for doubt-solving.
-- **Pair every batch with a PYQ test series** — the most-bought product after the course.
-- **Plan how aspirants will find you** — hosting a recording is not selling it.
-- **Keep economics predictable — 0% commission on a monthly plan from ₹3,999 (or ₹6,999 a year plus 10% per sale), 100% or 90% kept, so one recording compounds.**
 
 You can start today. Take a phone, pick one CTET paper and language, and set up your own branded studio on studio.allcoaching.in — it is a single afternoon. Record your first evergreen batch, add a PYQ test series, and share it where aspirants gather, so that when the next CTET cycle brings a new wave of aspirants, your batch is already there to be bought, with payouts reaching your bank automatically.
 

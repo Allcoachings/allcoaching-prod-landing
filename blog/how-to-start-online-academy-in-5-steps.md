@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -40,8 +40,6 @@ This guide walks through the five steps with the sub-steps inside each: what to 
 The five steps in order. The timeline is illustrative for one educator with one course.
 
 Older guides to starting an online academy list fifteen or more steps: buy hosting, install WordPress, pick an LMS plugin, add a payment plugin, set up a video host, wire up email, build an app. Each of those is still a real job. The difference in 2026 is that an academy platform does most of them for you, so the steps left are the ones only you can do: deciding what to teach, recording it and telling students about it.
-
-When educators set up an academy with us, the slowest step is almost never the software. It is Step 1: deciding what the first course is and recording the demo lesson. So that is where we start.
 
 ## What do you need before you start an online academy?
 
@@ -103,11 +101,11 @@ Academy platforms charge in two ways: a plan price, and sometimes a fee on each 
 | Plan | Price | Commission on sales | Student apps |
 | --- | --- | --- | --- |
 | Starter, monthly | ₹3,999 a month | 0% (you keep 100%) | Own Android app |
-| Growth, monthly | ₹5,999 a month | 0% (you keep 100%) | Own Android app |
-| Pro, monthly | ₹7,999 a month | 0% (you keep 100%) | Own Android and iOS apps |
-| Starter, yearly | ₹6,999 a year | 10% (you keep 90%) | Own Android and iOS apps |
-| Growth, yearly | ₹12,999 a year | 7.5% (you keep 92.5%) | Own Android and iOS apps |
-| Pro, yearly | ₹24,999 a year | 5% (you keep 95%) | Own Android and iOS apps |
+| Growth, monthly | ₹5,999 a month | 0% (you keep 100%) | Own Android and iOS apps (iOS after 30 days) |
+| Pro, monthly | ₹7,999 a month | 0% (you keep 100%) | Own Android and iOS apps (iOS after 30 days) |
+| Starter, yearly | ₹6,999 a year | 10% (you keep 90%) | Own Android app |
+| Growth, yearly | ₹12,999 a year | 7.5% (you keep 92.5%) | Own Android and iOS apps (iOS after 30 days) |
+| Pro, yearly | ₹24,999 a year | 5% (you keep 95%) | Own Android and iOS apps (iOS after 30 days) |
 
 Which plan costs least depends on how much you sell in a year. Before GST, and as an illustration: below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that, a monthly plan at 0% commission usually leaves you more, because its cost stays the same as sales grow. A new educator often starts on Starter and moves up as sales grow; on AllCoaching an upgrade applies on payment with the unused value of Starter credited. Full details are on the [pricing page](https://allcoaching.in/pricing).
 
@@ -173,7 +171,7 @@ Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager
 
 Four things happen on every sale, none of which need you. Logos belong to their owners.
 
-Indian students pay by UPI first. NPCI data reported in October 2026 showed 24.07 billion UPI transactions worth ₹29.37 lakh crore in September 2026 alone.3 If your checkout takes UPI, almost every student can pay in a few taps. On AllCoaching, UPI and card checkout and automatic Razorpay payouts are built in.
+Indian students pay by UPI first. NPCI data reported in October 2026 showed 24.07 billion UPI transactions worth ₹29.37 lakh crore in September 2026 alone.3 If your checkout takes UPI, almost every student can pay in a few taps. On AllCoaching, UPI and card checkout are built in, and payouts follow Razorpay settlement, usually T+2.
 
 Gateways charge per transaction. Razorpay's standard plan, for example, lists a 2% platform fee per successful domestic transaction, with GST on that fee (checked October 2026).4 Count this alongside your academy plan when you work out what each sale earns you. The full setup is in our guide to [accepting UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses).
 

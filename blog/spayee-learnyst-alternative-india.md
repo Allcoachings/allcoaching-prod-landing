@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/spayee-learnyst-alternative-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -21,7 +21,7 @@ Learnyst publishes its prices: Launcher at ₹27,000 a year plus 10% of sales, a
 ## Key takeaways
 
 - **spayee.com now redirects to graphy.com** (checked 24 Oct 2026). Treat a Spayee account as a Graphy account and compare Graphy's current plans.
-- **Graphy's rupee prices could not be confirmed on 24 Oct 2026,** because its pricing page shows prices by country; check graphy.com/pricing from India. It offers a 7-day free trial.
+- **Graphy's rupee prices could not be confirmed on 24 Oct 2026,** because its pricing page shows prices by country; check graphy.com/pricing from India. It offers a 14-day free trial.
 - **Learnyst Launcher costs ₹27,000 a year + 10% of sales;** Professional costs ₹8,999 a month (₹8,099 billed annually) with 0% transaction fees; Premium and Business go up to ₹49,999 a month; taxes extra.
 - **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission**; **yearly plans start at ₹6,999 + 10% on sales (Starter)**; GST extra; 7-day free trial with no card.
 - **On published prices before taxes, AllCoaching's lowest-cost plan costs less than Learnyst's at every sales level;** above about ₹4.7 lakh a year that plan is Starter monthly at 0% commission, ₹47,988 a year (₹3,999 a month), against ₹97,188 for Learnyst Professional billed annually.
@@ -38,8 +38,6 @@ There is no single best Spayee or Learnyst alternative. There is a best fit for 
 | Mock tests are your product and DRM matters | **Learnyst (stay)** | Test series with DRM; Launcher ₹27,000/yr + 10% |
 | Test-heavy academy wanting 0% fees on a flat plan | **Learnyst Professional** | 0% transaction fee, DRM, ₹8,099/month billed annually + taxes |
 | You were on Spayee and like the product | **Graphy** | spayee.com now redirects here; check its rupee plans |
-
-The next two sections explain how we compared and why educators on Spayee and Learnyst usually start looking.
 
 ## How we compared Spayee, Learnyst and the alternatives
 
@@ -63,7 +61,7 @@ When we visited spayee.com on 24 Oct 2026, it redirected to graphy.com.[1] Graph
 
 ### 2. The fixed cost before you earn
 
-Learnyst gives you two shapes of price. Launcher is ₹27,000 a year with 10% of sales and "No monthly fee". Professional is ₹8,999 a month, or ₹8,099 a month billed annually, which is ₹97,188 a year, with 0% transaction fees. The second is strong at high sales and heavy at low sales. Many educators look for something in between.
+Learnyst gives you two shapes of price. Launcher is ₹27,000 a year with 10% of sales and "No monthly fee". Professional is ₹8,999 a month, or ₹8,099 a month billed annually, which is ₹97,188 a year, with 0% transaction fees. The second is strong at high sales and heavy at low sales.
 
 Question educators ask
 
@@ -224,7 +222,7 @@ The table sets the published facts next to each other. "Not stated" means the of
 | Taxes | Extra | Extra | Not stated | GST extra |
 | Free trial | "Get started for free" | 7 days | Not mentioned | 7 days, no card |
 | Own Android app (iOS app on Growth and Pro, after 30 days) | Common app on Professional; branded Android from Premium; Android and iOS from Business, under Learnyst's developer account | Common app on Core; branded Android from Prime; iOS from Power | Android app listed; iOS not listed | Yes, every plan, on your own developer account |
-| DRM content protection | Advertised | Not stated | Not stated | Not claimed |
+| DRM content protection | Advertised | Not stated | Not stated | Yes, DRM and watermarks on uploaded video |
 
 For more on the Classplus side, see the [Classplus alternative guide](https://allcoaching.in/blog/classplus-alternative-for-coaching-institutes) and the plan-by-plan [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus) page. For Graphy, see our [Graphy alternative](https://allcoaching.in/blog/graphy-alternative-for-course-creators-india) comparison.
 

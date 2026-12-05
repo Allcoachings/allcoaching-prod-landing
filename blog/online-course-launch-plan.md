@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-course-launch-plan · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -91,7 +91,7 @@ One task belongs on day 1 even though you will use it in week 3: if you plan to 
 4. **Day 13: payments and domain.** Connect UPI and card checkout, and connect your own domain so every link you share carries your name. Our guide to [accepting UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses) covers the setup.
 5. **Day 14: test everything.** Buy the course yourself with a coupon or a small real payment, on a budget Android phone, on mobile data. Check the receipt, the login and that the lessons open.
 
-On AllCoaching, most of week 2 happens in one place. You sign up, choose a plan, upload your course and connect your domain; when you save a course, its course page with SEO, schema and checkout is created for you, and you edit the title, description and URL. Students pay by UPI or card, get access to the course automatically after payment, and payouts go to your bank. You can start with a 7-day free trial, no card needed. After that, choose a monthly plan at 0% commission from ₹3,999 a month, or a yearly plan from ₹6,999 a year plus a fee per sale; prices exclude 18% GST.
+On AllCoaching, most of week 2 happens in one place. You sign up, choose a plan, upload your course and connect your domain; each course gets its own page with checkout on your academy, and you write its title and description. Students pay by UPI or card, get access to the course automatically after payment, and payouts go to your bank. You can start with a 7-day free trial, no card needed. After that, choose a monthly plan at 0% commission from ₹3,999 a month, or a yearly plan from ₹6,999 a year plus a fee per sale; prices exclude 18% GST.
 
 Build your own academy. Try it free for 7 days.
 
@@ -154,7 +154,7 @@ A simple early-bird that works: a lower price for the first week after launch da
 3. **Public posts:** a YouTube community post, an Instagram post and story, and a message in your groups, all pointing to the same course page.
 4. **Evening:** a short live Q&A, or replies to every comment and DM. Many students decide after one answered question.
 
-In our experience, the launches that go quiet on day one are rarely about the course. Usually the link went to a WhatsApp number instead of a page, the price was not visible, or the payment failed on mobile. That is why day 14 is a test purchase.
+A launch that goes quiet on day one is often not about the course. Often the link went to a WhatsApp number instead of a page, the price was not visible, or the payment failed on mobile. That is why day 14 is a test purchase.
 
 ## Week 4 (days 23–30): reminders, a small ads test and real feedback
 
@@ -221,7 +221,7 @@ The same checklist as a printable card.
 
 ## What are the common online course launch mistakes?
 
-The launch mistakes we see most are announcing before the page works, launching five courses at once, skipping the warm-up week, sending people to a WhatsApp number instead of a course page, and using fake deadlines. Each one has a simple fix that fits inside the 30 days.
+The most common launch mistakes are announcing before the page works, launching five courses at once, skipping the warm-up week, sending people to a WhatsApp number instead of a course page, and using fake deadlines. Each one has a simple fix that fits inside the 30 days.
 
 Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 

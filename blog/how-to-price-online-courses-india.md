@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-price-online-courses-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -43,7 +43,7 @@ There are three common ways to set a price, and only one of them starts from the
 
 ### Why underpricing costs you twice
 
-The most common pricing mistake we see among Indian educators is charging too little. It costs you twice. You earn less from every sale, and the low number tells serious students that the course may not be serious either.
+A very common pricing mistake among Indian educators is charging too little. It costs you twice. You earn less from every sale, and the low number tells serious students that the course may not be serious either.
 
 The price should match the outcome you deliver and the proof you can show today, then rise as that proof grows. Pricing is one of the three levers that decide your income, along with students and retention; our guide on [how much you can earn teaching online in India](https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india) covers the other two.
 
@@ -241,15 +241,15 @@ Course settings: price, MRP and GST, status and banner for one course.
 
 Five pricing habits that cost educators money, and the fix for each.
 
-When we look at academies that struggle to earn despite steady enrolments, the cause is often a price set in the first month and never revisited, with fees and live hours never added up. Decide now whether your price includes GST, and review it after every batch.
+A price set in the first month and never revisited, with fees and live hours never added up, is a common reason steady enrolments still earn little. Decide now whether your price includes GST, and review it after every batch.
 
 ## Pricing your courses on AllCoaching
 
 On AllCoaching you set the price of each course yourself, and students pay by UPI or card on your own academy website or Android app (iOS app on Growth and Pro, after 30 days), with payouts reaching your bank automatically through Razorpay. The path is the same automated one for every educator: sign up, choose a plan, upload your course, connect your domain and start selling.
 
-The plan you choose sets the platform-fee line in the calculator. The monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, with no lock-in, so you keep 100% of each sale; Starter is ₹6,999 a year with a 10% platform fee. The [pricing page](https://allcoaching.in/pricing) lists what each plan includes. All prices exclude GST, and every plan starts with a 7-day free trial with no card needed, so you can build the course page and test your price before you pay. You keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan.
+The plan you choose sets the platform-fee line in the calculator. The monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, with no lock-in, so you keep 100% of each sale; Starter is ₹6,999 a year with a 10% platform fee. The [pricing page](https://allcoaching.in/pricing) lists what each plan includes. All prices exclude GST, and every plan starts with a 7-day free trial with no card needed, so you can build the course page and test your price before you pay.
 
-We built AllCoaching so the educator, not the platform, decides the price. For the full journey from course to first sale, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india) and our guide to [building a course landing page](https://allcoaching.in/blog/how-to-create-landing-page-for-online-course).
+For the full journey from course to first sale, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india) and our guide to [building a course landing page](https://allcoaching.in/blog/how-to-create-landing-page-for-online-course).
 
 Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 

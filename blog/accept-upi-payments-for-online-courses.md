@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/accept-upi-payments-for-online-courses · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -69,8 +69,6 @@ The difference is what happens after the student pays.
 | Cards as well as UPI | No | Yes | Yes |
 | Best for | Your first few students | One-off workshops | Courses and batches you sell for months |
 
-When we talk to educators who move to AllCoaching, the setup we hear about most often is the first one: a UPI QR in a WhatsApp group and a notebook of who paid. It simply grew one batch at a time.
-
 ## What do you need before you accept UPI payments?
 
 Before a gateway can pay you, it must verify who you are and which bank account is yours. This is know-your-customer (KYC) checking. Keep these ready before you sign up.
@@ -93,7 +91,7 @@ Gateways ask for an account in your or your business's name and verify it with a
 
 ## How to accept UPI payments for online courses: 8 steps
 
-Here is the full setup, in the order that avoids rework. Most educators can finish it in a few days, and much of that is waiting for KYC.
+Here is the full setup, in the order that avoids rework. Much of the time goes on waiting for KYC.
 
 1. **Choose how students will pay** Pick one route: a personal UPI QR, a gateway payment link, or checkout built into your academy. For a course you will sell for months, choose a checkout that is linked to course access.
 2. **Keep your KYC documents ready** Have your personal PAN, a bank account with IFSC in your name, the mobile number linked to your Aadhaar, your course page link, and your GSTIN only if you have one.
@@ -182,7 +180,7 @@ One more: do not leave payment records only inside a chat app. When a parent ask
 
 On AllCoaching, UPI and card checkout is part of every plan, and payouts reach your bank account automatically through Razorpay. You build your academy, set a price on each course, and students pay on your own academy website or Android app (iOS app on Growth and Pro, after 30 days). You still verify your identity and bank account during setup, because that is how regulated payments work in India.
 
-The path is the one this guide describes: sign up, choose a plan, upload your course, connect your domain and start selling. We built checkout into every plan because the educators we work with did not start teaching to match screenshots. Every plan starts with a 7-day free trial with no card needed, and you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan. For the full picture of selling online, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india) and our guide to an [LMS with your own domain](https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india).
+The path is the one this guide describes: sign up, choose a plan, upload your course, connect your domain and start selling. Every plan starts with a 7-day free trial with no card needed, and you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan. For the full picture of selling online, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india) and our guide to an [LMS with your own domain](https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india).
 
 AllCoaching Studio preview · sample data.
 

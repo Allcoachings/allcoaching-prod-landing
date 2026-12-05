@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-conduct-live-classes-on-mobile-apps · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -25,9 +25,9 @@ Three paths Indian educators use to run live classes on mobile in 2026 — **con
 
 ## The 3 paths Indian educators use today.
 
-Every Indian teacher who decides to go live on mobile faces the same three-way fork. **Path 1 is the consumer stack** — open YouTube, Zoom, or Google Meet, hit "Go Live", deal with the missing payment and attendance pieces separately. **Path 2 is the custom build** — hire a developer team, spend ₹3–8 lakh, wait 4–6 months, then maintain the app for years. **Path 3 is the purpose-built educator app** — install, configure, go live the same day, typically, with payments, attendance and recording handled natively.
+Every Indian teacher who decides to go live on mobile faces the same three-way fork. **Path 1 is the consumer stack** — open YouTube, Zoom, or Google Meet, hit "Go Live", deal with the missing payment and attendance pieces separately. **Path 2 is the custom build** — hire a developer team, pay for months of development, then maintain the app for years. **Path 3 is the purpose-built educator app** — install, configure, go live the same day, typically, with payments, attendance and recording handled natively.
 
-The choice is not really about which app to download. It is about which workflow you want to operate. **Each path has a real cost and a real setup time** — and the right choice depends on where you are in your teaching business, not on which marketing claim sounds best. The stakes here are not small either — India's EdTech market was valued at **₹1,10,198 crore (about US$ 12.75 billion) in 2024**[1], and the live-class layer sits right at the centre of that spend, which is precisely why every educator I speak to is anxious about getting this one decision right. As a structural pattern, institutes routinely cycle through all three paths in their first 18 months — typically starting on Path 1, attempting Path 2, and settling on Path 3 once the operational overhead of the other two becomes clear.
+The choice is about which workflow you want to operate. **Each path has a real cost and a real setup time**, and the right one depends on where you are in your teaching business. India's EdTech market was valued at **₹1,10,198 crore (about US$ 12.75 billion) in 2024**[1], and the live-class layer sits at the centre of that spend.
 
 ## Path 1 — consumer apps.
 
@@ -37,7 +37,7 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 
 1. **Tool · YouTube Live. Free reach, zero access control** YouTube Live is excellent for free public reach and brand building. **The fatal limitation — anyone with the link can watch**, so it cannot be used for paid-only classes without bolting on a separate access layer. Recording auto-saves to your channel. No native payments, attendance, or student CRM. Best used as a top-of-funnel discovery channel, not a primary live-class platform.
 2. **Tool · Google Meet. Up to 100 students, no native recording on free tier** Free tier supports 100 participants per session but does not record without a paid Workspace plan. **No payment integration. No attendance reports.** You'll end up creating a separate Google Sheet, taking attendance manually, and routing payments through a third-party gateway. Works for a small unpaid batch; falls apart at scale.
-3. **Tool · Zoom. 40-minute free limit; paid ₹12k–₹18k/year** The free tier caps every session at 40 minutes — useless for an actual coaching class. **Zoom Pro at ₹12,000–₹18,000 per year** removes the limit but still has no built-in payments, attendance, or student management. You'll end up running Zoom + Razorpay + WhatsApp + Google Drive + Google Sheets as a 5-tool stack to do one teaching workflow.
+3. **Tool · Zoom. 40-minute free limit; paid ₹12k–₹18k/year** The free tier caps every session at 40 minutes — useless for an actual coaching class. **A paid Zoom plan** (check the current price on Zoom's site) removes the limit but still has no built-in payments, attendance, or student management. You'll end up running Zoom + Razorpay + WhatsApp + Google Drive + Google Sheets as a 5-tool stack to do one teaching workflow.
 
 ## Path 2 — custom-built mobile app.
 
@@ -47,49 +47,58 @@ Cost · 01 · Development
 
 ### Initial app build
 
-A production-grade Android app with live streaming, payments, video player, and basic CRM typically costs **₹3–8 lakh** in India. Add iOS and the cost roughly doubles. Timeline — 4 to 6 months of waiting before you can run a single live class.
+A production-grade Android app with live streaming, payments, video player, and basic CRM can cost several lakh rupees in India (illustrative; get your own quotes). Add iOS and the cost rises again, and you wait months before you can run a single live class.
 
 Cost · 02 · Maintenance
 
 ### Yearly upkeep
 
-Bug fixes, Android OS updates, security patches, gateway compliance, app-store renewals — **₹50,000 to ₹2 lakh per year** in retainer fees. If you skip maintenance, your app breaks every six months when Android pushes new updates.
+Bug fixes, Android OS updates, security patches, gateway compliance, app-store renewals — an ongoing yearly retainer. If you skip maintenance, your app breaks every six months when Android pushes new updates.
 
 Cost · 03 · Infrastructure
 
 ### Streaming + storage
 
-Live video streaming, CDN, recording storage, and database hosting typically run **₹5,000–₹15,000 per month** depending on student count. These costs scale with usage — and they continue whether you teach or not.
+Live video streaming, CDN, recording storage, and database hosting are a monthly bill that grows with student count. These costs scale with usage — and they continue whether you teach or not.
 
 Cost · 04 · Hidden — distribution
 
 ### You still have to find students
 
-A custom app does not bring students. You'll still need to run **₹50,000–₹2 lakh per month in Meta and Google ads** to fill it. The app is the destination; the marketing is a separate, ongoing bill on top of everything above.
+A custom app does not bring students. You will still need your own channels, or paid ads, to fill it. The app is the destination; the marketing is a separate, ongoing bill on top of everything above.
 
-> Total 24-month cost of ownership for a serious custom app — typically **₹10 lakh to ₹25 lakh**. This path makes economic sense only after an educator already crosses ₹3–5 lakh per month in revenue with proven retention. **For everyone else, it is a high-risk capital bet that the math rarely supports.**
+> A custom app makes economic sense only after an educator already has steady revenue and proven retention. **For everyone else, it is a high-risk capital bet.**
 
 ## Path 3 — AllCoaching Educator App.
 
-The AllCoaching Educator App was built specifically for the gap between consumer apps and custom builds — Indian educators who want a proper teaching workflow without ₹10 lakh of development cost or ₹50,000/month of ad spend.
+The AllCoaching Educator App was built specifically for the gap between consumer apps and custom builds — Indian educators who want a proper teaching workflow without paying for custom development.
 
-Install, sign in, tap **"Go Live"**. The app handles streaming, payments, recording and replay. The educator's job narrows to two things — teach, and share the class link.
+Install, sign in, tap **"Go Live"**. The studio handles live classes, payments and recordings. The educator's job narrows to two things — teach, and share the class link.
 
-1. **Feature · 01. One-tap live streaming** HD video over Indian 4G with low latency, two-way chat, Q&A, screen sharing, and whiteboard. **No streaming infrastructure to configure** — the platform handles encoding, CDN, and delivery automatically.
-2. **Feature · 02. Native payment integration** UPI and cards — students pay inside the app. **Automatic payouts to your bank account.** No payment-gateway integration to build and no payment-link copying; gateway charges apply to student payments. This is not a fringe channel either — UPI alone processed transactions worth **₹21.55 lakh crore in November 2024**[2], so for an Indian student paying for a live class, the UPI rail is simply the default, and choosing the [best UPI payment gateway for online courses](https://allcoaching.in/blog/best-upi-payment-gateway-for-online-courses) stops being a project you manage and starts being a layer the platform already owns.
+1. **Feature · 01. One-tap live streaming** Run unlimited live classes on YouTube Live or Zoom from the studio, or use the built-in live classroom, which has monthly hours by plan and includes recordings, attendance and each student's name watermarked on video. **No streaming infrastructure to configure.**
+2. **Feature · 02. Native payment integration** UPI and cards — students pay inside the app. **Payouts follow Razorpay settlement, usually T+2 days.** No payment-gateway integration to build and no payment-link copying; gateway charges apply to student payments. This is not a fringe channel either — UPI alone processed transactions worth **₹21.55 lakh crore in November 2024**[2], so for an Indian student paying for a live class, the UPI rail is simply the default, and choosing the [best UPI payment gateway for online courses](https://allcoaching.in/blog/best-upi-payment-gateway-for-online-courses) stops being a project you manage and starts being a layer the platform already owns.
 3. **Feature · 03. Analytics** See students, sales and content activity in the studio's analytics. **No Google Sheets for the basics.**
-4. **Feature · 04. Auto-recording + replay** Every live class auto-records to your educator profile. Students who missed can buy a replay; existing enrolees get free access. **Recording storage is included — no separate Drive bill.**
+4. **Feature · 04. Auto-recording + replay** Classes in the built-in live classroom are recorded, so students who missed one can watch it later. **No separate Drive folder to manage.**
 5. **Feature · 05. Marketplace listing (extra)** Your courses can also be listed on the AllCoaching marketplace app — **students browsing by subject and exam category may come across them**. It is an extra place to be seen; sharing the class link on WhatsApp, Telegram and YouTube still brings most students.
 
 ## Side-by-side comparison.
 
-The clearest way to see the difference is to put all three paths on a single chart and look at setup time, real cost, and what each path actually handles for you.
+All three paths on one chart:
+
+|  | Consumer apps | Custom-built app | AllCoaching |
+| --- | --- | --- | --- |
+| Setup | Minutes | Months of development | Same day, once your first course is ready |
+| Upfront cost | Free tiers, paid plans for longer sessions | Development quote plus yearly maintenance | From ₹3,999 a month (0% commission) or ₹6,999 a year + 10% per sale, plus GST |
+| Payment-gated access | No, separate gateway and links | If you build it | Yes |
+| Attendance | Manual | If you build it | Recorded in the built-in classroom |
+| Recordings | Depends on tool and tier | If you build and host it | Yes, in the built-in classroom |
+| Finding students | Your channels | Your channels | Your channels; marketplace listing is an extra |
 
 Question Often Asked
 
 ### Will Zoom or Google Meet really break above 50 students, or can I push it to 200?
 
-Technically Zoom Pro supports 100+ concurrent participants and Google Meet supports 250 — the breaking point is not video infrastructure, it is the surrounding operational stack. **As a structural pattern, an institute that pushes a Zoom-only workflow to 100–200 students typically ends up carrying 8–15 hours per week of operational overhead** — manually verifying payment-paid status before each class, distributing meeting links individually to prevent unauthorised access, manually tracking attendance via screenshots and spreadsheets, fielding "I can't access the link" support tickets, and exporting/editing/sharing recordings after class. The video itself works fine; the workflow around the video collapses. **The honest decision point is not video capacity — it is when the educator's weekly operational overhead exceeds the cost of switching**. For most institutes that's around 60–80 active paying students, not the technical 100–250 limit.
+The breaking point is usually not video capacity; paid Zoom and Meet plans handle large rooms. It is the operational stack around the video: checking who has paid before each class, sending links individually to stop unauthorised access, tracking attendance by screenshots and spreadsheets, answering "I can't access the link" messages, and sharing recordings after class. **The honest decision point is when that weekly overhead costs you more than switching.**
 
 ## Decision matrix — which path for you.
 
@@ -101,25 +110,25 @@ Pick by stage and revenue, not by feature lists.
 
 **Stage 3** Stage 3 Established / above ₹3L/mo revenue AllCoaching + custom branding — best of both
 
-Custom apps from scratch make sense only for institutions with multi-crore revenue, full-time tech teams, and specific compliance or feature needs the platform layer cannot serve. **For 95% of independent Indian educators in 2026, that is not the situation** — and trying to be in it before the revenue justifies it is the single most expensive mistake in the entire decision tree. Remember the demand context here — India is the **second-largest e-learning market in the world, with over 250 million school-going children**[3], which means your scarce resource is your teaching time and your reach, not your ability to commission code — and if you do find yourself genuinely in Stage 3, read the real numbers on [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india) before you sign anything.
+Custom apps from scratch make sense only for institutions with large revenue, full-time tech teams, and specific needs a platform cannot serve. **Most independent educators are not in that situation**, and building before the revenue justifies it is an expensive mistake. India is the **second-largest e-learning market in the world, with over 250 million school-going children**[3], so your scarce resource is teaching time and reach, not code. If you are genuinely in Stage 3, read the real numbers on [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india) before you sign anything.
 
 ## 5-minute walkthrough — go live on AllCoaching.
 
-The full sequence from app install to first live class. Most educators complete this quickly.
+The full sequence from install to first live class:
 
 Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
-1. **Step 01 · Install. Download the AllCoaching Educator app** Available on Play Store. Sign up with phone number and OTP. Add your institute name, profile photo, exam category, language, and subject. **Setup time: under 2 minutes.**
-2. **Step 02 · Create class. Tap "Go Live" and fill the class details** Enter class title, chapter, subject tags, target exam, language. Set the price (or free). Choose whether the class is for enrolled students, paid attendees, or open to all. **Setup time: a few clicks.**
+1. **Step 01 · Install. Download the AllCoaching Educator app** Available on Play Store. Sign up with phone number and OTP. Add your institute name, profile photo, exam category, language, and subject.
+2. **Step 02 · Create class. Tap "Go Live" and fill the class details** Enter class title, chapter, subject tags, target exam, language. Set the price (or free). Choose whether the class is for enrolled students, paid attendees, or open to all.
 3. **Step 03 · Share access. Auto-generated invite link** The app generates a shareable link instantly. Send via WhatsApp, Telegram, or the AllCoaching student community. **Sharing the link is what fills the class** — a marketplace listing is only an extra.
 4. **Step 04 · Start broadcast. Tap "Start Live"** The app handles encoding, streaming, chat moderation and recording. **You just teach.** Switch between camera, screen share, and whiteboard with one tap.
-5. **Step 05 · End class. Recording auto-publishes** End the class. The recording auto-saves to your educator profile. Attendance, watch-time, replay analytics — all populated automatically. **Payments settle to your bank account automatically.**
+5. **Step 05 · End class. Recording auto-publishes** End the class. The recording is saved. Attendance is recorded for you. **Payments follow Razorpay settlement, usually T+2 days.**
 
 Question Often Asked
 
 ### Can I actually go from no account to first live class in under 5 minutes, or is this marketing exaggeration?
 
-As a structural pattern, a typical first-time educator complete the full sequence (signup → profile → batch → schedule → first live class) in **4–7 minutes for the technical setup, with an additional 10–20 minutes if they want to record a sample lesson before going live**. The 5-minute claim refers specifically to the technical go-live capability — meaning the platform infrastructure is provisioned, the payment gate is active, and the live link is shareable in that timeframe. The realistic end-to-end "first live class with paid students attending" takes 24–48 hours from signup because the educator needs to publish course details, set pricing, and accept first enrollments before the first live class actually airs. **The 5-minute figure is technically accurate but operationally compressed** — the broader sequence is hours-to-days, which is still 100x faster than the 3–6 month custom-build path.
+The technical setup is short: once the account, course and payment gate are in place, the live link is shareable. The realistic "first live class with paid students attending" takes longer, because you need to publish course details, set pricing, and accept first enrolments before the class airs. That is still far faster than a custom-build path measured in months.
 
 Build your own academy. Try it free for 7 days.
 

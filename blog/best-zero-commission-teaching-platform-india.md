@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/best-zero-commission-teaching-platform-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -272,7 +272,7 @@ Course settings: price, MRP and GST, status and banner for one course.
 | ₹20 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹1,68,000 | ₹3,60,000 |
 | ₹50 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹2,58,000 | ₹3,60,000 |
 
-**The honest reading:** up to about ₹4 lakh of sales a year, AllCoaching's yearly Starter at 10% costs less than any 0% plan here (from about ₹2.4 lakh, yearly Growth at 7.5% is lower still). Above about ₹4.7 lakh, AllCoaching Starter monthly at 0% commission is ₹47,988 a year (₹3,999 a month) with no sales limit, and Pro at ₹7,999 a month adds 4K video and more storage. On the other rupee-priced plans, Learnyst Professional is ₹97,188, Exly Premium ₹1,08,000 + 3% and TagMango Ultimate ₹3,60,000. Below about ₹4.8 lakh a year, Exly Starter and TagMango Basic cost less still, because they charge no fixed fee and the same 10% as AllCoaching Starter, though a custom website and app are paid add-ons there. These are our own prices set against our competitors', so check every source link.
+**The honest reading:** up to about ₹4 lakh of sales a year, AllCoaching's yearly Starter at 10% costs less than any 0% plan here (from about ₹2.4 lakh, yearly Growth at 7.5% is lower still). Above about ₹4.7 lakh, AllCoaching Starter monthly at 0% commission is ₹47,988 a year (₹3,999 a month) with no sales limit, and Pro at ₹7,999 a month adds 4K video and more storage. Below about ₹4.8 lakh a year, Exly Starter and TagMango Basic cost less still, because they charge no fixed fee and the same 10% as AllCoaching Starter, though a custom website and app are paid add-ons there. These are our own prices set against our competitors', so check every source link.
 
 So the trade-off is simple: a percentage lets you pay less while you are growing, and a 0% plan rewards you once sales are high and steady. Run your own numbers in the [plan finder](https://allcoaching.in/pricing#finder), and see [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
 
@@ -308,7 +308,7 @@ Gateway charges and GST apply on most platforms. See [UPI payment gateways for o
 
 ## How to decide between a 0% plan and a percentage
 
-The decision takes four steps and one honest sales estimate.
+Deciding between a 0% plan and a percentage takes four steps and one honest sales estimate.
 
 Use last year's sales if you have them, and a cautious estimate if you do not.
 

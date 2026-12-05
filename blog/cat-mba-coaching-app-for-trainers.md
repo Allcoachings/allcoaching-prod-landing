@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/cat-mba-coaching-app-for-trainers · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -25,17 +25,17 @@ A CAT or MBA-entrance trainer launches a high-ticket program on AllCoaching by d
 
 ## High-ticket is positioning, not price.
 
-A CAT or MBA-entrance trainer can launch their own coaching app with high-ticket batches on AllCoaching: your own branded studio, a capped-seat flagship cohort priced by the trainer, VARC/DILR/QA sectional and full-length mocks with percentile feedback, and evening mock-analysis sessions — from ₹3,999 a month or ₹6,999 a year, keeping 90% on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission). But the phrase "high-ticket" deserves a correction before the tooling does, because most educators hear it as a price tag and hesitate. **High-ticket is not charging more for the same thing. It is building a different thing — scarce, personal, accountable — that a premium price describes honestly.**
+A CAT or MBA-entrance trainer can launch their own coaching app with high-ticket batches on AllCoaching: your own branded studio, a capped-seat flagship cohort priced by you, VARC/DILR/QA sectional and full-length mocks with percentile feedback, and evening mock-analysis sessions — from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale. But "high-ticket" is not charging more for the same thing. It is building a different thing — scarce, personal, accountable — that a premium price describes honestly.
 
 The MBA-entrance market makes this possible in a way few exam categories do. The aspirant is an adult — a final-year student or a working professional — spending their own money on a decision they have researched for months, where the payoff of admission is measured in career terms. **Adults buying outcomes do not shop for the cheapest content; they shop for the most credible commitment.** Every topic in quant, verbal and reasoning is already taught free on the internet, which is precisely why content has stopped being the product — the same commoditisation we traced for [bank-exam coaches](https://allcoaching.in/blog/bank-exam-coaching-app-for-educators) and [UPSC mentors](https://allcoaching.in/blog/online-upsc-coaching-platform-for-educators). What remains scarce is a mentor with limited seats who reads your mocks and owns your preparation. That scarcity is what a high ticket prices.
 
-Across the trainers we have watched build premium cohorts on AllCoaching, the pattern is consistent: the ones who succeed do not start by raising prices — they start by capping seats, and the price follows from what a capped seat genuinely contains. This guide builds that program: the aspirant it serves, the product it contains, the economics it runs on, and the weekend it takes to launch.
+Trainers who build premium cohorts well do not start by raising prices; they start by capping seats, and the price follows from what a capped seat contains. This guide covers the aspirant, the product, the economics and the launch.
 
 ## Who the MBA-entrance aspirant actually is.
 
 CAT draws lakhs of registrations each cycle, and the pool is unlike any school-exam audience: it is dominated by adults with agency — final-year engineering and commerce students, and a large contingent of **working professionals preparing alongside a job**, often two to four years into a career they intend to upgrade. This buyer signs their own cheque, reads reviews like a consumer, and evaluates a program the way they would evaluate any professional service: who exactly will pay attention to me, and what structure will keep me on track?
 
-The format follows from the buyer. A professional cannot attend a 4 p.m. lecture; they can attend a **Tuesday 8 p.m. strategy session and a Sunday mock-analysis** — live, on a fixed weekly rhythm, with every session recorded for the weeks a deadline wins. Sectional mocks must be attemptable at midnight; the schedule must impose discipline without demanding impossibilities. This is where an independent trainer holds a structural advantage over the giant classroom chains: **a 30-seat evening cohort can be designed entirely around how employed adults actually live**, while a mass batch cannot. A trainer who respects a professional's calendar earns a professional's fee — and professionals, once served well, refer colleagues with the same problem and the same budget.
+The format follows from the buyer. A professional cannot attend a 4 p.m. lecture; they can attend a Tuesday 8 p.m. strategy session and a Sunday mock-analysis, live on a fixed weekly rhythm, with every session recorded. Sectional mocks must be attemptable at midnight. Here an independent trainer has an edge over the big classroom chains: a 30-seat evening cohort can be built around how employed adults live, and professionals served well refer colleagues with the same problem and budget.
 
 > The CAT buyer is not a student whose parents are paying — it is an adult purchasing a career outcome with researched scepticism. Sell them structure, attention and proof. They can afford it, and they can tell the difference.
 
@@ -57,19 +57,17 @@ You almost certainly should not, and the cap is your permission slip. The honest
 
 CAT announces its results as percentiles, B-schools shortlist on percentiles, and aspirants think, worry and talk in percentiles — so a mock engine that returns anything less is speaking the wrong language. **Percentile feedback turns every attempt into a position against the pool**: where the aspirant stands, which section is dragging them down, and whether the strategy changes from the last analysis session actually moved the number. For the aspirant it is orientation; for the trainer it is the most honest scoreboard of teaching quality there is.
 
-It is also the growth engine. **Percentile movement is the story aspirants tell each other** — in college groups, office circles and forums where MBA aspirants are unusually networked. A cohort whose members visibly climb across a mock series generates the only advertising a premium program needs, which is why the measurement layer deserves the same seriousness as the teaching: attempt-level analytics, section-wise trends, accuracy-versus-attempts curves. The general discipline of making student progress visible and actionable is covered in [student progress tracking and analytics tools for coaching in India](https://allcoaching.in/blog/student-progress-tracking-analytics-tools-coaching-india); the ownership argument for why that data should live under your brand rather than an aggregator's is in [a Testbook alternative for educators](https://allcoaching.in/blog/testbook-alternative-for-educators).
-
-Reframe the metric: you are not selling mocks, you are selling **percentile movement an aspirant can screenshot**. The mock engine produces the number; your analysis sessions produce the movement; the movement fills next season's cohort.
+It is also the growth engine. **Percentile movement is the story aspirants tell each other** — in college groups, office circles and forums. A cohort whose members visibly climb across a mock series is the best advertising a premium program has, so the measurement layer deserves the same care as the teaching. Making progress visible is covered in [student progress tracking and analytics tools for coaching in India](https://allcoaching.in/blog/student-progress-tracking-analytics-tools-coaching-india); why that data should live under your brand rather than an aggregator's is in [a Testbook alternative for educators](https://allcoaching.in/blog/testbook-alternative-for-educators).
 
 ## High-ticket cohort economics.
 
 The arithmetic of a capped cohort is what makes independent CAT training viable at boutique scale. Illustratively — and not as a promise: **a 30-seat flagship cohort priced at ₹25,000 collects ₹7.5 lakh for the season; at a 90% keep-rate the trainer retains about ₹6.75 lakh** — from one cohort, one season, thirty students served properly. Pricing in the ₹15,000–40,000 band is the trainer's own call, set by depth of mentorship and market positioning; the craft of pricing by value rather than by fear is in [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
 
-The stack extends the season in both directions. A **standalone percentile mock series** at an accessible price serves aspirants who cannot afford the cohort — and doubles as the feeder funnel into it. The **WAT-PI module** sells after results to a market far larger than your own cohort. On a monthly plan you can stop any month in the off-season; on a yearly plan there is one fixed fee plus a fee per sale — the wider argument on subscriptions is in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription). **Cost scales with income, never precedes it** — which for a seasonal exam business is not a slogan but the difference between a calm off-season and a bleeding one.
+The stack extends the season both ways. A standalone percentile mock series at an accessible price serves aspirants who cannot afford the cohort and feeds into it. The WAT-PI module sells after results to a market far larger than your cohort. On a monthly plan you can stop any month in the off-season; on a yearly plan there is one fixed fee plus a fee per sale — more in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription).
 
 ## The AllCoaching model, stated plainly.
 
-AllCoaching's model, without adornment: **0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale.** Your branded coaching app — capped cohorts with pricing you control, VARC/DILR/QA sectional and full-length mocks with percentile feedback, evening and weekend live classes with recordings, WAT-PI modules, UPI checkout — is included in every plan, from ₹3,999 a month or ₹6,999 a year. On Starter the platform is paid **a 10% platform fee on paid sales only, so you keep 90%; on monthly plans the commission is 0%, so you keep 100%.** Your own custom domain is included in every plan (from ₹3,999 a month or ₹6,999 a year), along with courses, tests, notes, student logins and an installable phone app; the plan fee is all you pay to start.
+Your branded coaching app — capped cohorts with pricing you control, VARC/DILR/QA sectional and full-length mocks with percentile feedback, evening and weekend live classes with recordings, WAT-PI modules, UPI checkout, your own domain and Android app — is included in every plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month), or yearly from ₹6,999 plus a 10%, 7.5% or 5% fee per sale.
 
 One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
@@ -96,14 +94,7 @@ Moving an existing offline CAT batch online first? The zero-downtime sequence is
 
 ## The verdict.
 
-So — how does a CAT or MBA-entrance trainer launch their own coaching app with high-ticket batches? By building the thing a high ticket honestly describes: a capped mentorship cohort with percentile mocks and analysis sessions, under the trainer's own brand — and paying a published plan price — 0% commission on monthly plans, or a fee per sale on yearly plans. On AllCoaching the cohort, the aspirants and the percentile data are yours; the engine, the payments and a marketplace listing are supplied; and the economics run on 0% commission on every monthly plan or a 10% fee per sale on yearly Starter. The trainer who caps thirty seats and reads every mock is not overpricing — they are describing, accurately, what attention costs.
-
-From the trainers we have watched build premium cohorts, the ones who win share a pattern:
-
-- **They cap first, price second** — the seat limit is the promise; the ticket just states it.
-- **They sell analysis, not content** — the mock is material; the Thursday session on your attempt is the product.
-- **They speak in percentiles** — the number CAT reports, aspirants share, and next season's cohort is filled by.
-- **They plan two seasons** — the cohort before results, WAT-PI after, one brand compounding through both.
+So — how does a CAT or MBA-entrance trainer launch their own coaching app with high-ticket batches? By building what a high ticket honestly describes: a capped mentorship cohort with percentile mocks and analysis sessions, under your own brand, on a published plan price. On AllCoaching the cohort, the aspirants and the percentile data are yours. The trainer who caps thirty seats and reads every mock is not overpricing; they are describing what attention costs.
 
 The test fits in one sentence: could you name, from memory, the weakest section of every aspirant in your batch? If yes, you are already a premium mentor — open studio.allcoaching.in this weekend and price it honestly.
 

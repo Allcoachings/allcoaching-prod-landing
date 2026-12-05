@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/nda-cds-afcat-coaching-app-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
 
 **On this page**
 
@@ -31,15 +31,13 @@ Test rules: time limit, marks, negative marking, attempts, explanations and a pu
 
 This two-stage shape is what separates defence-exam coaching from the pure academic-reasoning shape of [CLAT and law-entrance coaching](https://allcoaching.in/blog/clat-coaching-app-for-law-educators) or the cutoff-driven mechanics of [bank-exam preparation](https://allcoaching.in/blog/bank-exam-coaching-app-for-educators). A written test — however well built — only prepares an aspirant for half of what stands between them and a commission. **The SSB half tests personality and judgement under observation, which cannot be taught through a pre-recorded video**, no matter how good the explanation is. A coach selling only a written test series is selling half a practice.
 
-Across defence-exam coaches we have watched go independent, the frustration with catalogue platforms is specific: the written test series gets treated like any other commodity mock bank, and the SSB-preparation craft — the part that actually determines who gets recommended — gets no product home at all. This guide builds the practice that carries both halves properly: the aspirant, the written product, the SSB layer, the economics, and a weekend launch.
+On catalogue platforms the written test series is treated like any other mock bank, and the SSB-preparation craft gets no product home at all. This guide builds a practice that carries both halves: the aspirant, the written product, the SSB layer, the economics, and a weekend launch.
 
 ## The aspirant, the parent, and the small-town pipeline.
 
-NDA aspirants are typically **16 to 19 years old, appearing straight after class 12**, with strong representation from tier-2 and tier-3 towns where a defence career is widely seen as a respected, financially secure route to becoming a commissioned officer — a pattern that shapes both the coaching demand and its pricing sensitivity. CDS and AFCAT aspirants are graduates, often preparing for this alongside other competitive exams. For the NDA segment specifically, **the parent is closely involved in both the decision and the cost** — a defence career carries family pride as well as financial weight — so the practice benefits from the same parent-visible seriousness argued for school-age exam coaching more broadly: a structured schedule, visible mock ranks, and fee receipts.
+NDA aspirants are typically **16 to 19 years old, appearing straight after class 12**, many from smaller towns where a defence career is seen as a respected, secure route to a commission — which shapes both demand and price sensitivity. CDS and AFCAT aspirants are graduates, often preparing for this alongside other competitive exams. For the NDA segment specifically, **the parent is closely involved in both the decision and the cost** — a defence career carries family pride as well as financial weight — so the practice benefits from the same parent-visible seriousness argued for school-age exam coaching more broadly: a structured schedule, visible mock ranks, and fee receipts.
 
-What makes this pool distinctive is how tightly it is networked: coaching hubs, alumni WhatsApp groups and regimental family connections mean that a coach whose students consistently get SSB-recommended becomes known by name fast, often faster than in more anonymous mass-exam markets. That word-of-mouth density rewards a coach who can point to results in the SSB stage specifically, not just written-mock scores — which is exactly the layer most competing platforms leave uncovered.
-
-> In a market where the second stage is judged by real people watching real behaviour, a coach's SSB track record travels faster than any advertisement — provided it is attached to the coach's own name, not a catalogue's.
+What makes this pool distinctive is how tightly it is networked: coaching hubs, alumni WhatsApp groups and regimental family connections mean that a coach whose students consistently get SSB-recommended becomes known by name fast, often faster than in more anonymous mass-exam markets. That rewards a coach who can point to results in the SSB stage specifically, not just written-mock scores.
 
 ## The written stage: what it needs.
 
@@ -57,17 +55,17 @@ Question Often Asked
 
 ### I'm strong at written-exam coaching but I've never run SSB mock interviews — can I still build a full defence-exam practice?
 
-Yes, structured honestly, and this is a common starting point. Build and sell the written test series first — it is the more standardised, more scalable half, and it establishes your name in the aspirant community. For the SSB layer, you have two realistic paths: bring in a colleague with genuine SSB or defence-service background to run the live mock-interview and GD sessions under the same brand (**multi-teacher support is included on every plan**, so one branded practice can hold both logins), or start the SSB layer with the structured psych-test practice module alone, which requires less specialised live facilitation, and add live mock interviews once you have a qualified collaborator. What a serious aspirant will not forgive is a coach who claims full SSB expertise without it — better to be honest about which half you carry.
+Yes, structured honestly, and this is a common starting point. Build and sell the written test series first — it is the more standardised, more scalable half, and it establishes your name in the aspirant community. For the SSB layer, you have two realistic paths: bring in a colleague with genuine SSB or defence-service background to run the live mock-interview and GD sessions under the same brand (**every plan except yearly Starter includes several team seats**, so one branded practice can hold both logins), or start the SSB layer with the structured psych-test practice module alone, which requires less specialised live facilitation, and add live mock interviews once you have a qualified collaborator. What a serious aspirant will not forgive is a coach who claims full SSB expertise without it — better to be honest about which half you carry.
 
 ## Illustrative economics.
 
 Illustratively — not a promise: **a ₹999 written test series sold to 300 aspirants across a season collects about ₹3 lakh, of which the coach keeps roughly ₹2.7 lakh at 90% on yearly Starter (all of it on monthly plans).** The SSB layer stacks on top with a different pricing logic — smaller cohorts, higher perceived value, because personal mock-interview feedback is scarce: **a 20-seat live SSB-prep batch at ₹4,999 adds about ₹1 lakh, keeping roughly ₹90,000**, and can run multiple times a year as new written-stage clearers arrive. Together, the two products serve different moments in an aspirant's journey — the written series during preparation, the SSB batch once a call letter arrives — which naturally staggers revenue across the year rather than concentrating it around one exam date.
 
-The structural point is the same one that runs through every practice on AllCoaching: **neither product carries a fixed platform cost.** On a monthly plan you can stop any month between exam cycles, and on a yearly plan the fee per sale applies only when an aspirant or parent pays — the wider argument on subscriptions is in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription). Pricing the SSB layer for its scarcity — personal feedback, not volume — rather than a mass mock-test price point is covered in [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
+Both products run on the same plan. On a monthly plan you can stop any month between exam cycles, and on a yearly plan the fee per sale applies only when an aspirant or parent pays — the wider argument on subscriptions is in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription). Pricing the SSB layer for its scarcity — personal feedback, not volume — rather than a mass mock-test price point is covered in [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
 
 ## The AllCoaching model, stated plainly.
 
-AllCoaching's model, without adornment: **0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale.** Your branded defence-exam app — written sectional drills, full-length mocks with negative marking and all-India ranks, the psychological-test practice module, live SSB mock interview and GD sessions with recordings, UPI checkout, student CRM — is included in every plan, from ₹3,999 a month or ₹6,999 a year. On Starter the platform is paid **a 10% platform fee on paid sales only, so you keep 90%; on monthly plans the commission is 0%, so you keep 100%.** Your own custom domain is included in every plan (from ₹3,999 a month or ₹6,999 a year), along with courses, tests, notes, student logins and an installable phone app; the plan fee is all you pay to start.
+AllCoaching's model, without adornment: **0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale.** Every plan includes your branded academy and Android app with test series (timer, negative marking, all-India rank and percentile, solutions), live classes for SSB mock interviews and GD sessions, PDF notes for your psych-test practice sets, UPI checkout and your own custom domain. Your own iOS app comes on Growth and Pro, after 30 days on the plan.
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
@@ -94,16 +92,9 @@ Recording setup for explanations and psych-test walkthroughs? The ₹0-to-modest
 
 ## The verdict.
 
-So — how can a defence exam coach start selling their own courses online in India? By building for the exam's actual two-stage shape: a written test engine that respects negative marking and rank, and a live SSB layer that respects the fact personality cannot be pre-recorded — both under the coach's own name, from ₹3,999 a month at 0% commission or ₹6,999 a year plus a fee per sale. On AllCoaching the question bank, the explanations and the SSB feedback are yours; the written ranks prove the preparation; the mock interviews prove the second half; and the platform's cost is the plan price — with 0% commission on monthly plans, or 10% per sale on yearly Starter. In a market where a coach's SSB track record is the loudest word-of-mouth signal there is, the only strategic error is letting that record accrue to a catalogue's name instead of your own.
+**Build for the exam's two-stage shape: a written test engine with negative marking and rank, and a live SSB layer, because personality cannot be pre-recorded — both under your own name.** Carry both halves, be honest about your SSB depth (bring in a qualified colleague rather than overclaim), and price them differently: volume on the written series, scarcity on the live SSB batch. On AllCoaching that starts at ₹3,999 a month at 0% commission or ₹6,999 a year plus a fee per sale.
 
-From the defence-exam coaches we have watched go independent, the ones who win share a pattern:
-
-- **They carry both halves** — a written test engine is necessary but not sufficient; the SSB layer is where they differentiate.
-- **They are honest about their SSB depth** — bringing in a qualified colleague rather than overclaiming.
-- **They let results travel** — an SSB recommendation, attributed to a name, is worth more than any advertisement in this pool.
-- **They price the two halves differently** — volume on the written series, scarcity on the live SSB batch.
-
-The test fits in one sentence: when an aspirant gets recommended, whose name do they credit? Open studio.allcoaching.in, publish your first written mock this weekend, and put your byline on both halves of the practice.
+When an aspirant gets recommended, whose name do they credit? Open studio.allcoaching.in, publish your first written mock this weekend, and put your byline on both halves of the practice.
 
 Build your own academy. Try it free for 7 days.
 

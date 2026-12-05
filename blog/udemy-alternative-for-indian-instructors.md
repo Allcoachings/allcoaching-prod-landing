@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/udemy-alternative-for-indian-instructors · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -39,8 +39,6 @@ Udemy and your own academy do different jobs. Udemy brings learners who are alre
 | You also sell sessions and webinars | **Exly** | Starter: no yearly fee + 10%; app add-on from ₹60,000/yr |
 | You have no audience yet, or sell worldwide | **Udemy (keep)** | Global marketplace with its own learners; revenue share set by Udemy's terms |
 
-The next sections show how we compared the options, what Udemy is good at, and what each own-academy platform costs.
-
 ## How we compared Udemy and the alternatives
 
 Because Udemy is a marketplace and the others are platforms you pay for, we compared the instructor's options rather than features alone. We looked at five things.
@@ -69,7 +67,7 @@ On your own academy, you decide what a course costs and when to offer a discount
 
 ### 2. Wanting to teach the same students again
 
-A teaching business grows on repeat students: the learner who took your spoken-English basics comes back for interview practice. Check what student information Udemy's instructor terms let you receive and how you may contact learners. On your own academy, the student list is yours and you can export it.
+A teaching business grows on repeat students: the learner who took your spoken-English basics comes back for interview practice. Check what student information Udemy's instructor terms let you receive and how you may contact learners. On your own academy, the students enrol with you, so you can reach them about your next batch directly.
 
 Question educators ask
 
@@ -93,7 +91,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), UPI or card checkout with automatic Razorpay payouts, and a student list you can export.
+An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), and UPI or card checkout, with payouts on Razorpay settlement, usually T+2 days.
 
 Published price
 

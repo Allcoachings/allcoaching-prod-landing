@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/student-management-software-for-coaching-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 21 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 21 min read
 
 **On this page**
 
@@ -189,7 +189,7 @@ Count the logins first: you plus two teachers is 3 seats, which is Growth yearly
 
 Team seats, price and fee per sale on all six plans. Prices exclude 18% GST.
 
-Then check sales. Under about ₹39,000 a month of online course sales, a yearly plan with a fee per sale usually costs less overall; above it, a monthly plan at 0% commission usually leaves more. Students, courses and tests are unlimited on every plan, there is no sales limit and no setup fee, and storage can be extended on any plan.
+Then check sales against the table above. Students, courses and tests are unlimited on every plan, there is no sales limit and no setup fee, and storage can be extended on any plan.
 
 Every plan also includes what sits around the student records: a website on your own domain, your own Android app published on your own Play Console account, test series with rank and percentile, and live classes. Your own iOS app comes on Growth and Pro, after 30 days on the plan. There is no free plan after the 7-day trial, and paid plans are not refunded, so use the trial to check the eight questions above. Full details are on the [pricing page](https://allcoaching.in/pricing).
 
@@ -222,8 +222,6 @@ You sell courses, notes, tests or live classes that students open online; you wa
 #### Not for you if
 
 You need fee instalments, dues and automatic fee reminders; a parent app or parent login; ID cards; transport, hostel or payroll; SMS alerts; a permanently free plan; AI-generated questions; or a platform that promises to bring you students. AllCoaching has a 7-day free trial and no free plan, and does not generate questions with AI.
-
-None of the items on the right are on AllCoaching's feature list today. An institute that needs school-ERP items such as fee instalment ledgers, transport or payroll needs a separate ERP for them, and can still run its courses and online students on an academy platform alongside.
 
 Why educators choose AllCoaching
 

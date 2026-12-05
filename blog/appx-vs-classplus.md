@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/appx-vs-classplus · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -48,7 +48,7 @@ We read each company's own website on 24 Oct 2026 and compared the five things a
 1. **Price you can see before signing up**, taken only from the official site.
 2. **Fee on your sales**, because a percentage changes the total as you grow.
 3. **How you start**: a demo and sales conversation, or a self-serve sign-up.
-4. **What you get**: website, Android app (iOS app on Growth and Pro, after 30 days), live classes, courses and tests.
+4. **What you get**: website, Android and iOS apps, live classes, courses and tests.
 5. **Who controls changes after launch**: you in a studio, or the vendor's team.
 
 **Disclosure:** AllCoaching publishes this guide and is a third option in the same decision. AppX and Classplus figures link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.

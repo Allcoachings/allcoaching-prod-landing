@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/best-lms-for-private-tutors · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -107,7 +107,7 @@ For marketing, the safe line is to advertise to parents, not to the children you
 
 **As a rule of thumb, not a statistic: if you teach fewer than about 10 students, all one-to-one, all in your city, and you have nothing recorded to sell, a spreadsheet and WhatsApp are still enough.** An LMS starts paying for itself when you have batches, notes or tests you can sell more than once, or students outside your city.
 
-The reasoning: with under ten one-to-one students you know every parent, fees are a handful of UPI payments and nothing you make is reused, so there is little admin for an LMS to save. Our home-tutor guide puts the point where a diary breaks at roughly 15 to 25 students; that is when chasing fees and resending notes starts eating teaching time.
+With under ten one-to-one students there is little admin for an LMS to save. Our home-tutor guide puts the point where a diary breaks at roughly 15 to 25 students; that is when chasing fees and resending notes starts eating teaching time.
 
 The line moves earlier if any of these are true:
 
@@ -162,9 +162,9 @@ If you already run a batch on WhatsApp, our step-by-step guide to moving a [What
 
 AllCoaching gives a private tutor their own academy: a website on your own domain and your own Android app on every plan, with courses that hold video, PDFs and tests, live classes and UPI checkout in one studio. It works like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling.
 
-For the tutor's nine needs: live classes run on YouTube Live or Zoom from inside the course, unlimited on every plan, plus built-in live classroom hours (20, 50 or 90 hours a month on monthly plans and 5, 10 or 15 on yearly plans). Test series have auto-grading, all-India rank and percentile, an anti-cheat screen lock in the app and random question order. Certificates are branded, auto-issued and carry a unique ID. You can bulk-import your students from Excel or a Google Sheet. Students pay by UPI or card, with automatic Razorpay payouts to your bank. The iOS app comes on Growth and Pro, after 30 days. For parents, use the update routine above.
+For the tutor's nine needs: live classes run on YouTube Live or Zoom from inside the course, unlimited on every plan, plus built-in live classroom hours (20, 50 or 90 hours a month on monthly plans and 5, 10 or 15 on yearly plans). Test series have auto-grading, negative marking, rank and percentile, a leaderboard and an anti-cheat screen lock in the app. If you need completion certificates for a skill course, check during the trial what the studio offers today. You can bulk-import your students from Excel or a Google Sheet. Students pay by UPI or card, with automatic Razorpay payouts to your bank. The iOS app comes on Growth and Pro, after 30 days. For parents, use the update routine above.
 
-Pricing is published: a 7-day free trial with no card needed, then monthly plans at 0% commission (Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month) or yearly plans with a fee per sale (Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%), all + 18% GST. A tutor just starting usually fits yearly Starter; move to monthly when your sales pass about ₹4 lakh a year. More than 500 educators already sell on AllCoaching. The [pricing page](https://allcoaching.in/pricing) lists every plan.
+Pricing is published: a 7-day free trial with no card needed, then monthly plans at 0% commission (Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month) or yearly plans with a fee per sale (Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%), all + 18% GST. A tutor just starting usually fits yearly Starter; move to monthly when your sales pass about ₹4 lakh a year. The [pricing page](https://allcoaching.in/pricing) lists every plan.
 
 Build your own academy. Try it free for 7 days.
 

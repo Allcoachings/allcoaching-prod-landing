@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/best-software-for-live-teaching-on-digital-board · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 22 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 20 min read
 
 **On this page**
 
@@ -25,15 +25,15 @@ Almost every guide to this answers the wrong question. The software matters far 
 
 ## Your Student Is Watching on a Phone
 
-The best software for live teaching on a digital board is, for most Indian educators, **OpenBoard as the writing surface, shared live through your class platform, with every board exported as a PDF page afterwards** — a stack that costs nothing. But the software choice is not what decides whether your class works, and treating it as the decision is why so many teachers buy hardware, install three applications, and still lose students in the second week. The variable that actually determines success is smaller and stranger than any feature list: **how thick your pen strokes are.**
+The best software for live teaching on a digital board is, for most Indian educators, **OpenBoard as the writing surface, shared live through your class platform, with every board exported as a PDF page afterwards** — a stack that costs nothing. But the software is not what decides whether your class works. What decides it is smaller: **how thick your pen strokes are.**
 
 Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
-The reason is that a digital board is not a board. It is a video feed, and the person receiving it is almost certainly on a phone. In India that is not a minor demographic detail — mobile is the dominant way students attend online classes, and a board designed on a twenty-four-inch monitor arrives on a six-inch screen at roughly a quarter of the size you were looking at. **Everything you found comfortably readable becomes marginal, and everything marginal becomes invisible.** The student does not complain about this. They simply stop being able to follow, decide the class is hard, and quietly disengage.
+The reason is that a digital board is not a board. It is a video feed, and the person receiving it is almost certainly on a phone. In India mobile is the dominant way students attend online classes, and a board designed on a twenty-four-inch monitor arrives on a six-inch screen at roughly a quarter of the size you were looking at. **Everything you found comfortably readable becomes marginal, and everything marginal becomes invisible.** The student rarely complains; they stop following and quietly disengage.
 
-Across the educators onboarding on AllCoaching in 2026, board-teaching problems arrive described as software problems — "which app is best", "should I buy a bigger panel" — and resolve as calibration problems almost every time. This guide covers the software honestly, because the question deserves a real answer, but it puts the calibration first, because that is where the class is actually won or lost.
+Board-teaching problems usually arrive described as software problems — "which app is best", "should I buy a bigger panel" — and turn out to be calibration problems. So this guide covers the software, but puts calibration first.
 
-**₹6,999** ₹6,999 Cost of the software stack
+**₹6,999** ₹6,999 Yearly plan, plus GST and a fee per sale
 
 **6–8** 6–8 Lines per board, maximum
 
@@ -41,7 +41,7 @@ Across the educators onboarding on AllCoaching in 2026, board-teaching problems 
 
 **1** 1 Phone check that fixes most of it
 
-Start here, because it reorders every other decision. When you teach on a digital board, you are looking at a large monitor at arm's length with your own handwriting at a comfortable size. Your student is holding a phone, often at a lower video resolution than you are producing, sometimes on a connection that is compressing the feed further. The board that reaches them is a shrunken, softened version of yours.
+You look at a large monitor at arm's length with your handwriting at a comfortable size. Your student holds a phone, often at a lower video resolution, sometimes on a connection that compresses the feed further. What reaches them is a shrunken, softened version of your board.
 
 #### What you see
 
@@ -57,52 +57,52 @@ Question Often Asked
 
 ### Should I buy a bigger digital board so students can see more?
 
-No — and this is the most expensive misunderstanding in the category. **The physical size of your board has no effect whatsoever on what the student sees**, because they are not looking at your board; they are looking at its software output, scaled to fit their screen. A seventy-five-inch interactive panel and a small pen tablet produce a pixel-identical feed if the software and settings are the same. Buying a larger panel changes your own comfort while writing, which is a real benefit for in-person classrooms and irrelevant for online ones. If your students cannot see clearly, the fix is stroke weight and lines-per-board, and it is free.
+No. **The physical size of your board has no effect whatsoever on what the student sees**, because they are not looking at your board; they are looking at its software output, scaled to fit their screen. A seventy-five-inch interactive panel and a small pen tablet produce a pixel-identical feed if the software and settings are the same. A larger panel helps your comfort in an in-person classroom, not your online students. If your students cannot see clearly, the fix is stroke weight and lines-per-board, and it is free.
 
 ## The Three Jobs the Software Must Do
 
-Once calibration is settled, the software question becomes tractable, because a digital-board setup only has to do three things. Most teachers evaluate tools on a jumble of features; evaluating on these three separates the choice cleanly.
+Once calibration is settled, judge any setup on three jobs.
 
 1. **Job one. The writing surface** Where you actually write. What matters is **an infinite canvas or unlimited pages**, so a long derivation never forces you to erase mid-solution; the ability to import a PDF or image and annotate over it, which is how question-solving actually works; and pen behaviour that does not lag.
 2. **Job two. Live delivery** How the board reaches the student in real time — either shared directly as a window through your class platform, or composited with your camera into one feed. **Simpler is almost always better here**, because this is the component that fails five minutes before class.
 3. **Job three. Capture and publish** Saving each finished board as an image or PDF page, automatically, and getting those pages to students afterwards. **This is the job almost every teacher skips**, and it is the one that turns a class into an asset rather than an event that evaporates.
 
-Notice that no single application does all three well, which is why the honest answer to "what software should I use" is a small stack rather than a product name. **Whiteboard applications are built for writing and are poor delivery platforms; class platforms are built for delivery and their built-in whiteboards are usually too thin for sustained teaching.** Trying to force one tool to do both is the most common source of frustration in this category, and it is worth simply accepting the split.
+Notice that no single application does all three well, which is why the honest answer to "what software should I use" is a small stack rather than a product name. **Whiteboard applications are built for writing and are poor delivery platforms; class platforms are built for delivery and their built-in whiteboards are usually too thin for sustained teaching.** Accept the split.
 
 ## The Options, Honestly Compared
 
-Here are the realistic choices for the writing surface, judged on the three jobs above rather than on marketing. All of the ones worth recommending are free, which is worth saying plainly because this is a category where teachers routinely assume paid must be better.
+The realistic choices for the writing surface, judged on those three jobs. The ones worth recommending are free.
 
 | Software | Cost | Best for | The honest limitation |
 | --- | --- | --- | --- |
 | OpenBoard | Free, open source | Sustained teaching — derivations, PDF annotation, unlimited pages | Desktop only; interface feels dated at first |
 | Microsoft Whiteboard | Free with account | Discussion, quick diagrams, collaboration | Thin for long structured board work |
 | Excalidraw | Free, browser-based | Diagrams, flowcharts, concept sketches | Not designed for handwriting-heavy subjects |
-| A note app (OneNote and similar) | Starter plan | Teachers already living inside their notes | Page structure fights you during live class |
+| A note app (OneNote and similar) | Free or paid | Teachers already living inside their notes | Page structure fights you during live class |
 | Your class platform's built-in board | Included | Occasional annotation, one-off explanation | Usually no export, limited pages |
 | Google Jamboard | Discontinued | Nothing — Google shut down the app and hardware | Do not build a workflow on it |
 
-**For most Indian educators teaching a handwriting-heavy subject — mathematics, physics, chemistry, accountancy — OpenBoard is the right default.** It is free and open source, it was built for teaching rather than adapted to it, it handles unlimited pages, and critically it lets you import a question paper or textbook page and write over it, which is what solving actually looks like. Its interface is unfashionable and takes an evening to get used to; that is the entire cost.
+**For most Indian educators teaching a handwriting-heavy subject — mathematics, physics, chemistry, accountancy — OpenBoard is the right default.** It is free and open source, it was built for teaching rather than adapted to it, it handles unlimited pages, and critically it lets you import a question paper or textbook page and write over it, which is what solving actually looks like. Its interface takes an evening to get used to.
 
-The row worth pausing on is the last one. **Google discontinued Jamboard — both the application and the hardware** — and yet it still appears in guides and in teachers' search histories, which means people are building setups on a tool that no longer exists. The broader lesson generalises well beyond this one product: **prefer software you can export from.** A tool you can export PDFs out of costs you a migration when it shuts down; a tool that locks your boards inside itself costs you your back catalogue. The free recording and whiteboard landscape more broadly is mapped in [best free tools for teachers to record lectures](https://allcoaching.in/blog/best-free-tools-for-teachers-to-record-lectures).
+The row worth pausing on is the last one. **Google discontinued Jamboard — both the application and the hardware** — yet it still appears in guides. The lesson: **prefer software you can export from.** A tool you can export PDFs out of costs you a migration when it shuts down; a tool that locks your boards inside itself costs you your back catalogue. The free recording and whiteboard landscape more broadly is mapped in [best free tools for teachers to record lectures](https://allcoaching.in/blog/best-free-tools-for-teachers-to-record-lectures).
 
 ## What Hardware You Actually Need
 
-Hardware deserves a short section rather than a long one, because for online teaching it matters far less than the category's marketing suggests. The full equipment question — camera, microphone, lighting, the whole kit — is worked through in our [budget home studio setup for online teaching](https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching); here the only question is what you write on.
+For online teaching, hardware matters less than the marketing suggests. Camera, microphone and lighting are covered in our [budget home studio setup for online teaching](https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching); here the only question is what you write on.
 
-There are three tiers, and the gap between them is smaller than the price gap implies. A **pen tablet** — a pad you write on while looking at your monitor — is the entry point, with entry-level options such as the XP-Pen Star G640 and Wacom CTL-472 in the **₹2,500–₹4,500** range. A **pen display**, where you write directly on a screen, removes the hand-eye separation and costs several times more. An **interactive flat panel** is a classroom device at classroom prices, and for online teaching it is, as covered above, almost entirely beside the point.
+There are three tiers, and the gap between them is smaller than the price gap implies. A **pen tablet** — a pad you write on while looking at your monitor — is the entry point, with entry-level options such as the XP-Pen Star G640 and Wacom CTL-472. A **pen display**, where you write directly on a screen, removes the hand-eye separation and costs several times more. An **interactive flat panel** is a classroom device at classroom prices, and for online teaching it is, as covered above, almost entirely beside the point.
 
 Question Often Asked
 
 ### Is a pen tablet hard to get used to?
 
-For most teachers it takes a few hours of real practice, not weeks — but it is genuinely disorienting for the first thirty minutes, and that first half hour is where most people conclude they need to spend more money. **The difficulty is hand-eye separation: your hand moves on the pad while your eyes watch the monitor**, which your brain resolves surprisingly quickly, in much the same way it resolved using a mouse. The practical advice is to do your adaptation off-air — write out a full lesson's worth of notes on it before you teach a live class on it — so that the awkward phase is not witnessed by students. If it still feels wrong after two weeks of real classes, that is a genuine signal to consider a pen display, and only then.
+For most teachers it takes a few hours of practice. The first half hour is disorienting, which is when many decide they need to spend more. **The difficulty is hand-eye separation: your hand moves on the pad while your eyes watch the monitor**, which your brain resolves surprisingly quickly, in much the same way it resolved using a mouse. The practical advice is to do your adaptation off-air — write out a full lesson's worth of notes on it before you teach a live class on it — so that the awkward phase is not witnessed by students. If it still feels wrong after two weeks of real classes, that is a genuine signal to consider a pen display, and only then.
 
-One caution about touchscreen laptops and tablets used with a finger or a cheap stylus. Without proper **palm rejection**, resting your hand on the surface produces stray marks, and the constant correction is more disruptive to a class than writing slightly awkwardly on a pad. If you are teaching from a tablet, use its purpose-built stylus. If you do not have one, a ₹2,500 pen tablet attached to a laptop will produce cleaner boards than a finger on a touchscreen, every time.
+One caution about touchscreen laptops and tablets used with a finger or a cheap stylus. Without proper **palm rejection**, resting your hand on the surface produces stray marks, and the constant correction is more disruptive to a class than writing slightly awkwardly on a pad. If you are teaching from a tablet, use its purpose-built stylus. If you do not have one, an entry-level pen tablet attached to a laptop will produce cleaner boards than a finger on a touchscreen, every time.
 
 ## Wiring It for Live — the Delivery Half
 
-You have a board and something to write with; now it has to reach students while you teach. There are two approaches, and the right one is almost always the less impressive of the two.
+There are two ways to get the board to students live, and the less impressive one is usually right.
 
 Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
@@ -119,11 +119,9 @@ On the platform that actually hosts the live session, the practical requirement 
 
 ## Turn Every Board Into Sellable Notes
 
-This is the section that most digital-board guides omit entirely, and it is the one with money in it. Consider what happens to your boards today: you write them during class, and then they are erased, closed or forgotten. **A teacher taking four classes a week produces something like four hundred boards across an academic session, and almost all of them are thrown away.**
+Most digital-board guides skip this. Today your boards are written in class and then erased or forgotten. **For example, a teacher taking four classes a week can produce a few hundred boards in a session, and most are thrown away.**
 
-Those boards are, materially, the thing students most want after class. Not the recording — recordings are long, and a student looking for one step in one derivation will not scrub through ninety minutes to find it. **What they want is the page.** The chapter, written in your hand, in the order you taught it, in a form they can scroll on the phone they are already holding. That artifact costs you nothing additional to produce, because you already produced it while teaching. It costs only the discipline of exporting it.
-
-> "You are already manufacturing the product. The only question is whether you publish it or erase it at the end of every class."
+Those boards are, materially, the thing students most want after class. Not the recording — recordings are long, and a student looking for one step in one derivation will not scrub through ninety minutes to find it. **What they want is the page.** The chapter, written in your hand, in the order you taught it, in a form they can scroll on the phone they are already holding. You already produced it while teaching; it costs only the habit of exporting it.
 
 Mechanically this is simple. Set your whiteboard software to export the session — OpenBoard can save a whole session as a PDF document — and make it automatic rather than a thing you remember. Then upload the day's pages into your studio, attached to the batch, so enrolled students get them as part of what they paid for. Over a session this accumulates into a **complete chapter-wise handwritten notes set** which is genuinely saleable to the next cohort, to students who could not attend, and as a standalone product. How to price and position that is in [the best platform for selling PDF notes and test series](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series).
 
@@ -131,7 +129,7 @@ One practical caution, since notes travel further than recordings do. A PDF forw
 
 ## Five Mistakes That Make a Board Worse Than a Notebook
 
-A digital board is not automatically an upgrade. Used carelessly it is genuinely worse than a teacher writing in a notebook under a phone camera, and the failure modes are consistent enough to list.
+Used carelessly, a digital board is worse than a notebook under a phone camera. The failure modes are consistent:
 
 What goes wrong, in order of frequency
 
@@ -139,15 +137,15 @@ What goes wrong, in order of frequency
 - **Erasing to make room.** Wiping the first half of a derivation to fit the second half destroys exactly what the student needed to review. Use pages.
 - **Filling the board because it is infinite.** An unlimited canvas invites sprawl; students following on a phone need short, finished screens.
 - **Debugging software on air.** Every minute spent fixing a layout at the start of class is a minute of attention you do not get back.
-- **Erasing the year.** Teaching four hundred boards across a session and publishing none of them, then starting the next session from zero material.
+- **Erasing the year.** Teaching hundreds of boards across a session, publishing none, and starting the next session with no material.
 
-Read that list and notice that **four of the five are habits, not purchases.** This is the pattern across the whole category: educators arrive believing they have an equipment problem and leave having fixed a practice problem. The digital board is a genuinely good tool for teaching mathematics and science online — it is faster than a physical board, it never runs out of space, it produces a saveable artifact, and it lets you write over a question paper. All of those advantages are available at the entry price, and all of them are forfeited by the habits above.
+**Four of the five are habits, not purchases.** The board's real advantages — speed, unlimited space, a saveable page, writing over a question paper — are all available at the entry price and all lost to these habits.
 
 If being on camera is the part you are avoiding rather than the writing, that is worth naming separately, because a digital board is the standard solution to it. A board-only class with your voice over it is a completely legitimate format, and for many subjects students prefer it — the approach is set out in [how to teach online without showing your face](https://allcoaching.in/blog/how-to-teach-online-without-showing-your-face-india).
 
 ## AllCoaching for Board Teachers
 
-The writing surface is yours to choose and free either way. What [AllCoaching](https://allcoaching.in) provides is the third job — the one most teachers skip — plus the business layer around it: the place where the live class is scheduled, the boards are published, the recordings live, and the fees are collected.
+The writing surface is yours to choose. [AllCoaching](https://allcoaching.in) covers the third job and the business around it: where the live class is scheduled, the boards are published, the recordings live and the fees are collected.
 
 What a board teacher gets from ₹3,999 a month or ₹6,999 a year
 
@@ -159,13 +157,13 @@ What a board teacher gets from ₹3,999 a month or ₹6,999 a year
 - **Fee collection** by UPI and card.
 - **Marketplace listing** — an optional extra listing in the AllCoaching app, not a guarantee of students.
 
-The economics matter for a category where teachers have usually just spent money on hardware. **Plans have a published price**; the platform charges 0% commission on every monthly plan or a 10% fee per sale on yearly Starter. A teacher running live batches and giving board notes to enrolled students is using the system free; the share applies only when notes, courses or test series are sold. Connecting your own custom domain is **included in the annual plan starting at ₹6,999**, with courses, tests, notes and an installable phone app included, and nothing described here requires it.
+**Plans have a published price**: monthly from ₹3,999 with 0% commission, or yearly from ₹6,999 plus a 10% fee per sale on Starter (prices plus GST), after a 7-day free trial. The fee per sale on yearly plans applies only to what you sell through your academy's checkout. Your own domain and Android app come on every plan.
 
-The compounding argument is the one about the four hundred boards. A teacher who publishes them ends a session with a complete handwritten chapter-wise set for their subject — **an asset that sells to every cohort afterwards without being taught again.** A teacher who erases them starts each September from nothing, having done identical work. Over three years the difference between those two teachers is not effort or skill; it is a single habit and somewhere to put the output.
+A teacher who publishes their boards ends a session with a complete handwritten chapter-wise set, **an asset that sells to later cohorts without being taught again.** A teacher who erases them starts each session from nothing.
 
 ## The Strategic Conclusion
 
-We opened by saying the software matters less than the calibration, and with the full picture in view that holds. **The best digital-board stack for an Indian educator is free** — OpenBoard to write, direct window sharing to deliver, PDF export to capture — and the money that teachers spend in this category is almost always spent on the wrong layer, buying hardware to fix a problem that lives in pen thickness and lines per screen.
+**The best digital-board stack for an Indian educator is free** — OpenBoard to write, direct window sharing to deliver, PDF export to capture — and money in this category is usually spent on the wrong layer, buying hardware to fix a problem that lives in pen thickness and lines per screen.
 
 The board teachers whose classes actually work share a short list of habits. They have:
 
@@ -175,9 +173,9 @@ The board teachers whose classes actually work share a short list of habits. The
 - **Chosen tools they can export from**, so no shutdown takes their back catalogue with it.
 - **Published every board**, ending each session with a chapter-wise notes set instead of an empty folder.
 
-That last habit is the one worth pressing, because it is where a teaching practice becomes a business. India's edtech market is projected to reach **₹2,50,850 crore (US$ 29 billion) by 2030**[1], with the online segment compounding at close to 20% a year[2] — and the educators who benefit will be the ones whose work accumulates. **A class taught and erased is labour; a class taught and published is inventory.**
+The last habit is where teaching becomes a business. India's edtech market is projected to reach **₹2,50,850 crore (US$ 29 billion) by 2030**[1], with the online segment compounding at close to 20% a year[2] — and the educators who benefit will be the ones whose work accumulates. **A class taught and erased is labour; a class taught and published is inventory.**
 
-So the next action is two things, both small. Before your next class, join your own session on your phone and fix your stroke weight — four minutes. Then turn on session export, so tonight's board is saved without you thinking about it. Open [studio.allcoaching.in](https://studio.allcoaching.in/), create your batch, and upload the first day's pages. By the end of this session you will have a notes set you did not have to write, made entirely out of teaching you were doing anyway.
+Two small next steps. Before your next class, join your own session on your phone and fix your stroke weight. Then turn on session export so tonight's board is saved automatically, and upload the first day's pages to your batch at [studio.allcoaching.in](https://studio.allcoaching.in/).
 
 Build your own academy. Try it free for 7 days.
 

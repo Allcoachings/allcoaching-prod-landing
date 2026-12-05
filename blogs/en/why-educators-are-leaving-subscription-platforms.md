@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/why-educators-are-leaving-subscription-platforms · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -50,7 +50,7 @@ We compared platforms Indian educators commonly use or shortlist, grouped by how
 3. **What is extra**: taxes, app, website or other add-ons the page lists.
 4. **What is not stated**, phrased as a question to ask the vendor.
 
-**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026). Earlier versions of this article used cost ranges we could not source; we have removed them. Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## Why educators leave subscription platforms
 
@@ -210,7 +210,7 @@ The table puts the published facts next to each other. "Not stated" means the of
 | Lowest published price | ₹29,999 a year | ₹7,499 a month, billed annually | ₹27,000 a year (Launcher) | No upfront fee (Starter) | ₹6,999 a year (Starter) |
 | Fee on sales | Not stated | Not stated | 10% on Launcher; 0% on Professional and above | 10% · 6% · 3% | 0% on monthly plans · 10%, 7.5% or 5% on yearly |
 | Taxes | Not stated | Extra | Extra | Not stated | 18% GST extra |
-| Own Android app (iOS app on Growth and Pro, after 30 days) | Android app listed; iOS not listed | Branded Android from Prime; iOS from Power | Branded Android from Premium; both from Business | Add-on from ₹60,000 a year | Yes, every plan |
+| Own app | Android app listed; iOS not listed | Branded Android from Prime; iOS from Power | Branded Android from Premium; both from Business | Add-on from ₹60,000 a year | Android on every plan; iOS on Growth and Pro, after 30 days |
 | Free trial | Not mentioned | 7 days | "Get started for free" | Not stated | 7 days, no card |
 
 For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus) and [AllCoaching vs Teachmint](https://allcoaching.in/vs/teachmint).
@@ -233,7 +233,7 @@ One order, line by line: what the student paid, each deduction and what reaches 
 
 - **Against a fixed fee:** AllCoaching costs less than Classplus's listed price up to about ₹2.3 lakh of sales a year. Above that, Classplus is lower on paper, provided it confirms there is no fee on sales.
 - **Against pure commission:** Exly costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because Exly Starter has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) comes out lower. If you need Exly's mobile app add-on (from ₹60,000 a year), AllCoaching costs less at every level in this table.
-- **Against a 0%-fee plan:** Learnyst Professional, billed annually, costs ₹97,188 a year before taxes with 0% transaction fees. AllCoaching's 0% options are the monthly plans: Starter at ₹3,999 and Growth at ₹5,999 a month, with your own branded Android app and no sales limit, and Pro at ₹7,999 a month, which adds your own iOS app and 4K; all before GST.
+- **Against a 0%-fee plan:** Learnyst Professional, billed annually, costs ₹97,188 a year before taxes with 0% transaction fees. AllCoaching's 0% options are the monthly plans: Starter at ₹3,999, Growth at ₹5,999 and Pro at ₹7,999 a month, all with your own Android app and no sales limit (iOS app on Growth and Pro, after 30 days); all before GST.
 
 Edmingle Core works out to ₹89,988 a year billed annually, before taxes; we left it off the table to keep it readable. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers.
 
@@ -274,7 +274,7 @@ Nobody loses access, and nobody pays twice.
 3. **Send new admissions to your academy** Share your own website and app link in WhatsApp, YouTube and Instagram for every new batch.
 4. **Export records and close the old plan** Download student and payment records, then let the old plan end at renewal.
 
-We changed our own pricing more than once in 2026, and now publish three plans in two billings (monthly at 0% commission, or yearly with a 10%, 7.5% or 5% fee), so we know how much a pricing page shapes an educator's decision. Whatever you choose, put the renewal date in your calendar and read the renewal terms before it arrives. The full checklist, including messages to send students, is in [how to switch coaching apps without losing students](https://allcoaching.in/blog/switch-coaching-apps-without-losing-students).
+Whatever you choose, put the renewal date in your calendar and read the renewal terms before it arrives. The full checklist, including messages to send students, is in [how to switch coaching apps without losing students](https://allcoaching.in/blog/switch-coaching-apps-without-losing-students).
 
 ## Glossary
 

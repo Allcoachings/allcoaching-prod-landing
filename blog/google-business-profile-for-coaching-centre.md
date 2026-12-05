@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/google-business-profile-for-coaching-centre · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -175,7 +175,7 @@ Your own domain is the address you print on your signboard, so pick one you will
 
 Keep your name, address and phone number identical on the profile, your website and any directory. That consistency is usually called NAP, and it helps people and search engines trust that the listings are the same centre.
 
-On AllCoaching, your academy website runs on your own domain, and every course you save gets its own course page with SEO tags, schema and a checkout, so each service on your profile can link to a page where a student can pay by UPI or card and start. If your current site is a WordPress build you struggle to keep updated, our guide to a [coaching institute website without WordPress](https://allcoaching.in/blog/coaching-institute-website-without-wordpress) explains the alternative.
+On AllCoaching, your academy website runs on your own domain, and every course has its own page with a checkout, so each service on your profile can link to a page where a student can pay by UPI or card and start. If your current site is a WordPress build you struggle to keep updated, our guide to a [coaching institute website without WordPress](https://allcoaching.in/blog/coaching-institute-website-without-wordpress) explains the alternative.
 
 ## How to use local keywords without stuffing them
 
@@ -217,7 +217,7 @@ From the map to the classroom to your academy. Studio preview · sample data.
 
 List the online courses as services on the profile too, each linked to its course page.
 
-This is what AllCoaching is built for: your own academy website and app on your own domain, with recorded courses, live classes and a test series with all-India rank and percentile, anti-cheat screen lock in the app and random question order. Every plan starts with a 7-day free trial, no card needed. After that, monthly plans take 0% commission, from ₹3,999 a month, or yearly plans start at ₹6,999 a year with a fee per sale; prices exclude GST. See the [pricing page](https://allcoaching.in/pricing) for every plan.
+This is what AllCoaching is built for: your own academy website and app on your own domain, with recorded courses, live classes and a test series with all-India rank and percentile, and an anti-cheat screen lock in the app. Every plan starts with a 7-day free trial, no card needed. After that, monthly plans take 0% commission, from ₹3,999 a month, or yearly plans start at ₹6,999 a year with a fee per sale; prices exclude GST. See the [pricing page](https://allcoaching.in/pricing) for every plan.
 
 Build your own academy. Try it free for 7 days.
 

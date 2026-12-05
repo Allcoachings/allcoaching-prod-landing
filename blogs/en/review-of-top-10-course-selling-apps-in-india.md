@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/review-of-top-10-course-selling-apps-in-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -176,7 +176,7 @@ Teachable Starter $39/month ($29 billed annually) + 7.5%; Builder $89/month ($69
 
 Free trial
 
-Teachable 7 days, Kajabi 14 days, Thinkific 30 days.
+Teachable 7 days, Kajabi 7 days, Thinkific 30 days.
 
 Check
 
@@ -272,7 +272,7 @@ Three names from our earlier list are gone, because their official websites no l
 - **Teachmint:** its website now leads with Teachmint X, an "AI-Powered Connected Classroom Device", and lists no plans or prices; you book a demo.[14] It fits schools and classrooms more than selling courses online.
 - **Unacademy:** it describes itself as "India's largest online learning platform", but we found no public page for educators to sell their own courses on it.[15]
 
-Kajabi and Thinkific now share a card with Teachable, because all three are US-dollar platforms that suit the same educator. We also removed figures from the earlier version that we could not source, such as estimated first-year costs and migration times.
+Kajabi and Thinkific now share a card with Teachable, because all three are US-dollar platforms that suit the same educator.
 
 Question educators ask
 
@@ -395,7 +395,7 @@ spayee.com now redirects to graphy.com (checked 24 Oct 2026), so we treat former
 
 **Can I try a course selling app before paying?**
 
-Yes. AllCoaching gives 7 days with no card, Graphy and Kajabi 14 days, Thinkific 30 days and Teachable 7 days. Exly Starter and TagMango Basic have no upfront fee but take 10% of each sale.
+Yes. AllCoaching gives 7 days with no card, Graphy 14 days, Thinkific 30 days, and Kajabi and Teachable 7 days. Exly Starter and TagMango Basic have no upfront fee but take 10% of each sale.
 
 ## Sources
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/teachable-thinkific-alternative-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -60,7 +60,7 @@ Teachable and Thinkific are mature, well-built course platforms. Indian educator
 
 ### What Teachable and Thinkific do well
 
-Teachable sells course, coaching and membership tools with global payments and tax handling, and its tagline is "Launch, sell, and scale your online business."[1] Thinkific combines courses, community and live cohorts with commerce tools, and describes itself as "Built for businesses that can't afford to outgrow their platform".[2] Both have years of product work behind them, and both let you try before paying.
+Teachable sells course, coaching and membership tools with global payments and tax handling, and its tagline is "Launch, sell, and scale your online business."[1] Thinkific combines courses, community and live cohorts with commerce tools, and describes itself as "Built for businesses that can't afford to outgrow their platform".[2] Both let you try before paying.
 
 ### 1. Paying in US dollars for an Indian business
 
@@ -96,7 +96,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom) and UPI or card checkout with automatic Razorpay payouts.
+An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom) and UPI or card checkout with payouts on Razorpay settlement, usually T+2.
 
 Published price
 
@@ -108,7 +108,7 @@ Free trial
 
 Check
 
-On Starter the 10% on sales adds up as you grow; above about ₹4 lakh of sales a year, a monthly plan at 0% commission usually leaves you more. If you sell to buyers abroad, confirm the payment methods you need before moving them.
+On Starter the 10% on sales adds up as you grow; above about ₹4.7 lakh of sales a year, a monthly plan at 0% commission usually leaves you more. If you sell to buyers abroad, confirm the payment methods you need before moving them.
 
 Best for
 

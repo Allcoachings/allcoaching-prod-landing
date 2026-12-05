@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/cbt-test-portal-for-coaching-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 25 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 25 min read
 
 **On this page**
 
@@ -98,7 +98,7 @@ There are five kinds of option: form and PDF tools, standalone test software, a 
 3. **Can I upload the papers I already have?** If every question must be retyped into a form, you will stop after three tests.
 4. **Rank among whom?** Among the students who took that test, across all your batches and cities, with percentile next to it.
 5. **Can I sell it?** A checkout with UPI and cards, and a clear answer on the fee taken from each sale.
-6. **Who holds the student data?** You should be able to export your students and their results.
+6. **Who holds the data?** Ask what you can export, such as results and transactions, and who owns the student records.
 7. **What happens if I stop paying?** Ask how long you get to take your content and data out.
 
 If you teach NEET or JEE and the commission question is the one that worries you most, our Hinglish guide on [making a NEET or JEE test series app without commission](https://allcoaching.in/blog/neet-jee-test-series-app-bina-commission-ke) works through that single point. If you mostly sell notes and tests rather than run classes, see [choosing a platform to sell PDF notes and test series](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series).

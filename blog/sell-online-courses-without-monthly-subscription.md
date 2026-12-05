@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 20 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 20 min read
 
 **On this page**
 
@@ -142,7 +142,7 @@ Here is where the numbers come from. Growth costs ₹6,000 more than Starter and
 | Starter, yearly | ₹6,999 | 10% | None | Under ₹2.4 lakh |
 | Growth, yearly | ₹12,999 | 7.5% | None | ₹2.4 lakh – ₹4.7 lakh |
 | Starter, monthly | ₹47,988 (₹3,999 a month) | 0% | None | Above ₹4.7 lakh |
-| Pro, yearly | ₹24,999 | 5% | None | Never on price; adds 3 TB, 4K and a premium theme |
+| Pro, yearly | ₹24,999 | 5% | None | Never on price; adds 3 TB, 4K and the iOS app |
 | Growth, monthly | ₹71,988 (₹5,999 a month) | 0% | None | Never on price; adds 1 TB and 5 seats |
 | Pro, monthly | ₹95,988 (₹7,999 a month) | 0% | None | Never on price; adds 4K and the iOS app |
 
@@ -171,8 +171,6 @@ List every feature you need and check whether it is included or extra: your own 
 ### Marketing and your time
 
 No pricing model brings students on its own. You will still teach on YouTube, post on Instagram, answer on WhatsApp and perhaps run ads. Our guides to [digital marketing for coaching institutes](https://allcoaching.in/blog/digital-marketing-strategies-for-coaching-institutes-india) and [Meta ads for coaching institutes](https://allcoaching.in/blog/meta-ads-for-coaching-institutes) cover both free and paid ways to find students.
-
-The market is large enough for every model to exist. IBEF puts India's edtech market at ₹64,875 crore (US$7.5 billion), projected to reach ₹2,50,850 crore by 2030–31.[3]
 
 ## How to sell online courses without a monthly subscription: 7 steps
 
@@ -230,7 +228,7 @@ When we talk to educators who switch platforms, the reason is rarely the first-y
 
 AllCoaching works like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Payments, student access, apps and hosting run on their own, and you choose how to pay: one predictable yearly plan with a small fee on sales and no monthly bill, or a monthly plan at 0% commission with no lock-in.
 
-Every plan includes a website on your own connected domain, your own white-label Android app (iOS app on Growth and Pro, after 30 days), unlimited live classes through YouTube Live or Zoom, plus built-in live classroom hours, unlimited videos through YouTube, UPI and card checkout with automatic Razorpay payouts, Meta Pixel and Google Tag Manager, and free customizable themes and templates. Yearly Pro adds a premium theme. Yearly, Starter is ₹6,999 (10% platform fee), Growth ₹12,999 (7.5%) and Pro ₹24,999 (5%). Monthly, at 0% commission, Starter is ₹3,999, Growth ₹5,999 and Pro ₹7,999. No plan has a sales limit. Prices exclude GST, payment gateway charges are separate, and every plan starts with a 7-day free trial with no card needed. The [pricing page](https://allcoaching.in/pricing) has the full comparison.
+Every plan includes a website on your own connected domain, your own white-label Android app (iOS app on Growth and Pro, after 30 days), unlimited live classes through YouTube Live or Zoom, plus built-in live classroom hours, unlimited videos through YouTube, UPI and card checkout with automatic Razorpay payouts, Meta Pixel and Google Tag Manager, and the free Classic theme with ready-made landing pages. Yearly, Starter is ₹6,999 (10% platform fee), Growth ₹12,999 (7.5%) and Pro ₹24,999 (5%). Monthly, at 0% commission, Starter is ₹3,999, Growth ₹5,999 and Pro ₹7,999. No plan has a sales limit. Prices exclude GST, payment gateway charges are separate, and every plan starts with a 7-day free trial with no card needed. The [pricing page](https://allcoaching.in/pricing) has the full comparison.
 
 To see the whole path in practice, read [how to start an online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding), [how to start an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps) and [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india).
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/white-label-app-for-educators-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 21 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 21 min read
 
 **On this page**
 
@@ -31,13 +31,13 @@ The word is used loosely, though. Some "white label" products still show the ven
 
 A white label LMS is a learning management system that one company builds and maintains, which an educator rents and runs under their own brand. Students see your academy's name, logo, colours and domain on the website, checkout and app, never the vendor's. You get your own online academy without hiring developers.
 
-That is the white label LMS meaning in one paragraph. LMS stands for learning management system: the software that hosts your courses, plays your videos, runs your tests, takes payments and tracks your students. "White label" comes from retail, where one maker's product is sold under other companies' labels. In software it means one codebase, many brands.
+LMS stands for learning management system: the software that hosts your courses, plays your videos, runs your tests, takes payments and tracks your students. "White label" comes from retail, where one maker's product is sold under other companies' labels. In software it means one codebase, many brands.
 
 A white label learning management system for an Indian educator usually covers five parts:
 
 - **An academy website on your own domain,** with course pages and student login.
 - **Checkout** with UPI and cards, under your academy's name.
-- **Learning tools:** video player, notes, test series, live classes and certificates.
+- **Learning tools:** video player, notes, test series and live classes.
 - **A branded mobile app** for Android, and often iOS, which is the white label LMS app.
 - **A panel** where you change brand, courses and prices yourself.
 
@@ -82,13 +82,13 @@ There is a fourth option that is not white label at all: a marketplace, where yo
 A white label LMS or app should include six things: your own domain, your own brand, no platform branding shown to students, your own app listing, an export of your data, and checkout under your academy's name. If any one is missing, the vendor's name still sits between you and your students.
 
 1. **Your domain.** Students visit youracademy.in, not a page on the vendor's website. A free subdomain is fine to start; connecting your own domain should be possible on the plan you buy.
-2. **Your brand.** Your logo, colours, favicon and academy name on every page, email and certificate, changed by you from a panel.
+2. **Your brand.** Your logo, colours, favicon and academy name on every page and email, changed by you from a panel.
 3. **No platform branding to students.** No "powered by" badge in the footer, the login screen or the app's splash screen. Some platforms remove the badge only on a higher plan, so ask which plan.
 4. **Your own app listing.** A separate app with your icon, published under your own Google Play and Apple developer accounts.
 5. **Your data export.** Students, purchases and content in a usable format, and a clear window to take them if you stop.
 6. **Checkout under your name.** Students pay on your academy's pages, and the course they buy says your academy, not the vendor's storefront.
 
-This is what full control looks like in practice. It is the same idea as an online store on your own domain instead of a stall in someone's marketplace: the customer relationship stays with you.
+It is the same idea as an online store on your own domain instead of a stall in someone's marketplace: the customer relationship stays with you.
 
 ## Whose developer account is the app published under?
 
@@ -120,7 +120,7 @@ Five red flags, and what to look for instead.
 
 Use this checklist on every trial account or proposal, including ours:
 
-- **Platform branding on student pages.** Open a course page, the login screen and a certificate as a student would. If the vendor's logo or a "powered by" line appears, ask whether your plan removes it. Learnyst's pricing page, for example, lists "Remove 'Powered by Learnyst'" as a feature of its Premium plan (checked 6 Nov 2026).5
+- **Platform branding on student pages.** Open a course page and the login screen as a student would. If the vendor's logo or a "powered by" line appears, ask whether your plan removes it. Learnyst's pricing page, for example, lists "Remove 'Powered by Learnyst'" as a feature of its Premium plan (checked 6 Nov 2026).5
 - **A shared app.** If students must install the platform's app and then search for your academy inside it, you have a marketplace listing, not a white label app.
 - **A listing under the vendor's developer account.** The store shows the account holder as the developer. Ask whose Play Console and Apple account will publish the app, and get it in writing.
 - **No data export.** If the contract does not say how you export students, purchases and content, and for how long after you stop, assume you cannot.
@@ -143,7 +143,7 @@ The sales register: every order with invoice number and amount, ready to export 
 6. **What does it cost every year?** Plan, fee per sale, store fees, renewal and GST.
 7. **What if you leave?** What happens to the app, the listing and your data, and how long you have.
 
-Then run the red-flag checklist below on a trial account, as a student would see it. Answers in a sales chat are useful; what students actually see is proof.
+Then run the red-flag checklist above on a trial account, as a student would see it. Answers in a sales chat are useful; what students actually see is proof.
 
 ## How to get a white label LMS and app for your academy: 7 steps
 
@@ -154,7 +154,7 @@ Decide what the academy and app must do, choose a provider with the seven questi
 3. **Set your brand and connect your domain** Add your academy name, logo, icon and colours in the provider's panel and connect a domain you own. On AllCoaching this is Own branding in the studio.
 4. **Open your own developer accounts** Register a Google Play Console account (US$25 once) and, if you need iOS, enrol in the Apple Developer Program (US$99 a year). Choose personal or organisation; organisation accounts need a D-U-N-S Number.
 5. **Line up testers if Google asks for them** If your Play account is personal and new, run a closed test with at least 12 testers who stay opted in for at least 14 days before you apply for production access.
-6. **Publish on your own account** Publish the build yourself,.
+6. **Publish on your own account** Publish the build from your own Play Console and, for iOS, your own App Store Connect account.
 7. **Pass store review, then share the link** Google and Apple review the app on their own timeline. Once it is live, share the store link and your academy website on YouTube, Instagram and WhatsApp.
 
 In our experience, the steps that take longest are 4 and 5: an organisation account waiting on its D-U-N-S Number, or a new personal Play account without twelve testers ready. Start both early, while you are still uploading courses.
@@ -207,7 +207,7 @@ On the two Indian LMS platforms below, a branded Android app is listed on plans 
 | --- | --- | --- | --- |
 | Learnyst[5] | Premium, ₹14,999 a month; marked "Annual Pricing plan commitment" | Business, ₹49,999 a month; same note | "0% Transaction Fees" listed; + taxes |
 | Edmingle[6] | Prime, ₹14,999 a month billed annually (₹17,999 billed monthly); app marked "Available on Annual Commitment" | Power, ₹29,999 a month billed annually (₹34,999 billed monthly); same note | Not stated on the page; + taxes |
-| AllCoaching | Every plan: Starter monthly ₹3,999 a month, or Starter yearly ₹6,999 a year + 10% per sale | Pro monthly ₹7,999 a month, or every yearly plan from ₹6,999 a year + 10% per sale | 0% on monthly plans; 10%, 7.5% or 5% on yearly plans; + GST |
+| AllCoaching | Every plan: Starter monthly ₹3,999 a month, or Starter yearly ₹6,999 a year + 10% per sale | Growth monthly ₹5,999 a month, or Growth yearly ₹12,999 a year + 7.5% per sale; after 30 days on the plan | 0% on monthly plans; 10%, 7.5% or 5% on yearly plans; + GST |
 
 Both pages carry conditions worth reading. Learnyst's notes say its apps are published under Learnyst's developer account, and both platforms mark their branded apps as needing an annual commitment. Compare the whole offer, not only the price line. For a full year-one budget, including agency builds and store fees, see our [white label coaching app cost guide](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india), and for app-led platforms see our [personal coaching app alternatives](https://allcoaching.in/blog/personal-coaching-app-alternative).
 
@@ -224,7 +224,7 @@ Ask in your WhatsApp group which phone students use, or check the device report 
 - Put the store link in your YouTube descriptions, Instagram bio and WhatsApp group description.
 - Keep your website on your own domain as the address you print and share; our guide to [choosing a domain name for your coaching institute](https://allcoaching.in/blog/domain-name-for-coaching-institute) covers that part.
 
-Many students already have more apps than they use, so the reason matters more than the reminder: tests with all-India rank, live class notifications and every note in one place. Our guide on [getting your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) covers the install side step by step, and [why students resist new apps](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) explains the habit you are working against.
+Many students already have more apps than they use, so the reason matters more than the reminder: tests with rank and percentile, live class notifications and every note in one place. Our guide on [getting your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) covers the install side step by step, and [why students resist new apps](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) explains the habit you are working against.
 
 ## Glossary
 

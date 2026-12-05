@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-write-a-course-description · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -94,7 +94,7 @@ For [who], who want [result] by [time], in [language]. Then one line on who shou
 - **Spoken English:** "For freshers who understand English but freeze when they have to speak it in an interview."
 - **Yoga:** "For desk workers with mild lower-back stiffness who are new to yoga. Not a substitute for medical treatment."
 
-Saying who a course is not for feels risky, but it builds trust and cuts refund requests. When educators show us course pages that are not converting, the most common gap is this missing line: the teaching is fine, but the student cannot tell whether the course is meant for them.
+Saying who a course is not for feels risky, but it builds trust and cuts refund requests. A page often fails not because the teaching is weak, but because the student cannot tell whether the course is meant for them.
 
 ## What to include in a course description: videos, PDFs, tests and live classes
 
@@ -106,7 +106,7 @@ Replace adjectives with counts. Numbers shown are illustrative.
 
 ### For exam courses
 
-Exam students compare syllabus, tests and validity first. Write the syllabus as plain-text chapters, not an image, and say how many tests there are, whether they are timed and what students see after each. On AllCoaching, test series include auto-grading, all-India rank and percentile, an anti-cheat screen lock in the app and random question order, so those are fair to list when your course uses them.
+Exam students compare syllabus, tests and validity first. Write the syllabus as plain-text chapters, not an image, and say how many tests there are, whether they are timed and what students see after each. On AllCoaching, test series include auto-grading, negative marking, a timer, rank, percentile, solutions and a leaderboard, plus an anti-cheat screen lock in the app, so those are fair to list when your course uses them.
 
 ### For skill courses
 
@@ -180,7 +180,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 #### After
 
-"**Crack SSC CGL Quant: 90-Day Course in Hindi.** For SSC CGL aspirants who find arithmetic slow and want methods that work under Tier 1 time limits. 140 Hindi video lessons, 16 chapter PDFs with previous-year questions, a timed test after every chapter and 15 full mocks with all-India rank. Weekly live doubt class. Access till the Tier 2 exam. Watch the Percentage lesson free before you pay. ₹1,999 + GST."
+"**Crack SSC CGL Quant: 90-Day Course in Hindi.** For SSC CGL aspirants who find arithmetic slow and want methods that work under Tier 1 time limits. 140 Hindi video lessons, 16 chapter PDFs with previous-year questions, a timed test after every chapter and 15 full mocks with rank and percentile. Weekly live doubt class. Access till the Tier 2 exam. Watch the Percentage lesson free before you pay. ₹1,999 + GST."
 
 What changed: a named exam and weakness, counted contents, a free lesson as proof, no promise of selection.
 
@@ -237,7 +237,7 @@ Above all, write for the student, not the search engine. Google's guidance on he
 
 ### How this works on AllCoaching
 
-On AllCoaching, a course page with SEO meta, schema and checkout is created automatically when you save a course in the studio. You edit the title, description and price; the page, its structured data and the UPI and card checkout follow from what you write. The words are the part only you can write.
+On AllCoaching, each course you create in the studio gets its own page on your academy with UPI and card checkout. You write the title, description and price; the words are the part only you can write.
 
 Every plan starts with a 7-day free trial, and no card is needed to start. After that, the monthly plans take 0% commission on every sale, from ₹3,999 a month, or the yearly plans start at ₹6,999 a year with a small fee per sale. Prices exclude GST, and the full comparison is on the [pricing page](https://allcoaching.in/pricing).
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-tuition-app-for-class-10-and-12-cbse-teachers · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 23 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 22 min read
 
 **On this page**
 
@@ -31,17 +31,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 
 This distinction matters more for board teachers than for anyone else in Indian tutoring, and the reason is scale. You teach a syllabus that millions of students follow simultaneously, which means **your explanation of quadratic equations competes with several thousand free explanations of the same thing**, many of them produced with budgets you cannot match. A NEET or UPSC mentor sells scarcity of expertise; a CBSE Class 10 Maths teacher cannot, because the expertise is genuinely abundant. What is not abundant is attention, correction and accountability delivered to one specific child through one specific academic year.
 
-Across the educators onboarding on AllCoaching in 2026, board teachers arrive with a recognisable version of the same worry: "parents can get all this free on YouTube, so why will they pay me?" The honest answer is that they will not pay you for the thing that is free — and they were never paying for it. They pay for the syllabus finishing on time, for the tests being set and marked, and for someone answerable in March. This guide is about building the business around that, and about what the software has to do to support it.
-
-**6** 6 Things your app must do
-
-**3** 3 Enrolment moments per session
-
-**0%** 0% Commission on every monthly plan, from ₹3,999
-
-**100%** 100% Of every sale is yours on a monthly plan (90% on yearly Starter)
-
-It is worth stating the commercial position plainly, because most board teachers feel it without naming it, and the unnamed version becomes discouragement rather than strategy. Teaching CBSE Class 10 or 12 puts you in the largest tutoring market in India and simultaneously the most crowded one.
+Board teachers often voice the same worry: "parents can get all this free on YouTube, so why will they pay me?" The honest answer is that they will not pay you for the thing that is free — and they were never paying for it. They pay for the syllabus finishing on time, for the tests being set and marked, and for someone answerable in March. This guide is about building the business around that, and about what the software has to do to support it.
 
 #### Why board teaching feels impossible online
 
@@ -116,13 +106,13 @@ Consider what a parent actually perceives. They see a fee leaving the account mo
 
 The fix is cheap and almost nobody does it: **a short monthly update, sent before it is asked for.** Four lines — tests attempted, average score, chapters completed, and one specific thing you are working on next. It takes a couple of minutes per student when the data already exists in one place, and it does three jobs at once: it pre-empts the anxious conversation, it makes renewal automatic, and it produces the testimonial you will need at results time. The measurement side of this is expanded in [student progress tracking tools for coaching](https://allcoaching.in/blog/student-progress-tracking-analytics-tools-coaching-india).
 
-One caution on tone, because board parents are a demanding audience and over-promising is the standard failure. **Report honestly, including the bad months.** A teacher who says "he has slipped in electrostatics and here is what we are doing about it" is trusted; a teacher whose updates are uniformly positive is eventually discovered, usually by a report card, and the discovery costs the relationship. Honest reporting is also the only version that scales, because you never have to remember which story you told.
+One caution on tone, because board parents are a demanding audience and over-promising is the standard failure. **Report honestly, including the bad months.** A teacher who says "he has slipped in electrostatics and here is what we are doing about it" is trusted; a teacher whose updates are uniformly positive is eventually discovered, usually by a report card, and the discovery costs the relationship.
 
 ## What to Charge, and How to Structure It
 
 Pricing board tuition is less about the number than about the unit, and most teachers get the unit wrong. Any figure quoted here is **illustrative rather than a rate card** — it swings sharply with city, subject, batch size and reputation, and anyone publishing a definitive rate for a market this varied is guessing.
 
-Online board tuition in India commonly runs somewhere between **₹500 and ₹3,000 per subject per month**, with small batches and Class 12 science subjects at the upper end and large batches at the lower. But the more consequential decision is structure. **Quote per subject per month, and offer a full-session or term price at a modest discount.** Board families plan by academic year, not by month, so a session price matches how they already think — and it converts better while giving you predictable income instead of thirty monthly renewal decisions.
+Small batches and Class 12 science subjects sit at the upper end; large batches at the lower. The more consequential decision is structure. **Quote per subject per month, and offer a full-session or term price at a modest discount.** Board families plan by academic year, not by month, so a session price matches how they already think — and it converts better while giving you predictable income instead of thirty monthly renewal decisions.
 
 The ladder that works alongside the batch fee is worth building deliberately, because it captures families who will not commit to a full batch and adds income from students you already have. **A chapter-wise test series priced low is the ideal entry product** — it is cheap enough to buy on impulse, it demonstrates exactly the practice loop you want to be known for, and a student who scores badly on it has just discovered they need you. Above the batch sit a small number of high-touch offerings: individual answer-script review, or a limited pre-board intensive. The general method for setting a first number and raising it is in [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
 
@@ -141,7 +131,7 @@ A CBSE teacher has four realistic ways to earn from their subject, and they diff
 
 The column that matters is the last one. **Three years of teaching on someone else's platform leaves you with three years of someone else's growth**, because the student relationship, the brand and the reviews accrue to whoever owns the surface. The same three years on your own studio leaves you with a name that parents recommend, a library of tests and notes that sells to each new cohort, and a list of past students who send you their younger siblings. That is not a small difference in a market where referral is the dominant acquisition channel.
 
-The honest qualification is that owning the surface means owning the discovery problem too — which is precisely where a standalone app or website fails a board teacher. A custom build runs **₹4–11 lakh in year one** and produces silence, because no parent has a reason to visit it. The structural answer is a branded studio that you own, filled through your own reach — school groups, parents, results and referrals — with a marketplace listing by class, subject and language as an extra. The comparison against the big K-12 apps specifically is laid out in [Toppr and Extramarks alternative for K-12 educators](https://allcoaching.in/blog/toppr-extramarks-alternative-for-educators).
+The honest qualification is that owning the surface means owning the discovery problem too — which is precisely where a standalone app or website fails a board teacher. A custom-built app produces silence on its own, because no parent has a reason to visit it. The structural answer is a branded studio that you own, filled through your own reach — school groups, parents, results and referrals — with a marketplace listing by class, subject and language as an extra. The comparison against the big K-12 apps specifically is laid out in [Toppr and Extramarks alternative for K-12 educators](https://allcoaching.in/blog/toppr-extramarks-alternative-for-educators).
 
 ## AllCoaching for CBSE Teachers
 
@@ -151,31 +141,20 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 
 What a Class 10 or 12 teacher gets from ₹3,999 a month or ₹6,999 a year
 
-- **Mobile-OTP signup** — mobile-OTP signup, teaching within a day.
+- **Mobile-OTP signup** — teaching within a day.
 - **Batches by class, subject and session** — Class 10 Science and Class 12 Physics kept properly separate.
 - **Chapter-wise tests and full-length papers** — practice living in the same place as the teaching.
 - **Notes, sample papers and PYQ sets** sold behind a paywall rather than forwarded as files.
 - **Live doubt sessions** with attendance, plus recorded lectures for repeat cohorts.
 - **Student records** holding test history and fee history together.
-- **Fee collection** by UPI, card, net-banking and EMI,.
+- **Fee collection** by UPI, card, net-banking and EMI.
 - **Marketplace listing (extra)** — board students browsing by class, subject and language may come across you.
 
-The economics are predictable for a teacher who has not started earning online yet. After a 7-day free trial you pick one plan: monthly from ₹3,999 at 0% commission, so every fee you collect stays yours, or yearly from ₹6,999 with a 10% fee only on what you sell through it. The batch and test machinery is part of the plan, with no setup fee. Connecting your own custom domain is included in every plan, with courses, tests, notes and an installable phone app included for teachers who grow into wanting them, and nothing in the six-point test above requires it.
+The economics are predictable for a teacher who has not started earning online yet. After a 7-day free trial you pick one plan: monthly from ₹3,999 at 0% commission, so every fee you collect stays yours, or yearly from ₹6,999 with a 10% fee only on what you sell through it. The batch and test machinery is part of the plan, with no setup fee. Your own domain and Android app are included in every plan.
 
 The part that compounds is your reputation. A board teacher's hardest year is the first, because your reputation is local, your student list is short, and referral has not started working yet. **A marketplace listing is a small extra, not a replacement for your own outreach** — a Class 12 Chemistry teacher in Hindi may be seen by students browsing for exactly that — and by the second session, referrals from your own results begin to carry the growth. The free channels that compound alongside it are in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
 
 ## The Strategic Conclusion
-
-We opened by saying a board teacher's app has to carry the practice loop rather than the lecture, and with the full argument in view that is the whole thesis. The abundance of free explanation is not the threat board teachers experience it as; **it is a clearing of the field**, removing from the market exactly the part of the job that was never worth much per unit and leaving the scarce part — attention, correction, accountability — visible and sellable.
-
-The board teachers we see building durable income share a recognisable pattern. They have:
-
-- **Committed to one class and one subject** rather than teaching everything and being findable for nothing.
-- **Built the practice spine first** — tests, PYQs, a sample-paper plan — before recording a lecture library.
-- **Published the session plan on one page**, making it simultaneously a schedule and a sales asset.
-- **Sent parents a short monthly update** before being asked, and reported the bad months honestly.
-- **Sold by session rather than by month**, and raised prices between cohorts instead of during one.
-- **Collected results and testimonials in May**, when the proof is freshest and everyone else has stopped paying attention.
 
 The market underneath this is not shrinking. India's edtech sector is projected to reach **₹2,50,850 crore (US$ 29 billion) by 2030**[1], with the online segment compounding at close to 20% a year[2] — and board preparation is the largest and most repeatable slice of it, because a new Class 10 cohort arrives every single year without fail. **The constraint on a board teacher has never been demand; it has been owning the relationship that demand creates.**
 

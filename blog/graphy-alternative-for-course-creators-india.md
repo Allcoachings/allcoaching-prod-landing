@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/graphy-alternative-for-course-creators-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -48,7 +48,7 @@ We compared Graphy with five platforms Indian educators often shortlist against 
 
 1. **Price you can see before signing up**, taken only from each company's own pricing page.
 2. **Fee on your sales**, because a percentage changes the total as you grow.
-3. **What you own**: your domain, your Android app (iOS app on Growth and Pro, after 30 days) listing, and your student data.
+3. **What you own**: your domain, your app listing, and your student data.
 4. **How you start**: a self-serve trial, or a demo and sales call.
 5. **Who it is built for**: exam academies, skill teachers, coaches selling sessions, or a global audience.
 
@@ -70,7 +70,7 @@ Usually it is about stage, not the platform. A yearly plan feels heavy when sale
 
 ### 2. Wanting your own app on every plan
 
-Many educators now expect their own Android app (iOS app on Growth and Pro, after 30 days), under their own name, from day one. Check which Graphy plan includes the iOS app; on several platforms the app is a higher tier or a paid add-on.
+Many educators now expect their own Android and iOS app, under their own name, from day one. Check which Graphy plan includes the iOS app; on several platforms the app is a higher tier or a paid add-on.
 
 ### 3. Wanting students to find you, not only buy from you
 
@@ -122,7 +122,7 @@ Free trial
 
 Check
 
-The yearly Starter's 10% adds up as you grow; the monthly plans take 0%. Content protection (DRM) is not a feature we claim; if it is essential, compare platforms that publish it.
+The yearly Starter's 10% adds up as you grow; the monthly plans take 0%. Uploaded video has a monthly storage and streaming allowance per plan; YouTube video is unlimited.
 
 Best for
 
@@ -206,7 +206,7 @@ In US dollars: Basic $179, Growth $249, Pro $499 a month, or $143, $199 and $399
 
 Free trial
 
-14 days, plus a 30-day money-back guarantee.
+7 days, plus a 30-day money-back guarantee.
 
 Check
 

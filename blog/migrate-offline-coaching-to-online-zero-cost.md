@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -31,7 +31,7 @@ Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager
 
 The timing matters. India's edtech market, valued at roughly **₹64,875 crore (US$7.5 billion) and projected to reach ₹2,50,850 crore (US$29 billion) by 2030**,[1] is growing faster than the supply of experienced offline teachers who have made the jump — which is why an offline teacher who moves now steps into real demand.
 
-This is a practical playbook for Indian coaching teachers — the physics tutor in Patna, the Hindi-medium maths teacher in Indore, the NEET biology coach in Coimbatore, the UPSC mentor in Lucknow. By the end you will have a clear, low-risk action plan you can begin today, starting with a 7-day free trial.
+This is a practical playbook for Indian coaching teachers — the physics tutor in Patna, the Hindi-medium maths teacher in Indore, the NEET biology coach in Coimbatore — starting with a 7-day free trial.
 
 The same four fears come up with offline coaching teachers from metros to small towns. They are reasonable, and most of them rest on outdated information. Here is each one, honestly.
 
@@ -39,7 +39,7 @@ Fear 01 · Cost
 
 ### "Online jaana bahut mehenga hai"
 
-Five years ago, this was true: a teaching app cost ₹3–8 lakh to build and an LMS subscription added ₹50,000–₹3 lakh a year. Today the build cost is gone — **you pay one published plan price** instead (on AllCoaching, from ₹3,999 a month or ₹6,999 a year, excluding GST). It is a real cost, but a small and known one, and you can try everything free for 7 days first.
+A few years ago this was true: going online meant building an app and paying for an LMS on top. Today the build cost is gone — **you pay one published plan price** instead (on AllCoaching, from ₹3,999 a month or ₹6,999 a year, excluding GST). It is a real cost, but a small and known one, and you can try everything free for 7 days first.
 
 Fear 02 · Technology
 
@@ -58,8 +58,6 @@ Fear 04 · Marketing
 ### "Marketing kaise karenge?"
 
 You do not need a large ad budget to start. Free channels — a free demo class, short YouTube lessons, WhatsApp updates to parents, and clear course pages — are enough for a first batch. **Marketing is still your job, but it can be time rather than money**, and AllCoaching includes the tools: pages, a blog, coupons, lead forms and tracking plug-ins.
-
-Once these fears are addressed, the only question left is execution: what to do, in what order, with what tools.
 
 ## Traditional Way vs Smart Way: A Hard Truth Every Educator Must Understand
 
@@ -109,9 +107,9 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 3. **Day 6. Set Up Your Academy** Start the 7-day free trial on AllCoaching, add your logo and colours, upload your videos and notes, set your prices — keeping a few lessons free as a sample — and publish. Your academy goes live at a free.allcoaching.in address, and you can connect your own domain whenever you are ready. **For most educators the upload takes an afternoon.**
 4. **Week 2. Start Live Classes** Live classes build the strongest bond. Run them on YouTube Live or Zoom (unlimited on every plan) or in the built-in live classroom (20, 50 or 90 hours a month on the monthly plans). A simple cadence works: **2 doubt-clearing sessions, 1 weekend revision class, 1 monthly parent-connect session.**
 5. **Ongoing. Tell Your Existing Students and Parents** Share the academy link with current students and parents on WhatsApp, offer the online tier to families who could not attend in person, and ask happy students to share it. **Your first online students almost always come from people who already know you.**
-6. **Weekly. Iterate Based on Feedback** Watch which lessons students finish, where doubts cluster and what sells, using the studio's analytics. Improve one thing each week — feedback you never had in a physical classroom.
+6. **Weekly. Iterate Based on Feedback** Watch where doubts cluster, how students do in tests and what sells. Improve one thing each week — feedback you never had in a physical classroom.
 
-> Six steps, no app to build, no developer to hire. The complexity sits in the platform; the teaching — and the work of telling people about it — stays with you.
+No app to build, no developer to hire. The teaching — and telling people about it — stays with you.
 
 Build your own academy. Try it free for 7 days.
 
@@ -123,7 +121,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 ## Why Going Online Costs So Little Now
 
-Shared infrastructure is the reason. Video hosting, streaming, payment processing, app building and security are expensive for one educator to buy alone and cheap to provide across many educators on one platform. That is why a single plan — rather than a ₹5–15 lakh build — now covers your website, your branded app, hosting and checkout.
+Shared infrastructure is the reason. Video hosting, streaming, payment processing, app building and security are expensive for one educator to buy alone and cheap to provide across many educators on one platform. That is why a single plan, rather than a custom build, now covers your website, your branded app, hosting and checkout.
 
 What it does not remove is the plan price itself, payment-gateway charges on student payments, GST, and the time it takes to build an audience. Count those honestly and the move is still far cheaper than building your own app.
 
@@ -187,7 +185,7 @@ Ownership
 
 ### Your Students, Your Data
 
-Your student list and content are yours. You can export them any time while your plan runs, and for 30 days after you stop.
+Your students and content are yours. You can export your content and data any time while your plan runs, and for 30 days after you stop.
 
 Language
 

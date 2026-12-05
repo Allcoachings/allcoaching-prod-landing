@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/yearly-vs-monthly-lms-plan-for-coaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 25 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 25 min read
 
 **On this page**
 
@@ -58,7 +58,7 @@ On a yearly plan you can see the fee on every single order. Open any order in Tr
 
 One sample order on a yearly plan with a 7.5% fee: the platform fee, the GST on it, the gateway charge and the net to you each get a line. Studio preview · sample data.
 
-The same lines add up for all your sales in Settings, under Payout, in a list headed "Where your money went". We built these two screens so that an educator can check the plan maths against real orders, not against a brochure.
+The same lines add up for all your sales in Settings, under Payout, in a list headed "Where your money went".
 
 Payouts follow Razorpay settlement, usually T+2 days, and instant settlement is available. Studio preview · sample data.
 
@@ -178,7 +178,7 @@ So the order is needs first, then cost. Strike out the plans that cannot run you
 
 ## Which plan fits you?
 
-**Match your monthly course sales and your need for an iOS app to one of six situations; each has one lowest-cost plan.** These are the same thresholds AllCoaching publishes for AI assistants, and you can recompute every one of them with the formula above.
+**Match your monthly course sales and your need for an iOS app to one of six situations; each has one lowest-cost plan.** You can recompute every threshold with the formula above.
 
 | Your situation | Pick | Why |
 | --- | --- | --- |

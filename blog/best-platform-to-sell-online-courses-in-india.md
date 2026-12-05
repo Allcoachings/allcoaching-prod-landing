@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/best-platform-to-sell-online-courses-in-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -85,8 +85,6 @@ Udemy is better for finding your first students without an audience, because it 
 | The brand students see | Platform first, you second | Shared; own app or domain often extra | Yours: domain, logo, app | Yours |
 | The price and payout | Platform rules and revenue share | You set it; platform fee per sale on many plans | You set it; fixed fee, with or without a fee per sale | You set it; you pay each tool |
 | Student data and export | Limited | Varies by plan | Exportable | Yours, on your server |
-
-The question we hear most often from educators moving to their own academy is not about features. It is "my students are on someone else's app; how do I bring them over?" Starting in the right place is easier than moving later.
 
 ## Online course platforms in India: price and fee per sale, side by side
 
@@ -171,7 +169,7 @@ AllCoaching is an own-academy platform: you sign up, choose a plan, upload your 
 
 Pricing is published and set up yourself, with no sales call. Every plan starts with a 7-day free trial, no card needed. Monthly plans take 0% commission: Starter ₹3,999, Growth ₹5,999 and Pro ₹7,999 a month. Yearly plans have a lower fixed fee and a fee per sale: Starter ₹6,999 a year + 10%, Growth ₹12,999 + 7.5% and Pro ₹24,999 + 5%. Prices exclude 18% GST, there is no sales limit and no setup fee, and gateway charges on student payments are separate. The [pricing page](https://allcoaching.in/pricing) lists what each plan includes.
 
-Every plan includes test series with all-India rank and percentile, an anti-cheat screen lock in the app and random question order, branded certificates, bulk student import from Excel or Google Sheet, and a course page with SEO, schema and checkout created when you save a course. More than 500 educators already sell on AllCoaching; your courses can also be discovered on the AllCoaching app as an extra. If you stop, your academy goes offline at the end of the paid period and you get 30 days to export your content and data.
+Every plan includes test series with rank, percentile, negative marking and a leaderboard, an anti-cheat screen lock in the app, bulk student import, batches with attendance, and a DRM-protected video player with student watermarks. Your courses can also be listed on the AllCoaching app as an extra, not a promise of students. If you stop, your academy goes offline at the end of the paid period and you get 30 days to export your content and data.
 
 Build your own academy. Try it free for 7 days.
 
@@ -206,8 +204,6 @@ Five mistakes and what to do instead.
 - **Students live on their app.** Prefer your own domain and app, so a later move does not mean every student reinstalling.
 - **No export plan.** Ask how you export students and content before you pay, not when you leave.
 - **Dollar plan, rupee students.** A USD plan moves with the exchange rate; you still need UPI checkout and GST invoices.
-
-We built AllCoaching after watching educators spend more evenings stitching tools together than teaching. Choose the platform that gives those evenings back.
 
 ## Glossary
 

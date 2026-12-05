@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-coaching-business-plan-2026 · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -298,7 +298,7 @@ Every plan includes your website on your own domain, your own white-label Androi
 
 The plans map straight onto your cost sheet. **The monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission**, so the platform-fee line on your sheet becomes zero, with no lock-in. The yearly plans cost ₹6,999, ₹12,999 or ₹24,999 with a 10%, 7.5% or 5% fee on sales. The [pricing page](https://allcoaching.in/pricing) lists what each plan includes. Prices exclude GST, you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan, and every plan starts with a 7-day free trial, no card needed.
 
-More than 500 educators already sell through AllCoaching. Next, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india) and [accepting UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses).
+Next, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india) and [accepting UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses).
 
 AllCoaching Studio preview · sample data.
 

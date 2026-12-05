@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/create-your-first-online-course-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 21 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 21 min read
 
 **On this page**
 
@@ -42,8 +42,6 @@ Choose an outcome, outline modules and lessons, pick your formats, set up a budg
 8. **Pilot with 5–10 students** Open module 1 to a small batch, collect where they get stuck, fix the top three issues and then launch to everyone.
 
 Most first courses take longer than planned for one reason: the educator records first and plans later. Two weeks of recording later, the lessons are 70 minutes long, out of order, and there is no test anywhere. Planning on paper for one evening saves weeks of re-recording.
-
-When educators build a first course with us, the ones who launch fastest are rarely the ones with the best camera. They are the ones who wrote the module list first, recorded one module at a time, and opened the course to a few students before it felt finished.
 
 ## How do you choose the topic and outcome for your first online course?
 
@@ -191,7 +189,7 @@ Free editors are enough for this. Shotcut, for example, describes itself as "a f
 - **Skip:** background music under speech, fancy transitions, zoom effects on every sentence, intros longer than five seconds.
 - **Export:** MP4 in landscape at the resolution you recorded. YouTube lists MP4 as its recommended container.3
 
-A useful rule: if a lesson needs more than 15 minutes of editing, re-record it instead. Over-editing is the most common reason a first course takes months instead of weeks.
+A useful rule: if a lesson needs more than 15 minutes of editing, re-record it instead. Over-editing is an easy way for a first course to take months instead of weeks.
 
 ## Should you create an online course in Hindi or a regional language?
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/switch-coaching-apps-without-losing-students · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 20 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -27,7 +27,7 @@ You move students from one coaching app to another with a parallel run — rebui
 
 You move your students and courses from one coaching app to another with a parallel run: rebuild your catalogue on the new studio while the old app is still active, soft-launch to a small pilot group, announce the move yourself with a clear date, honour every student's existing paid access on the new home so nobody pays twice, and let the old plan lapse at its renewal — so there is never a gap, never a second payment, and never a moment where the batch has no home. That is the whole method, stated up front. **Everything else in this guide is the reasoning that makes each step safe, and the two rules that protect the batch's trust while you do it.**
 
-Start by discarding the mental model that causes the fear. "Losing my students in the move" imagines the batch as data inside the old app — something the platform holds and might not hand over. It is not. **The platform holds the software; you hold the relationship**, and the relationship is the thing that enrols, renews and follows. A switch is therefore a re-invitation from a teacher, not a migration between two companies — which is why it works even though no coaching platform offers an export button to its competitor. Across the educators who moved their batches to AllCoaching in 2026, the ones who lost almost no one all did the same simple things: they moved the content first, told the batch themselves, and made sure no student paid a rupee for what they already owned.
+Start by discarding the mental model that causes the fear. "Losing my students in the move" imagines the batch as data inside the old app — something the platform holds and might not hand over. It is not. **The platform holds the software; you hold the relationship**, and the relationship is the thing that enrols, renews and follows. A switch is therefore a re-invitation from a teacher, not a migration between two companies — which is why it works even though no coaching platform offers an export button to its competitor. The moves that lose almost no one do three simple things: move the content first, tell the batch yourself, and make sure no student pays a rupee for what they already own.
 
 If you are switching because the old app's fee outran its earnings, the money side of that decision — break-even math, sunk annual plans, the crossover point — is in [paying for a coaching app but not earning it back](https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning). This guide is the other half: once you have decided to move, how to move everyone with you.
 
@@ -47,11 +47,9 @@ You are not stuck, because the platform's copy of the list was never your only o
 
 ## Why students follow the teacher, not the software.
 
-Ask what actually holds a student to a coaching batch, and the app appears nowhere on the list. **They stay for the teacher who knows their weak chapters, the batch they compete and commiserate with, and the routine of classes and tests that keeps them moving.** The software is the venue, and students change venues without grief when the teacher and the batch move together — the same reason a tuition class survives shifting from one building to another. This is not a hopeful theory; it is the consistent experience of educators who have made the move, and it is why the announcement (next section) matters more than any technical step.
+Ask what actually holds a student to a coaching batch, and the app appears nowhere on the list. **They stay for the teacher who knows their weak chapters, the batch they compete and commiserate with, and the routine of classes and tests that keeps them moving.** The software is the venue, and students change venues without grief when the teacher and the batch move together — the same reason a tuition class survives shifting from one building to another. That is why the announcement (next section) matters more than any technical step.
 
 Be honest about the exception, because it sharpens the rule. **Students whose tie was to the platform — arrivals from the old app's own lead flow, or students already at the end of their course — may not move**, and a few percent of drift is normal, not failure. The batch that moves on your word is the batch that was ever really yours; new students still come from your own channels, as covered in [why is my coaching app not getting new students](https://allcoaching.in/blog/why-coaching-app-not-getting-students). A teacher's personal following is precisely the asset that makes switching cheap — the deeper argument of [a personal brand for educators in India](https://allcoaching.in/blog/personal-brand-for-educators-india): build the brand on ground you own, and no platform change can ever hold your income hostage again.
-
-> The venue is rented; the batch is yours. A switch only feels dangerous to the educator who has never tested which one the students actually came for.
 
 ## The paid-student rule: a login, never a second payment.
 
@@ -77,7 +75,7 @@ Briefly, positively, and without a villain. Students do not need the fee grievan
 
 The single biggest practical risk in any platform switch is the overlap — the weeks when both homes exist. On a paid destination, that overlap means double fees, which pressures educators to rush the move and cut the pilot. On AllCoaching, the first 7 days are a free trial, and after that the overlap costs one known plan price — ₹6,999 a year on Starter, or a monthly plan from ₹3,999 that you can stop any month — not a per-student bill. You rebuild at leisure, pilot properly, and time the cutover to the old plan's lapse date. Monthly plans take 0% commission (keep 100%); yearly Starter takes a 10% fee on paid sales (keep 90%); and granting your existing students their already-paid access adds nothing, because no plan charges per student.
 
-The destination also removes the frictions that make batch moves leak. Students join on the **web, with no install, or in your own app** — no hunting for a new private app to install, the adoption argument made in full in [what to do when no one downloads your coaching app](https://allcoaching.in/blog/coaching-app-no-downloads-what-to-do). Your studio stays under **your own name, with your students and content owned by you and no lock-in** — so the move you are making now is the last one that ever requires a guide. And after the batch is home, **growth still comes from your own channels**, YouTube, WhatsApp and referrals, with a marketplace listing only as an extra.
+The destination also removes the frictions that make batch moves leak. Students join on the **web, with no install, or in your own app** — no hunting for a new private app to install, the adoption argument made in full in [what to do when no one downloads your coaching app](https://allcoaching.in/blog/coaching-app-no-downloads-what-to-do). Your studio stays under **your own name, with your students and content owned by you and no lock-in**. And after the batch is home, **growth still comes from your own channels**, YouTube, WhatsApp and referrals, with a marketplace listing only as an extra.
 
 Question Often Asked
 
@@ -96,18 +94,9 @@ Run in order, each step de-risks the next. Most educators complete the whole seq
 5. **Run both platforms for one cycle** The old app stays alive until its renewal date while the new studio takes over — every existing paid access honoured on the new home, so no student experiences a gap.
 6. **Let the old plan lapse** On the renewal date, do not renew. The batch is already home, the catalogue is live, and the old app closes as an invoice, not an event.
 
-If the switch is driven by a fee that outran its earnings, the decision framework — break-even math, the sunk annual plan, the crossover point — is in [paying for a coaching app but not earning it back](https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning). This sequence is that guide's step four, expanded to protect every student on the way across.
-
 ## The verdict.
 
-So — how do you move your students and courses from one coaching app to another without losing them? **With a parallel run and two rules: the batch hears it from you first, and no student ever pays twice.** Rebuild, pilot, announce with a date, honour every paid access, let the old plan lapse — two to four weeks, no gap, no drama. The fear of losing students in a switch is, at bottom, a platform's fear planted in an educator's head: it survives only as long as you believe the batch belongs to the software. It never did. The students came for the teaching, stayed for the teacher, and will follow the same person they have been following all along — to an address where, this time, the ground under the batch is yours. From the educators we watched complete this move in 2026, the telling detail is what happens after: the next platform decision they make is the first one taken without fear, because nothing about their income depends on staying anywhere.
-
-The educators who move a batch cleanly share a pattern:
-
-- **They build the home before the announcement** — an announced move with an empty destination burns trust.
-- **They pilot before they broadcast** — 10–20 students find the edges and become the reassurance.
-- **They honour every rupee already paid** — a login, never a second payment.
-- **They put the next test on the new home** — the calendar migrates the batch better than any reminder.
+So, how do you move your students and courses from one coaching app to another without losing them? With a parallel run and two rules: the batch hears it from you first, and no student ever pays twice. Rebuild, pilot, announce with a date, honour every paid access, let the old plan lapse. The fear of losing students survives only as long as you believe the batch belongs to the software. It never did; the students came for the teacher and will follow the same person to a new address.
 
 The test fits in one sentence: if you announced the move in your class group tonight, would your students follow you? If yes — and for a teacher whose batch is real, it is yes — the platform never had you. Open studio.allcoaching.in, rebuild your first course this weekend, and bring your batch home.
 
