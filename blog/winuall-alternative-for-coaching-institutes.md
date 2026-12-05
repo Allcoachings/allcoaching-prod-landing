@@ -320,7 +320,7 @@ It depends on how much content and how many batches you have. Building one cours
 
 ## Sources
 
-1. Winuall website, [winuall.com](http://winuall.com/), checked 24 Oct 2026; redirects to edify.club. www.winuall.com did not respond.
+1. Winuall website, [winuall.com](https://winuall.com/), checked 24 Oct 2026; redirects to edify.club. www.winuall.com did not respond.
 2. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
 3. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
 4. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.

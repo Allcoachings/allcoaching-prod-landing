@@ -149,7 +149,7 @@ Adaptive streaming switches video quality to match each student's connection, so
 
 **Once hosting is included in your plan, the cost that decides your income is not storage but how many students find your lectures.** A well-hosted course nobody finds earns nothing.
 
-Put the time you would spend comparing storage plans into being found: a free demo lecture on YouTube, a course page that ranks for your exam, and a clear price. Your courses can also be discovered on the AllCoaching app by students searching your exam or subject, as explained in [how the AllCoaching marketplace helps discovery](https://allcoaching.in/blog/how-allcoaching-marketplace-model-solves-discovery).
+Put the time you would spend comparing storage plans into being found: a free demo lecture on YouTube, a course page that ranks for your exam, and a clear price. Your courses can also be discovered on the AllCoaching app by students searching your exam or subject, as explained in [how the AllCoaching marketplace helps discovery](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
 
 Teachers keep shopping for cheaper shelves for videos nobody is watching yet. Storage was never the bill that mattered. Get hosting included in your plan and spend the time you save on being found.
 

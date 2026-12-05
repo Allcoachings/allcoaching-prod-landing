@@ -67,8 +67,8 @@ for u, f in pages.items():
         slug = f[5:-5]
         if f'/blog/{slug}' not in idx:
             problems.append(f'blog/index.html does not list {slug}')
-        if f'/blog/{slug}' not in feed:
-            problems.append(f'feed.xml does not list {slug}')
+    if re.match(r'(blog|blogs/en|blogs/hinglish)/(?!index)', f) and u not in feed:
+        problems.append(f'feed.xml does not list {u}')
     if not os.path.exists(f[:-5] + '.md'):
         notes.append(f'no Markdown copy for {f} (too little text?)')
 
