@@ -1,4 +1,4 @@
-# Graphy Pricing 2026: ₹24,999–₹99,999 a Year + 5–10% Fee
+# Graphy Pricing 2026: Plans, 5–10% Fee and Real Yearly Cost
 
 > Graphy pricing in 2026: ₹24,999, ₹49,999 or ₹99,999 a year, plus a 10%, 7.5% or 5% fee on every sale. What you pay in total, next to AllCoaching at 0% from ₹3,999 a month.
 

@@ -1,6 +1,6 @@
-# SAC Code 999293: 18% GST on Coaching Fees Explained (2026)
+# SAC Code 999293 for Coaching: 18% GST, Rules and ITC (2026)
 
-> SAC 999293 is the GST code for commercial training and coaching services. GST rate: 18%. Registration at ₹20 lakh, input tax credit and reverse charge. Not tax advice.
+> SAC 999293 covers commercial training and coaching: 18% GST as CGST plus SGST or IGST, registration above ₹20 lakh, tax invoices, ITC and reverse charge. Not tax advice.
 
 Source: https://allcoaching.in/blog/gst-for-coaching-institutes-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
