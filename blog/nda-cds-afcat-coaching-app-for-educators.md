@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/nda-cds-afcat-coaching-app-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -63,7 +63,7 @@ Yes, structured honestly, and this is a common starting point. Build and sell th
 
 Illustratively — not a promise: **a ₹999 written test series sold to 300 aspirants across a season collects about ₹3 lakh, of which the coach keeps roughly ₹2.7 lakh at 90% on yearly Starter (all of it on monthly plans).** The SSB layer stacks on top with a different pricing logic — smaller cohorts, higher perceived value, because personal mock-interview feedback is scarce: **a 20-seat live SSB-prep batch at ₹4,999 adds about ₹1 lakh, keeping roughly ₹90,000**, and can run multiple times a year as new written-stage clearers arrive. Together, the two products serve different moments in an aspirant's journey — the written series during preparation, the SSB batch once a call letter arrives — which naturally staggers revenue across the year rather than concentrating it around one exam date.
 
-Both products run on the same plan. On a monthly plan you can stop any month between exam cycles, and on a yearly plan the fee per sale applies only when an aspirant or parent pays — the wider argument on subscriptions is in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription). Pricing the SSB layer for its scarcity — personal feedback, not volume — rather than a mass mock-test price point is covered in [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
+Both products run on the same plan. On a monthly plan you can stop any month between exam cycles, and on a yearly plan the fee per sale applies only when an aspirant or parent pays — the wider argument on subscriptions is in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription). Pricing the SSB layer for its scarcity — personal feedback, not volume — rather than a mass mock-test price point is covered in [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india). If your NDA and CDS coaching wants online batches for students across India with its own app, see [which plan gives a defence coaching live batches, mock tests and an app for Android and iPhone](https://allcoaching.in/answers/nda-defence-coaching-online-batches).
 
 ## The AllCoaching model, stated plainly.
 

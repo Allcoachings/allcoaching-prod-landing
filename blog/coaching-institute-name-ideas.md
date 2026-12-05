@@ -30,7 +30,7 @@ This guide gives you six tests for a good name, five formulas to create one, 80 
 
 ## What makes a good coaching institute name?
 
-A good coaching institute name is short, easy to say in Hindi and English, hints at your subject or the outcome students want, works as a domain, app name and social handle, is not tied to one city or one exam year, and promises nothing you cannot prove. If a name passes those six tests, it will still fit when you move online, add a course or open a second batch.
+A good coaching institute name is short, easy to say in Hindi and English, hints at your subject or the outcome students want, works as a domain, app name and social handle, is not tied to one city or one exam year, and promises nothing you cannot prove. If a name passes those six tests, it will still fit when you move online, add a course or open a second batch. Prefer reading in Hinglish? See [coaching ka naam kya rakhe: 60+ naye naam, Hinglish me](https://allcoaching.in/blogs/hinglish/coaching-ka-naam-kya-rakhe).
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 

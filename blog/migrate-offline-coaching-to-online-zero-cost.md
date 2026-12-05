@@ -94,7 +94,7 @@ Question Often Asked
 
 ### Will my existing offline students stop paying me if I publish the same content online cheaper?
 
-Usually not, if you price the tiers clearly. An online tier at a lower price tends to reach different students — other cities, other schedules, lower-budget families — while offline parents value the physical classroom, in-person doubt solving and the local identity of your centre. Keep what each tier includes clearly different, and the two can grow together.
+Usually not, if you price the tiers clearly. An online tier at a lower price tends to reach different students — other cities, other schedules, lower-budget families — while offline parents value the physical classroom, in-person doubt solving and the local identity of your centre. Keep what each tier includes clearly different, and the two can grow together. If you are not selling online yet and first want timetables, attendance and a student app for your offline batches, see [which plan suits an offline coaching with four batches and three teachers](https://allcoaching.in/answers/offline-coaching-batches-attendance-software).
 
 ## Step-by-Step: How to Go Online Without Build Costs
 

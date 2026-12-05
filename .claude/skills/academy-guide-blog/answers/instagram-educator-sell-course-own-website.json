@@ -1,0 +1,171 @@
+{
+  "slug": "instagram-educator-sell-course-own-website",
+  "order": 23,
+  "title": "Instagram Educator: Own Website Checkout, Not DMs",
+  "description": "An educator with an Instagram following sells a course through DMs and UPI screenshots. How to get a checkout on your own website, the plan, the cost and when not to.",
+  "keywords": [
+    "sell course from instagram",
+    "instagram educator course checkout",
+    "link in bio course website",
+    "stop selling course on dm and upi",
+    "own website checkout for course india"
+  ],
+  "situation": "Instagram educator · DMs and UPI",
+  "question": "I sell my course through Instagram DMs and UPI screenshots. <b>How do I get a proper checkout on my own website?</b>",
+  "who": [
+    "Educator with an Instagram following",
+    "Sales through DMs and UPI",
+    "About 250 buyers a year",
+    "Wants a bio link that sells"
+  ],
+  "short_answer": "Build your academy on AllCoaching's <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b> and put the course page link in your bio. Saving a course makes its page, web address and UPI or card checkout, and access opens without you checking a screenshot. At 250 buyers paying ₹1,400 (₹3.5 lakh, illustrative) the platform costs ₹39,249 a year.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% per sale"
+    ],
+    [
+      "Cost at ₹3.5 lakh of sales",
+      "₹39,249 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Move up when",
+      "Sales pass ~₹4.7 lakh",
+      "Then monthly Starter at 0% costs less"
+    ]
+  ],
+  "not_fit": [
+    "<b>You sell one-off calls, not courses.</b> A booking link fits paid calls better; AllCoaching is built for courses, tests and batches.",
+    "<b>You want followers to pay inside Instagram.</b> Instagram sends people to your link; the checkout happens on your own website or app.",
+    "<b>Your sales are under about ₹2.4 lakh a year.</b> Then yearly Starter, ₹6,999 plus 10% per sale, costs less.",
+    "<b>You expect a checkout to sell for you.</b> A course page does not replace content; reels, a free demo lesson and a clear offer still do the selling."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/new-course.webp",
+    "alt": "AllCoaching studio New course form with title, description, banner, category, language, access period and price",
+    "caption": "Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically."
+  },
+  "why": [
+    [
+      "No more screenshot checks",
+      "Students pay by UPI or card on the course page, access opens on its own, and every order lands in your transactions with what reaches your bank."
+    ],
+    [
+      "Your name in the link",
+      "Connect your own domain (free on every plan; about ₹600–1,200 a year at a registrar), so the bio link reads like your brand."
+    ],
+    [
+      "Know which posts sell",
+      "Add your own Meta Pixel and Google Tag Manager to the academy, so Instagram ads and posts can be measured to the sale."
+    ],
+    [
+      "Offers for your followers",
+      "Create a discount code for a live session or a story, with an end date and a usage limit per student."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": [
+      "Your yearly sales",
+      "Yearly Starter",
+      "Yearly Growth",
+      "Yearly Pro",
+      "Monthly Starter (0%)"
+    ],
+    "rows": [
+      [
+        "₹2 lakh",
+        "₹26,999",
+        "₹27,999",
+        "₹34,999",
+        "₹47,988"
+      ],
+      [
+        "₹3.5 lakh (illustrative)",
+        "₹41,999",
+        "₹39,249",
+        "₹42,499",
+        "₹47,988"
+      ],
+      [
+        "₹5 lakh",
+        "₹56,999",
+        "₹50,499",
+        "₹49,999",
+        "₹47,988"
+      ],
+      [
+        "₹8 lakh",
+        "₹86,999",
+        "₹72,999",
+        "₹64,999",
+        "₹47,988"
+      ]
+    ],
+    "best": [
+      1,
+      2,
+      4,
+      4
+    ],
+    "caption": "Total platform cost for a year: plan price plus any per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "What do I put in my Instagram bio?",
+      "Your course page link, on your own domain or your free yourname.allcoaching.in address. One course, one clear link."
+    ],
+    [
+      "Can students pay by UPI?",
+      "Yes, by UPI or card through Razorpay. Payouts follow Razorpay's settlement cycle, usually T+2 days, with instant settlement available."
+    ],
+    [
+      "What about students who already paid me by UPI?",
+      "Bulk-import them from Excel or a Google Sheet and add them to the course, so everyone learns in the same place."
+    ],
+    [
+      "Do I get an invoice for each sale?",
+      "Every order has an invoice number in the sales register, which you can export for your accountant."
+    ],
+    [
+      "Do I need an app as well?",
+      "Not at first. Students can buy and learn on your website; your own Android app is included on every plan when you want it."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "How to sell my course from Instagram with a proper checkout"
+    ],
+    [
+      "en",
+      "Course platform with UPI checkout and own website for an Instagram educator"
+    ],
+    [
+      "en-Latn",
+      "Instagram DM aur UPI se course bechta hoon, apni website pe checkout kaise lagaun?"
+    ],
+    [
+      "hi",
+      "इंस्टाग्राम से कोर्स बेचने के लिए अपनी वेबसाइट और चेकआउट कैसे बनाएं?"
+    ],
+    [
+      "en",
+      "Link in bio course checkout for Indian educators"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/instagram-reels-educator-monetization-platform",
+      "Instagram Reels educator monetisation platform"
+    ],
+    [
+      "/blog/accept-upi-payments-for-online-courses",
+      "Accept UPI payments for online courses"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

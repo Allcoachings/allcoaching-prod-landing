@@ -119,7 +119,7 @@ Question Often Asked
 
 ### Should a state-PSC educator pay a subscription or upfront fee for the best app?
 
-Generally no. **The model that fits a regional educator is a published plan price — from ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% per sale.** On AllCoaching there is no setup fee; it takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, the educator keeps 90% or 100%, and payouts arrive automatically. Start on yearly Starter while sales are small, and move to a monthly plan once 0% commission saves more than the higher plan price. The hidden-cost trap of "cheap" platforms is unpacked in [the truth about zero-commission teaching platforms](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
+Generally no. **The model that fits a regional educator is a published plan price — from ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% per sale.** On AllCoaching there is no setup fee; it takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, the educator keeps 90% or 100%, and payouts arrive automatically. Start on yearly Starter while sales are small, and move to a monthly plan once 0% commission saves more than the higher plan price. The hidden-cost trap of "cheap" platforms is unpacked in [the truth about zero-commission teaching platforms](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india). If you run a BPSC coaching that sells prelims test series in both Hindi and English medium, see [which plan fits a state PSC coaching selling bilingual test series](https://allcoaching.in/answers/state-psc-coaching-hindi-test-series).
 
 ## The verdict.
 

@@ -1,0 +1,166 @@
+{
+  "slug": "hindi-medium-coaching-own-app-and-website",
+  "order": 19,
+  "title": "Hindi-Medium Coaching: Own App and Website in Our Name",
+  "description": "A Hindi-medium exam coaching in a small town wants an app and website in its own name for students on low-cost phones. The plan, the cost and when it is not the fit.",
+  "keywords": [
+    "hindi medium coaching app",
+    "own coaching app and website in hindi",
+    "small town coaching institute app",
+    "coaching app for low cost android phones",
+    "apne naam ka coaching app"
+  ],
+  "situation": "Hindi-medium coaching · small town",
+  "question": "We run a Hindi-medium competitive exam coaching in a small town. <b>How do we get our own app and website in our name?</b>",
+  "who": [
+    "Hindi-medium coaching centre",
+    "UP Police, SSC GD and state exams",
+    "Owner plus 2 teachers",
+    "Students on low-cost Android phones"
+  ],
+  "short_answer": "Use AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>, with 3 logins for you and your two teachers. You get your own Android app on your own Play Console and a website on your own domain, both in your coaching's name, and students short of phone space can study on the website in their browser. At 500 students paying ₹500 (₹2.5 lakh, illustrative) it costs ₹31,749 a year.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% · 3 logins"
+    ],
+    [
+      "Cost at ₹2.5 lakh of sales",
+      "₹31,749 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Move up when",
+      "Sales pass ~₹4.7 lakh",
+      "Then monthly Starter costs less"
+    ]
+  ],
+  "not_fit": [
+    "<b>Most of your students have no smartphone.</b> Classroom teaching and printed notes will reach them better than any app.",
+    "<b>You need every menu and button of the app in Hindi.</b> You write course names, descriptions, notes and videos in Hindi; check how the app's own labels look in the 7-day trial before you pay.",
+    "<b>You want someone to build and publish the app for you.</b> The studio builds the Android app and you publish it on your own Google Play Console account (US$25 once to Google).",
+    "<b>Every batch is offline and every fee comes in cash.</b> If no student studies or pays online, a register and a WhatsApp group may be enough for now."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/student-learn.webp",
+    "alt": "Student app screens of an academy on AllCoaching: the academy home, a lesson playing and the student library",
+    "caption": "What students see in your app: your academy home, the lesson player and their library. Shown with a demo academy."
+  },
+  "why": [
+    [
+      "Your name on everything",
+      "The Play Store app, the website address and every course page carry your coaching's name and logo, not ours."
+    ],
+    [
+      "Works on a crowded phone",
+      "Students can study on your academy website in the phone's browser without installing anything, or install your Android app."
+    ],
+    [
+      "Hindi lectures, Hindi course pages",
+      "Write titles, descriptions and PDFs in Hindi and record lectures in Hindi. A course page with SEO, schema and checkout is made when you save the course."
+    ],
+    [
+      "Centre students and online students together",
+      "Bulk-import students who joined at the centre from Excel or a Google Sheet, and sell to new students online by UPI."
+    ]
+  ],
+  "maths": {
+    "h2": "Plans with logins for three",
+    "head": [
+      "Your yearly sales",
+      "Yearly Growth (3 seats)",
+      "Yearly Pro (5 seats)",
+      "Monthly Starter (5 seats)"
+    ],
+    "rows": [
+      [
+        "₹1.5 lakh",
+        "₹24,249",
+        "₹32,499",
+        "₹47,988"
+      ],
+      [
+        "₹2.5 lakh (illustrative)",
+        "₹31,749",
+        "₹37,499",
+        "₹47,988"
+      ],
+      [
+        "₹4 lakh",
+        "₹42,999",
+        "₹44,999",
+        "₹47,988"
+      ],
+      [
+        "₹6 lakh",
+        "₹57,999",
+        "₹54,999",
+        "₹47,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      1,
+      3
+    ],
+    "caption": "Total platform cost for a year, before 18% GST and payment-gateway charges. Sales figures are illustrative. Seats include the Owner; yearly Starter (1 seat) is left out because three people need a login. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "What does it cost to put our app on the Play Store?",
+      "Google charges US$25 once for a Play Console account in your name. The studio builds the app, and there is no setup fee."
+    ],
+    [
+      "Can students pay ₹500 by UPI?",
+      "Yes. Students pay by UPI or card on your course page or in your Android app, and payouts reach your bank through Razorpay, usually T+2 days."
+    ],
+    [
+      "Which domain should we buy?",
+      "A short form of your coaching's name, .in or .com, from any registrar for about ₹600–1,200 a year. Connecting it is free on every plan."
+    ],
+    [
+      "Can we use our YouTube lectures?",
+      "Yes. YouTube video is unlimited on every plan in your branded player, and uploaded lectures use your plan's storage, 1 TB on yearly Growth."
+    ],
+    [
+      "Can students take exam-style mock tests?",
+      "Yes. Tests have a timer, negative marking, rank and percentile, solutions and a leaderboard, and you write the questions in the language you teach."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Own coaching app and website for a Hindi-medium institute in a small town"
+    ],
+    [
+      "en",
+      "How to make a coaching app in my institute's name for Hindi-medium students"
+    ],
+    [
+      "en-Latn",
+      "Hindi medium coaching hai, apne naam ka app aur website kaise banaye?"
+    ],
+    [
+      "hi",
+      "हिंदी मीडियम कोचिंग के लिए अपने नाम का ऐप और वेबसाइट कैसे बनाएं?"
+    ],
+    [
+      "en-Latn",
+      "Chhote shehar ki coaching ka apna app kaise banaye?"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/multi-language-lms-for-regional-indian-languages",
+      "LMS for Hindi and regional languages"
+    ],
+    [
+      "/blog/lms-with-custom-domain-for-coaching-india",
+      "LMS with your own domain for coaching"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

@@ -30,7 +30,7 @@ This guide gives you that arithmetic. You will get the formula, a calculator you
 
 ## How do you calculate online course revenue and take-home?
 
-**Multiply paying students by the price to get gross sales, take off the platform fee, then subtract your plan price and what you spend on ads and tools; what is left is your take-home before tax.**
+**Multiply paying students by the price to get gross sales, take off the platform fee, then subtract your plan price and what you spend on ads and tools; what is left is your take-home before tax.** Prefer reading in Hinglish? See [online padhakar kitna kama sakte hain, Hinglish me](https://allcoaching.in/blogs/hinglish/online-padhakar-kitna-kama-sakte-hain).
 
 The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
 

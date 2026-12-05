@@ -1,0 +1,166 @@
+{
+  "slug": "gate-faculty-sell-test-series-alone",
+  "order": 27,
+  "title": "GATE Faculty Selling a Test Series Alone: Which Platform?",
+  "description": "I teach GATE alone and want to sell a mock test series and PDF notes under my own name. The plan, the cost at ₹2 lakh of sales and when AllCoaching is not the fit.",
+  "keywords": [
+    "sell gate test series online",
+    "gate mock test platform for faculty",
+    "gate notes and test series own brand",
+    "platform for individual gate teacher",
+    "gate test series with rank and percentile"
+  ],
+  "situation": "Solo GATE faculty",
+  "question": "I teach GATE Mechanical on my own. <b>Where do I sell a mock test series and PDF notes under my own name?</b>",
+  "who": [
+    "Single GATE faculty, no team",
+    "Mechanical engineering",
+    "About ₹2 lakh of sales a year",
+    "Sells on Telegram and UPI today"
+  ],
+  "short_answer": "Sell it on AllCoaching on the <b>yearly Starter plan: ₹6,999 a year plus a 10% fee per sale</b>. You build full-length GATE mocks with timer, negative marking, rank, percentile and solutions, sell PDF notes with your logo and each student's name watermarked, and run it all from one login. At ₹2 lakh of yearly sales (illustrative) the platform costs ₹26,999 a year; past about ₹2.4 lakh, yearly Growth costs less.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Starter",
+      "₹6,999 a year + 10% per sale"
+    ],
+    [
+      "Cost at ₹2 lakh of sales",
+      "₹26,999 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Move up when",
+      "Sales pass ~₹2.4 lakh",
+      "Then yearly Growth costs less"
+    ]
+  ],
+  "not_fit": [
+    "<b>Your mocks must copy GATE's exact screen.</b> The tests have a timer, question palette and negative marking; check numerical-answer and multiple-select questions and any calculator need in the free trial before you promise an identical GATE interface.",
+    "<b>You want students handed to you.</b> Buyers come from your YouTube, Telegram and college contacts; the marketplace listing is only an extra channel.",
+    "<b>You sell one PDF a year.</b> A UPI link is enough for that.",
+    "<b>You plan to hire teachers soon.</b> Yearly Starter has one login; with a team, look at yearly Growth (3 seats) or a monthly plan (5 or more)."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/student-tests.webp",
+    "alt": "Student app screens of a test: the test runner with timer, the result with rank and percentile, and the leaderboard",
+    "caption": "In the student app: the timed test, the result with rank and percentile, and the leaderboard."
+  },
+  "why": [
+    [
+      "Mocks that feel like the exam",
+      "Timer with auto-submit, negative marking, attempt limits, random question order, rank, percentile, leaderboard and solutions. Questions import from Word or CSV, so your paper bank moves in."
+    ],
+    [
+      "Notes that are harder to share",
+      "PDF notes carry your logo and each student's name as a watermark, and you choose whether they can be downloaded."
+    ],
+    [
+      "Analysis students pay for",
+      "Each attempt gets section-wise and topic-wise analysis, and you can export ranks as CSV for a toppers list."
+    ],
+    [
+      "One login is enough alone",
+      "Yearly Starter has one seat, 512 GB of video storage and 5 hours a month of built-in live classroom for doubt sessions. Your own Android app is included; publish it on your own Play Console when you are ready."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": [
+      "Your yearly sales",
+      "Yearly Starter (10%)",
+      "Yearly Growth (7.5%)",
+      "Monthly Starter (0%)"
+    ],
+    "rows": [
+      [
+        "₹1 lakh",
+        "₹16,999",
+        "₹20,499",
+        "₹47,988"
+      ],
+      [
+        "₹2 lakh (illustrative)",
+        "₹26,999",
+        "₹27,999",
+        "₹47,988"
+      ],
+      [
+        "₹2.4 lakh",
+        "₹30,999",
+        "₹30,999",
+        "₹47,988"
+      ],
+      [
+        "₹4 lakh",
+        "₹46,999",
+        "₹42,999",
+        "₹47,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. At about ₹2.4 lakh the two yearly plans cost the same. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Can I import my existing questions?",
+      "Yes. Import questions from Word or CSV into the test editor, then set marks, negative marking, time limit and attempts."
+    ],
+    [
+      "Can I sell the test series and notes separately?",
+      "Yes. Each can be its own course with its own price, or put both in one course as a bundle. Discount codes work on either."
+    ],
+    [
+      "How do I stop students sharing mock answers?",
+      "Random question order changes the order for each student, and in your app an anti-cheat screen lock keeps the test on screen."
+    ],
+    [
+      "Do students need my app to take a test?",
+      "No. Tests run on your academy website and in your Android app. The anti-cheat screen lock works in the app only."
+    ],
+    [
+      "What does a student see after a mock?",
+      "Score, rank and percentile, the leaderboard, solutions and section-wise and topic-wise analysis."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Platform to sell a GATE test series online as an individual teacher"
+    ],
+    [
+      "en",
+      "How do I sell my GATE mock tests and notes under my own brand?"
+    ],
+    [
+      "en-Latn",
+      "Main akela GATE padhata hoon, test series kahan bechun?"
+    ],
+    [
+      "hi",
+      "GATE की टेस्ट सीरीज़ और नोट्स अपने नाम से ऑनलाइन कैसे बेचूं?"
+    ],
+    [
+      "en",
+      "GATE faculty own test series website with rank and percentile"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/online-gate-coaching-platform-for-educators",
+      "Online GATE coaching platform for educators"
+    ],
+    [
+      "/blog/best-platform-for-selling-pdf-notes-and-test-series",
+      "Selling PDF notes and test series"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

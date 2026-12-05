@@ -1,0 +1,171 @@
+{
+  "slug": "graphy-fee-per-sale-switch-which-plan",
+  "order": 29,
+  "title": "On Graphy With Growing Sales: Will Switching Save Money?",
+  "description": "I pay Graphy a fee on every sale and my sales have grown to ₹8 lakh. Does switching save money? Graphy's published prices, the maths and when to stay put.",
+  "keywords": [
+    "graphy alternative no fee per sale",
+    "switch from graphy",
+    "graphy fee per sale cost",
+    "graphy vs allcoaching cost",
+    "leave graphy save money"
+  ],
+  "situation": "Comparing a per-sale platform",
+  "question": "I sell on Graphy and pay a fee on every sale. My sales have grown to about ₹8 lakh a year. <b>Will switching save me money, and to which plan?</b>",
+  "who": [
+    "Educator on Graphy's Launch plan",
+    "Sales about ₹8 lakh a year",
+    "Android app is enough",
+    "Solo, with one assistant"
+  ],
+  "short_answer": "At that size an AllCoaching <b>monthly Starter plan, ₹3,999 a month at 0% commission</b>, costs ₹47,988 a year before GST. Graphy lists its Launch plan at ₹24,999 a year plus 10% per sale (graphy.com/pricing, checked 27 Nov 2026), which is ₹1,04,999 at ₹8 lakh of sales (illustrative). Check your own invoices first: Graphy's page does not state GST, and gateway charges apply on both sides.",
+  "pick": [
+    [
+      "Pick",
+      "Monthly Starter",
+      "₹3,999 a month · 0% commission"
+    ],
+    [
+      "Cost at ₹8 lakh of sales",
+      "₹47,988 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Need an iOS app",
+      "Monthly Growth",
+      "₹5,999 a month · 0%"
+    ]
+  ],
+  "not_fit": [
+    "<b>You are mid-way through a paid Graphy year.</b> Run both side by side, move new admissions first, and close the old plan when its term ends.",
+    "<b>You depend on a feature you have not checked here.</b> List what you use on Graphy, test each one in the 7-day trial, and do not move until it is covered.",
+    "<b>You do not want students to log in somewhere new.</b> Every student signs in to your new academy and, if you use apps, installs your new Android app once.",
+    "<b>Your sales fall back under about ₹4 lakh a year.</b> Then a fixed monthly plan is not our lowest cost; yearly Starter or Pro is, with their own fee per sale."
+  ],
+  "figure": {
+    "src": "/assets/blog/graphy-alternative-for-course-creators-india/switch.webp",
+    "alt": "Four steps to switch: build your academy in the 7-day trial, run both side by side, move new admissions to your own website and app, close the old plan when the Graphy term ends",
+    "caption": "Switch in four steps, with both running side by side so no student loses access."
+  },
+  "why": [
+    [
+      "The bill stops growing with sales",
+      "On a monthly plan each sale is yours before gateway charges, so going from ₹8 lakh to ₹12 lakh of sales does not change what you pay us."
+    ],
+    [
+      "Published prices on both sides",
+      "Graphy lists Launch at ₹24,999 a year + 10% and Grow at ₹49,999 a year + 7.5%, each fee \"or ₹10, whichever is higher\" (graphy.com/pricing, checked 27 Nov 2026). Ours are on /pricing."
+    ],
+    [
+      "The same building blocks",
+      "Own domain, own Android app on your own Play Console, test series with rank and percentile, live classes, DRM and watermarks, and UPI checkout."
+    ],
+    [
+      "Move without a gap",
+      "Bulk-import students from Excel or a Google Sheet, rebuild your courses during the trial, and send new admissions to your own academy first."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your sales",
+    "head": [
+      "Your yearly sales",
+      "Graphy Launch (10%)",
+      "Graphy Grow (7.5%)",
+      "AllCoaching yearly Pro (5%)",
+      "AllCoaching monthly Starter (0%)"
+    ],
+    "rows": [
+      [
+        "₹4 lakh",
+        "₹64,999",
+        "₹79,999",
+        "₹44,999",
+        "₹47,988"
+      ],
+      [
+        "₹6 lakh",
+        "₹84,999",
+        "₹94,999",
+        "₹54,999",
+        "₹47,988"
+      ],
+      [
+        "₹8 lakh (illustrative)",
+        "₹1,04,999",
+        "₹1,09,999",
+        "₹64,999",
+        "₹47,988"
+      ],
+      [
+        "₹12 lakh",
+        "₹1,44,999",
+        "₹1,39,999",
+        "₹84,999",
+        "₹47,988"
+      ]
+    ],
+    "best": [
+      3,
+      4,
+      4,
+      4
+    ],
+    "caption": "Total platform cost for a year, before GST and payment-gateway charges. Graphy figures from graphy.com/pricing, checked 27 Nov 2026: Launch ₹24,999 a year + 10%, Grow ₹49,999 a year + 7.5%, each fee \"or ₹10, whichever is higher\"; GST is not stated there. AllCoaching prices are plus 18% GST. Sales figures are illustrative. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Where do the Graphy numbers come from?",
+      "From Graphy's own pricing page, graphy.com/pricing, read on 27 November 2026. Prices change, so check the page and your last invoice before you decide."
+    ],
+    [
+      "Does Graphy's ₹10 minimum fee matter?",
+      "It matters for low-priced items. Graphy's page says each fee is the percentage or ₹10, whichever is higher, so on a ₹49 item the fee is ₹10, not ₹4.90."
+    ],
+    [
+      "How do I move my students?",
+      "Get your student list from Graphy, bulk-import it from Excel or a Google Sheet into the studio, then share your new website and app link."
+    ],
+    [
+      "Can I keep my domain?",
+      "Yes, if it is registered in your name. Point it to your AllCoaching academy with the DNS records the studio shows; connecting a domain is free on every plan."
+    ],
+    [
+      "What if my sales drop again?",
+      "Monthly plans have no lock-in. Stop autopay and choose a yearly plan in the studio if a per-sale fee costs less at your new level."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Graphy alternative without a fee on every sale"
+    ],
+    [
+      "en",
+      "Is it worth switching from Graphy once my course sales grow?"
+    ],
+    [
+      "en-Latn",
+      "Graphy har sale pe fee leta hai, switch karun to kitna bachega?"
+    ],
+    [
+      "hi",
+      "Graphy पर हर बिक्री पर फीस लगती है, दूसरा प्लेटफॉर्म लूं तो कितना बचेगा?"
+    ],
+    [
+      "en",
+      "Graphy vs AllCoaching cost at ₹8 lakh of sales"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/graphy-alternative-for-course-creators-india",
+      "Graphy alternative for course creators in India"
+    ],
+    [
+      "/blog/classplus-vs-graphy-vs-allcoaching",
+      "Classplus vs Graphy vs AllCoaching"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

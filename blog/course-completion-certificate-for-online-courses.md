@@ -148,7 +148,7 @@ Your own domain in the studio, and the same academy name on your academy site. S
 
 ### 4. The student enrols, finishes and downloads
 
-A student opens the course in your app or on your website, enrols, and works through the modules. On completion the certificate is issued automatically; you do not make it by hand or send it on WhatsApp. The student downloads it and shares it where they like.
+A student opens the course in your app or on your website, enrols, and works through the modules. On completion the certificate is issued automatically; you do not make it by hand or send it on WhatsApp. The student downloads it and shares it where they like. If you teach a skill such as guitar or music theory and students keep asking for one, see [which plan gives completion certificates in your academy's name for a skill course](https://allcoaching.in/answers/skill-course-completion-certificates-platform).
 
 The student's side: modules and progress on real screens, with an illustrative sample certificate. Student view · sample data.
 

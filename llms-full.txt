@@ -266,7 +266,7 @@ Your own domain in the studio, and the same academy name on your academy site. S
 
 ### 4. The student enrols, finishes and downloads
 
-A student opens the course in your app or on your website, enrols, and works through the modules. On completion the certificate is issued automatically; you do not make it by hand or send it on WhatsApp. The student downloads it and shares it where they like.
+A student opens the course in your app or on your website, enrols, and works through the modules. On completion the certificate is issued automatically; you do not make it by hand or send it on WhatsApp. The student downloads it and shares it where they like. If you teach a skill such as guitar or music theory and students keep asking for one, see which plan gives completion certificates in your academy's name for a skill course.
 
 
 
@@ -990,6 +990,2443 @@ What does it cost to run tests with anti-cheat settings for 100 students on AllC
 Amit Ratan
 Founder & CEO, AllCoaching
 Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. We build the test series inside the AllCoaching studio, and the screenshots in this guide are the real screens with sample data. We say plainly what the studio does not do, and every outside fact links to its source, checked on 1 December 2026.
+
+---
+
+# AppX Kya Hai? Classplus aur Teachmint Kya Hain (2026)
+
+**Source:** https://allcoaching.in/blogs/hinglish/appx-classplus-teachmint-kya-hai  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** AppX kya hai, Classplus kya hai, Teachmint kya hai? Teeno ka kaam unki official site se, price, kya nahi likha, aur kisko kya suit karta hai.
+
+Amit RatanUpdated 5 Dec 2026 · 18 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+AppX (appx.co.in) educators aur YouTubers ke liye unke naam ki website aur app bana kar deta hai; price website par nahi, free demo se baat shuru hoti hai. Classplus coaching ke liye branded teaching app aur website deta hai, aur apni site par ₹29,999 ek saal aur ₹39,999 do saal ka plan dikhata hai. Teachmint ki website ab Teachmint X naam ka AI classroom device (digital board) bechti hai, schools aur classrooms ke liye, bina listed price. Sab kuch 5 Dec 2026 ko unki official websites se check kiya hai.
+
+Agar aap educator ho aur apni academy khud banana chahte ho, published price aur bina sales call ke, to AllCoaching chautha raasta hai: 7 din free trial, phir yearly Starter ₹6,999 + 10% per sale, ya monthly ₹3,999 se 0% commission (GST alag). Agar aap chahte ho ki koi team app bana kar chalaye, to AppX jaisa done-for-you model aapko zyada suit karega; school ke liye smart board chahiye to Teachmint. Hum AllCoaching hain, yeh dhyaan mein rakh kar padhiye.
+
+
+
+
+
+
+## Key takeaways
+
+
+- AppX ek done-for-you platform hai: team aapki website aur Android, iOS, desktop app banati hai; website par price nahi, delivery "3-5 days" likhi hai.
+
+- Classplus coaching ka app + website plan hai: ₹29,999 ek saal, ₹39,999 do saal (5 Dec 2026); GST, sales par fee, renewal aur iOS pricing page par nahi likhe.
+
+- Teachmint ab classroom hardware bechta hai: Teachmint X digital board aur EduAI tools, schools aur classrooms ke liye; koi price listed nahi.
+
+- Asal fark model ka hai: koi aapke liye banata hai, koi listed plan deta hai, koi device bechta hai, aur self-serve academy mein aap khud banate aur badalte ho.
+
+- Har demo mein likhit mein poochhiye: pehle saal ka total, renewal, sales par fee, app kiske developer account par, aur band karne par data export.
+
+- AllCoaching par apni academy: 7 din free trial bina card, phir yearly ₹6,999 + 10% ya monthly ₹3,999 se 0% commission (+ GST); Android app har plan mein aapke Play Console par.
+
+
+
+
+
+
+
+## AppX, Classplus aur Teachmint kya hai: ek line mein jawab
+
+AppX educators ke liye unke naam ka app aur website bana kar deta hai, Classplus coaching ke liye branded teaching app aur website ka saal ka plan bechta hai, aur Teachmint ki website ab schools aur classrooms ke liye Teachmint X naam ka digital board bechti hai. Teeno education technology companies hain, par teeno ka kaam alag hai, isliye "kaunsa best" se pehle "kaunsa kya hai" samajhna zaroori hai.
+
+CompanyKya hai (unki website ke hisaab se)Price website parShuruaat kaise
+
+AppXEducators aur YouTubers ke liye unke naam ki website aur Android, iOS aur desktop app, team bana kar deti haiNahi likhaFree demo book kariye
+ClassplusCoaching ke liye branded teaching app, website, live classes aur online tests₹29,999 (1 saal), ₹39,999 (2 saal)Pricing page se "Pay now"
+TeachmintTeachmint X: AI wala connected classroom device (digital board), schools, colleges aur coaching classrooms ke liyeNahi likha"Book a Demo"
+AllCoaching (hum)Apni academy khud banane ka platform: apne domain par website, apna Android app, courses, tests, live classesYearly ₹6,999 + 10% se, ya monthly ₹3,999 se 0% commission (GST alag)Khud signup, 7 din free trial
+
+Sources: appx.co.in, classplusapp.com/new-web, teachmint.com, allcoaching.in/pricing, 5 Dec 2026 ko check. Price badal sakte hain; faisle se pehle source dekhiye.
+
+Ek chhoti baat: "AppX" naam Windows ki .appx app package file ka bhi hota hai. Agar aap computer ki file ke baare mein dhoondh rahe the, to woh Microsoft ka package format hai[5], jiska is coaching company se koi lena-dena nahi. Yeh guide coaching wale AppX ke baare mein hai.
+
+Disclosure: yeh guide AllCoaching ne likhi hai, jo inke saath ek option hai. Har AppX, Classplus aur Teachmint fact usi company ki apni website se hai, link aur date ke saath. Jahan website chup hai, wahan hum woh likhte hain, andaza nahi lagate. Koi galti dikhe to contact@allcoaching.in par likhiye.
+
+
+
+
+
+
+## AppX kya hai?
+
+AppX (appx.co.in) Noida ki company Creator Economy Tech Private Limited ka platform hai jo teachers, YouTubers aur creators ke liye unke brand ki website aur mobile app bana kar deta hai, aur baad mein maintenance aur support bhi karta hai. Iska model "done-for-you" hai: aap demo book karte ho, aur unki team aapka app aur website set up karti hai.
+
+
+Educator ke naam ka app student ko aisa dikhta hai: academy home, lesson player aur library. Demo academy ke saath, AllCoaching student view · sample data.
+
+
+### AppX apne baare mein kya kehta hai
+
+AppX ki homepage kehti hai: "Launch your own branded app and website for your courses and community. No code needed."[2] Uske FAQ mein likha hai ki AppX "Software as a Service (SaaS) solution for Creators" deta hai, "offering customized website and application development, maintenance and ongoing support". Site par Website, iOS App, Android App, Mac/Desktop App, DRM security aur low-latency live streaming listed hain, aur "Ownership of Your Console" ka zikr hai.
+
+Speed ke baare mein do lines hain: homepage par "Setup in under 48 hours", aur FAQ mein "It takes 3-5 days to deliver your finished application and website". Site khud ko "15,000+ creators" ka bharosa bataati hai; yeh AppX ka apna daava hai.
+
+### AppX kaise kaam karta hai
+
+- Website par naam, phone aur apna YouTube ya Instagram link daal kar free demo book kariye.
+
+- Unki team call karke demo karti hai aur price batati hai.
+
+- Team aapki website aur app banati hai; FAQ ke hisaab se delivery 3-5 din mein.
+
+- Baad ke badlav aur support unki team ke saath hote hain.
+
+### AppX ki website par kya nahi likha
+
+Price nahi likha, na koi plan table. Isliye website se yeh pata nahi chalta ki paisa ek baar ka build fee hai, saal ka renewal hai ya dono, aapki course sales par koi percentage lagta hai ya nahi, aur GST alag hai ya nahi. "Ownership of Your Console" ka matlab aapke case mein kya hai, yeh bhi likhit mein poochhiye: Play Console aur App Store account kiske naam par banega.
+
+Question educators ask
+
+
+
+### Kya AppX free hai?
+
+Website par demo book karne ke button ke saath likha hai ki demo free hai, yaani sirf demo free hai. App aur website ka price website par nahi likha; woh demo ke baad batate hain. Quote likhit mein lijiye: pehle saal ka total, renewal aur sales par koi fee.
+
+
+AppX kisko suit karta hai: us educator ko jo poora time padhata hai, software khud chhuna nahi chahta, aur chahta hai ki ek team app bana kar de aur badlav bhi kare. Agar aap aisa chahte ho, to yeh model sach mein kaam ka hai, aur AllCoaching jaisa self-serve platform aapke liye utna sahi nahi baithega.
+
+
+
+
+
+
+## Classplus kya hai? Classplus app kya hai?
+
+Classplus ek Indian coaching platform hai jo teachers aur coaching institutes ko unke naam ka teaching app aur website deta hai, jahan woh recorded courses bech sakte hain, live classes le sakte hain aur online tests kara sakte hain. "Classplus app" se aam taur par wahi branded app matlab hota hai jo Classplus educator ke naam se deta hai.
+
+### Classplus apne baare mein kya kehta hai
+
+Classplus ka pricing page kehta hai: "Get your own brand's teaching app, create your own website & sell courses".[1] Features mein Own Branded App, Own Branded Website, Sell Your Courses, Take Live Classes, Create Online Tests aur "100% Content Security" listed hain. Page par "3,300+ Cities", "1 Lakh+ Teachers" aur "5 Crore+ Students" bhi likha hai; yeh Classplus ke apne numbers hain.
+
+### Classplus ka price kitna hai
+
+Do plan dikhte hain: Classplus Plan - 1 Year ₹29,999 (kata hua ₹34,999) aur Classplus Plan - 2 Years ₹39,999 (kata hua ₹44,999). Dono mein Android App, Website, Admin Portal, Unlimited Recorded Courses, Unlimited Live Classes, Unlimited Student Enrolments, Unlimited Storage aur "A.I. Powered Leads" listed hain. 1 saal wala "educators & content creators" ke liye aur 2 saal wala "medium & large coaching centres" ke liye recommend kiya gaya hai.
+
+### Classplus ki website par kya nahi likha
+
+- GST: price ke saath GST alag hai ya shamil, nahi likha.
+
+- Sales par fee: aapki course sales par koi percentage lagta hai ya nahi, nahi likha.
+
+- Renewal: FAQ mein "What are the renewal charges?" sawaal hai, par 5 Dec 2026 ko page par uska jawab nahi dikha.
+
+- iOS app: plan cards par Android App listed hai, iOS nahi.
+
+- Free trial: pricing page par zikr nahi.
+
+Inmein se kuch bhi ajeeb nahi hai; bahut companies yeh sab sales call par batati hain. Bas saal ka asli kharcha jaanne ke liye yeh paanch jawab likhit mein chahiye.
+
+Classplus kisko suit karta hai: un coaching institutes ko jinki sales steady hai, jo flat saal ka price pasand karte hain, aur jinhe ek jaana-pehchana naam chahiye. Agar aap Classplus ka doosra option dhoondh rahe ho, to Classplus ka best alternative kaunsa hai wali guide chhe options ka kharcha sales ke hisaab se compare karti hai.
+
+
+
+
+
+
+## Teachmint kya hai?
+
+Teachmint ki website aaj Teachmint X se lead karti hai, jise woh "AI-Powered Connected Classroom" technology kehta hai: ek digital board (interactive whiteboard) aur EduAI tools, schools, higher education aur coaching classrooms ke liye. Yaani 2026 mein Teachmint ka main product classroom ka hardware aur uske saath ka software hai, online course bechne ka app nahi.
+
+Website par "Schools", "Higher Education" aur "Coaching" ke section hain; coaching ke liye line hai "Level up your teaching with our Classroom Platform".[3] Demo form mein "Digital Board Size Required" ke options 75 inch aur 86 inch hain, jo saaf batata hai ki baat physical board ki ho rahi hai. Koi plan ya price nahi dikhta; shuruaat "Book a Demo" se hoti hai.
+
+Ek zaroori note: hamare connection se teachmint.com, teachmint.com/pricing aur teachmint.com/en-in, teeno en-us (United States) page par redirect hue. Ho sakta hai India mein alag page ya alag offer dikhe. India se khud check kariye, aur Teachmint se likhit mein poochhiye ki kya woh abhi bhi online course bechne ka app deta hai, aur uska price kya hai.
+
+Question educators ask
+
+
+
+### Kya Teachmint free hai?
+
+Teachmint ki jo website hum load kar paaye, us par koi plan, price ya free feature listed nahi hai, sirf "Book a Demo". Isliye hum na "haan" keh sakte hain na "nahi". Teachmint se likhit mein poochhiye ki kya free hai, kya paid hai aur GST alag hai ya nahi.
+
+
+Teachmint kisko suit karta hai: us school ya classroom-first institute ko jise smart board aur classroom tools chahiye. Agar aapko online courses bechne hain, to Teachmint ka aaj ka offer seedha muqabla nahi hai. Teachmint aur Classplus ka aamne-saamne comparison Teachmint vs Classplus konsa best hai mein hai.
+
+
+
+
+
+
+## Teeno mein asal fark: kaun banata hai, kaun badalta hai
+
+Teeno ka sabse bada fark price nahi, model hai: AppX aapke liye banata hai, Classplus ek listed saal ke plan par app aur website deta hai, Teachmint classroom ka device bechta hai, aur self-serve academy mein aap khud banate aur badalte ho. Yeh fark roz ke kaam mein dikhta hai: naya course jodna, price badalna, ya kisi student ka access dekhna kiske haath mein hai.
+
+AppXClassplusTeachmintApni academy (AllCoaching)
+
+ModelDone-for-you: team banati haiListed plan par app aur websiteClassroom device + softwareSelf-serve: aap khud banate ho
+Price pehle dikhta hai?Nahi, demo ke baadHaan, saal ka planNahi, demo ke baadHaan, chhe plan published
+Main cheezWebsite + Android, iOS, desktop appAndroid app + websiteDigital boardWebsite apne domain par + apna Android app
+Badlav kaun karta haiUnki team ke saathWebsite par nahi likhaLagoo nahiAap, studio mein
+Free trialFree demoPricing page par zikr nahiDemo7 din, card nahi
+
+Har company ki apni website se, 5 Dec 2026. "Nahi likha" ka matlab hai website chup hai, yeh nahi ki cheez nahi hai.
+
+Koi bhi model "galat" nahi hai. Ek busy institute owner ke liye done-for-you aaram hai; ek YouTube educator jo har hafte naya batch kholta hai, uske liye khud badal paana aaram hai. Sawal sirf yeh hai ki aap kaunsa kaam apne haath mein rakhna chahte ho.
+
+Ek cheez har model mein poochhne layak hai: app aur domain kiske naam par hai. Bahut platforms par domain, app ka developer account ya student list platform ke naam par rehti hai. Isse platform badalna mushkil ho jaata hai, isliye yeh sawaal pehle din poochhiye, baad mein nahi.
+
+
+
+
+
+
+## Demo se pehle in teeno se kya poochhein
+
+Kisi bhi demo mein jaane se pehle yeh sawaal likh lijiye aur jawab likhit mein maangiye; isse teen alag demo teen compare karne layak quote ban jaate hain. Neeche ke steps kisi bhi platform par lagoo hote hain, hum par bhi.
+
+- Apni zaroorat ek line mein likhiyeAap kya padhate ho, kitne students hain, aur kya chahiye: online courses bechna, live batch, test series ya classroom board.
+
+- Model chuniyeTeam bana kar de (done-for-you), listed saal ka plan, classroom device, ya khud banane wala self-serve platform.
+
+- Likhit quote maangiyePehle saal ka total GST ke saath, renewal, sales par fee aur gateway charge, sab likhit mein.
+
+- Ownership check kariyeApp kiske developer account par hoga, domain kiske naam par, aur band karne par students ka data export milega ya nahi.
+
+- Ek course bana kar dekhiyeTrial ya demo mein ek chhota course aur ek test bana kar dekhiye ki roz ka kaam kitna aasaan hai, phir saal ka faisla lijiye.
+
+
+Sawaalon ki list chhoti rakhiye:
+
+- Pehle saal ka total kitna hai, GST aur setup fee ke saath? Doosre saal ka renewal kitna?
+
+- Meri course sales par koi percentage ya fee lagti hai? Payment gateway charge alag se kitna?
+
+- Android aur iOS app dono milenge? Kiske developer account par publish honge?
+
+- Apna domain jod sakta hoon? Course, price aur page main khud badal sakta hoon?
+
+- Agar main paisa dena band karun, to app, website aur students ke data ka kya hoga? Export mil sakta hai?
+
+Kharche ka poora hisaab sales ke paanch levels par AppX vs Classplus (English) mein hai, aur app banwane ke line items white-label coaching app cost guide mein.
+
+
+
+
+
+
+## Apni academy AllCoaching par kaise alag hai
+
+AllCoaching coaching ke liye Shopify jaisa hai: aap khud signup karte ho, plan chunte ho, course upload karte ho, apna domain jodte ho aur bechna shuru karte ho, bina sales call, developer ya agency ke. Payments, students ka access, app aur hosting apne aap chalte hain.
+
+
+Apna Android app: studio app build karta hai, aur aap use apne Google Play Console account par publish karte ho. Studio preview · sample data.
+
+AppX, Classplus aur Teachmint ke saamne teen baatein alag hain:
+
+- Price pehle dikhta hai. Yearly: Starter ₹6,999 + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%. Monthly, 0% commission: Starter ₹3,999, Growth ₹5,999, Pro ₹7,999. Sab + 18% GST; payment gateway charge alag. Kisi plan par sales limit ya setup fee nahi. 7 din free trial, card nahi chahiye.
+
+- App aur domain aapke naam par. Har plan mein apna white-label Android app, aapke apne Play Console account par. iOS app Growth aur Pro par (monthly ya yearly), 30 din ke baad, aapke apne App Store Connect account par; Starter par iOS nahi hai. Apna domain har plan mein, jodna free.
+
+- Badlav aap khud karte ho. Course, price, page, test series (rank, percentile, negative marking, timer), batches aur attendance, live classes (YouTube Live, Zoom ya built-in room ke ghante), sab studio mein. Students ki list export kar sakte ho, aur agar aap band karo to export ke liye 30 din milte hain.
+
+
+Apna domain: registrar par dikhaye gaye DNS records daaliye, aur academy usi naam par live. Studio preview · sample data.
+
+Educators humse aksar yahi kehte hain: "App to ban gaya, par ise badlwane ke liye har baar request daalni padti hai." Isi wajah se humne studio aisa banaya ki chhota badlav, jaise naya batch ya naya price, aap khud kar lo, bina kisi ko request bheje.
+
+AllCoaching aapke liye nahi hai agar: aap chahte ho ki koi team sab bana kar chalaye (AppX jaisa model behtar hai), aapko kabhi kuch pay nahi karna (free plan nahi hai, sirf 7 din ka trial), aapko school ke liye smart board ya ERP chahiye (Teachmint jaisa offer dekhiye), ya aap chahte ho ki platform students laakar de. 500+ educators AllCoaching par bechte hain, par students unki apni mehnat se aate hain; marketplace listing sirf ek extra hai.
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+
+## Aapke liye kaunsa: apni situation se chuniye
+
+Apni situation pehle likhiye, phir company chuniye; neeche paanch aam situations aur har ek ke liye seedha jawab hai.
+
+Aapki situationDekhiyeKyun
+
+YouTube par audience hai, app chahiye, par software khud nahi chhunaAppXTeam banati hai; quote, renewal aur console ka naam likhit mein lijiye
+Steady sales wala coaching institute, flat saal ka price pasandClassplus₹29,999 saal listed; GST, sales fee aur renewal poochhiye
+School ya classroom ke liye smart board chahiyeTeachmintTeachmint X classroom device; demo lijiye
+Naya educator, apne naam ki website aur app khud banana haiAllCoaching yearly Starter₹6,999 saal + 10% sirf sale par, 7 din trial pehle
+Saal ki sales ₹4-5 lakh se upar, iOS app bhi chahiyeAllCoaching Growth ya Pro monthly0% commission, iOS 30 din ke baad, apne accounts par
+
+Sales levels udaharan ke liye hain. AllCoaching ka plan-wise hisaab pricing page par.
+
+Abhi sirf 4-5 students hain? To kisi platform ki jaldi nahi; WhatsApp aur UPI se pehla batch chalaiye, aur jab fees, notes aur tests sambhalna mushkil ho, tab platform dekhiye. Shuruaat ke steps apna coaching app kaise banaye mein hain, aur sabhi options ek jagah teachers ke liye best coaching app mein. Plan-by-plan pages: AllCoaching vs AppX, AllCoaching vs Classplus aur AllCoaching vs Teachmint.
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+White-label app
+Aisa app jo platform ki technology par chalta hai par students ko sirf aapka naam aur logo dikhta hai. AppX, Classplus aur AllCoaching teeno educator ke naam ka app dete hain; fark yeh hai ki use kaun banata aur badalta hai.
+Done-for-you setup
+Model jisme platform ki team aapki website aur app banati hai aur baad ke badlav bhi karti hai. AppX ka model aisa hai. Aaram zyada, par har badlav team ke saath.
+Self-serve platform
+Platform jisme aap khud signup karke academy banate ho, bina sales call ke, aur course, price aur page khud badalte ho. AllCoaching self-serve hai.
+Google Play Console
+Google ka developer account jisse Android app Play Store par publish hota hai. Jis naam par yeh account hai, Play Store listing usi ki hoti hai; Google ek baar $25 fee leta hai.
+Renewal charge
+Pehle saal ke baad plan chalu rakhne ki keemat. Kai pricing pages par yeh nahi likha hota, isliye doosre aur teesre saal ka kharcha likhit mein maangiye.
+Sales par fee (platform fee)
+Har course sale ka woh percentage jo platform leta hai. AllCoaching ke yearly plans par 10%, 7.5% ya 5% (+ GST), monthly plans par 0%. Payment gateway charge isse alag hota hai.
+Digital board (interactive whiteboard)
+Classroom mein lagne wali touch screen jis par teacher likhta, padhata aur content dikhata hai. Teachmint X isi tarah ka device hai, online course bechne ka app nahi.
+
+
+
+
+
+
+## Frequently asked questions
+
+AppX kya hai?AppX (appx.co.in) Creator Economy Tech Private Limited ka platform hai jo educators, YouTubers aur creators ke liye unke naam ki website aur Android, iOS aur desktop app bana kar deta hai, maintenance aur support ke saath. Website par price nahi likha; free demo ke baad price batate hain. FAQ ke hisaab se app aur website 3-5 din mein deliver hote hain (5 Dec 2026 ko check).
+
+Kya AppX free hai?AppX ka demo free hai; website par demo ke button ke saath yahi likha hai. App aur website ka price website par nahi likha. Demo ke baad likhit quote lijiye: pehle saal ka total, renewal aur sales par koi fee.
+
+Classplus kya hai?Classplus ek Indian coaching platform hai jo teachers aur institutes ko unke naam ka teaching app aur website deta hai, jahan woh recorded courses bech sakte hain, live classes le sakte hain aur online tests kara sakte hain. Uska plan ₹29,999 ek saal aur ₹39,999 do saal ka listed hai (classplusapp.com/new-web, 5 Dec 2026).
+
+Classplus app kya hai?Classplus app aam taur par woh branded teaching app hai jo Classplus educator ke naam se banata hai. Classplus ke plan par Android App, Website aur Admin Portal listed hain; iOS app plan cards par listed nahi hai. GST, sales par fee aur renewal price pricing page par nahi likha, isliye inhe likhit mein poochhiye.
+
+Teachmint kya hai?Teachmint ki website aaj Teachmint X se lead karti hai, ek AI-powered connected classroom device (digital board aur EduAI tools) jo schools, higher education aur coaching classrooms ke liye hai. Website par koi price nahi hai, shuruaat "Book a Demo" se hoti hai. Hamare connection se site US page par redirect hui, isliye India ka offer alag ho sakta hai.
+
+AppX aur Classplus mein kya fark hai?AppX done-for-you hai: unki team aapki website aur app banati hai aur price demo ke baad batati hai. Classplus apna saal ka plan website par dikhata hai (₹29,999 ek saal) aur Android app plus website deta hai. Dono mein GST, sales par fee aur renewal likhit mein poochhiye.
+
+Kya AppX, Classplus ya Teachmint students laakar dete hain?Inki websites aisa koi vaada nahi karti, aur kisi bhi platform se students ki guarantee mat maaniye. Students aapke YouTube, WhatsApp, referrals aur local pehchaan se aate hain. AllCoaching par bhi marketplace listing sirf ek extra hai, students ka vaada nahi.
+
+AllCoaching in teeno se kaise alag hai?AllCoaching par aap apni academy khud banate ho: signup, plan, course upload, domain jodna aur bechna, bina sales call ke. Price published hai: yearly Starter ₹6,999 + 10% per sale ya monthly ₹3,999 se 0% commission, GST alag, 7 din free trial bina card. Har plan mein apna Android app aapke Play Console par; iOS Growth aur Pro par 30 din ke baad.
+
+
+
+
+
+
+## Sources
+
+
+- Classplus pricing page, classplusapp.com/new-web, checked 5 Dec 2026 (prices same as on 24 Oct and 27 Nov 2026).
+
+- AppX website aur FAQ, appx.co.in, checked 5 Dec 2026. "15,000+ creators" AppX ka apna daava hai.
+
+- Teachmint website, teachmint.com, checked 5 Dec 2026 (teachmint.com, /pricing aur /en-in hamare connection se teachmint.com/en-us par redirect hue).
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
+- Microsoft Learn, "What is MSIX?" (Windows app packages, jinmein .appx bhi aata hai), learn.microsoft.com, checked 5 Dec 2026.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. AllCoaching ne yeh explainer likha hai, isliye har competitor fact uski official website se link aur date ke saath diya hai, aur jahan doosra option behtar fit hai wahan saaf likha hai.
+
+---
+
+# Coaching Centre Chalane Ke Niyam 2026: Registration, Fees
+
+**Source:** https://allcoaching.in/blogs/hinglish/coaching-centre-chalane-ke-niyam  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Coaching centre chalane ke niyam kya hain? Guidelines 2024 seedhi bhasha me: registration, 16 saal ki umr, fees refund, 1 sq m jagah, counselling aur checklist.
+
+Amit RatanUpdated 5 Dec 2026 · 19 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+Coaching centre chalane ke niyam ka core Ministry of Education ki "Guidelines for Registration and Regulation of Coaching Center 2024" hai: 50 se zyada students wale centre ka state me registration, 16 saal se kam umr (ya secondary school exam se pehle) ke bachchon ka admission nahi, graduate tutors, fees aur refund policy website par, beech me course chhodne par pro-rata refund 10 din me, har student ke liye kam se kam 1 square metre jagah, fire safety aur counselling.1 Yeh ek model framework hai jo states ko bheja gaya; asli kanoon aapke state ka act ya rules hain, isliye apne zile ke education office se zaroor confirm kijiye.
+
+Agar aap ghar par 15-30 bachche padhate hain, to guidelines ki definition (50 se zyada students) shayad aap par seedhe lagu na ho, par fees receipt, saaf refund policy aur school time me class na rakhna phir bhi sahi practice hai. AllCoaching registration nahi karta aur legal compliance ki guarantee nahi deta; woh sirf aapki fees, batch timetable, attendance aur records ek jagah saaf rakhta hai, yearly Starter ₹6,999 + 10% per sale se (GST alag, 7 din free trial). Yeh legal advice nahi hai; apne case ke liye vakil ya state authority se poochhiye.
+
+
+
+
+
+
+## Key takeaways
+
+
+- Guidelines 2024 ek model hai, kanoon state banata hai. Ministry of Education ne 16 January 2024 ko yeh document States/UTs ko "appropriate legal framework" ke liye bheja. Aapke yahan kya lagu hai, yeh aapke state ka act ya rules batayenge.
+
+- Definition me "50 se zyada students" hai. Guidelines me coaching center woh hai jo 50 se zyada students ko coaching deta hai; counselling, sports, dance, theatre aur creative activities coaching me nahi gine jaate.
+
+- 16 saal se kam ka admission nahi. Guidelines kehti hain student 16 saal se kam ka na ho, ya admission secondary school examination ke baad ho. Class 6-10 padhane walon par sabse bada asar yahi hai.
+
+- Fees ke teen niyam: fees fair aur receipt ke saath, beech me course chhodne par baaki samay ka pro-rata refund 10 din me, aur course ke beech fees badhana mana.
+
+- Infrastructure aur wellbeing bhi likhit hai: har student ke liye kam se kam 1 sq m, fire aur building safety certificate, din me 5 ghante se zyada class nahi, weekly off, aur counselling system.
+
+- Penalty: pehli baar ₹25,000, doosri baar ₹1,00,000, uske baad registration cancel (guidelines ke model ke hisaab se; state ka amount alag ho sakta hai).
+
+
+
+
+
+
+
+## Coaching Centre Guidelines 2024 kya hai, aur kis par lagu hoti hai?
+
+Coaching Centre Guidelines 2024 Ministry of Education (Department of Higher Education) ka ek model document hai jo coaching centres ke registration aur regulation ka framework deta hai. Ise 16 January 2024 ke letter (No. 5-35/2023-PN-II) ke saath sabhi States aur UTs ko bheja gaya, is request ke saath ki woh apne "appropriate legal framework" se ise lagu karein.1
+
+Letter khud bataata hai kyun: education Concurrent List ka vishay hai aur +2 level ki padhai zyaadatar state ke adhikaar me aati hai, isliye coaching centres ko state government hi sabse achhe se regulate kar sakti hai. Matlab yeh document apne aap me aap par fine nahi lagata; aapke state ka act ya rules lagate hain.
+
+### "Coaching center" ki definition
+
+Guidelines ke section 4 me do definitions hain jo chhote educator ke liye sabse zaroori hain:
+
+- Coaching: kisi bhi vishay me tuition, instructions ya guidance jo 50 se zyada students ko di jaaye. Isme counselling, sports, dance, theatre aur doosri creative activities shaamil nahi.
+
+- Coaching center: kisi bhi vyakti dwara chalaya gaya centre jo school, college ya university level ke students ko kisi study programme, competitive exam ya academic support ke liye coaching deta hai, 50 se zyada students ke liye.
+
+Isliye 20 bachchon wala home tutor aur 300 bachchon wala JEE institute guidelines ki nazar me ek jaise nahi hain. Par state ka act apni alag definition rakh sakta hai, isliye "main 50 se kam hoon, to mujh par kuch lagu nahi" maan lena sahi nahi. Pehle apne state ka niyam padhiye.
+
+Question educators ask
+
+### Kya Guidelines 2024 poore India me ek saath lagu ho gayi?
+
+Nahi. Document khud kehta hai ki yeh States/UTs ke "consideration" ke liye hai, apne legal framework ke zariye. Kai states ke paas pehle se apne coaching kanoon the, aur jo state ise apnata hai woh details (fees, penalty, form) khud tay karta hai. Isliye apne zile ke education office ya state portal par current rule check kijiye.
+
+
+
+
+
+
+## Aap kis situation me hain? Kya karna hai, ek table me
+
+Sabse pehle apni situation pehchaniye; har coaching owner ke liye niyam ka asar alag hai. Neeche ki table guidelines ke text par based hai. Aakhri faisla aapke state ke rule se hoga.
+
+Aapki situationGuidelines 2024 ke hisaab se kya dhyan rakhein
+
+Ghar par home tuition, 10-40 bachcheDefinition 50 se zyada students ki hai, to seedha registration shayad na bane. Phir bhi state ka rule check kijiye, fees ki receipt dijiye aur school time me class mat rakhiye.
+Offline coaching centre, 50+ studentsApne zile ki competent authority me registration, website par fees aur refund policy, 1 sq m per student, fire safety certificate, counselling system. Neeche ki checklist poori kijiye.
+Class 6-10 ke bachche padhate hainGuidelines 16 saal se kam (ya secondary exam se pehle) admission mana karti hain. Aapke state ne yeh rule kaise apnaya hai, yeh sabse pehle confirm kijiye.
+Ek se zyada branchHar branch alag coaching center maani jaayegi, aur har branch ka alag registration application.
+Sirf online padhate hainGuidelines me online coaching ka alag zikr nahi hai. Aap par kya lagu hai, yeh state ka act aur uski definition batayegi. Fees, refund aur claims me transparency har haal me rakhiye.
+Naya centre khol rahe hainBuilding lene se pehle 1 sq m per student, fire aur building safety, separate toilets aur drinking water ka hisaab lagaiye. Baad me badalna mehenga padta hai.
+
+Saar: Guidelines for Registration and Regulation of Coaching Center 2024, Ministry of Education. Legal advice nahi.
+
+
+
+
+
+
+## Coaching centre ka registration kaise hota hai?
+
+Guidelines ke hisaab se koi bhi vyakti coaching center sirf "prior registration" ke baad hi chala sakta hai, aur application us competent authority ko jaati hai jiske local area me centre hai.1 Form, fees aur documents state government tay karti hai.
+
+- Purane centres ke liye 3 mahine: jo centre guidelines lagu hone ke din chal raha hai, use 3 mahine me registration ke liye apply karna hai.
+
+- Har branch alag: multiple branches ho to har branch ek alag coaching center hai, aur har ek ka alag application.
+
+- Faisla 3 mahine me: authority 3 mahine me certificate degi ya likhit kaaran ke saath mana karegi, aur mana karne se pehle sunwai ka mauka dena hoga.
+
+- Renewal: expiry se 2 mahine pehle renewal ka application, aur renewal ke saath Chartered Accountant se audited accounts ki copy.
+
+- Online portal: guidelines states se kehti hain ki registration ke liye web portal ho, "faceless" tarike se.
+
+### Application ke saath undertaking
+
+Proprietor ko likhit undertaking deni hoti hai ki:
+
+- woh sign board, prospectus ya kisi bhi communication me sirf "registered coaching center" likhega, "recognized" ya "approved" nahi;
+
+- school ya college jaane wale students ki class unke school hours me nahi hogi;
+
+- tutors ki qualification, timetable aur fees website aur notice board par dikhayi jaayegi;
+
+- usne ya kisi tutor ne moral turpitude wala apradh nahi kiya, aur tutor badalne par authority ko turant bataya jaayega;
+
+- tay kiye gaye students ki sankhya ka paalan hoga.
+
+Centre wahi chalega jo address certificate par hai; jagah badalne ke liye authority ki likhit manzoori chahiye.
+
+
+
+
+
+
+## 16 saal ka niyam, tutor ki qualification aur misleading promises
+
+Guidelines ke section 6 me saat cheezein hain jo koi coaching center nahi karega, aur in me se teen sabse zyada charcha me hain: 16 saal se kam ka admission, graduation se kam qualification wale tutor, aur rank ya marks ki guarantee.1
+
+- Graduation se kam qualification wale tutor nahi rakhne.
+
+- Admission ke liye parents ya students se misleading promise ya rank/achhe marks ki guarantee nahi deni.
+
+- 16 saal se kam umr ke student ka admission nahi; ya admission secondary school examination ke baad hi.
+
+- Coaching ki quality, facilities ya results ke baare me misleading advertisement nahi.
+
+- Kam se kam jagah per student na ho to registration nahi.
+
+- Moral turpitude wale apradh me doshi tutor ya staff nahi.
+
+- Counselling system na ho to registration nahi.
+
+Saath hi website par tutors ki qualification, courses, duration, hostel (agar hai), fees, easy exit policy, refund policy, kitne students ne coaching li aur kitne higher education me admission tak pahunche, yeh sab updated hona chahiye.
+
+Niyam padhaai par rok nahi lagata. Woh jhoothi guarantee, chhupi fees aur bahut chhote bachchon par dabaav par rok lagata hai.
+
+Ads ke liye Central Consumer Protection Authority (CCPA) ki 2024 ki alag guidelines bhi hain jo guaranteed rank aur jhoothe success claims rokti hain; unka detail new coaching rules 2026 (English) me hai.
+
+
+
+
+
+
+## Fees aur refund ke niyam: 10 din me pro-rata refund
+
+Guidelines kehti hain ki agar student ne poore course ki fees di hai aur beech me course chhodta hai, to baaki samay ki fees pro-rata basis par 10 din ke andar wapas karni hogi.1 Hostel me rehta ho to hostel aur mess fees bhi wapas.
+
+Fees ke baaki niyam (section 8):
+
+- Tuition fees fair aur reasonable ho, aur har payment ki receipt mile.
+
+- Ek prospectus ho jisme courses, duration, classes, lectures, hostel, fees, easy exit policy aur refund likha ho; yahi details centre me saaf jagah par lagi hon.
+
+- Prospectus, notes aur doosra material enrolled students ko bina alag fees ke diya jaaye.
+
+- Jis fees par admission hua, woh course ke beech nahi badhegi.
+
+Pro-rata refund ka udaharan (illustrative)Amount
+
+12 mahine ke course ki poori fees₹36,000
+Student ne 4 mahine baad course chhoda8 mahine baaki
+Baaki samay ka hissa (36,000 × 8 ÷ 12)₹24,000, 10 din me
+
+Udaharan sirf samjhane ke liye. Asli formula aur kati (deduction) ka niyam aapke state ka rule batayega.
+
+
+Course banate waqt price, access period aur description ek jagah likhe jaate hain, aur course page apne aap banta hai. Studio preview · sample data.
+
+Practical baat: refund policy course page par saaf likhiye, aur har fee ki receipt dijiye. AllCoaching par har course ka page aur checkout course save karte hi banta hai, aur har order transactions me record hota hai; refund dena aur uski policy tay karna aapki zimmedari hai, platform ki nahi.
+
+
+
+
+
+
+## Infrastructure: 1 sq m per student, fire safety aur baaki zarooratein
+
+Guidelines ke section 9 ke hisaab se class ya batch ke dauraan har student ke liye kam se kam 1 square metre jagah honi chahiye, aur building ke paas Fire aur Building Safety Certificate hona chahiye.1
+
+- Fire safety codes, building safety codes ka paalan aur appropriate authority se certificate.
+
+- First aid kit aur medical assistance; hospital, doctor, police helpline, fire service, women helpline ki list lagi ho.
+
+- Poori bijli, achha ventilation aur har classroom me sufficient lighting.
+
+- Sabhi students aur staff ke liye saaf peene ka paani.
+
+- Zaroorat ho to CCTV aur security.
+
+- Complaint box ya register, aur shikayaton ke liye ek committee.
+
+- Ladkon aur ladkiyon ke liye alag toilets.
+
+- Building Divyang-friendly ho, Rights of Persons with Disabilities Act, 2016 ke hisaab se.
+
+Udaharan (illustrative): 40 students ke batch ke liye kam se kam 40 sq m baithne ki jagah chahiye, yaani lagbhag 430 sq ft, corridor aur toilet ke alawa. Fire aur sealing ke practical paksh par hamari coaching centre safety norms guide dekhiye.
+
+
+
+
+
+
+## Class timing, weekly off aur test results ke niyam
+
+Guidelines ke hisaab se coaching din me 5 ghante se zyada nahi honi chahiye, na bahut subah na bahut der shaam, aur students aur tutors dono ko weekly off milna chahiye.1
+
+- School/college ke hours me un students ki class nahi, taaki school attendance par asar na pade aur "dummy school" se bacha jaaye.
+
+- Weekly off ke agle din koi test ya exam nahi.
+
+- Bade tyohaaron par chhutti, taaki students parivaar se mil sakein.
+
+- Har batch me kitne students honge, yeh prospectus aur website par likha ho, aur course ke beech badhaya na jaaye.
+
+- Performance ke basis par batch alag karna mana hai; batch admission ke kram se bane aur course khatam hone tak na badle.
+
+- Centre ke andar ke assessment test ka result public nahi karna; use confidential rakh kar performance analysis aur counselling ke liye use karna hai.
+
+- Students aur parents ko saaf bataana ki admission kisi medical, engineering ya competitive exam me success ki guarantee nahi.
+
+
+Batch timetable me din, samay aur length tay hoti hai, isliye weekly off aur rozana ke ghante pehle se plan ho jaate hain. Studio preview · sample data.
+
+Yeh do niyam online test chalane walon ke liye khaas hain. AllCoaching ke test rules me public leaderboard ek setting hai; agar aap registered coaching center hain aur aapka state guidelines ka yeh hissa apnata hai, to apne tests ka result public mat dikhaiye aur rank sirf student ko dikhaiye. Test series ka setup CBT test portal guide me hai.
+
+
+Test rules: time limit, marks, negative marking, attempts, explanations aur public leaderboard ki setting. Studio preview · sample data.
+
+
+
+
+
+
+## Counselling aur mental health: guidelines kya maangti hain
+
+Guidelines kehti hain ki counselling system ke bina coaching center ka registration nahi hona chahiye, aur centre ko students ki mental wellbeing ke liye turant madad ka mechanism banana chahiye.1
+
+- Psychologists aur counsellors ke naam aur unka samay sabhi students aur parents ko bataya jaaye; trained counsellor rakhe ja sakte hain.
+
+- Career counsellor jo student ki ruchi aur kshamata dekh kar realistic expectations ke saath guide kare, engineering aur medical ke alawa doosre career options bhi bataye.
+
+- Mental health professionals ke saath samay-samay par workshops; parents ke liye sessions.
+
+- Tutors ki mental health training, aur doubts wahi tutor solve kare jisne class li.
+
+- Kisi student ke saath dharm, jaati, ling, janm sthaan ke aadhar par bhedbhav nahi.
+
+Chhote centre ke liye shuruaat simple ho sakti hai: ek trained counsellor se tie-up, unka number aur samay notice board aur website par, aur har mahine ek parent session. Yeh kaam koi software nahi karta; yeh aapka system hai.
+
+
+
+
+
+
+## Online classes par yeh niyam kaise lagte hain?
+
+Seedha jawab: Guidelines 2024 me online coaching ya online classes ke liye alag se koi niyam nahi likha hai.1 Document "online" shabd sirf do jagah use karta hai: registration ke web portal ke liye, aur NTA ke free mock test app "National Test Abhyas" ke zikr me.
+
+Iska matlab yeh nahi ki online padhane wale par kuch lagu nahi hota. Definition "coaching center" aur "50 se zyada students" par based hai, aur aapka state act apni definition me online coaching ko shaamil kar sakta hai. Isliye do baatein saaf rakhiye:
+
+- Jo niyam har jagah sahi practice hain, unhe online bhi apnaiye: fees aur refund policy course page par, har payment ki receipt, rank ki guarantee nahi, school time me live class nahi, aur bahut chhote bachchon ka admission soch-samajh kar.
+
+- Jo niyam building se jude hain (1 sq m, fire certificate, toilets), woh physical centre ke liye hain. Hybrid centre (offline + online) me offline hissa in par khara utarna chahiye.
+
+Ads ke CCPA niyam aur student data ka DPDP Act 2023 online educator par bhi lagu hote hain; dono ka saar English guide me hai. Online padhane ke legal aur tax paksh ke liye edtech laws for teachers bhi padhiye.
+
+
+
+
+
+
+## Har state ke apne niyam: kahan check karein
+
+Coaching ka asli kanoon state ka hai, aur kai states ke paas guidelines 2024 se pehle se apne act ya rules the. Ministry ke document me hi (January 2024 tak ki sthiti) yeh state kanoon gine gaye hain:1
+
+- Bihar Coaching Institute (Control & Regulation) Act, 2010
+
+- Goa Coaching Classes (Regulation) Act, 2001
+
+- Uttar Pradesh Regulation of Coaching Act, 2002
+
+- Karnataka Tutorial Institutions (Registration and Regulation) Rules, 2001
+
+- Manipur Coaching Institute (Control and Regulation) Act, 2017
+
+- Rajasthan Coaching Institutes (Control and Regulation) Bill, 2023 (us samay public domain me), aur Rajasthan ki 27.09.2023 ki student stress aur mental health guidelines
+
+January 2024 ke baad kuch states ne naye kanoon banaye ya purane badle ho sakte hain. Isliye apne state ka current version yahan dekhiye: zile ka education office (DIOS/DEO), state ke school ya higher education department ki website, aur state gazette. Wahan se form, fees, registration ki validity aur penalty ka asli amount pata chalega.
+
+Yeh legal advice nahi hai. Hum ne sirf Ministry ka official document padh kar saar diya hai. Apne centre ke liye kisi vakil ya state authority se confirm kijiye.
+
+
+
+
+
+
+## Chhote coaching owner ki checklist: 7 kadam
+
+Ek chhote coaching owner ke liye compliance ka matlab hai: apne state ka rule jaaniye, registration karaiye agar banta hai, aur fees, safety aur students ki bhalai ka record saaf rakhiye. Yeh kram follow kijiye:
+
+- Apne state ka current rule dhoondhiyeZile ke education office, state education department ki website ya gazette se coaching ka current act ya rules nikaliye. Definition, form, fees aur penalty wahi tay karta hai.
+
+- Students gin kar dekhiyeGuidelines ki definition 50 se zyada students ki hai. Har batch aur branch ke students giniye; har branch alag coaching center maani jaati hai.
+
+- Umr aur school time check kijiye16 saal se kam (ya secondary exam se pehle) ke admission par state ka rule dekhiye, aur school jaane wale students ki class school hours me mat rakhiye.
+
+- Tutors aur prospectus taiyaar kijiyeTutors kam se kam graduate hon. Prospectus aur website par courses, duration, batch size, fees, easy exit aur refund policy likhiye.
+
+- Fees aur refund ka system banaiyeHar payment ki receipt, beech me chhodne par pro-rata refund 10 din me, aur course ke beech fees na badhaane ka niyam likhit me.
+
+- Building aur safety pakki kijiye1 sq m per student, fire aur building safety certificate, first aid, peene ka paani, alag toilets aur complaint box ya committee.
+
+- Counselling, records aur registrationCounsellor ka tie-up, weekly off aur 5 ghante ki limit, attendance aur accounts ka record, phir competent authority me registration ka application. Vakil ya authority se confirm kijiye.
+
+
+Records ka kaam sabse zyada time leta hai. AllCoaching studio me batches ki attendance, transactions aur student list CSV me export hoti hai, jo renewal ke samay CA ke audited accounts aur authority ke records ke kaam aati hai.
+
+
+Batch attendance: har class me present, late ya absent, live class ke samay se ya haath se mark. Studio preview · sample data.
+
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+
+## AllCoaching kya karta hai, aur kya nahi
+
+AllCoaching aapko apni academy (website, Android app, courses, tests, live classes, checkout) apne brand me chalane deta hai; woh aapka registration nahi karta aur kisi niyam ke paalan ki guarantee nahi deta. Compliance aapki zimmedari hai.
+
+Jahan platform kaam aata hai: course page par fees aur refund policy saaf likhna, batch timetable se rozana ke ghante aur weekly off plan karna, attendance aur transactions ka record, aur test series me rank sirf student ko dikhana. 500+ educators apni academy AllCoaching par chalate hain.
+
+- Abhi shuru kar rahe hain, saal ki bikri ₹4 lakh se kam: yearly Starter ₹6,999 + 10% per sale aam taur par sabse kam padta hai (illustrative, GST se pehle).
+
+- Bikri ₹4 lakh se zyada: monthly plan (Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month, 0% commission) aam taur par zyada bachata hai. Growth aur Pro par 30 din baad apna iOS app bhi.
+
+- AllCoaching aapke liye nahi agar: aapko free plan chahiye, ya aap chahte hain ki platform registration aur legal kaam kare, ya students laakar de.
+
+Sab plans + 18% GST, gateway charges alag, 7 din free trial bina card. Plan ki poori tulna yearly vs monthly guide me hai.
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Coaching Center
+Guidelines 2024 ke hisaab se koi bhi centre jo school, college ya university level ke 50 se zyada students ko study programme, competitive exam ya academic support ke liye coaching deta hai.
+Competent Authority
+State government dwara notify kiya gaya officer jiske paas coaching center registration ka application jaata hai, aur jo complaints sunta aur penalty laga sakta hai.
+Pro-rata Refund
+Course ke baaki samay ke hisaab se fees ki wapsi. Guidelines ke hisaab se beech me chhodne par 10 din ke andar.
+Prospectus
+Courses, duration, classes, hostel, fees, easy exit aur refund policy ka likhit document jo har student ko bina alag fees mile.
+Easy Exit Policy
+Student ke course chhodne ka saaf tarika aur uski shartein, jo guidelines ke hisaab se website aur prospectus par honi chahiye.
+Dummy School
+Woh school jisme student sirf kaagaz par admission leta hai aur poora din coaching jaata hai. Guidelines school hours me coaching class mana karke isse rokna chahti hain.
+Moral Turpitude
+Naitik roop se gambhir apradh. Aise apradh me doshi vyakti ko guidelines ke hisaab se coaching center me tutor ya staff nahi rakha ja sakta.
+Model Guidelines
+Kendra ka banaya framework jo States/UTs ko bheja jaata hai; kanoon tab banta hai jab state use apne act ya rules me laata hai.
+
+
+
+
+
+
+## Frequently asked questions
+
+कोचिंग सेंटर चलाने के नियम क्या हैं?Ministry of Education ki Guidelines for Registration and Regulation of Coaching Center 2024 ke hisaab se 50 se zyada students wale coaching centre ka state me registration, graduate tutors, 16 saal se kam ke student ka admission nahi, fees aur refund policy website par, beech me chhodne par pro-rata refund 10 din me, har student ke liye kam se kam 1 square metre jagah, fire safety certificate aur counselling system zaroori hai. Asli kanoon aapke state ka act ya rules hain. Yeh legal advice nahi hai.
+
+Mere paas 30 bachche hain ghar par tuition me, kya mujhe registration karana padega?Guidelines 2024 me coaching center ki definition 50 se zyada students ki hai, isliye 30 bachchon wala home tutor is definition me seedhe nahi aata. Par aapke state ka act alag definition rakh sakta hai, isliye zile ke education office se confirm kijiye. Fees receipt aur saaf refund policy phir bhi rakhiye.
+
+Kya coaching me 16 saal se kam umr ke bachche padh sakte hain?Guidelines 2024 kehti hain ki coaching center 16 saal se kam umr ke student ka admission nahi karega, ya admission secondary school examination ke baad hi hoga. Aapke state ne yeh rule kaise apnaya hai aur aap par lagu hai ya nahi, yeh state ke act aur definition par depend karta hai, isliye confirm kijiye.
+
+Student beech me coaching chhod de to fees wapas karni padti hai?Haan, guidelines ke hisaab se agar student ne poore course ki fees di hai aur beech me chhodta hai, to baaki samay ki fees pro-rata basis par 10 din me wapas karni hai. Hostel me rehta ho to hostel aur mess fees bhi. State ka rule details badal sakta hai.
+
+Coaching centre ke liye kitni jagah chahiye?Guidelines 2024 ke hisaab se class ya batch ke dauraan har student ke liye kam se kam 1 square metre jagah honi chahiye, aur students ki sankhya ke hisaab se sufficient infrastructure. Saath me fire aur building safety certificate, first aid, peene ka paani aur alag toilets bhi zaroori hain.
+
+Kya online coaching par bhi yeh niyam lagu hote hain?Guidelines 2024 me online coaching ke liye alag niyam nahi likha hai; definition coaching center aur 50 se zyada students par based hai. Aap par kya lagu hai yeh aapka state act batayega. Fees, refund aur claims me transparency online bhi rakhiye, aur ads ke CCPA niyam aur DPDP Act online educator par bhi lagu hote hain.
+
+Niyam todne par kitna jurmana hai?Guidelines 2024 ke model ke hisaab se registration ki shart todne par pehli baar ₹25,000, doosri baar ₹1,00,000, aur uske baad registration cancel ho sakta hai. Aapke state ka act apna amount aur prakriya tay karta hai.
+
+Kya coaching ka test result aur toppers ki list public kar sakte hain?Guidelines kehti hain ki coaching center apne andar ke assessment test ka result public nahi karega; use confidential rakh kar performance analysis aur counselling ke liye use karega. Website par kitne students ne coaching li aur kitne higher education me admission tak pahunche, yeh batana alag baat hai. Ads me rank ki guarantee ya jhootha claim nahi.
+
+Kya AllCoaching mera coaching registration ya compliance karta hai?Nahi. AllCoaching aapki academy ki website, app, courses, tests, live classes aur checkout chalata hai, aur fees, attendance aur transactions ka record export karne deta hai. Registration, refund dena aur niyam ka paalan aapki zimmedari hai. Apne case ke liye vakil ya state authority se confirm kijiye.
+
+
+
+
+
+
+## Sources
+
+
+- Ministry of Education, Department of Higher Education, "Guidelines for Registration and Regulation of Coaching Center 2024", with covering letter No. 5-35/2023-PN-II dated 16 January 2024 to States/UTs, dohe-education.gov.in (PDF), read in full on 5 Dec 2026.
+
+- AllCoaching, "New coaching rules 2026" (CCPA misleading-advertisement guidelines 2024 and the DPDP Act 2023, with sources), allcoaching.in/blog/new-coaching-center-rules-india-2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide summarises the Ministry of Education's official guidelines document, read in full on 5 Dec 2026. It is general information, not legal advice.
+
+---
+
+# Coaching Ka Naam Kya Rakhe: 60+ Coaching Name List 2026
+
+**Source:** https://allcoaching.in/blogs/hinglish/coaching-ka-naam-kya-rakhe  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Coaching ka naam kya rakhe? बेस्ट कोचिंग सेंटर नाम लिस्ट: exam aur style ke hisaab se 60+ Hindi, Sanskrit, English naam, formulas aur domain, trade mark checks.
+
+Amit RatanUpdated 5 Dec 2026 · 19 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+Coaching ka naam aisa rakhiye jo 2-3 shabdon ka ho, Hindi aur English dono me bolne aur type karne me aasaan ho, aapke subject ya exam ka ishara de, aur domain aur Instagram handle ke roop me khaali ho. Naam chunne ke baad teen checks zaroor kijiye: domain registrar par .in ya .com, IP India ki trade mark search (Class 41, education), aur Google Business Profile ka rule ki naam wahi ho jo board par likha hai, bina "best" ya city jaise extra shabdon ke. Neeche exam aur style ke hisaab se 62 naye naam aur 5 formulas hain.
+
+Agar aapki coaching sirf ek mohalle me offline chalti hai, to achha naam, signboard aur Google Business Profile kaafi hai; kisi platform ki zaroorat nahi. Jab usi naam se apni website aur apna Android app chahiye, tab AllCoaching par naam sign-up par hi aapka free .allcoaching.in address ban jaata hai; 7 din free trial ke baad shuruaat me yearly Starter (₹6,999/saal + 10% per sale, + GST) sabse kam padta hai. Trade mark search aur registration aapko khud ya kisi agent se karwana hoga, AllCoaching yeh nahi karta.
+
+
+
+
+
+
+## Key takeaways
+
+
+- Achha coaching naam chhota, bolne me aasaan aur subject batane wala hota hai, aur domain, app name aur Instagram handle teeno par khaali hona chahiye.
+
+- 5 formulas se zyaadatar achhe naam bante hain: teacher ka naam + subject, subject ka shabd + Hindi/Sanskrit shabd, outcome ya aadat, ek anokha shabd + tagline, aur padhaane ka tareeka.
+
+- City aur exam ka saal naam me mat daaliye agar aap online padhaana ya agla batch kholna chahte hain; city Google Business Profile ke address me jaati hai.
+
+- Teen official checks: domain registrar, IP India trade mark search (education Class 41 me aata hai) aur Google Business Profile ke naam rules, jo naam me tagline, keywords aur location daalne se mana karte hain.
+
+- "100% selection", sarkari jaisa lagne wala shabd ya kisi bade brand se milta naam mat rakhiye; trade mark, Play Store aur coaching advertising rules teeno me dikkat aati hai.
+
+- AllCoaching par aapka naam sign-up par hi free .allcoaching.in address ban jaata hai, phir apna domain, logo aur apna Android app; 7 din free trial, card nahi chahiye.
+
+
+
+
+
+
+
+## Aapki coaching ke liye kaunsa naam style sahi hai?
+
+Naam ka style aapki situation se tay hota hai: aap kahaan padhaate hain, kis medium me, aur kya aage team ya online batch ka plan hai. Pehle neeche apni line dhundhiye, phir usi style ke naamon par zyada time lagaiye.
+
+Aapki situationKaunsa styleUdaharan
+
+Ghar par ya mohalle me tuition, parents aapko naam se jaante hainTeacher ka naam + subjectAnjali Ma'am Science
+Hindi medium competitive exam (SSC, Railway, State PSC) batchHindi ya Hinglish shabdGanit Gati, Tark Tantra
+NEET ya JEE, aage teachers rakhne ka planSubject ka shabd + apna shabd, bina teacher ke naamKoshika Classes, Kalan Kaksha
+Yoga, music ya Sanskrit jaise traditional subjectSanskrit naamSaans Studio, Medha Marg
+Poore India me online batch, YouTube se students aate hainChhota English ya place-neutral naamClear Concept Lab
+Pehle se ek naam chal raha hai aur log usse dhundhte hainWahi naam rakhiye, sirf checks kijiyeNaya naam mat banaiye
+
+Naam udaharan hain; availability check nahi ki gayi.
+
+Hamare paas aane wale bahut se educators pehle din "achha sa naam" dhundhne me hafte laga dete hain. Asli farak naam ki chamak se nahi, is baat se padta hai ki student use ek baar sun kar Google ya YouTube par dhundh paaye. Isliye sundar se pehle aasaan chuniye.
+
+
+Shortlist ke har naam ko ye chhe test paas karne chahiye.
+
+
+
+
+
+
+## Coaching ka naam kaise banaye: 5 formulas
+
+Coaching ka naam banane ke 5 aasaan formule hain: teacher ka naam + subject, subject ka shabd + Hindi ya Sanskrit shabd, outcome ya aadat, ek anokha shabd + tagline, aur padhaane ka tareeka. Har formula par paanch minute lagaiye, 20 naam likhiye, aur abhi kisi ko reject mat kijiye.
+
+FormulaUdaharanKiske liye bestDhyaan rakhein
+
+Teacher ka naam + subjectSaurabh Sir Ganit, Neha Ma'am Bio NotesJinhe students pehle se naam se jaante hainBaad me team ya business bechna mushkil
+Subject ka shabd + Hindi/Sanskrit shabdKoshika Classes, Kalan KakshaExam coaching jo subject se pehchani jaayeEk hi spelling wala shabd chuniye
+Outcome ya aadatRoz Ki Practice, Pakki TaiyariDaily practice aur revision batchPromise padhai ka ho, selection ka nahi
+Anokha shabd + taglineBlue Notebook AcademyOnline, poore India ke liyeTagline me subject zaroor likhiye
+Padhaane ka tareekaSmall Batch Studio, Daily Doubt DeskJinka tareeka hi pehchaan haiJo naam kehta hai woh sach hona chahiye
+
+Udaharan ke liye; availability check nahi ki gayi.
+
+### Apna naam rakhein ya academy ka naam?
+
+Agar log YouTube ya mohalle me aapko naam se dhundhte hain, jaise "Neha Ma'am Biology", to apna naam rakhiye; bharosa jaldi banta hai. Agar aage teachers rakhne hain ya ek din coaching kisi aur ko saunpni hai, to academy ka naam rakhiye aur tagline me "by Neha Sharma" likhiye. Is choice par detail me educator ka personal brand wali guide padhiye.
+
+### Classes, Academy, Institute ya Pathshala?
+
+Suffix ka koi kanooni matlab nahi hai, par feel alag hai. "Classes" tuition aur chhote batch jaisa lagta hai, "Academy" online aur bade setup jaisa, "Pathshala" ya "Kaksha" Hindi medium jaisa. "University", "Board", "Parishad" ya "Rashtriya" jaise shabd mat lagaiye; ye kisi sarkari ya manyata-prapt sanstha jaise lagte hain, jo aap nahi hain.
+
+
+
+
+
+
+## बेस्ट कोचिंग सेंटर नाम लिस्ट: exam ke hisaab se 30 naam
+
+Neeche exam ke hisaab se 30 coaching naam hain, har ek ke saath uska matlab ya formula. Ye sab is guide ke liye likhe gaye naye combinations hain, kisi existing brand ki copy nahi. Phir bhi aam Hindi aur Sanskrit shabd kahin na kahin kisi local institute me use ho sakte hain, isliye jo naam pasand aaye, use aage diye checks se zaroor guzaariye.
+
+### NEET coaching ke naam
+
+NaamMatlab ya formula
+
+Koshika Classes"Koshika" = cell; biology turant samajh aata hai
+Bio BinduChhota, do shabd, domain ke liye aasaan
+Anu Adda Chemistry"Anu" = molecule, "adda" = baithne ki jagah
+Mendel Mitra BiologyGenetics ka naam + "mitra"
+Neha Ma'am Bio NotesTeacher ka naam + subject (formula 1)
+Plant Aur PulseBotany + zoology, dono ek naam me
+
+Udaharan ke liye; availability check nahi ki gayi.
+
+### JEE coaching ke naam
+
+NaamMatlab ya formula
+
+Kalan Kaksha"Kalan" = calculus, "kaksha" = class
+Rekha Ganit Room"Rekha ganit" = geometry
+Limit Lane MathsCalculus ka pehla chapter, yaad rehne wala
+Parabola PointEk shape, ek promise: concept clear
+Bal Aur Gati Physics"Force and motion", Hindi medium ke liye
+Saurabh Sir GanitTeacher ka naam + subject
+
+Udaharan ke liye; availability check nahi ki gayi.
+
+### UPSC aur State PSC coaching ke naam
+
+NaamMatlab ya formula
+
+Lekhni Lab"Lekhni" = kalam; answer writing practice
+Itihaas InkHistory + likhna
+Bhugol BaithakGeography ki charcha wali class
+Mains ManthanMains ki taiyari, "manthan" = gehri soch
+Arthniti AddaEconomy ke liye alag pehchaan
+Pooja Ma'am PrelimsTeacher ka naam + exam stage
+
+Udaharan ke liye; availability check nahi ki gayi.
+
+### SSC, Banking aur Railway coaching ke naam
+
+NaamMatlab ya formula
+
+Ganit GatiSpeed maths; do chhote shabd
+Tark Tantra"Tark" = reasoning, "tantra" = system
+Shabd Shakti EnglishVocabulary aur grammar ke liye
+Quant KonaQuant ka apna kona, chhota domain
+Typing TapasyaSkill test aur typing practice
+Vikas Sir ReasoningTeacher ka naam + subject
+
+Udaharan ke liye; availability check nahi ki gayi.
+
+### Board classes (9 se 12) aur tuition ke naam
+
+NaamMatlab ya formula
+
+Padhai Pitara"Pitara" = khazana; parents ko yaad rahe
+Sawal Suljhao ClassesDoubt solve karne ka seedha promise
+Board Ki BaithakBoard exam ki taiyari, desi feel
+Revision RasoiRevision ko roz ki aadat banana
+Notebook NookEnglish naam, chhota aur pyara
+Anjali Ma'am ScienceTeacher ka naam + subject
+
+Udaharan ke liye; availability check nahi ki gayi.
+
+Dhyaan dijiye, upar ke naamon me exam ka acronym (NEET, JEE, UPSC) sabse aage akela nahi hai. Akela acronym official exam body jaisa lag sakta hai aur aapko ek hi exam se baandh deta hai. Exam ka naam chahiye to apne shabd ke baad likhiye ya tagline me daaliye, jaise "Koshika Classes, NEET Biology".
+
+
+
+
+
+
+## Hindi, Sanskrit aur English me coaching naam (कोचिंग सेंटर नाम English)
+
+Agar aap exam se zyada naam ka andaaz (Hindi, Sanskrit ya English) pehle tay karna chahte hain, to ye 24 naam teen style me hain. Hindi naam chhote shahar aur Hindi medium parents ko apnapan dete hain, Sanskrit naam gambhir aur traditional lagte hain, aur English naam poore India aur online batches me aasaani se chalte hain.
+
+### Hindi naam (कोचिंग सेंटर के हिंदी नाम)
+
+NaamKab achha lagega
+
+Seedhi Baat ClassesSaaf samjhaane ka promise
+Pakki TaiyariExam se pehle bharosa
+Roz Ki PracticeDaily practice batch ke liye
+Ghar Jaisi ClassChhote batch, personal dhyan
+Dheere Dheere PakkaKamzor students ke liye
+Samajh Wali PadhaiRatta nahi, samajh
+Sabak Ghar"Sabak" = lesson; Urdu-Hindi mix
+Chalo PadheinBachchon aur parents dono ke liye
+
+Udaharan ke liye; availability check nahi ki gayi.
+
+### Sanskrit naam
+
+NaamKab achha lagega
+
+Medha Marg"Medha" = buddhi, "marg" = rasta
+Dhee Kaksha"Dhee" = buddhi; bahut chhota
+Abhyas YatraPractice ka safar
+Ekagra Shala"Ekagra" = focus; competitive exams ke liye
+Nirantar Notes"Nirantar" = lagatar; notes aur tests
+Pragya Pankti"Pragya" = samajh, "pankti" = line
+Buddhi BodhGyaan aur samajh
+Chintan ChakraUPSC aur essay ke liye soch ka chakra
+
+Udaharan ke liye; availability check nahi ki gayi.
+
+### English naam (कोचिंग सेंटर नाम English)
+
+NaamKab achha lagega
+
+Clear Concept LabConcept-first padhai
+Steady Steps AcademyDheere aur pakki progress
+Next Chapter ClassesHar level ke liye fit
+Blue Notebook AcademyEk yaad rehne wali image
+Small Batch StudioChhote batch ka promise, sach hona chahiye
+Chalk & ClarityBlackboard + clarity
+Daily Doubt DeskDoubt solving batch
+Margin Notes AcademyShort notes aur revision
+
+Udaharan ke liye; availability check nahi ki gayi.
+
+### Skill classes ke liye naam
+
+NaamKiske liye
+
+Bol Chaal EnglishSpoken English
+Sentence SangatSpoken English, group practice
+Logic LadooCoding bachchon ke liye
+Code Ki ClassCoding, Hinglish learners
+Saans StudioYoga aur pranayam
+Pratah Yoga KakshaSubah ka yoga batch
+Taal ToliTabla aur rhythm
+Sargam SitaraVocal music
+
+Udaharan ke liye; availability check nahi ki gayi.
+
+Ek chhota test: naam ko phone par ek baar boliye aur saamne wale se WhatsApp par type karwaiye. Agar spelling poochhni pade ya teen alag spelling aayein, to woh naam online students kho dega, kyunki log wahi type karte hain jo unhone suna.
+
+
+
+
+
+
+## Naam final karne se pehle 3 official checks
+
+Shortlist ke top 3-5 naamon ko teen jagah check kijiye: domain registrar, IP India ki trade mark search, aur Google Business Profile ke naam rules. Saath me Instagram, YouTube aur Play Store par ek search kar lijiye. Yeh ek shaam ka kaam hai, aur isse poster chhapne ke baad naam badalne ki naubat nahi aati.
+
+
+Paanch checks, har shortlisted naam ke liye. Logos unke maalikon ke hain.
+
+
+### 1. Domain availability
+
+Kisi bhi domain registrar par naam search kijiye. India ke students ke liye .in, aur bahar bhi padhaana ho to .com, bina hyphen aur number ke. Domain aam taur par saal ka lagbhag ₹600-1,200 padta hai aur har saal renew hota hai. Ending, renewal aur privacy par coaching institute ke liye domain name wali guide detail me hai.
+
+### 2. IP India par trade mark search
+
+IP India (Controller General of Patents, Designs and Trade Marks ka office) apni website par "Search Existing Trademarks" ke neeche public trade mark search deta hai.1 Wahaan apna exact naam aur milti-julti spellings search kijiye. Education aur training services Nice Classification ki Class 41 me aati hain, jisme "Education; providing of training" likha hai.3 Class 41 me same ya milta naam mile, to doosra naam chuniye.
+
+IP India ki apni basics guide un marks ki list deti hai jo refuse ho sakte hain: generic ya sirf describe karne wale shabd, logon ko confuse karne wale marks, aur pehle se registered mark se "identical or deceptively similar" naam.2 Search portal kabhi kabhi slow hota hai; check chhodne ke bajaay baad me dobara try kijiye. Yeh legal salah nahi hai; naam aapke business ke liye zaroori ho to trade mark agent ya vakil se baat kijiye.
+
+### 3. Google Business Profile ke naam rules
+
+Local students Google Maps par coaching dhundhte hain, aur wahaan naam ke rules sakht hain. Google ki guidelines kehti hain ki naam aapke business ka "real-world name" hona chahiye, jaisa board, website aur stationery par hai, aur naam me "unnecessary information" daalna allowed nahi hai; aisa karne par profile suspend ho sakta hai.4 Google ke udaharan me tagline, phone number, service details aur location details hatane ko kaha gaya hai.
+
+Google profile me galatSahi
+
+Koshika Classes - Best NEET Coaching in PatnaKoshika Classes
+Ganit Gati SSC Coaching 98xxxxxx00Ganit Gati
+Padhai Pitara (Near Bus Stand) Class 9-12Padhai Pitara
+
+Udaharan; Google Business Profile guidelines ke hisaab se.
+
+Matlab: agar aap chahte hain ki Google par naam me "NEET" dikhe, to woh aapke asli naam ka hissa hona chahiye, board aur website par bhi. Isliye naam chunte waqt hi tay kar lijiye. Profile set up karne ke steps coaching centre ke liye Google Business Profile me hain.
+
+### Saath me: Instagram, YouTube aur Play Store
+
+Instagram aur YouTube par ek hi handle (jaise @kalankaksha) chahiye, taaki student ek baar naam sun kar har app par aapko dhundh le. Play Store par bhi naam search kijiye. Google Play ki impersonation policy aise apps allow nahi karti jo kisi doosre developer, company ya app ki nakal karke users ko "mislead" karein.5
+
+Question educators ask
+
+
+
+### Kya padhaana shuru karne se pehle trade mark register karna zaroori hai?
+
+Nahi. Bahut se educators bina registered naam ke saalon padhaate hain. Registration se kanooni suraksha zyada saaf hoti hai, aur IP India un naamon ke liye bhi application leta hai jo abhi use hone wale hain. Agar naam aapke business ki pehchaan banne wala hai, to trade mark agent ya vakil se salah lijiye; yeh guide legal advice nahi hai.
+
+
+
+
+
+
+
+## Kaunse naam bilkul nahi rakhne chahiye?
+
+Aisa naam mat rakhiye jo result ka vaada kare, sarkari sanstha jaisa lage, kisi bade brand se mile, ya jiski spelling koi type na kar paaye. Aise naam students ko gumraah karte hain, trade mark ya app ke roop me reject ho sakte hain, aur coaching ke advertising rules me notice la sakte hain.
+
+- Result ka vaada. "100% Selection Classes" ya "Guaranteed Rank Academy" har poster aur ad me ek claim ban jaata hai. 2024 me Central Consumer Protection Authority ne coaching ke misleading advertisements par guidelines jaari ki thi, jisme selection aur rank ke jhoothe daave shaamil hain. Kya cover hota hai, coaching centre ke naye rules me padhiye.
+
+- Sarkari jaisa naam. "Rashtriya", "Bharat Sarkar", "Board" jaise shabd aur logo me national emblem mat lagaiye. IP India Emblems and Names (Prevention of Improper Use) Act, 1950 ke tahat prohibited marks refuse karta hai.2
+
+- Bade brand se milta naam. Kisi mashhoor coaching brand se ek akshar ka farak shuru me kuch clicks la sakta hai, phir legal notice ya reject hua app.
+
+- City aur saal. "Indore SSC 2027 Batch" batch ka naam hai, coaching ka nahi.
+
+- Ajeeb spelling. "Gyaan" ko "Gyyan" ya double letters wali spelling har us student ko kho deti hai jo naam sun kar type karta hai.
+
+Naam woh ek daava hai jo aap har jagah dohraate hain. Jo baat footnote ke bina sach na ho, woh naam me nahi honi chahiye.
+
+
+
+
+
+
+## Coaching ka naam kaise chune: 7 steps
+
+Likhiye aap kya aur kise padhaate hain, 5 formulas se 20 naam banaiye, chhe teston se 5 bachaiye, students ko sunaiye, teen official checks kijiye, aur jeetne wala naam usi din har jagah secure kar lijiye. Logo design check ke baad karwaiye, pehle nahi.
+
+- Likhiye aap kya aur kise padhaate hainSubject ya exam, students ki class aur medium, aur kya aap sirf local padhaayenge ya online poore India me.
+
+- 5 formulas se 20 naam banaiyeTeacher ka naam + subject, subject ka shabd + Hindi/Sanskrit shabd, outcome, anokha shabd + tagline, aur padhaane ka tareeka. Abhi kisi ko reject mat kijiye.
+
+- Chhe teston se 5 naam bachaiyeChhota, bolne me aasaan, subject batane wala, domain aur handle par khaali, city ya saal se bandha nahi, aur koi jhootha vaada nahi.
+
+- 10 students ko sunaiyeNaam ek baar boliye aur WhatsApp par type karwaiye. Jo galat likha jaaye ya agle din yaad na rahe, use hata dijiye.
+
+- Domain aur trade mark check kijiyeRegistrar par .in ya .com dekhiye, phir IP India ki trade mark search me exact naam aur milti spellings, khaas kar Class 41 me.
+
+- Google, Instagram, YouTube aur Play Store dekhiyeGoogle Business Profile ke rule ke hisaab se naam board par likhe naam jaisa ho, aur handles aur app naam par education me koi takraav na ho.
+
+- Usi din secure kijiyeDomain register kijiye, handles claim kijiye aur academy me naam, logo aur colours set kijiye, taaki beech me koi aur naam na le le.
+
+
+
+
+
+
+
+## Naam se apni academy tak: AllCoaching par kya hota hai
+
+AllCoaching par aapka chuna hua naam kuch clicks me academy ban jaata hai: sign-up par free <handle>.allcoaching.in address, har plan par apna domain free me connect, studio me logo aur colours, aur aapke naam aur icon wala apna Android app. Students ko aapka naam dikhta hai, hamara nahi.
+
+
+Apna Android app: icon ke neeche aapki academy ka naam, aur app aapke apne Google Play Console account par publish hota hai.
+
+Studio me app ke "Name under the icon" field me 30 akshar tak ki jagah hai, aur wahi shuru me Play Store title bhi banta hai. Yeh ek aur wajah hai ki naam chhota rakhiye: "Koshika Classes" poora dikhega, "Koshika NEET Biology Classes Patna" kat jaayega. Own branding me brand name, logo, favicon, slogan aur colours set hote hain, aur wahi brand website, course pages aur app me chalta hai.
+
+
+Apna domain: registrar par dikhaye gaye DNS records daaliye, academy usi domain par live ho jaati hai.
+
+Plan kaunsa? Shuruaat me, jab saal ki bikri lagbhag ₹4 lakh se kam ho, yearly Starter ₹6,999/saal + 10% per sale aam taur par sabse kam padta hai; bikri badhne par monthly plan (₹3,999/mahina se, 0% commission) zyada bachata hai (illustrative, GST aur gateway charges se pehle). Apna iOS app Growth aur Pro par milta hai, plan par 30 din ke baad. Har plan 7 din free trial se shuru hota hai, card nahi chahiye. Raasta wahi hai: sign up, plan chuniye, course upload kijiye, domain connect kijiye aur bechna shuru kijiye.
+
+AllCoaching kab fit nahi hai: agar aapko sirf offline mohalla tuition chalani hai aur online kuch nahi bechna, to naam, signboard aur Google Business Profile kaafi hai. Aur koi bhi platform students laakar nahi deta; marketplace listing sirf ek extra jagah hai.
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+
+## Pehle se naam hai? Kab rakhein, kab badlein
+
+Agar log aapko pehle se usi naam se dhundhte hain aur woh koi jhootha vaada nahi karta, to naam mat badliye; badliye sirf tab jab naam result ka vaada kare, kisi aur ke brand se takraaye, ya online dhundha hi na ja sake. Jaana-pehchaana naam naye chamakdaar naam se zyada keemti hai.
+
+Naam badlein to kuch mahine purana naam bhi dikhaiye, jaise bio me "Koshika Classes (pehle Sharma Biology Classes)", aur purane domain ko naye par redirect kijiye. AllCoaching par Own branding me naam aur logo badal sakte hain aur naya domain connect kar sakte hain; pehle se publish app me naya naam store review ke baad app update se aata hai.
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Brand naam
+Woh naam jisse students aapki coaching ko jaante hain, aur jo website, app, social profiles aur ads par ek jaisa dikhta hai.
+Domain name
+Aapki website ka address, jaise youracademy.in, jo domain registrar se khareeda jaata hai aur har saal renew hota hai.
+Handle
+Social platform par aapka username, jaise Instagram ya YouTube par @youracademy.
+Trade mark
+Naam ya logo jaisa nishaan jo ek ki services ko doosron se alag pehchaan deta hai; India me IP India ke Trade Marks Registry me register hota hai.
+Class 41
+Nice Classification ki woh class jisme education, training, entertainment, sporting aur cultural services aati hain; coaching naam aam taur par isi me search aur register hote hain.
+Google Business Profile
+Google Search aur Maps par aapki coaching ki free listing, jisme naam, address, timing aur reviews hote hain.
+Tagline
+Naam ke saath ek chhoti line jo batati hai aap kya padhaate hain, jaise "NEET Biology, Hindi aur English me".
+Impersonation
+Aisa naam, icon ya listing jo jhootha ishara de ki aap kisi aur vyakti, company ya sarkari sanstha se jude hain; app stores ise allow nahi karte.
+
+
+
+
+
+
+## Frequently asked questions
+
+Coaching ka naam kya rakhe ki students ko yaad rahe?2-3 shabdon ka naam rakhiye jo Hindi aur English dono me bolne aur type karne me aasaan ho aur subject ka ishara de, jaise Koshika Classes (biology) ya Ganit Gati (maths). Use ek baar phone par boliye; agar sunne wala bina spelling poochhe type kar le, to naam yaad rehne layak hai.
+
+बेस्ट कोचिंग सेंटर नाम लिस्ट कहाँ मिलेगी?Is guide me exam ke hisaab se 30 naam (NEET, JEE, UPSC, SSC, board classes), Hindi, Sanskrit aur English style me 24 naam, aur skill classes ke 8 naam hain. Ye udaharan hain; jo naam pasand aaye, use domain, IP India trade mark search aur Google par check karke hi use kijiye.
+
+कोचिंग सेंटर का नाम English में क्या रखें?Chhota, saaf English naam rakhiye jo padhaane ka tareeka ya fayda bataye, jaise Clear Concept Lab, Next Chapter Classes ya Daily Doubt Desk. English naam online aur poore India ke students ke liye achha chalta hai; tagline me apna subject ya exam zaroor likhiye.
+
+Meri coaching Hindi medium hai, kya Hindi ya Sanskrit naam rakhna theek hai?Haan, Hindi aur Sanskrit naam Hindi medium parents aur students ko apnapan dete hain, jaise Medha Marg ya Tark Tantra. Bas aisa shabd chuniye jiski English letters me ek hi spelling ho, taaki log Google aur YouTube par aapko dhundh sakein.
+
+Kya coaching naam me NEET, JEE ya UPSC likh sakte hain?Likh sakte hain, par exam ka acronym akela sabse aage mat rakhiye, kyunki woh official exam body jaisa lag sakta hai aur aapko ek exam se baandh deta hai. Apne shabd ke baad likhiye ya tagline me daaliye, jaise Koshika Classes, NEET Biology.
+
+Coaching ka naam pehle se kisi ne rakha hai, kaise pata kare?Paanch jagah dekhiye: domain registrar par .in ya .com, IP India ki public trade mark search (Class 41 education ke liye), Instagram aur YouTube handle, Google Play Store, aur Google par naam quotes me. Education me same ya milta naam mile to doosra naam chuniye.
+
+Kya coaching naam ka trademark register karna zaroori hai?Padhaana shuru karne ke liye zaroori nahi, par registration se kanooni suraksha zyada saaf hoti hai. Education services Class 41 me aati hain aur IP India use hone wale naamon ke liye bhi application leta hai. Apne case ke liye trade mark agent ya vakil se salah lijiye.
+
+Google Business Profile me coaching naam ke saath Best NEET Coaching likh sakte hain?Nahi. Google ki guidelines ke hisaab se naam wahi hona chahiye jo board, website aur stationery par hai, aur tagline, location ya service details jaisi extra jaankari allowed nahi; aisa karne par profile suspend ho sakta hai. City address me jaati hai, naam me nahi.
+
+AllCoaching par academy ka naam baad me badal sakte hain?Haan. Studio me Own branding me naam, logo aur colours badal sakte hain aur naya domain connect kar sakte hain. Agar app pehle se publish hai, to naya naam store review paas hone ke baad app update se aata hai.
+
+
+
+
+
+
+## Sources
+
+
+- IP India (Office of the Controller General of Patents, Designs and Trade Marks), "Search Existing Trademarks", public search: tmrsearch.ipindia.gov.in, listed on ipindia.gov.in, checked 5 Dec 2026.
+
+- IP India, "Basics of Trademarks", ipindia.gov.in, checked 5 Dec 2026.
+
+- WIPO, "Nice Classification: Class 41", nclpub.wipo.int, checked 5 Dec 2026.
+
+- Google Business Profile Help, "Guidelines for representing your business on Google", support.google.com/business, checked 5 Dec 2026.
+
+- Google Play Console Help, "Impersonation", support.google.com/googleplay, checked 5 Dec 2026.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. AllCoaching par har educator sign-up ke doosre step me apni academy ka naam likhta hai, aur wahi naam turant uska web address ban jaata hai, isliye yeh guide usi anubhav se likhi gayi hai. Trade mark, Google aur Play Store ke rules unke official pages se link hain. Naam udaharan hain aur unki availability check nahi ki gayi.
+
+---
+
+# Coaching Par GST Kitna Lagta Hai? 18%, SAC 999293, Limit
+
+**Source:** https://allcoaching.in/blogs/hinglish/coaching-par-gst-kitna-lagta-hai  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Coaching fees par GST kitna lagta hai? 18% GST, SAC code 999293, registration ₹20 lakh se (4 states me ₹10 lakh), invoice me kya likhein aur online course ka GST.
+
+Amit RatanUpdated 5 Dec 2026 · 15 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+Coaching fees par 18% GST lagta hai (9% CGST + 9% SGST, ya doosre state ke student par 18% IGST), aur coaching ka SAC code 999293 (Commercial training and coaching services) hai.1 GST registration tab zaroori hota hai jab poore PAN ka saal ka aggregate turnover ₹20 lakh se upar jaaye; Manipur, Mizoram, Nagaland aur Tripura me yeh limit ₹10 lakh hai.2 Is limit se neeche aap GST na lein, ya input credit ke liye voluntary registration lein, yeh CA ke saath tay kijiye.
+
+Private coaching ko GST law me "educational institution" wali chhoot nahi milti, kyunki woh kanoon se recognised degree ya qualification nahi deti. AllCoaching ke plans par bhi 18% GST lagta hai (yearly Starter ₹6,999 + 10% per sale se, 7 din free trial); registered institute aam taur par uska input tax credit le sakta hai. AllCoaching aapka GST return file nahi karta. Yeh tax advice nahi hai; apne case ke liye CA se poochhiye.
+
+
+
+
+
+
+## Key takeaways
+
+
+- Rate 18% hai: coaching "Education services" heading 9992 me aati hai, 18% (9% Central + 9% State). September 2025 ke GST rate badlaav me coaching ka rate nahi badla.
+
+- SAC code 999293: Commercial training and coaching services. Classroom ho ya online, certificate de ya na de, coaching isi code me jaati hai.
+
+- Registration ₹20 lakh se upar: services ke liye aggregate turnover ₹20 lakh (Manipur, Mizoram, Nagaland, Tripura me ₹10 lakh). Turnover poore PAN ka judta hai, sab branches milakar.
+
+- Coaching ko chhoot nahi: official GST flyer saaf kehta hai ki private coaching centres educational institution nahi maane jaate.
+
+- Online course doosre states me bechne par: ₹20 lakh se kam turnover wale inter-state service supplier ko registration se chhoot hai. Registered hon to doosre state ke student par IGST.
+
+- Invoice me SAC, GSTIN, rate aur tax alag: service ka invoice supply ke 30 din ke andar; ₹50,000 ya zyada ke bill par unregistered student ka naam-pata aur state bhi.
+
+
+
+
+
+
+
+## Coaching fees par GST kitna lagta hai?
+
+Coaching fees par 18% GST lagta hai. Official GST flyer "GST on Education Services" ke hisaab se education services heading 9992 me hain aur unka rate 18% (9% Central Tax + 9% State Tax) hai, Notification No. 11/2017-Central Tax (Rate) ke Serial No. 30 ke tahat.1 Agar student doosre state ka hai, to CGST + SGST ki jagah 18% IGST lagta hai.
+
+Log poochhte hain ki 2025 ke "GST 2.0" me kya rate kam hua. Jawab hai nahi: 22 September 2025 ke rate badlaav me 12% aur 28% slab hataaye gaye, par coaching 18% standard slab me hi rahi.5
+
+Udaharan (illustrative)Fees + GST alagFees me GST shaamil
+
+Course fees₹10,000₹10,000
+Aapki asli kamaai₹10,000₹8,475
+GST (18%)₹1,800₹1,525
+Student kitna deta hai₹11,800₹10,000
+
+Udaharan: register hone ke baad fees wahi rakhi to GST aapki kamaai se katega. Pehle tay kijiye ki fees "+ GST" likhenge ya "GST shaamil".
+
+Yeh faisla registration ke din hi likhit me kar lijiye. Fees kaise tay karein, iske liye online coaching course price kaise decide kare padhiye.
+
+
+
+
+
+
+## Aapki situation me GST ka kya matlab hai?
+
+GST ka sawal har coaching ke liye ek jaisa nahi; turnover, state aur kharchon par jawab badalta hai. Neeche ki table official GST sources aur hamari English guide par based hai. Apne case ke liye CA se confirm kijiye.
+
+Aapki situationAam taur par kya hota hai
+
+Ghar par tuition, saal ki fees ₹8 lakh₹20 lakh se neeche, to registration zaroori nahi aur GST nahi lena. Sab income ka record phir bhi rakhiye.
+Coaching centre, saal ki fees ₹25 lakhRegistration zaroori, fees par 18% GST, SAC 999293, har fee ka tax invoice, aur GST returns.
+Manipur, Mizoram, Nagaland ya Tripura me coachingServices ke liye registration limit ₹10 lakh hai, ₹20 lakh nahi.
+Online course poore India me, turnover ₹12 lakhInter-state services ke chhote supplier ko ₹20 lakh tak registration se chhoot hai. Har state me registration ki zaroorat nahi.
+Kiraya, ads, software par bada kharcha, turnover ₹20 lakh se kamVoluntary registration se input tax credit mil sakta hai, par phir students se 18% lena padega. CA ke saath hisaab lagaiye.
+Apni building, kam kharcha, turnover ₹50 lakh tak6% composition scheme ek vikalp ho sakta hai: students se tax nahi le sakte aur input credit nahi milta. CA se poochhiye.
+
+Saar: GST Council / CBIC flyers aur AllCoaching ki English GST guide. Tax advice nahi.
+
+
+
+
+
+
+## Coaching ke liye GST registration kab zaroori hai?
+
+Services dene wale ko GST registration tab lena padta hai jab uska poore India ka aggregate turnover saal me ₹20 lakh se upar jaaye; Manipur, Mizoram, Nagaland aur Tripura me yeh limit ₹10 lakh hai.2 Is limit se neeche aap register karne ke liye majboor nahi, par chahein to voluntary registration le sakte hain.
+
+Teen baatein jo coaching owner aksar galat samajhte hain:
+
+- Turnover poore PAN ka judta hai. Ek PAN par teen centre hain, to teeno ki fees milakar ginti hoti hai. Online course, test series aur notes ki bikri bhi isme judti hai.4
+
+- Registration PAN-based aur state-specific hai. Jis state se aap supply karte hain wahan registration; doosre state me physical branch kholi to wahan alag registration chahiye.2
+
+- GSTIN 15 digit ka hota hai aur use centre ke name board par dikhana hota hai.2
+
+Question educators ask
+
+### Meri fees ₹15 lakh hai, kya register karna phir bhi faayde ka hai?
+
+Kabhi-kabhi. Agar aap commercial kiraya, projector, computers, software aur ads par achha-khaasa GST dete hain, to registration se woh input tax credit wapas mil sakta hai. Par phir har student se 18% GST lena hoga aur har mahine return file karna hoga. Saal ka input GST aur students se lene wala tax, dono ka hisaab CA ke saath lagaiye.
+
+Solo online tutor ke liye income tax aur GST dono ka saar GST and income tax for online tutors me hai.
+
+
+
+
+
+
+## Coaching ka SAC code kya hai? 999293 ka matlab
+
+Coaching ka SAC code 999293 hai, jiska naam "Commercial training and coaching services" hai. Yeh heading 9992 (Education services) ke group 99929 (Other education and training services) me aata hai.1
+
+SACServiceCoaching se rishta
+
+9992Education services (heading)Rate 18% isi heading par
+999293Commercial training and coaching servicesNEET, JEE, SSC, banking, tuition, skill classes
+999292Sports and recreation education servicesSports coaching
+999291Cultural education servicesCultural education
+999294Other education and training services n.e.c.Jo kahin aur fit na ho
+
+Source: GST Council / CBIC flyer "GST on Education Services" (Notification No. 11/2017-Central Tax (Rate) ka Annexure).
+
+Invoice par yahi SAC likhna hota hai. Agar aap sports coaching ya koi recognised vocational course bhi chalate hain, to har service ka classification alag ho sakta hai; mixed revenue ho to CA se classification pakka karaiye.
+
+
+
+
+
+
+## Coaching par GST chhoot kyun nahi milti?
+
+GST me chhoot "educational institution" ko milti hai, aur private coaching centre us definition me nahi aata kyunki woh kanoon se recognised qualification nahi deta. Official flyer ke shabdon me, private coaching centres ya doosre unrecognised institutions, chahe khud ko educational institution kahein, GST me educational institution nahi maane jaayenge aur unhe uski chhoot nahi milegi.1
+
+Educational institution ka matlab hai: pre-school se higher secondary tak ki padhai, kanoon se recognised qualification ke curriculum wali padhai (jaise degree), ya approved vocational course. NEET, JEE, UPSC ya SSC ki coaching ka result exam body deti hai, coaching nahi; isliye coaching taxable hai.
+
+Sawal yeh nahi ki aap kitna achha padhate hain. Sawal yeh hai ki aapki di hui qualification kanoon se recognised hai ya nahi.
+
+
+
+
+
+
+## GST invoice me kya-kya likhna zaroori hai?
+
+Registered coaching ko har taxable fee ka tax invoice dena hota hai jisme aapka naam, pata aur GSTIN, invoice number, date, SAC code, taxable value, tax rate aur tax ki rakam alag likhi ho. CBIC ke "Tax Invoice" flyer ke hisaab se rule 46 ki yeh fields (jo lagu hon) zaroori hain:3
+
+- Supplier (aap) ka naam, pata aur GSTIN
+
+- Financial year ke liye unique, lagaataar serial number
+
+- Invoice ki date
+
+- Student registered ho to uska naam, pata aur GSTIN
+
+- Unregistered student aur bill ₹50,000 ya zyada ho to uska naam, pata aur state ka naam aur code
+
+- SAC code (999293) aur service ka description
+
+- Total value aur taxable value (discount ke baad)
+
+- Tax rate aur rakam alag-alag: CGST, SGST ya IGST
+
+- Inter-state supply me place of supply aur state ka naam
+
+- Reverse charge lagu hai ya nahi
+
+- Signature ya digital signature (electronic invoice me signature zaroori nahi)
+
+Services ka invoice service dene se pehle ya baad me, par supply ke 30 din ke andar dena hota hai. Composition scheme wale "bill of supply" dete hain, tax invoice nahi.3 Yeh flyer purana training document hai; rule 46 me samay-samay par badlaav hote hain, isliye latest format CA se confirm kijiye.
+
+
+Sales register: har order invoice number aur amount ke saath, CA ke liye export. Studio preview · sample data.
+
+E-invoicing (IRN wala) sirf ₹5 crore se zyada turnover par aur B2B supplies par lagta hai; students ko di fees aam taur par isse bahar hai.4
+
+
+
+
+
+
+## Online course aur doosre state ke students par GST
+
+Online course par bhi wahi 18% GST aur SAC 999293 lagta hai; farak sirf itna hai ki doosre state ke student par CGST + SGST ki jagah IGST lagta hai. SAC ka description classroom aur online me farak nahi karta.4
+
+- Chhote supplier ko chhoot: inter-state taxable services dene wale jinka poore India ka aggregate turnover ₹20 lakh (4 special states me ₹10 lakh) se zyada nahi, unhe registration se chhoot hai (Notification No. 10/2017-Integrated Tax, 03/2019 se amended).2 Yaani ₹10 lakh ki fees wala online tutor sirf isliye register karne ko majboor nahi ki students doosre states ke hain.
+
+- Har state me registration nahi: registration wahan hota hai jahan se aap supply karte hain; doosre states ke students ko supply IGST se hoti hai.
+
+- Student ka state record kijiye: CBIC Circular No. 242/36/2024-GST ke hisaab se unregistered recipient ko online services ka place of supply record par diye pate ki location se tay hota hai.4 Checkout par student ka state capture hona chahiye.
+
+
+Ek order line by line: student ne kya diya, har katauti, aur bank me kya pahuncha. Studio preview · sample data.
+
+Live, teacher-led online class aur bilkul automatic content (OIDAR) ka classification alag ho sakta hai; advance rulings sirf us applicant par lagu hoti hain. Apni supply ka classification CA se karaiye.
+
+
+
+
+
+
+## Input tax credit aur composition scheme, chhote me
+
+Regular scheme me registered coaching apne kharchon par diya GST (kiraya, software, projector, ads) students se liye GST me se ghata sakti hai; composition scheme me tax 6% hai par na students se tax le sakte hain, na credit milta hai.4
+
+- Input tax credit: tabhi milta hai jab supplier ne aapke GSTIN wala tax invoice diya ho aur use report kiya ho. Har vendor account par apna GSTIN daaliye.
+
+- Reverse charge on rent: 10 October 2024 se registered tenant ko unregistered landlord ke commercial kiraye par GST khud reverse charge me bharna hai; yeh aam taur par credit me wapas milta hai.4
+
+- Composition (6%): pichhle saal turnover ₹50 lakh tak. Apni building, kam kharche wale centre ke liye simple; kiraya, ads aur software wale centre ke liye aksar mehenga.
+
+AllCoaching ke plan par 18% GST lagta hai; registered institute aam taur par uska input tax credit le sakta hai, agar invoice par aapka GSTIN ho. Pura vistaar GST for coaching institutes (English) me hai.
+
+
+
+
+
+
+## Coaching ke liye GST: 7 kadam ka plan
+
+GST ko sambhalne ka sabse aasaan tarika hai: turnover sahi giniye, limit paar ho to register kijiye, fees aur invoice ka format tay kijiye, aur har mahine CA ke saath records milaiye.
+
+- Poora turnover giniyeEk PAN ke neeche sab branches, online course, test series aur notes ki saal ki bikri jodiye. Turnover PAN-wide ginta hai.
+
+- Limit se milaiyeServices ke liye ₹20 lakh, aur Manipur, Mizoram, Nagaland, Tripura me ₹10 lakh. Neeche hain to voluntary registration ka hisaab CA ke saath lagaiye.
+
+- GST portal par registrationPAN, centre ke pate ka proof, bank details aur documents ke saath apply kijiye. Service SAC 999293, rate 18%.
+
+- Regular ya composition chuniyeRegular me 18% lena aur credit lena; composition me 6% (₹50 lakh tak), students se tax nahi aur credit nahi. Dono ka hisaab lagaiye.
+
+- Fees ka format tay kijiyeLikhit me tay kijiye ki fees "+ GST" hai ya "GST shaamil", aur agle batch se pehle students ko bataiye.
+
+- Invoice aur records sahi kijiyeHar fee ka tax invoice SAC, GSTIN, rate aur tax ke saath, 30 din ke andar. Online students ka state checkout par record kijiye.
+
+- Returns file kijiye aur CA se check karaiyeGSTR-1 aur GSTR-3B samay par, aur jahan lagu ho annual return. Scheme, credit aur place of supply CA se confirm karaiye.
+
+
+
+
+Transactions: har order ka payment method, status aur aap tak kya pahuncha. Studio preview · sample data.
+
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+
+## AllCoaching GST me kya karta hai, aur kya nahi
+
+AllCoaching har fee ek proper checkout se leta hai aur har order, settlement aur sales register export karne deta hai; woh aapka GST return file nahi karta aur aapki taraf se GST tax invoice ka zimma nahi leta. Compliance aapki aur aapke CA ki hai.
+
+Payouts Razorpay settlement se aam taur par T+2 din me bank me aate hain, aur har order me platform fee, us par GST aur gateway charge alag dikhte hain, jo CA ke kaam ki cheez hai.
+
+- Saal ki bikri ₹4 lakh se kam: yearly Starter ₹6,999 + 10% per sale aam taur par sabse kam padta hai (illustrative, GST se pehle).
+
+- Bikri ₹4 lakh se zyada: monthly plan (Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month, 0% commission) aam taur par zyada bachata hai.
+
+- AllCoaching aapke liye nahi agar: aap chahte hain ki platform GST filing kare, ya aapko free plan chahiye.
+
+Sab plans + 18% GST, gateway charges alag, 7 din free trial bina card. Coaching chalane ke baaki niyam coaching centre chalane ke niyam me padhiye.
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+SAC 999293
+Services Accounting Code for Commercial training and coaching services, heading 9992 (Education services) ke andar. Coaching ki fees isi code me report hoti hai.
+Aggregate Turnover
+Ek PAN ke neeche poore India ki saal ki sab supplies ka total, exempt supplies samet. Branch-wise nahi, PAN-wide ginta hai.
+GSTIN
+Registration par milne wala 15 digit ka GST number: pehle 2 digit state code, agle 10 PAN.
+CGST, SGST aur IGST
+Apne state ke andar supply par CGST + SGST (9% + 9%), doosre state me supply par IGST (18%).
+Input Tax Credit (ITC)
+Business kharchon par diya GST jo registered taxpayer apne collect kiye GST se ghata sakta hai, agar invoice par uska GSTIN ho.
+Composition Scheme
+₹50 lakh tak turnover wale service provider ke liye 6% ki simple scheme; na customer se tax, na input credit.
+Place of Supply
+Woh state jahan supply maani jaati hai; isi se tay hota hai ki CGST + SGST lagega ya IGST.
+Educational Institution (GST)
+Pre-school se higher secondary, kanoon se recognised qualification ya approved vocational course dene wali sanstha. Private coaching isme nahi aati.
+
+
+
+
+
+
+## Frequently asked questions
+
+कोचिंग पर GST कितना लगता है?Coaching fees par 18% GST lagta hai: apne state ke student par 9% CGST + 9% SGST, doosre state ke student par 18% IGST. Coaching ka SAC code 999293 (Commercial training and coaching services) hai. GST tabhi lena hai jab aap registered hon; services ke liye registration ₹20 lakh turnover se upar zaroori hai. Yeh tax advice nahi hai, CA se confirm kijiye.
+
+Coaching ka SAC code kya hai?Coaching ka SAC code 999293 hai, Commercial training and coaching services. Yeh heading 9992 Education services ke andar aata hai jiska rate 18% hai. Classroom ho ya online, aur certificate de ya na de, coaching isi code me aati hai.
+
+Meri coaching ki fees saal me ₹12 lakh hai, kya GST registration zaroori hai?Aam taur par nahi. Services ke liye registration tab zaroori hai jab poore PAN ka aggregate turnover ₹20 lakh se upar jaaye; Manipur, Mizoram, Nagaland aur Tripura me ₹10 lakh. Dhyan rakhiye ki sab branches, online course aur test series ki bikri milakar ginti hoti hai. Bade kharche hon to voluntary registration ka faayda CA ke saath dekhiye.
+
+Tuition fees par GST lagta hai kya?Haan, agar tuition dene wala registered hai. Private tuition aur coaching GST me educational institution ki chhoot me nahi aate, kyunki woh kanoon se recognised qualification nahi dete. ₹20 lakh se kam turnover wala tutor aam taur par registered nahi hota aur GST nahi leta.
+
+Online course poore India me bechta hoon, kya har state me GST registration chahiye?Nahi. Registration wahan hota hai jahan se aap supply karte hain, aur doosre state ke student ko supply IGST se hoti hai. ₹20 lakh se kam turnover wale inter-state service supplier ko registration se chhoot bhi hai. Checkout par student ka state record kijiye.
+
+Kya coaching par GST 2025 me kam hua?Nahi. 22 September 2025 ke GST rate badlaav me 12% aur 28% slab hataaye gaye, par coaching services 18% standard slab me hi rahi.
+
+Coaching ke GST invoice me kya likhna zaroori hai?Aapka naam, pata aur GSTIN, financial year ka unique serial number, date, SAC 999293, service ka description, taxable value, CGST/SGST ya IGST ka rate aur rakam, aur inter-state supply me place of supply. Unregistered student aur ₹50,000 ya zyada ke bill par student ka naam, pata aur state bhi. Invoice supply ke 30 din ke andar dena hota hai.
+
+Kya coaching ke liye 6% composition scheme le sakte hain?Pichhle saal ₹50 lakh tak turnover wala service provider 6% composition scheme le sakta hai, par woh students se tax nahi le sakta aur koi input tax credit nahi milta. Apni building aur kam kharche wale centre ke liye yeh simple ho sakta hai; kiraya, ads aur software wale centre ke liye aksar mehenga. CA se hisaab karaiye.
+
+Kya AllCoaching mera GST return file karta hai?Nahi. AllCoaching har fee ka checkout, orders, settlement aur sales register export deta hai, jo CA ke kaam aata hai. GST return file karna aur aapki taraf se tax invoice ka zimma AllCoaching ka nahi hai. AllCoaching ke plan par 18% GST lagta hai, jiska credit registered institute aam taur par le sakta hai.
+
+
+
+
+
+
+## Sources
+
+
+- CBEC / GST Council, flyer "GST on Education Services" (heading 9992, SAC 999293, 18% under Serial No. 30 of Notification No. 11/2017-Central Tax (Rate); private coaching centres not educational institutions), gstcouncil.gov.in (PDF), checked 5 Dec 2026.
+
+- CBIC / GST Council, flyer "Registration under GST Law" (₹20 lakh for services, ₹10 lakh in Manipur, Mizoram, Nagaland and Tripura; inter-state service exemption under Notification No. 10/2017-Integrated Tax as amended by 03/2019; PAN-based, state-specific registration), gstcouncil.gov.in (PDF), checked 5 Dec 2026.
+
+- CBIC / GST Council, flyer "Tax Invoice and other such instruments in GST" (rule 46 fields, ₹50,000 rule for unregistered recipients, 30 days for services, bill of supply for composition), gstcouncil.gov.in (PDF), checked 5 Dec 2026.
+
+- AllCoaching, "SAC Code 999293 for Coaching: 18% GST, Rules and ITC" (aggregate turnover, Circular No. 242/36/2024-GST, Notification No. 09/2024-Central Tax (Rate) on rent, Notification No. 02/2019-Central Tax (Rate) composition, e-invoicing threshold; with official sources), allcoaching.in/blog/gst-for-coaching-institutes-india.
+
+- GST Council, 56th meeting decisions on rate rationalisation, implemented 22 September 2025, gstcouncil.gov.in.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. GST rate, SAC code, thresholds and invoice fields are checked against official GST Council / CBIC flyers on 5 Dec 2026. This is general information, not tax advice.
+
+---
+
+# Online Class Kaise Kare Mobile Se: Teacher Guide 2026
+
+**Source:** https://allcoaching.in/blogs/hinglish/online-class-kaise-le-mobile-se  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Online class kaise kare mobile se? ऑनलाइन क्लास कैसे करें: YouTube Live, Zoom, Google Meet ki official limits, phone setup, students ko kya chahiye, aur apna app kab.
+
+Amit RatanUpdated 5 Dec 2026 · 15 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+Mobile se online class lene ke liye phone ko stand par rakhiye, earphone ka mic lagaiye, light saamne rakhiye, aur class ke type ke hisaab se app chuniye: free open class ke liye YouTube Live, 1 ghante tak ke chhote batch ke liye Google Meet, aur two-way 40 minute ki class ke liye Zoom ka free version. YouTube par mobile se live jaane ke liye channel par kam se kam 50 subscribers aur verification chahiye; Google Meet ki free group call 1 ghante par aur Zoom ki free meeting 40 minute par band hoti hai, dono me 100 log tak. Students ko sirf smartphone, internet aur class ka link chahiye.
+
+Jab paid batch me 20-30 se zyada students ho jaayein, fees, link sharing, attendance aur recording ka kaam haath se sambhalna mushkil hota hai. Tab apne naam ke app me live class lijiye: AllCoaching ke har plan me YouTube Live aur Zoom se unlimited live classes hain, aur built-in live room ke ghante plan ke hisaab se (monthly Starter 20 ghante, Growth 50, Pro 90 har mahine). Agar aapki classes free aur public hain, to YouTube akela kaafi hai, aur koi platform students laakar nahi deta.
+
+
+
+
+
+
+## Key takeaways
+
+
+- Phone se live class ke liye mehnga setup nahi chahiye: ek stand, earphone ka mic, saamne se light, charger aur achha Wi-Fi ya 4G/5G.
+
+- YouTube Live mobile se: 50 subscribers, channel verification aur pehli baar 24 ghante tak intezaar; 1,000 se kam subscribers par YouTube viewers limit kar sakta hai. Unlisted link koi bhi aage share kar sakta hai.
+
+- Google Meet free: 100 log tak, 3 ya zyada logon ki meeting 1 ghante tak; recording sirf kuch paid plans par.
+
+- Zoom free (Basic): 100 log tak, har meeting 40 minute tak; two-way class aur haath uthaane ke liye achha.
+
+- Students ko sirf smartphone, data aur link chahiye; Meet ya Zoom ke liye unka app, YouTube ke liye YouTube app.
+
+- Paid batch bade hone par apne app ka live room lijiye: sirf paid students join karte hain, recording class ke saath save hoti hai, aur class course ke andar rehti hai; AllCoaching par 7 din free trial, card nahi chahiye.
+
+
+
+
+
+
+
+## Aapki class ke liye kaunsa app sahi hai?
+
+Sahi app aapki class ke type se tay hota hai: free aur sabke liye, chhota tuition batch, ya paid batch jisme sirf fees dene wale students aayein. Neeche apni situation dhundhiye.
+
+Aapki situationKya lijiyeKyun
+
+Free demo ya doubt class, zyada se zyada log dekheinYouTube LiveUnlimited viewers, recording channel par rehti hai; mobile se live ke liye 50 subscribers chahiye
+5-30 bachchon ka tuition batch, class 1 ghante takGoogle Meet (free)100 log tak, 3+ logon ki meeting 1 ghante tak
+Bachche bolkar sawal poochhein, haath uthayein, class 40 minuteZoom (free)Two-way class, 100 log tak, 40 minute ki limit
+Paid batch, 20-30 se zyada students, recording aur attendance chahiyeApna app + built-in live room ya studio se YouTube Live/ZoomSirf paid students join karte hain, class course ke andar, fees aur access apne aap
+Sirf 2-4 bachcheWhatsApp video call ya MeetPlatform ki abhi zaroorat nahi
+
+Limits 5 Dec 2026 ko official help pages se check ki gayi; apps inhe badal sakte hain.
+
+Hum bahut se teachers ko dekhte hain jo pehle din se "best app" dhundhte rehte hain aur class shuru hi nahi karte. Pehli class Meet ya YouTube par le lijiye; tool badalna baad me aasaan hai, students ka bharosa banana mushkil.
+
+
+
+
+
+
+## YouTube Live se online class kaise le (mobile se)
+
+YouTube app me neeche Create icon dabaiye, "Live" chuniye, title aur privacy bhariye aur "Go live" dabaiye; par mobile se live ke liye channel par kam se kam 50 subscribers, verified channel aur pichhle 90 din me koi live streaming restriction nahi honi chahiye. Pehli baar live streaming on karne par 24 ghante tak intezaar karna pad sakta hai, isliye ek din pehle setup kar lijiye.1
+
+YouTube Help yeh bhi kehta hai ki 1,000 se kam subscribers wale channel ke mobile live stream par YouTube viewers ki sankhya limit kar sakta hai. Phone Android 8.0 ya usse naya, ya iPhone hona chahiye.1
+
+### Paid class ke liye YouTube ki dikkat
+
+Bahut se teachers paid batch ke liye live ko "Unlisted" karke link WhatsApp group me bhejte hain. Par YouTube Help saaf kehta hai ki unlisted video "anyone with the link" dekh aur share kar sakta hai, aur link aage reshare bhi ho sakta hai.2 Matlab ek student ne link kisi aur group me daal diya, to bina fees ke log class dekh lenge. Free classes ke liye YouTube best hai; paid ke liye nahi.
+
+Free class aur paid class ka farak samajhne ke liye YouTube Live vs Zoom wali guide bhi dekhiye.
+
+
+
+
+
+
+## Google Meet aur Zoom se class kaise le, aur unki limits
+
+Google Meet ya Zoom app me nayi meeting banaiye, link WhatsApp group me bhejiye, aur time par join kijiye; dono ke free version me 100 log tak aa sakte hain, par Meet ki group meeting 1 ghante par aur Zoom ki free meeting 40 minute par band ho jaati hai. Chhote tuition batch ke liye yeh kaafi hai.
+
+Google Meet (personal account, free)Zoom (Basic, free)
+
+Kitne log100 tak3100 tak5
+Time limit1-on-1: 24 ghante; 3 ya zyada log: 1 ghanta3Har meeting 40 minute5
+RecordingKuch Workspace aur Google One plans par; computer ya Android se4Is guide me check nahi kiya; Zoom ke plan page par dekhiye
+Kisne pay kiya, pata chalega?Nahi, link jiske paas hai woh maang sakta haiNahi, link aur passcode aage share ho sakte hain
+
+Official help pages, 5 Dec 2026 ko check. Limits badal sakti hain; class se pehle ek baar dekh lijiye.
+
+Meet par 50 minute par sabko chime aur message aata hai ki meeting khatam hone wali hai, isliye 1 ghante ki class ko 50-55 minute ki rakhiye. Zoom ki 40 minute ki limit me 35 minute padhaai aur 5 minute doubts ka plan banaiye, ya class do hisson me lijiye.
+
+Question educators ask
+
+
+
+### Kya Zoom ya Meet se paid class le sakte hain?
+
+Haan, class ke liye dono theek hain. Dikkat class ke aas-paas ke kaam me hai: har class se pehle dekhna kisne fees di, link sirf unhe bhejna, attendance screenshot se lena, aur recording alag se share karna. Jab yeh kaam har hafte ghanton lene lage, tab apne app par shift karne ka time hai.
+
+
+
+
+
+
+
+## Phone se class ka simple setup
+
+Phone ko stand par aankh ki height par rakhiye, wired earphone ya clip-on mic lagaiye, khidki ya light apne saamne rakhiye (peeche nahi), charger lagaiye, notifications band kijiye aur Wi-Fi ya strong 4G/5G se judiye. Bas itna setup ek saaf class ke liye kaafi hai.
+
+- Stand ya tripod. Haath me phone pakadkar padhaane se video hilta hai. Ek saste stand se dono haath board ya copy ke liye free rehte hain.
+
+- Awaaz pehle, video baad me. Students dhundhla video bardasht kar lete hain, kharab awaaz nahi. Mic wala earphone pehla kharcha hona chahiye.
+
+- Light. Khidki saamne ho to chehra saaf dikhta hai; peeche ho to aap kaale saaye jaise dikhenge.
+
+- Likhkar samjhana. Peeche whiteboard rakhiye, ya phone ko copy ke upar is tarah rakhiye ki kaagaz dikhe. Zoom aur Meet me phone ki screen share karke PDF ya notes bhi dikha sakte hain.
+
+- Do Not Disturb. Class ke beech call ya notification aaye to stream ruk sakti hai ya awaaz kat sakti hai. Do Not Disturb on kijiye.
+
+- Charger aur data. Live video battery aur data dono jaldi khaata hai. Phone charger par rakhiye aur jahan ho sake Wi-Fi use kijiye.
+
+### Students ko kya chahiye?
+
+Students ko bas ek smartphone, internet (data ya Wi-Fi) aur class ka link chahiye. YouTube class ke liye YouTube app, Meet ya Zoom ke liye unka app install hona chahiye. Earphone lagane se unhe awaaz saaf aati hai aur ghar ka shor class me nahi aata. Pehli class se pehle ek chhota message bhejiye: app install kar lo, class se 5 minute pehle link khol lo, aur mic mute rakho jab tak sawal na ho.
+
+
+
+
+
+
+## Mobile se pehli online class: 7 steps
+
+Class ka type tay kijiye, app chuniye, phone set kijiye, ek student ke saath test kijiye, link pehle bhejiye, class lijiye, aur baad me recording aur notes share kijiye. Pehli class ke liye ek hafta kaafi hai.
+
+- Class ka type tay kijiyeFree aur sabke liye (demo, doubt), chhota tuition batch, ya paid batch jisme sirf fees dene wale aayein.
+
+- App chuniyeFree open class ke liye YouTube Live (mobile se 50 subscribers chahiye), 1 ghante tak ke batch ke liye Google Meet, two-way 40 minute ke liye Zoom, ya bade paid batch ke liye apna app.
+
+- Phone set kijiyeStand par aankh ki height, earphone ya clip-on mic, saamne se light, charger, Do Not Disturb aur Wi-Fi ya strong 4G/5G.
+
+- Ek student ke saath test kijiyeEk din pehle 10 minute ki test class lijiye: awaaz, light aur board ya copy saaf dikh rahe hain ya nahi.
+
+- Link aur time pehle bhejiyeClass ka link aur time WhatsApp par ek din pehle bhejiye, saath me app install karne aur 5 minute pehle join karne ka message.
+
+- Class lijiyeTime par shuru kijiye, limit ke andar padhaaiye, har 10-15 minute me chat ke sawal lijiye aur aakhir me homework dijiye.
+
+- Recording aur notes share kijiyeRecording aur PDF notes students ko dijiye; jab paid students badhein, class apne app ke live room par le jaaiye.
+
+
+
+
+
+
+
+## Kab apne app ke built-in live room par jaana chahiye?
+
+Jab paid students 20-30 se zyada ho jaayein aur har hafte fees check karne, link bhejne, attendance lene aur recording share karne me ghante lagne lagein, tab apne naam ke app me live class lijiye. Wahaan sirf course khareedne wale students class me aate hain, aur class course ke saath rehti hai.
+
+
+Live class schedule karna: YouTube, built-in classroom ya Zoom, aur kaun dekh sakta hai. Studio preview, sample data.
+
+AllCoaching ke studio me "New live class" banate waqt teen jagah chun sakte hain: aapka YouTube channel, AllCoaching ka built-in room (recorded, sirf aapke students ke liye), ya Zoom (two-way). "How you'll stream" me "My phone" bhi hai: code scan kijiye aur phone ke camera se stream kijiye. "Who can watch" me Everyone (sabke liye, batch bharne ke liye) ya One course (sirf us course ke students) chuniye, aur built-in room ki recording apne aap class ke saath save hoti hai. Har plan me YouTube Live aur Zoom se live classes unlimited hain.
+
+Neeche studio ka asli tutorial hai jisme live class banana aur lena dikhaya gaya hai:
+
+Studio se live class kaise lete hain (Hindi, with an English audio track)
+
+
+Student ke liye ek hi app: course khareedna, live class join karna aur notes padhna. Demo academy ke saath dikhaya gaya.
+
+
+### Kaunsa plan, aapki class ke hisaab se
+
+Aapki classPlan ka sujhaavKyun
+
+Hafte me 1-2 doubt class built-in room me, baaki YouTube Live/Zoom par; bikri shuruYearly Starter: ₹6,999/saal + 10% per saleBuilt-in room 5 ghante/mahina; YouTube/Zoom unlimited
+Hafte me 4-5 ek ghante ki class built-in room meMonthly Starter: ₹3,999/mahina, 0% commissionBuilt-in room 20 ghante/mahina
+Roz 1-2 ghante built-in room me, team ke saathMonthly Growth: ₹5,999/mahinaBuilt-in room 50 ghante/mahina, iOS app 30 din baad
+Kai batch, bahut zyada live ghante, 4KMonthly Pro: ₹7,999/mahinaBuilt-in room 90 ghante/mahina, iOS app 30 din baad
+
+Sab prices + 18% GST; payment gateway charges alag. Ghante studio ke plan screen ke hisaab se.
+
+Built-in room ke ghante plan ke hisaab se hain, unlimited nahi; zyada class ho to YouTube Live ya Zoom ko studio se jodkar padhaaiye, jo har plan me unlimited hai. Batches me attendance class me bitaye time se apne aap lag sakti hai, ya aap haath se mark kar sakte hain.
+
+
+Batch attendance: live class me bitaye time se ya haath se present, late ya absent. Studio preview, sample data.
+
+AllCoaching kab fit nahi: agar aapki saari classes free aur public hain, to YouTube akela kaafi hai; agar 2-4 bachche hain, to Meet ya WhatsApp. Aur koi platform students laakar nahi deta; marketplace listing sirf ek extra jagah hai. Fees students se UPI ya card se aati hai aur payout Razorpay settlement se, aam taur par T+2 din me, aapke bank me jaata hai.
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+
+## Mobile se class lene me aam galtiyan
+
+Sabse aam galtiyan hain: bina test ke pehli class, kharab awaaz, phone haath me, class ke beech call aana, aur paid class ka link khule group me daalna. Har ek ka ilaaj chhota hai.
+
+- Bina test ke pehli class. Ek din pehle kisi ek student ya ghar ke kisi sadasya ke saath 10 minute ka test kijiye: awaaz, light, board dikh raha hai ya nahi.
+
+- Time limit bhool jaana. Zoom free ki 40 minute aur Meet group ki 1 ghante ki limit ke hisaab se class plan kijiye, warna aakhri sawal adhoora rahega.
+
+- Chat ko ignore karna. Har 10-15 minute me ruk kar chat ke sawal padhiye. Students ko lagna chahiye ki aap unhe dekh rahe hain.
+
+- Paid link khule group me. Unlisted YouTube ya Meet link aage share ho sakta hai. Paid batch ke liye link sirf paid students ko, ya aisa app jahan join karne ke liye course khareedna zaroori ho.
+
+Agar aap online tuition abhi shuru kar rahe hain, to pehle students aur fees ka plan online tuition kaise shuru kare me padhiye, aur demo class se students kaise laayein, woh free demo class wali guide me hai.
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Live class
+Aisi online class jisme teacher usi waqt padhaata hai aur students usi waqt dekhte, sunte aur chat ya awaaz se sawal poochhte hain.
+Unlisted video
+YouTube ka setting jisme video search me nahi dikhta, par link jiske paas hai woh dekh aur aage share kar sakta hai.
+Two-way class
+Class jisme students bhi mic aur camera on karke bol sakte hain aur haath utha sakte hain, jaise Zoom ya Google Meet me.
+Built-in live room
+AllCoaching ka apna live classroom jisme class recorded hoti hai aur sirf aapke students ke liye hoti hai; har plan me iske kuch ghante har mahine milte hain.
+Time limit
+Free version me ek meeting kitni der chal sakti hai, jaise Zoom Basic me 40 minute aur Google Meet group meeting me 1 ghanta.
+Paid batch
+Students ka group jisne fees di hai aur jinke liye class sirf unhi ke liye honi chahiye.
+Screen share
+Live class me apne phone ya computer ki screen students ko dikhana, jaise PDF notes ya slides.
+
+
+
+
+
+
+## Frequently asked questions
+
+Online class kaise kare mobile se, sirf phone hai?Phone stand par rakhiye, earphone ka mic lagaiye, light saamne rakhiye aur Google Meet, Zoom ya YouTube Live app se class shuru kijiye. Link WhatsApp par students ko bhejiye. Chhote batch ke liye Google Meet ka free version 100 log tak aur 3 ya zyada logon ki meeting 1 ghante tak chalta hai.
+
+ऑनलाइन क्लास कैसे करें मोबाइल से?Class ka type tay kijiye, phir app chuniye: free class ke liye YouTube Live, chhote batch ke liye Google Meet, two-way class ke liye Zoom. Phone stand par, mic wala earphone, saamne light aur Do Not Disturb on rakhiye, aur ek din pehle ek student ke saath test kar lijiye.
+
+YouTube Live se online class kaise le aur kitne subscribers chahiye?YouTube app me Create icon dabaiye, Live chuniye, details bhariye aur Go live dabaiye. Mobile se live ke liye kam se kam 50 subscribers, verified channel aur pichhle 90 din me koi live restriction nahi honi chahiye; pehli baar 24 ghante tak intezaar ho sakta hai. 1,000 se kam subscribers par YouTube mobile live ke viewers limit kar sakta hai.
+
+Google Meet par free me kitni der class le sakte hain?Personal Google account par 3 ya zyada logon ki meeting 1 ghante tak chalti hai aur 100 log tak join kar sakte hain. 1-on-1 meeting 24 ghante tak. 50 minute par sabko message aata hai ki meeting khatam hone wali hai.
+
+Zoom free me online class kitni der chalti hai?Zoom ke free Basic plan me har meeting 40 minute tak chalti hai aur 100 log tak join kar sakte hain. Lambi class ke liye do hisson me lijiye ya paid plan dekhiye.
+
+Online class lene ke liye students ko kya chahiye?Students ko ek smartphone, internet aur class ka link chahiye. Google Meet ya Zoom class ke liye unka app, YouTube class ke liye YouTube app. Earphone se awaaz saaf aati hai. Agar class aapke apne academy app me hai, to students app me login karke course ke andar live class join karte hain.
+
+Kya YouTube unlisted live se paid class le sakte hain?Achha tareeka nahi hai. YouTube Help ke hisaab se unlisted video koi bhi link se dekh aur aage share kar sakta hai, isliye link kisi aur group me pahunch gaya to bina fees ke log dekh lenge. Free classes ke liye YouTube rakhiye aur paid batch aise app me jahan join karne ke liye course khareedna zaroori ho.
+
+Online class kaise lete hain, main student hoon?Teacher se class ka link lijiye, us app ko (YouTube, Google Meet ya Zoom) phone me install kijiye, class se 5 minute pehle link kholiye aur mic mute rakhiye jab tak sawal na ho. Agar teacher ka apna app hai, to usme login karke course ke andar live class kholiye.
+
+Mobile se live class ke liye apna app kab lena chahiye?Jab paid students 20-30 se zyada ho jaayein aur fees check, link bhejna, attendance aur recording share karna har hafte ghanton lene lage. AllCoaching par har plan me YouTube Live aur Zoom se unlimited live classes aur built-in live room ke ghante hain, 7 din free trial ke saath, card nahi chahiye.
+
+
+
+
+
+
+## Sources
+
+
+- YouTube Help, "Create a live stream on mobile" (requirements: 50 subscribers, verification, 24-hour wait, viewer limits under 1,000 subscribers), support.google.com/youtube/answer/9228390, checked 5 Dec 2026.
+
+- YouTube Help, "Change video privacy settings" (unlisted videos can be seen and shared by anyone with the link), support.google.com/youtube/answer/157177, checked 5 Dec 2026.
+
+- Google Meet Help, "Learn about features in Google Meet" (100 participants; one-hour limit for 3 or more participants on personal accounts), support.google.com/meet/answer/13396001, checked 5 Dec 2026.
+
+- Google Meet Help, "Record a video meeting" (which plans can record; computer or Android), support.google.com/meet/answer/9308681, checked 5 Dec 2026.
+
+- Zoom, "Free video conferencing" (Basic plan: up to 100 participants, 40-minute meeting limit), zoom.com, checked 5 Dec 2026.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Yeh guide teacher ki nazar se likhi gayi hai. YouTube, Zoom aur Google Meet ki limits unke official help pages se li gayi hain (5 Dec 2026 ko check), aur AllCoaching ke plan aur features studio ke plan screen se.
+
+---
+
+# Online Padhakar Kitna Kama Sakte Hain? Asli Hisaab (2026)
+
+**Source:** https://allcoaching.in/blogs/hinglish/online-padhakar-kitna-kama-sakte-hain  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Online padhakar kitna kama sakte hain? Koi average nahi, seedha hisaab: students × fees − platform − gateway − GST, teen udaharan aur kitne students chahiye.
+
+Amit RatanUpdated 5 Dec 2026 · 16 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+Online padhakar kitna kama sakte hain, iska koi ek number nahi hai: aapki kamai = students × fees − platform kharcha − gateway charge, phir GST aur income tax. Udaharan ke liye, 20 students ko ₹500 mahina par 10 mahine padhane se ₹1,00,000 fees aati hai, aur AllCoaching yearly Starter (₹6,999 + 10% per sale, + 18% GST) aur gateway charge ke baad lagbhag ₹77,600 haath mein bachte hain, income tax se pehle. Saal ki sales lagbhag ₹4.7 lakh paar kare to monthly Starter (₹3,999 mahina, 0% commission) zyada bachata hai.
+
+Agar aapke paas abhi 4-5 students hain, to WhatsApp aur UPI kaafi hai; aur agar aap chahte ho ki platform students laakar de, to AllCoaching sahi fit nahi hai. Koi bhi platform, hum bhi, kamai ki guarantee nahi deta. Neeche har number "udaharan" hai, taaki aap apne students aur fees daal kar wahi hisaab khud laga sako.
+
+
+
+
+
+
+## Key takeaways
+
+
+- Kamai ek formula hai, salary nahi: students × fees − platform (plan + sales fee, + 18% GST) − gateway charge − ads aur tools, phir income tax.
+
+- India ke online teachers ki kamai ka koi bharosemand public average nahi hai; "average kamai" batane wale number se bachiye.
+
+- Udaharan: ₹1 lakh fees par lagbhag ₹77,581, ₹2.74 lakh par ₹2,03,653 (ads ke baad), ₹7.2 lakh par ₹6,46,382 haath mein, income tax se pehle.
+
+- Ulta hisaab kariye: ₹1,000 mahina fees par ₹25,000 mahina haath mein ke liye lagbhag 30 paying students chahiye (udaharan).
+
+- Kamai subject, audience aur consistency se tay hoti hai; platform sirf kharcha aur kaam aasaan karta hai, students nahi laata.
+
+- AllCoaching: ₹2.4 lakh saal tak yearly Starter, ₹4.7 lakh tak yearly Growth, usse upar monthly Starter 0% commission; sab + GST, 7 din free trial bina card.
+
+
+
+
+
+
+
+## Online padhakar kitna kama sakte hain: seedha jawab
+
+Online padhane ki kamai ka koi fixed number nahi hai; woh chaar cheezon ka hisaab hai: kitne students pay karte hain, har ek kitni fees deta hai, platform aur payment gateway kitna lete hain, aur GST ya income tax kitna banta hai. Jo koi aapko ek "average kamai" bataye, us par bharosa mat kariye. India ke online teachers ki kamai ka koi bharosemand sarkari ya public average hum nahi jaante.
+
+Isliye yeh guide aapko ek number nahi, hisaab deti hai. Har udaharan saaf "udaharan" likha hai, aur aap apne students aur apni fees daal kar wahi hisaab khud kar sakte ho.
+
+Formula
+
+### Haath mein kamai = students × fees − platform kharcha − gateway charge − (GST aur income tax)
+
+Platform kharcha = plan ka price + sales par fee (agar hai), dono par 18% GST. Gateway charge har payment par lagta hai. Iske baad ads, mic, editing jaise tools, aur aakhir mein aapka income tax.
+
+Ek chhota udaharan: 20 students, ₹500 mahina, 10 mahine = ₹1,00,000 fees. Saare kharche ke baad haath mein lagbhag ₹77,600 bachte hain (poora hisaab neeche). Yahi number 60 students par ya ₹1,000 fees par bilkul alag hoga, aur isi wajah se average ka koi matlab nahi.
+
+
+
+
+
+
+## Apni kamai ka hisaab kaise lagaye: 6 steps
+
+Kamai ka hisaab lagane ke liye pehle students aur fees se kul fees nikaliye, phir platform, gateway, ads aur tools ghataiye, aur aakhir mein GST aur income tax ke liye paisa alag rakhiye. Yeh kaam ek copy ya Excel sheet par 15 minute ka hai.
+
+- Paying students ka andaza lagaiyeAgle 12 mahine mein kitne students sach mein pay karenge, apne current students, YouTube ya WhatsApp audience se. Subscribers nahi, paying students ginye.
+
+- Fees aur mahine tay kariyePer student fees likhiye, aur monthly batch ke liye saal mein kitne mahine chalega (aksar 10, 12 nahi).
+
+- Kul fees nikaliyeStudents × fees × mahine. Test series ya notes jaisi doosri cheezein alag line mein jodiye.
+
+- Platform aur gateway ghataiyePlan ka price aur sales par fee (yearly plans par 10%, 7.5% ya 5%, monthly par 0%), dono par 18% GST, aur har payment ka gateway charge.
+
+- Ads aur tools ghataiyeMic, editing app, thumbnail tool, ads, jo bhi saal mein kharch hoga.
+
+- Tax ke liye paisa alag rakhiyeTurnover ₹20 lakh ke paas ho to GST dekhiye, aur kamai par income tax ke liye hissa alag rakhiye; CA se baat kariye.
+
+
+
+
+Ek order, line by line: student ne kitna diya, platform fee, fee par GST, gateway charge, aur aapke bank mein kitna gaya. Studio preview · sample data.
+
+
+### Kul fees ko kamai mat samjhiye
+
+Sabse aam galti yahi hai. Kul fees woh hai jo students ne diya; kamai woh hai jo aapke paas bachta hai. Beech mein platform, gateway, GST, ads aur tools hain, jo har mahine chupchaap katte rehte hain. Jo educator kul fees dekh kar saal plan karta hai, use Diwali tak lagta hai ki paisa kahan gaya.
+
+
+
+
+
+
+## Teen udaharan: tutor, YouTube educator aur chhota institute
+
+Neeche ke teeno log udaharan hain, asli log ya average nahi: ek home tutor jo online aaya, ek SSC maths YouTube educator, aur ek chhota coaching institute. Har udaharan mein woh AllCoaching plan liya hai jo us sales level par sabse kam padta hai, aur 18% GST plan aur fee dono par joda hai.
+
+Gateway charge ke liye humne 2% + us par 18% GST (yaani 2.36%) maana hai, sirf udaharan ke liye. Asli rate aapke gateway ki pricing par depend karta hai; Razorpay jaise gateways apne charges apne pricing page par likhte hain.
+
+### Udaharan 1: Class 9-10 maths home tutor, ab online
+
+Do online batch, kul 20 students, ₹500 mahina, saal mein 10 mahine (May-June mein batch khaali rehte hain).
+
+Hisaab (udaharan)Rupaye
+
+Kul fees: 20 × ₹500 × 10₹1,00,000
+Plan: yearly Starter ₹6,999 + 18% GST− ₹8,259
+Sales par fee: 10% = ₹10,000 + 18% GST− ₹11,800
+Gateway (udaharan 2.36%)− ₹2,360
+Haath mein, income tax se pehle₹77,581
+
+Udaharan. 10 mahine par lagbhag ₹7,758 mahina. Is level par yearly Starter sabse kam padta hai.
+
+Seedhi baat: is size par platform aur gateway milkar fees ka lagbhag 22% lete hain. Agar aapko apna app, website, tests aur fee record nahi chahiye, to 20 students WhatsApp aur seedhe UPI par bhi padhaye ja sakte hain, aur woh sasta padega. Platform tab kaam ka hai jab fees ka peecha karna, notes bhejna aur tests sambhalna aapka time khaane lage.
+
+### Udaharan 2: SSC maths educator, YouTube se students
+
+Hindi mein free videos YouTube par, aur apni academy par ₹999 ka SSC CGL arithmetic course. Saal mein 250 students course lete hain, aur unmein se 80 ₹299 ki test series bhi.
+
+Hisaab (udaharan)Rupaye
+
+Course: 250 × ₹999₹2,49,750
+Test series: 80 × ₹299₹23,920
+Kul fees₹2,73,670
+Plan: yearly Growth ₹12,999 + 18% GST− ₹15,339
+Sales par fee: 7.5% = ₹20,525 + 18% GST− ₹24,220
+Gateway (udaharan 2.36%)− ₹6,459
+Mic, editing app, thumbnail tool aur thode ads (₹2,000 mahina)− ₹24,000
+Haath mein, income tax se pehle₹2,03,653
+
+Udaharan. Lagbhag ₹16,971 mahina. Yearly Starter par platform kharcha ₹40,552 hota, Growth par ₹39,559, isliye Growth liya.
+
+Dhyaan dijiye ki test series ne bina naye students ke ₹23,920 jode. Jo student pehle se aap par bharosa karta hai, use doosri cheez bechna naye student laane se aasaan hai.
+
+### Udaharan 3: teen teachers ka chhota coaching institute
+
+Live foundation batches, ₹6,000 per student, saal mein kul 120 students.
+
+Hisaab (udaharan)Rupaye
+
+Kul fees: 120 × ₹6,000₹7,20,000
+Plan: monthly Starter ₹3,999 × 12 = ₹47,988 + 18% GST− ₹56,626
+Sales par fee: monthly plan par 0%₹0
+Gateway (udaharan 2.36%)− ₹16,992
+Haath mein, teachers ki salary, kiraya aur income tax se pehle₹6,46,382
+
+Udaharan. Is level par monthly Starter (0% commission) sabse kam padta hai; monthly Starter mein 5 team seats hain.
+
+Yahan bacha hua paisa institute ka hai, teachers ka nahi. Teen teachers ki salary aur kiraya isi mein se jayega, isliye institute ke liye asli sawaal "per student kitna bacha" hai, "kul kitna aaya" nahi.
+
+
+
+
+
+
+## ₹10,000, ₹25,000 ya ₹50,000 mahina ke liye kitne students chahiye
+
+Ulta hisaab zyada kaam ka hai: pehle tay kariye ki mahine ka kitna haath mein chahiye, phir dekhiye ki aapki fees par kitne paying students lagenge. Neeche ki table yahi batati hai, AllCoaching ka sabse kam padne wala plan, 18% GST aur 2.36% gateway (udaharan) jod kar.
+
+Mahine ka haath mein (income tax se pehle)Fees ₹500/mahinaFees ₹1,000/mahinaFees ₹2,000/mahina
+
+₹10,00025 students13 students7 students
+₹25,00060 students30 students15 students
+₹50,000113 students57 students29 students
+
+Udaharan. Maana hai ki har student saal ke 12 mahine pay karta hai, aur ads ya tools ka kharcha nahi. Asli zindagi mein kuch students beech mein chhodte hain, isliye 10-20% zyada students ka target rakhiye.
+
+Table ek kadwi par kaam ki baat batati hai: fees doguni karna, students dogune karne se aksar aasaan hota hai. Par fees tabhi badhti hai jab student ko saaf dikhe ki use kya milega: result, tests, doubt class, ya ek pakka outcome. Fees kaise tay kare, yeh online coaching course ka price kaise decide kare mein hai.
+
+
+
+
+
+
+## Ghante ke hisaab se kamai: live batch vs recorded course
+
+Live batch mein kamai aapke ghanton se bandhi hai, recorded course mein students ki ginti se; isliye zyada tar educators dono milate hain.
+
+Udaharan 1 wale tutor ko dekhiye: do batch, roz ek-ek ghanta, mahine mein lagbhag 22 din, yaani 44 ghante. ₹10,000 mahina fees par yeh lagbhag ₹227 per ghanta (kul) hai, aur kharche ke baad lagbhag ₹176. Isme taiyari aur doubts ka time nahi joda (udaharan).
+
+FormatKamai kis par tikti haiAchha kyaDikkat kya
+
+Live batch (monthly fees)Aapke ghante × batch ka sizeHar mahine aata paisa, strong rishtaGhante khatam, kamai ruki
+Recorded courseKitne students tak pahuncheEk baar banao, baar baar bechoShuru mein time lagta hai, bechna padta hai
+Test seriesExam students ki gintiCourse ke saath doosri kharidHar exam cycle mein update
+1-on-1Sirf aapke ghantePer ghanta sabse zyadaSabse kam scale
+
+Formats ki tulna, koi market data nahi.
+
+Aam raasta yeh hai: ek free demo lesson se bharosa, ek live batch ya recorded course main product, aur test series ya agla level course un students ke liye jo pehle se aapke saath hain.
+
+
+
+
+
+
+## Kamai kis baat par tikti hai: subject, audience aur consistency
+
+Kamai ko sabse zyada teen cheezein badalti hain: aap kya padhate ho, kaun pay karta hai, aur aap kitni regularly padhate aur dikhte ho. Platform inmein se kisi ko badal nahi sakta; yeh aapke haath mein hain.
+
+### 1. Subject aur exam
+
+Jis cheez se student ka koi bada lakshya juda hai (sarkari naukri ka exam, board exam, NEET, interview), uske liye log zyada aasaani se pay karte hain. Ek general "sab kuch padhata hoon" offer se "SSC CGL arithmetic Hindi mein, 30 din" jaisa saaf offer zyada bikta hai.
+
+### 2. Audience: paisa kaun deta hai
+
+School tuition mein faisla parents karte hain aur har mahine fees dete hain; woh bharosa aur regular update dekhte hain. Exam aspirants khud pay karte hain, aksar ek baar course ya test series ke liye. Working adults (spoken English, skills) time bachane ke liye pay karte hain. Teeno ko alag tarah se bechna padta hai.
+
+### 3. Consistency
+
+Time par shuru hone wala batch, har hafte aane wali video, aur jawab diye gaye doubts, yahi students ko agle mahine rokte hain. Jo student chhod deta hai, uski jagah naya laana mehenga hai. Udaharan 1 mein 20 mein se 4 students beech mein chhod dein, to kamai seedhe 20% gir jaati hai.
+
+### 4. Season
+
+Board exam ke pehle aur sarkari exam notifications ke aas-paas maang badhti hai, aur garmi ki chhuttiyon mein school tuition khaali rehti hai. Saal ka hisaab 12 nahi, 10 mahine se lagaiye, jaise udaharan 1 mein kiya.
+
+
+Har student ki progress, live classes, last active aur kitna pay kiya, ek jagah. Chhodne wale students ko time par pehchanne mein kaam aata hai. Studio preview · sample data.
+
+
+
+
+
+
+## Vedantu jaise platforms ke kamai ke daave ka matlab
+
+Kuch platforms teachers ko apne liye padhane par kamai ka andaza dikhate hain; yeh unka apna daava hai, aapki guarantee nahi. Vedantu ka become-a-teacher page kehta hai: "Earning Potential from minimum ₹ 25,000+ per month @ 4h/day upto ₹ 75,000+ per month for full time", aur uske FAQ mein likha hai "On an average, teachers earn more than INR 15000 per month".[1] Yeh Vedantu ke apne shabd hain, jo humne 5 Dec 2026 ko unke page par padhe.
+
+Fark samajhiye. Aise platform par students, fees aur timetable platform tay karta hai, aur aap padhate ho. Apni academy mein students aap laate ho, fees aap rakhte ho, aur jo bachta hai woh aapka hai. Pehle mein shuruaat aasaan hai; doosre mein naam aur students aapke rehte hain. Bahut se teachers dono ek saath karte hain jab tak apne batch bhar na jaayein. Detail Vedantu alternative guide (English) mein hai.
+
+
+
+
+
+
+## GST aur income tax kab lagta hai
+
+GST aur income tax do alag sawaal hain: GST aapke saal ke turnover par depend karta hai, income tax aapki kharche ke baad ki kamai par. GST threshold ke neeche hone par bhi income tax lag sakta hai.
+
+- Aapki apni fees par GST: services ke liye GST registration aam taur par tab zaroori hota hai jab saal ka turnover ₹20 lakh paar kare (special category states mein ₹10 lakh). Official jaankari GST portal par hai.[2] Upar ke teeno udaharan is limit se neeche hain.
+
+- Platform ke bill par GST: AllCoaching ke plan aur yearly plans ki sales fee par 18% GST lagta hai, jo humne har udaharan mein joda hai.
+
+- Income tax: kharche ghata kar jo kamai bachti hai, us par aapke slab ke hisaab se tax, aur return Income Tax Department ke e-filing portal par.[3]
+
+Yeh tax ya legal salah nahi hai. Niyam aur limits badalte rehte hain aur har case alag hota hai, isliye official portal padhiye aur file karne se pehle chartered accountant se baat kariye. Aasaan bhasha mein poori jaankari online tutor GST aur income tax guide (English) mein hai.
+
+
+
+
+
+
+## AllCoaching par kaunsa plan aapki kamai par sahi baithta hai
+
+AllCoaching par plan aapki saal ki sales se chuniye: lagbhag ₹2.4 lakh tak yearly Starter (₹6,999 + 10%) sabse kam padta hai, ₹2.4 se lagbhag ₹4.7 lakh tak yearly Growth (₹12,999 + 7.5%), aur usse upar monthly Starter (₹3,999 mahina, 0% commission). Sab + 18% GST; gateway charge alag. Kisi plan par sales limit ya setup fee nahi, aur shuruaat 7 din ke free trial se, bina card.
+
+Aapki situationPlanKyun
+
+Naya tutor, saal ki sales ₹2.4 lakh takYearly StarterFixed kharcha sabse kam; 10% sirf jab bikta hai
+YouTube educator, ₹2.4-4.7 lakh saalYearly Growth7.5% fee; iOS app bhi, 30 din ke baad
+₹4.7 lakh saal se uparMonthly Starter0% commission, har extra sale ka 100% aapka
+Zyada storage, team, iOS app ya 4K chahiyeMonthly Growth ya ProCapacity ke liye; iOS Growth aur Pro par, 30 din ke baad
+Abhi 5 se kam studentsAbhi koi plan nahiWhatsApp aur UPI se pehla batch chalaiye
+
+Breakeven udaharan hain aur GST se pehle aur baad dono mein same rehte hain, kyunki 18% har plan par lagta hai.
+
+
+Payouts: kitna bank ki taraf ja raha hai aur har rupaya kahan gaya. Razorpay settlement, aam taur par T+2 din. Studio preview · sample data.
+
+Student ke pay karte hi course khul jaata hai, aur paisa Razorpay settlement se aapke bank mein aata hai, aam taur par T+2 din mein.[4] Studio mein har order ka hisaab line by line dikhta hai: fees, platform fee, fee par GST, gateway charge, aur aapke haath mein kitna. Hum har educator ko yahi salah dete hain ki pehle mahine ke baad yeh hisaab apne copy wale hisaab se milaiye.
+
+AllCoaching aapke liye nahi hai agar: aap chahte ho ki platform students laakar de (Vedantu jaise platform par padhana behtar fit hai), aapko kabhi kuch pay nahi karna (free plan nahi, sirf 7 din ka trial), ya abhi aapke paas 4-5 students hi hain. 500+ educators AllCoaching par bechte hain, par kisi ki kamai ki guarantee nahi; students aur fees aapki mehnat se aate hain.
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Kul fees (gross sales)
+Students ne jo kul paisa diya, kisi bhi kharche se pehle. Yeh kamai nahi hai; kamai kharche ke baad bachti hai.
+Haath mein kamai (take-home)
+Kul fees mein se platform, gateway, ads aur tools ghatane ke baad jo bachta hai, income tax se pehle.
+Platform fee
+Har sale ka woh hissa jo platform leta hai. AllCoaching ke yearly plans par 10%, 7.5% ya 5% (+ 18% GST), monthly plans par 0%.
+Payment gateway charge
+UPI ya card payment process karne ka charge, jo gateway har payment par leta hai. Platform fee se alag hota hai; rate gateway ki pricing par depend karta hai.
+GST
+Goods and Services Tax. Services ke liye registration aam taur par ₹20 lakh saal ke turnover ke upar zaroori (special category states mein ₹10 lakh); platform ke bill par 18% GST lagta hai.
+Breakeven
+Woh sales level jahan do plans ka kharcha barabar ho jaata hai. Yearly Starter aur yearly Growth ka breakeven lagbhag ₹2.4 lakh saal hai.
+Settlement (T+2)
+Student ke pay karne ke baad paisa aapke bank tak pahunchne ka chakra. Razorpay par aam taur par T+2 din, yaani payment ke do working din baad.
+
+
+
+
+
+
+## Frequently asked questions
+
+Online padhakar kitna kama sakte hain?Koi fixed number nahi hai. Kamai = students × fees − platform kharcha − gateway charge, phir GST aur income tax. Udaharan: 20 students ₹500 mahina 10 mahine = ₹1,00,000 fees; AllCoaching yearly Starter, GST aur 2.36% gateway (udaharan) ke baad lagbhag ₹77,581 haath mein, income tax se pehle.
+
+ऑनलाइन पढ़ाकर कितना कमा सकते हैं?Yeh aapke students, fees aur kharchon par depend karta hai, koi pakka average nahi hai. Formula: students × fees − platform − gateway − tax. Udaharan ke liye ₹1,000 mahina fees par ₹25,000 mahina haath mein lane ke liye lagbhag 30 paying students chahiye (AllCoaching plan, GST aur 2.36% gateway jod kar).
+
+Online tuition se ₹50,000 mahina kaise kamaye?Udaharan ke hisaab se ₹2,000 mahina fees par lagbhag 29 students, ₹1,000 par 57, ya ₹500 par 113 paying students chahiye, har mahine pay karte hue. Fees tabhi badhti hai jab outcome saaf ho, aur students consistency se rukte hain. Koi platform yeh kamai guarantee nahi kar sakta.
+
+Kya online teaching se ghar baithe achhi kamai hoti hai?Ho sakti hai, par kamai subject, audience aur consistency par tikti hai, platform par nahi. Ek saaf exam ya skill offer, time par chalne wale batch aur test series jaisi doosri cheez kamai badhate hain. Shuru mein 3-5 students apne circle se laakar dekhiye.
+
+Vedantu par teacher kitna kamata hai?Vedantu ka become-a-teacher page kehta hai "Earning Potential from minimum ₹ 25,000+ per month @ 4h/day upto ₹ 75,000+ per month for full time", aur FAQ mein average "more than INR 15000 per month" (5 Dec 2026 ko padha). Yeh Vedantu ka apna daava hai, guarantee nahi.
+
+Online padhane ki kamai par kitna kharcha katta hai?Platform ka plan aur sales fee (dono par 18% GST), har payment par gateway charge, ads aur tools, aur aakhir mein income tax. Udaharan 1 mein ₹1 lakh fees par platform aur gateway milkar lagbhag 22% le gaye; badi sales par monthly 0% plan se yeh hissa kam ho jaata hai.
+
+Online tutor ko GST dena padta hai kya?Services ke liye GST registration aam taur par tab zaroori hai jab saal ka turnover ₹20 lakh paar kare (special category states mein ₹10 lakh). Income tax alag hai aur kamai par lagta hai. Yeh tax salah nahi hai; GST portal dekhiye aur CA se baat kariye.
+
+AllCoaching par kaunsa plan meri kamai ke liye sahi hai?Saal ki sales lagbhag ₹2.4 lakh tak yearly Starter (₹6,999 + 10%), ₹2.4 se ₹4.7 lakh tak yearly Growth (₹12,999 + 7.5%), aur usse upar monthly Starter (₹3,999 mahina, 0% commission). Sab + 18% GST, gateway alag. iOS app Growth aur Pro par, 30 din ke baad. 7 din free trial, card nahi.
+
+
+
+
+
+
+## Sources
+
+
+- Vedantu, become-a-teacher page, vedantu.com/become-a-teacher, checked 5 Dec 2026. Kamai ke figures Vedantu ke apne daave hain.
+
+- Goods and Services Tax Network, GST portal, gst.gov.in, checked 5 Dec 2026.
+
+- Income Tax Department, e-filing portal, incometax.gov.in, checked 5 Dec 2026.
+
+- Razorpay Docs, "About Settlements" (settlement schedules such as T+2), razorpay.com/docs/payments/settlements, checked 5 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Yeh guide AllCoaching ki taraf se hai: plan prices studio ke plan screen se check kiye hain, har kamai ka number udaharan hai, aur bahar ke figures unke source se link hain.
 
 ---
 
@@ -5180,7 +7617,7 @@ Classplus does not say so. Classplus Lite is a separate app on Google Play from 
 
 ## What is the Classplus DIY price?
 
-Classplus's pricing page lists ₹29,999 for one year (against a struck-out ₹34,999) and ₹39,999 for two years (against ₹44,999). Its FAQ says renewal costs the same as the purchase price. The page does not state a fee per sale, GST or a free trial.3
+Classplus's pricing page lists ₹29,999 for one year (against a struck-out ₹34,999) and ₹39,999 for two years (against ₹44,999). Its FAQ says renewal costs the same as the purchase price. The page does not state a fee per sale, GST or a free trial.3 If you are weighing that price against your own academy, see whether Classplus DIY at ₹29,999 or your own academy costs less at your sales.
 
 
 
@@ -5212,7 +7649,7 @@ The terms matter as much as the price. Classplus's terms say: "The subscription 
 
 ## Who does Classplus DIY suit?
 
-Classplus suits a coaching owner who wants an app delivered for them, a published one-year price, and is comfortable paying for the whole year up front. Its pages promise delivery in 5–6 days, unlimited students and a test module, and a demo is there for those who prefer to talk first.
+Classplus suits a coaching owner who wants an app delivered for them, a published one-year price, and is comfortable paying for the whole year up front. Its pages promise delivery in 5–6 days, unlimited students and a test module, and a demo is there for those who prefer to talk first. If your Classplus DIY plan is due for renewal, see where to move before renewal so the app, website and students are in your name.
 
 
 - An established offline institute that wants its existing students on an app quickly, and already knows it will use it for at least a year.
@@ -5364,7 +7801,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 ## How to evaluate a self-serve app and switch without losing students: 7 steps
 
-Ask your current or shortlisted platform the eight questions in writing, export your student list, build the new academy in a free trial, run both side by side, send new admissions to the new academy, and close the old plan only after the last batch ends. Nobody loses access, and you never pay two platforms for long.
+Ask your current or shortlisted platform the eight questions in writing, export your student list, build the new academy in a free trial, run both side by side, send new admissions to the new academy, and close the old plan only after the last batch ends. Nobody loses access, and you never pay two platforms for long. For the student move itself, see how to move students from a Classplus app to your own app.
 
 
 
@@ -7373,7 +9810,7 @@ This guide gives you six tests for a good name, five formulas to create one, 80 
 
 ## What makes a good coaching institute name?
 
-A good coaching institute name is short, easy to say in Hindi and English, hints at your subject or the outcome students want, works as a domain, app name and social handle, is not tied to one city or one exam year, and promises nothing you cannot prove. If a name passes those six tests, it will still fit when you move online, add a course or open a second batch.
+A good coaching institute name is short, easy to say in Hindi and English, hints at your subject or the outcome students want, works as a domain, app name and social handle, is not tied to one city or one exam year, and promises nothing you cannot prove. If a name passes those six tests, it will still fit when you move online, add a course or open a second batch. Prefer reading in Hinglish? See coaching ka naam kya rakhe: 60+ naye naam, Hinglish me.
 
 
 
@@ -11467,7 +13904,7 @@ The six problems in one table.
 
 ## When should you move students from WhatsApp to an app or academy?
 
-Move when you spend more time managing the batch than teaching it: when fee checks take more than an evening a month, when you post the same thing in two groups, or when you want to sell a recorded course to students you will never meet. If you teach one small batch of friends' children, WhatsApp may be all you need for now.
+Move when you spend more time managing the batch than teaching it: when fee checks take more than an evening a month, when you post the same thing in two groups, or when you want to sell a recorded course to students you will never meet. If you teach one small batch of friends' children, WhatsApp may be all you need for now. If your coaching already runs notes, class links and fee screenshots across several groups, see which plan fits moving a WhatsApp-run coaching into its own app, and when to stay on WhatsApp.
 
 Signs it is time:
 
@@ -16674,7 +19111,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** AppX vs Classplus for coaching educators: Classplus lists ₹29,999 a year, AppX lists no price. What each offers, what to ask in the demo, and a third option.
 
-Amit RatanUpdated 5 Dec 2026 · 14 min read
+Amit RatanUpdated 5 Dec 2026 · 15 min read
 
 
 On this page
@@ -16721,7 +19158,7 @@ Both companies help Indian educators run coaching under their own name. The diff
 
 ## AppX vs Classplus: the short answer
 
-Pick AppX if you want a team to set up your app and website for you and you are comfortable getting the price in a demo. Pick Classplus if you want a listed yearly price and an established coaching app. Pick a self-serve academy if you want to build and change everything yourself.
+Pick AppX if you want a team to set up your app and website for you and you are comfortable getting the price in a demo. Pick Classplus if you want a listed yearly price and an established coaching app. Pick a self-serve academy if you want to build and change everything yourself. Prefer reading in Hinglish? See AppX, Classplus aur Teachmint kya hain, Hinglish me.
 
 If youPickWhyYou want a team to set up your app for youAppXSays setup in under 48 hours; price given after a free demoYou want a listed flat yearly priceClassplusLists ₹29,999 a year; ask about GST, fees on sales and renewalYou want to build your own website and app yourselfAllCoachingOwn domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trialYou are still unsureAsk for quotesGet year-one total, renewal and fees in writing from eachChecked 24 Oct 2026.
 None of these is the right answer for everyone. The sections below show what each company publishes, what it leaves out, and how to compare the two quotes you will get.
@@ -16960,7 +19397,7 @@ Nobody loses access, and nobody pays twice for long.
 
 The full checklist, including messages to send students, is in how to switch coaching apps without losing students.
 
-Classplus also has a self-serve route. See what Classplus DIY is and what it costs before you decide.
+Classplus also has a self-serve route. See what Classplus DIY is and what it costs before you decide. If you are weighing that DIY price against your own sales, see whether Classplus DIY or your own academy costs less at your sales level.
 
 
 
@@ -17082,7 +19519,7 @@ Coaching fees in India attract 18% GST under SAC 999293, and registration become
 
 ## The rate is not where the money goes.
 
-GST for coaching institutes in India works out to 18% on fees, classified under SAC 999293, with registration mandatory once aggregate turnover crosses ₹20 lakh — ₹10 lakh in special-category states. That is the answer most owners come looking for, and it is correct. It is also the least useful thing to know, because the rate is fixed and public, while the amounts that actually move an institute's bank balance sit in the three things nobody searches for: the credit you can claim on what you buy, the tax you owe on rent you thought was tax-free, and the scheme you chose without modelling the alternative.
+GST for coaching institutes in India works out to 18% on fees, classified under SAC 999293, with registration mandatory once aggregate turnover crosses ₹20 lakh — ₹10 lakh in special-category states. That is the answer most owners come looking for, and it is correct. It is also the least useful thing to know, because the rate is fixed and public, while the amounts that actually move an institute's bank balance sit in the three things nobody searches for: the credit you can claim on what you buy, the tax you owe on rent you thought was tax-free, and the scheme you chose without modelling the alternative. Prefer reading in Hinglish? See coaching par GST kitna lagta hai, Hinglish me.
 
 The pattern is consistent enough to be predictable. An institute crosses the threshold, panics, registers, starts charging 18% on fees, and then treats GST purely as a cost — a number that leaves. Meanwhile it is paying GST on commercial rent, on the projector, on the furniture, on the printing bill, on every software subscription, on the Instagram ads it runs before admission season — and claiming none of it, because nobody asked the landlord for a proper tax invoice and nobody put the institute's GSTIN on the software account. The rate is 18%; the leak is silent.
 
@@ -17575,7 +20012,7 @@ Transactions: every order with its payment method, status and what reaches you. 
 
 Consider what happens on a personal UPI QR, which is how most home tutors collect today. A credit arrives. It tells you an amount and a payer name, and nothing else — not which student, not which month, not whether it clears the balance or only part of it. If the payer is a parent whose surname differs from the student's, or a sibling paying on behalf, even the identification is guesswork. You then perform reconciliation manually, in your head, and record the result in a notebook that has no link back to the payment. Every step there is an opportunity for the number to drift.
 
-The alternative is not a different payment app; it is a payment tied to a student record. When the request goes out against a student and a fee cycle, the money arrives already labelled — this student, this month, this much remaining. Reconciliation stops being a task because it happened at the moment of payment. That single architectural difference is what separates a fee app from a payments app, and it is the thing worth actually paying attention to when comparing options.
+The alternative is not a different payment app; it is a payment tied to a student record. When the request goes out against a student and a fee cycle, the money arrives already labelled — this student, this month, this much remaining. Reconciliation stops being a task because it happened at the moment of payment. That single architectural difference is what separates a fee app from a payments app, and it is the thing worth actually paying attention to when comparing options. If chasing monthly fees by hand is the part you most want gone, see how a tutor can take fees online, send reminders and close access when a fee is not paid.
 
 One practical note on records and tax, which should not become a reason to delay. Tuition income is income, and as it grows it may cross registration thresholds. That is a growth problem rather than a starting problem — but it is far cheaper to keep clean records from your first student than to reconstruct a year of cash payments later. The specifics for individual tutors are covered in online tutor GST and income tax in India, and the boundary between a simple fee receipt and a tax invoice is worth confirming with a chartered accountant rather than assuming your software gets it right.
 
@@ -19094,7 +21531,7 @@ What a trainer gets from ₹3,999 a month or ₹6,999 a year
 
 - Marketplace listing (extra) — learners browsing by subject, level and language may come across you.
 
-The economics are predictable. After a 7-day free trial you pick one plan: monthly from ₹3,999 at 0% commission, so every fee you collect stays yours, or yearly from ₹6,999 with a 10% fee only on what you sell through it. The studio, the records and the batch machinery are part of the plan, with no setup fee. Connecting your own custom domain is included in every plan, with courses, tests, notes and an installable phone app included for trainers who grow into wanting them.
+The economics are predictable. After a 7-day free trial you pick one plan: monthly from ₹3,999 at 0% commission, so every fee you collect stays yours, or yearly from ₹6,999 with a 10% fee only on what you sell through it. The studio, the records and the batch machinery are part of the plan, with no setup fee. Connecting your own custom domain is included in every plan, with courses, tests, notes and an installable phone app included for trainers who grow into wanting them. If you run small live batches plus recorded practice with a co-trainer, see which plan fits a spoken English trainer running both under one name.
 
 The compounding piece, in a category with no exam, is the record. A trainer who keeps every learner's baseline and checkpoints ends their first year with something no competitor can quickly replicate — a library of genuine before-and-after evidence, gathered with permission, from people whose lives measurably changed. That is the asset that lets you raise prices, fill batches from referrals, and stop competing on being the cheapest option in the most crowded category in Indian teaching. It is also, not incidentally, the thing that makes the work visible to you on the days it feels invisible.
 
@@ -20160,7 +22597,7 @@ Nobody loses access, and nobody pays twice.
 
 The full checklist, including messages to send students, is in how to switch coaching apps without losing students.
 
-If you came here after seeing Classplus's self-serve sign-up, our guide to Classplus DIY covers what that page offers and what it leaves unstated.
+If you came here after seeing Classplus's self-serve sign-up, our guide to Classplus DIY covers what that page offers and what it leaves unstated. If your Classplus DIY plan is due for renewal, see where to move so the app, website and students are in your name.
 
 
 
@@ -20343,7 +22780,7 @@ Question educators ask
 
 ### Is Graphy too expensive, or am I just not selling enough yet?
 
-Usually it is about stage, not the platform. A yearly plan feels heavy when sales are small and light when they grow. Ask Graphy for the rupee price and fee per sale for your plan, then compare the total at your real sales level, not the headline number.
+Usually it is about stage, not the platform. A yearly plan feels heavy when sales are small and light when they grow. Ask Graphy for the rupee price and fee per sale for your plan, then compare the total at your real sales level, not the headline number. If your Graphy sales have grown to several lakh a year, see whether switching from a fee-per-sale Graphy plan saves money, and to which plan.
 
 
 
@@ -21622,7 +24059,7 @@ This rule is also why the destination platform's economics matter to the migrati
 
 The announcement is the migration — everything before it is preparation, everything after it is follow-through. Three properties make it work. It is yours: delivered by you, in your voice, on channels you own — the class group, WhatsApp, and out loud in class — never left for students to infer from an app going quiet, the owned-channel discipline detailed in WhatsApp Channels for coaching educators. It is dated: "from the 1st, all classes and tests are on the new app" beats any gradual drift, because a batch moves as one when the date is one. It is reassuring on the only point students care about: everything you paid for continues, nothing costs you again, here is the link.
 
-Sequence the message after a pilot, not before. Invite 10–20 trusted students a week early — they find the rough edges while the stakes are low, and when the batch-wide announcement lands, the pilot students are already inside, answering doubts in the group chat with the credibility no teacher's assurance can match. Then anchor the move to the calendar students already live by: schedule the next mock or the next live class on the new home, and attendance does the migrating for you. A student will postpone "download and register someday" forever; they will not miss Sunday's test. The same conversion logic that fills a first batch — proof first, ask second, covered in how to get your first 500 students for a coaching app — is what moves an existing one.
+Sequence the message after a pilot, not before. Invite 10–20 trusted students a week early — they find the rough edges while the stakes are low, and when the batch-wide announcement lands, the pilot students are already inside, answering doubts in the group chat with the credibility no teacher's assurance can match. Then anchor the move to the calendar students already live by: schedule the next mock or the next live class on the new home, and attendance does the migrating for you. A student will postpone "download and register someday" forever; they will not miss Sunday's test. The same conversion logic that fills a first batch — proof first, ask second, covered in how to get your first 500 students for a coaching app — is what moves an existing one. If your batch is on a Classplus app today, see the steps, in order, for moving students from a Classplus app to your own app.
 
 
 Question Often Asked
@@ -23063,7 +25500,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** How can an NDA, CDS or AFCAT coach sell their own courses online? Written test series plus SSB interview prep, under your own brand — keep up to 100%.
 
-Amit RatanUpdated 5 Dec 2026 · 16 min read
+Amit RatanUpdated 5 Dec 2026 · 17 min read
 
 
 On this page
@@ -23165,7 +25602,7 @@ Yes, structured honestly, and this is a common starting point. Build and sell th
 
 Illustratively — not a promise: a ₹999 written test series sold to 300 aspirants across a season collects about ₹3 lakh, of which the coach keeps roughly ₹2.7 lakh at 90% on yearly Starter (all of it on monthly plans). The SSB layer stacks on top with a different pricing logic — smaller cohorts, higher perceived value, because personal mock-interview feedback is scarce: a 20-seat live SSB-prep batch at ₹4,999 adds about ₹1 lakh, keeping roughly ₹90,000, and can run multiple times a year as new written-stage clearers arrive. Together, the two products serve different moments in an aspirant's journey — the written series during preparation, the SSB batch once a call letter arrives — which naturally staggers revenue across the year rather than concentrating it around one exam date.
 
-Both products run on the same plan. On a monthly plan you can stop any month between exam cycles, and on a yearly plan the fee per sale applies only when an aspirant or parent pays — the wider argument on subscriptions is in selling online courses without a monthly subscription. Pricing the SSB layer for its scarcity — personal feedback, not volume — rather than a mass mock-test price point is covered in how to price online courses in India.
+Both products run on the same plan. On a monthly plan you can stop any month between exam cycles, and on a yearly plan the fee per sale applies only when an aspirant or parent pays — the wider argument on subscriptions is in selling online courses without a monthly subscription. Pricing the SSB layer for its scarcity — personal feedback, not volume — rather than a mass mock-test price point is covered in how to price online courses in India. If your NDA and CDS coaching wants online batches for students across India with its own app, see which plan gives a defence coaching live batches, mock tests and an app for Android and iPhone.
 
 
 
@@ -25413,7 +27850,7 @@ Cover it — it is a small effort with outsized strategic value. General aptitud
 
 ## Branch-deep economics.
 
-Branch-deep economics run on catalogue layers rather than seat counts. Illustratively — and not as a promise: a ₹2,999 branch course sold to 150 aspirants collects about ₹4.5 lakh a season, of which the educator keeps roughly ₹4 lakh at 90% on yearly Starter; a ₹999 test series sold to 300 aspirants adds about ₹2.7 lakh at the same keep-rate — and the series is the natural entry product, reaching aspirants who prepare from free lectures but pay for ranked, exam-faithful mocks. A PYQ-solutions module and the general-aptitude add-on stack beneath, each cheap to price and broad to sell. Pricing the layers by value — where ₹999 versus ₹1,999 actually lands for an engineering audience — is in how to price online courses in India.
+Branch-deep economics run on catalogue layers rather than seat counts. Illustratively — and not as a promise: a ₹2,999 branch course sold to 150 aspirants collects about ₹4.5 lakh a season, of which the educator keeps roughly ₹4 lakh at 90% on yearly Starter; a ₹999 test series sold to 300 aspirants adds about ₹2.7 lakh at the same keep-rate — and the series is the natural entry product, reaching aspirants who prepare from free lectures but pay for ranked, exam-faithful mocks. A PYQ-solutions module and the general-aptitude add-on stack beneath, each cheap to price and broad to sell. Pricing the layers by value — where ₹999 versus ₹1,999 actually lands for an engineering audience — is in how to price online courses in India. If you teach your branch on your own, see which plan suits a solo GATE faculty selling a mock test series and PDF notes under their own name.
 
 Two structural properties make the math kinder than most exam niches. The catalogue re-sells every season — recorded subjects and PYQ solutions serve next year's cohort with incremental updates, not re-recording, the recorded-asset economics detailed in cheap recorded-lecture hosting for teachers in India. And the fixed platform cost stays small and predictable through the off-season — no setup fee, monthly plans can be stopped any month, and on yearly Starter the 10% fee applies only when an aspirant pays.
 
@@ -26353,7 +28790,7 @@ Your own academy plus your own channels resolves the false choice between reach 
 
 ## The AllCoaching model, stated plainly.
 
-AllCoaching's model, without adornment: 0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale. Every plan includes your branded academy and Android app with test series (timer, negative marking, attempt limits, all-India rank and percentile, solutions and leaderboard), PDF notes, live classes, UPI checkout and your own custom domain. Your own iOS app comes on Growth and Pro, after 30 days on the plan.
+AllCoaching's model, without adornment: 0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale. Every plan includes your branded academy and Android app with test series (timer, negative marking, attempt limits, all-India rank and percentile, solutions and leaderboard), PDF notes, live classes, UPI checkout and your own custom domain. Your own iOS app comes on Growth and Pro, after 30 days on the plan. If a few of you teach bank and SSC papers together, here is which plan a 3-teacher SSC and bank coaching should pick for ranked mocks and recorded classes.
 
 Before you commit, use the trial to check that the test engine handles your exact paper shape — how you want sections timed and how you report cut-offs. Two things stay on your side of the line. Ownership: your questions, your current-affairs notes and your aspirant relationship remain yours; the platform supplies the engine and the tools, not a claim on your work. Discovery: a marketplace listing can add an extra place to be seen under your own name; bringing aspirants stays your job. Many coaches start with a sectional series and add live strategy sessions and current-affairs notes from the same studio — one aspirant account, one payout. The broader zero-commission economics are argued in selling courses without a monthly subscription and the best zero-commission teaching platform in India.
 
@@ -27171,7 +29608,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** The best platform for a UPSC mentor to run answer-writing practice and prelims test series online (2026) — why evaluation, not lectures, is the product.
 
-Amit RatanUpdated 5 Dec 2026 · 17 min read
+Amit RatanUpdated 5 Dec 2026 · 18 min read
 
 
 On this page
@@ -27266,7 +29703,7 @@ The prelims test series is the volume product beside the capped mentorship — i
 
 Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
-Structure it in two layers on a fixed schedule: sectional tests that walk the syllabus subject by subject, then full-length mocks at increasing frequency as the exam approaches. Rank and percentile bring aspirants back weekly to see where they stand, as detailed in how to create interactive mock tests online. Question drafting can be accelerated with modern tooling under the mentor's final judgement — see the AI-based mock test generator for Indian exams — and the series bundles naturally with PDF notes and current-affairs compilations, the distribution logic covered in the best platform for selling PDF notes and test series.
+Structure it in two layers on a fixed schedule: sectional tests that walk the syllabus subject by subject, then full-length mocks at increasing frequency as the exam approaches. Rank and percentile bring aspirants back weekly to see where they stand, as detailed in how to create interactive mock tests online. Question drafting can be accelerated with modern tooling under the mentor's final judgement — see the AI-based mock test generator for Indian exams — and the series bundles naturally with PDF notes and current-affairs compilations, the distribution logic covered in the best platform for selling PDF notes and test series. If the prelims test series is your main product rather than video lectures, see which plan gives UPSC aspirants rank and percentile under your own name.
 
 
 
@@ -28524,7 +30961,7 @@ Resist two modest instincts. "My subject is too basic to sell": far more student
 
 ## How to start — no tech needed.
 
-Starting needs no technical background. The setup is doable from a phone in an afternoon: set up your academy under your own name, record a lesson the way you would record a video message for family, set a price, and share a link. There is no website to build and no code; you pay one plan after a 7-day free trial. If you can make a WhatsApp video call and receive a UPI payment, you have every skill this needs.
+Starting needs no technical background. The setup is doable from a phone in an afternoon: set up your academy under your own name, record a lesson the way you would record a video message for family, set a price, and share a link. There is no website to build and no code; you pay one plan after a 7-day free trial. If you can make a WhatsApp video call and receive a UPI payment, you have every skill this needs. If you have retired after decades in the classroom and want to start with one subject, see which plan suits a retired teacher's first online course and how simple the setup is.
 
 On AllCoaching there is no setup fee: you pay the plan price, with 0% commission on monthly plans (keep 100%) or a 10% fee per sale on yearly Starter (keep 90%), and the money arrives in your own bank. The 7-day free trial needs no card, and you never handle cash or deal with middlemen. Finding students is still your job; the honest starting playbook is in how to get paid students for online coaching free.
 
@@ -29100,7 +31537,7 @@ No. Students join for the teaching and the discipline of the slot; a plain wall,
 
 Price the live batch as a monthly fee, so your income is recurring: a student who joins in July renews in August. The level depends on your niche, frequency and depth; specialised work such as prenatal or small-group strength can fairly be priced higher. Charge for the outcome and the structure, not the minutes: a focused 8-week back-care program is worth more than a generic "yoga class" of the same length. Price recorded programs one-time, and remember every figure below is an illustrative example, not a promise.
 
-For example: a morning batch of 20 students at ₹1,000/month, keeping 90% on yearly Starter, is about ₹18,000 a month before the plan price and GST, and an evening batch doubles it without a commute between them. A recorded 30-day program at ₹999 sold to 50 students over time adds roughly ₹45,000 at the same 90%. Start reasonable, deliver visibly, and raise prices as proof accumulates. The full framework is in how to price your online course in India.
+For example: a morning batch of 20 students at ₹1,000/month, keeping 90% on yearly Starter, is about ₹18,000 a month before the plan price and GST, and an evening batch doubles it without a commute between them. A recorded 30-day program at ₹999 sold to 50 students over time adds roughly ₹45,000 at the same 90%. Start reasonable, deliver visibly, and raise prices as proof accumulates. The full framework is in how to price your online course in India. If you already run live morning batches on a monthly fee, see which platform and plan suits a yoga trainer with about 60 students in live batches.
 
 
 
@@ -33076,7 +35513,7 @@ This guide gives you that arithmetic. You will get the formula, a calculator you
 
 ## How do you calculate online course revenue and take-home?
 
-Multiply paying students by the price to get gross sales, take off the platform fee, then subtract your plan price and what you spend on ads and tools; what is left is your take-home before tax.
+Multiply paying students by the price to get gross sales, take off the platform fee, then subtract your plan price and what you spend on ads and tools; what is left is your take-home before tax. Prefer reading in Hinglish? See online padhakar kitna kama sakte hain, Hinglish me.
 
 
 
@@ -33493,7 +35930,7 @@ That means published course prices, test results with rank and percentile you ca
 
 ## Rules against deception, not teaching.
 
-Important — this is general information, not legal advice. Coaching regulations in India, and whether they apply to your specific setup, vary by state, by the size and form of your operation, and over time. Nothing here is a statement of legal compliance for any individual educator. Always verify your obligations with a qualified legal or compliance professional before acting. Figures and provisions are summarised from widely reported sources current around 2024–2026 and may change.
+Important — this is general information, not legal advice. Coaching regulations in India, and whether they apply to your specific setup, vary by state, by the size and form of your operation, and over time. Nothing here is a statement of legal compliance for any individual educator. Always verify your obligations with a qualified legal or compliance professional before acting. Figures and provisions are summarised from widely reported sources current around 2024–2026 and may change. Prefer reading in Hinglish? See coaching centre chalane ke niyam, Hinglish me.
 
 India's new coaching rules do not target teaching; they target the deception that grew up around it — guaranteed-rank promises, inflated topper counts, opaque fees, and the exploitation of children too young to be in a coaching hall — and reading them as an attack on educators is the costliest misunderstanding an honest teacher can make. The headlines arrive sounding ominous: new regulations, bans, penalties up to lakhs. But read the actual provisions and a clear pattern emerges. Every major rule prohibits a form of dishonesty, not a form of teaching. You are not barred from teaching well; you are barred from promising a rank you cannot guarantee, from claiming a success rate you cannot prove, and from hiding what a course costs. If those rules threaten your business, the problem was never the rules.
 
@@ -34518,7 +36955,7 @@ That is moving from one rented room to another. WhatsApp shares Telegram's funda
 Lined up on the dimensions that decide whether you have a business or just an audience, the contrast is stark:
 
 DimensionTelegram channelOwned app (AllCoaching)Why it mattersWho controls accessThe platformYouNo third-party off switchPayment-to-access✕ manualUPI, instantPayment grants access automaticallyContent protectionForwardableAccount-boundPaid notes do not leak freelyStudent dataNot portableOwned, exportableYour relationships are yoursFinding new studentsYour own marketingYour own marketing, plus an optional marketplace listingStill your job on any platformCostFree, fragilefrom Rs 6,999/yr, keep up to 100%10% fee on yearly Starter, 0% commission on every monthly plan
-A Telegram channel gives you reach you do not own; an owned app gives you a business you do. The economics of a platform with 0% commission on monthly plans are in the best zero-commission teaching platform in India, and the build-versus-borrow math in white-label coaching app development cost in India.
+A Telegram channel gives you reach you do not own; an owned app gives you a business you do. The economics of a platform with 0% commission on monthly plans are in the best zero-commission teaching platform in India, and the build-versus-borrow math in white-label coaching app development cost in India. If you run a large free channel and want to charge for a course, see how a teacher with a big Telegram channel can sell a paid course properly.
 
 
 
@@ -35528,7 +37965,7 @@ It is, because for professional courses the test series is often the product, no
 
 Your income depends on three things — how many students you have, what you charge for your course and test series, and how complete your offering is — so any guaranteed earning figure would be dishonest. What is fixed is the model: you set the price, the student pays, and on AllCoaching you keep 100% on monthly plans (0% commission) or 90% on yearly Starter, which adds a 10% fee per sale to its Rs 6,999 plan price.
 
-On the cost side, the start is small and predictable. After a 7-day free trial, the branded CA/CS app comes from Rs 3,999 a month at 0% commission or Rs 6,999 a year plus 10% per sale — no setup fee, no coding. Compare the custom route's first-year cost in white-label coaching app development cost in India. The live-teaching mechanics, if you are running classes from a phone, are covered in how to conduct live classes on mobile apps.
+On the cost side, the start is small and predictable. After a 7-day free trial, the branded CA/CS app comes from Rs 3,999 a month at 0% commission or Rs 6,999 a year plus 10% per sale — no setup fee, no coding. Compare the custom route's first-year cost in white-label coaching app development cost in India. The live-teaching mechanics, if you are running classes from a phone, are covered in how to conduct live classes on mobile apps. If you are a CA Inter faculty selling long recorded lectures, see which plan gives a CA faculty an own app and protects recorded lectures.
 
 100%Revenue kept on monthly plans (0% commission; 90% on yearly Starter)7 daysFree trial, no card needed to startRs 6,999Starter plan a year — no setup fee
 
@@ -35833,7 +38270,7 @@ It is, because for JEE the test series is often the product, not an add-on. A pl
 
 Let us be precise without inventing numbers. Your income depends on three things — how many students you have, what you charge for your course and test series, and how complete your offering is — so any guaranteed earning figure would be dishonest. What is fixed is the model: you set the price, the student pays, and on AllCoaching you keep 100% on monthly plans (0% commission) or 90% on yearly Starter, which adds a 10% fee per sale to its Rs 6,999 plan price. Live batches, recorded courses and test series combine into a diversified income that scales with your students rather than your effort.
 
-On the cost side, the start is small and predictable: after a 7-day free trial, from Rs 3,999 a month at 0% commission or Rs 6,999 a year plus 10% per sale, with no setup fee and no coding. The custom route's true first-year cost is laid out in white-label coaching app development cost in India. If you are running live classes from a phone, see how to conduct live classes on mobile apps.
+On the cost side, the start is small and predictable: after a 7-day free trial, from Rs 3,999 a month at 0% commission or Rs 6,999 a year plus 10% per sale, with no setup fee and no coding. The custom route's true first-year cost is laid out in white-label coaching app development cost in India. If you are running live classes from a phone, see how to conduct live classes on mobile apps. If you teach Class 11 and 12 physics to around 100 students, some offline and some online, see which platform and plan fits a physics tutor with a mixed offline and online batch.
 
 100%Revenue kept on monthly plans (0% commission; 90% on yearly Starter)7 daysFree trial, no card needed to startRs 6,999Starter plan a year — no setup fee
 
@@ -40304,7 +42741,7 @@ This is the same no-code path an individual uses to launch an online coaching ac
 
 The sharpest edge of per-seat pricing shows up when an institute does the right thing: hires a promising new teacher. That seat is billed from day one, while the first batch is still being built — so the institute pays for capacity before it earns from it.
 
-On AllCoaching the plan price covers the plan's seats, so adding a teacher within your seats does not raise the bill; moving beyond them means moving up a plan (on monthly plans, 10 seats on Growth and 20 on Pro). Running fee collection across a growing faculty is its own workload, covered in automated fee management software for teachers.
+On AllCoaching the plan price covers the plan's seats, so adding a teacher within your seats does not raise the bill; moving beyond them means moving up a plan (on monthly plans, 10 seats on Growth and 20 on Pro). Running fee collection across a growing faculty is its own workload, covered in automated fee management software for teachers. If two partners and a few teachers still share one password, see which plan gives a partner-run coaching separate logins with the right access.
 
 
 Question Often Asked
@@ -40803,7 +43240,7 @@ Question Often Asked
 
 Shift ko "ya Telegram ya app" ki tarah sochna sabse badi galti hai. Sahi mental model ek funnel hai. Telegram top-of-funnel hai, jaha aap free clips, announcements aur community ke through reach aur trust banate hain. App bottom-of-funnel hai, jaha serious students structure, automation aur depth ke liye paisa dete hain, aur payment-to-access aapke control me automatic chalta hai.
 
-Isliye Telegram band mat kijiye; free teasers aur doubt clips wahi aapka discovery engine hain. Bas har post ab ek clear destination ki taraf ishaara kare: aapka owned app, jaha paid content aur payment rehta hai. Marketplace listing iske upar sirf ek extra hai, jaise AllCoaching ke marketplace model me samjhaya hai.
+Isliye Telegram band mat kijiye; free teasers aur doubt clips wahi aapka discovery engine hain. Bas har post ab ek clear destination ki taraf ishaara kare: aapka owned app, jaha paid content aur payment rehta hai. Marketplace listing iske upar sirf ek extra hai, jaise AllCoaching ke marketplace model me samjhaya hai. Agar aapka free Telegram channel bada hai aur aap ek paid course theek se bechna chahte hain, to dekhiye bade Telegram channel wale teacher ke liye paid course ka sahi platform aur plan.
 
 
 
@@ -41501,7 +43938,7 @@ Here is the eight-step loop that turns free Reels reach into paying students on 
 
 ## The economics — free reach, leaky DMs, an owned app.
 
-Put numbers on the model and the right choice gets obvious. Reels cost ₹0 to make and distribute — that part is already efficient. The waste is downstream, in how the sale is handled. Selling by DM means you personally answer every enquiry, send your UPI ID, wait for a screenshot, verify it, and share access by hand — a process that breaks the moment more than a handful of people buy at once, and that leaves you with no clean record of who paid. The reach is free; the manual conversion quietly caps how much you can earn.
+Put numbers on the model and the right choice gets obvious. Reels cost ₹0 to make and distribute — that part is already efficient. The waste is downstream, in how the sale is handled. Selling by DM means you personally answer every enquiry, send your UPI ID, wait for a screenshot, verify it, and share access by hand — a process that breaks the moment more than a handful of people buy at once, and that leaves you with no clean record of who paid. The reach is free; the manual conversion quietly caps how much you can earn. If that is how you sell today, see how an Instagram educator moves from DMs and UPI screenshots to a checkout on their own website.
 
 The other common path — a subscription course platform — fixes the workflow but adds a fixed bill whether you sell or not, which matters while your income is still lumpy and Reels-dependent. On AllCoaching you choose: yearly Starter at ₹6,999 a year plus a 10% fee per sale, which keeps the fixed part small while sales are uneven, or a monthly plan at 0% commission (from ₹3,999 a month, stop any month) once sales are steady. Either way the branded app is included and you keep 90% or 100% of every sale — see how to sell online courses without a monthly subscription for the trade-off in detail.
 
@@ -42155,7 +44592,7 @@ Question Often Asked
 
 ### Should a state-PSC educator pay a subscription or upfront fee for the best app?
 
-Generally no. The model that fits a regional educator is a published plan price — from ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% per sale. On AllCoaching there is no setup fee; it takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, the educator keeps 90% or 100%, and payouts arrive automatically. Start on yearly Starter while sales are small, and move to a monthly plan once 0% commission saves more than the higher plan price. The hidden-cost trap of "cheap" platforms is unpacked in the truth about zero-commission teaching platforms.
+Generally no. The model that fits a regional educator is a published plan price — from ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% per sale. On AllCoaching there is no setup fee; it takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, the educator keeps 90% or 100%, and payouts arrive automatically. Start on yearly Starter while sales are small, and move to a monthly plan once 0% commission saves more than the higher plan price. The hidden-cost trap of "cheap" platforms is unpacked in the truth about zero-commission teaching platforms. If you run a BPSC coaching that sells prelims test series in both Hindi and English medium, see which plan fits a state PSC coaching selling bilingual test series.
 
 
 
@@ -43858,7 +46295,7 @@ Second, the channels: SSC aspirants gather on Telegram (PYQ groups, current-affa
 
 SSC economics are a volume game, and pricing should reflect that. Aspirants are overwhelmingly price-sensitive — many are from modest backgrounds preparing for a first government job — so an accessible price that many can buy beats a premium price that few will. For example, a monthly batch somewhere in ₹199–999 or a test series in ₹149–799 keeps the price within reach (illustrative; check what aspirants in your niche already pay).
 
-The maths favours reach over margin. As a model: a ₹299 test series bought by 500 aspirants is about ₹1.5 lakh, of which the educator keeps 90% on yearly Starter or 100% on monthly plans on AllCoaching — and a recorded course or test series sells again next cycle without proportional new effort. This is why discovery matters more than price for SSC: the constraint is rarely "can I charge more?" — it is "can enough aspirants find me?" For the full cost picture of platforms, see the real cost of a coaching platform in India.
+The maths favours reach over margin. As a model: a ₹299 test series bought by 500 aspirants is about ₹1.5 lakh, of which the educator keeps 90% on yearly Starter or 100% on monthly plans on AllCoaching — and a recorded course or test series sells again next cycle without proportional new effort. This is why discovery matters more than price for SSC: the constraint is rarely "can I charge more?" — it is "can enough aspirants find me?" For the full cost picture of platforms, see the real cost of a coaching platform in India. If you teach SSC and bank exams with two colleagues, see which plan fits a 3-teacher SSC and bank coaching that wants ranked mocks and recorded classes.
 
 
 
@@ -45099,7 +47536,7 @@ Question Often Asked
 
 ### Which should a busy teacher start with — recorded or live?
 
-Start with whichever you can deliver consistently. If your evenings are unpredictable, a recorded mini-course is safer because it does not depend on your being free at a fixed time — you build it once on a weekend and it sells on its own. If you reliably have one or two free evenings, a small live batch builds trust and reviews faster. Many teachers do a recorded course first, then add a live batch once they see real demand.
+Start with whichever you can deliver consistently. If your evenings are unpredictable, a recorded mini-course is safer because it does not depend on your being free at a fixed time — you build it once on a weekend and it sells on its own. If you reliably have one or two free evenings, a small live batch builds trust and reviews faster. Many teachers do a recorded course first, then add a live batch once they see real demand. If you teach full time and only your evenings are free, see which plan suits a school teacher starting a first paid course in the evenings.
 
 
 
@@ -45694,7 +48131,7 @@ Lekin ek baat saaf rahe: students laana aapka hi kaam rehta hai. AllCoaching mar
 
 Hindi heartland me economics alag hai, aur yahi ek Hindi-medium teacher ke liye platform choice ka bada factor hai. Students price-sensitive hote hain, isliye affordable fees zyada students laati hai aur volume se total earning badhti hai. Iska matlab teacher ki margin par platform ka cost direct asar daalta hai.
 
-Yahi par ek upfront-heavy platform Hindi-medium teacher ko sabse zyada hurt karta hai. Custom app agency se banwana mahino ka kaam aur kaafi mehenga ho sakta hai, jaisa branded mobile app ka real cost dikhata hai, jo heartland economics me structurally unaffordable hai. Monthly Rs 3,999 (0% commission) ya yearly Rs 6,999 + 10% fee per sale is liye matter karta hai: kharcha published rehta hai aur aap apni sales ke hisaab se plan chun sakte hain, risk educator par nahi rehta.
+Yahi par ek upfront-heavy platform Hindi-medium teacher ko sabse zyada hurt karta hai. Custom app agency se banwana mahino ka kaam aur kaafi mehenga ho sakta hai, jaisa branded mobile app ka real cost dikhata hai, jo heartland economics me structurally unaffordable hai. Monthly Rs 3,999 (0% commission) ya yearly Rs 6,999 + 10% fee per sale is liye matter karta hai: kharcha published rehta hai aur aap apni sales ke hisaab se plan chun sakte hain, risk educator par nahi rehta. Agar aap chhote shehar me Hindi-medium competitive exam coaching chalate hain, to dekhiye Hindi-medium coaching ko apne naam ka app aur website kaise milega, aur kaunsa plan sahi hai.
 
 
 
@@ -58460,7 +60897,7 @@ Strategic Reframe
 
 ### Standalone Fees vs Checkout-Integrated Fees
 
-A standalone fee product records and chases payments. On a selling platform the payment is the gate: the student pays first, access opens after, and course, test-series and live-batch payments all flow through one checkout with automatic payouts to your bank. That removes the chasing for online sales; offline fees still need their own record.
+A standalone fee product records and chases payments. On a selling platform the payment is the gate: the student pays first, access opens after, and course, test-series and live-batch payments all flow through one checkout with automatic payouts to your bank. That removes the chasing for online sales; offline fees still need their own record. If you lose the first week of every month chasing fees from a couple of hundred students, see how to collect coaching fees online with reminders and stop access when fees lapse.
 
 
 Collection Stack
@@ -60487,7 +62924,7 @@ To run live classes on a phone, go live free on YouTube, Meet or Zoom for open c
 
 ## The 3 paths Indian educators use today.
 
-Every Indian teacher who decides to go live on mobile faces the same three-way fork. Path 1 is the consumer stack — open YouTube, Zoom, or Google Meet, hit "Go Live", deal with the missing payment and attendance pieces separately. Path 2 is the custom build — hire a developer team, pay for months of development, then maintain the app for years. Path 3 is the purpose-built educator app — install, configure, go live the same day, typically, with payments, attendance and recording handled natively.
+Every Indian teacher who decides to go live on mobile faces the same three-way fork. Path 1 is the consumer stack — open YouTube, Zoom, or Google Meet, hit "Go Live", deal with the missing payment and attendance pieces separately. Path 2 is the custom build — hire a developer team, pay for months of development, then maintain the app for years. Path 3 is the purpose-built educator app — install, configure, go live the same day, typically, with payments, attendance and recording handled natively. Prefer reading in Hinglish? See mobile se online class kaise kare, Hinglish me.
 
 The choice is about which workflow you want to operate. Each path has a real cost and a real setup time, and the right one depends on where you are in your teaching business. India's EdTech market was valued at ₹1,10,198 crore (about US$ 12.75 billion) in 2024[1], and the live-class layer sits at the centre of that spend.
 
@@ -64710,7 +67147,7 @@ Question Often Asked
 
 ### Will my existing offline students stop paying me if I publish the same content online cheaper?
 
-Usually not, if you price the tiers clearly. An online tier at a lower price tends to reach different students — other cities, other schedules, lower-budget families — while offline parents value the physical classroom, in-person doubt solving and the local identity of your centre. Keep what each tier includes clearly different, and the two can grow together.
+Usually not, if you price the tiers clearly. An online tier at a lower price tends to reach different students — other cities, other schedules, lower-budget families — while offline parents value the physical classroom, in-person doubt solving and the local identity of your centre. Keep what each tier includes clearly different, and the two can grow together. If you are not selling online yet and first want timetables, attendance and a student app for your offline batches, see which plan suits an offline coaching with four batches and three teachers.
 
 
 

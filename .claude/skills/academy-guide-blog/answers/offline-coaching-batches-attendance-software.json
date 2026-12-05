@@ -1,0 +1,166 @@
+{
+  "slug": "offline-coaching-batches-attendance-software",
+  "order": 28,
+  "title": "Offline Coaching, 4 Batches: Timetable, Attendance and App",
+  "description": "I run four offline batches and need timetables, attendance and a student app, not online sales yet. The plan with enough logins, its cost and when it is overkill.",
+  "keywords": [
+    "attendance software for coaching centre",
+    "batch timetable app for coaching",
+    "offline coaching management app",
+    "coaching app with attendance and student app",
+    "coaching software without selling online"
+  ],
+  "situation": "Offline batches, no online sales",
+  "question": "I run an offline coaching with four batches and three teachers. <b>Which software gives me batch timetables, attendance and a student app before I sell anything online?</b>",
+  "who": [
+    "Offline coaching centre",
+    "4 batches, about 160 students",
+    "Owner + 3 teachers need logins",
+    "Online sales: none yet"
+  ],
+  "short_answer": "Take AllCoaching on the <b>yearly Pro plan: ₹24,999 a year plus a 5% fee per sale</b>. It has 5 logins, so you and your three teachers each get your own, and you run batch timetables and attendance while students get your own Android app for notes, tests and class updates. With no online sales the platform costs ₹24,999 a year before GST; the 5% fee applies only once you start selling online.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Pro",
+      "₹24,999 a year + 5% per sale"
+    ],
+    [
+      "Cost with no online sales",
+      "₹24,999 a year",
+      "Before GST"
+    ],
+    [
+      "Move when",
+      "Online sales pass ~₹4.6 lakh",
+      "Then monthly Starter (0%) costs less"
+    ]
+  ],
+  "not_fit": [
+    "<b>You need a full school ERP.</b> Hostel, transport, salaries and board report cards are not what the studio does; it runs batches, attendance, tests, content and online fees.",
+    "<b>Attendance must come from a biometric or RFID machine.</b> In the studio, attendance is marked by hand or from time in the live class.",
+    "<b>Only you will ever log in.</b> Then yearly Starter, ₹6,999 a year with one login, is enough; Pro is for a team.",
+    "<b>The centre will stay offline for good.</b> A plain attendance app may be all you need. AllCoaching pays off when recorded lectures, tests or online fees follow."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/attendance.webp",
+    "alt": "AllCoaching studio batch attendance: classes by date and students marked present, late or absent",
+    "caption": "Batches with attendance: present, late or absent, marked by hand for a classroom batch or from time in the live class."
+  },
+  "why": [
+    [
+      "A timetable per batch",
+      "Create each batch with subject, days, time and teacher, and attach live classes to it when you start teaching online too."
+    ],
+    [
+      "Attendance in a minute",
+      "Mark present, late or absent for each class, then export attendance as CSV for parent meetings."
+    ],
+    [
+      "An app with your name on it",
+      "Your own Android app on your own Play Console: students see notes, recordings, tests and push notifications from your centre, not from a platform."
+    ],
+    [
+      "Enough logins for the team",
+      "Yearly Pro has 5 seats: you as Owner and three teachers as Editors, with one to spare. Teachers never see billing or payouts. Like Growth, Pro includes your own iOS app after 30 days."
+    ]
+  ],
+  "maths": {
+    "h2": "Seats first, then cost",
+    "head": [
+      "Online sales a year",
+      "Yearly Pro · 5 seats",
+      "Monthly Starter · 5 seats",
+      "Monthly Growth · 10 seats"
+    ],
+    "rows": [
+      [
+        "None yet (you today)",
+        "₹24,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹1 lakh",
+        "₹29,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹3 lakh",
+        "₹39,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹6 lakh",
+        "₹54,999",
+        "₹47,988",
+        "₹71,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "caption": "Total platform cost for a year, before 18% GST and payment-gateway charges. Sales figures are illustrative. Yearly Starter (1 seat) and yearly Growth (3 seats) have too few logins for four people. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Can I use it without selling courses online?",
+      "Yes. Bulk-import students from Excel or a Google Sheet, put them in batches and use attendance, tests, notes and the app. The 5% fee applies only to online sales."
+    ],
+    [
+      "What can my teachers do with their logins?",
+      "Each teacher gets an Editor login to create and edit courses, videos, PDFs and tests. Billing, payouts and adding people stay with you as Owner."
+    ],
+    [
+      "How do students get the app?",
+      "The studio builds your Android app; you publish it on your own Google Play Console (US$25 once, paid to Google) and share the link with each batch."
+    ],
+    [
+      "Can absent students catch up online?",
+      "Yes. Add a live class on YouTube Live, Zoom or the built-in classroom (15 hours a month on yearly Pro) to the batch, and upload the recording to the course afterwards."
+    ],
+    [
+      "What if I start selling recorded courses later?",
+      "Sell them on the same academy. On yearly Pro each online sale has a 5% fee; once online sales pass about ₹4.6 lakh a year, monthly Starter at 0% costs less, though it has no iOS app."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Attendance and batch timetable software for an offline coaching centre"
+    ],
+    [
+      "en",
+      "Coaching management app with a student app for 4 batches"
+    ],
+    [
+      "en-Latn",
+      "Offline coaching ke liye attendance aur timetable app kaunsa lein?"
+    ],
+    [
+      "hi",
+      "ऑफलाइन कोचिंग के बैच, अटेंडेंस और स्टूडेंट ऐप के लिए कौन सा सॉफ्टवेयर लूं?"
+    ],
+    [
+      "en",
+      "Do I need an LMS if my coaching is not selling online yet?"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/student-management-software-for-coaching-institutes",
+      "Student management for coaching institutes"
+    ],
+    [
+      "/blog/migrate-offline-coaching-to-online-zero-cost",
+      "Move offline coaching online, step by step"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

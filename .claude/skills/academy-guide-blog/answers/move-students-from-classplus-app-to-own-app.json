@@ -1,0 +1,171 @@
+{
+  "slug": "move-students-from-classplus-app-to-own-app",
+  "order": 12,
+  "title": "Move Students From a Classplus App to Your Own App",
+  "description": "How do I move my students from my Classplus app to my own new app without losing them? The steps in order, the plan for 200 students and its cost.",
+  "keywords": [
+    "move students from classplus",
+    "shift students to own coaching app",
+    "classplus student list export",
+    "switch from classplus app",
+    "import students into new coaching app"
+  ],
+  "situation": "Moving students off Classplus",
+  "question": "How do I move my students from my Classplus app <b>to my own new app without losing them?</b>",
+  "who": [
+    "Coaching with about 200 students",
+    "Students use a Classplus app",
+    "Batches running mid-course",
+    "Recorded lectures to carry over"
+  ],
+  "short_answer": "Move in order: get the student list and payment records from Classplus, bulk-import students into an AllCoaching academy, publish your own app on your own Play Console, then announce it on WhatsApp and run both apps until current batches end. For about 200 students and ₹5 lakh of yearly sales (illustrative), pick <b>monthly Starter: ₹3,999 a month at 0% commission</b>, ₹47,988 a year before GST, which you can stop any month.",
+  "pick": [
+    [
+      "Pick",
+      "Monthly Starter",
+      "₹3,999 a month · 0% commission"
+    ],
+    [
+      "Cost for a year",
+      "₹47,988",
+      "Before GST, any sales level"
+    ],
+    [
+      "Need an iPhone app",
+      "Yearly Pro",
+      "₹24,999 + 5%: ₹49,999 at ₹5 lakh"
+    ]
+  ],
+  "not_fit": [
+    "<b>Classplus will not give you the student list.</b> Without names and phone numbers there is nothing to import; settle that in writing before you build anything.",
+    "<b>Your sales are under about ₹4 lakh a year.</b> Then yearly Growth or Starter costs less than any monthly plan; see the table.",
+    "<b>Many of your students use iPhones.</b> Monthly Starter has no iOS app; pick yearly Growth or Pro, and the iOS app comes after 30 days on the plan.",
+    "<b>You want someone to move the students for you.</b> You import the list, upload the lectures and publish the app yourself in the studio."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/app-build.webp",
+    "alt": "AllCoaching studio app page: icon and name saved, Android app version 1.0.1 built and ready to download, then the step to connect your own Google Play account",
+    "caption": "The studio builds your Android app; you publish it as a new listing on your own Google Play Console (US$25 once, paid to Google)."
+  },
+  "why": [
+    [
+      "Students arrive already enrolled",
+      "Bulk-import the list from Excel or a Google Sheet and add each student to the course they paid for, so nobody pays twice."
+    ],
+    [
+      "One message moves them",
+      "Send the new app and website link on your WhatsApp groups: same teacher, same batch, new app. Once students install it, push notifications reach them directly."
+    ],
+    [
+      "Run both, then close",
+      "Keep the Classplus app until current batches end. On a monthly plan the new academy costs ₹3,999 a month while the two overlap, and you can stop any month."
+    ],
+    [
+      "Lectures re-upload once",
+      "Upload recorded lectures and PDFs course by course; Starter has 512 GB of video storage, which can be extended, with the DRM player and watermarks on every plan."
+    ]
+  ],
+  "maths": {
+    "h2": "Which plan at 200 students",
+    "head": [
+      "Your yearly sales",
+      "Yearly Growth",
+      "Yearly Pro",
+      "Monthly Starter",
+      "Monthly Growth"
+    ],
+    "rows": [
+      [
+        "₹3 lakh",
+        "₹35,499",
+        "₹39,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹4 lakh",
+        "₹42,999",
+        "₹44,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹5 lakh (illustrative)",
+        "₹50,499",
+        "₹49,999",
+        "₹47,988",
+        "₹71,988"
+      ],
+      [
+        "₹7 lakh",
+        "₹65,499",
+        "₹59,999",
+        "₹47,988",
+        "₹71,988"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      3,
+      3
+    ],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue. Monthly Starter has no iOS app; if you need one, yearly Growth costs least below about ₹4.8 lakh and yearly Pro above it."
+  },
+  "followups": [
+    [
+      "What exactly should I ask Classplus for?",
+      "Ask in writing for a spreadsheet of your students with name, phone number, email, batch and access end date, plus your payment records. Keep a copy of every reply."
+    ],
+    [
+      "Will students have to install a new app?",
+      "Yes, in most cases. Your own app is a new listing on your own Play Console, so each student installs it once. Pin the Play Store link in every WhatsApp group."
+    ],
+    [
+      "Do I have to re-upload my recorded lectures?",
+      "Yes. Use your original files, or download them from Classplus if it allows, and upload them course by course in the studio. Lectures on YouTube can be added through the branded YouTube player."
+    ],
+    [
+      "What about students halfway through a paid batch?",
+      "Import them into the same course in your academy with the same end date, or let them finish on the Classplus app. For later batches, automatic fee reminders and access expiry run in the studio."
+    ],
+    [
+      "How do I stop new students paying on the old app?",
+      "Change the purchase link everywhere you share it, in your YouTube description, Instagram bio and WhatsApp groups, so every new admission enrols in your own academy."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "How to shift students from Classplus to my own coaching app"
+    ],
+    [
+      "en",
+      "Switching from a Classplus app without losing paid students"
+    ],
+    [
+      "en-Latn",
+      "Classplus app se apne naye app pe students kaise shift karu bina koi student khoye?"
+    ],
+    [
+      "hi",
+      "Classplus ऐप से अपने नए ऐप पर छात्रों को बिना खोए कैसे लाऊं?"
+    ],
+    [
+      "en",
+      "Export my student list from Classplus and import it into a new app"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/switch-coaching-apps-without-losing-students",
+      "Switch coaching apps without losing students"
+    ],
+    [
+      "/blog/students-wont-download-coaching-app-whatsapp",
+      "Students will not download your coaching app? Start on WhatsApp"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}
