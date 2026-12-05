@@ -280,7 +280,9 @@ def build(cpath):
   <!-- Schema 5/6: SoftwareApplication -->
 {ld(software)}
   <!-- Schema 6/6: DefinedTermSet (built from #glossary) -->
-{ld({"@context": "https://schema.org", "@type": "DefinedTermSet"})}</head>
+{ld({"@context": "https://schema.org", "@type": "DefinedTermSet"})}
+  <script src="/assets/attribution.js?v=4" defer></script>
+</head>
 '''
     body = f'''
 <body class="v3">

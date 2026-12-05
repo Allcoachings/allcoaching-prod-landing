@@ -39,8 +39,8 @@ Unlimited YouTube video (branded player) · unlimited live classes on YouTube Li
 
 ## Copy rules
 - "0% commission", "keep 100%", "zero commission" = **monthly only**. Say "0% commission on every monthly plan" or "keep 90–100% of every sale".
-- Headline (as on studio): **"0% commission on every monthly plan"**, from ₹3,999 a month. Yearly is the alternative: "lower fixed fee, small fee per sale", from ₹6,999 a year.
-- Lead with monthly 0% on /pricing, the homepage and ads; monthly is the default toggle state; `/pricing#yearly` opens yearly.
+- Headline order (owner, 2026-11-25): yearly first, "lower fixed fee, small fee per sale", from ₹6,999 a year; then monthly, "0% commission on every monthly plan", from ₹3,999 a month (wording as on studio).
+- Lead with yearly plans on /pricing, the homepage and ads (owner, 2026-11-25): yearly is the default toggle state; monthly 0% is the second option.
 - Always add "+ GST" or "prices exclude GST" near prices. Payment-gateway charges on student payments are separate (gateway's rate).
 - Never "free plan", "free forever", "₹0 to start", "no upfront cost", "one-time", "lifetime", "no subscription" (both billings are subscriptions), "cheap/cheapest/affordable/lowest price".
 - Payouts: automatic via Razorpay, on Razorpay's settlement cycle: usually T+2 days, instant settlement available (owner, 24 Nov 2026). Say exactly that; never promise faster. Payment-gateway charges are separate.

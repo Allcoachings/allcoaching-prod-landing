@@ -27,7 +27,7 @@ Biology alone is half the paper, so one well-taught subject is a complete busine
 
 ## One subject is a complete business.
 
-A NEET teacher can start their own app to sell biology test series and recorded lectures by launching your own branded studio on an academy platform — from ₹3,999 a month at 0% commission or ₹6,999 a year, after a 7-day free trial with no card — and the surprising part is not the price; it is that **one well-taught NEET subject is a complete, sellable business, not a fragment of one.** The instinctive worry — "but the big apps teach all three subjects with star faculty, who will pay for just my biology?" — has the market exactly backwards. Aspirants do not buy completeness; they buy marks. And in NEET, half the marks sit inside one subject.
+A NEET teacher can start their own app to sell biology test series and recorded lectures by launching your own branded studio on an academy platform — from ₹3,999 a month at 0% commission or ₹6,999 a year, after a 7-day free trial with no card — and the surprising part is not the price; it is that **one well-taught NEET subject is a complete, sellable business, not a fragment of one.** The instinctive worry — "but the big apps teach all three subjects with star faculty, who will pay for just my biology?" — has the market exactly backwards. Aspirants do not buy completeness; they buy marks. And in NEET, half the marks sit inside one subject. If you teach NEET in Kota and want a batch under your own name, see [how a Kota NEET faculty starts their own online batch and app, and which plan fits](https://allcoaching.in/answers/kota-neet-faculty-own-online-batch).
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
