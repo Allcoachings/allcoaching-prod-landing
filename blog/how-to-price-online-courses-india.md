@@ -233,6 +233,10 @@ Early-bird prices with a real end date. Bundle savings students can check. One c
 
 Countdown timers that reset. "Last day" offers every week. Made-up original prices. Fees that appear only at checkout.
 
+Here is how a discount code is set up in the AllCoaching studio:
+
+Creating a discount code in the AllCoaching studio (Hindi, with an English audio track)
+
 ## Common online course pricing mistakes
 
 The most common course pricing mistake is copying a competitor's price without knowing your own take-home.

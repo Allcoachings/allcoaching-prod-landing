@@ -151,6 +151,10 @@ Between about ₹40,000 and ₹78,000 a month with an iOS app, Pro yearly (₹24
 
 In the AllCoaching studio you open Content, then Test series, upload your question paper as a Word or CSV file, set the time, marks and negative marking, and publish the test inside a course; every attempt is then scored automatically and each student gets a rank and percentile on the leaderboard. The screens below are the real ones, with sample data.
 
+The whole flow, from a new test to a published one, is in this short video:
+
+Creating a test series in the AllCoaching studio (Hindi, with an English audio track).
+
 ### 1. Start from the paper you already have
 
 The New test screen asks for a title and description, then your question paper: "A Word (.docx) or CSV file written like the sample", from which questions, options, answers and explanations come in on their own. A sample file shows the format, and you can also add questions one at a time. On the right you choose the type (full-length mock, chapter test, sprint or olympiad), the level, the language and tags for topic, exam or chapter.

@@ -226,6 +226,10 @@ Watermarking
 
 Video playback carries a **watermark**, so a screen-recorded copy that reaches Telegram points back to the account it came from. That makes leaking riskier for the student and gives you something concrete to act on.
 
+This is how a course video is uploaded for protected playback in the AllCoaching studio:
+
+Uploading a course video securely in the AllCoaching studio (Hindi, with an English audio track).
+
 Your part
 
 ### Monitoring and takedown

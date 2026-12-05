@@ -208,6 +208,10 @@ If you are on a standalone gateway plus separate tools and want to move to [AllC
 6. **Day 6: Test a payment and a refund** Run one small test payment and one refund, and confirm both appear correctly in your studio's transactions and your bank.
 7. **Day 7: Retire the tools you no longer need** Stop sending old payment links, and keep your accounting tool for GST invoicing if you are registered. Fewer vendors, fewer reconciliations.
 
+Here is the payout setup from day 2 in the AllCoaching studio:
+
+Setting up payments in the AllCoaching studio so course sales reach you (Hindi, with an English audio track)
+
 ## The strategic conclusion — buy the stack, not the gateway.
 
 The "best UPI payment gateway for online courses" question is too narrow for most Indian course sellers. The better question is: what does my all-in payment and delivery stack cost, and what would an integrated alternative cost?

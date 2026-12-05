@@ -63,6 +63,10 @@ Building these yourself takes months; on a platform most are built in.
 4. Schedule the class; enrolled students see it in the course.
 5. Attach the recording to the course afterwards.
 
+Connecting your Zoom or YouTube account in the AllCoaching studio looks like this:
+
+Connecting YouTube, Zoom and Razorpay in the AllCoaching studio (Hindi, with an English audio track)
+
 The built-in live classroom has monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly); live classes on YouTube Live or Zoom are unlimited on every plan, subject to your own Zoom plan.
 
 Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.

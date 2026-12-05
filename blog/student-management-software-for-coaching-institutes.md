@@ -140,6 +140,10 @@ Question educators ask
 
 Yes. Create two batches of the same course, such as Morning and Evening, and add that course's enrolled students to each. Each batch has its own timetable and its own attendance register.
 
+Here is the whole Create batch flow in the AllCoaching studio:
+
+Creating batches for a course in the AllCoaching studio (Hindi, with an English audio track)
+
 This is attendance for the batches of a course you sell. The feature page does not describe biometric devices or room and substitute planning for a whole campus, so do not buy it for those.
 
 ## How do you see who paid and who has access?

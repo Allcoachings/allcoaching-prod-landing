@@ -786,6 +786,9 @@ Between about ₹40,000 and ₹78,000 a month with an iOS app, Pro yearly (₹24
 
 In the AllCoaching studio you open Content, then Test series, upload your question paper as a Word or CSV file, set the time, marks and negative marking, and publish the test inside a course; every attempt is then scored automatically and each student gets a rank and percentile on the leaderboard. The screens below are the real ones, with sample data.
 
+The whole flow, from a new test to a published one, is in this short video:
+
+Creating a test series in the AllCoaching studio (Hindi, with an English audio track).
 
 
 ### 1. Start from the paper you already have
@@ -1862,6 +1865,9 @@ Add a person in Settings, then Team. Studio preview · sample data
 - Agree the working rulesDecide one course or section per teacher, a naming rule for uploads, and who makes a course or test live. Then add the remaining teachers.
 
 
+Here are the same steps in the AllCoaching studio:
+
+Adding teachers and staff in Settings, then Team, in the AllCoaching studio (Hindi, with an English audio track)
 Start with two teachers, not all eight. Watch one week of uploads, settle your naming rule, then add the rest.
 
 
@@ -2270,6 +2276,9 @@ Question educators ask
 Yes. Create two batches of the same course, such as Morning and Evening, and add that course's enrolled students to each. Each batch has its own timetable and its own attendance register.
 
 
+Here is the whole Create batch flow in the AllCoaching studio:
+
+Creating batches for a course in the AllCoaching studio (Hindi, with an English audio track)
 This is attendance for the batches of a course you sell. The feature page does not describe biometric devices or room and substitute planning for a whole campus, so do not buy it for those.
 
 
@@ -2822,6 +2831,9 @@ The upload window gives three choices, and the choice is the whole decision in m
 
 We say this on our own courses page too: a YouTube video can also be opened outside your course, so for paid lessons an AllCoaching upload is the safer choice. The upload accepts MP4, MOV and other video files, and it keeps uploading if you close the window, which matters when you are moving a hard disk of lectures over a home connection.
 
+Here is a lecture being uploaded in the studio:
+
+Uploading a course video securely in the AllCoaching studio (Hindi, with an English audio track).
 
 
 ### What the player and course give you
@@ -3639,6 +3651,9 @@ A yearly plan with a fee charges a low fixed price once a year plus a percentage
 - Common to both. Prices exclude 18% GST, there is no setup fee and no sales limit, and the payment gateway's own charge on student payments is separate on every plan.
 
 
+Here is how the two billing options look when you choose a plan in the AllCoaching studio:
+
+Comparing monthly and yearly plans in the AllCoaching studio (Hindi, with an English audio track)
 Both sets of plans sit behind one toggle in the studio's plan picker, with the share of each sale you keep printed on every card.
 
 
@@ -6105,6 +6120,9 @@ What the AllCoaching built-in live classroom adds, as seen in the studio. Illust
 - Captions: in Hindi, Punjabi and English, useful for noisy rooms, low volume and revision.
 
 
+Here is how a live class is taken from the AllCoaching studio:
+
+Taking a live class from the AllCoaching studio (Hindi, with an English audio track).
 On AllCoaching, every plan includes unlimited live classes on YouTube Live or Zoom through the built-in integrations, plus built-in live classroom hours by plan: Starter, Growth and Pro monthly plans include 20, 50 and 90 hours a month, and the yearly plans 5, 10 and 15 hours a month. So you can keep free classes on YouTube, run doubt sessions on Zoom, and put the paid batch in the built-in room, all from one studio.
 
 
@@ -7401,7 +7419,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** An online course launch plan for Indian educators: a 30-day, week-by-week checklist to check demand, build your course page, warm up students and launch honestly.
 
-Amit RatanUpdated 5 Dec 2026 · 18 min read
+Amit RatanUpdated 5 Dec 2026 · 19 min read
 
 
 On this page
@@ -7610,6 +7628,9 @@ Send the waitlist a short message: the course opens tomorrow, here is what is in
 
 On AllCoaching, coupons and lead forms are on every plan, so the waitlist form and the early-bird coupon live on your own academy. Live classes are unlimited on YouTube Live or Zoom on every plan, and each plan also includes hours in the built-in live classroom (20, 50 or 90 hours a month on the monthly plans).
 
+Here is how an early-bird coupon is created in the AllCoaching studio:
+
+Creating a discount code in the AllCoaching studio (Hindi, with an English audio track)
 
 
 
@@ -10673,6 +10694,9 @@ You have three options on WhatsApp:
 
 Our guide on WhatsApp Channels for coaching educators in India covers setting one up and what to post. Whichever you choose, every message should end with a link back to your academy, because the academy is where the student acts.
 
+Your academy app also has its own community feed for updates to students. Here it is in the AllCoaching studio:
+
+Posting to your students in the community feed of the AllCoaching studio (Hindi, with an English audio track)
 
 
 
@@ -11165,6 +11189,9 @@ One more: do not leave payment records only inside a chat app. When a parent ask
 
 On AllCoaching, UPI and card checkout is part of every plan, and payouts reach your bank account automatically through Razorpay. You build your academy, set a price on each course, and students pay on your own academy website or Android app (iOS app on Growth and Pro, after 30 days). You still verify your identity and bank account during setup, because that is how regulated payments work in India.
 
+Here is that setup in the AllCoaching studio, from start to finish:
+
+Setting up payments in the AllCoaching studio so course sales reach you (Hindi, with an English audio track)
 The path is the one this guide describes: sign up, choose a plan, upload your course, connect your domain and start selling. Every plan starts with a 7-day free trial with no card needed, and you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan. For the full picture of selling online, read how to sell courses online in India and our guide to an LMS with your own domain.
 
 
@@ -11677,6 +11704,7 @@ The first line is your outcome sentence. Then list what is inside: number of mod
 
 In the AllCoaching studio, the Content section holds your videos, PDFs and test series, and a course bundles them in the order you choose. Videos come in through YouTube, so you upload once to YouTube and add the lesson to the course. Students buy through UPI or card checkout, access opens automatically, and payouts reach your bank through Razorpay. The course lives on your own academy website and your own Android app on every plan, with the iOS app on Growth and Pro, after 30 days. If you have not decided where your academy will live yet, our explainer on what an online academy is covers the options.
 
+Creating a course in the AllCoaching studio and getting it ready to sell (Hindi, with an English audio track).
 
 Build your own academy. Try it free for 7 days.
 
@@ -17421,6 +17449,9 @@ Most of your students will open the page on a phone, often from a WhatsApp link.
 
 A web address such as youracademy.in/ssc-maths-hindi looks like a real academy and stays yours if you change tools later. Every AllCoaching plan includes connecting your own domain, so the course page, checkout and your app all carry your name.
 
+Here is how a course is created and put on sale in the AllCoaching studio:
+
+Creating a course and putting it on sale in the AllCoaching studio (Hindi, with an English audio track).
 
 
 
@@ -23169,6 +23200,9 @@ In the student app: the timed test, the result with rank and percentile, and the
 - Detailed solutions likheinHar question ka step-by-step solution — yahi aapki teaching ka asli proof hai.
 - UPI on karein, apne channels se students laayeinPayment on karke automatic payouts set karein, aur YouTube, Telegram aur WhatsApp par free test share karke students tak pahunchein.
 
+Studio me test series kaise banti hai, yeh is video me dekhein:
+
+AllCoaching studio me test series banana (Hindi, with an English audio track).
 Recording ya explanation-video setup ke liye budget guide ghar se online teaching ke liye budget studio setup me hai.
 
 
@@ -31036,6 +31070,9 @@ Early-bird prices with a real end date. Bundle savings students can check. One c
 Countdown timers that reset. "Last day" offers every week. Made-up original prices. Fees that appear only at checkout.
 
 
+Here is how a discount code is set up in the AllCoaching studio:
+
+Creating a discount code in the AllCoaching studio (Hindi, with an English audio track)
 
 
 
@@ -39160,7 +39197,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** Multi-teacher coaching platform for institutes: 0% commission monthly from Rs 3,999 or yearly from Rs 6,999, team seats included, no per-teacher fee, separate logins.
 
-Amit RatanUpdated 5 Dec 2026 · 15 min read
+Amit RatanUpdated 5 Dec 2026 · 16 min read
 
 
 On this page
@@ -39274,6 +39311,9 @@ Courses in the studio: each card shows its status, students, revenue and price. 
 - Keep up to 100%, settle teacher payments yourselfOn a monthly plan the institute keeps 100% of each sale; on a yearly plan, 90–95%. How the institute pays its teachers is its own internal arrangement.
 - Switch on your marketplace listingTurn on the AllCoaching marketplace listing so students browsing by exam, subject or language can find your courses — an extra channel alongside the institute's own marketing.
 
+Here is how teachers are added in the AllCoaching studio:
+
+Adding teachers and staff to your institute in the AllCoaching studio (Hindi, with an English audio track)
 This is the same no-code path an individual uses to launch an online coaching academy without coding — extended so a faculty operates under one institute brand.
 
 
@@ -41595,6 +41635,9 @@ An early-bird price works when it is true: a real lower price until a real date,
 
 In AllCoaching you can publish free content (a sample lesson, notes or a free test) to collect leads, add lead forms to your pages, and create coupon codes for an early-bird or a referral, all inside your own academy. Every plan starts with a 7-day free trial, no card needed. After that, monthly plans take 0% commission, from ₹3,999 a month, or yearly plans start at ₹6,999 a year plus a fee per sale; prices exclude GST. Our online course launch plan puts the ladder on a calendar.
 
+Here is how free content is published in the AllCoaching studio:
+
+Publishing free content in the AllCoaching studio to bring in students (Hindi, with an English audio track)
 
 Build your own academy. Try it free for 7 days.
 
@@ -42219,6 +42262,9 @@ For most Indian educators, the right protection is a layered, low-cost stack aim
 - Layer 03. Device and session limitsCap how many devices and concurrent sessions one account can use, so a single paid login cannot quietly serve a whole group. This stops the most common silent form of piracy: login-sharing.
 - Layer 04. Monitoring and fast takedownsPeriodically search your course title and name on Telegram, YouTube and Google, and when you find a leak, file a copyright takedown immediately. Speed limits how far a leak spreads — the legal side is covered in Indian EdTech laws and regulations for teachers.
 
+Layer 01 in practice: uploading a course video to protected hosting in the AllCoaching studio.
+
+Uploading a course video securely in the AllCoaching studio (Hindi, with an English audio track).
 
 
 
@@ -48840,7 +48886,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** Sell an IBPS, SBI or RBI test series online in India: which exams first, building and checking mocks, pricing tiers, reaching aspirants and platform costs.
 
-Amit RatanUpdated 5 Dec 2026 · 7 min read
+Amit RatanUpdated 5 Dec 2026 · 8 min read
 
 
 On this page
@@ -48966,6 +49012,9 @@ Start now if you can write and check questions in the current pattern, have time
 - Week 3: start the 7-day free trial at studio.allcoaching.in, set up your academy, upload tests and set prices.
 - Week 4: share the free mock on YouTube, Telegram and WhatsApp; open enrolment; keep releasing mocks on schedule.
 
+For week 3, this is how a test series is created in the AllCoaching studio:
+
+Creating a test series in the AllCoaching studio (Hindi, with an English audio track).
 
 
 
@@ -51938,6 +51987,9 @@ Building these yourself takes months; on a platform most are built in.
 - Schedule the class; enrolled students see it in the course.
 - Attach the recording to the course afterwards.
 
+Connecting your Zoom or YouTube account in the AllCoaching studio looks like this:
+
+Connecting YouTube, Zoom and Razorpay in the AllCoaching studio (Hindi, with an English audio track)
 The built-in live classroom has monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly); live classes on YouTube Live or Zoom are unlimited on every plan, subject to your own Zoom plan.
 
 
@@ -55137,6 +55189,7 @@ Authoring
 
 Setup defines the blueprint (exam, marks, duration, sections). Questions is the inline MCQ editor with four options, correct-answer marker, explanation field, topic / chapter tag, marks, and negative marking on one screen. Pricing decides free, paid or included with a course.
 
+Creating a test series in the AllCoaching studio, from setup to publishing (Hindi, with an English audio track).
 Drafting
 
 
@@ -57006,6 +57059,9 @@ If you are on a standalone gateway plus separate tools and want to move to AllCo
 - Day 6: Test a payment and a refundRun one small test payment and one refund, and confirm both appear correctly in your studio's transactions and your bank.
 - Day 7: Retire the tools you no longer needStop sending old payment links, and keep your accounting tool for GST invoicing if you are registered. Fewer vendors, fewer reconciliations.
 
+Here is the payout setup from day 2 in the AllCoaching studio:
+
+Setting up payments in the AllCoaching studio so course sales reach you (Hindi, with an English audio track)
 
 
 
@@ -57150,7 +57206,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** Fee collection and receipt app for coaching institutes, 2026: automated UPI collection, instant digital receipts, defaulter tracking and the true cost of registers.
 
-Amit RatanUpdated 5 Dec 2026 · 30 min read
+Amit RatanUpdated 5 Dec 2026 · 31 min read
 
 
 On this page
@@ -57462,6 +57518,9 @@ Reports & Audit Trail
 
 See every payment in the studio's transactions and sales in its analytics. Keep the exported records with your accounts, so a parent dispute or tax question can be answered from the payment reference.
 
+Here is the same sales and transactions view in the studio:
+
+Tracking sales and transactions in the AllCoaching studio (Hindi, with an English audio track)
 The cost is the plan price, published before you sign up. There is no separate fee-management subscription and no setup fee: monthly plans are ₹3,999, ₹5,999 or ₹7,999 a month at 0% commission (you keep 100% of each sale), and yearly plans are ₹6,999, ₹12,999 or ₹24,999 a year with a 10%, 7.5% or 5% fee per sale, all excluding GST, after a 7-day free trial. The plan also covers your website, app, content hosting and live classes, so it is not only a fee tool.
 
 
@@ -58429,6 +58488,9 @@ Watermarking
 
 Video playback carries a watermark, so a screen-recorded copy that reaches Telegram points back to the account it came from. That makes leaking riskier for the student and gives you something concrete to act on.
 
+This is how a course video is uploaded for protected playback in the AllCoaching studio:
+
+Uploading a course video securely in the AllCoaching studio (Hindi, with an English audio track).
 
 Your part
 
@@ -59571,6 +59633,9 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 - Step 04 · Start broadcast. Tap "Start Live"The app handles encoding, streaming, chat moderation and recording. You just teach. Switch between camera, screen share, and whiteboard with one tap.
 - Step 05 · End class. Recording auto-publishesEnd the class. The recording is saved. Attendance is recorded for you. Payments follow Razorpay settlement, usually T+2 days.
 
+Here is a live class being set up and taken from the AllCoaching studio:
+
+Taking a live class from the AllCoaching studio (Hindi, with an English audio track).
 
 Question Often Asked
 
@@ -60257,7 +60322,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** How to get your first 500 students for a coaching app without relying on ads: publish 10 posts and 10 classes, share them where students are, and keep going.
 
-Amit RatanUpdated 5 Dec 2026 · 12 min read
+Amit RatanUpdated 5 Dec 2026 · 13 min read
 
 
 On this page
@@ -60336,6 +60401,9 @@ In the student app: the timed test, the result with rank and percentile, and the
 - Step 3: Describe everything preciselyState the subject, exam (NEET / JEE / UPSC / SSC / banking / state board), language and level for every item. One strong description per item — who it is for and what they will be able to do — matters on YouTube, on Google and in the marketplace alike.
 - Step 4: Share with your network, then listSend the free content to your existing students, contacts and the community groups you belong to, and switch on your marketplace listing. Then keep a steady cadence — one or two new items a week — and watch which topics bring enquiries.
 
+Here is how free content is set up in the AllCoaching studio:
+
+Setting up free content in the AllCoaching studio to attract students (Hindi, with an English audio track)
 
 
 
@@ -62260,6 +62328,9 @@ Your academy platform shows the exact records to add, usually a TXT record that 
 
 Add your logo, two brand colours and a theme. A clear photo of you and a short paragraph on who you teach do more for trust than any design. On AllCoaching, every plan includes customisable themes and your own white-label Android app with your name and logo; the iOS app is included on Growth and Pro, after 30 days.
 
+Setting up your educator profile in the AllCoaching studio looks like this:
+
+Setting up the educator profile in the AllCoaching studio (Hindi, with an English audio track).
 Google's own SEO starter guide notes that parts of a URL can appear in search results as breadcrumbs, and suggests including "words in the URL that may be useful for users".2 So name course pages plainly, such as youracademy.in/ssc-cgl-quant-hindi.
 
 
@@ -63080,7 +63151,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** The best platform to sell PDF notes and test series in 2026 is an academy you own, plus the tools to put your work in front of new students.
 
-Amit RatanUpdated 5 Dec 2026 · 20 min read
+Amit RatanUpdated 5 Dec 2026 · 21 min read
 
 
 On this page
@@ -63251,6 +63322,9 @@ Content Coverage
 
 Sell PDF notes, chapter-wise test series, full-length mock tests, recorded video courses, live online classes, and bundled course packages from one studio. Courses, tests and students are unlimited on every plan; uploaded video has storage and streaming limits per plan, and YouTube video is unlimited.
 
+Here is a test series being created in the AllCoaching studio:
+
+Creating a test series in the AllCoaching studio (Hindi, with an English audio track).
 
 Marketing Tools
 
@@ -63306,6 +63380,9 @@ Once a student finds you, the day-to-day experience matters. Every step from pay
 - Student Access. Access Opens After PaymentStudents reach what they bought through their own login on your website or app. Watermarking and DRM protection are included on every plan, so your material is not simply a shared Drive link.
 - Analytics. See What SellsThe studio's analytics show sales, students and content activity, and Google Analytics and Meta Pixel plug in for your marketing. You learn what is working without being a data analyst.
 
+Adding PDF notes to that catalog and selling them looks like this in the studio:
+
+Adding PDF notes and selling them from the AllCoaching studio (Hindi, with an English audio track).
 
 
 
@@ -64216,6 +64293,9 @@ Access-Controlled Hosting
 
 Course content on AllCoaching is delivered through access-controlled streaming inside the branded studio — students watch behind a login, they do not receive raw MP4 files. This handles the realistic threat most educators actually face: casual re-sharing of a downloaded file. It is part of every plan, with DRM and watermarking, not a paid add-on. Hardware-level enterprise DRM tiers and forensic invisible watermarking are heavier layers — for most educators, closing the easy download path plus a course worth paying for does the heavy lifting.
 
+Here is what uploading a course video for protected streaming looks like in the studio:
+
+Uploading a course video securely in the AllCoaching studio (Hindi, with an English audio track).
 
 Structural Advantage
 
@@ -66749,6 +66829,9 @@ An illustrative evening for one educator with one recorded module. Your timings 
 
 The times are illustrative. Some educators finish the brand in ten minutes and spend two hours on the course; others do the reverse. What matters is the order. Branding before the course means your course pages already look like yours as you build them. Payments before the domain means that by the time your address is live, students can buy. Testing last means you see the academy exactly as a student will.
 
+Steps 4 and 5, building the course and putting it on sale, look like this in the AllCoaching studio:
+
+Creating a course and getting it ready to sell in the AllCoaching studio (Hindi, with an English audio track).
 
 
 

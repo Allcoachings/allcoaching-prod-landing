@@ -228,6 +228,8 @@ Authoring
 
 Setup defines the blueprint (exam, marks, duration, sections). Questions is the inline MCQ editor with four options, correct-answer marker, explanation field, topic / chapter tag, marks, and negative marking on one screen. Pricing decides free, paid or included with a course.
 
+Creating a test series in the AllCoaching studio, from setup to publishing (Hindi, with an English audio track).
+
 Drafting
 
 ### Draft with the AI Assistant You Already Use

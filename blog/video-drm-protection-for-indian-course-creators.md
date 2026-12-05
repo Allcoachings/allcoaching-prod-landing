@@ -104,6 +104,10 @@ For most Indian educators, the right protection is a layered, low-cost stack aim
 3. **Layer 03. Device and session limits** Cap how many devices and concurrent sessions one account can use, so a single paid login cannot quietly serve a whole group. This stops the most common silent form of piracy: login-sharing.
 4. **Layer 04. Monitoring and fast takedowns** Periodically search your course title and name on Telegram, YouTube and Google, and when you find a leak, file a copyright takedown immediately. Speed limits how far a leak spreads — the legal side is covered in [Indian EdTech laws and regulations for teachers](https://allcoaching.in/blog/indian-edtech-laws-and-regulations-for-teachers).
 
+Layer 01 in practice: uploading a course video to protected hosting in the AllCoaching studio.
+
+Uploading a course video securely in the AllCoaching studio (Hindi, with an English audio track).
+
 ## Who actually needs enterprise DRM.
 
 Enterprise hardware DRM is not useless — it is simply the wrong default for most individual educators. It earns its cost in a narrow set of cases: **very high-value content (a course priced in tens of thousands), a large catalogue where even a small leak rate is expensive, or a platform serving many educators at scale** where DRM can be licensed once and amortised across everyone. If you are a large institute selling premium content to thousands, hardware DRM is worth evaluating.

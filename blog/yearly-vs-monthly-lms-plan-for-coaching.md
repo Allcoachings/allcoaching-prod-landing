@@ -50,6 +50,10 @@ All figures here are before 18% GST and payment-gateway charges, and the yearly 
 - **Monthly, 0% commission.** Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month, paid by autopay. You keep 100% of every sale, and you can stop any month.
 - **Common to both.** Prices exclude 18% GST, there is no setup fee and no sales limit, and the payment gateway's own charge on student payments is separate on every plan.
 
+Here is how the two billing options look when you choose a plan in the AllCoaching studio:
+
+Comparing monthly and yearly plans in the AllCoaching studio (Hindi, with an English audio track)
+
 Both sets of plans sit behind one toggle in the studio's plan picker, with the share of each sale you keep printed on every card.
 
 The plan picker on Yearly (top) and on Monthly (bottom). Studio preview · sample data.

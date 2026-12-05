@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
 
 **On this page**
 
@@ -78,6 +78,10 @@ Courses in the studio: each card shows its status, students, revenue and price. 
 4. **Set prices and take payments** Set course and batch prices and collect fees through UPI and card checkout. Payouts reach the institute's bank automatically.
 5. **Keep up to 100%, settle teacher payments yourself** On a monthly plan the institute keeps 100% of each sale; on a yearly plan, 90–95%. How the institute pays its teachers is its own internal arrangement.
 6. **Switch on your marketplace listing** Turn on the AllCoaching marketplace listing so students browsing by exam, subject or language can find your courses — an extra channel alongside the institute's own marketing.
+
+Here is how teachers are added in the AllCoaching studio:
+
+Adding teachers and staff to your institute in the AllCoaching studio (Hindi, with an English audio track)
 
 This is the same no-code path an individual uses to [launch an online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding) — extended so a faculty operates under one institute brand.
 

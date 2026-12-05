@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/automated-fee-management-software-for-teachers · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 30 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 31 min read
 
 **On this page**
 
@@ -226,6 +226,10 @@ Reports & Audit Trail
 ### Transactions and Analytics
 
 See every payment in the studio's transactions and sales in its analytics. **Keep the exported records with your accounts, so a parent dispute or tax question can be answered from the payment reference.**
+
+Here is the same sales and transactions view in the studio:
+
+Tracking sales and transactions in the AllCoaching studio (Hindi, with an English audio track)
 
 The cost is the plan price, published before you sign up. **There is no separate fee-management subscription and no setup fee**: monthly plans are ₹3,999, ₹5,999 or ₹7,999 a month at 0% commission (you keep 100% of each sale), and yearly plans are ₹6,999, ₹12,999 or ₹24,999 a year with a 10%, 7.5% or 5% fee per sale, all excluding GST, after a 7-day free trial. The plan also covers your website, app, content hosting and live classes, so it is not only a fee tool.
 

@@ -159,6 +159,10 @@ Your academy platform shows the exact records to add, usually a TXT record that 
 
 Add your logo, two brand colours and a theme. A clear photo of you and a short paragraph on who you teach do more for trust than any design. On AllCoaching, every plan includes customisable themes and your own white-label Android app with your name and logo; the iOS app is included on Growth and Pro, after 30 days.
 
+Setting up your educator profile in the AllCoaching studio looks like this:
+
+Setting up the educator profile in the AllCoaching studio (Hindi, with an English audio track).
+
 Google's own SEO starter guide notes that parts of a URL can appear in search results as breadcrumbs, and suggests including "words in the URL that may be useful for users".2 So name course pages plainly, such as youracademy.in/ssc-cgl-quant-hindi.
 
 ## Step 5: Start selling

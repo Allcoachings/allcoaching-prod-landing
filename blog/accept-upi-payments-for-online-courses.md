@@ -180,6 +180,10 @@ One more: do not leave payment records only inside a chat app. When a parent ask
 
 On AllCoaching, UPI and card checkout is part of every plan, and payouts reach your bank account automatically through Razorpay. You build your academy, set a price on each course, and students pay on your own academy website or Android app (iOS app on Growth and Pro, after 30 days). You still verify your identity and bank account during setup, because that is how regulated payments work in India.
 
+Here is that setup in the AllCoaching studio, from start to finish:
+
+Setting up payments in the AllCoaching studio so course sales reach you (Hindi, with an English audio track)
+
 The path is the one this guide describes: sign up, choose a plan, upload your course, connect your domain and start selling. Every plan starts with a 7-day free trial with no card needed, and you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan. For the full picture of selling online, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india) and our guide to an [LMS with your own domain](https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india).
 
 AllCoaching Studio preview · sample data.

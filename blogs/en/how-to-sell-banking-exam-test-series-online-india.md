@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/how-to-sell-banking-exam-test-series-online-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 7 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 8 min read
 
 **On this page**
 
@@ -70,6 +70,10 @@ Start now if you can write and check questions in the current pattern, have time
 2. **Week 2:** write and check the first five mocks and the free sample mock.
 3. **Week 3:** start the 7-day free trial at studio.allcoaching.in, set up your academy, upload tests and set prices.
 4. **Week 4:** share the free mock on YouTube, Telegram and WhatsApp; open enrolment; keep releasing mocks on schedule.
+
+For week 3, this is how a test series is created in the AllCoaching studio:
+
+Creating a test series in the AllCoaching studio (Hindi, with an English audio track).
 
 ## Banking test series — the short answer.
 
