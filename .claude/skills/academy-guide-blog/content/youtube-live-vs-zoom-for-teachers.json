@@ -21,7 +21,7 @@
   "dek": "An honest comparison for Indian educators: audience size, interaction, privacy for paid batches, recordings, low-bandwidth students and free-tier limits, then a decision table for every kind of class and a setup kit that works with any of them.",
   "category": "Growth & income",
   "date_published": "2026-11-04",
-  "date_modified": "2026-12-04",
+  "date_modified": "2026-12-05",
   "checked": "4 Nov 2026",
   "cover_alt": "YouTube Live vs Zoom for Teachers: cover with the AllCoaching studio new live class form and a student app screen",
   "audience": "Indian teachers, tutors and coaching institute owners choosing a platform for live online classes, from free public sessions to paid batches",
@@ -45,7 +45,7 @@
       "id": "short-answer",
       "h2": "YouTube Live vs Zoom for teachers: the short answer",
       "toc": "The short answer",
-      "html": "<p><strong>YouTube Live is a broadcast: one teacher, any number of viewers, chat as the only way back. Zoom is a meeting: everyone can unmute, share a screen and split into rooms, but the group is smaller and the free tier is short. A built-in live room is a classroom inside your own academy: it is made for the students who paid.</strong></p>\n      {{fig:three-way|YouTube Live vs Zoom vs a built-in live room compared for teachers: best use, who can join, free-tier limit, recording, attendance and student name watermark|The three side by side. Summary of YouTube Help and zoom.us/pricing, checked 4 Nov 2026; built-in room as seen in the AllCoaching studio. Logos belong to their owners; Zoom is shown by name only.}}\n      <p>The question we hear most from educators setting up their academy is \"YouTube or Zoom?\". The honest answer is usually \"both, for different classes\". A free Sunday revision class for anyone preparing for NEET wants reach, so it belongs on YouTube. A 25-student paid batch wants attendance and a door that only opens for those 25, so it does not.</p>\n      <p>The rest of this guide goes factor by factor, so you can make the call for your own subject, batch size and students.</p>"
+      "html": "<p><strong>YouTube Live is a broadcast: one teacher, any number of viewers, chat as the only way back. Zoom is a meeting: everyone can unmute, share a screen and split into rooms, but the group is smaller and the free tier is short. A built-in live room is a classroom inside your own academy: it is made for the students who paid.</strong></p>\n<figure class=\"v3-fig\">\n<img alt=\"YouTube Live vs Zoom vs a built-in live room compared for teachers: best use, who can join, free-tier limit, recording, attendance and student name watermark\" decoding=\"async\" height=\"960\" loading=\"lazy\" src=\"/assets/blog/youtube-live-vs-zoom-for-teachers/three-way.webp\" width=\"1220\"/>\n<figcaption>The three side by side. Summary of YouTube Help and zoom.us/pricing, checked 4 Nov 2026; built-in room as seen in the AllCoaching studio. Logos belong to their owners; Zoom is shown by name only.</figcaption>\n</figure>\n<p>The question we hear most from educators setting up their academy is \"YouTube or Zoom?\". The honest answer is usually \"both, for different classes\". A free Sunday revision class for anyone preparing for NEET wants reach, so it belongs on YouTube. A 25-student paid batch wants attendance and a door that only opens for those 25, so it does not.</p>"
     },
     {
       "id": "audience",

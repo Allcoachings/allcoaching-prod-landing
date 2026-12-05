@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/cheapest-lms-for-early-stage-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -20,7 +20,7 @@ This guide is for the first year: one course, a handful of students, and money y
 
 ## Key takeaways
 
-- **Start free, then pay:** AllCoaching (7 days, no card), Kajabi and Circle (14 days), Thinkific (30 days), Teachable and Edmingle (7 days) let you build before paying.
+- **Start free, then pay:** Thinkific (30 days), Circle (14 days), and AllCoaching (7 days, no card), Kajabi, Teachable and Edmingle (7 days each) let you build before paying.
 - **No upfront fee is not free:** Exly Starter and TagMango Basic take 10% of each sale, so ₹1,000 of sales costs ₹100.
 - **On ₹50,000 of first-year sales,** Exly Starter costs ₹5,000, AllCoaching Starter ₹11,999, Classplus ₹29,999 and Learnyst Launcher ₹32,000 on published prices, before GST.
 - **Add-ons change the order:** Exly's app add-on starts at ₹60,000 a year and TagMango's custom-domain setup at ₹24,999 + GST a year; AllCoaching includes both domain and app.
@@ -220,7 +220,7 @@ International course platforms with long or standard free trials.
 
 Before your first sale
 
-Thinkific has a 30-day free trial[7], Kajabi 14 days[8] and Teachable 7 days.[9]
+Thinkific has a 30-day free trial[7], Kajabi 7 days[8] and Teachable 7 days.[9]
 
 After your first sale
 
@@ -294,7 +294,7 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 
 **The honest reading:** if you only need a checkout page, a no-upfront-fee plan costs least in your first year. On ₹50,000 of sales, Exly Starter costs ₹5,000 against ₹11,999 on AllCoaching Starter, which is about 24% of what you sold. If your sales are that small, that difference matters, and we would rather you knew it.
 
-The order changes when you add your own app or domain. With Exly's app add-on, the same ₹50,000 of sales costs at least ₹65,000. With TagMango Basic plus its ₹24,999-a-year custom-domain setup, it is ₹29,999 + GST. Classplus lists ₹29,999 at any sales level. AllCoaching's ₹11,999 (yearly Starter) includes your own domain, your own Android and iOS app and unlimited live classes on YouTube Live or Zoom. Exly Starter stays lower until about ₹4.8 lakh of sales a year; above that, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less on published prices.
+The order changes when you add your own app or domain. With Exly's app add-on, the same ₹50,000 of sales costs at least ₹65,000. With TagMango Basic plus its ₹24,999-a-year custom-domain setup, it is ₹29,999 + GST. Classplus lists ₹29,999 at any sales level. AllCoaching's ₹11,999 (yearly Starter) includes your own domain, your own Android app and unlimited live classes on YouTube Live or Zoom. Exly Starter stays lower until about ₹4.8 lakh of sales a year; above that, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less on published prices.
 
 Build your own academy. Try it free for 7 days.
 
@@ -337,7 +337,7 @@ Prove demand first. Choose the plan second.
 5. **Choose a plan you can carry for a year** Pick the option whose total at a modest first-year sales figure you could pay even if sales are slow.
 6. **Check that you can leave** Confirm you can export student and payment data before you commit to any platform.
 
-When we talk to educators starting out, the ones who do best begin with one narrow course and a free lesson, not a full catalogue.
+Begin with one narrow course and a free lesson, not a full catalogue.
 
 ## Glossary
 
@@ -377,7 +377,7 @@ None of the hosted platforms we checked is free to run long term. You can start 
 
 **Which LMS has the longest free trial?**
 
-Of the platforms we checked on 24 Oct 2026, Thinkific has the longest at 30 days. Kajabi, Circle and Graphy offer 14 days, and AllCoaching, Teachable and Edmingle 7 days. AllCoaching needs no card to start.
+Of the platforms we checked on 24 Oct 2026, Thinkific has the longest at 30 days. Circle and Graphy offer 14 days, and AllCoaching, Kajabi, Teachable and Edmingle 7 days. AllCoaching needs no card to start.
 
 **Is a no-upfront-fee plan better than an annual plan when starting out?**
 

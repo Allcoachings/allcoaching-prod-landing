@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/using-chatgpt-for-course-curriculum-design · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 13 min read
 
 **On this page**
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 20 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -25,39 +25,37 @@ If your coaching app has charged you more than it earned you for three months or
 
 ## The one-line answer.
 
-If you are paying a monthly fee for your coaching app but not earning it back, and this has been true for three months or more, cancel at the next renewal — because a subscription that bills you before you earn makes every slow month a pure loss, and hoping the next month breaks the pattern is not a strategy. That is the answer, stated up front. The rest of this guide exists because the answer alone is not enough: **most educators who ask this question are trapped not by the fee but by a false binary** — they believe the only alternative to paying is quitting online teaching altogether, so they keep paying. That binary is wrong, and seeing why changes the decision entirely.
+If you are paying a monthly fee for your coaching app but not earning it back, and this has been true for three months or more, cancel at the next renewal — a subscription that bills you before you earn makes every slow month a pure loss, and hoping next month breaks the pattern is not a strategy. Most educators keep paying because of a false binary: they believe the only alternative to paying is quitting online teaching. That binary is wrong.
 
 Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
 
-The real question underneath "should I cancel" is about the direction of money. A subscription is a **fee-before-income model: you pay first, on a fixed date, and then try to earn it back** — which means you, the educator, are carrying the platform's risk. A revenue-share is a fee-after-income model: the platform earns only when you do, so the risk sits where it belongs. Across the educators who came to AllCoaching in 2026 from paid app subscriptions, the pattern is consistent — the fee was rarely huge, but it was certain, while the income never was, and that mismatch is what bled them.
+The real question underneath "should I cancel" is the direction of money. A subscription is fee-before-income: you pay first, on a fixed date, and then try to earn it back, so you carry the platform's risk. A revenue share is fee-after-income: the platform earns when you do. The fee is rarely huge, but it is certain while the income is not, and that mismatch is what bleeds you.
 
-This guide walks the decision honestly: the break-even arithmetic, the sunk-cost trap of an annual plan, the one situation where a flat fee genuinely wins, why cancelling is not quitting, and the six-step cancel-and-move sequence. If your deeper problem is that the app brings no students at all, that diagnosis is in [why is my coaching app not getting new students](https://allcoaching.in/blog/why-coaching-app-not-getting-students) — this guide is about the money side of the same trap.
+If your deeper problem is that the app brings no students at all, that diagnosis is in [why is my coaching app not getting new students](https://allcoaching.in/blog/why-coaching-app-not-getting-students); this guide is about the money side of the same trap.
 
 ## The arithmetic of fee-before-income.
 
 Every subscription has a break-even student count — the number of sales you need each month just to reach zero — and it resets on the first of every month. Illustratively: **a ₹2,000–4,000 monthly plan against a ₹499 course means roughly 4–8 sales every single month before you have earned your first rupee.** Miss it in March, and April does not remember your effort — the counter starts again at the full fee. Compare the same educator on AllCoaching: beyond the annual plan fee, **the platform-fee break-even student count is zero**, because the first sale of the month is already profit on that part, and a month with no sales adds no extra platform fee.
 
-The bleed compounds through seasonality, which almost all Indian coaching has: exam cycles, school calendars, admission windows, festival months. **A flat fee charges the same in your emptiest month as in your fullest** — so the off-season quietly consumes the surplus the season built, a pattern we call fixed-cost bleed and unpack across the subscription landscape in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription). Attribution honesty makes it worse: no subscription platform guarantees you students, so the earnings you *are* making usually came from students you found yourself — meaning the fee is buying infrastructure only, infrastructure that in 2026 is available on a far more predictable plan.
+Seasonality makes it worse, and almost all Indian coaching is seasonal: exam cycles, school calendars, admission windows, festival months. A flat fee charges the same in your emptiest month as in your fullest, so the off-season eats what the season built — the fixed-cost bleed we unpack in [selling online courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription). And since no subscription platform guarantees you students, the students you do have usually came from you; the fee buys infrastructure only.
 
 Question Often Asked
 
 ### My fee is only ₹999 a month — is that really worth the hassle of switching?
 
-Run the same one-line test, because small fees hide the same asymmetry. ₹999 a month is **about ₹12,000 a year charged with certainty against earnings that are uncertain** — and if your app earned you less than that, the direction of the loss is identical to a ₹4,000 plan, just slower. There is also a subtler cost: a fee you are "earning back" anchors your effort to justifying the subscription rather than growing the teaching. The switch itself is a weekend of re-uploading onto AllCoaching's yearly Starter plan (₹6,999 a year plus 10% per sale), after which the recurring "is the fee worth it" question shrinks to one predictable annual bill — or, once sales are steady, a monthly plan at 0% commission that you can stop any month. Small leaks sink boats politely.
+Run the same test, because small fees hide the same asymmetry. ₹999 a month is about ₹12,000 a year charged with certainty against uncertain earnings; if the app earned you less than that, the loss runs the same direction as a ₹4,000 plan, just slower. The switch itself is a weekend of re-uploading onto AllCoaching's yearly Starter plan (₹6,999 a year plus 10% per sale) — or, once sales are steady, a monthly plan at 0% commission that you can stop any month.
 
 ## "But I already paid for the year."
 
 The annual plan you already paid for is a sunk cost — the money is gone whether you stay or move, so it should not decide anything about the future. What the remaining paid months are genuinely good for is a **zero-pressure parallel run: keep using what you paid for, while you rebuild your catalogue on an AllCoaching studio (from ₹3,999 a month or ₹6,999 a year) alongside it**, move students gradually, and arrive at the renewal date with the new home already live. Used this way, the sunk cost buys you the calmest possible migration — no rush, no gap, no double payment, because the annual fee is the only cost during the overlap.
 
-The mistake to avoid has a precise shape: **renewing out of momentum after the year has already taught you that the fee exceeds the earnings.** The renewal decision feels smaller than it is — one click, same as last year — but it is the exact moment the sunk-cost trap converts into a fresh, avoidable loss. Mark the renewal date today, decide today, and let the date execute a decision you made calmly rather than ambush you into one made by default. The same discipline applies to money already spent building a custom app — the honest accounting of that spend is in [the white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
-
-> Sunk cost is what you paid; the decision is only ever about what happens next. The year you bought is a runway for the move — not a reason to stay.
+The mistake to avoid: renewing out of momentum after the year has shown you that the fee exceeds the earnings. Mark the renewal date today and decide now, so the date executes a calm decision instead of a default one. The same applies to money already spent on a custom app — the honest accounting is in [the white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
 
 ## When a subscription honestly is worth it.
 
 This is not a claim that every subscription is a scam — there is a crossover point at which a flat fee genuinely wins, and honesty requires naming it. **At high, stable revenue, a fixed fee is arithmetically cheaper than a percentage:** 10% of ₹50,000 in monthly sales is ₹5,000, which is more than a ₹3,000 flat plan. If your revenue is large, reliable, and — crucially — **entirely self-supplied**, meaning your own channels bring every student and the platform is only infrastructure to you, then a flat fee can be the rational choice, the same fee-taxonomy argument we make from the institute side in [a Winuall alternative for coaching institutes](https://allcoaching.in/blog/winuall-alternative-for-coaching-institutes).
 
-But look at how many conditions that took. Stable — most coaching income is seasonal. Large — most educators asking "should I cancel" are precisely the ones not yet earning the fee back. Self-supplied — it presumes your own channels already bring all the students you need, every month. **The percentage model costs more only in the exact months you can most afford it, and costs nothing in the months you can't** — that risk asymmetry, not the raw arithmetic, is why the fee-after-income model is the safer default for a growing practice. The educator for whom a subscription truly wins already knows it, because their earnings statement says so; if you are asking the question, the statement is probably saying the opposite.
+But look at how many conditions that took. Stable — most coaching income is seasonal. Large — most educators asking "should I cancel" are not yet earning the fee back. Self-supplied — your own channels bring every student, every month. If you are asking the question, your earnings statement is probably already answering it.
 
 Question Often Asked
 
@@ -69,17 +67,15 @@ At high, steady revenue — arithmetically, yes, and it would be dishonest to pr
 
 The reason educators keep paying a losing fee is rarely bad math — it is a false binary. The choice feels like keep paying or stop teaching online, and against "stop teaching", any fee looks acceptable. But the binary is manufactured: **cancelling the subscription ends the fee, not the teaching.** Your courses move with you, because you authored them. Your students move with you, because they enrolled for you, not for the software — the migration mechanics are a solved problem, covered step-by-step in [how to switch coaching apps without losing your students](https://allcoaching.in/blog/switch-coaching-apps-without-losing-students). Your subject mastery obviously moves with you. What stays behind is a login and an invoice.
 
-What makes the third option real in 2026 is that **the infrastructure a subscription used to buy — branded app, hosting, payments, test engine — now exists on an annual plan, not a per-month bill**, so "stop paying" and "keep teaching" are no longer opposites. The genuine cost of the switch is a weekend of re-uploading and one honest announcement to your batch. Against a fee that has been exceeding your earnings for months, that is not a cost; it is the last instalment. The wider pattern — educators across India exiting fixed-fee platforms for aligned-incentive ones — is the trend we documented in [why educators are leaving subscription platforms](https://allcoaching.in/blogs/en/why-educators-are-leaving-subscription-platforms); this guide is simply that trend, applied to your own renewal date.
-
-Reframe the decision in one line: you are not choosing between paying and quitting — you are choosing **which direction the money flows: before your income, or after it.** Everything else about your teaching stays the same.
+The infrastructure a subscription used to buy — branded app, hosting, payments, test engine — is now available on plans where the fee follows your sales, so "stop paying" and "keep teaching" are no longer opposites. The real cost of the switch is a weekend of re-uploading and one honest announcement to your batch. The wider trend is in [why educators are leaving subscription platforms](https://allcoaching.in/blogs/en/why-educators-are-leaving-subscription-platforms).
 
 ## The fee that arrives after the income.
 
-AllCoaching is built to point most of the money the other way: **the Starter plan is one predictable annual plan, ₹6,999 a year**, and the platform is paid **a further 10% on paid sales only, so you keep 90%**. Beyond that annual plan fee there is no further fixed cost; a slow month adds no extra platform fee; and the platform-fee portion can never run ahead of the income because it is defined as a fraction of it. What it buys is the same infrastructure a subscription buys — **your own academy website, your own Android app, checkout and test series, paid for after the sale instead of before it**; finding students stays your job, and an optional marketplace listing is an extra, not a promise — the economics argued in full in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india). And when your sales are high and steady, the crossover works in your favour: **Monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) charge 0% commission, so you keep 100% of every sale**; above about ₹4 lakh of yearly sales, a monthly plan usually leaves you more than yearly Starter (illustrative, before GST).
+On AllCoaching's yearly Starter plan you pay ₹6,999 a year plus 10% on paid sales only, so you keep 90%. Beyond the annual fee there is no further fixed cost, and a slow month adds no platform fee. It buys the same infrastructure a subscription buys — your own academy website, your own Android app, checkout and test series; finding students stays your job, and the marketplace listing is an extra, not a promise (the economics are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india)). When sales are high and steady, monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) charge 0% commission; above about ₹4 lakh of yearly sales, a monthly plan usually leaves you more than yearly Starter (illustrative, before GST).
 
 One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
 
-Connecting your own custom domain is included on every plan, along with courses, tests and notes. **The platform-fee portion is the part designed to only ever grow with your income** — it is priced as a share of profit, never a toll before it. Ownership stays with you throughout: your content, your students, your brand, with no lock-in, and one predictable bill to plan around.
+Your own domain, courses, tests and notes are included on every plan. Your content, students and brand stay yours, with no lock-in.
 
 Question Often Asked
 
@@ -102,14 +98,7 @@ The student-side mechanics of step 4 — announcement timing, honouring paid acc
 
 ## The verdict.
 
-So — you are paying a monthly fee for your coaching app but not earning it back; should you cancel? Yes, at the next renewal, if the fee has beaten the earnings for three months or more — and no, cancelling does not mean quitting, because the teaching moves with you and the infrastructure now costs one predictable plan. The subscription was never evil; a fee that arrives before income simply transfers the platform's risk onto the person least able to carry it. Match the plan to your stage — yearly Starter at ₹6,999 with a 10% fee only after a student pays while sales are small, a monthly plan at 0% commission once they are steady — and the same teaching, the same students, the same effort produce a business where a slow month is a quiet month instead of a losing one. From the educators we watched make this exact move in 2026, the relief is always the same and always specific: the first of the month stopped being a deadline.
-
-The ones who make the switch cleanly share a pattern:
-
-- **They decide on arithmetic, not hope** — three losing months is data; next month is a guess.
-- **They treat the paid year as a runway** — a free parallel run, not a reason to stay.
-- **They never let the renewal date decide** — they decide, and the date executes.
-- **They move the batch before the lapse** — so no student ever feels the switch.
+So — should you cancel? Yes, at the next renewal, if the fee has beaten the earnings for three months or more. Cancelling does not mean quitting: the teaching moves with you. Match the plan to your stage — yearly Starter at ₹6,999 with a 10% fee per sale while sales are small, a monthly plan at 0% commission once they are steady — and a slow month becomes a quiet month instead of a losing one.
 
 The test fits in one sentence: did your app earn its fee last month — and the month before that? If the answer is no twice, you already know. Open studio.allcoaching.in, start the parallel run this weekend, and let the renewal date pass unrenewed.
 

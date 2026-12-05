@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/coaching-institute-website-without-wordpress · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -109,10 +109,6 @@ Your own domain: add the DNS records shown at your registrar and the academy goe
 7. **Test on a phone and publish** Add privacy, terms and refund pages, make a test purchase by UPI on an Android phone, then publish and share one link everywhere.
 
 Steps 3 to 7 inside the studio. Page and post limits are AllCoaching plan limits.
-
-### Before you start: gather your content
-
-Write the home page line, the course list with prices, a 150-word about paragraph and your refund rules in one document. Keep your logo, a photo of yourself and one demo lesson ready. Most of the time in building a coaching website goes into these words, not into the software.
 
 ### Adding courses
 

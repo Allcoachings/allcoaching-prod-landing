@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/best-upi-payment-gateway-for-online-courses · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 25 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 22 min read
 
 **On this page**
 
@@ -31,64 +31,58 @@ Transactions: every order with its payment method, status and what reaches you. 
 
 The technical reality is that UPI person-to-merchant (P2M) bank-to-bank transactions in India have been **zero-MDR since January 2020** — the charge was removed for BHIM-UPI and RuPay debit transactions through amendments to Section 10A of the Payments and Settlement Systems Act, 2007 and Section 269SU of the Income-tax Act, 1961[2]. The Indian government reimburses banks for UPI infrastructure costs through annual budgetary allocations. Yet a course seller on a standalone Razorpay account in 2026 will still see a 2% gateway charge on every UPI transaction. The 2% is not the NPCI MDR — it is Razorpay's platform fee, which is what they charge regardless of the rail. Same for Cashfree, PhonePe Business, Paytm Business, and most other aggregators.
 
-So the right question is not "which UPI gateway is best?" It is: what does my actual all-in payment stack cost on this platform, and what could it cost on an alternative architecture? Once you reframe like that, the answer reorganises around stack economics — gateway plus GST invoicing plus refund handling plus reconciliation plus settlement timing plus accountant overhead — rather than a single "MDR percentage" number that hides the real cost. This guide walks through the 2026 honest landscape and where an [integrated academy platform like AllCoaching](https://allcoaching.in/pricing) fits — and where it does not.
+So the right question is not "which UPI gateway is best?" It is: what does my actual all-in payment stack cost on this platform, and what could it cost on an alternative architecture? The answer then depends on the whole stack — gateway, GST invoicing, refunds, reconciliation and settlement timing — not a single "MDR percentage". This guide covers the standalone gateways, the costs around them, and where an [integrated academy platform like AllCoaching](https://allcoaching.in/pricing) fits — and where it does not.
 
-Before evaluating gateways, it helps to understand why UPI specifically — and not cards, net banking, or wallets — has become the default rail for online course payments in India. The numbers explain it. UPI now processes **over 22 billion transactions a month** — March 2026 alone clocked 22.64 billion transactions worth ₹29.53 lakh crore[1] — which is the dominant share of all digital retail payment volume in the country, far ahead of debit cards, credit cards, and wallets combined.
+UPI, not cards, net banking or wallets, is the default rail for online course payments in India. UPI now processes **over 22 billion transactions a month** — March 2026 alone clocked 22.64 billion transactions worth ₹29.53 lakh crore[1] — which is the dominant share of all digital retail payment volume in the country, far ahead of debit cards, credit cards, and wallets combined.
 
-For course sellers specifically, UPI carries three structural advantages over alternatives: **(1) zero friction at checkout** — the student already has their UPI app authenticated; no card number entry, no expiry, no CVV; **(2) zero failure on declined-card edge cases** — UPI transactions either succeed or fail based on bank balance, with no fraud-flag false positives common on debit cards; **(3) near-zero abandonment** at the ₹500–₹10,000 price range where most Indian online courses transact. Card abandonment at ₹2,000 ticket size is 18–25% nationally; UPI abandonment at the same ticket size is under 8%.
+For course sellers, UPI has two practical advantages: **low friction at checkout** — the student already has an authenticated UPI app, with no card number, expiry or CVV to type; and **fewer card-specific failures** such as fraud-flag declines on debit cards.
 
-The cost story is equally important. UPI's zero-MDR mandate means the merchant pays nothing to the rail itself — the same ₹2,000 transaction that costs the merchant ₹40 on a 2% card MDR costs them ₹0 on UPI's regulated rail. That's the headline. The reality is that gateways still charge their platform fee on top, which is where the next section starts to matter.
-
-**The structural shift.** India is the first major economy where the rail (UPI) is regulated to zero-MDR while the merchant aggregator layer (gateways) operates as a competitive market. The merchant's pricing leverage now sits at the gateway level, not the rail level — which is why standalone gateway pricing varies so much across providers.
+The cost story is equally important. UPI's zero-MDR mandate means the merchant pays nothing to the rail itself — the same ₹2,000 transaction that costs the merchant ₹40 on a 2% card MDR costs them ₹0 on UPI's regulated rail. But gateways still charge their own fee on top, which is where the next section starts.
 
 ## The "free UPI" myth — what gateways actually charge.
 
-"UPI is free" is technically accurate at the NPCI rail level. It is misleading at the merchant aggregator level. Here is what every major UPI gateway actually charges Indian course sellers on standard plans in 2026, drawn from public pricing pages and the contracts that follow:
+"UPI is free" is technically accurate at the NPCI rail level. It is misleading at the merchant aggregator level. Here is how the main gateways position themselves for Indian course sellers. Rates change and vary by plan and volume, so confirm each one on the provider's own pricing page before you decide.
 
-**Razorpay** — 2% per UPI transaction on the standard merchant plan, plus 18% GST. UPI Autopay carries an additional ₹3 mandate creation fee. Volume-discounted plans for high-volume merchants can reduce this to 0–1% but typically require ₹50 lakh+ annual processing volume to negotiate. Settlement is T+2 standard, T+1 premium. Instant Settlement available as paid add-on at approximately 0.15% of settlement amount.
+**Razorpay** — 2% per transaction on the standard plan, plus 18% GST on the fee; lower rates are negotiated for high-volume merchants. Settlement is usually T+2, with instant settlement available as a paid add-on.
 
-**Cashfree Payments** — Historically the cheapest standalone gateway for high-volume merchants. UPI fees range 0–1.99% depending on plan and negotiated volume. Default settlement is T+1 (one of the few gateways where T+1 is standard, not premium). UPI Autopay mandate creation typically ₹3–₹5 per mandate. Strong API maturity and good documentation for developer-led integrations.
+**Cashfree Payments** — Often shortlisted by high-volume merchants for negotiated rates, with mature APIs and good documentation for developer-led integrations. Check its standard UPI rate and default settlement cycle on its pricing page.
 
-**PhonePe Business** — Approximately 1.99% on UPI for the standard plan, slightly lower for high-volume merchants. Strong brand recall with end-customers because PhonePe is one of the two consumer UPI apps that dominate the merchant scan-and-pay flow. Settlement typically T+1. Good fit for merchants whose audience is heavily PhonePe-native.
+**PhonePe Business** — Strong brand recall with students because PhonePe is one of the most used consumer UPI apps. A good fit if your audience is heavily PhonePe-native.
 
-**Paytm Business** — 1.5–2% on UPI on the standard plan, with deeper integration into the Paytm consumer ecosystem (wallet + UPI + Paytm Postpaid). Settlement T+1 for high-volume merchants. Strong if your students are wallet-heavy users; less differentiated for pure UPI flow.
+**Paytm Business** — Deeper integration into the Paytm consumer ecosystem (wallet, UPI, Postpaid). Useful if your students are wallet-heavy users; less differentiated for pure UPI flow.
 
-**Instamojo** — 2% on UPI plus ₹3 per transaction on the basic plan, slightly higher than Razorpay's 2% flat. Simplest onboarding for small-volume merchants — quick KYC, payment links work in 5 minutes. Settlement typically T+2 on basic plan. Less differentiated for high-volume merchants where margins start to matter.
+**Instamojo** — Simple onboarding for small sellers, with quick KYC and payment links. Check whether its basic plan adds a fixed per-transaction charge on top of the percentage.
 
-**Stripe India** — 1.95% on UPI plus ₹2 per transaction, with strong support for international card payments at 3% plus ₹3. Best fit if your educator audience includes some NRI parents paying in foreign cards. Less optimal for pure-domestic UPI flow where Razorpay or Cashfree handle settlement timing better.
+**Stripe India** — Strong support for international card payments, a fit if some parents pay from abroad on foreign cards. Less of an advantage for purely domestic UPI flow.
 
-Two things become clear when you compare these honestly. **First, the platform fees are within a tight band** — 1.5% to 2% on standard plans for UPI, with razor-thin differentiation. The marketing pages emphasise different features, but the unit economics for a ₹10 lakh revenue educator are remarkably similar across providers. **Second, none of these gateways solve the supporting stack** — they all process payments but leave GST invoicing, refund handling, and reconciliation as the educator's problem. That's where the stacked-cost story begins.
+Two things become clear. **First, standard-plan fees sit in a narrow band**, so for a small educator the difference between gateways is modest. **Second, none of these gateways solve the supporting stack** — they process payments but leave GST invoicing, refunds and reconciliation to you. That is where the stacked cost begins.
 
 Question Often Asked
 
 ### Are these UPI fees really what I'll pay, or will negotiated rates be lower?
 
-The standard plan rates above are what you'll actually pay if your processing volume is under ₹25 lakh per year. Above ₹50 lakh per year, most gateways will offer custom volume-discounted plans dropping UPI fees to 0.5–1.5%. The negotiation lever depends on volume commitment plus payment mix (UPI-heavy merchants get better UPI rates; card-heavy merchants get worse UPI rates but better card rates). For Indian course sellers below ₹50 lakh revenue, the standard rate is what you pay — and that's the relevant comparison for 90%+ of independent educators in 2026.
-
-## The 6 UPI gateways — head-to-head for course sellers.
-
-The comparison table below is what you actually need to make a decision. Standard plan pricing as of May 2026, drawn from public pricing pages where disclosed. Negotiated plans for high-volume merchants will differ.
+For most independent educators, the standard published rate is what you pay. Negotiated rates usually need a large, committed processing volume, and depend on your payment mix (UPI-heavy merchants get better UPI rates). Ask for any custom rate in writing.
 
 ## 10 evaluation criteria you must use.
 
 If you're choosing a standalone UPI gateway, the headline price is not the right comparison. These ten criteria capture the all-in cost and operational fit:
 
-1. **Criterion 1: What is the per-transaction percentage on UPI standard plan?** 1.5–2% is the normal range. Below 1.5%, ask why — usually negotiated volume plan or PPI rebate hidden in fine print. Above 2%, decline.
-2. **Criterion 2: T+1 or T+2? Instant Settlement available, and at what cost?** T+1 default is meaningfully better for cash-flow-sensitive educators. T+2 is fine if you're not living transaction-to-transaction. Instant Settlement at 0.15% is a separate decision based on your cash conversion cycle.
-3. **Criterion 3: Does the gateway support recurring mandates? What's the per-mandate creation fee?** If you sell monthly tuition or recurring batch subscriptions, this is critical. Per-mandate fees of ₹3–₹5 compound on large student bases. AllCoaching charges no mandate-creation fee, so this cost never reaches your expense sheet.
-4. **Criterion 4: Does the gateway issue GST-compliant tax invoices to students with your GSTIN and SAC 999293?** Most standalone gateways don't. Educators end up using Tally, Zoho Books, or QuickBooks at ₹1,500–₹5,000/month additionally. This is the largest hidden stack cost on top of the gateway.
-5. **Criterion 5: Does the gateway automate refund processing under Consumer Protection (E-Commerce) Rules 2020?** Refund SLA, credit note generation for GST reversal, audit trail for disputes. Most gateways only process the bank-rail reversal — they don't track the workflow. Educators above 100 students need a dedicated refund management process or tool.
-6. **Criterion 6: How easy is it to match gateway transactions to bank deposits to invoices?** For a 200-student institute on a standalone gateway, manual reconciliation takes 6–12 hours per month. Auto-reconciliation requires integrated invoicing + payout systems — which standalone gateways don't provide.
-7. **Criterion 7: Can settlements be split across multiple bank accounts or partners?** Relevant for institutes with multiple faculty profit-sharing or partnership arrangements. Cashfree and Razorpay both support multi-vendor split-settlements; most others require manual splits.
-8. **Criterion 8: How does the gateway handle a student disputing a UPI payment?** UPI disputes are rare (0.05% of transactions typically) but operationally messy. Strong gateways provide a structured dispute portal with timeline tracking; weak ones leave it to email back-and-forth.
-9. **Criterion 9: How much engineering work to integrate the gateway with your course delivery platform?** If you're on a separate course platform, every gateway needs API integration. Razorpay and Cashfree have the most mature APIs. Self-built platforms typically require 5–15 engineering days for first integration. AllCoaching avoids this entirely because the gateway is the platform.
-10. **Criterion 10: When payments break, how fast does the gateway respond?** Standard plans usually get email-only support with 24–48 hour SLA. Premium plans get chat/phone with 2–6 hour SLA. For high-volume merchants, this becomes a real cost. Negotiate this explicitly during onboarding.
+1. **Criterion 1: What is the per-transaction percentage on UPI standard plan?** Compare the standard-plan rate on each provider's own pricing page. If a quote is far below the others, ask what volume commitment or condition sits behind it.
+2. **Criterion 2: T+1 or T+2? Instant Settlement available, and at what cost?** Faster default settlement helps cash-flow-sensitive educators. Instant settlement is usually a paid add-on; decide on it based on how tight your cash cycle is.
+3. **Criterion 3: Does the gateway support recurring mandates? What's the per-mandate creation fee?** If you sell monthly tuition or recurring batch subscriptions, this matters, because per-mandate fees add up on a large student base.
+4. **Criterion 4: Does the gateway issue GST-compliant tax invoices to students with your GSTIN and SAC 999293?** Most standalone gateways do not, so registered educators add an accounting tool such as Tally, Zoho Books or QuickBooks. This is often the largest cost on top of the gateway.
+5. **Criterion 5: Does the gateway automate refund processing under Consumer Protection (E-Commerce) Rules 2020?** Refund timelines, credit notes for GST reversal and an audit trail for disputes. Most gateways only process the bank-rail reversal, not the workflow around it.
+6. **Criterion 6: How easy is it to match gateway transactions to bank deposits to invoices?** On a standalone gateway, reconciliation is manual monthly work that grows with student count, because invoicing and payouts live in different systems.
+7. **Criterion 7: Can settlements be split across multiple bank accounts or partners?** Relevant for institutes with faculty profit-sharing or partnerships. Cashfree and Razorpay both support split settlements; with most others, splits are manual.
+8. **Criterion 8: How does the gateway handle a student disputing a UPI payment?** UPI disputes are uncommon but messy. Strong gateways give you a dispute portal with timeline tracking; weak ones leave it to email.
+9. **Criterion 9: How much engineering work to integrate the gateway with your course delivery platform?** On a separate course platform, every gateway needs an API integration and developer time. On AllCoaching there is nothing to integrate, because checkout is part of the platform.
+10. **Criterion 10: When payments break, how fast does the gateway respond?** Standard plans often get email support only; faster channels usually sit on premium plans. Ask for the support terms in writing during onboarding.
 
-Notice that **only criterion 1 is about UPI fees**. The other nine are about everything else — and those nine compound to more cost than the gateway fee itself for most educators.
+Notice that **only criterion 1 is about UPI fees**. The other nine often add up to more than the gateway fee itself.
 
 ## Real ₹ math — ₹10 lakh educator stack.
 
-Concrete example. An exam-prep educator with ₹10 lakh annual revenue (200 students at ₹5,000 each, paid through the year). Honest all-in cost on a standalone Razorpay setup with the typical supporting stack:
+Worked example (illustrative): an exam-prep educator with ₹10 lakh annual revenue (200 students at ₹5,000 each, paid through the year). On a standalone Razorpay setup with a typical supporting stack:
 
 Direct Gateway Cost
 
@@ -96,41 +90,17 @@ Direct Gateway Cost
 
 **₹20,000 per year**. The headline number. This is the only line item most educators see when comparing gateways.
 
-GST Invoicing Tool
+Supporting stack
 
-### Tally / Zoho Books / QuickBooks
+### Invoicing, reconciliation, refunds, bank charges
 
-**₹18,000–₹60,000 per year**. Required because Razorpay doesn't issue GST-compliant tax invoices with your GSTIN to students. Mid-tier Zoho Books is typically ₹2,400–₹5,000 per month.
-
-Reconciliation Tool / Accountant Hours
-
-### Monthly bank-to-gateway-to-invoice matching
-
-**₹15,000–₹50,000 per year**. 6–12 hours per month at ₹250–₹400 per hour CA opportunity cost, or a tool like Synder/Hubdoc at ₹1,200–₹4,000 per month.
-
-Refund Management
-
-### Workflow + audit trail labour
-
-**₹18,000–₹48,000 per year**. 6–10 hours per month managing refund decisions, communicating with students, generating credit notes, updating tax records. Compounds quickly above 100 students.
-
-Bank Charges + Overage Fees
-
-### Current account fees, settlement fees, low-balance penalties
-
-**₹2,000–₹10,000 per year**. Smaller line item but real. Premium settlement plans, instant settlement add-ons, low-balance penalties, NEFT/RTGS fees on payouts above thresholds.
-
-Realistic All-In Total
-
-### Standalone gateway stack — Year 1
-
-**₹73,000–₹1,88,000 per year**, or **7.3–18.8% of revenue**. The 2% gateway fee is only one component. The supporting stack costs more than the gateway itself for most educators below ₹25 lakh revenue.
+For example, if a GST invoicing tool (Tally, Zoho Books or QuickBooks) costs you ₹30,000 a year, accountant hours for monthly reconciliation ₹25,000, refund handling ₹30,000 and bank charges ₹5,000, the supporting stack adds ₹90,000 — more than four times the gateway fee. Replace these with your own quotes.
 
 Now the same educator on [AllCoaching](https://allcoaching.in/pricing) (illustrative, before GST):
 
 #### Standalone stack — itemised
 
-Razorpay UPI 2%: **₹20,000**. GST invoicing tool: **₹30,000**. Reconciliation accountant: **₹25,000**. Refund management labour: **₹30,000**. Bank charges: **₹5,000**. **All-in Year 1: ₹1,10,000**. Plus annual escalation 15–25% per tool the next year.
+Razorpay UPI 2%: **₹20,000**. GST invoicing tool: **₹30,000**. Reconciliation accountant: **₹25,000**. Refund management labour: **₹30,000**. Bank charges: **₹5,000**. **All-in Year 1: ₹1,10,000**.
 
 #### AllCoaching — integrated
 
@@ -140,23 +110,23 @@ The comparison is illustrative, and the two columns do not buy exactly the same 
 
 ## The 7 hidden costs that stack on UPI.
 
-Beyond the gateway fee itself, here are the seven cost layers that the "best UPI gateway" question almost always ignores. Each one is real money, accounted in the math above:
+Beyond the gateway fee, these are the cost layers the "best UPI gateway" question usually ignores:
 
-**01** 01 GST-compliant invoice tooling — ₹18K–60K/year
+**01** GST-compliant invoice tooling
 
-**02** 02 Bank reconciliation labour — ₹15K–50K/year
+**02** Bank reconciliation labour
 
-**03** 03 Refund workflow management — ₹18K–48K/year
+**03** Refund workflow management
 
-**04** 04 Annual gateway escalation — 15–25%/year
+**04** Price increases at renewal
 
-**05** 05 UPI Autopay mandate creation — ₹3–5 each
+**05** UPI Autopay mandate fees
 
-**06** 06 Instant Settlement add-on — 0.15% per
+**06** Instant settlement add-on
 
-**07** 07 Bank charges + payout overage — ₹2K–10K/year
+**07** Bank charges and payout fees
 
-Educators new to the math often underestimate items 02 and 03 specifically. Reconciliation and refund workflow are operational tasks that scale linearly with student count — and for any institute above 200 students, they become a real labour line item that the gateway fee never captures, which is exactly why dedicated [automated fee management software for teachers](https://allcoaching.in/blog/automated-fee-management-software-for-teachers) exists as a separate category in the first place.
+Educators new to the math often underestimate items 02 and 03 specifically. Reconciliation and refund workflow grow with student count — and for a larger institute they become a real labour line item that the gateway fee never captures, which is exactly why dedicated [automated fee management software for teachers](https://allcoaching.in/blog/automated-fee-management-software-for-teachers) exists as a separate category in the first place.
 
 Question Often Asked
 
@@ -212,7 +182,7 @@ Question Often Asked
 
 ### Which payment gateway has the lowest UPI MDR in India for course sales?
 
-Chasing the lowest MDR is the wrong comparison, because headline UPI MDR is near-zero almost everywhere — **the real cost hides in platform fees, convenience charges, GST on those fees, and settlement delays**, which is where gateways differ for education merchants. A "0% MDR" gateway that charges a platform fee plus GST on every course sale is not cheaper than its ads suggest. The honest comparison is the all-in cost per ₹1,000 collected, including settlement speed. On AllCoaching, checkout runs through Razorpay, payouts reach your bank automatically, and the platform's own fee is 0% commission on every monthly plan or 10%, 7.5% or 5% per sale on yearly plans, on top of the gateway's charges.
+Chasing the lowest MDR is the wrong comparison — **the real cost hides in platform fees, convenience charges, GST on those fees, and settlement delays**, which is where gateways differ for education merchants. A "0% MDR" gateway that charges a platform fee plus GST on every course sale is not cheaper than its ads suggest. The honest comparison is the all-in cost per ₹1,000 collected, including settlement speed. On AllCoaching, checkout runs through Razorpay, payouts reach your bank automatically, and the platform's own fee is 0% commission on every monthly plan or 10%, 7.5% or 5% per sale on yearly plans, on top of the gateway's charges.
 
 Question Often Asked
 
@@ -242,7 +212,7 @@ If you are on a standalone gateway plus separate tools and want to move to [AllC
 
 The "best UPI payment gateway for online courses" question is too narrow for most Indian course sellers. The better question is: what does my all-in payment and delivery stack cost, and what would an integrated alternative cost?
 
-On the standalone path: Razorpay, Cashfree, PhonePe Business, Paytm, Instamojo and Stripe India all process UPI at roughly 1.5–2% on standard plans, with differences in settlement timing, API maturity and brand recall. None of them deliver your course or run your academy.
+On the standalone path: Razorpay, Cashfree, PhonePe Business, Paytm, Instamojo and Stripe India all process UPI at similar standard-plan rates, with differences in settlement timing, API maturity and brand recall. None of them deliver your course or run your academy.
 
 On the integrated path: AllCoaching gives you checkout through a gateway, course access on payment, automatic payouts, your own website and app and a marketplace listing, for a published plan — 0% commission on every monthly plan from ₹3,999, or a yearly plan from ₹6,999 plus a fee per sale. GST invoicing and filing stay with your CA either way.
 

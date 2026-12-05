@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -138,7 +138,7 @@ SEO is the free channel that compounds: a course page or blog post written for a
 
 Each course needs its own page with a clear title ("SSC CGL Maths in Hindi: 60-Day Batch"), the syllabus, who it is for, the fee, the batch dates and a checkout. Our guide on [how to write a course description](https://allcoaching.in/blog/how-to-write-a-course-description) covers the words; the [beginner's guide to online academy SEO](https://allcoaching.in/blog/seo-for-online-academy-beginners-guide) covers keywords and structure.
 
-On AllCoaching, a course page with SEO meta tags, schema and a checkout is created when you save a course, on your own domain, so every link from YouTube, Instagram or WhatsApp lands somewhere a student can read the syllabus and pay by UPI or card.
+On AllCoaching, each course has its own page with a checkout on your own domain, so every link from YouTube, Instagram or WhatsApp lands somewhere a student can read the syllabus and pay by UPI or card.
 
 ### A blog that answers questions
 

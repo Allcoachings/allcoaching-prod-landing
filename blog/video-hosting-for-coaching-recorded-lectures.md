@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 24 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 24 min read
 
 **On this page**
 
@@ -114,8 +114,6 @@ The benchmark comes from YouTube's recommended upload settings, which list 8 Mbp
 - **On the hard disk:** right-click the lectures folder and open Properties (Windows) or Get Info (Mac). Note the size in GB.
 - **On Google Drive:** open the storage view in Drive to see how much your video files use.
 - **Remove what you will not sell:** duplicates, raw takes, old-syllabus chapters and lectures you plan to re-record. This step often makes the library smaller.
-
-When an educator tells us they have "200 hours", the first thing we ask for is the folder size, because the same 200 hours can be a small folder or a very large one, depending on how it was recorded.
 
 Question educators ask
 
@@ -265,7 +263,6 @@ AllCoaching is not the right fit if you need a permanently free plan, only raw v
 - **One giant course.** 200 hours in a single list is hard to sell and hard to study. Split by subject or batch, and price each. Our guide on [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india) helps here.
 - **Paid lectures on unlisted YouTube "for now".** Temporary links are the ones that end up in groups.
 - **Old links left open.** Until you remove sharing on Drive and take down the unlisted videos, your old copy is still out there.
-- **No master copy.** Keep the originals on a disk you control, whichever platform you use.
 - **Re-recording nothing.** A move is the right moment to redo the ten lectures with bad audio. Our list of [free tools to record lectures](https://allcoaching.in/blog/best-free-tools-for-teachers-to-record-lectures) can help.
 
 Why educators choose AllCoaching

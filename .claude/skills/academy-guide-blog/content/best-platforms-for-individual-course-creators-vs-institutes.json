@@ -19,7 +19,7 @@
  "dek": "A solo educator and a coaching institute need different things from a platform. This guide sets out the difference, compares nine options with prices from each official site, and shows how to grow from one to the other without switching.",
  "category": "Compare",
  "date_published": "2026-05-20",
- "date_modified": "2026-12-04",
+ "date_modified": "2026-12-05",
  "checked": "24 Oct 2026",
  "cover_alt": "Best Platforms for Course Creators vs Institutes: cover with the AllCoaching studio live classes and a student app screen",
  "audience": "Solo educators and coaching institute owners in India choosing a course platform",
@@ -95,7 +95,7 @@
    "id": "grow",
    "h2": "How to grow from solo educator to institute without switching platforms",
    "toc": "From solo to institute",
-   "html": "<p>The smoothest path is to start on a platform that already supports teachers and batches, so that growing is a setting, not a move.</p>\n      {{fig:switch|Four steps from solo educator to institute: build your academy, add your first teacher, organise batches, put the institute brand on everything|Growing should feel like adding a room, not moving house.}}\n      {{steps}}\n      <p>If you do need to change platforms on the way, follow our checklist on <a href=\"/blog/switch-coaching-apps-without-losing-students\">how to switch coaching apps without losing students</a>.</p>"
+   "html": "<p>The smoothest path is to start on a platform that already supports teachers and batches, so that growing is a setting, not a move.</p>\n<figure class=\"v3-fig\">\n<img alt=\"Four steps from solo educator to institute: build your academy, add your first teacher, organise batches, put the institute brand on everything\" decoding=\"async\" height=\"640\" loading=\"lazy\" src=\"/assets/blog/best-platforms-for-individual-course-creators-vs-institutes/switch.webp\" width=\"1220\"/>\n<figcaption>Growing should feel like adding a room, not moving house.</figcaption>\n</figure>\n<ol class=\"v3-steps\" data-total-time=\"P30D\" id=\"howto-steps\">\n<li><b>Build your academy as a solo educator</b><span>Start the 7-day trial, connect your domain and upload one complete course with a demo lesson.</span></li>\n<li><b>Add your first teacher with their own login</b><span>Give the new teacher a separate login and their own batch, instead of sharing your password.</span></li>\n<li><b>Organise students into batches</b><span>Group students by class, subject or time slot so each batch sees the right lessons, tests and live classes.</span></li>\n<li><b>Put the institute brand on everything</b><span>Use one name, logo and domain for the website and the Android app (and the iOS app on Growth and Pro, after 30 days), so students see one institute.</span></li>\n<li><b>Review records every month</b><span>Check students, payments and test results in one place, and export transactions, ranks and attendance as CSV when you need a copy.</span></li>\n</ol>\n<p>If you do need to change platforms on the way, follow our checklist on <a href=\"/blog/switch-coaching-apps-without-losing-students\">how to switch coaching apps without losing students</a>.</p>"
   }
  ],
  "steps": {

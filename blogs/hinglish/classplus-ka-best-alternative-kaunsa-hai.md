@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/hinglish/classplus-ka-best-alternative-kaunsa-hai · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -73,7 +73,7 @@ Aam taur par dono nahi. Classplus wahi karta hai jo kehta hai: institute ko app 
 
 ### 3. Sab kuch khud banana aur badalna
 
-Aaj bahut owners apni website khud edit karna, naya course jodna ya price badalna minuton mein chahte hain, bina request daale. 2026 mein self-serve platforms, jahan academy aap studio mein khud banate ho, isi wajah se badhe hain.
+Aaj bahut owners apni website khud edit karna, naya course jodna ya price badalna minuton mein chahte hain, bina request daale.
 
 Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
@@ -117,7 +117,7 @@ Graphy apne pricing page par plans dikhata hai, par page desh ke hisaab se price
 
 Free trial
 
-7 din.
+14 din.
 
 Check kariye
 
@@ -230,7 +230,7 @@ One order, line by line: what the student paid, each deduction and what reaches 
 | ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹77,000 | ₹89,988 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹97,188 | ₹89,988 |
 
-**Seedhi baat:** agar aap shuru kar rahe ho ya saal ka lagbhag ₹2.3 lakh tak bech rahe ho, to published prices par AllCoaching sasta hai. Usse upar Classplus ka flat listed price kaagaz par kam hai, basharte Classplus confirm kare ki sales par koi fee nahi hai. Learnyst ka Launcher plan har sales level par AllCoaching Starter se saal ka lagbhag ₹20,000 zyada padta hai, aur uska 0% fee wala annual plan saal ka lagbhag ₹97,000 padta hai. AllCoaching ka Starter monthly 0% commission par ₹3,999 mahina (saal ka ₹47,988) hai, bina sales limit ke aur apne Android app ke saath; Pro ₹7,999 mahina mein iOS app bhi hai (GST se pehle). Graphy ko humne bahar rakha kyunki uske rupee prices confirm nahi ho paaye. Apne numbers ke liye hamara [plan finder](https://allcoaching.in/pricing#finder) chalaiye.
+**Seedhi baat:** agar aap shuru kar rahe ho ya saal ka lagbhag ₹2.3 lakh tak bech rahe ho, to published prices par AllCoaching sasta hai. Usse upar Classplus ka flat listed price kaagaz par kam hai, basharte Classplus confirm kare ki sales par koi fee nahi hai. Learnyst ka Launcher plan har sales level par AllCoaching Starter se saal ka lagbhag ₹20,000 zyada padta hai, aur uska 0% fee wala annual plan saal ka lagbhag ₹97,000 padta hai. AllCoaching ka Starter monthly 0% commission par ₹3,999 mahina (saal ka ₹47,988) hai, bina sales limit ke aur apne Android app ke saath; Growth (₹5,999) aur Pro (₹7,999 mahina) par 30 din baad iOS app bhi hai (GST se pehle). Graphy ko humne bahar rakha kyunki uske rupee prices confirm nahi ho paaye. Apne numbers ke liye hamara [plan finder](https://allcoaching.in/pricing#finder) chalaiye.
 
 Build your own academy. Try it free for 7 days.
 

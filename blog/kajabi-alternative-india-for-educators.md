@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/kajabi-alternative-india-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -188,7 +188,7 @@ Basic US$179, Growth US$249, Pro US$499 a month; or US$143, US$199, US$399 a mon
 
 Free trial
 
-14 days, plus a 30-day money-back guarantee.
+7 days, plus a 30-day money-back guarantee.
 
 Check
 
@@ -210,7 +210,7 @@ The table puts the published facts next to each other. "Not stated" means the of
 | Currency | US dollars | Rupees | Rupees | Rupees |
 | Fee on sales | 0% revenue share; card processing fees apply | 10% · 6% · 3% commission | 10% · 5.5% · 3.5% · zero (Ultimate) | 0% on monthly plans; 10%, 7.5% or 5% on yearly plans, only when you sell |
 | Taxes | Not stated | Not stated | + GST | 18% GST extra |
-| Free trial | 14 days + 30-day money-back | Not stated | Not stated (book a call) | 7 days, no card |
+| Free trial | 7 days + 30-day money-back | Not stated | Not stated (book a call) | 7 days, no card |
 | Own domain website | Website included; check domain terms | Custom website add-on from ₹60,000/yr | Freedom Setup ₹24,999/yr + GST | Yes, every plan |
 | Own Android app (iOS app on Growth and Pro, after 30 days) | Branded App Store app on Pro | Add-on from ₹60,000/yr | Branded Apps Stack, ₹74,999 + GST setup | Yes, every plan |
 
@@ -311,7 +311,7 @@ No. Kajabi says it takes no revenue share on any plan. Card processing fees for 
 
 **Is there a free Kajabi alternative in India?**
 
-Not in the sense of costing nothing. Exly Starter and TagMango Basic charge no yearly fee but take 10% of each sale. AllCoaching gives a 7-day free trial with no card, then monthly plans from ₹3,999 at 0% commission, or yearly from ₹6,999 plus 10% on sales, plus GST. Kajabi also offers a 14-day free trial.
+Not in the sense of costing nothing. Exly Starter and TagMango Basic charge no yearly fee but take 10% of each sale. AllCoaching gives a 7-day free trial with no card, then monthly plans from ₹3,999 at 0% commission, or yearly from ₹6,999 plus 10% on sales, plus GST. Kajabi also offers a 7-day free trial.
 
 **Is there a Kajabi alternative with UPI payments?**
 

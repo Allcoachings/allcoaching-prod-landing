@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-teaching-platform-for-spoken-english-teachers · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 24 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 23 min read
 
 **On this page**
 
@@ -121,7 +121,7 @@ The five-point test for a spoken English platform
 
 The second point is the one general tools handle worst, and it matters most here. A video platform will host your class; it will not keep a learner's day-one recording next to their week-six recording in a record you can open in five seconds. **Without that, the checkpoint ritual quietly stops happening** — not because you decided against it, but because assembling the comparison manually is a fifteen-minute job you will skip on a busy week. The habit survives only if the storage is where the learner already is.
 
-It is also worth saying what you do not need. Elaborate assessment engines, AI pronunciation scoring and gamified streak systems are sold heavily into this category and solve very little; the constraint is speaking time and visible progress, not measurement sophistication. And building a custom app is the most expensive way to get none of the above — a build runs **₹4–11 lakh in the first year**, as broken down in [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india), and leaves you with the discovery problem intact.
+It is also worth saying what you do not need. Elaborate assessment engines, AI pronunciation scoring and gamified streak systems are sold heavily into this category and solve very little; the constraint is speaking time and visible progress, not measurement sophistication. And building a custom app is the most expensive way to get none of the above — a build costs far more than a plan, as broken down in [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india), and leaves you with the discovery problem intact.
 
 ## Price the Cohort, Not the Month
 
@@ -129,7 +129,7 @@ Pricing here is less about the number than about the shape, and the shape most t
 
 Consider what a monthly fee creates. Every month the learner makes a fresh decision about whether to continue, and they make it at precisely the moment when progress is least visible. There is no end point, so there is no completion, so there is no natural moment to collect a testimonial or a before-and-after clip. And because nothing forces a finish, learners drift — attending irregularly for months, never quite completing, eventually fading. **A cohort inverts all three.** A fixed eight-week batch with a start date and an end date creates commitment at the point of sale, produces a completion moment that generates proof, and gives you predictable income instead of thirty monthly renewal decisions.
 
-On the number itself, treat any figure as **illustrative rather than a rate card**. Multi-week online spoken English batches in India commonly sit somewhere between **₹1,500 and ₹6,000**, with small batches and interview- or corporate-focused programmes at the higher end and large general batches at the lower. What moves you up that range is not teaching quality, which the buyer cannot assess in advance — **it is specificity of promise and visible proof.** "Spoken English classes" competes on price; "eight weeks to handle a job interview in English, with your day-one and day-fifty-six recordings side by side" does not.
+On the number itself, any figure is illustrative rather than a rate card. What moves a trainer up the price range is not teaching quality, which the buyer cannot assess in advance; it is specificity of promise and visible proof. "Spoken English classes" competes on price; "eight weeks to handle a job interview in English, with your day-one and day-fifty-six recordings side by side" does not.
 
 Two structural additions are worth making once the cohort works. Sell your **recorded modules separately** to learners who cannot commit to live timings — it captures income from people who would otherwise buy nothing. And offer a small number of **one-to-one sessions at a premium** for learners who want faster progress or are too self-conscious for a group; in this category that willingness to pay is unusually strong, because the embarrassment that drives dropout also drives demand for privacy. The general method for setting and raising a first price is in [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
 
@@ -149,16 +149,16 @@ The other half of discovery is where you show up. A new trainer with no audience
 
 ## AllCoaching for Spoken English Trainers
 
-What [AllCoaching](https://allcoaching.in) gives a spoken English trainer on the Starter plan maps onto the five-point test above — the live batches, the learner record, the cohort structure, the material selling and the fee collection, in one place carrying your own name.
+What [AllCoaching](https://allcoaching.in) gives a spoken English trainer covers most of the five-point test above: live batches with attendance, cohort-style batches, material selling and fee collection, in one place carrying your own name. Keep the day-one and checkpoint recordings yourself, with each learner's permission.
 
 What a trainer gets from ₹3,999 a month or ₹6,999 a year
 
-- **Mobile-OTP signup** — mobile-OTP signup, running a batch within a day.
+- **Mobile-OTP signup**, running a batch within a day.
 - **Small live batches** with attendance, joinable on the phone your learners already use.
-- **Learner records** holding level, history and fee history in one place.
+- **Learner records** with batch, attendance and payment history in one place.
 - **Cohort enrolment** — a batch with a defined start and end rather than open-ended signup.
 - **Recorded modules and practice material** sold behind a paywall alongside the live batch.
-- **Fee collection** by UPI, card, net-banking and EMI,.
+- **Fee collection** by UPI and card (payment-gateway charges apply).
 - **Marketplace listing (extra)** — learners browsing by subject, level and language may come across you.
 
 The economics are predictable. After a 7-day free trial you pick one plan: monthly from ₹3,999 at 0% commission, so every fee you collect stays yours, or yearly from ₹6,999 with a 10% fee only on what you sell through it. The studio, the records and the batch machinery are part of the plan, with no setup fee. Connecting your own custom domain is included in every plan, with courses, tests, notes and an installable phone app included for trainers who grow into wanting them.
@@ -166,17 +166,6 @@ The economics are predictable. After a 7-day free trial you pick one plan: month
 The compounding piece, in a category with no exam, is the record. **A trainer who keeps every learner's baseline and checkpoints ends their first year with something no competitor can quickly replicate** — a library of genuine before-and-after evidence, gathered with permission, from people whose lives measurably changed. That is the asset that lets you raise prices, fill batches from referrals, and stop competing on being the cheapest option in the most crowded category in Indian teaching. It is also, not incidentally, the thing that makes the work visible to you on the days it feels invisible.
 
 ## The Strategic Conclusion
-
-We opened with the observation that spoken English is the only major Indian tutoring category without an exam, and with the full argument in view that absence explains almost everything trainers find hard about the business. **The dropout, the drift, the price ceiling and the difficulty of standing out are not four problems — they are one problem seen from four angles**, and the problem is that nobody is telling the learner, or the prospect, that the teaching is working.
-
-The spoken English trainers who build something durable share a short list of habits. They have:
-
-- **Recorded every learner on day one**, before anyone knew they would want the proof.
-- **Defined their own levels**, giving learners the sense of movement the category does not supply.
-- **Kept batches small enough that everyone speaks**, and moved scalable content to recordings instead.
-- **Sold cohorts with an end date**, creating commitment and a moment to collect proof.
-- **Narrowed to one learner and one situation** rather than competing on the phrase spoken English.
-- **Treated psychological safety as retention work**, because embarrassment ends more classes than difficulty does.
 
 The demand side is not in question. India's edtech market is projected to reach **₹2,50,850 crore (US$ 29 billion) by 2030**[1], with the online segment compounding at close to 20% a year[2], and spoken English sits at the intersection of employability and aspiration for tens of millions of Indians. **The constraint was never the number of learners. It was that a category with nothing to measure gives an honest trainer no way to prove they are worth the money.**
 

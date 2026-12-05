@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -231,11 +231,11 @@ On AllCoaching every plan starts with a 7-day free trial with no card needed. Th
 | Plan | Price (excl. GST) | Commission on sales | Video storage and streaming | Your own apps |
 | --- | --- | --- | --- | --- |
 | Starter, monthly | ₹3,999 a month | 0% (keep 100%) | 512 GB storage, 512 GB streaming a month | Android |
-| Growth, monthly | ₹5,999 a month | 0% (keep 100%) | 1 TB storage, 1 TB streaming a month | Android |
-| Pro, monthly | ₹7,999 a month | 0% (keep 100%) | 2 TB storage, 2 TB streaming a month, 4K | Android and iOS |
-| Starter, yearly | ₹6,999 a year | 10% | 512 GB storage, 512 GB streaming a month | Android and iOS |
-| Growth, yearly | ₹12,999 a year | 7.5% | 1 TB storage, 1 TB streaming a month | Android and iOS |
-| Pro, yearly | ₹24,999 a year | 5% | 3 TB storage, 3 TB streaming a month, 4K | Android and iOS, plus a premium theme |
+| Growth, monthly | ₹5,999 a month | 0% (keep 100%) | 1 TB storage, 1 TB streaming a month | Android, and iOS after 30 days |
+| Pro, monthly | ₹7,999 a month | 0% (keep 100%) | 2 TB storage, 2 TB streaming a month, 4K | Android, and iOS after 30 days |
+| Starter, yearly | ₹6,999 a year | 10% | 512 GB storage, 512 GB streaming a month | Android |
+| Growth, yearly | ₹12,999 a year | 7.5% | 1 TB storage, 1 TB streaming a month | Android, and iOS after 30 days |
+| Pro, yearly | ₹24,999 a year | 5% | 3 TB storage, 3 TB streaming a month, 4K | Android, and iOS after 30 days |
 
 As an illustration before GST, below about ₹4 lakh of yearly sales yearly Starter usually costs least; above that, a monthly plan at 0% commission usually leaves you more. Payment gateway charges on student payments for UPI and cards are separate on every plan; compare the plans at your own sales on the [pricing page](https://allcoaching.in/pricing).
 

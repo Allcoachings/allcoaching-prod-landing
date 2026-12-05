@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 23 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 23 min read
 
 **On this page**
 
@@ -173,8 +173,6 @@ AllCoaching has four limits you should know before you sign up: uploaded videos 
 - **A yearly plan is a one-year commitment.** You can choose not to renew, and cancelling during the year does not create a refund for the remaining months. Yearly Starter is ₹6,999 a year + GST with a 10% fee per sale, so that is the amount you commit.
 - **The app is tied to the platform.** The listing is in your Play Console and stays yours. The app build is made by the studio and connects to your AllCoaching academy; it will not run on another platform. The software itself, the studio, the player and the app code, remains ours.
 - **The free address is ours.** yourname.allcoaching.in stops with the academy. Your own domain does not.
-
-We would rather you read this here than discover it in month eleven. If any of these is a deal-breaker, it is better to know before your students are inside.
 
 ## Which option fits you?
 

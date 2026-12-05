@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/grow-online-coaching-students · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -41,8 +41,6 @@ The three stages. Student ranges are illustrative; your own will depend on subje
 | 50 → 150 students | Retention and word of mouth | Students drop off midway, nobody recommends you |
 | 150 → 400 students | Systems, tests, timetable, team | You become the bottleneck for every doubt and upload |
 | 400 → 1,000 students | Channels, ads, second product, own app | Growth stalls at what word of mouth alone can bring |
-
-None of this is a promise of a number. It is a sequence, so each rupee and hour you put in later works harder.
 
 ## Stage 1, 50 to 150 students: fix retention and word of mouth
 
@@ -133,7 +131,7 @@ Six numbers, one sheet, every month. Illustrative values for a fictional academy
 
 Look at students by cohort, the batch or month they joined, not only as one total. Google Analytics defines a cohort as "a group of users who share a common characteristic that is identified in this report by an Analytics dimension",2 and its cohort exploration shows how each group behaves over time. Add UTM tags to every link you share so each channel shows up separately in your analytics.4 If the January batch completes at 40% and the March batch at 60%, you know your changes are working.
 
-From our side at AllCoaching, the educators who grow steadily tend to be the ones who can answer these questions from memory. The ones who stall usually know only their total student count.
+If you can answer these questions from memory, you know where growth is coming from; if you only know your total student count, you do not.
 
 ## Unit economics: when do paid ads make sense?
 
@@ -160,7 +158,7 @@ The pattern is simple: below about ₹4 lakh of yearly sales, yearly Starter usu
 
 Choose a plan by what the stage needs first, seats, storage, live hours and iOS, and then by cost: yearly Starter usually fits 50 to 150 students, a monthly plan fits once sales pass about ₹4 lakh a year, and Pro fits a larger team that needs iOS and 4K. You can upgrade any time, and the unused value you paid is credited.
 
-- **50 to 150 students:** yearly Starter, ₹6,999 a year plus 10% per sale. Three team seats, 512 GB storage, your own Android app and iOS app.
+- **50 to 150 students:** yearly Starter, ₹6,999 a year plus 10% per sale. One team seat, 512 GB storage and your own Android app (no iOS app on Starter).
 - **150 to 400 students:** a monthly plan at 0% commission. Starter at ₹3,999 a month costs least of the three; Growth at ₹5,999 a month adds 10 seats, 1 TB storage and 50 hours of built-in live classroom a month.
 - **400 to 1,000 students:** monthly Pro at ₹7,999 a month: 20 seats, 2 TB storage, 4K video, 90 hours of built-in live classroom and your own iOS app. If sales are lower than your team size suggests, yearly Pro at ₹24,999 a year plus 5% includes iOS too.
 
@@ -186,7 +184,7 @@ Start them on one subject or batch they own completely, for example the reasonin
 
 ### The support person
 
-Support is usually the first hire that gives you time back. Give them a written list of the 20 most common questions with answers: fees, batch dates, access problems, refunds, certificates. Decide what they can resolve alone and what comes to you.
+Support is usually the first hire that gives you time back. Give them a written list of the 20 most common questions with answers: fees, batch dates, access problems, refunds. Decide what they can resolve alone and what comes to you.
 
 ### Content and operations
 

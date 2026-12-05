@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/white-label-coaching-app-development-cost-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -163,8 +163,6 @@ Common surprises after signing, and what to ask for instead.
 - **Changes and limits.** A new theme may be self-service or a paid request; storage and live classes may be capped.
 - **Leaving.** Ask how you export students, payments and content, in what format, and whether it costs anything. Switching later is possible but disruptive; our guide on [switching coaching apps without losing students](https://allcoaching.in/blog/switch-coaching-apps-without-losing-students) explains why.
 
-An earlier version of this article quoted large "real cost" ranges for white-label contracts. We removed them because we could not tie them to published sources. Ask every vendor for a written, itemised twelve-month quote plus renewal instead.
-
 ## Cost to build a coaching app in India: a year-one worksheet
 
 **Year-one cost = setup fee + yearly plan or licence + fee on sales × your expected sales + store accounts + domain + GST on the above + marketing.** Fill it in for each quote with the same expected sales, and the three routes become comparable.
@@ -196,7 +194,7 @@ One order, line by line: what the student paid, each deduction and what reaches 
 | Growth, yearly (Android and iOS apps, iOS after 30 days) | ₹12,999 | 7.5% = ₹75,000 | ₹87,999 |
 | Pro, yearly (Android and iOS apps, 4K) | ₹24,999 | 5% = ₹50,000 | ₹74,999 |
 | Starter, monthly (Android app) | ₹3,999 × 12 = ₹47,988 | 0% = no fee | ₹47,988 |
-| Growth, monthly (Android app) | ₹5,999 × 12 = ₹71,988 | 0% = no fee | ₹71,988 |
+| Growth, monthly (Android and iOS apps, iOS after 30 days) | ₹5,999 × 12 = ₹71,988 | 0% = no fee | ₹71,988 |
 | Pro, monthly (Android and iOS apps, 4K) | ₹7,999 × 12 = ₹95,988 | 0% = no fee | ₹95,988 |
 
 At low sales the fixed price matters most; as sales grow, the percentage matters more. Our guide on [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india) shows how to work out your expected sales and take-home.
@@ -250,7 +248,7 @@ You need a feature no product offers, such as a unique adaptive practice engine.
 
 You mainly sell recorded courses, test series and live batches. You have no one to manage updates. You are paying for an app before you have paying students.
 
-When we talk to educators who paid for a custom app, the regret we hear most is not the build cost. It is that every later change needed a developer. If you commission one, budget for yearly updates and keep the store accounts in your name.
+The common regret with a custom app is not the build cost but that every later change needs a developer. If you commission one, budget for yearly updates and keep the store accounts in your name.
 
 Earlier in the journey? Start with the course, not the app. See our guides to [creating your first online course](https://allcoaching.in/blog/create-your-first-online-course-india) and [starting an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps) cover what to build first.
 
@@ -258,11 +256,11 @@ Earlier in the journey? Start with the course, not the app. See our guides to [c
 
 **On AllCoaching, the app is part of the plan: every plan includes your own white-label Android app and a website on your own domain, and the iOS app is included on Growth and Pro, after 30 days.** There is no separate build or setup project; you sign up, choose a plan, upload your course, connect your domain and start selling, while payments, student access, apps and hosting run on their own.
 
-Every plan starts with a 7-day free trial with no card needed. After it, the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take **0% commission**, so you keep 100% of each sale, with no lock-in; Growth and Pro add the iOS app after 30 days, and Pro adds 4K video. The yearly plans (₹6,999, ₹12,999 or ₹24,999) take a 10%, 7.5% or 5% platform fee and include the iOS app. No plan has a sales limit or a setup fee. Prices exclude GST; see the [pricing page](https://allcoaching.in/pricing).
+Every plan starts with a 7-day free trial with no card needed. After it, the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take **0% commission**, so you keep 100% of each sale, with no lock-in. The yearly plans (₹6,999, ₹12,999 or ₹24,999) take a 10%, 7.5% or 5% platform fee. On monthly or yearly, Growth and Pro add the iOS app after 30 days (it is not on Starter), and Pro adds 4K video. No plan has a sales limit or a setup fee. Prices exclude GST; see the [pricing page](https://allcoaching.in/pricing).
 
 Every plan also includes unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), unlimited video via YouTube, UPI and card checkout with automatic Razorpay payouts, Meta Pixel, Google Tag Manager and free themes.
 
-We built it this way because the story we hear most is an educator who paid for an app and had nothing left for marketing. For the full journey to a first sale, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india).
+For the full journey to a first sale, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india).
 
 ## Glossary
 

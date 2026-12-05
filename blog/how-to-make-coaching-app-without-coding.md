@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-make-coaching-app-without-coding · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -35,7 +35,7 @@ A coaching app looks simple from the outside: a login screen, a list of courses,
 
 That is why no-code routes exist. In each of them the hard parts are built once and shared, and you work through forms and buttons: upload a video, set a price, choose a colour. The differences between routes come down to three questions: who builds the app, who can change it next month, and what else you still have to stitch together around it.
 
-Educators we work with often start with the wrong question, "which app should I build?", when the useful one is "where will my students learn, pay and come back every week?" The app is the front door. The course library, tests, live classes and checkout behind it are what make it worth opening.
+The useful question is not "which app should I build?" but "where will my students learn, pay and come back every week?" The app is the front door; the course library, tests, live classes and checkout behind it make it worth opening.
 
 ## Three ways to build a coaching app: agency, no-code builder or academy platform
 
@@ -181,13 +181,13 @@ Apple's guidelines matter for template-based apps in particular. Guideline 4.2.6
 | Plan | Price | Commission on sales | Android app | iOS app |
 | --- | --- | --- | --- | --- |
 | Starter, monthly | ₹3,999 a month | 0% (keep 100%) | Yes | No |
-| Growth, monthly | ₹5,999 a month | 0% (keep 100%) | Yes | No |
-| Pro, monthly | ₹7,999 a month | 0% (keep 100%) | Yes | Yes |
-| Starter, yearly | ₹6,999 a year | 10% | Yes | Yes |
-| Growth, yearly | ₹12,999 a year | 7.5% | Yes | Yes |
-| Pro, yearly | ₹24,999 a year | 5% | Yes | Yes |
+| Growth, monthly | ₹5,999 a month | 0% (keep 100%) | Yes | Yes, after 30 days |
+| Pro, monthly | ₹7,999 a month | 0% (keep 100%) | Yes | Yes, after 30 days |
+| Starter, yearly | ₹6,999 a year | 10% | Yes | No |
+| Growth, yearly | ₹12,999 a year | 7.5% | Yes | Yes, after 30 days |
+| Pro, yearly | ₹24,999 a year | 5% | Yes | Yes, after 30 days |
 
-Every plan includes the website as well as the app, so a student on an iPhone can still learn from your academy website on monthly Starter or Growth while you grow into Pro or a yearly plan.
+Every plan includes the website as well as the app, so a student on an iPhone can still learn from your academy website on Starter while you grow into Growth or Pro.
 
 ## How do you get students to install your coaching app?
 
@@ -209,7 +209,7 @@ Use the bio link for your academy website, and stories with a link sticker on da
 
 ### In class
 
-If you teach offline, give the first five minutes of one class to installing together: students open the link, log in, and open the free lesson while you are in the room. Educators we work with often find this single step does more than a week of posts.
+If you teach offline, give the first five minutes of one class to installing together: students open the link, log in, and open the free lesson while you are in the room. This one step often does more than a week of posts.
 
 For the next stage, our guide on [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) covers content, referrals from existing students and paid ads in more depth.
 
@@ -240,7 +240,7 @@ Six mistakes we see most often, and the fix for each.
 - **No website.** Links from YouTube and Instagram open in a browser. Without a website and a demo lesson, the student has nothing to see before installing.
 - **An unclear app name.** Use the name students already follow, not a new brand they have never heard of.
 - **Launch and forget.** A weekly live class and a new test every week give students a reason to open the app. Without them, installs turn into uninstalls.
-- **No way to leave.** Before you sign with anyone, ask how you export your students and content. On AllCoaching you can export your content and student data any time while your plan runs, and for 30 days after you stop.
+- **No way to leave.** Before you sign with anyone, ask how you export your students and content. On AllCoaching you can export your content and data any time while your plan runs, and for 30 days after you stop.
 
 "Students do not open an app because it exists. They open it because today's notes, today's test and today's class are inside."
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/cuemath-aakash-franchise-alternative-for-tutors · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -35,7 +35,7 @@ A franchise tutor has two honest options: stay in the franchise while it works f
 | If you | Pick | Why |
 | --- | --- | --- |
 | Your agreement is active and still works for you | **Stay for now** | Read exit, territory and non-compete clauses and plan ahead |
-| You want your own name on a website and app | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
+| You want your own name on a website and app | **AllCoaching** | Own domain and Android app on every plan (iOS on Growth and Pro, after 30 days), 7-day free trial |
 | You run a JEE or NEET centre built on mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plans |
 | You sell above ₹2.3 lakh a year and want a flat price | **Classplus** | Lists ₹29,999 a year; ask about GST and any fee on sales |
 
@@ -110,7 +110,7 @@ Free trial
 
 Check
 
-Finding students is your job. Your courses can also be discovered on the AllCoaching app, but local word of mouth, YouTube and WhatsApp bring most admissions.
+Finding students is your job. Your courses can also be discovered on the AllCoaching app, but local word of mouth, YouTube and WhatsApp usually matter more.
 
 Best for
 
@@ -205,7 +205,7 @@ One order, line by line: what the student paid, each deduction and what reaches 
 | ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹77,000 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹97,188 |
 
-**The honest reading:** AllCoaching costs less than Classplus on published prices up to ₹2.3 lakh of sales a year; above that, Classplus's flat listed price is lower on paper, if it takes no fee on sales. AllCoaching costs less than Learnyst's Launcher plan at every level shown. At higher sales, compare 0% plans: Learnyst's Professional plan is ₹97,188 a year billed annually, and AllCoaching's monthly plans take 0% commission from ₹3,999 a month (₹47,988 a year), with no sales limit (Pro, with the iOS app, is ₹7,999 a month). Below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that, a monthly plan at 0% commission usually leaves you more. Run your own numbers in the [plan finder](https://allcoaching.in/pricing#finder).
+**The honest reading:** AllCoaching costs less than Classplus on published prices up to ₹2.3 lakh of sales a year; above that, Classplus's flat listed price is lower on paper, if it takes no fee on sales. AllCoaching costs less than Learnyst's Launcher plan at every level shown. At higher sales, compare 0% plans: Learnyst's Professional plan is ₹97,188 a year billed annually, and AllCoaching's monthly plans take 0% commission from ₹3,999 a month (₹47,988 a year), with no sales limit (the iOS app comes on Growth and Pro, after 30 days). Below about ₹4 lakh of yearly sales, a yearly plan usually costs least; above that, a monthly plan at 0% commission usually leaves you more. Run your own numbers in the [plan finder](https://allcoaching.in/pricing#finder).
 
 To set fees for your first independent batch, see [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
 
@@ -229,7 +229,7 @@ Tests are the product. Plan your own test series and study material in your own 
 
 ### Centre with several teachers
 
-Look for separate teacher logins and batch ownership so the whole team moves together. AllCoaching includes multi-teacher institutes on every plan; see [running a multi-teacher coaching platform](https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share).
+Look for separate teacher logins and batch ownership so the whole team moves together. AllCoaching gives team logins with roles on every monthly plan (yearly Starter has one seat); see [running a multi-teacher coaching platform](https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share).
 
 ### Tutor still mid-agreement
 

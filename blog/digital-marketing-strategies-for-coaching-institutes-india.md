@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/digital-marketing-strategies-for-coaching-institutes-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 25 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 25 min read
 
 **On this page**
 
@@ -208,7 +208,7 @@ Language matters as much as channel. If you teach in Hindi, Bengali, Marathi, Ta
 
 ## How to promote your coaching institute online, step by step
 
-**Here is the whole system as eight steps, from an empty setup to a marketing plan you judge by cost per enrolment.** Most institutes can complete the first four steps in two to three weeks and the rest over the following two months.
+**Here is the whole system as eight steps, from an empty setup to a marketing plan you judge by cost per enrolment.** Do the first four before spending on content or ads.
 
 1. **Pick one goal and one batch** Choose the batch or course to market first, who it is for, its start date and its fee. Market one thing well before you market everything.
 2. **Build the foundation on your own domain** Put your academy website on your own domain with one course page for the batch: promise, demo lesson, teacher, syllabus, schedule, fee and one enrol button.
@@ -290,8 +290,7 @@ Busy-looking marketing that does not enrol, and what to do instead.
 4. **No price on the page:** students leave rather than ask.
 5. **Counting likes, not fees:** judge every channel by paid enrolments.
 6. **Fake or bought reviews:** they break platform rules and destroy the trust you are trying to build.
-7. **Keyword-stuffed Google Business Profile names:** Google does not permit extra information in the business name.
-8. **Building everything on a platform you do not own:** keep the course, the students and the payments in your own academy.
+7. **Building everything on a platform you do not own:** keep the course, the students and the payments in your own academy.
 
 Build your own academy. Try it free for 7 days.
 

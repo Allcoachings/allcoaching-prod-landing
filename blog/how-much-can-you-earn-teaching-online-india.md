@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 16 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
 
 **On this page**
 
@@ -30,7 +30,7 @@ This guide gives you that arithmetic. You will get the formula, a calculator you
 
 ## How do you calculate online course revenue and take-home?
 
-**Multiply paying students by the price to get gross sales, take off the platform fee, then subtract your plan price and what you spend on ads and tools; what is left is your take-home before tax.** That is the whole method. Every section below adds detail to one part of it.
+**Multiply paying students by the price to get gross sales, take off the platform fee, then subtract your plan price and what you spend on ads and tools; what is left is your take-home before tax.**
 
 The sales register: every order with invoice number and amount, ready to export for your accountant. Sample data.
 
@@ -45,8 +45,6 @@ The sales register: every order with invoice number and amount, ready to export 
 ### Why gross sales is the wrong number to celebrate
 
 Gross sales is what students paid. Take-home is what you keep. The gap between them is the platform fee, the plan, your ad spend and your tools, and later GST and income tax. An educator who plans the year on gross sales usually feels poorer than expected by Diwali, because the costs were real all along and simply were not counted.
-
-Educators we work with often find the gap is smaller than they feared when the plan matches their sales, and larger than they expected when they paid for ads without tracking what came back. Both are fixable once the numbers are written down.
 
 ## Online coaching income calculator
 

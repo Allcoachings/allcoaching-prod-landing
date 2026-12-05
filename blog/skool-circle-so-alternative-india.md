@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/skool-circle-so-alternative-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -64,7 +64,7 @@ Skool combines a community with courses, live calls and gamification, and its pl
 
 ### 1. Dollar pricing for rupee members
 
-A study group in India often charges ₹299 to ₹999 a month. Your platform bill is in US dollars, so its rupee cost moves with the exchange rate, your card may add a foreign-currency charge, and Indian GST may apply. On Skool's Hobby plan, the 10% transaction fee also comes on top of the US$9 monthly price.
+Your members pay in rupees, say ₹499 a month (illustrative). Your platform bill is in US dollars, so its rupee cost moves with the exchange rate, your card may add a foreign-currency charge, and Indian GST may apply. On Skool's Hobby plan, the 10% transaction fee also comes on top of the US$9 monthly price.
 
 ### 2. A checkout members can finish
 
@@ -92,7 +92,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. For a study group that means unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), tests, PDF notes and recorded lessons under your own website and Android app (iOS app on Growth and Pro, after 30 days), with UPI or card checkout and automatic Razorpay payouts.
+An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. For a study group that means unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), tests, PDF notes and recorded lessons under your own website and Android app (iOS app on Growth and Pro, after 30 days), with UPI or card checkout and payouts on Razorpay settlement, usually T+2.
 
 Published price
 

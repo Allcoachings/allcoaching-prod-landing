@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -50,13 +50,7 @@ The reframe this forces: **pay for what you use, not for every seat you might fi
 
 Illustrative, before GST and gateway charges. An institute selling **₹3 lakh a year** pays ₹36,999 on yearly Starter (₹6,999 + 10%) or ₹47,988 on monthly Starter (0% commission) — yearly is lower. At **₹10 lakh a year**, yearly Starter would be ₹1,06,999, yearly Growth ₹87,999 (₹12,999 + 7.5%), and monthly Starter still ₹47,988 — monthly is lower. The crossover for Starter sits at about ₹4 lakh of yearly sales.
 
-For a faculty, check seats too: monthly or yearly Starter includes 3 seats, Growth 5 and Pro 7 (Pro monthly ₹7,999 a month = ₹95,988 a year at 0% commission). A self-built or white-label app, by comparison, can run several lakh in Year 1 — see [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
-
-**₹3,999** A month at 0% commission (Starter, 5 seats)
-
-**20** Team seats on monthly Pro (you + 19 people)
-
-**7 days** Free trial, no card needed to start
+For a faculty, check seats too: the yearly plans include 1, 3 or 5 team seats (Starter, Growth, Pro) and the monthly plans 5, 10 or 20, counting you (Pro monthly at ₹7,999 a month is ₹95,988 a year at 0% commission). A self-built or white-label app, by comparison, can run several lakh in Year 1 — see [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
 
 ## How the split actually works.
 
@@ -72,13 +66,13 @@ No — and that is by design. **Payouts go to the institute: 100% of each sale o
 
 ## What multi-teacher support includes.
 
-Multi-teacher support on AllCoaching is built around one principle: **one institute brand, several teachers who own their own work**. Each team member gets a separate login under the single branded studio, with their own courses and batches. Seats come with the plan: 3 on Starter, 5 on Growth, 7 on Pro. Setting it up follows six steps:
+Multi-teacher support on AllCoaching is built around one principle: **one institute brand, several teachers who own their own work**. Each team member gets a separate login under the single branded studio. Seats come with the plan: 1, 3 or 5 on the yearly plans and 5, 10 or 20 on the monthly plans, including you. Setting it up follows six steps:
 
 Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
 1. **Launch the institute's branded studio** Start the 7-day free trial and create one branded studio and app under your institute's name and logo. No setup fee; the plan price is published — from ₹3,999 a month or ₹6,999 a year.
 2. **Add each teacher with a separate login** Give each faculty member their own login under the institute brand, within your plan's seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly), so teachers manage their own work without sharing one account.
-3. **Let each teacher own their batches** Hand each teacher ownership of their own courses, batches, recorded lessons and test series, so subject experts run their own content while the institute keeps one unified, branded student experience.
+3. **Let each teacher own their batches** Assign each teacher their own courses, batches, recorded lessons and test series. Roles apply to the whole studio, so agree who edits what; the institute keeps one branded student experience.
 4. **Set prices and take payments** Set course and batch prices and collect fees through UPI and card checkout. Payouts reach the institute's bank automatically.
 5. **Keep up to 100%, settle teacher payments yourself** On a monthly plan the institute keeps 100% of each sale; on a yearly plan, 90–95%. How the institute pays its teachers is its own internal arrangement.
 6. **Switch on your marketplace listing** Turn on the AllCoaching marketplace listing so students browsing by exam, subject or language can find your courses — an extra channel alongside the institute's own marketing.
@@ -102,8 +96,6 @@ Often, yes. **On a yearly plan the fee per sale applies only when students pay**
 Pricing decides what an institute keeps; discovery decides whether there is anything to keep. On a standalone app, individual teachers stay invisible behind the brand. With **course pages per teacher and a marketplace listing, students can find the course for the exact exam, subject or language they need** — a strong physics teacher and a strong history teacher are each found by the aspirants looking for them.
 
 An institute that depends only on its own ad budget caps its growth at what it can spend. Adding search-friendly course pages, teacher-led YouTube content and a marketplace listing gives it more routes to students — none of them guaranteed, all of them building over time. The broader argument is in [how the AllCoaching marketplace listing fits in](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
-
-> No tool finds students for the institute by itself. Teacher-level course pages and a marketplace listing let each teacher be found for what they actually teach.
 
 ## The verdict.
 
@@ -193,7 +185,7 @@ No. Any fee per sale is between the platform and the institute — 0% on monthly
 
 **Is multi-teacher support free or does it need a paid plan?**
 
-Multi-teacher support is included on every plan — separate teacher logins, individual content management and batch ownership under one branded studio. Seats come with the plan: 3 on Starter, 5 on Growth, 7 on Pro, from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, with no per-teacher fee.
+Separate teacher logins under one branded studio come with the plan's team seats: 1, 3 or 5 on the yearly Starter, Growth and Pro plans and 5, 10 or 20 on the monthly plans, including you, from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, with no per-teacher fee.
 
 **How much does a multi-teacher coaching platform cost?**
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/affordable-lms-for-independent-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 23 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 24 min read
 
 **On this page**
 
@@ -37,7 +37,7 @@ We are AllCoaching, one of the platforms compared here, so read this knowing who
 - **Indian LMS, low fixed fee + fee per sale:** Exly and TagMango from no fixed fee plus 10%, AllCoaching yearly from ₹6,999 plus 10%.
 - **Custom-built app:** agencies quote by scope; there is no standard published price.
 
-The lowest headline price and the lowest total are often different plans. The rest of this guide shows why, and works out the total at your sales.
+The lowest headline price and the lowest total are often different plans; the cost table below works out the total at your sales.
 
 ## How we checked LMS platform pricing
 
@@ -326,7 +326,7 @@ For the institute view of the same platforms, see the [best LMS for coaching ins
 
 **The honest reading:** at ₹1 lakh of sales, Exly Starter costs ₹10,000 against ₹16,999 on AllCoaching's yearly Starter. That gap is real, and if a checkout page is all you need, it is the lower-cost choice. TagMango Basic costs the same ₹10,000 and includes the gateway, as long as you stay within 200 students.
 
-The picture changes once you add what you need. If you want your own Android and iOS app, Exly lists it at ₹60,000 a year, which takes Exly's total at ₹1 lakh of sales to ₹70,000. AllCoaching includes the app, your own domain and unlimited live classes in the ₹16,999. Classplus's listed ₹29,999 is lower than AllCoaching's lowest-cost plan above about ₹2.3 lakh a year, before any fee it may charge, and it does not list an iOS app. Learnyst and Edmingle cost more at every level shown, so compare them when you need a specific feature of theirs.
+The picture changes once you add what you need. If you want your own Android and iOS app, Exly lists it at ₹60,000 a year, which takes Exly's total at ₹1 lakh of sales to ₹70,000. AllCoaching includes your own Android app, your own domain and unlimited live classes in the ₹16,999 (the iOS app needs Growth or Pro). Classplus's listed ₹29,999 is lower than AllCoaching's lowest-cost plan above about ₹2.3 lakh a year, before any fee it may charge, and it does not list an iOS app. Learnyst and Edmingle cost more at every level shown, so compare them when you need a specific feature of theirs.
 
 ### A worked example, all in
 

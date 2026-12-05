@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/whatsapp-group-to-online-academy · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 21 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 21 min read
 
 **On this page**
 
@@ -41,7 +41,7 @@ Audit what you use, set up the academy, upload old content as a course, set a pr
 7. **Switch over on a fixed date** After the date, new fees, notes and live class links are only in the academy.
 8. **Follow up one by one** Message or call every student who has not signed in, and review the move after a month.
 
-The order matters. Educators who announce first and build later end up sending half-finished links to a whole batch. Educators who build quietly for a week, test a payment with a friend and only then announce usually move most of their students in the first few days.
+The order matters. Educators who announce first and build later end up sending half-finished links to a whole batch. Build quietly for a week, test a payment with a friend, and only then announce.
 
 When educators move a batch to AllCoaching, the part they worry about most is students. The part that actually takes time is the content: turning two years of Drive folders and forwarded PDFs into modules a new student can follow. Plan your week around that.
 

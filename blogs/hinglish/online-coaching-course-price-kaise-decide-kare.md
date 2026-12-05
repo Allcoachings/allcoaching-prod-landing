@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/hinglish/online-coaching-course-price-kaise-decide-kare · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -25,17 +25,17 @@ Price decide karne ka asli sawal "kitna charge karu" nahi hai, balki kis cheez k
 
 ## Asli sawal kitna nahi, kis cheez ke liye hai.
 
-Online coaching ya course ka price decide karna 2026 me har educator ke liye ek asli atkaav hai, aur iski wajah yeh hai ki zyadatar log galat sawal poochte hain. Sawal "mujhe kitna charge karna chahiye" nahi hai; sahi sawal hai "main apne student ko kya outcome de raha hu, aur us outcome ki value kitni hai". Jab aap price ko outcome se jodte hain, to woh ek random guess nahi, ek confident decision ban jaata hai.
+Online coaching ya course ka price decide karna har educator ke liye ek asli atkaav hai, kyunki zyadatar log galat sawal poochte hain. Sahi sawal "mujhe kitna charge karna chahiye" nahi, balki "main apne student ko kya outcome de raha hu, aur us outcome ki value kitni hai" hai.
 
 Course settings: price, MRP and GST, status and banner for one course.
 
-Sochiye do educators ek hi exam padhate hain. Pehla sochta hai "mera course 20 ghante ka hai, isliye 500 rupaye theek hai", doosra sochta hai "mera course kisi student ka ek poora saal aur ek career bachata hai, isliye yeh hazaron ki value ka hai". **Dono sahi padhate hain, par doosra ek sustainable business banata hai aur pehla khud ko thaka kar bhi kam kamaata hai**. Farak teaching me nahi, pricing ki soch me hai. Price content ki maatra ka label nahi, value ka signal hai.
+Sochiye do educators ek hi exam padhate hain. Pehla sochta hai "mera course 20 ghante ka hai, isliye 500 rupaye theek hai", doosra sochta hai "mera course kisi student ka ek poora saal bachata hai, isliye yeh hazaron ki value ka hai". **Dono sahi padhate hain, par doosra ek sustainable business banata hai**. Price content ki maatra ka label nahi, value ka signal hai.
 
-Iss guide me hum koi ek "magic number" nahi denge, kyunki sahi price har educator, subject aur audience ke liye alag hota hai. Hum aapko ek **framework** denge jisse aap apna sahi price khud nikaal sakein, bina underprice kiye aur bina guess kiye. Aur kyunki [zero-investment online teaching business](https://allcoaching.in/blogs/hinglish/zero-investment-online-teaching-business-india) me cost aapki rukawat nahi hai, asli lever sirf yeh hai ki aap apni value ko kitni achhi tarah price karte hain.
+Iss guide me koi "magic number" nahi hai, kyunki sahi price har educator, subject aur audience ke liye alag hota hai. Yahan ek **framework** hai jisse aap apna price khud nikaal sakein. Aur kyunki [zero-investment online teaching business](https://allcoaching.in/blogs/hinglish/zero-investment-online-teaching-business-india) me cost badi rukawat nahi, asli lever yeh hai ki aap apni value ko kitni achhi tarah price karte hain.
 
 ## Pricing ki 4 common galtiyan.
 
-Apna price decide karne se pehle, woh 4 galtiyan samjhein jo zyadatar educators karte hain, taaki aap unse bachein:
+Yeh 4 galtiyan zyadatar educators karte hain:
 
 Galti
 
@@ -51,11 +51,11 @@ Question Often Asked
 
 ### Agar main price zyada rakhu aur koi na khareede to?
 
-Yeh sabse aam darr hai, aur aksar galat hai. Practically, **kam price zyada students nahi laata, balki aksar galat students laata hai**, jo cheap dhoondte hain aur kam serious hote hain. Ek thoda higher, value-justified price serious learners ko attract karta hai jo actually complete karte hain aur refer karte hain. Aur agar ek price par conversion kam ho, to aap use test kar ke adjust kar sakte hain; underprice karke aap apni value ko permanently neeche set kar dete hain. Darr ka jawab guess nahi, test hai.
+Yeh sabse aam darr hai. **Kam price zyada students nahi laata, aksar galat students laata hai**, jo cheap dhoondte hain aur kam serious hote hain. Value-justified price serious learners ko attract karta hai jo complete karte hain aur refer karte hain. Agar ek price par conversion kam ho, to use test kar ke adjust karein; underprice karke aap apni value ko permanently neeche set kar dete hain.
 
 ## Pricing ke 3 tareeqe.
 
-Price set karne ke teen basic tareeqe hote hain, aur inme se kaun sa aap chunte hain, woh aapke result ko decide karta hai:
+Price set karne ke teen basic tareeqe hain:
 
 Discount codes: a percentage or amount, which courses it applies to, and how often it can be used.
 
@@ -93,11 +93,11 @@ Question Often Asked
 
 ### Mera competitor sasta hai, kya mujhe bhi sasta karna padega?
 
-Zaroori nahi, aur aksar yeh galti hoti hai. Aapka competitor ki cost, audience ya strategy aapse alag ho sakti hai, isliye unka price aapke liye sahi ho yeh zaroori nahi. **Behtar yeh hai ki aap apni positioning clear karein**, agar aap zyada live support, better results ya gehra structure dete hain, to aap premium charge kar sakte hain aur use justify kar sakte hain. Price-war me girna sabse aasaan aur sabse kam-faydemand raasta hai; differentiate karna mushkil par sustainable hai.
+Zaroori nahi. Competitor ki cost, audience ya strategy aapse alag ho sakti hai. **Behtar yeh hai ki aap apni positioning clear karein**: agar aap zyada live support, better results ya gehra structure dete hain, to premium charge kar ke use justify kar sakte hain. Price-war sabse aasaan aur sabse kam-faydemand raasta hai.
 
 ## 6-step pricing framework.
 
-Yeh woh exact sequence hai jisse aap guess ke bajaye ek confident price tak pahunchte hain:
+Guess ke bajaye confident price tak pahunchne ka sequence:
 
 1. **Apna outcome aur audience define karein** Clear karein ki aapka course kya outcome deta hai aur woh kis audience ke liye kitna important hai. Price outcome ki value se judta hai.
 2. **Market research karein** Apne segment me doosre educators ki pricing dekhein, copy ke liye nahi, ek range samajhne ke liye ki students kis level par pay karte hain.
@@ -108,7 +108,7 @@ Yeh woh exact sequence hai jisse aap guess ke bajaye ek confident price tak pahu
 
 ## Free demo aur tiers ka role.
 
-Ek single price aksar value chhod deta hai. Behtar structure ek free entry plus tiered paid options hai, jo alag students ko alag value par capture karta hai:
+Ek single price aksar value chhod deta hai. Behtar structure ek free entry plus tiered paid options hai:
 
 | Level | Kya milta hai | Kis ke liye | Role |
 | --- | --- | --- | --- |
@@ -121,34 +121,34 @@ Question Often Asked
 
 ### Free demo dene se log paid course kyun lenge?
 
-Yeh ulta lagta hai par kaam karta hai. Free demo poora course free nahi karta, balki ek **strong taste** deta hai jo aapka teaching style dikhata hai aur paid content ki value clear karta hai. Conversion ka sabse bada driver trust hai, aur trust tab banta hai jab learner aapko padhate hue dekh leta hai. Bina demo ke, ek naya student aap par bharosa karke pay karne me hichakta hai; demo ke saath, woh already convince ho chuka hota hai. Free demo se students kaise laaye, iska poora playbook [free demo class se students kaise laaye](https://allcoaching.in/blogs/hinglish/free-demo-class-se-students-kaise-laye) me hai.
+Free demo poora course free nahi karta, balki ek **strong taste** deta hai jo aapka teaching style dikhata hai aur paid content ki value clear karta hai. Conversion ka sabse bada driver trust hai, aur trust tab banta hai jab learner aapko padhate hue dekh leta hai. Free demo se students kaise laaye, iska poora playbook [free demo class se students kaise laaye](https://allcoaching.in/blogs/hinglish/free-demo-class-se-students-kaise-laye) me hai.
 
 ## Pricing ki psychology.
 
 Number khud bhi ek message bhejta hai, isliye kuch simple psychology samajhna useful hai. **Anchoring**, ek higher premium tier ya ek "original" price dikhana, baaki prices ko reasonable bana deta hai, isliye ek high tier rakhna middle tier ki sales badha deta hai. **Charm pricing** (jaise 999) sasta feel karaati hai aur impulse purchase me kaam aati hai, jabki **round figures** (jaise 2500) clean aur premium feel deti hain, jo premium positioning ke liye aksar behtar hain.
 
-Ek aur important point: price ko hamesha **value ke saath frame karein**, akela number na dikhayein. "1999 rupaye" kamzor lagta hai; "1999 me poora syllabus, live doubt classes, aur test series, jo aapka ek saal bacha sakti hai" strong lagta hai. Same number, alag perception. Pricing sirf number choose karna nahi, us number ke saath value ko clearly communicate karna bhi hai, taaki student ko keemat nahi, fayda dikhe.
+Price ko hamesha **value ke saath frame karein**, akela number na dikhayein. "1999 rupaye" kamzor lagta hai; "1999 me poora syllabus, live doubt classes, aur test series" strong lagta hai. Same number, alag perception.
 
 > Sasta dikhna aur valuable dikhna do alag cheezein hain. Underpricing sasta dikhata hai. Value-based pricing valuable dikhata hai, aur sahi students valuable cheez ke liye pay karte hain.
 
 ## Test karein, fixed mat samjhein.
 
-Sabse bada myth yeh hai ki price ek baar "sahi" calculate ho jaata hai. Sach yeh hai ki **sahi price ek experiment se nikla number hota hai, ek formula se nahi**. Aap ek confident starting price set karte hain, ek batch chalate hain, aur dekhte hain: kitne log demo se paid me convert hue, students kya feedback dete hain, kya price ek objection ban raha hai ya nahi. Phir aap adjust karte hain, thoda upar agar demand strong hai, thoda neeche ya behtar framing agar conversion ruk raha hai.
+Sahi price **ek experiment se nikla number hota hai, formula se nahi**. Ek confident starting price set karein, ek batch chalayein, aur dekhein: kitne log demo se paid me convert hue, students kya feedback dete hain, kya price objection ban raha hai. Phir adjust karein: demand strong ho to thoda upar, conversion ruke to thoda neeche ya behtar framing.
 
-Yahi par platform ka role aata hai. **Aapko apna price khud control karne ki aazadi chahiye**, taaki aap test aur change kar sakein. AllCoaching par aap apna price khud set karte hain, tiers banate hain, free demo offer karte hain, aur jab chahe price badal sakte hain, koi platform-wide forced discount nahi jaisa kuch bade marketplaces karte hain. Aur kyunki aap 90% revenue rakhte hain, har price test seedha aapke liye optimize hota hai, kisi aur ki strategy ke liye nahi. Reach ke liye aapke apne channels main hain, aur [AllCoaching ka marketplace listing](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) ek extra darwaza hai, guarantee nahi.
+Iske liye **apna price khud control karne ki aazadi chahiye**. AllCoaching par aap apna price khud set karte hain, tiers banate hain, free demo offer karte hain, aur jab chahe price badal sakte hain, koi platform-wide forced discount nahi. Monthly plan par 0% commission hai, yearly plan par plan ke hisaab se 10%, 7.5% ya 5% fee per sale (plus GST), isliye baaki revenue aapka rehta hai. Reach ke liye aapke apne channels main hain, aur [AllCoaching ka marketplace listing](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) ek extra darwaza hai, guarantee nahi.
 
 ## Pricing ka asli answer.
 
-To "online coaching ya course ka price kaise decide kare" ka honest answer yeh hai: **price ek guess nahi, ek value-based decision hai jise aap test kar ke refine karte hain**. Apne outcome se shuru karein, market se range samjhein, ek clear positioning chunein, free demo plus tiers banayein, ek confident price set karein jo underpriced na ho, aur use ek experiment ki tarah test karein. Sabse badi galti, underpricing, darr se aati hai, aur uska jawab guess nahi, value aur testing hai.
+To "online coaching ya course ka price kaise decide kare" ka honest answer yeh hai: **price ek guess nahi, ek value-based decision hai jise aap test kar ke refine karte hain**. Sabse badi galti, underpricing, darr se aati hai, aur uska jawab value aur testing hai.
 
-As a structural pattern, hum dekhte hain ki jo educators sabse achha price karte hain woh teen cheezein karte hain: woh apni value ko outcome se jodte hain (ghanton se nahi), woh free demo plus tiers banate hain (single price nahi), aur woh price ko fixed nahi, testable maante hain. Pattern saaf hai:
+Short me:
 
 - **Value se charge karo, ghanton se nahi**, outcome hi asli base hai.
 - **Underprice mat karo**, kam price galat signal deta hai.
 - **Free demo plus tiers banao**, trust aur choice donon.
 - **Test karo aur adjust karo**, sahi price ek experiment hai.
 
-Aapko ek perfect number ka intezaar nahi karna. Ek confident, value-based price chunein, studio.allcoaching.in par apna course list karein, ek free demo lagayein, aur pehle batch ke results se apna price refine karein, poore control ke saath.
+Perfect number ka intezaar na karein. Ek value-based price chunein, studio.allcoaching.in par 7-day free trial (bina card) me apna course list karein, ek free demo lagayein, aur pehle batch ke results se price refine karein.
 
 Build your own academy. Try it free for 7 days.
 
@@ -205,7 +205,7 @@ Ek price ko fixed maanne ke bajaye, alag prices par conversion aur feedback dekh
 
 Revenue-Share Model
 
-Pricing model jisme platform educator ki har sale ka ek hissa leta hai. AllCoaching ke yearly plans par plan fee ke saath 10%, 7.5% ya 5% fee per sale hai; monthly plans par 0% commission. AllCoaching par yeh 10% paid earnings par hai, educator 90% rakhta hai, isliye educator **apna price khud set kar ke majority rakhta hai**.
+Pricing model jisme platform educator ki har sale ka ek hissa leta hai. AllCoaching ke yearly plans par plan fee ke saath 10%, 7.5% ya 5% fee per sale hai; monthly plans par 0% commission. AllCoaching ke yearly Starter par yeh 10% sirf paid earnings par hai (educator 90% rakhta hai) aur monthly plans par educator 100% rakhta hai, isliye educator **apna price khud set kar ke majority rakhta hai**.
 
 ## Frequently asked questions
 

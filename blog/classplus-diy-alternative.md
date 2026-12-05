@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/classplus-diy-alternative · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -172,10 +172,10 @@ The sales register: every order with invoice number and amount, ready to export 
 
 - **Pay the way your income comes in.** Monthly plans take 0% commission: Starter ₹3,999, Growth ₹5,999 and Pro ₹7,999 a month, and you can stop any month. Yearly plans have a lower fixed fee and a fee per sale: Starter ₹6,999 a year + 10%, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%. Prices exclude 18% GST; there is no sales limit and no setup fee.
 - **Your developer account, your listing.** The Android app is on every plan and iOS on Growth and Pro, after 30 days, published on your own Google Play and App Store accounts.
-- **Your domain from day one.** Every plan connects your own domain, with a course page, SEO and checkout created when you save a course.
+- **Your domain from day one.** Every plan connects your own domain, and each course gets its own page with checkout.
 - **A known exit.** If you stop, your academy goes offline at the end of the paid period and you get 30 days to export your content and data.
 
-Test series with all-India rank and percentile, an anti-cheat screen lock in the app, branded certificates and bulk student import from Excel or Google Sheet are on every plan. More than 500 educators already sell on AllCoaching, and every plan starts with a 7-day free trial, no card needed. Full plan details are on the [pricing page](https://allcoaching.in/pricing).
+Test series with rank and percentile, an anti-cheat screen lock in the app, bulk student import, batches with attendance and CSV exports of transactions and ranks are on every plan, and every plan starts with a 7-day free trial, no card needed. Full plan details are on the [pricing page](https://allcoaching.in/pricing).
 
 Build your own academy. Try it free for 7 days.
 
@@ -213,7 +213,7 @@ Five mistakes and what to do instead.
 - **Not reading cancellation terms.** A yearly plan you cannot cancel is a year's commitment, whatever happens to your batch.
 - **No export plan.** Download your student list every month, wherever you teach.
 
-We built AllCoaching after watching educators spend more evenings fighting their tools than teaching. Whatever you pick, pick the one whose answers you have in writing. For a wider view of platform types, see the [best platform to sell online courses in India](https://allcoaching.in/blog/best-platform-to-sell-online-courses-in-india).
+Whatever you pick, pick the one whose answers you have in writing. For a wider view of platform types, see the [best platform to sell online courses in India](https://allcoaching.in/blog/best-platform-to-sell-online-courses-in-india).
 
 ## Glossary
 

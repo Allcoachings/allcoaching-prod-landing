@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/best-platforms-for-individual-course-creators-vs-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -339,7 +339,7 @@ Growing should feel like adding a room, not moving house.
 2. **Add your first teacher with their own login** Give the new teacher a separate login and their own batch, instead of sharing your password.
 3. **Organise students into batches** Group students by class, subject or time slot so each batch sees the right lessons, tests and live classes.
 4. **Put the institute brand on everything** Use one name, logo and domain for the website and the Android app (and the iOS app on Growth and Pro, after 30 days), so students see one institute.
-5. **Review records every month** Check students, payments and test results in one place, and export them when you need a copy.
+5. **Review records every month** Check students, payments and test results in one place, and export transactions, ranks and attendance as CSV when you need a copy.
 
 If you do need to change platforms on the way, follow our checklist on [how to switch coaching apps without losing students](https://allcoaching.in/blog/switch-coaching-apps-without-losing-students).
 

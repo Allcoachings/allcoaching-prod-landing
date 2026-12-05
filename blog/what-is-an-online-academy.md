@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/what-is-an-online-academy · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -228,10 +228,6 @@ You teach an exam or skill with steady demand. Students already message you ques
 You have not taught the topic to real students yet. You have no syllabus or sample lessons. You want income without teaching. In these cases, teach a small group first, even for free, then build the academy around what worked.
 
 Google's own guidance is a useful test for your academy's pages too. Its ranking systems "are designed to prioritize helpful, reliable information that's created to benefit people, and not content that's created to manipulate search engine rankings."2 An academy built on real teaching experience is exactly that kind of content.
-
-"Google's automated ranking systems are designed to prioritize helpful, reliable information that's created to benefit people."
-
-Google Search Central, Creating helpful, reliable, people-first content
 
 ## How to start an online academy: 6 steps
 

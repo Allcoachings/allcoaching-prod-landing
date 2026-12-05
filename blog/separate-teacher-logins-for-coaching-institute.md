@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/separate-teacher-logins-for-coaching-institute · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -77,7 +77,7 @@ The Payout screen in Settings, which only the Owner can open; amounts are sample
 - **Payouts:** the Razorpay account or bank account that student payments go to, described on the [payments page](https://allcoaching.in/features/payments).
 - **People:** who has a login and with which role.
 
-So keep the Owner account on a phone number and email that belong to you personally, not to the office or to a senior teacher. We build this screen, and my advice is the same to every institute: the Owner login is the one login you never hand over.
+So keep the Owner account on a phone number and email that belong to you personally, not to the office or to a senior teacher. The Owner login is the one login you never hand over.
 
 One detail to check if it matters to you. The Editor card lists "See analytics", while the Analyst card lists "See analytics and sales". If your teachers must not see sales figures at all, sign in as an Editor on a second number during the trial and look at exactly what the Analytics screen shows that role.
 
@@ -159,7 +159,7 @@ An illustrative institute of eight logins.
 - **Accountant:** Analyst. They see analytics and sales and cannot change anything.
 - **Partner or investor:** Analyst, for the same reason.
 
-A teacher who only takes classes and never uploads may not need a login at all. Every login you do not create is a seat saved and one less account to look after. If your students and batches are still in Excel, the guide to student management software for coaching institutes covers that side.
+A teacher who only takes classes and never uploads may not need a login at all. Every login you do not create is a seat saved and one less account to look after. If your students and batches are still in Excel, the guide to [student management software for coaching institutes](https://allcoaching.in/blog/student-management-software-for-coaching-institutes) covers that side.
 
 ## How do you add a teacher? Seven steps
 

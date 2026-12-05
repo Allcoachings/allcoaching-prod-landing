@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/is-an-lms-worth-it-with-30-to-50-students · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 22 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 22 min read
 
 **On this page**
 
@@ -66,7 +66,7 @@ A recorded revision course, a chapter-wise notes pack or a test series is work y
 
 The New course form: a title, a short description, your price and an optional MRP. The course page and checkout are made from these details. Studio preview · sample data
 
-On AllCoaching, a course page with SEO, schema and checkout is created when you save a course, so there is no separate website work. If you have never packaged a course, [how to create your first online course](https://allcoaching.in/blog/create-your-first-online-course-india) walks through it, and [the course pricing guide](https://allcoaching.in/blog/how-to-price-online-courses-india) helps you set the number.
+On AllCoaching, a course page with checkout is created when you save a course, so there is no separate website work. If you have never packaged a course, [how to create your first online course](https://allcoaching.in/blog/create-your-first-online-course-india) walks through it, and [the course pricing guide](https://allcoaching.in/blog/how-to-price-online-courses-india) helps you set the number.
 
 A test is built from a Word or CSV question paper you upload; in Rules you set the time, marks, negative marking and attempts. Studio preview · sample data
 
@@ -206,7 +206,7 @@ Website on your own domain, your own Android app, unlimited live classes and UPI
 
 No card needed · Cancel anytime in the trial · Export your data any time
 
-Two things to know before you pay. If you stop, your academy goes offline at the end of the paid period, you get 30 days to export your content and data or come back, and then uploaded videos are deleted; [what happens to your students and data if you leave an LMS](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms) explains this in full. And your students' details stay yours: names and emails come out in the transactions export and the student reports, which matters as much at 40 students as at 4,000.
+Two things to know before you pay. If you stop, your academy goes offline at the end of the paid period, you get 30 days to export your content and data or come back, and then uploaded videos are deleted; [what happens to your students and data if you leave an LMS](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms) explains this in full. And your students' details stay yours: names and emails appear in the transactions export, which matters as much at 40 students as at 4,000.
 
 ## How to decide in 7 days: 7 steps
 
@@ -231,9 +231,7 @@ The common mistakes are waiting for a student count instead of a reason, buying 
 - **"I will start at 100 students."** The count never tells you anything. If you have a test series worth ₹999 today, thirty students is enough to start.
 - **Buying big to look big.** Pro features such as 4K video and more seats do nothing for one educator with one batch. Start small and upgrade.
 - **Sending all tuition through Starter yearly.** At ₹60,000 a month of fees, 10% is ₹72,000 a year. Either keep tuition outside the checkout or take Starter monthly at 0%.
-- **Expecting new students from the platform.** An LMS runs your academy; it does not fill it.
 - **Starting the trial with nothing ready.** Seven days pass quickly. Have one course or one test typed before day one.
-- **Forgetting GST.** ₹6,999 becomes about ₹8,259, and the yearly platform fee is plus GST too.
 
 If you are a one-to-one tutor rather than a batch teacher, [the LMS guide for private tutors](https://allcoaching.in/blog/best-lms-for-private-tutors) fits your situation more closely than this one.
 

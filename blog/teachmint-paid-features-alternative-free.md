@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/teachmint-paid-features-alternative-free · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -47,7 +47,7 @@ We looked at what coaching educators usually pay for when they say "paid feature
 
 1. **Cost to start**: free trial, no upfront fee, or a plan price.
 2. **Cost once you sell**: plan price plus any commission on sales.
-3. **Your own brand**: website on your own domain and your own Android app (iOS app on Growth and Pro, after 30 days), included or an add-on.
+3. **Your own brand**: website on your own domain and your own Android and iOS app, included or an add-on.
 4. **Teaching tools**: live classes, recorded courses, tests and notes.
 5. **Payments**: whether students can pay by UPI or card inside your academy.
 
