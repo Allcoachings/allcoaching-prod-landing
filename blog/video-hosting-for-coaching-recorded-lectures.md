@@ -179,6 +179,10 @@ The upload window gives three choices, and the choice is the whole decision in m
 
 We say this on our own courses page too: a YouTube video can also be opened outside your course, so for paid lessons an AllCoaching upload is the safer choice. The upload accepts MP4, MOV and other video files, and it keeps uploading if you close the window, which matters when you are moving a hard disk of lectures over a home connection.
 
+Here is a lecture being uploaded in the studio:
+
+Uploading a course video securely in the AllCoaching studio (Hindi, with an English audio track).
+
 ### What the player and course give you
 
 - **A DRM-protected player with automatic quality,** so a student on a weak connection still gets the lecture.

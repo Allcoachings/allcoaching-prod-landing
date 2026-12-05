@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 12 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 13 min read
 
 **On this page**
 
@@ -49,6 +49,10 @@ In the student app: the timed test, the result with rank and percentile, and the
 2. **Step 2: Record 10 short focused video classes** Each video **15–30 minutes covering one chapter or one concept** — not 2-hour marathon lectures. Short classes match search intent more precisely and are more likely to be watched to the end. Put free samples on YouTube and the full versions in your academy. Smartphone camera plus clear audio is enough.
 3. **Step 3: Describe everything precisely** State the subject, exam (NEET / JEE / UPSC / SSC / banking / state board), language and level for every item. **One strong description per item** — who it is for and what they will be able to do — matters on YouTube, on Google and in the marketplace alike.
 4. **Step 4: Share with your network, then list** Send the free content to your existing students, contacts and the community groups you belong to, and switch on your marketplace listing. Then keep a steady cadence — one or two new items a week — and watch which topics bring enquiries.
+
+Here is how free content is set up in the AllCoaching studio:
+
+Setting up free content in the AllCoaching studio to attract students (Hindi, with an English audio track)
 
 ## How AllCoaching fits this playbook.
 

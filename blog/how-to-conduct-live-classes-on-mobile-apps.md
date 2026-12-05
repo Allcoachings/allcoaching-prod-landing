@@ -124,6 +124,10 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 4. **Step 04 · Start broadcast. Tap "Start Live"** The app handles encoding, streaming, chat moderation and recording. **You just teach.** Switch between camera, screen share, and whiteboard with one tap.
 5. **Step 05 · End class. Recording auto-publishes** End the class. The recording is saved. Attendance is recorded for you. **Payments follow Razorpay settlement, usually T+2 days.**
 
+Here is a live class being set up and taken from the AllCoaching studio:
+
+Taking a live class from the AllCoaching studio (Hindi, with an English audio track).
+
 Question Often Asked
 
 ### Can I actually go from no account to first live class in under 5 minutes, or is this marketing exaggeration?

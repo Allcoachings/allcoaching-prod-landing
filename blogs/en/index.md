@@ -148,7 +148,7 @@ Payments & selling · 2026
 
 An online course launch plan for Indian educators: a 30-day, week-by-week checklist to check demand, build your course page, warm up students and launch honestly.
 
-By Amit Ratan 18 min read
+By Amit Ratan 19 min read
 
 Read guide
 
@@ -948,7 +948,7 @@ Platform Economics · 2026
 
 Multi-teacher coaching platform for institutes: 0% commission monthly from Rs 3,999 or yearly from Rs 6,999, team seats included, no per-teacher fee, separate logins.
 
-By Amit Ratan 15 min read
+By Amit Ratan 16 min read
 
 Read guide
 
@@ -1148,7 +1148,7 @@ Teaching & Content · 2026
 
 Sell an IBPS, SBI or RBI test series online in India: which exams first, building and checking mocks, pricing tiers, reaching aspirants and platform costs.
 
-By Amit Ratan 7 min read
+By Amit Ratan 8 min read
 
 Read guide
 
@@ -1318,7 +1318,7 @@ Operations · 2026
 
 Fee collection and receipt app for coaching institutes, 2026: automated UPI collection, instant digital receipts, defaulter tracking and the true cost of registers.
 
-By Amit Ratan 30 min read
+By Amit Ratan 31 min read
 
 Read guide
 
@@ -1408,7 +1408,7 @@ Growth & Marketing · 2026
 
 How to get your first 500 students for a coaching app without relying on ads: publish 10 posts and 10 classes, share them where students are, and keep going.
 
-By Amit Ratan 12 min read
+By Amit Ratan 13 min read
 
 Read guide
 
@@ -1478,7 +1478,7 @@ Business & Monetization · 2026
 
 The best platform to sell PDF notes and test series in 2026 is an academy you own, plus the tools to put your work in front of new students.
 
-By Amit Ratan 20 min read
+By Amit Ratan 21 min read
 
 Read guide
 

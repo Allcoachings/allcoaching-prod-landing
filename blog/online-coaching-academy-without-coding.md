@@ -64,6 +64,10 @@ An illustrative evening for one educator with one recorded module. Your timings 
 
 The times are illustrative. Some educators finish the brand in ten minutes and spend two hours on the course; others do the reverse. What matters is the order. Branding before the course means your course pages already look like yours as you build them. Payments before the domain means that by the time your address is live, students can buy. Testing last means you see the academy exactly as a student will.
 
+Steps 4 and 5, building the course and putting it on sale, look like this in the AllCoaching studio:
+
+Creating a course and getting it ready to sell in the AllCoaching studio (Hindi, with an English audio track).
+
 ## The no-code building blocks of an online academy
 
 **A no-code academy is six blocks: a template and theme, your brand, a course builder, payments, your domain and your app.** In each one you make choices on a screen, and the platform runs the technical work underneath.

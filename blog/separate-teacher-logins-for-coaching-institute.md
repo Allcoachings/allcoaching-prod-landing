@@ -175,6 +175,10 @@ Add a person in Settings, then Team. Studio preview · sample data
 6. **Ask the teacher to sign in** The teacher signs in to the studio with the same phone number. Check together that they can open Courses and Test series and cannot open billing.
 7. **Agree the working rules** Decide one course or section per teacher, a naming rule for uploads, and who makes a course or test live. Then add the remaining teachers.
 
+Here are the same steps in the AllCoaching studio:
+
+Adding teachers and staff in Settings, then Team, in the AllCoaching studio (Hindi, with an English audio track)
+
 Start with two teachers, not all eight. Watch one week of uploads, settle your naming rule, then add the rest.
 
 ## What happens when a teacher leaves?

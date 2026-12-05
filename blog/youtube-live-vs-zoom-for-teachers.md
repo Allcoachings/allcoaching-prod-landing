@@ -133,6 +133,10 @@ What the AllCoaching built-in live classroom adds, as seen in the studio. Illust
 - **Name watermark:** each student's own name appears on the video, so a reshared screen recording shows whose account it came from.
 - **Captions:** in Hindi, Punjabi and English, useful for noisy rooms, low volume and revision.
 
+Here is how a live class is taken from the AllCoaching studio:
+
+Taking a live class from the AllCoaching studio (Hindi, with an English audio track).
+
 On AllCoaching, every plan includes unlimited live classes on YouTube Live or Zoom through the built-in integrations, plus built-in live classroom hours by plan: Starter, Growth and Pro monthly plans include 20, 50 and 90 hours a month, and the yearly plans 5, 10 and 15 hours a month. So you can keep free classes on YouTube, run doubt sessions on Zoom, and put the paid batch in the built-in room, all from one studio.
 
 Batches with attendance: present, late or absent, marked from time in the live class or by hand.

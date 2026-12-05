@@ -90,6 +90,10 @@ In the student app: the timed test, the result with rank and percentile, and the
 5. **Detailed solutions likhein** Har question ka step-by-step solution — yahi aapki teaching ka asli proof hai.
 6. **UPI on karein, apne channels se students laayein** Payment on karke automatic payouts set karein, aur YouTube, Telegram aur WhatsApp par free test share karke students tak pahunchein.
 
+Studio me test series kaise banti hai, yeh is video me dekhein:
+
+AllCoaching studio me test series banana (Hindi, with an English audio track).
+
 Recording ya explanation-video setup ke liye budget guide [ghar se online teaching ke liye budget studio setup](https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching) me hai.
 
 ## Is guide ka verdict.

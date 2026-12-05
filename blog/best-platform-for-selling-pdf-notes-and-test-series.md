@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 20 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 21 min read
 
 **On this page**
 
@@ -115,6 +115,10 @@ Content Coverage
 
 Sell **PDF notes, chapter-wise test series, full-length mock tests, recorded video courses, live online classes, and bundled course packages** from one studio. Courses, tests and students are unlimited on every plan; uploaded video has storage and streaming limits per plan, and YouTube video is unlimited.
 
+Here is a test series being created in the AllCoaching studio:
+
+Creating a test series in the AllCoaching studio (Hindi, with an English audio track).
+
 Marketing Tools
 
 ### Built to Be Marketed
@@ -151,6 +155,10 @@ Once a student finds you, the day-to-day experience matters. Every step from pay
 2. **Content Organization. One Catalog** One studio holds your whole catalog — PDF notes, chapter tests, full-length mocks, recorded courses, live classes and bundles. **No separate tools or logins for separate content types.**
 3. **Student Access. Access Opens After Payment** Students reach what they bought through their own login on your website or app. Watermarking and DRM protection are included on every plan, so your material is not simply a shared Drive link.
 4. **Analytics. See What Sells** The studio's analytics show sales, students and content activity, and Google Analytics and Meta Pixel plug in for your marketing. **You learn what is working without being a data analyst.**
+
+Adding PDF notes to that catalog and selling them looks like this in the studio:
+
+Adding PDF notes and selling them from the AllCoaching studio (Hindi, with an English audio track).
 
 ## Marketplaces and Your Own Academy: Use Both
 

@@ -212,6 +212,10 @@ Access-Controlled Hosting
 
 Course content on AllCoaching is delivered through access-controlled streaming inside the branded studio — students watch behind a login, they do not receive raw MP4 files. **This handles the realistic threat most educators actually face**: casual re-sharing of a downloaded file. It is part of every plan, with DRM and watermarking, not a paid add-on. Hardware-level enterprise DRM tiers and forensic invisible watermarking are heavier layers — for most educators, closing the easy download path plus a course worth paying for does the heavy lifting.
 
+Here is what uploading a course video for protected streaming looks like in the studio:
+
+Uploading a course video securely in the AllCoaching studio (Hindi, with an English audio track).
+
 Structural Advantage
 
 ### What the Platform Handles, and What Stays With You

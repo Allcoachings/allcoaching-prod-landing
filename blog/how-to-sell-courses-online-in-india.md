@@ -156,6 +156,10 @@ Most of your students will open the page on a phone, often from a WhatsApp link.
 
 A web address such as youracademy.in/ssc-maths-hindi looks like a real academy and stays yours if you change tools later. Every AllCoaching plan includes connecting your own domain, so the course page, checkout and your app all carry your name.
 
+Here is how a course is created and put on sale in the AllCoaching studio:
+
+Creating a course and putting it on sale in the AllCoaching studio (Hindi, with an English audio track).
+
 ## Step 6: Take payments by UPI, with access on payment
 
 **Indian students expect to pay by UPI, so your checkout should accept UPI and cards, and open the course automatically once the payment succeeds.** A QR code in a WhatsApp chat and a Google Drive link is not a checkout.

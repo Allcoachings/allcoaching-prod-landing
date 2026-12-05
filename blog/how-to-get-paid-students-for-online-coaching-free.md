@@ -192,6 +192,10 @@ An early-bird price works when it is true: a real lower price until a real date,
 
 In AllCoaching you can publish free content (a sample lesson, notes or a free test) to collect leads, add lead forms to your pages, and create coupon codes for an early-bird or a referral, all inside your own academy. Every plan starts with a 7-day free trial, no card needed. After that, monthly plans take 0% commission, from ₹3,999 a month, or yearly plans start at ₹6,999 a year plus a fee per sale; prices exclude GST. Our [online course launch plan](https://allcoaching.in/blog/online-course-launch-plan) puts the ladder on a calendar.
 
+Here is how free content is published in the AllCoaching studio:
+
+Publishing free content in the AllCoaching studio to bring in students (Hindi, with an English audio track)
+
 Build your own academy. Try it free for 7 days.
 
 Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 (excl. GST).

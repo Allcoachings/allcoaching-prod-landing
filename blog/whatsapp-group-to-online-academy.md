@@ -207,6 +207,10 @@ You have three options on WhatsApp:
 
 Our guide on [WhatsApp Channels for coaching educators in India](https://allcoaching.in/blog/whatsapp-channels-for-coaching-educators-india) covers setting one up and what to post. Whichever you choose, every message should end with a link back to your academy, because the academy is where the student acts.
 
+Your academy app also has its own community feed for updates to students. Here it is in the AllCoaching studio:
+
+Posting to your students in the community feed of the AllCoaching studio (Hindi, with an English audio track)
+
 ## Step 7: Set a switch-over date and keep it
 
 **Choose one date after which new fees, new notes and live class links are only in the academy, announce it about two weeks ahead, and keep it.** A date turns "we are moving sometime" into something students act on.

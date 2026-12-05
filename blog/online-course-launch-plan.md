@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-course-launch-plan · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -128,6 +128,10 @@ Teach for real. Solve a problem fully, then spend the last part explaining the c
 Send the waitlist a short message: the course opens tomorrow, here is what is inside, here is the early-bird price and the date it ends.
 
 On AllCoaching, coupons and lead forms are on every plan, so the waitlist form and the early-bird coupon live on your own academy. Live classes are unlimited on YouTube Live or Zoom on every plan, and each plan also includes hours in the built-in live classroom (20, 50 or 90 hours a month on the monthly plans).
+
+Here is how an early-bird coupon is created in the AllCoaching studio:
+
+Creating a discount code in the AllCoaching studio (Hindi, with an English audio track)
 
 ## How do you create urgency without fake deadlines?
 
