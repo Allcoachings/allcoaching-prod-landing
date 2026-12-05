@@ -213,7 +213,7 @@ Five mistakes and what to do instead.
 - **Not reading cancellation terms.** A yearly plan you cannot cancel is a year's commitment, whatever happens to your batch.
 - **No export plan.** Download your student list every month, wherever you teach.
 
-Whatever you pick, pick the one whose answers you have in writing. For a wider view of platform types, see the [best platform to sell online courses in India](https://allcoaching.in/blog/best-platform-to-sell-online-courses-in-india).
+Whatever you pick, pick the one whose answers you have in writing. For a wider view of platform types, see the [best platform to sell online courses in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india).
 
 ## Glossary
 

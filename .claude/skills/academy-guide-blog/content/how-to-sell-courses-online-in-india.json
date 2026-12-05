@@ -3,8 +3,8 @@
  "dir": "blog",
  "lang": "en-IN",
  "title": "How to Sell Courses Online in India (2026): First ₹10,000",
- "description": "How to sell courses online in India, step by step: pick a course, check demand, record it, price it, take UPI payments and launch to earn your first ₹10,000.",
- "og_description": "The full path from your first student to your first ₹10,000: choose a course people already ask for, validate demand, record a minimum course, build a course page, take UPI payments and launch on WhatsApp, YouTube and Instagram.",
+ "description": "How to sell courses online in India, step by step: pick and price a course, compare 9 platforms to sell on, take UPI payments and launch to earn your first ₹10,000.",
+ "og_description": "How to sell courses online in India, step by step: pick and price a course, compare 9 platforms to sell on, take UPI payments and launch to earn your first ₹10,000.",
  "keywords": [
   "how to sell online courses in india",
   "sell courses online india",
@@ -29,7 +29,7 @@
  "intro": [
   "<strong>To sell courses online in India, pick one course your students already ask you for, check the demand for free, record a small but complete version, put it on a course page with UPI checkout, and launch it to the people who already know you.</strong> Ten students at ₹999, or five at ₹1,999, is roughly ₹10,000 (illustrative). If you want that course page under your own name, AllCoaching gives you the page, checkout and your own Android app after a 7-day free trial; at this stage yearly Starter, ₹6,999 + 10% per sale (+ GST), costs least.",
   "It will not find your first buyers for you, and if you only want to test one small course with a few people, a payment link is enough to start. That first ₹10,000 is the hardest, and it is the one this guide is about.",
-  "This guide is the whole path in eight steps, with examples from exam and skill teaching. Each step links to a deeper guide when you need one. If you are still deciding whether you need a full academy at all, start with <a href=\"/blog/what-is-an-online-academy\">what an online academy is</a>, then come back here."
+  "This guide is the whole path in eight steps, with examples from exam and skill teaching, plus a sourced comparison of where to sell: the four types of platform, who owns the student, and nine options' prices and fees per sale side by side. Each step links to a deeper guide when you need one. If you are still deciding whether you need a full academy at all, start with <a href=\"/blog/what-is-an-online-academy\">what an online academy is</a>, then come back here."
  ],
  "takeaways": [
   "<strong>Your first ₹10,000 is a small number of buyers:</strong> roughly 10 students at ₹999 or 5 at ₹1,999 (illustrative). You need a clear offer and a warm audience, not a big following.",
@@ -37,6 +37,7 @@
   "<strong>Record a minimum course, not the full syllabus:</strong> a free demo lesson, 8 to 12 focused videos, PDF notes and a short test that fully deliver one promise.",
   "<strong>A course is sellable when a stranger can pay without messaging you</strong> and get access automatically. That means a course page, UPI or card checkout and access on payment.",
   "<strong>Launch to your warm audience first</strong> (past students, WhatsApp groups, YouTube subscribers, Instagram followers). Add Meta ads and SEO after the first sales show what works.",
+  "<strong>Choosing a platform, read the fee next to the price:</strong> there are four types (marketplace, course-selling app, own-academy LMS, DIY stack), and the fee per sale varies widely, from Exly's 10%, 6% or 3% to Teachable Starter's 7.5% (official pages, checked 5 Nov 2026). A marketplace suits testing a topic with no audience; once students come to you, sell from your own academy.",
   "<strong>Your own academy keeps the brand, the price and the student list with you.</strong> On AllCoaching you start with a 7-day free trial (no card), then choose a monthly plan (₹3,999, ₹5,999 or ₹7,999 a month) at 0% commission, keeping 100% of each sale, or Starter at ₹6,999 a year with a 10% fee per sale, plus GST."
  ],
  "sections": [
@@ -104,7 +105,7 @@
    "id": "where-to-sell",
    "h2": "Where to sell: your own academy, a marketplace or social media only",
    "toc": "Where to sell",
-   "html": "<p><strong>You can sell a course in three main ways: through social media and WhatsApp only, on a course marketplace, or on your own academy website and app.</strong> Each fits a different stage, so choose with your eyes open.</p>\n      {{fig:where-to-sell-comparison|Where to sell online courses in India compared: social media only, a course marketplace or your own academy|Typical setups; individual platforms vary.}}\n      <div class=\"v3-table\">\n        <table>\n          <thead><tr><th></th><th>Social media and WhatsApp only</th><th>Course marketplace</th><th>Your own academy</th></tr></thead>\n          <tbody>\n            <tr><td>Brand students remember</td><td>Your name, but no proper home</td><td>Mostly the marketplace</td><td>Yours, on your own domain and app</td></tr>\n            <tr><td>Payments and access</td><td>Manual: QR codes, screenshots, links</td><td>Handled by the marketplace</td><td>Checkout and access on payment</td></tr>\n            <tr><td>Price control</td><td>Full</td><td>Often limited by marketplace rules</td><td>Full</td></tr>\n            <tr><td>Student list</td><td>Scattered across chats</td><td>Usually held by the marketplace</td><td>Yours, exportable</td></tr>\n            <tr><td>Watch out for</td><td>Breaks as sales grow; links get shared</td><td>Revenue share, crowded listings, rules can change</td><td>You bring your own traffic</td></tr>\n          </tbody>\n          <caption>Typical setups. Check each platform's current terms and fees before you choose.</caption>\n        </table>\n      </div>\n      <p>Social-only selling is fine for a first test. A marketplace can bring browsing buyers, at the cost of your brand and a share of each sale. Your own academy asks you to bring students yourself (Steps 7 and 8), and in return every student and review builds your name. For a deeper comparison, read <a href=\"/blogs/en/is-it-better-to-build-own-app-or-join-marketplace\">own app or marketplace: three paths compared</a>.</p>\n      <h3>Selling on your own academy with AllCoaching</h3>\n      <p>AllCoaching works like Shopify for educators. You sign up, choose a plan, upload your course, connect your domain and start selling; payments, student access, apps and hosting run on their own. Every plan includes your academy website on your own domain, your own white-label Android app, unlimited live classes (YouTube Live or Zoom, plus built-in live classroom hours), unlimited videos via YouTube, UPI and card checkout with automatic Razorpay payouts, and Meta Pixel and Google Tag Manager. The iOS app is included on Growth and Pro, after 30 days.</p>\n      <p>Every plan starts with a 7-day free trial with no card needed. After that, the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, so you keep 100% of every sale, with no lock-in; the yearly plans cost ₹6,999, ₹12,999 or ₹24,999 with a 10%, 7.5% or 5% platform fee, as listed on the <a href=\"/pricing\">pricing page</a>. Prices exclude GST.<sup><a href=\"#ref-5\">5</a></sup></p>\n      {{cta}}\n"
+   "html": "<p><strong>There is no single best platform to sell online courses in India; there are four types, and the right one depends on who you want to own the student. A marketplace finds students for you but keeps them, a course-selling app gives you a storefront inside its system, an own-academy LMS puts your brand, domain and app first, and a DIY stack leaves every part for you to build and maintain.</strong></p>\n<p>Selling through social media and WhatsApp alone, with a QR code and Drive links, is fine for a first test, but it breaks as sales grow: payments are manual, links get shared and your student list is scattered across chats. Once a stranger needs to pay without messaging you (Step 6), you need one of the four types below. \"Where should I sell?\" is really three questions: who will find my students, how much of each sale will I keep, and what happens to my students if I leave.</p>\n<figure class=\"v3-fig\">\n<img alt=\"Where to sell online courses in India compared: social media only, a course marketplace or your own academy\" decoding=\"async\" height=\"920\" loading=\"lazy\" src=\"/assets/blog/how-to-sell-courses-online-in-india/where-to-sell-comparison.webp\" width=\"1220\"/>\n<figcaption>Typical setups; individual platforms vary.</figcaption>\n</figure>\n<h3>1. Marketplaces (Udemy-style)</h3>\n<p>A marketplace is a large catalogue where students browse many teachers' courses. You upload, the marketplace brings traffic, runs the checkout and pays you a revenue share. The student's account, reviews and usually the pricing rules belong to the marketplace, so if you leave, your students stay behind.</p>\n<h3>2. Course-selling apps and storefronts (Classplus, Graphy, Exly-type)</h3>\n<p>These platforms give you a store or an app inside their system, a checkout, and tools to sell courses, tests or sessions. The student is yours to market to, but your own branded app, your own domain or a white-label setup is often a higher tier or a paid add-on. Exly, for example, lists a mobile app add-on starting at ₹60,000 a year and a custom website add-on starting at ₹60,000 a year on its pricing page.<sup><a href=\"#ref-11\">11</a></sup></p>\n<h3>3. Own-academy LMS (AllCoaching, Learnyst, Edmingle)</h3>\n<p>An own-academy LMS builds an academy that carries your name: a website on your domain, your logo and colours, courses, test series and live classes, and on many plans an app in your name. The student enrols with your academy, and payment usually reaches you through a gateway account in your name. These platforms differ mostly in price, fee per sale and which plan includes the app.</p>\n<h3>4. DIY stacks (WordPress + an LMS plugin, Teachable, Thinkific)</h3>\n<p>A DIY stack means you assemble the parts: a WordPress site, hosting, an LMS plugin such as Tutor LMS, a payment gateway, a video host, and an app built separately if you want one. Global course builders like Teachable and Thinkific do much of the assembly for you but are priced in US dollars. Full control comes with full responsibility: if a plugin update breaks checkout on launch night, you fix it.</p>\n<h3>Who owns the student, the brand, the payout and the data?</h3>\n<p>On a marketplace the platform owns the student relationship; on an own-academy LMS or a DIY stack you do; course-selling apps sit in between, depending on the plan. These four questions matter more over five years than any single feature.</p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Who usually holds it</th><th>Marketplace</th><th>Course-selling app</th><th>Own-academy LMS</th><th>DIY stack</th></tr></thead>\n<tbody>\n<tr><td>The student account</td><td>Platform</td><td>You, inside their system</td><td>You</td><td>You</td></tr>\n<tr><td>The brand students see</td><td>Platform first, you second</td><td>Shared; own app or domain often extra</td><td>Yours: domain, logo, app</td><td>Yours</td></tr>\n<tr><td>The price and payout</td><td>Platform rules and revenue share</td><td>You set it; platform fee per sale on many plans</td><td>You set it; fixed fee, with or without a fee per sale</td><td>You set it; you pay each tool</td></tr>\n<tr><td>Student data and export</td><td>Limited</td><td>Varies by plan</td><td>In your academy; check what each plan exports</td><td>Yours, on your server</td></tr>\n</tbody>\n<caption>A general pattern, not a promise for any one plan. Read each platform's terms on export and ownership before you sign up.</caption>\n</table>\n</div>\n<div class=\"v3-q\">\n<p class=\"l\">Question educators ask</p>\n<h3>Is Udemy or my own website better for selling courses in India?</h3>\n<p>Udemy is better for finding your first students without an audience, because it brings the traffic. Your own website or academy is better once students already come to you from YouTube, Instagram or WhatsApp, because they enrol with you, you set the price, and you can sell to them again.</p>\n</div>\n<p>For a deeper comparison of the two main paths, read <a href=\"/blogs/en/is-it-better-to-build-own-app-or-join-marketplace\">own app or marketplace: three paths compared</a>.</p>"
   },
   {
    "id": "mistakes",
@@ -186,6 +187,22 @@
    "Usually not before your first organic sales. Sell to your warm audience first, learn the objections, then test a small Meta ads budget with Meta Pixel tracking and judge it by cost per enrolment."
   ],
   [
+   "What is the best platform to sell online courses in India?",
+   "There is no single best platform. A marketplace suits a beginner with no audience, a course-selling app suits educators selling sessions and small products, an own-academy LMS suits educators who want their own brand, domain and app, and a DIY stack suits those with a developer. Choose the type first, then compare total yearly cost at your expected sales."
+  ],
+  [
+   "Where can I sell online courses in India without commission?",
+   "Several own-academy platforms publish 0% fee plans. AllCoaching takes 0% commission on every monthly plan, from ₹3,999 a month plus GST, and Learnyst lists 0% transaction fees on its Professional plan at ₹8,999 a month plus taxes, checked on 5 November 2026. Payment-gateway charges still apply on every platform."
+  ],
+  [
+   "Is Udemy good for Indian teachers?",
+   "Udemy can be good for finding first students without an audience, because it brings the traffic. The trade-off is that Udemy owns the student relationship and sets the revenue share. Many educators use a marketplace to test a topic and then sell from their own academy."
+  ],
+  [
+   "What payment gateway fee will I pay when selling courses?",
+   "Razorpay's standard India pricing lists a 2% platform fee per successful domestic transaction and up to 3% on international cards, with 18% GST on Razorpay's fee and no setup fee, checked on 5 November 2026. Some course platforms include the gateway in their commission; check each page."
+  ],
+  [
    "How much does it cost to sell courses online with AllCoaching?",
    "Every plan starts with a 7-day free trial with no card. Then choose a monthly plan (₹3,999, ₹5,999 or ₹7,999 a month) at 0% commission, or Starter (₹6,999 a year) with a 10% platform fee. Prices exclude GST."
   ]
@@ -225,6 +242,26 @@
    "platform-fee",
    "Platform fee",
    "The percentage of each sale an academy platform keeps. On AllCoaching it is 0% on every monthly plan, or 10%, 7.5% or 5% on the yearly plans."
+  ],
+  [
+   "marketplace",
+   "Course marketplace",
+   "A platform where many teachers list courses in one catalogue and students buy from the platform, which brings traffic and keeps the student relationship."
+  ],
+  [
+   "own-academy",
+   "Own academy",
+   "An online academy that runs on the educator's own brand and domain, often with its own app, where students enrol directly with the educator."
+  ],
+  [
+   "revenue-share",
+   "Revenue share",
+   "The part of each sale a platform pays to the educator, with the platform keeping the rest. Common on marketplaces, where the platform sets the split."
+  ],
+  [
+   "payment-gateway",
+   "Payment gateway",
+   "The service that takes a student's UPI, card or netbanking payment and passes the money to the seller's account, for a fee per transaction. Razorpay is one example."
   ]
  ],
  "references": [

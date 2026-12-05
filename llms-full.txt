@@ -4934,453 +4934,6 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 ---
 
-# Best Platform to Sell Online Courses in India 2026: 9 Vetted
-
-**Source:** https://allcoaching.in/blog/best-platform-to-sell-online-courses-in-india  
-**Published:** 2026-11-05T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
-**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
-
-**Summary:** The best platform to sell online courses in India depends on who owns the student. 4 platform types, 9 prices with fee per sale, and yearly cost at ₹2L and ₹10L.
-
-Amit RatanUpdated 5 Dec 2026 · 19 min read
-
-
-On this page
-
-
-Start your online academy today. 7 days free.
-
-Start free trial
-
-
-The best platform to sell online courses in India depends on who you want to own the student: a marketplace finds students but keeps them, a course-selling app gives you a storefront in its system, an own-academy LMS puts your brand, domain and app first, and a DIY stack leaves every part to you. If students already reach you through YouTube, WhatsApp or a classroom, pick an own-academy LMS. On AllCoaching that starts at ₹6,999 a year plus 10% per sale while sales are under about ₹20,000 a month, or ₹3,999 a month at 0% commission once they pass about ₹39,000 (+ 18% GST).
-
-If you have no audience yet and want a platform to bring buyers, or you need a plan that stays free, AllCoaching is the wrong start: it guarantees no students and offers a 7-day free trial, not a free plan. This guide explains the four types, puts nine options' prices and fees per sale side by side from their official pages, works out a year's cost at two sales levels, and ends with seven steps to choose. If you have not built your course yet, start with our guide on how to sell courses online in India.
-
-
-
-
-
-
-## Key takeaways
-
-
-- There are four types of platform: marketplaces (Udemy-style), course-selling apps (Classplus, Graphy, Exly-type), own-academy LMS platforms (AllCoaching, Learnyst, Edmingle) and DIY stacks (WordPress + an LMS plugin, Teachable, Thinkific).
-
-- Ownership is the real difference: on a marketplace the platform owns the student; in your own academy or DIY stack you do; course-selling apps sit in between.
-
-- Always read the fee next to the price: Exly lists 10%, 6% or 3% per sale, Teachable Starter 7.5%, while Classplus and Edmingle do not state a fee (official pages, checked 5 Nov 2026).
-
-- Illustrative yearly cost at ₹2 lakh of sales ranged from ₹20,000 to ₹1,07,988 on the rupee platforms we checked, before GST and gateway charges.
-
-- The gateway fee comes on top: Razorpay's standard India pricing lists 2% per successful domestic transaction, with 18% GST on the fee.
-
-- A marketplace is right when you have no audience and want to test a topic; once students come to you, sell from your own academy.
-
-- AllCoaching takes 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 + 10% per sale, + GST, with your own domain and Android app on every plan and a 7-day free trial.
-
-
-
-
-
-
-
-## Which is the best platform to sell online courses in India?
-
-There is no single best platform to sell online courses in India; there are four kinds of platform, and the right one depends on who you want to own the student. A marketplace finds students for you but keeps them, a course-selling app gives you a storefront inside its system, an own-academy LMS puts your brand, domain and app first, and a DIY stack gives you everything to build and maintain yourself.
-
-"Where should I sell my course?" is really three questions: who will find my students, how much of each sale will I keep, and what happens to my students if I leave. Each type answers them differently.
-
-
-
-Who usually holds each piece on each type of platform. A general pattern; check each platform's terms.
-
-
-- No audience yet, testing a topic: a marketplace is a fair place to start.
-
-- You have a YouTube channel, a WhatsApp group or a batch of students: sell from your own academy, where the students stay yours.
-
-- A coaching institute with teachers and test series: an own-academy LMS with team seats and your own app.
-
-- A developer on hand and time to maintain it: a DIY stack can work.
-
-
-
-
-
-
-
-## How we checked these platforms
-
-We read every price in this guide from the company's own pricing page on 5 November 2026, wrote down the fee per sale next to the price, and left a figure out wherever the page did not show it clearly. We did not round any price up or down, and we did not convert dollar prices to rupees, because exchange rates move.
-
-AllCoaching is one of the options here, so every competitor figure links to its source, "not stated" means the page did not say, and where another type fits better, we say so.
-
-Two pages could not be used as published. Udemy's instructor revenue share article returned an access check when we tried to open it, so we do not quote a percentage for Udemy.11 Graphy's pricing page showed different rupee figures in different places from our connection, so we do not quote a rupee price for Graphy.10 If either matters to you, open the page yourself from India before you decide.
-
-
-
-
-
-
-## The 4 types of online course platforms in India
-
-Online course platforms in India fall into four types: marketplaces, course-selling apps, own-academy LMS platforms and DIY stacks. They differ less in features than in who the student belongs to, whose name the student sees, and how the money reaches you.
-
-
-
-### 1. Marketplaces (Udemy-style)
-
-A marketplace is a large catalogue where students browse many teachers' courses. You upload, the marketplace brings traffic, runs the checkout and pays you a revenue share. The student's account, reviews and usually the pricing rules belong to the marketplace, so if you leave, your students stay behind.
-
-
-
-### 2. Course-selling apps and storefronts (Classplus, Graphy, Exly-type)
-
-These platforms give you a store or an app inside their system, a checkout, and tools to sell courses, tests or sessions. The student is yours to market to, but your own branded app, your own domain or a white-label setup is often a higher tier or a paid add-on. Exly, for example, lists a mobile app add-on starting at ₹60,000 a year and a custom website add-on starting at ₹60,000 a year on its pricing page.6
-
-
-
-### 3. Own-academy LMS (AllCoaching, Learnyst, Edmingle)
-
-An own-academy LMS builds an academy that carries your name: a website on your domain, your logo and colours, courses, test series and live classes, and on many plans an app in your name. The student enrols with your academy. Payment usually reaches you through a gateway account in your name, and your student list can be exported. They differ mostly in price, fee per sale and which plan includes the app.
-
-
-
-### 4. DIY stacks (WordPress + an LMS plugin, Teachable, Thinkific)
-
-A DIY stack means you assemble the parts: a WordPress site, hosting, an LMS plugin such as Tutor LMS, a payment gateway, a video host, and an app built separately if you want one. Global course builders like Teachable and Thinkific do much of the assembly for you but are priced in US dollars. Full control comes with full responsibility: if a plugin update breaks checkout on launch night, you fix it.
-
-
-Question educators ask
-
-
-
-### Is Udemy or my own website better for selling courses in India?
-
-Udemy is better for finding your first students without an audience, because it brings the traffic. Your own website or academy is better once students already come to you from YouTube, Instagram or WhatsApp, because they enrol with you, you set the price, and you can sell to them again.
-
-
-
-
-
-
-
-## Who owns the student, the brand, the payout and the data?
-
-On a marketplace the platform owns the student relationship; on an own-academy LMS or a DIY stack you do; course-selling apps sit in between, depending on the plan. These four questions matter more over five years than any single feature.
-
-
-
-Who usually holds itMarketplaceCourse-selling appOwn-academy LMSDIY stack
-
-The student accountPlatformYou, inside their systemYouYou
-The brand students seePlatform first, you secondShared; own app or domain often extraYours: domain, logo, appYours
-The price and payoutPlatform rules and revenue shareYou set it; platform fee per sale on many plansYou set it; fixed fee, with or without a fee per saleYou set it; you pay each tool
-Student data and exportLimitedVaries by planExportableYours, on your server
-
-A general pattern, not a promise for any one plan. Read each platform's terms on export and ownership before you sign up.
-
-
-
-
-
-
-
-## Online course platforms in India: price and fee per sale, side by side
-
-The price on a pricing page is only half the cost; the other half is the fee taken from each sale. The table puts both next to each other for nine options, as each official page showed them on 5 November 2026.
-
-
-
-Platform (type)Lowest listed priceFee on each saleSource, checked 5 Nov 2026
-
-Udemy (marketplace)No plan feeRevenue share set by Udemy; page not retrieved, so not quotedsupport.udemy.com
-Classplus (course-selling app)₹29,999 for 1 year; ₹39,999 for 2 yearsNot statedclassplusapp.com/new-web
-Exly (course-selling app)Starter: no fixed fee; Pro ₹30,000 a year; Premium ₹1,08,000 a year10% · 6% · 3%exlyapp.com/pricing
-AllCoaching (own academy)Monthly from ₹3,999 a month; yearly from ₹6,999 a year; + 18% GST0% on monthly plans · 10%, 7.5% or 5% on yearlyallcoaching.in/pricing
-Learnyst (own academy)Professional ₹8,999 a month + taxes0% transaction fees listedlearnyst.com/pricing
-Edmingle (own academy)Core ₹7,499 a month billed annually (₹8,999 billed monthly) + taxesNot statededmingle.com/in/pricing
-Teachable (DIY, US dollars)Starter $29 a month billed annually ($39 monthly)7.5% on Starter; 0% on Builder and above with Teachable Paymentsteachable.com/pricing
-Thinkific (DIY, US dollars)Start $82 a month billed annually ($109 monthly)Payment processing (Thinkific Payments at 2.9%)thinkific.com/pricing
-Tutor LMS on WordPress (DIY)Free core; Pro Individual $199 a year, 1 site; hosting extraNone stated; gateway fees applytutorlms.com/pricing
-
-Each company's official pricing page, checked 5 Nov 2026. "Not stated" means the page did not say. Taxes extra where stated. Payment-gateway charges on student payments are separate unless a page says they are included.
-
-
-
-
-Course settings: price, MRP and GST, status and banner for one course.
-
-
-
-### What the table does not show
-
-
-- Classplus shows ₹29,999 for one year against a struck-out ₹34,999; the page does not mention GST, a fee per sale or a trial.7
-
-- Learnyst lists its rupee prices "+ taxes"; a branded Android app is listed from Premium (₹14,999 a month), and branded Android and iOS apps from Business (₹49,999 a month).4
-
-- TagMango, another course-selling platform, lists Basic at zero fixed fee and 10% commission, which its page says includes the Indian payment gateway, up to Ultimate at ₹35,000 a month + GST with zero commission.9
-
-- Add-ons change the total: Exly's mobile app starts at ₹60,000 a year6 and Thinkific's branded mobile app is a $199 a month add-on.3
-
-
-For a deeper look at the own-academy group alone, our guide to the best LMS for coaching institutes in India compares eleven LMS options by use case, and the zero-commission teaching platform comparison covers only plans that take 0% per sale.
-
-
-
-
-
-
-## How much does it cost to sell courses online in India in a year?
-
-At ₹2 lakh of course sales a year, a plan with a low fixed fee and a percentage usually costs least; at ₹10 lakh, a fixed fee with 0% per sale usually leaves you more. The table shows the lowest-cost plan on each platform from its published prices; it is illustrative, before GST and gateway charges, and plans include different things.
-
-
-
-PlatformAt ₹2 lakh of sales a yearAt ₹10 lakh of sales a year
-
-AllCoaching₹26,999 (Starter yearly: ₹6,999 + 10%)₹47,988 (Starter monthly: 12 × ₹3,999, 0%)
-Exly₹20,000 (Starter: 10%)₹90,000 (Pro: ₹30,000 + 6%)
-TagMango₹20,000 (Basic: 10%, gateway included)₹1,00,000 (Basic: 10%, gateway included)
-Classplus₹29,999 + any fee per sale (not stated)₹29,999 + any fee per sale (not stated)
-Edmingle₹89,988 (Core: 12 × ₹7,499 billed annually); fee not stated₹89,988; fee not stated
-Learnyst₹1,07,988 (Professional: 12 × ₹8,999, 0%)₹1,07,988
-Teachable (US dollars)$348 + ₹15,000 (Starter: $29 × 12 + 7.5%)$828 (Builder: $69 × 12, 0% with Teachable Payments)
-
-Illustrative, worked out from each official pricing page on 5 Nov 2026. Before GST (AllCoaching prices + 18% GST) and before gateway charges, except TagMango, whose page says its commission includes the Indian gateway. Udemy and Graphy are left out because their figures could not be confirmed.
-
-
-
-
-Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
-
-
-
-### Add the payment gateway on top
-
-Every UPI or card payment also passes through a payment gateway with its own fee. Razorpay's standard India pricing lists a platform fee of 2% per successful transaction on domestic payment methods, up to 3% on international cards, no setup fee and no annual maintenance charge, with 18% GST on Razorpay's fee.1 At ₹2 lakh of sales that is about ₹4,000 plus GST on the fee; at ₹10 lakh, about ₹20,000 plus GST.
-
-
-
-One ₹1,000 sale, four fee levels. Illustrative; gateway rate from Razorpay's standard India pricing, checked 5 Nov 2026.
-
-On AllCoaching the line between the two billing options sits at about ₹4 lakh of sales a year: below it, yearly Starter usually costs least; above it, a monthly plan at 0% usually leaves more (illustrative, before GST). To see how course price and batch size change this, read how to price online courses in India; the LMS cost guide for independent educators runs the maths at more sales levels.
-
-
-
-
-
-
-## Which type of platform fits which educator?
-
-Start from where your students come from today: with no audience, a marketplace can find your first buyers; with any audience of your own, sell from your own academy so the students stay with you. Here is how that plays out for four common educators.
-
-
-
-Courses in the studio: each card shows its status, students, revenue and price. Sample data.
-
-
-
-### A beginner with a YouTube audience
-
-Say you teach spoken English or Excel on YouTube with a few thousand subscribers. Your viewers already know your face, so they do not need a marketplace to find you; they need a link in the description that opens your course. An own academy with a small fixed fee fits, and at low sales a yearly plan with a fee per sale usually costs less than a monthly one. Our guide on how to sell courses online in India walks through the first ₹10,000.
-
-
-
-### An exam coach with 500 students
-
-A NEET, SSC or banking coach with 500 students needs test series with rank, a live classroom, recordings and an app students open every day. At this size a fee per sale adds up quickly, so a 0% plan usually leaves more, and the branded app should be in the plan you can afford.
-
-
-
-### A skill educator selling cohorts and workshops
-
-Yoga, music, vastu or digital marketing educators often sell a mix of live cohorts, recorded courses and one-to-one sessions. A storefront can suit sessions and bookings; once the recorded course is the main product, an own academy keeps it under your domain.
-
-
-
-### A coaching institute
-
-An institute with several teachers needs team logins, an iOS app for some students, bigger video storage and a website parents trust. Compare the own-academy plan that includes iOS, not just the starting price. If you are leaving an existing app, our Classplus alternative guide covers switching without losing students.
-
-
-
-### When a marketplace really is the right choice
-
-A marketplace is the honest answer when you have no audience and want to test whether anyone will pay for a topic, and it can run alongside your own academy for discovery. The marketplace owns the student and sets the share, so plan to bring your best students to your own academy over time. Our Udemy alternative guide explains how to keep both.
-
-
-
-
-
-
-## Selling from your own academy on AllCoaching
-
-AllCoaching is an own-academy platform: you sign up, choose a plan, upload your course, connect your domain and start selling, with your own website, your own Android app on every plan, and an iOS app on Growth and Pro, after 30 days. Students enrol with your academy, pay by UPI or card through Razorpay, and payouts go to your bank automatically.
-
-Pricing is published and set up yourself, with no sales call. Every plan starts with a 7-day free trial, no card needed. Monthly plans take 0% commission: Starter ₹3,999, Growth ₹5,999 and Pro ₹7,999 a month. Yearly plans have a lower fixed fee and a fee per sale: Starter ₹6,999 a year + 10%, Growth ₹12,999 + 7.5% and Pro ₹24,999 + 5%. Prices exclude 18% GST, there is no sales limit and no setup fee, and gateway charges on student payments are separate. The pricing page lists what each plan includes.
-
-Every plan includes test series with rank, percentile, negative marking and a leaderboard, an anti-cheat screen lock in the app, bulk student import, batches with attendance, and a DRM-protected video player with student watermarks. Your courses can also be listed on the AllCoaching app as an extra, not a promise of students. If you stop, your academy goes offline at the end of the paid period and you get 30 days to export your content and data.
-
-
-Build your own academy. Try it free for 7 days.
-
-Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 (excl. GST).
-
-Start free trialSee plans
-No card needed · Cancel anytime in the trial · Export your data any time
-
-
-
-
-
-
-## How to choose a platform and start selling: 7 steps
-
-Know where your students come from, estimate a year of sales, pick the type of platform, compare two or three on total cost, check ownership, test one real course in a free trial, then launch to the audience you already have. The whole decision fits in a week.
-
-
-- Write down where your students come fromList your audience today: YouTube subscribers, Instagram followers, a WhatsApp group, a classroom batch or none yet. This decides whether you need a platform that finds students or one that keeps them.
-
-- Estimate a year of salesMultiply a realistic number of students by your course price, for example 100 students at ₹1,999. Use it only to compare costs; it is not a target.
-
-- Pick the type of platformNo audience: start on a marketplace. Your own audience: an own-academy LMS. Sessions and workshops: a course-selling storefront can fit. A developer on hand: a DIY stack.
-
-- Compare two or three on total costFor each, add the yearly price, the fee per sale at your estimated sales, the gateway fee, GST and any add-on such as an app or a custom domain.
-
-- Check who owns whatConfirm you can use your own domain, publish an app in your name, set your own prices and export your students and content.
-
-- Test one real course in a free trialUpload one module, connect UPI checkout, and buy it yourself on a phone on mobile data. Fix anything that would make a student give up.
-
-- Launch to the audience you haveShare the course link with your YouTube, Instagram and WhatsApp audience, then review sales and costs after 90 days and adjust the plan.
-
-
-Step 6 is where most problems show up: buy your own course by UPI on a basic Android phone on mobile data. If you would not finish that journey, neither will your students.
-
-
-
-
-
-
-## Common mistakes when choosing where to sell online courses
-
-The common mistakes are choosing by the headline price, ignoring the fee per sale, letting students live only on someone else's app, having no export plan, and paying in dollars for students who pay in rupees. Each one is easy to avoid before you start and hard to fix later.
-
-
-
-Five mistakes and what to do instead.
-
-
-- Choosing by headline price. Work out the total for a year at your expected sales, as in the table above.
-
-- Ignoring the fee per sale. 10% of ₹10 lakh is ₹1 lakh a year. Write the fee next to every price you compare.
-
-- Students live on their app. Prefer your own domain and app, so a later move does not mean every student reinstalling.
-
-- No export plan. Ask how you export students and content before you pay, not when you leave.
-
-- Dollar plan, rupee students. A USD plan moves with the exchange rate; you still need UPI checkout and GST invoices.
-
-
-
-
-
-
-
-## Glossary
-
-
-Revenue share
-The part of each sale a platform pays to the educator, with the platform keeping the rest. Common on marketplaces, where the platform sets the split.
-Commission (fee per sale)
-A percentage of each sale that the platform takes, on top of or instead of a fixed subscription price.
-Payment gateway
-The service that takes a student's UPI, card or netbanking payment and passes the money to the seller's account, for a fee per transaction. Razorpay is one example.
-MDR
-Merchant discount rate: the fee a merchant pays on each card or digital payment. Gateways usually show it as a percentage of the transaction.
-Settlement
-The transfer of collected payments, minus fees, from the payment gateway to the seller's bank account.
-White-label
-A product built by one company but shown under another's name, such as an app published with the educator's logo and name instead of the platform's.
-LMS
-Learning management system: software to host courses, tests and live classes, enrol students and track their progress.
-Course marketplace
-A platform where many teachers list courses in one catalogue and students buy from the platform, which brings traffic and keeps the student relationship.
-Own academy
-An online academy that runs on the educator's own brand and domain, often with its own app, where students enrol directly with the educator.
-
-
-
-
-
-
-## Frequently asked questions
-
-What is the best platform to sell online courses in India?There is no single best platform. A marketplace suits a beginner with no audience, a course-selling app suits educators selling sessions and small products, an own-academy LMS suits educators who want their own brand, domain and app, and a DIY stack suits those with a developer. Choose the type first, then compare total yearly cost at your expected sales.
-
-Where can I sell online courses in India without commission?Several own-academy platforms publish 0% fee plans. AllCoaching takes 0% commission on every monthly plan, from ₹3,999 a month plus GST, and Learnyst lists 0% transaction fees on its Professional plan at ₹8,999 a month plus taxes, checked on 5 November 2026. Payment-gateway charges still apply on every platform.
-
-Is Udemy good for Indian teachers?Udemy can be good for finding first students without an audience, because it brings the traffic. The trade-off is that Udemy owns the student relationship and sets the revenue share. Many educators use a marketplace to test a topic and then sell from their own academy.
-
-How much does it cost to sell online courses in India?It depends on the platform and your sales. Illustratively, at ₹2 lakh of sales a year, the lowest-cost plan on the rupee platforms we checked ranged from ₹20,000 to ₹1,07,988 before GST and gateway charges. Add a gateway fee of about 2% per payment on top.
-
-What is the difference between a marketplace and my own academy?On a marketplace, students buy from the platform's catalogue, the platform runs checkout and pays you a share, and the student account belongs to the platform. In your own academy, students enrol on your website or app, you set the price, the money reaches your account, and you can export your student list.
-
-Can I sell online courses on my own website in India?Yes. An own-academy LMS gives you a course website on your own domain with UPI and card checkout, or you can build one yourself with WordPress, an LMS plugin and a payment gateway. The first is faster to set up; the second gives full control but you maintain every part.
-
-Do Teachable and Thinkific work for Indian educators?They work, but both are priced in US dollars. Teachable lists Starter at $29 a month billed annually with a 7.5% transaction fee, and Thinkific lists Start at $82 a month billed annually, checked on 5 November 2026. Check UPI checkout and GST invoicing for your students before you choose.
-
-What payment gateway fee will I pay when selling courses?Razorpay's standard India pricing lists a 2% platform fee per successful domestic transaction and up to 3% on international cards, with 18% GST on Razorpay's fee and no setup fee, checked on 5 November 2026. Some course platforms include the gateway in their commission; check each page.
-
-Does AllCoaching give me my own app?Yes. Every AllCoaching plan includes your own Android app, published on your own Play Store account, and the iOS app is included on Growth and Pro, after 30 days. Every plan starts with a 7-day free trial, no card needed.
-
-
-
-
-
-
-## Sources
-
-
-- Razorpay, Pricing (India). razorpay.com/pricing, checked 5 November 2026.
-
-- Teachable, Pricing. teachable.com/pricing, checked 5 November 2026 (US dollars).
-
-- Thinkific, Pricing. thinkific.com/pricing, checked 5 November 2026 (US dollars).
-
-- Learnyst, Pricing. learnyst.com/pricing, checked 5 November 2026 (rupee prices from the plan comparison on the page).
-
-- Edmingle, India pricing. edmingle.com/in/pricing, checked 5 November 2026.
-
-- Exly, Pricing. exlyapp.com/pricing, checked 5 November 2026.
-
-- Classplus, pricing page. classplusapp.com/new-web, checked 5 November 2026.
-
-- Tutor LMS, Pricing. tutorlms.com/pricing, checked 5 November 2026 (US dollars).
-
-- TagMango, Pricing. tagmango.com/pricing, checked 5 November 2026.
-
-- Graphy, Pricing. graphy.com/pricing, checked 5 November 2026; the page showed different rupee figures in different places from our connection, so no rupee price is quoted.
-
-- Udemy, Instructor Revenue Share. support.udemy.com, attempted 5 November 2026 (returned an access check; content not retrieved, so no percentage is quoted).
-
-- AllCoaching, Pricing. allcoaching.in/pricing.
-
-
-
-
-
-
-
-Amit Ratan
-Founder & CEO, AllCoaching
-Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. AllCoaching is one of the platforms in this guide, so every competitor price links to its official page, checked 5 November 2026, figures we could not confirm are left out, and we say where a marketplace or another type fits better.
-
----
-
 # LMS With Mobile App: What to Check Before You Pay (2026)
 
 **Source:** https://allcoaching.in/blog/lms-with-mobile-app  
@@ -17606,9 +17159,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-05T12:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** How to sell courses online in India, step by step: pick a course, check demand, record it, price it, take UPI payments and launch to earn your first ₹10,000.
+**Summary:** How to sell courses online in India, step by step: pick and price a course, compare 9 platforms to sell on, take UPI payments and launch to earn your first ₹10,000.
 
-Amit RatanUpdated 5 Dec 2026 · 19 min read
+Amit RatanUpdated 5 Dec 2026 · 29 min read
 
 
 On this page
@@ -17623,7 +17176,7 @@ To sell courses online in India, pick one course your students already ask you f
 
 It will not find your first buyers for you, and if you only want to test one small course with a few people, a payment link is enough to start. That first ₹10,000 is the hardest, and it is the one this guide is about.
 
-This guide is the whole path in eight steps, with examples from exam and skill teaching. Each step links to a deeper guide when you need one. If you are still deciding whether you need a full academy at all, start with what an online academy is, then come back here.
+This guide is the whole path in eight steps, with examples from exam and skill teaching, plus a sourced comparison of where to sell: the four types of platform, who owns the student, and nine options' prices and fees per sale side by side. Each step links to a deeper guide when you need one. If you are still deciding whether you need a full academy at all, start with what an online academy is, then come back here.
 
 
 
@@ -17642,6 +17195,8 @@ This guide is the whole path in eight steps, with examples from exam and skill t
 - A course is sellable when a stranger can pay without messaging you and get access automatically. That means a course page, UPI or card checkout and access on payment.
 
 - Launch to your warm audience first (past students, WhatsApp groups, YouTube subscribers, Instagram followers). Add Meta ads and SEO after the first sales show what works.
+
+- Choosing a platform, read the fee next to the price: there are four types (marketplace, course-selling app, own-academy LMS, DIY stack), and the fee per sale varies widely, from Exly's 10%, 6% or 3% to Teachable Starter's 7.5% (official pages, checked 5 Nov 2026). A marketplace suits testing a topic with no audience; once students come to you, sell from your own academy.
 
 - Your own academy keeps the brand, the price and the student list with you. On AllCoaching you start with a 7-day free trial (no card), then choose a monthly plan (₹3,999, ₹5,999 or ₹7,999 a month) at 0% commission, keeping 100% of each sale, or Starter at ₹6,999 a year with a 10% fee per sale, plus GST.
 
@@ -17996,9 +17551,11 @@ Search brings students who are already looking. Write course pages and a few hel
 
 
 
-## Where to sell: your own academy, a marketplace or social media only
+## Where to sell: which is the best platform to sell online courses in India?
 
-You can sell a course in three main ways: through social media and WhatsApp only, on a course marketplace, or on your own academy website and app. Each fits a different stage, so choose with your eyes open.
+There is no single best platform to sell online courses in India; there are four types, and the right one depends on who you want to own the student. A marketplace finds students for you but keeps them, a course-selling app gives you a storefront inside its system, an own-academy LMS puts your brand, domain and app first, and a DIY stack leaves every part for you to build and maintain.
+
+Selling through social media and WhatsApp alone, with a QR code and Drive links, is fine for a first test, but it breaks as sales grow: payments are manual, links get shared and your student list is scattered across chats. Once a stranger needs to pay without messaging you (Step 6), you need one of the four types below. "Where should I sell?" is really three questions: who will find my students, how much of each sale will I keep, and what happens to my students if I leave.
 
 
 
@@ -18006,18 +17563,148 @@ Typical setups; individual platforms vary.
 
 
 
-Social media and WhatsApp onlyCourse marketplaceYour own academy
+### 1. Marketplaces (Udemy-style)
 
-Brand students rememberYour name, but no proper homeMostly the marketplaceYours, on your own domain and app
-Payments and accessManual: QR codes, screenshots, linksHandled by the marketplaceCheckout and access on payment
-Price controlFullOften limited by marketplace rulesFull
-Student listScattered across chatsUsually held by the marketplaceYours, exportable
-Watch out forBreaks as sales grow; links get sharedRevenue share, crowded listings, rules can changeYou bring your own traffic
-
-Typical setups. Check each platform's current terms and fees before you choose.
+A marketplace is a large catalogue where students browse many teachers' courses. You upload, the marketplace brings traffic, runs the checkout and pays you a revenue share. The student's account, reviews and usually the pricing rules belong to the marketplace, so if you leave, your students stay behind.
 
 
-Social-only selling is fine for a first test. A marketplace can bring browsing buyers, at the cost of your brand and a share of each sale. Your own academy asks you to bring students yourself (Steps 7 and 8), and in return every student and review builds your name. For a deeper comparison, read own app or marketplace: three paths compared.
+
+### 2. Course-selling apps and storefronts (Classplus, Graphy, Exly-type)
+
+These platforms give you a store or an app inside their system, a checkout, and tools to sell courses, tests or sessions. The student is yours to market to, but your own branded app, your own domain or a white-label setup is often a higher tier or a paid add-on. Exly, for example, lists a mobile app add-on starting at ₹60,000 a year and a custom website add-on starting at ₹60,000 a year on its pricing page.11
+
+
+
+### 3. Own-academy LMS (AllCoaching, Learnyst, Edmingle)
+
+An own-academy LMS builds an academy that carries your name: a website on your domain, your logo and colours, courses, test series and live classes, and on many plans an app in your name. The student enrols with your academy, and payment usually reaches you through a gateway account in your name. These platforms differ mostly in price, fee per sale and which plan includes the app.
+
+
+
+### 4. DIY stacks (WordPress + an LMS plugin, Teachable, Thinkific)
+
+A DIY stack means you assemble the parts: a WordPress site, hosting, an LMS plugin such as Tutor LMS, a payment gateway, a video host, and an app built separately if you want one. Global course builders like Teachable and Thinkific do much of the assembly for you but are priced in US dollars. Full control comes with full responsibility: if a plugin update breaks checkout on launch night, you fix it.
+
+
+
+### Who owns the student, the brand, the payout and the data?
+
+On a marketplace the platform owns the student relationship; on an own-academy LMS or a DIY stack you do; course-selling apps sit in between, depending on the plan. These four questions matter more over five years than any single feature.
+
+
+
+Who usually holds itMarketplaceCourse-selling appOwn-academy LMSDIY stack
+
+The student accountPlatformYou, inside their systemYouYou
+The brand students seePlatform first, you secondShared; own app or domain often extraYours: domain, logo, appYours
+The price and payoutPlatform rules and revenue shareYou set it; platform fee per sale on many plansYou set it; fixed fee, with or without a fee per saleYou set it; you pay each tool
+Student data and exportLimitedVaries by planIn your academy; check what each plan exportsYours, on your server
+
+A general pattern, not a promise for any one plan. Read each platform's terms on export and ownership before you sign up.
+
+
+
+Question educators ask
+
+
+
+### Is Udemy or my own website better for selling courses in India?
+
+Udemy is better for finding your first students without an audience, because it brings the traffic. Your own website or academy is better once students already come to you from YouTube, Instagram or WhatsApp, because they enrol with you, you set the price, and you can sell to them again.
+
+
+For a deeper comparison of the two main paths, read own app or marketplace: three paths compared.
+
+
+
+
+
+
+## Course selling platforms in India: price, fee per sale and a year's cost
+
+The price on a pricing page is only half the cost; the other half is the fee taken from each sale. The table puts both side by side for nine options, as each company's official pricing page showed them on 5 November 2026. We did not round any price, did not convert dollar prices to rupees, and left a figure out wherever the page did not show it clearly. AllCoaching is one of the options, so every competitor figure links to its source.
+
+
+
+Platform (type)Lowest listed priceFee on each saleSource, checked 5 Nov 2026
+
+Udemy (marketplace)No plan feeRevenue share set by Udemy; page not retrieved, so not quotedsupport.udemy.com
+Classplus (course-selling app)₹29,999 for 1 year; ₹39,999 for 2 yearsNot statedclassplusapp.com/new-web
+Exly (course-selling app)Starter: no fixed fee; Pro ₹30,000 a year; Premium ₹1,08,000 a year10% · 6% · 3%exlyapp.com/pricing
+AllCoaching (own academy)Monthly from ₹3,999 a month; yearly from ₹6,999 a year; + 18% GST0% on monthly plans · 10%, 7.5% or 5% on yearlyallcoaching.in/pricing
+Learnyst (own academy)Professional ₹8,999 a month + taxes0% transaction fees listedlearnyst.com/pricing
+Edmingle (own academy)Core ₹7,499 a month billed annually (₹8,999 billed monthly) + taxesNot statededmingle.com/in/pricing
+Teachable (DIY, US dollars)Starter $29 a month billed annually ($39 monthly)7.5% on Starter; 0% on Builder and above with Teachable Paymentsteachable.com/pricing
+Thinkific (DIY, US dollars)Start $82 a month billed annually ($109 monthly)Payment processing (Thinkific Payments at 2.9%)thinkific.com/pricing
+Tutor LMS on WordPress (DIY)Free core; Pro Individual $199 a year, 1 site; hosting extraNone stated; gateway fees applytutorlms.com/pricing
+
+Each company's official pricing page, checked 5 Nov 2026. "Not stated" means the page did not say. Taxes extra where stated. Payment-gateway charges on student payments are separate unless a page says they are included.
+
+
+
+
+### What the table does not show
+
+
+- Classplus shows ₹29,999 for one year against a struck-out ₹34,999; the page does not mention GST, a fee per sale or a trial.12
+
+- Learnyst lists its rupee prices "+ taxes"; a branded Android app is listed from Premium (₹14,999 a month), and branded Android and iOS apps from Business (₹49,999 a month).9
+
+- TagMango, another course-selling platform, lists Basic at zero fixed fee and 10% commission, which its page says includes the Indian payment gateway, up to Ultimate at ₹35,000 a month + GST with zero commission.14
+
+- Add-ons change the total: Exly's mobile app starts at ₹60,000 a year11 and Thinkific's branded mobile app is a $199 a month add-on.8
+
+- Two pages could not be used as published. Udemy's instructor revenue share article returned an access check, so we do not quote a percentage for Udemy,16 and Graphy's pricing page showed different rupee figures in different places from our connection, so we do not quote a rupee price for Graphy.15 Open either page yourself from India before you decide.
+
+
+
+
+### What a year of selling costs at ₹2 lakh and ₹10 lakh of sales
+
+At ₹2 lakh of course sales a year, a plan with a low fixed fee and a percentage usually costs least; at ₹10 lakh, a fixed fee with 0% per sale usually leaves you more. The table shows the lowest-cost plan on each platform from its published prices; it is illustrative, before GST and gateway charges, and plans include different things.
+
+
+
+PlatformAt ₹2 lakh of sales a yearAt ₹10 lakh of sales a year
+
+AllCoaching₹26,999 (Starter yearly: ₹6,999 + 10%)₹47,988 (Starter monthly: 12 × ₹3,999, 0%)
+Exly₹20,000 (Starter: 10%)₹90,000 (Pro: ₹30,000 + 6%)
+TagMango₹20,000 (Basic: 10%, gateway included)₹1,00,000 (Basic: 10%, gateway included)
+Classplus₹29,999 + any fee per sale (not stated)₹29,999 + any fee per sale (not stated)
+Edmingle₹89,988 (Core: 12 × ₹7,499 billed annually); fee not stated₹89,988; fee not stated
+Learnyst₹1,07,988 (Professional: 12 × ₹8,999, 0%)₹1,07,988
+Teachable (US dollars)$348 + ₹15,000 (Starter: $29 × 12 + 7.5%)$828 (Builder: $69 × 12, 0% with Teachable Payments)
+
+Illustrative, worked out from each official pricing page on 5 Nov 2026. Before GST (AllCoaching prices + 18% GST) and before gateway charges, except TagMango, whose page says its commission includes the Indian gateway. Udemy and Graphy are left out because their figures could not be confirmed.
+
+
+Every UPI or card payment also passes through a payment gateway with its own fee. Razorpay's standard India pricing lists a platform fee of 2% per successful transaction on domestic payment methods, up to 3% on international cards, no setup fee and no annual maintenance charge, with 18% GST on Razorpay's fee.6 At ₹2 lakh of sales that is about ₹4,000 plus GST on the fee; at ₹10 lakh, about ₹20,000 plus GST.
+
+
+
+One ₹1,000 sale, four fee levels. Illustrative; gateway rate from Razorpay's standard India pricing, checked 5 Nov 2026.
+
+On AllCoaching the line between the two billing options sits at about ₹4 lakh of sales a year: below it, yearly Starter usually costs least; above it, a monthly plan at 0% usually leaves more (illustrative, before GST). The LMS cost guide for independent educators runs the maths at more sales levels, and the zero-commission teaching platform comparison covers only plans that take 0% per sale.
+
+
+
+### Which type of platform fits which educator?
+
+Start from where your students come from today: with no audience, a marketplace can find your first buyers; with any audience of your own, sell from your own academy so the students stay with you.
+
+
+- A beginner with a YouTube audience (say, spoken English or Excel with a few thousand subscribers): viewers already know your face, so they need a link in the description that opens your course, not a marketplace. An own academy with a small fixed fee fits, and at low sales a yearly plan with a fee per sale usually costs less than a monthly one.
+
+- An exam coach with 500 students (NEET, SSC or banking): you need test series with rank, a live classroom, recordings and an app students open every day. At this size a fee per sale adds up quickly, so a 0% plan usually leaves more, and the branded app should be in the plan you can afford.
+
+- A skill educator selling cohorts and workshops (yoga, music, vastu, digital marketing): a storefront can suit sessions and bookings; once the recorded course is the main product, an own academy keeps it under your domain.
+
+- A coaching institute with several teachers: you need team logins, an iOS app for some students, bigger video storage and a website parents trust, so compare the own-academy plan that includes iOS, not just the starting price. If you are leaving an existing app, our Classplus alternative guide covers switching without losing students.
+
+- No audience yet, testing a topic: a marketplace is the honest answer, and it can run alongside your own academy for discovery. It owns the student and sets the share, so plan to bring your best students to your own academy over time. Our Udemy alternative guide explains how to keep both.
+
+
+Before you pay for any platform, check four things: the total for a year at your expected sales (price, fee per sale, gateway fee, GST and add-ons such as an app or a custom domain), that you can use your own domain and publish an app in your name, that you set your own prices, and how you take your students and content with you if you leave. Then test one real course in a free trial: buy it yourself by UPI on a basic Android phone on mobile data. If you would not finish that journey, neither will your students. For the own-academy group alone, our guide to the best LMS for coaching institutes in India compares eleven options by use case.
 
 
 
@@ -18072,6 +17759,14 @@ Price ladder
 A set of products at rising prices, such as a notes pack, a test series, a recorded course and a course with live doubt classes.
 Platform fee
 The percentage of each sale an academy platform keeps. On AllCoaching it is 0% on every monthly plan, or 10%, 7.5% or 5% on the yearly plans.
+Course marketplace
+A platform where many teachers list courses in one catalogue and students buy from the platform, which brings traffic and keeps the student relationship.
+Own academy
+An online academy that runs on the educator's own brand and domain, often with its own app, where students enrol directly with the educator.
+Revenue share
+The part of each sale a platform pays to the educator, with the platform keeping the rest. Common on marketplaces, where the platform sets the split.
+Payment gateway
+The service that takes a student's UPI, card or netbanking payment and passes the money to the seller's account, for a fee per transaction. Razorpay is one example.
 
 
 
@@ -18096,6 +17791,14 @@ Should I sell on WhatsApp or on a proper platform?Use WhatsApp to talk to studen
 
 Should I run Facebook or Instagram ads for my first course?Usually not before your first organic sales. Sell to your warm audience first, learn the objections, then test a small Meta ads budget with Meta Pixel tracking and judge it by cost per enrolment.
 
+What is the best platform to sell online courses in India?There is no single best platform. A marketplace suits a beginner with no audience, a course-selling app suits educators selling sessions and small products, an own-academy LMS suits educators who want their own brand, domain and app, and a DIY stack suits those with a developer. Choose the type first, then compare total yearly cost at your expected sales.
+
+Where can I sell online courses in India without commission?Several own-academy platforms publish 0% fee plans. AllCoaching takes 0% commission on every monthly plan, from ₹3,999 a month plus GST, and Learnyst lists 0% transaction fees on its Professional plan at ₹8,999 a month plus taxes, checked on 5 November 2026. Payment-gateway charges still apply on every platform.
+
+Is Udemy good for Indian teachers?Udemy can be good for finding first students without an audience, because it brings the traffic. The trade-off is that Udemy owns the student relationship and sets the revenue share. Many educators use a marketplace to test a topic and then sell from their own academy.
+
+What payment gateway fee will I pay when selling courses?Razorpay's standard India pricing lists a 2% platform fee per successful domestic transaction and up to 3% on international cards, with 18% GST on Razorpay's fee and no setup fee, checked on 5 November 2026. Some course platforms include the gateway in their commission; check each page.
+
 How much does it cost to sell courses online with AllCoaching?Every plan starts with a 7-day free trial with no card. Then choose a monthly plan (₹3,999, ₹5,999 or ₹7,999 a month) at 0% commission, or Starter (₹6,999 a year) with a 10% platform fee. Prices exclude GST.
 
 
@@ -18115,6 +17818,28 @@ How much does it cost to sell courses online with AllCoaching?Every plan starts 
 - Telecom Regulatory Authority of India, Press Release No. 135/2026, "Indian Telecom Services Performance Indicator Report" for April to June 2026. trai.gov.in (checked October 2026).
 
 - AllCoaching pricing, allcoaching.in/pricing, October 2026.
+
+- Razorpay, Pricing (India). razorpay.com/pricing, checked 5 November 2026.
+
+- Teachable, Pricing. teachable.com/pricing, checked 5 November 2026 (US dollars).
+
+- Thinkific, Pricing. thinkific.com/pricing, checked 5 November 2026 (US dollars).
+
+- Learnyst, Pricing. learnyst.com/pricing, checked 5 November 2026 (rupee prices from the plan comparison on the page).
+
+- Edmingle, India pricing. edmingle.com/in/pricing, checked 5 November 2026.
+
+- Exly, Pricing. exlyapp.com/pricing, checked 5 November 2026.
+
+- Classplus, pricing page. classplusapp.com/new-web, checked 5 November 2026.
+
+- Tutor LMS, Pricing. tutorlms.com/pricing, checked 5 November 2026 (US dollars).
+
+- TagMango, Pricing. tagmango.com/pricing, checked 5 November 2026.
+
+- Graphy, Pricing. graphy.com/pricing, checked 5 November 2026; the page showed different rupee figures in different places from our connection, so no rupee price is quoted.
+
+- Udemy, Instructor Revenue Share. support.udemy.com, attempted 5 November 2026 (returned an access check; content not retrieved, so no percentage is quoted).
 
 
 
@@ -38182,315 +37907,6 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 ---
 
-# Online Home Tuition Kaise Shuru Kare: Ghar Se Guide (2026)
-
-**Source:** https://allcoaching.in/blogs/hinglish/online-home-tuition-kaise-shuru-kare  
-**Published:** 2026-06-10T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
-**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
-
-**Summary:** Online home tuition kaise shuru kare? Ghar se live batches, board-pattern practice aur doubt-solving apne branded app par. Setup, fees aur pehle students ka plan.
-
-Amit RatanUpdated 5 Dec 2026 · 17 min read
-
-
-On this page
-
-
-Start your online academy today. 7 days free.
-
-Start free trial
-
-
-Online home tuition shuru karne ke liye ek class aur board chuniye, live batch ka fixed time rakhiye, har chapter ke baad board-pattern test dijiye, doubts ke liye alag slot rakhiye, aur fees ek link se lijiye jahan pay karte hi access mil jaaye. Aapka teaching style wahi rehta hai; badalta hai reach, structure aur fees ka tareeka. AllCoaching par live classes, tests aur PDF notes aapke apne app aur website par chalte hain; shuruaat ke liye yearly Starter, ₹6,999 saal + har sale par 10% (GST alag).
-
-Sirf ek-do bachchon ke liye Google Meet aur UPI kaafi hai. Aur agar timetable, transport, payroll wala school ERP chahiye, ya platform se students milne ki ummeed hai, to AllCoaching sahi fit nahi hai.
-
-
-
-
-
-
-## Key takeaways
-
-
-- Online home tuition shuru karne ki asli rukawat padhana nahi, structure, reach aur payment automation hai. Teaching aapke paas hai; chahiye ek clear batch aur students tak pahunch.
-
-- Online jaane par aapka teaching style nahi badalta, par teen cheezein badalti hain. Reach (mohalle se aage), structure (sab ek jagah), aur fees (automatic, chasing nahi).
-
-- Sirf live classes kaafi nahi. Parents results ke liye pay karte hain, isliye live batches plus board-pattern tests plus doubt-solving aapki asli value hain.
-
-- App par payment event hi access event hai. Student ya parent pay karta hai to access turant milta hai, lapse hote hi expire, koi monthly fee-chasing nahi.
-
-- Owned app par aap yearly Starter par 90% aur monthly plans par 100% revenue rakhte hain. AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%.
-
-- AllCoaching ka marketplace listing ek extra darwaza hai. Pehle students existing batch, references aur WhatsApp se aate hain; listing guarantee nahi.
-
-
-
-
-
-
-
-## Asli kaam padhana nahi, structure aur reach hai.
-
-Online home tuition shuru karna 2026 me kisi bhi private tutor ke liye sabse practical upgrade hai, kyunki India me school students aur unke parents ko quality tuition ki zaroorat har sheher, town aur gaon me hai. Jo sawal naye ya offline tutors poochte hain, "kya main online padha paunga?", woh aksar galat sawal hai, kyunki agar aap already tuition padhate hain ya padha sakte hain, to woh kshamta aapke paas already hai. Sahi sawal hai: apni tuition ko apne mohalle se nikal kar, ek structured, paid, discoverable form me kaise le jau, fees chasing band karke, bina apna teaching style badle.
-
-Purane model me home tuition ka matlab tha mohalle ke kuch ghar, har student ke ghar jaana ya unhe bulaana, aur har month fees yaad dilaana. Aaj woh poori chain badal sakti hai: ek branded app par aap live batches le sakte hain, recorded lessons aur notes rakh sakte hain, board-pattern tests de sakte hain, aur fees automatic le sakte hain, sab ghar se. Asli game-changer yeh hai ki ab aap ek student ke ghar tak limited nahi, ek poore sheher ya desh tak pahunch sakte hain, aur aapka time travel aur collection ke bajaye padhane me jaata hai.
-
-Iss guide ka focus padhana nahi, balki yeh hai ki us tuition ko ek structured, paid, discoverable online business me kaise badlein, jahan aap padhane par focus karein aur baaki sab system kare. Yeh same approach hum local tuition teacher ki online presence banane me bhi dekhte hain.
-
-
-
-
-
-
-## Online home tuition kyun, aur abhi kyun.
-
-Home tuition India me ek aisi zaroorat hai jo har class aur har sheher me hoti hai, kyunki school ke baad students ko personal attention, practice aur board prep chahiye. Inme se bahut saare students ke paas paas me ek achha tutor nahi hota, isliye online home tuition ek geography-free market hai, jaha ek Lucknow ka Maths tutor Delhi, Patna ya kisi gaon ke student ko padha sakta hai, ek hi batch me.
-
-
-
-Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
-
-Reframe
-
-Offline tuition me aap us student ko padha sakte the jo aapke ghar ya mohalle tak aa sake. Online, aap us student ko padha sakte hain jo aapko dhoondh le. Distance ab barrier nahi raha; structure, results aur discoverability ab decide karte hain ki kaun grow karta hai.
-
-Doosri badi cheez yeh hai ki parents ab structure aur convenience ke liye pay karne ko taiyaar hain: regular live batches, recorded lessons jo student dobara dekh sake, board-pattern tests jisse pata chale kahan student khada hai, aur doubt-solving. Yeh sab ek single tutor Rs 6,999/year (Starter plan) me offer kar sakta hai, kyunki ready educator platforms ne woh infrastructure already bana diya hai jo pehle sirf bade institutes ke paas tha. Iska matlab hai ki abhi shuru karne wale tutor ke paas ek real window hai, khaaskar board classes ke liye.
-
-
-
-
-
-
-## Shuru karne ke liye kya kya chahiye.
-
-Bahut log sochte hain ki online home tuition ke liye ek studio, mehngi cameras aur ek team chahiye. Sach yeh hai ki shuruaat ke liye sirf teen cheezein zaroori hain:
-
-1. Subject command aur teaching clarity
-
-Ek ya kuch subjects par strong command aur ek clear teaching style jo students ke results banaye. Yahi aapka core asset hai, jise koi platform replace nahi kar sakta.
-
-2. Ek chapter-wise structured path
-
-Syllabus ke hisaab se chapters, notes, homework aur tests ka ek logical sequence, taaki student aur parents ko ek clear journey dikhe, shuru se board tak.
-
-3. Ek branded app aur basic setup
-
-Ek owned app jaha live batches aur content rahe, aur ek phone ya laptop jo decent audio-video de. Ek writing surface (digital pen ya whiteboard) Maths-Science ke liye helpful hai, par mehngi studio zaroori nahi.
-
-
-Question Often Asked
-
-### Main abhi ghar par offline tuition padhata hu, online par shift karna risky to nahi?
-
-Risky nahi, balki yeh aapke offline kaam ko expand karta hai, replace nahi. Aap apne existing students ko app par shift karke shuru kar sakte hain, jo sabse aasaan first batch banata hai, aur saath hi naye students bhi le sakte hain jo pehle distance ki wajah se nahi aa paate the. Aapka teaching style wahi rehta hai; sirf delivery, structure aur reach badalti hai. Bahut tutors offline aur online dono saath chalu rakhte hain shuruaat me, phir online par zyada focus karte hain.
-
-
-
-
-
-
-## WhatsApp/Zoom, apna app, ya marketplace.
-
-Sabse bada decision yeh hai ki aapki online tuition kahan "rahe". Teen common raste hain. WhatsApp ya Zoom shuruaat me chal jaate hain, par woh ek business system nahi dete, WhatsApp par fees manual hai aur access control nahi, aur Zoom sirf ek call hai jisme structured batch, recorded content, tests ya payment-to-access nahi hota. Apna custom app agency se banwana ownership deta hai par kaafi kharcha, mahino ka time aur maintenance maangta hai. AllCoaching dono deta hai: ek owned branded app plus marketplace listing, monthly Rs 3,999 (0% commission) ya yearly Rs 6,999 + 10% se.
-
-Tutor ke liye yeh distinction khaas hai kyunki parents online tuition search karte hain ("Class 10 Maths online tuition"), aur ek marketplace par aapka app us search me surface ho sakta hai. Listing ek extra kyun hai, yeh AllCoaching ke marketplace model me hai, aur agar aap bina coding ke shuru karna chahte hain to bina coding ke online coaching academy banane ka tareeqa bhi dekhein.
-
-
-Question Often Asked
-
-### Main abhi Zoom par classes leta hu aur WhatsApp par fees, kya app ki zaroorat hai?
-
-Zoom aur WhatsApp shuruaat ke liye theek hain, par scale par woh tootte hain. Zoom sirf live call deta hai, usme recorded lessons, tests ya payment-to-access nahi hota, aur WhatsApp par fees aur access aapko har month haath se manage karna padta hai. Ek owned app par sab kuch ek jagah hota hai: live batches, recorded content, tests, automated fees aur marketplace listing ek extra ki tarah, isliye aap 10 ya 100 students par same organized rehte hain. Iska saaf comparison WhatsApp group se paid course bechne me hai.
-
-
-
-
-
-
-## 6-step start roadmap, ghar se.
-
-Yeh woh exact sequence hai jo ek tutor ko ghar se ek live, paid online home tuition tak le jaata hai:
-
-- Apna subject aur class decide kareinDecide karein ki aap kaun se subjects aur kaun si classes padhayenge, jaise Class 9-10 Maths-Science ya Class 11-12 ke subjects. Ek clear positioning shuruaat me sabse zyada students laata hai.
-- Branded app launch karein (7 din free trial)studio.allcoaching.in par mobile OTP se branded tuition app live karein, logo, colors, naam. Plan Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%) se. Yaha live batches, recorded lessons aur tests ek jagah honge.
-- Ek structured batch banayeinChapter-wise lessons, notes aur homework ko ek proper batch ya course ki tarah organize karein, taaki student aur parents ko ek clear path dikhe, bikhre videos nahi.
-- Board-pattern tests aur doubt-solving add kareinChapter tests, board-pattern practice papers aur regular doubt-solving ko core me rakhein. Parents results ke liye pay karte hain, isliye practice aur doubt-clearing aapki sabse badi value hai.
-- Payment gateway on karein, fees automate kareinUPI, card aur net-banking checkout on karein. Student ya parent pay karta hai to access turant milta hai aur lapse hote hi expire, koi monthly fee-chasing nahi. Monthly plans par 100% revenue educator ko, yearly Starter par 90%.
-- Marketplace listing on karein, pehla batch banayeinApp ka AllCoaching marketplace listing bhi on rakhein, ek extra ki tarah (guarantee nahi), taaki online tuition dhoondhne wale students-parents aapko dhoondh sakein, aur existing offline students ko app par shift karke pehla batch banayein.
-
-
-
-
-
-
-## Live batch ke saath, tests aur doubt-solving.
-
-Sabse badi galti jo naye online tutors karte hain woh yeh hai ki woh sirf live classes leke ruk jaate hain. Live classes ek strong base hain, par akele woh ek weak paid offering hain, kyunki parents results chahte hain, sirf classes nahi. Asli value, aur retention, ek complete tuition path me hai. Yeh raha sahi split:
-
-
-
-Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
-
-OfferingSirf live classesComplete tuition pathKyunLive batches✓✓Routine aur direct interactionRecorded lessons✗✓Student dobara dekh sake, revisionChapter aur board tests✗✓Pata chale kahan student khada haiRegular doubt-solving✗✓Retention aur parents ka trustHomework aur notes✗✓Practice habit aur accountability
-
-Question Often Asked
-
-### Board classes ke liye online tuition theek hai, parents trust karenge?
-
-Haan, agar aap structure aur results dikhayein. Class 10 aur 12 ke parents result-focused hote hain, isliye woh ek aise tutor ko trust karte hain jo regular live batches, board-pattern tests, aur honest doubt-solving de. Ek app par student apne test scores aur progress dekh sakta hai, aur aap har test ke baad parents ko score aur agla step bhej sakte hain, jo trust banata hai. Test series ka structured setup interactive mock tests online banane me hai, jo board practice ke liye kaam aata hai.
-
-
-
-
-
-
-## Earning model aur asli cost.
-
-Number ki bhasha me, bina koi guaranteed earning fabricate kiye, sirf model. Aapki income teen cheezon par depend karti hai: aapke paid students ki sankhya, aapki fee, aur aapka offering kitna strong hai. Earning ka koi fixed number dena galat hoga, kyunki yeh aapki teaching aur reach par chalti hai, par model bilkul saaf hai: aap apni fee set karte hain, student ya parent pay karta hai, aur AllCoaching par aap yearly Starter par 90% aur monthly plans par 100% rakhte hain (monthly plans par 0% commission; yearly Starter par 10% fee per sale). Online ka khaas faida yeh hai ki ek batch me aap offline se zyada students padha sakte hain, isliye income scale karti hai.
-
-Cost ki taraf se shuruaat chhoti hai: 7 din free trial, phir published plan. AllCoaching par app ke saath plan Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter, 10% fee per sale) se hai, setup fee nahi. Iske ulta, apna custom tuition app banwane ki asli laagat ka detailed breakdown white-label coaching app development cost in India me hai, jaha har quote ko renewal, sales fee aur GST ke saath compare karne ka tareeka hai, aur ek zero-investment shuruaat ka poora model zero-investment online teaching business me hai.
-
-
-
-
-
-
-## Pehle students kaha se aayenge.
-
-Har naye online tutor ka sabse bada dar yeh hota hai: "App to ban jaayega, par students kaha se laaunga?" Offline me students references se aate the, par online ek isolated personal app ki sabse badi kamzori yahi hai, usme apni koi discovery nahi hoti. Yahi reason hai ki India ki app fatigue itni real hai: lakhon personal apps, par koi shared discovery nahi.
-
-AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi student ya parent "Class 10 online tuition" ya apne subject ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Matlab, kuch naye students aapko dhoondh sakte hain jo aapke mohalle me nahi the, par guarantee nahi. Iske saath aap apne existing offline students ko app par shift karke, ek free demo class se, aur WhatsApp/local references se apna pehla batch bana sakte hain. Asli students phir bhi aapke references, demo aur WhatsApp se hi aate hain; listing sirf ek extra hai.
-
-
-
-
-
-
-## Shuruaat ka asli answer.
-
-To "online home tuition kaise shuru kare" ka honest answer yeh hai: shuruaat ka asli kaam padhana nahi, apni tuition ko ek structured, paid, discoverable online business me badalna hai. Apna subject aur class decide karein, ek branded app par ek complete tuition path banayein (live batches plus recorded plus tests plus doubt-solving), payment-to-access automate karein, aur marketplace listing ek extra ki tarah on rakhein, par students apne references aur WhatsApp se laate rahein. Yeh sab ghar se, Rs 6,999/year (Starter plan) par shuru ho sakta hai, jaha monthly plans par 100% revenue aapka rehta hai (yearly plans par 90–95%).
-
-Aapko apna tuition kal nahi badalna, aaj shuru ho sakta hai. Mobile lijiye, studio.allcoaching.in par jaayein, kuch clicks me apna branded studio set ho jaayega, apne existing students ko shift kijiye, aur aapka pehla online batch isi hafte chal sakta hai, ghar se.
-
-
-Build your own academy. Try it free for 7 days.
-
-Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
-
-Start free trialSee plans
-No card needed · Cancel anytime in the trial · Export your data any time
-
-
-
-
-Why educators choose AllCoaching
-
-
-
-## Build it yourself. Own it fully.
-
-Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
-
-
-- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
-
-- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
-
-- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
-
-- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
-
-- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
-
-- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
-
-
-Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
-
-
-
-
-
-## Glossary
-
-
-Home Tuition
-Ek tutor dwara school students ko di jaane wali private coaching, traditionally ghar par. Online home tuition isi ko ek app par le aati hai, jaha tutor live batches aur recorded content se kisi bhi sheher ke students ko padha sakta hai.
-Board Exam
-Class 10 aur 12 ki board examinations (jaise CBSE ya state boards) jo students ke liye sabse important milestone hoti hain. Board-pattern practice aur tests online tuition ka ek high-value part hain, kyunki parents results ke liye pay karte hain.
-Live Batch
-Ek scheduled online class jaha ek group of students real-time me tutor se padhte hain. Yeh online tuition ka core hai, kyunki yeh regular routine, accountability aur direct interaction deti hai, jaise ek offline tuition class.
-Doubt-Solving
-Students ke sawaalon ka structured jawab, threads ya live sessions ke through. Online home tuition me regular doubt-solving retention aur parents ke trust ka sabse bada driver hai, kyunki yeh ek recorded course ko personal coaching me badalta hai.
-Branded Coaching App
-Tutor ke apne logo aur brand name wala coaching platform (web plus mobile) jaha live batches, recorded course, notes, tests, payments aur student data rehta hai. White-label studio par students ko tutor ka brand dikhta hai, AllCoaching engine neeche chalta hai.
-Automated Access Control
-System jisme payment event hi access event hai, student ya parent pay karte hi access milta hai aur fees lapse hote hi access apne aap expire ho jaata hai. Koi manual fee-chasing nahi, isliye tutor padhane par focus kar sakta hai.
-Payment Gateway
-Woh checkout layer (UPI, card, net-banking, EMI) jo payment ko seedha access provisioning se jodta hai. App par yeh Razorpay-powered hota hai, isliye successful payment turant entitlement bana deta hai, manual confirmation ke bina.
-Marketplace Discovery
-AllCoaching ka marketplace app jaha students aur parents subject, class ya language search karke tutors ko dhoondh sakte hain. Online tutor ke liye yeh mohalle ki reach se aage ek extra channel hai, guarantee nahi.
-
-
-
-
-
-
-## Frequently asked questions
-
-Online home tuition kaise shuru kare?Pehle apna subject aur class decide karein (jaise Class 10 Maths ya Class 12 ke subjects), phir ek branded app launch karein, content ko ek structured batch me banayein, board-pattern tests aur doubt-solving add karein, payment gateway on karke access automate karein, aur apne circle, WhatsApp aur YouTube se pehle students laayein, marketplace listing ek extra ki tarah. AllCoaching par yeh sab Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%) ke plan me ho jaata hai , isliye aapko ek physical setup ya bade budget ki zaroorat nahi padti.
-
-Offline tuition padhata hu, online par shift karne me kya badlega?Online par aapki teaching wahi rehti hai, par teen cheezein badal jaati hain. Pehli, reach : aap apne mohalle tak limited nahi, kisi bhi sheher ka student aapse padh sakta hai. Doosri, structure : content, tests aur notes ek jagah, ek clear path me aate hain. Teesri, payment : fees automatic ho jaati hai, har month UPI chase karne ki zaroorat nahi. Yeh ek tuition ko ek scalable business banata hai, bina aapka teaching style badle.
-
-Online home tuition shuru karne ke liye kitna paisa lagta hai?AllCoaching jaise platform par Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%), bina coding. Aapko sirf apna subject knowledge, ek phone ya laptop aur thoda time chahiye. Monthly plans par 0% commission (100% educator ko); yearly Starter par 10% fee per sale (90% educator ko). Iske ulta apna custom app agency se banwana kaafi mehenga aur dheema ho sakta hai.
-
-Online home tuition me sirf live classes kaafi hain?Sirf live classes ek accha base hain, par akela kaafi nahi. Parents results dekhte hain, isliye ek strong online tuition me regular live batches, recorded lessons, chapter aur board-pattern tests, aur regular doubt-solving plus homework shamil hone chahiye. Yeh combination ek clear, result-oriented path banata hai jiske liye parents khushi se pay karte hain, sirf classes ke liye nahi.
-
-App me payment aur fees automate kaise hota hai?App me payment event hi access event hai. Student ya parent UPI ya card se checkout karta hai aur usi second use paid batch ka access mil jaata hai, bina aapke kuch kiye. Jab fees ki validity khatm hoti hai, access automatic expire ho jaata hai. Aapko har month fees ke liye UPI chase nahi karna padta, isliye aap padhane par focus kar sakte hain, collection par nahi .
-
-Pehle online tuition students kaise milenge?Teen levers se: AllCoaching ka marketplace listing (ek extra, guarantee nahi) , jaha online tuition dhoondhne wale students aur parents aapko dhoondh sakte hain; ek free demo class jo aapka teaching style dikhati hai aur parents ka trust banati hai; aur WhatsApp, YouTube ya local references jo app par CTA bhejte hain. Apne existing offline students ko app par shift karna sabse aasaan first batch banata hai.
-
-Online tuition padha kar kitna kama sakte hain?Earning aapke students ki sankhya, fee aur offering par depend karti hai, isliye koi guaranteed number dena galat hoga. Model simple hai: aap apni fee set karte hain, student ya parent pay karta hai, aur AllCoaching par aap yearly Starter par 90% aur monthly plans par 100% rakhte hain (monthly plans par 0% commission; yearly Starter par 10% fee per sale). Online ka faida yeh hai ki aap ek batch me zyada students padha sakte hain, isliye income offline se zyada scale karti hai.
-
-Class 10 aur 12 board students ke liye online tuition theek hai?Haan, aur board classes ke liye online tuition khaas accha kaam karta hai. Class 10 aur 12 students ko regular practice, board-pattern tests, doubt-solving aur revision chahiye, jo ek app par structured tarike se de sakte hain. Parents result-focused hote hain , isliye agar aap ek clear path, regular tests aur honest doubt-solving dein, to board batches sabse stable paid offering ban jaate hain.
-
-Kya WhatsApp ya Zoom kaafi nahi online tuition ke liye?WhatsApp aur Zoom shuruaat me chal jaate hain, par woh ek business system nahi dete. WhatsApp par fees manual hai aur access control nahi, aur Zoom sirf ek call hai, usme structured batch, recorded lessons, tests ya payment-to-access nahi hota. Ek owned app par sab kuch ek jagah hota hai : live batches, recorded content, tests, automated fees aur marketplace listing ek extra ki tarah, isliye aap scale par bhi organize aur paid rehte hain.
-
-Online home tuition shuru karne me kitna time lagta hai?Signup aur studio setup kuch clicks me ho jaata hai; app store par app Google/Apple review ke baad aata hai. Apna subject aur class decide karne, pehla batch structure karne aur ek demo class plan karne me usually ek hafta lagta hai. Technical setup zero hai; apne content ko ek clear, chapter-wise batch me organize karna hi asli kaam hai.
-
-
-
-
-
-
-## Sources
-
-
-- Central Board of Secondary Education, official website (Class X and XII board examinations), cbse.gov.in, checked 4 Dec 2026.
-
-- Google, Play Console Help, "Get started with Play Console" (your own developer account, US$25 one-time registration fee), support.google.com/googleplay/android-developer, checked 4 Dec 2026.
-
-- Apple, App Review (apps are reviewed before they appear on the App Store), developer.apple.com/distribute/app-review, checked 4 Dec 2026.
-
-- Press Information Bureau, "UPI: Transforming India's Payment Landscape" factsheet, 24 Aug 2026, pib.gov.in, checked 4 Dec 2026.
-
-- AllCoaching pricing, allcoaching.in/pricing.
-
-
-
-
-
-
-
-Amit Ratan
-Founder & CEO, AllCoaching
-Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.
-
----
-
 # Spoken English Online Class Kaise Shuru Kare (2026)
 
 **Source:** https://allcoaching.in/blogs/hinglish/spoken-english-online-class-kaise-shuru-kare  
@@ -45415,7 +44831,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** Online tuition kaise padhaye aur ghar se kaise start kare? ऑनलाइन ट्यूशन का 2026 roadmap: setup, fees, pehle 10 paying students aur pehli kamai.
 
-Amit RatanUpdated 5 Dec 2026 · 13 min read
+Amit RatanUpdated 5 Dec 2026 · 18 min read
 
 
 On this page
@@ -45426,7 +44842,7 @@ Start your online academy today. 7 days free.
 Start free trial
 
 
-Online tuition shuru karne ke liye ek subject aur class chuniye, phone ya laptop aur internet se live batch chalaiye, pehle 3-5 students apne circle se laaiye, free demo dijiye aur fees UPI se lijiye. Paise paanch tarikon se aate hain: monthly batch fee, recorded course, test series, notes PDF aur 1-on-1 mentorship. Jab aap apne naam ka app aur website chahte hain, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru kar sakte hain (GST alag).
+Online tuition shuru karne ke liye ek subject aur class chuniye, phone ya laptop aur internet se live batch chalaiye, pehle 3-5 students apne circle se laaiye, free demo dijiye aur fees UPI se lijiye. Agar aap abhi offline home tuition padhate hain, to apne existing students ko pehla online batch banaiye, aur board classes ke liye live batch ke saath chapter tests aur doubt-solving rakhiye. Paise paanch tarikon se aate hain: monthly batch fee, recorded course, test series, notes PDF aur 1-on-1 mentorship. Jab aap apne naam ka app aur website chahte hain, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru kar sakte hain (GST alag).
 
 Agar abhi sirf 2-4 bachche padhate hain, to WhatsApp aur UPI kaafi hai, platform ki zaroorat nahi. Aur koi bhi platform students laakar nahi deta; pehle students aapki mehnat se aayenge.
 
@@ -45447,6 +44863,8 @@ Agar abhi sirf 2-4 bachche padhate hain, to WhatsApp aur UPI kaafi hai, platform
 - Sabse bada bottleneck students hain, content nahi. Pehle 3-5 students apne circle se, phir free demo, YouTube aur referrals se; AllCoaching marketplace listing ek extra hai, guarantee nahi.
 
 - Educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai. Student ne pay kiya, paisa Razorpay settlement se (aam taur par T+2) aapke bank account me.
+
+- Home tuition online le jaane par teaching style wahi rehta hai. Badalte hain reach (mohalle se aage), structure (live batch, tests, notes ek jagah) aur fees (pay karte hi access, chasing nahi). Board classes me parents live batch ke saath tests aur doubt-solving ke liye pay karte hain.
 
 - Consistent income 2-3 batches ke baad build hoti hai jab reviews aur word-of-mouth chalte hain. Retention (students ka bane rehna) long-term earning ki asli chaabi hai.
 
@@ -45505,6 +44923,31 @@ Nahi. Students outcome aur clarity ke liye paisa dete hain. Agar aap concept ach
 
 
 
+## Offline home tuition se online, kya badalta hai.
+
+Agar aap abhi ghar par bachche bulaakar ya unke ghar jaakar home tuition padhate hain, to online jaane par aapka teaching style nahi badalta. Teen cheezein badalti hain: reach, structure aur fees.
+
+
+- Reach: aap sirf mohalle ke bachchon tak limited nahi. Jo student aapko dhoondh le, kisi bhi sheher se, woh usi batch me padh sakta hai, aur aapka time travel me nahi, padhane me jaata hai.
+
+- Structure: live classes, recorded lessons, notes, homework aur tests ek jagah, chapter-wise, taaki student aur parents ko ek clear path dikhe, shuru se board exam tak.
+
+- Fees: payment event hi access event ban jaata hai. Student ya parent pay karta hai to batch ka access turant milta hai, validity khatm hote hi apne aap band, har mahine fees yaad dilaane ki zaroorat nahi.
+
+Shift risky nahi hai, kyunki yeh aapki offline tuition ko replace nahi, expand karta hai. Sabse aasaan pehla online batch aapke existing offline students hain: unhe app par shift kijiye, phir naye students jodiye jo pehle distance ki wajah se nahi aa paate the. Bahut tutors shuruaat me offline aur online dono saath chalaate hain, phir dheere dheere online par zyada focus karte hain. Apni local pehchaan online kaise le jaayein, yeh local tuition teacher ki online presence wale guide me hai.
+
+
+Question Often Asked
+
+### Main abhi Zoom par classes leta hu aur WhatsApp par fees, kya app ki zaroorat hai?
+
+2-4 bachchon tak Zoom aur WhatsApp theek hain. Par Zoom sirf ek live call hai, usme recorded lessons, tests ya payment-to-access nahi, aur WhatsApp par fees aur access har mahine haath se manage karne padte hain. Batch badhte hi yeh tootta hai. Apne app par live batches, recorded content, tests aur automatic fees ek jagah rehte hain, isliye aap 10 ya 100 students par bhi utne hi organized rehte hain. Poora comparison WhatsApp group se paid course bechne wale guide me hai.
+
+
+
+
+
+
 ## 7-step beginner roadmap, start se first batch tak.
 
 Zero se pehle paying batch tak ka sequence:
@@ -45520,6 +44963,29 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 - Payment aur enrolment on kareinStudio me UPI ya card payment enable karein. Student turant join karta hai; platform fee (agar yearly plan hai) ke baad paisa Razorpay settlement se aapke bank account me aata hai, usually T+2 din me.
 - Pehle students laayeinApna WhatsApp, family, aur local circle se pehle 3-5 students laayein, aur AllCoaching marketplace listing ko ek extra ki tarah on karein, guarantee nahi.
 - Feedback se improve aur scale kareinPehle batch ke feedback se content sudhaarein, results aur testimonials collect karein, phir test series aur notes add karke per-student earning badhaayein.
+
+
+
+
+
+
+## Live batch ke saath, tests aur doubt-solving.
+
+Naye online tutors ki ek aam galti hai sirf live classes leke ruk jaana. Live batch routine aur direct interaction deta hai, par akela woh ek kamzor paid offering hai, kyunki parents results ke liye pay karte hain, sirf classes ke liye nahi. Home tuition ki asli value, aur retention, ek complete tuition path me hai:
+
+
+
+Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
+
+OfferingSirf live classesComplete tuition pathKyunLive batches✓✓Routine aur direct interactionRecorded lessons✗✓Student dobara dekh sake, revisionChapter aur board tests✗✓Pata chale kahan student khada haiRegular doubt-solving✗✓Retention aur parents ka trustHomework aur notes✗✓Practice habit aur accountability
+Board classes (Class 10 aur 12, CBSE ya state board) ke liye yeh split sabse zyada kaam karta hai: har chapter ke baad ek board-pattern test, doubts ke liye hafte me ek fixed slot, aur exam se pehle revision. Test series me rank, percentile, timer aur solutions milte hain, aur batch me attendance lagti hai, isliye aap har test ke baad parents ko score aur agla step bhej sakte hain.
+
+
+Question Often Asked
+
+### Board classes ke liye online tuition theek hai, parents trust karenge?
+
+Haan, agar aap structure aur results dikhayein. Class 10 aur 12 ke parents result-focused hote hain, isliye woh us tutor ko trust karte hain jo regular live batch, board-pattern tests aur honest doubt-solving de. Test series ka structured setup interactive mock tests online banane wale guide me hai, jo board practice ke liye bhi kaam aata hai.
 
 
 
@@ -45667,6 +45133,14 @@ Branded Studio
 Educator ke apne naam aur logo wala online tuition platform (web plus mobile) jaha classes, payments, aur students manage hote hain. White-label studio par students ko tutor ka brand dikhta hai, AllCoaching engine ki tarah neeche chalta hai.
 Marketplace Discovery
 AllCoaching ka marketplace app jaha students exam, subject ya language search karke tutors ko dhoondh sakte hain. Yeh ek extra channel hai, guarantee nahi; pehle students apne circle se hi aate hain.
+Home Tuition
+Ek tutor dwara school students ko di jaane wali private coaching, traditionally ghar par. Online home tuition isi ko ek app par le aati hai, jaha tutor live batch aur recorded content se kisi bhi sheher ke students ko padha sakta hai.
+Board Exam
+Class 10 aur 12 ki board examinations (jaise CBSE ya state boards), students ka sabse important milestone. Board-pattern tests aur practice online tuition ka high-value hissa hain, kyunki parents results ke liye pay karte hain.
+Doubt-Solving
+Students ke sawaalon ka structured jawab, fixed live slot ya threads ke through. Regular doubt-solving retention aur parents ke trust ka sabse bada driver hai, kyunki yeh ek course ko personal coaching jaisa banata hai.
+Automated Access Control
+System jisme payment event hi access event hai: student ya parent pay karte hi batch ka access milta hai aur validity khatm hote hi apne aap expire ho jaata hai. Koi manual fee-chasing nahi.
 Revenue Share Model
 Monetization model jaha platform har sale ka ek percentage leta hai. AllCoaching par ₹6,999/saal ke Starter plan par sirf paid sales par 10% platform fee lagti hai, har monthly plan par 0% commission, tutor yearly Starter par 90% aur monthly plans par 100% rakhta hai.
 Student Retention
@@ -45697,6 +45171,14 @@ School subjects padhaye ya competitive exams?Dono profitable hain, lekin trade-o
 
 Kya AllCoaching par mera apna branding rahega?Haan. Starter plan par bhi studio white-labeled hai: aapka naam, logo, colors student-facing experience me dikhte hain. AllCoaching engine ki tarah underneath chalta hai. Custom domain (jaise aapkatuition.in) har plan me included hai. Students aapki tuition class ke saath relationship banate hain, kisi generic platform ke saath nahi.
 
+Offline home tuition padhata hu, online par shift karne me kya badlega?Teaching style wahi rehta hai, teen cheezein badalti hain. Pehli, reach: aap mohalle tak limited nahi, kisi bhi sheher ka student aapse padh sakta hai. Doosri, structure: live classes, tests aur notes ek jagah, ek clear chapter-wise path me. Teesri, fees: pay karte hi access milta hai, har mahine UPI chase nahi karna padta. Apne existing offline students ko app par shift karna sabse aasaan pehla batch hai.
+
+Online home tuition me sirf live classes kaafi hain?Live classes accha base hain, par akele kaafi nahi. Parents results dekhte hain, isliye ek strong online tuition me regular live batch, recorded lessons, chapter aur board-pattern tests, regular doubt-solving aur homework hona chahiye. Yeh combination ek clear, result-oriented path banata hai jiske liye parents pay karte hain.
+
+Class 10 aur 12 board students ke liye online tuition theek hai?Haan, board classes ke liye online tuition khaas accha kaam karta hai. Class 10 aur 12 students ko regular practice, board-pattern tests, doubt-solving aur revision chahiye, jo ek app par structured tarike se diya ja sakta hai. Parents result-focused hote hain, isliye clear path, regular tests aur honest doubt-solving ke saath board batches sabse stable paid offering ban jaate hain.
+
+Kya WhatsApp ya Zoom kaafi nahi online tuition ke liye?Do-chaar bachchon tak chal jaate hain, par woh business system nahi dete. WhatsApp par fees manual hai aur access control nahi, aur Zoom sirf ek call hai, usme structured batch, recorded lessons, tests ya payment-to-access nahi hota. Apne app par live batch, recorded content, tests aur automatic fees ek jagah rehte hain, isliye students badhne par bhi aap organized rehte hain.
+
 Online tuition se paisa kab tak aana shuru hota hai?Jaise hi pehla student paid batch ya course join karta hai, payment Razorpay settlement se (aam taur par T+2) aapke bank account me aata hai: monthly plans par 100%, yearly Starter par 10% platform fee ke baad 90%. Pehli earning pehle mahine me bhi aa sakti hai. Consistent income usually 2-3 batches ke baad build hoti hai jab reviews aur word-of-mouth chalna shuru karta hai.
 
 
@@ -45714,6 +45196,8 @@ Online tuition se paisa kab tak aana shuru hota hai?Jaise hi pehla student paid 
 - Razorpay Docs, "About Settlements" (settlement schedules such as T+2), razorpay.com/docs/payments/settlements, checked 4 Dec 2026.
 
 - AllCoaching pricing, allcoaching.in/pricing.
+
+- Central Board of Secondary Education, official website (Class X and XII board examinations), cbse.gov.in, checked 4 Dec 2026.
 
 
 

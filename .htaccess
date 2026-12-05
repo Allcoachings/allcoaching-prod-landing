@@ -42,6 +42,9 @@ ErrorDocument 500 /404.html
   # 301 — old slugs → new blog slugs
   RewriteRule ^app-fatigue-allcoaching/?$ /blog/edtech-marketplace-india-app-fatigue [R=301,L,NE]
   RewriteRule ^classplus-vs-graphy-vs-allcoaching/?$ /blog/classplus-vs-graphy-vs-allcoaching [R=301,L,NE]
+  # 301 — merged posts (item 8, 5 Dec 2026)
+  RewriteRule ^blog/best-platform-to-sell-online-courses-in-india/?$ /blog/how-to-sell-courses-online-in-india [R=301,L,NE]
+  RewriteRule ^blogs/hinglish/online-home-tuition-kaise-shuru-kare/?$ /blogs/hinglish/online-tuition-class-kaise-shuru-kare-aur-paise-kamaye [R=301,L,NE]
 
   # 301 — legacy WordPress-era URLs still earning Search impressions (were 404)
   RewriteRule ^about-allcoaching/?$ /about [R=301,L,NE]
