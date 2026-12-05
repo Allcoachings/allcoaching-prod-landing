@@ -28,7 +28,7 @@
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "Online tuition shuru karne ke liye ek subject aur class chuniye, phone ya laptop aur internet se live batch chalaiye, pehle 3-5 students apne circle se laaiye, free demo dijiye aur fees UPI se lijiye. Paise paanch tarikon se aate hain: monthly batch fee, recorded course, test series, notes PDF aur 1-on-1 mentorship. Jab aap apne naam ka app aur website chahte hain, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru kar sakte hain (GST alag).",
+  "Online tuition shuru karne ke liye ek subject aur class chuniye, phone ya laptop aur internet se live batch chalaiye, pehle 3-5 students apne circle se laaiye, free demo dijiye aur fees UPI se lijiye. Agar aap abhi offline home tuition padhate hain, to apne existing students ko pehla online batch banaiye, aur board classes ke liye live batch ke saath chapter tests aur doubt-solving rakhiye. Paise paanch tarikon se aate hain: monthly batch fee, recorded course, test series, notes PDF aur 1-on-1 mentorship. Jab aap apne naam ka app aur website chahte hain, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru kar sakte hain (GST alag).",
   "Agar abhi sirf 2-4 bachche padhate hain, to WhatsApp aur UPI kaafi hai, platform ki zaroorat nahi. Aur koi bhi platform students laakar nahi deta; pehle students aapki mehnat se aayenge."
  ],
  "takeaways": [
@@ -37,6 +37,7 @@
   "<strong>Beginner fees ranges (illustrative):</strong> monthly batch usually Rs 300-1,500, full course Rs 999-4,999, subject aur level par depend. School subjects ki fees competitive exams se kam hoti hai.",
   "<strong>Sabse bada bottleneck students hain, content nahi.</strong> Pehle 3-5 students apne circle se, phir free demo, YouTube aur referrals se; AllCoaching marketplace listing ek extra hai, guarantee nahi.",
   "<strong>Educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai.</strong> Student ne pay kiya, paisa Razorpay settlement se (aam taur par T+2) aapke bank account me.",
+  "<strong>Home tuition online le jaane par teaching style wahi rehta hai.</strong> Badalte hain reach (mohalle se aage), structure (live batch, tests, notes ek jagah) aur fees (pay karte hi access, chasing nahi). Board classes me parents live batch ke saath tests aur doubt-solving ke liye pay karte hain.",
   "<strong>Consistent income 2-3 batches ke baad build hoti hai</strong> jab reviews aur word-of-mouth chalte hain. Retention (students ka bane rehna) long-term earning ki asli chaabi hai."
  ],
  "sections": [
@@ -133,6 +134,22 @@
    "Haan. Starter plan par bhi studio white-labeled hai: aapka naam, logo, colors student-facing experience me dikhte hain. AllCoaching engine ki tarah underneath chalta hai. Custom domain (jaise aapkatuition.in) har plan me included hai. Students aapki tuition class ke saath relationship banate hain, kisi generic platform ke saath nahi."
   ],
   [
+   "Offline home tuition padhata hu, online par shift karne me kya badlega?",
+   "Teaching style wahi rehta hai, teen cheezein badalti hain. Pehli, reach: aap mohalle tak limited nahi, kisi bhi sheher ka student aapse padh sakta hai. Doosri, structure: live classes, tests aur notes ek jagah, ek clear chapter-wise path me. Teesri, fees: pay karte hi access milta hai, har mahine UPI chase nahi karna padta. Apne existing offline students ko app par shift karna sabse aasaan pehla batch hai."
+  ],
+  [
+   "Online home tuition me sirf live classes kaafi hain?",
+   "Live classes accha base hain, par akele kaafi nahi. Parents results dekhte hain, isliye ek strong online tuition me regular live batch, recorded lessons, chapter aur board-pattern tests, regular doubt-solving aur homework hona chahiye. Yeh combination ek clear, result-oriented path banata hai jiske liye parents pay karte hain."
+  ],
+  [
+   "Class 10 aur 12 board students ke liye online tuition theek hai?",
+   "Haan, board classes ke liye online tuition khaas accha kaam karta hai. Class 10 aur 12 students ko regular practice, board-pattern tests, doubt-solving aur revision chahiye, jo ek app par structured tarike se diya ja sakta hai. Parents result-focused hote hain, isliye clear path, regular tests aur honest doubt-solving ke saath board batches sabse stable paid offering ban jaate hain."
+  ],
+  [
+   "Kya WhatsApp ya Zoom kaafi nahi online tuition ke liye?",
+   "Do-chaar bachchon tak chal jaate hain, par woh business system nahi dete. WhatsApp par fees manual hai aur access control nahi, aur Zoom sirf ek call hai, usme structured batch, recorded lessons, tests ya payment-to-access nahi hota. Apne app par live batch, recorded content, tests aur automatic fees ek jagah rehte hain, isliye students badhne par bhi aap organized rehte hain."
+  ],
+  [
    "Online tuition se paisa kab tak aana shuru hota hai?",
    "Jaise hi pehla student paid batch ya course join karta hai, payment Razorpay settlement se (aam taur par T+2) aapke bank account me aata hai: monthly plans par 100%, yearly Starter par 10% platform fee ke baad 90%. Pehli earning pehle mahine me bhi aa sakti hai. Consistent income usually 2-3 batches ke baad build hoti hai jab reviews aur word-of-mouth chalna shuru karta hai."
   ]
@@ -167,6 +184,26 @@
    "marketplace-discovery",
    "Marketplace Discovery",
    "AllCoaching ka marketplace app jaha students exam, subject ya language search karke tutors ko dhoondh sakte hain. <strong>Yeh ek extra channel hai, guarantee nahi; pehle students apne circle se hi aate hain</strong>."
+  ],
+  [
+   "home-tuition",
+   "Home Tuition",
+   "Ek tutor dwara school students ko di jaane wali private coaching, traditionally ghar par. Online home tuition isi ko ek app par le aati hai, jaha <strong>tutor live batch aur recorded content se kisi bhi sheher ke students ko padha sakta hai</strong>."
+  ],
+  [
+   "board-exam",
+   "Board Exam",
+   "Class 10 aur 12 ki board examinations (jaise CBSE ya state boards), students ka sabse important milestone. <strong>Board-pattern tests aur practice online tuition ka high-value hissa hain</strong>, kyunki parents results ke liye pay karte hain."
+  ],
+  [
+   "doubt-solving",
+   "Doubt-Solving",
+   "Students ke sawaalon ka structured jawab, fixed live slot ya threads ke through. <strong>Regular doubt-solving retention aur parents ke trust ka sabse bada driver hai</strong>, kyunki yeh ek course ko personal coaching jaisa banata hai."
+  ],
+  [
+   "access-control",
+   "Automated Access Control",
+   "System jisme payment event hi access event hai: student ya parent pay karte hi batch ka access milta hai aur validity khatm hote hi apne aap expire ho jaata hai. <strong>Koi manual fee-chasing nahi</strong>."
   ],
   [
    "revenue-share",

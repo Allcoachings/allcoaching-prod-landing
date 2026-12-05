@@ -70,16 +70,6 @@ Read guide
 
 Start & Earn Guide · 2026
 
-### Online Home Tuition Kaise Shuru Kare (2026)
-
-Online home tuition kaise shuru kare? Ghar se live batches, board-pattern practice aur doubt-solving apne branded app par. Setup, fees aur pehle students ka plan.
-
-By Amit Ratan 17 min read
-
-Read guide
-
-Start & Earn Guide · 2026
-
 ### Spoken English Online Class Kaise Shuru Kare (2026)
 
 Spoken English online class kaise shuru kare? Ghar se branded app par live speaking sessions aur practice bechein. Monthly ₹3,999 se 0% commission, 7 din free trial.
@@ -204,7 +194,7 @@ Beginner Roadmap · 2026
 
 Online tuition kaise padhaye aur ghar se kaise start kare? ऑनलाइन ट्यूशन का 2026 roadmap: setup, fees, pehle 10 paying students aur pehli kamai.
 
-By Amit Ratan 13 min read
+By Amit Ratan 18 min read
 
 Read guide
 

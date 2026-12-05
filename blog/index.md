@@ -160,16 +160,6 @@ By Amit Ratan 17 min read
 
 Read guide
 
-Payments & selling · 2026
-
-### Best Platform to Sell Online Courses in India 2026: 9 Vetted
-
-The best platform to sell online courses in India depends on who owns the student. 4 platform types, 9 prices with fee per sale, and yearly cost at ₹2L and ₹10L.
-
-By Amit Ratan 19 min read
-
-Read guide
-
 Brand & website · 2026
 
 ### LMS With Mobile App: What to Check Before You Pay (2026)
@@ -394,9 +384,9 @@ Sell courses · 2026
 
 ### How to Sell Courses Online in India (2026): First ₹10,000
 
-How to sell courses online in India, step by step: pick a course, check demand, record it, price it, take UPI payments and launch to earn your first ₹10,000.
+How to sell courses online in India, step by step: pick and price a course, compare 9 platforms to sell on, take UPI payments and launch to earn your first ₹10,000.
 
-By Amit Ratan 19 min read
+By Amit Ratan 29 min read
 
 Read guide
 

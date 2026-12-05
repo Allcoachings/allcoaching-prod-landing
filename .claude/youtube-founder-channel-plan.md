@@ -122,7 +122,7 @@ These will **not** rank in week 1. They compound over 3–6 months once channel 
 - **Title:** Ghar se Online padhana kaise shuru karein — ₹0 se pehli Fees tak
 - **Thumbnail:** ₹0 से शुरू
 - **Approach:** Beginner-first. No studio, no app, no money — three things only. Keep under 10 minutes.
-- **Blog:** `/blogs/hinglish/online-home-tuition-kaise-shuru-kare` + `/blog/how-to-become-an-online-tutor-in-india`
+- **Blog:** `/blogs/hinglish/online-tuition-class-kaise-shuru-kare-aur-paise-kamaye` + `/blog/how-to-become-an-online-tutor-in-india`
 
 ## V9 — Course banana aur bechna
 - **Keyword:** online course kaise banaye aur beche · **Volume:** 35,000–65,000

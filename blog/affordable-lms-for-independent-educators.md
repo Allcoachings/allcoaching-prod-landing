@@ -115,7 +115,7 @@ One order, line by line: what the student paid, each deduction and what reaches 
 
 ## LMS platform pricing in India, platform by platform
 
-**Here is each LMS as its own company prices it on 6 November 2026: the published price, the fee on sales next to it, what costs extra, and who it suits.** For the wider choice between marketplaces, course-selling apps and your own academy, see our guide to the [best platform to sell online courses in India](https://allcoaching.in/blog/best-platform-to-sell-online-courses-in-india).
+**Here is each LMS as its own company prices it on 6 November 2026: the published price, the fee on sales next to it, what costs extra, and who it suits.** For the wider choice between marketplaces, course-selling apps and your own academy, see our guide to the [best platform to sell online courses in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india).
 
 Our platform · disclosure
 

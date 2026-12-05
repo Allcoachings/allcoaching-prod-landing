@@ -112,16 +112,6 @@ By Amit Ratan 20 min read
 
 Read guide
 
-Payments & selling · 2026
-
-### Best Platform to Sell Online Courses in India 2026: 9 Vetted
-
-The best platform to sell online courses in India depends on who owns the student. 4 platform types, 9 prices with fee per sale, and yearly cost at ₹2L and ₹10L.
-
-By Amit Ratan 19 min read
-
-Read guide
-
 Academy building · 2026
 
 ### Best LMS for Private Tutors in India (2026): What to Pick
@@ -406,9 +396,9 @@ Sell courses · 2026
 
 ### How to Sell Courses Online in India (2026): First ₹10,000
 
-How to sell courses online in India, step by step: pick a course, check demand, record it, price it, take UPI payments and launch to earn your first ₹10,000.
+How to sell courses online in India, step by step: pick and price a course, compare 9 platforms to sell on, take UPI payments and launch to earn your first ₹10,000.
 
-By Amit Ratan 19 min read
+By Amit Ratan 29 min read
 
 Read guide
 
@@ -984,16 +974,6 @@ Read guide
 
 Start & Earn Guide · 2026
 
-### Online Home Tuition Kaise Shuru Kare (2026)
-
-Online home tuition kaise shuru kare? Ghar se live batches, board-pattern practice aur doubt-solving apne branded app par. Setup, fees aur pehle students ka plan.
-
-By Amit Ratan 17 min read
-
-Read guide
-
-Start & Earn Guide · 2026
-
 ### Spoken English Online Class Kaise Shuru Kare (2026)
 
 Spoken English online class kaise shuru kare? Ghar se branded app par live speaking sessions aur practice bechein. Monthly ₹3,999 se 0% commission, 7 din free trial.
@@ -1238,7 +1218,7 @@ Beginner Roadmap · 2026
 
 Online tuition kaise padhaye aur ghar se kaise start kare? ऑनलाइन ट्यूशन का 2026 roadmap: setup, fees, pehle 10 paying students aur pehli kamai.
 
-By Amit Ratan 13 min read
+By Amit Ratan 18 min read
 
 Read guide
 
