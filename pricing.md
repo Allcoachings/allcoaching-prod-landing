@@ -1,6 +1,6 @@
 # AllCoaching Pricing 2026 — Yearly from ₹6,999, or 0% Monthly
 
-> 0% commission from ₹3,999 a month, or yearly plans from ₹6,999 with a small fee per sale. Your own app, unlimited YouTube video and live. 7 days free.
+> Yearly plans from ₹6,999 with a small fee per sale, or monthly from ₹3,999 with 0% commission. Your own app, unlimited YouTube video and live. 7 days free.
 
 Source: https://allcoaching.in/pricing · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 

@@ -42,11 +42,11 @@ This file is the always-load core. Detail lives in `references/` — open the on
 | **Monthly — 0% commission, keep 100%** (autopay, stop any month) | **₹3,999/mo** | **₹5,999/mo** | **₹7,999/mo** |
 | storage / streaming per month · quality | 512 GB / 512 GB · 1080p | 1 TB / 1 TB · 1080p | 2 TB / 2 TB · 4K |
 | built-in live classroom | 20 h/mo | 50 h/mo | 90 h/mo |
-| premium themes · own iOS app | any 2 · no | any 5 · **yes, after 30 days** | all · **yes, after 30 days** |
+| own iOS app | no | **yes, after 30 days** | **yes, after 30 days** |
 | **Yearly — fee per sale** | **₹6,999/yr + 10%** | **₹12,999/yr + 7.5%** | **₹24,999/yr + 5%** |
 | storage / streaming per month · quality | 512 GB / 512 GB · 1080p | 1 TB / 1 TB · 1080p | 3 TB / 3 TB · 4K |
 | built-in live classroom | 5 h/mo | 10 h/mo | 15 h/mo |
-| premium theme · own iOS app | — · no | — · **yes, after 30 days** | one (₹10,000 value) · **yes, after 30 days** |
+| own iOS app | no | **yes, after 30 days** | **yes, after 30 days** |
 | team seats (yearly; monthly is 5 · 10 · 20, per `x_plans.py`) · ready-made landing pages | 1 · any 6 | 3 · any 12 | 5 · all 16 |
 
 **Every plan:** own Android app · storage can be extended · yearly platform fee is plus GST · gateway charges separate, payouts on Razorpay settlement (usually T+2, instant available) · no sales limit · no setup fee · unlimited YouTube video (branded player) · unlimited live classes on YouTube Live or Zoom · unlimited courses, tests, students · DRM and watermarking · free `<handle>.allcoaching.in` + own domain · page builder (up to 100 pages) · blog (up to 300 posts) · premium themes free for the first 2 months · plugins (YouTube, Zoom, WhatsApp, GA, Meta Pixel, Tag Manager, Play Console, App Store Connect) · coupons and lead forms · automatic payouts · marketplace listing. Prices **exclude 18% GST**; payment-gateway charges on student payments are separate.

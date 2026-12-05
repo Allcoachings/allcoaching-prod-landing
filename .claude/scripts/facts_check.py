@@ -49,6 +49,7 @@ RULES = [
     ('lifetime', 'ERROR', r'allcoaching[^.]{0,50}\b(lifetime|one[- ]time) (plan|deal|access|licen[cs]e|payment|fee|price)|\b(lifetime|one[- ]time) (plan|deal|access|licen[cs]e)[^.]{0,30}(on|with|from) allcoaching', 'ours_pos'),
     ('two-months-free', 'ERROR', r'2 months free|two months free', 'ours'),
     ('zero-yearly', 'ERROR', r'(?<![\d.])0% (commission )?on (yearly|annual)', 'ours_pos'),
+    ('theme-included', 'ERROR', r'any \d+ premium themes?|all premium themes|premium themes? (worth ₹10,000|included|\(₹10,000 value\))|one premium theme|a premium theme on (yearly |monthly )?(pro|growth|starter)', 'any'),
     ('ios-every-plan', 'ERROR', r'(android and ios|ios and android)[^.]{0,25}(app )?(on|in) (every|all) plans?', 'any'),
     ('ios-starter', 'ERROR', r'starter[^.]{0,40}\b(own )?ios app\b(?![^.]{0,6}on growth)', 'ours_pos'),
     ('sales-limit', 'ERROR', r'\bsales limit of\b|\bup to [\d,]+ sales\b', 'ours'),
