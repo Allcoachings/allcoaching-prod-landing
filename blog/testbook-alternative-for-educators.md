@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/testbook-alternative-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 12 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 13 min read
 
 **On this page**
 
@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-For an educator who writes mock tests, the Testbook alternative is a test series sold under your own name: sectional and full-length mocks on your own website and Android app (iOS app on Growth and Pro, after 30 days), at a price you set, with the student list staying with you. Testbook is a government-exam prep brand, and educators join it through its Partner Faculty programme. It is not software you buy, so the comparison is between partnering, selling your own, or both.
+For an educator who writes mock tests, the Testbook alternative is a test series sold under your own name: sectional and full-length mocks on your own website and Android app (iOS app on Growth and Pro, after 30 days), at a price you set, with the student list staying with you. Testbook is a government-exam prep brand, and educators join it through its Partner Faculty programme. It is not software you buy, so the comparison is between partnering, selling your own, or both. AllCoaching is software for the selling-your-own route.
 
-Partnering with a big brand has a clear benefit. Testbook says it handles "marketing, promotions & technology" for partner faculty, and marketing is the hardest part of selling mocks. Selling your own series means your name on every paper and every rank list, and finding aspirants yourself.
+Testbook says it handles "marketing, promotions & technology" for partner faculty; if you would rather not market at all, partnering is the better route. Selling your own means finding aspirants yourself. On AllCoaching it starts at ₹6,999 a year plus 10% per sale, or ₹3,999 a month at 0% commission, plus GST.
 
-We are AllCoaching, and we sell software for running your own academy and test series, so read this knowing who wrote it. We quote Testbook only from its own pages, checked on 24 Oct 2026, and we say where partnering, or a test-focused platform, is the better choice.
+We are AllCoaching, so read this knowing who wrote it. We quote Testbook only from its own pages, checked on 24 Oct 2026.
 
 ## Key takeaways
 

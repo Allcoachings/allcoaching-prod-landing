@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-retired-teachers-can-earn-online-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The classroom asked for your body — the commute, the standing, the crowd. Online asks only for what retirement never took: your experience. Record it once, and a career's worth of teaching keeps earning while you rest, with 90% of every rupee staying yours.
+A retired teacher can earn online in India by turning the subject they taught for decades into a recorded course, adding a weekly live doubt class or a small online batch, and selling it under their own name to students and parents. If you can make a video call and pay by UPI, you can set this up yourself in an afternoon. AllCoaching suits a retired teacher who wants that course on their own website and Android app.
+
+Its Starter yearly plan is ₹6,999 a year plus 10% of each sale (+ 18% GST), so you keep 90%, after a 7-day free trial. It will not find students for you or promise a pension-sized income; buyers come from your name, your former pupils and what you share. If you only want a few home tuitions over video call, a phone and WhatsApp are enough.
 
 ## Key takeaways
 

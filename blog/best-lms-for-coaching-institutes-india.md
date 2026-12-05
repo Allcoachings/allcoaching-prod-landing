@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/best-lms-for-coaching-institutes-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 16 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -14,9 +14,9 @@ Start your online academy today. **7 days free.**
 
 The best LMS for a coaching institute in India depends on how you teach and sell: Learnyst for test-heavy academies, Edmingle for training businesses, Classplus for a flat yearly price at higher sales, and AllCoaching for building your own branded website and app yourself. Exly and TagMango suit coaches selling sessions and communities, and Tutor LMS or LearnDash suit institutes already running WordPress.
 
-We are AllCoaching, so read this knowing who wrote it. Every competitor price below comes from that company's own website, with the link and the date we checked it (24 Oct 2026), and we rank by use case rather than naming one winner, because no single platform is best for every institute.
+On AllCoaching, an institute selling under about ₹20,000 a month usually starts on yearly Starter (₹6,999 a year + 10% per sale), moves to yearly Growth (₹12,999 + 7.5%) up to about ₹39,000, and to a 0% monthly plan from ₹3,999 a month beyond that; GST extra. It is the wrong pick if you need a school ERP with timetable, transport and payroll, or want a vendor to build and run the academy for you.
 
-When we checked these pricing pages, the biggest differences were not features. They were the shape of the bill (a fixed price, a percentage of sales, or both), which plan includes your own domain and app, and whether you can start yourself or must book a demo.
+We are AllCoaching, so read this knowing who wrote it. Every competitor price below comes from that company's own website, with the link and the date we checked it (24 Oct 2026), and we rank by use case rather than naming one winner.
 
 ## Key takeaways
 

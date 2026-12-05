@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/why-coaching-app-not-getting-students · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Your coaching app is not getting new students because a personal app has no traffic of its own — it can hold the students you already send it, but nothing on the internet sends it strangers. After six months, the problem is not your features or your effort; it is structural. Here is the real reason, and the fix.
+Your coaching app is not getting new students because a personal app has no traffic of its own: it holds the students you send it, but nothing on the internet sends it strangers. The fix is to bring people from channels you own, YouTube, WhatsApp, Instagram, Google Business Profile and referrals, to a website where they can pay without installing anything first. AllCoaching gives you that website on your own domain alongside your Android app, from ₹6,999 a year + 10% per sale (+ GST).
+
+If what you want is a platform that supplies students, AllCoaching is not it, and no academy software is; our marketplace listing is an extra, not a promise. Here is the real reason, and the fix.
 
 ## Key takeaways
 

@@ -30,15 +30,15 @@
  "audience": "Indian online course creators, coaching institute owners, and EdTech operators evaluating SEO investment, AI-search optimization, and their own academy's discoverability in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "Most online course creators are paying 30–40% of revenue to vendors who quietly run their SEO and digital marketing for them. After ten years inside India's edtech industry, I am convinced the question is no longer <em>how do I do SEO</em> — it is <em>why are you still doing it alone in the first place?</em>"
+  "<strong>Most solo course creators should not run a full SEO operation or pay a monthly retainer for one. The strategy that pays is narrower: sell from a platform that gives each course a clean page on your own domain, write every title and description around the exact exam, subject, language and level students search, and put the rest of your time into content that earns links and AI citations.</strong> AllCoaching gives you that academy website with course pages and an educator profile, plus a marketplace listing as an extra, from ₹6,999 a year plus 10% per sale or ₹3,999 a month at 0% commission (plus GST). No platform ranks you automatically or guarantees search traffic; if your own WordPress site already ranks well, keep it."
  ],
  "takeaways": [
   "<strong>SEO is a structural property of the platform</strong>, not a marketing tactic an educator buys. The same content on structured course pages gets read where the same content locked in a personal app does not — the variable is architecture, not effort.",
-  "<strong>Personal-app educators in India quietly lose 30–40% of revenue</strong> to vendor-run SEO retainers (₹15K–₹50K/month) plus performance marketing markups (₹50K–₹2.25L/month). The single largest hidden cost in independent online education.",
+  "<strong>In our illustrative example, a personal-app educator loses 30–40% of revenue</strong> to vendor-run SEO retainers plus performance-marketing markups. It is not survey data; rebuild a year from your own invoices to see your figure.",
   "<strong>AI search is consolidating organic traffic away from individual educator websites</strong> onto structured, trusted sources. ChatGPT, Perplexity, Gemini, and Google AI Overviews tend to cite well-structured, trusted sources over thin standalone pages.",
   "<strong>Generative Engine Optimization (GEO) is replacing traditional SEO</strong> as the leading visibility discipline in 2026. The new authority metric is citation frequency inside AI-generated answers, not Google search ranking.",
   "<strong>AllCoaching gives you your own academy website with structured course pages and educator profiles, plus a marketplace listing as an extra, so you do not need an SEO retainer to start. One plan covers it: 0% commission on monthly plans from ₹3,999, or yearly from ₹6,999 with a fee per sale.</strong>",
-  "<strong>The educator's only controllable SEO input is content quality and rigorous tagging</strong> — exam, subject, language, level, location. Everything else (link-building, on-page optimisation, schema markup, AI-extraction structuring) is the platform's job in 2026."
+  "<strong>The educator's only controllable SEO input is content quality and rigorous tagging</strong> — exam, subject, language, level, location. Everything else (link-building, on-page optimisation, schema markup, AI-extraction structuring) is technical work that a structured platform makes easier, not a retainer you must buy."
  ],
  "sections": [
   {
@@ -180,7 +180,7 @@
   [
    "revenue-tax",
    "Hidden Revenue Tax (Vendor SEO)",
-   "The ₹15,000–₹50,000 per month SEO retainer Indian educators pay vendors to manage Google search optimisation, plus 30–40% of paid traffic value consumed by intermediary platforms. <strong>Part of this cost can be recovered when structured pages reduce how much paid SEO is needed.</strong>"
+   "The monthly SEO retainer some Indian educators pay vendors to manage Google search optimisation, plus the share of paid-traffic value taken by intermediaries (30–40% of revenue together in this guide's illustrative example). <strong>Part of this cost can be recovered when structured pages reduce how much paid SEO is needed.</strong>"
   ],
   [
    "structured-data",

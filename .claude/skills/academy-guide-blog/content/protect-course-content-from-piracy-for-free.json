@@ -30,13 +30,14 @@
  "audience": "Indian educators, coaching institute owners, and EdTech operators protecting paid video and PDF content from piracy on Telegram, YouTube, and unauthorised redistribution channels in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "Even billion-dollar platforms like Netflix, Amazon Prime, Udemy, and Coursera cannot fully eliminate piracy. The realistic goal is not perfect prevention — it is layered protection, fast leak detection, centralized monitoring, and rapid takedown enforcement. This is the modern, technically grounded anti-piracy playbook every Indian educator needs in 2026."
+  "You cannot stop course piracy completely, for free or at any price, but you can make it hard and traceable at no cost: put each student's name or number as a watermark on videos and PDFs, stop sharing open Drive and unlisted YouTube links, search Telegram for your course every week, and send takedown notices when you find a copy. Even platforms like Netflix and Udemy live with piracy; the goal is layered protection and fast takedown. Paid tools such as AllCoaching, which includes a DRM player and watermarks on every plan, add the layers you cannot build yourself.",
+  "AllCoaching starts from ₹6,999 a year on Starter (+10% per sale), so it is not free, and no platform, ours included, can block a student filming the screen with a second phone."
  ],
  "takeaways": [
-  "<strong>No platform on the internet eliminates 100% of piracy</strong> — Netflix, Disney+, Udemy all face daily piracy at industrial scale. The realistic objective is 95–99% prevention of casual leakage with forensic traceability of the rest.",
+  "<strong>No platform on the internet eliminates 100% of piracy</strong> — Netflix, Disney+, Udemy all face daily piracy at industrial scale. The realistic objective is to stop casual leakage and make the rest traceable.",
   "<strong>Layered protection beats any single control</strong> — HLS+AES encryption + hardware DRM + token URLs + watermarking + device-binding + monitoring + DMCA takedown. Each layer raises the cost of piracy; the combined stack makes casual leakage uneconomic.",
   "<strong>Forensic invisible watermarking is the only protocol that survives the analog hole</strong> (second-camera capture). It enables identification of the originating student account from a leaked file — making piracy traceable rather than anonymous.",
-  "<strong>Telegram is the largest single piracy surface in Indian EdTech</strong>. Comprehensive monitoring costs ₹3–8 lakh/year alone if outsourced — the layer where a short, regular routine of searches and reports matters most for an individual educator.",
+  "<strong>Telegram is the largest single piracy surface in Indian EdTech</strong>. Monitoring it is the layer where a short, regular routine of searches and reports matters most for an individual educator.",
   "<strong>Pooled monitoring and takedown, where a platform runs it, can catch leaks faster than one educator searching alone — the operational layer where scale matters most.</strong>",
   "<strong>The economic value of anti-piracy protection is the paid revenue it keeps from leaking to free copies. That retained revenue is the entire commercial case for the anti-piracy stack.</strong>"
  ],
@@ -168,12 +169,12 @@
   [
    "piracy",
    "Course Content Piracy",
-   "Unauthorised redistribution of paid course content — typically as recorded videos on Telegram channels, YouTube re-uploads, Google Drive shares, MEGA folders, or Discord servers. <strong>Even Netflix and Udemy face daily piracy at industrial scale</strong>; the realistic objective is preventing 95–99% of casual leakage, not 100%."
+   "Unauthorised redistribution of paid course content — typically as recorded videos on Telegram channels, YouTube re-uploads, Google Drive shares, MEGA folders, or Discord servers. <strong>Even Netflix and Udemy face daily piracy at industrial scale</strong>; the realistic objective is preventing most casual leakage, not all of it."
   ],
   [
    "layered-protection",
    "Layered Anti-Piracy Protection",
-   "The architectural pattern where multiple complementary security controls operate together — encryption, DRM, watermarking, device-binding, monitoring, takedown. <strong>No single layer is sufficient; the combined stack raises the cost of piracy to 95–99% deterrence</strong> for casual leakage and traces the remaining 1–5% to specific student accounts."
+   "The architectural pattern where multiple complementary security controls operate together — encryption, DRM, watermarking, device-binding, monitoring, takedown. <strong>No single layer is sufficient; the combined stack raises the cost of piracy enough to deter most casual leakage</strong> and helps trace what still leaks to specific student accounts."
   ],
   [
    "dmca",

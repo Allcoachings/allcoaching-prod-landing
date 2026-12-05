@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-teaching-side-income-for-working-professionals-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A second job costs you evenings. A recorded course costs you a few weekends — once — and then earns while you sit in meetings. Turn the skill your job gave you into a course, keep 90% on yearly Starter or 100% on monthly plans, and let it pay you during office hours.
+A working professional can earn a side income by turning the skill their job uses, Excel, coding, accounts, design, into a recorded course built over a few weekends, then selling it online with an optional weekend live session. Check your employment contract first. AllCoaching hosts and sells the course under your own name; at side-income scale, yearly Starter at ₹6,999 + 10% per sale (+ GST) usually costs least.
+
+If you would rather not market the course yourself, a marketplace such as Udemy that brings its own buyers may suit you better: AllCoaching does not bring students, you do.
 
 ## Key takeaways
 

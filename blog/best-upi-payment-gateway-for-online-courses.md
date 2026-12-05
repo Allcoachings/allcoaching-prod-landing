@@ -12,16 +12,16 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-UPI is **zero-MDR by NPCI mandate** — but most Indian course sellers still pay **7.3–18.8% of revenue** once gateway fees, GST tooling, refunds, and reconciliation stack up. The honest comparison of Razorpay, Cashfree, PhonePe Business, Paytm, Instamojo, and the integrated alternative that ends the stack.
+For most Indian course sellers, the real choice is not which UPI gateway but what sits around it. Razorpay and Cashfree are the usual standalone picks; UPI itself carries **zero MDR by NPCI mandate** for bank-to-bank P2M payments, but gateways still charge a platform fee on standard plans, and a gateway alone does not open course access or reconcile refunds for you. If you want checkout and course access in one place, AllCoaching runs UPI and card payments inside your own academy website and Android app, from ₹6,999 a year plus 10% per sale or ₹3,999 a month at 0% commission (plus GST; gateway charges separate), with payouts on Razorpay settlement, usually T+2. If you sell through a payment link a few times a month, a gateway on its own costs less.
 
 ## Key takeaways
 
 - **UPI is zero-MDR by NPCI mandate** since January 2020 for P2M bank-to-bank transactions — but gateways still charge 0–2% platform fees on their standard plans.
 - **Razorpay, Cashfree, PhonePe Business, Paytm Business, Instamojo, and Stripe India** are the six realistic UPI gateway choices for Indian course sellers in 2026 — each with different fee structures and settlement defaults.
-- **The "free UPI" myth costs a ₹10 lakh educator ₹73,000–₹1,88,000 per year** all-in when GST invoicing, refund management, reconciliation, and accountant overhead are honestly accounted — 7.3–18.8% of revenue.
-- **T+1 settlement is standard on premium plans**, T+2 on standard plans; on AllCoaching, payouts reach the educator's bank automatically.
-- **UPI Autopay supports recurring payments** for up to ₹15,000 per transaction without OTP since 2023 — most gateways charge ₹3–₹5 per mandate creation.
-- **AllCoaching puts checkout inside your academy** — UPI and card through a gateway, access on payment, automatic payouts — at 0% commission on every monthly plan or a fee per sale on yearly plans; gateway charges and GST filing stay separate.
+- **Illustrative: in our ₹10 lakh educator model, the "free UPI" stack costs ₹73,000–₹1,88,000 a year** all-in when GST invoicing, refund management, reconciliation, and accountant overhead are honestly accounted — 7.3–18.8% of revenue.
+- **T+1 settlement is standard on premium plans**, T+2 on standard plans; on AllCoaching, payouts follow Razorpay settlement, usually T+2.
+- **UPI Autopay supports recurring payments** for up to ₹15,000 per transaction without OTP since 2023 — check each gateway's charge for creating a mandate.
+- **AllCoaching puts checkout inside your academy** — UPI and card through a gateway, access on payment, payouts on Razorpay settlement — at 0% commission on every monthly plan or a fee per sale on yearly plans; gateway charges and GST filing stay separate.
 
 ## Why UPI dominates Indian course payments.
 

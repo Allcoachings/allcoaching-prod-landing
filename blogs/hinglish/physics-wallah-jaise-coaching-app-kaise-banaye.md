@@ -12,11 +12,13 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Bade edtech brands ki technology — live streaming, test engine, app — yeh guide ise simple bhasha me kholti hai, aur dikhati hai ki yeh poora stack aaj ek akele educator ko ek annual plan me kaise milta hai. Plus woh sach jo koi nahi batata: PW jaisa asli moat tech nahi, audience aur trust hai.
+**PhysicsWallah jaisa coaching app banane ke liye aaj coding ya crores ki team nahi chahiye: branded app, live classes, test series aur UPI payments ready-made academy platform par mil jaate hain.** Mushkil hissa tech nahi, audience aur trust hai, jo PW ne saalon ke YouTube content se banaya. AllCoaching par yeh stack aapke apne naam se milta hai.
+
+Naya educator yearly Starter le (₹6,999/saal + har sale par 10%). Agar iOS app bhi chahiye, to Growth yearly (₹12,999 + 7.5%, plan par 30 din ke baad iOS), GST alag. Agar aap chahte ho ki app khud students laaye ya AI aapke test bana de, to AllCoaching woh nahi karta.
 
 ## Key takeaways
 
-- **PhysicsWallah jaise app ka core tech ab commoditized aur affordable hai.** Branded app, live classes, test series, payments — yeh poora stack AllCoaching par ₹6,999/year (Starter plan) milta hai, bina coding ke.
+- **PhysicsWallah jaise app ka core tech ab commoditized aur affordable hai.** Branded app, live classes, test series, payments — yeh poora stack AllCoaching par ₹6,999/year + 10% fee per sale (Starter plan) se milta hai, bina coding ke.
 - **App banana aur PW jaisa brand banana do alag cheezein hain.** Tech aasaan ho gayi; asli mehnat teaching, audience, aur trust banane me hai — woh kisi software se nahi aata.
 - **PW ki success ka formula:** strong teaching + ek bada YouTube audience (saalon me bana) + affordability + consistency. App ne us trust ko scale kiya, banaya nahi.
 - **Bade apps ki tech simple hai:** live streaming infra, test engine, aur app+payments+CRM. Pehle isme crores aur team lagti thi; ab no-code studio me built-in.

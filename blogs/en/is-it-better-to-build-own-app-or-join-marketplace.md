@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-For most independent educators, it is better to build your own academy first, with a website on your own domain and your own Android app (iOS app on Growth and Pro, after 30 days), and to treat marketplaces as extra reach rather than the foundation. Your own academy keeps your brand, your prices and your student list with you. A marketplace or big platform can put you in front of learners you would not reach alone, but on its terms. Teaching only on a big platform is still the right call for some educators, and this guide says when.
+For most independent educators, it is better to build your own academy first, with a website on your own domain and your own Android app (iOS app on Growth and Pro, after 30 days), and to treat marketplaces as extra reach rather than the foundation. Your own academy keeps your brand, your prices and your student list with you. A marketplace or big platform can put you in front of learners you would not reach alone, but on its terms. On AllCoaching you set up that website and app yourself, with no developers to hire.
 
-In 2026, "build your own app" no longer means hiring developers. Academy platforms let you set up a website and a branded app yourself, the way Shopify lets a seller open a store without writing code. That changes the old build-or-join trade-off, because building is now a few days of setup, not a lakh-rupee project.
+Starting out, yearly Starter at ₹6,999 + 10% per sale (+ 18% GST) costs least. If you are new, have no audience and want to test demand before paying for anything, a marketplace alone is the better first step, and this guide says when.
 
 We are AllCoaching, an academy platform that also lists courses on its own marketplace app, so read this knowing who wrote it. Every competitor figure below comes from that company's own website, with the link and the date we checked it.
 

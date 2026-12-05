@@ -12,9 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-For most teachers, YouTube Live is best for free public classes and large webinars, Zoom is best for small sessions where students need to speak, and a built-in live room inside your own academy is best for paid batches, because only enrolled students can join and attendance and recordings stay in the course. Most educators end up using two of the three, each for a different job.
-
-Maybe you teach Class 12 physics in Hindi and your free YouTube lives get a few hundred viewers, but your paid batch is still a Zoom link on WhatsApp. Or you teach spoken English and the free Zoom call cuts you off mid-sentence. The question is not which tool is better; it is which tool fits this class.
+For most teachers, YouTube Live is best for free public classes and large webinars, Zoom is best for small sessions where students need to speak, and a built-in live room inside your own academy is best for paid batches, because only enrolled students can join and attendance and recordings stay in the course. Most educators end up using two of the three, each for a different job. AllCoaching includes all three on every plan: YouTube Live and Zoom classes inside your courses, plus built-in live room hours, from ₹6,999 a year plus 10% per sale or ₹3,999 a month at 0% commission (plus GST). If you only teach free public classes, YouTube on its own is enough.
 
 This guide compares the three on audience, interaction, privacy, recordings, low-bandwidth students and cost, using YouTube's and Zoom's own pages, then gives a decision table and a setup kit. If you mainly teach from a phone, read our companion guide on [how to conduct live classes on mobile apps](https://allcoaching.in/blog/how-to-conduct-live-classes-on-mobile-apps); this one is the decision guide.
 

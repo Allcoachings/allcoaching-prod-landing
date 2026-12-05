@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A personal brand is the asset that makes a student trust you before the first class and find you without an ad. For an Indian educator in 2026, it is not a logo or a follower count — it is the compounding equity of a recognisable name, visible proof of outcomes, and a home you own. This is the playbook for building it.
+To build a personal brand as an educator in India, pick one narrow niche, publish teaching that proves you know it, collect honest student results and reviews, and send everyone to a home you own: a website on your own domain, not only a social profile. AllCoaching can be that home, your academy website, Android app and courses under your name, from ₹6,999 a year + 10% per sale or ₹3,999 a month at 0% commission (+ GST).
+
+It is not a shortcut to followers. No platform, ours included, builds the audience or the reputation for you; that part is the brand. This is the playbook for building it.
 
 ## Key takeaways
 

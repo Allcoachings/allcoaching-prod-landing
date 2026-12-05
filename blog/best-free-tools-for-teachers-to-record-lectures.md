@@ -12,15 +12,17 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A no-fluff guide to 18 genuinely useful free tools — across screen recording, mobile, whiteboard, video editing, and AI-assisted workflows. Plus the bigger question every teacher must answer the moment they press stop: where do these lectures actually live so students can find, pay for, and learn from them?
+The best free tools for recording lectures are OBS Studio for screen plus webcam, Loom or ScreenPal for quick slide walkthroughs, OpenBoard with OBS for handwritten maths and science, your phone's built-in screen recorder for mobile-first teaching, and CapCut or DaVinci Resolve for editing. Pick by what you teach, and spend your first rupees on a lapel mic, not software; the 18 tools below are grouped that way. If you later want to sell those lectures under your own name, AllCoaching hosts them on your own academy website and Android app with a DRM player and watermark.
+
+Recording is free; getting paid for it is the harder part. Plans start from ₹6,999 a year plus 10% per sale (plus GST). If you only share lectures free on YouTube, you do not need it.
 
 ## Key takeaways
 
 - **Recording is a solved problem since 2020.** 18 genuinely free tools — **OBS Studio, Loom, ScreenPal, OpenBoard, DaVinci Resolve, CapCut, Descript** — cover every realistic teaching use case in 2026.
 - **The right tool depends on what you teach.** Slide-based → Loom/ScreenPal. Math & science handwriting → OpenBoard + OBS Studio. Phone-first → iOS built-in recorder or AZ Screen Recorder.
 - **OBS Studio is the most powerful free option** — same software professional broadcasters use, with no watermarks or time limits. Steeper learning curve, but unbeaten for multi-source recording.
-- **Audio matters more than software.** A ₹500 lapel mic improves perceived production quality more than any upgrade in recording or editing tools.
-- **Free editors are enough for 99% of teaching content.** CapCut for speed and AI auto-captions; DaVinci Resolve for broadcast-grade polish. Paid editors are unnecessary for the vast majority of teachers.
+- **Audio matters more than software.** A budget lapel mic improves perceived production quality more than any upgrade in recording or editing tools.
+- **Free editors are enough for most teaching content.** CapCut for speed and AI auto-captions; DaVinci Resolve for broadcast-grade polish. Paid editors are unnecessary for the vast majority of teachers.
 - **The real bottleneck is distribution, not recording.** YouTube has no payment mechanism, Drive has no access control, WhatsApp leaks content. AllCoaching hosts paid lectures with secure streaming and payment-linked enrolment on your own academy — closing the gap between pressing stop and getting paid.
 
 ## What Lecture Recording Tools Actually Need to Do

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/bank-exam-coaching-app-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The best app for an IBPS or SBI PO coach to sell sectional mocks under their own brand is one built around what bank exams actually test — speed and accuracy under a sectional cut-off. On AllCoaching you run sectional mocks with negative marking, rank and percentile, current affairs and live strategy, all under your own name, from ₹3,999 a month or ₹6,999 a year — keeping 90% on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission).
+An IBPS or SBI PO coach should sell mocks on an app that tests what bank exams actually reward, speed and accuracy under sectional cut-offs: timed mocks per section with negative marking, rank and percentile, solutions and a leaderboard, under the coach's own brand. AllCoaching does this, with live strategy classes and current-affairs PDFs in the same studio. If you are launching your first series, yearly Starter at ₹6,999 + 10% per sale costs least; once mock sales pass about ₹39,000 a month, Starter monthly at ₹3,999 with 0% commission keeps 100% (+ 18% GST on both).
+
+Two cases where it is not the fit: you want a ready-made question bank or AI-written mocks (you write and upload your own questions), or you expect the app to bring aspirants. Your YouTube, Telegram and free mocks do that; the marketplace listing is only an extra.
 
 ## Key takeaways
 

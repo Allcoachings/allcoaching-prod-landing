@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-You move students from one coaching app to another with a parallel run — rebuild, pilot, announce, honour every paid access, then let the old plan lapse. The fear of losing them assumes they belong to the platform. They don't: students follow the teacher, not the software.
+You move students to a new coaching app without losing them by running both apps for one cycle: rebuild your courses on the new one, pilot with 10 to 20 students, announce, give every paid student their remaining access free on the new app, then let the old plan lapse. Students follow the teacher, not the software. If AllCoaching is the destination, the 7-day free trial covers the rebuild and bulk student import moves your list; then Starter yearly at ₹6,999 + 10% per sale, or Starter monthly at ₹3,999 with 0% commission once sales pass about ₹39,000 a month (+ GST).
+
+In-app history such as watch progress and old test ranks does not move on any platform. And if you want someone else to do the migration for you, AllCoaching is not that service: you rebuild in the studio yourself.
 
 ## Key takeaways
 
@@ -20,7 +22,7 @@ You move students from one coaching app to another with a parallel run — rebui
 - **The parallel run is the method** — both platforms live for one cycle, so no student ever experiences a gap in access.
 - **What moves: content and relationships. What doesn't: in-app progress data** — plan for a fresh ledger honestly.
 - **The paid-student rule** — a switch costs a student a login, never a second payment; grant existing access before you announce.
-- **Sequence: rebuild → pilot (10–20 students) → announce → cycle → lapse** — most educators finish inside 2–4 weeks.
+- **Sequence: rebuild → pilot (10–20 students) → announce → cycle → lapse** — a switch usually fits inside 2–4 weeks.
 - A predictable destination makes the overlap low-risk — on AllCoaching, the first 7 days of the parallel run are a free trial, then one known plan price, and you keep 100% on monthly plans or 90% on yearly Starter after the move.
 
 ## The answer: a parallel run, not a transfer.

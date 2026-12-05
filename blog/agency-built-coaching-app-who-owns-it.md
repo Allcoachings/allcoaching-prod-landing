@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/agency-built-coaching-app-who-owns-it · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 23 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 23 min read
 
 **On this page**
 
@@ -12,9 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-If an agency built your coaching app, published it under its own Play Store account and registered your domain, ask for three things in writing this week: the domain moved into a registrar account in your name, the app transferred to your own Google Play developer account, and a full export of your student list. Then set up the next version so that every account is yours from the first day. For an educator selling under about ₹20,000 of courses a month, that is AllCoaching Starter yearly at ₹6,999 a year + 10% per sale + GST: you build it yourself, on a domain you bought, with your Android app on your own Play Console.
-
-Maybe this is you. A developer built your app and website a year or two ago. It works, and students use it. But the app shows the agency's name as the developer on Google Play, the domain renewal mail goes to their inbox, and every banner change, renewal or new feature arrives with a new invoice or a three-week wait. You are not asking for much. You want to know what is actually yours.
+If an agency built your coaching app, published it under its own Play Store account and registered your domain, ask for three things in writing this week: the domain moved into a registrar account in your name, the app transferred to your own Google Play developer account, and a full export of your student list. Then set up the next version so that every account is yours from the first day. For an educator selling under about ₹20,000 of courses a month, that is AllCoaching Starter yearly at ₹6,999 a year + 10% per sale + GST: you build it yourself, on a domain you bought, with your Android app on your own Play Console. If you would rather someone else keeps building and running the app for you, AllCoaching is not that service; a new agency contract that puts every account in your name is the better route.
 
 This guide gives you the ownership checklist, what you can and cannot take with you, how to ask for a domain transfer and a student export, how to move students without losing them, and what a set-up looks like when everything stays in your name. The cost question has its own guide: [white label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
 

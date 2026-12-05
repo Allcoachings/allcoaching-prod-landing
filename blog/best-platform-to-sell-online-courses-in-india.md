@@ -12,11 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The best platform to sell online courses in India depends on who you want to own the student: a marketplace finds students but keeps them, a course-selling app gives you a storefront in its system, an own-academy LMS puts your brand, domain and app first, and a DIY stack leaves every part to you. Pick the type first, then compare price and fee per sale.
+The best platform to sell online courses in India depends on who you want to own the student: a marketplace finds students but keeps them, a course-selling app gives you a storefront in its system, an own-academy LMS puts your brand, domain and app first, and a DIY stack leaves every part to you. If students already reach you through YouTube, WhatsApp or a classroom, pick an own-academy LMS. On AllCoaching that starts at ₹6,999 a year plus 10% per sale while sales are under about ₹20,000 a month, or ₹3,999 a month at 0% commission once they pass about ₹39,000 (+ 18% GST).
 
-Maybe you teach SSC maths in Hindi and your YouTube lives get a few hundred viewers, or you run a NEET batch of 500 students on WhatsApp and Google Drive. Either way, the first real decision is not which app has the most features. It is where your course will live, and whose students they will be in five years.
-
-This guide explains the four types of platform, puts nine options' prices and fees per sale side by side from their official pages, works out a year's cost at two sales levels, and ends with seven steps to choose and start selling. If you have not built your course yet, start with our guide on [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india).
+If you have no audience yet and want a platform to bring buyers, or you need a plan that stays free, AllCoaching is the wrong start: it guarantees no students and offers a 7-day free trial, not a free plan. This guide explains the four types, puts nine options' prices and fees per sale side by side from their official pages, works out a year's cost at two sales levels, and ends with seven steps to choose. If you have not built your course yet, start with our guide on [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india).
 
 ## Key takeaways
 

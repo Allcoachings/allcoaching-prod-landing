@@ -14,7 +14,7 @@ Start your online academy today. **7 days free.**
 
 The best Exly alternative depends on whether you want your own Android app (iOS app on Growth and Pro, after 30 days) and structured courses, or simply the lowest cost while you sell to followers: for a coach who wants their own website and app on every plan, set up themselves, AllCoaching is the closest fit; for low sales without an app, staying on Exly's Starter plan costs less. If you are looking for a Rigi alternative, note that rigi.club now presents a different product, a short-drama video app, so Rigi users need a new home either way.
 
-We are AllCoaching, so read this knowing who wrote it. Every competitor price below comes from that company's own pricing page, with the link and the date we checked it (24 Oct 2026), and we say where another platform fits better than ours.
+We are AllCoaching, so read this knowing who wrote it. A coach starting out usually fits our yearly Starter at ₹6,999 plus 10% per sale; past roughly ₹39,000 a month in sales, the ₹3,999 monthly plan at 0% commission costs less (plus GST). Competitor prices come from each company's own pricing page, checked 24 Oct 2026.
 
 Exly publishes its prices: Starter with no upfront fee and a 10% commission, Pro at ₹30,000 a year plus 6% and Premium at ₹1,08,000 a year plus 3%, with a mobile app (iOS and Android) add-on from ₹60,000 a year.[1]
 

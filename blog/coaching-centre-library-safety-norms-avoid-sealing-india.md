@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Across India, coaching centres and study libraries are being sealed — illegal basements, no fire NOC, blocked exits. The norms are about lives, so meet them in full. But there is a second lesson for owners: a business one inspection can shut is fragile.
+To keep a coaching centre or study library from being sealed, hold a valid fire NOC, never teach in a basement approved only for parking, keep fire equipment working and exits clear, stay within your approved capacity, and register the centre as your state and city require. These norms are about students' lives, so meet them in full, and confirm the exact rules with your local fire department and municipal body, because they differ by city. AllCoaching, which runs online academies, does nothing for your fire NOC or paperwork, and this guide is not legal advice.
+
+There is also a business lesson: a centre one inspection can shut is fragile. Moving part of your teaching online keeps classes running if the building is closed for a while, and our platform gives you that online academy, with a website and Android app, from ₹6,999 a year plus 10% per sale.
 
 ## Key takeaways
 

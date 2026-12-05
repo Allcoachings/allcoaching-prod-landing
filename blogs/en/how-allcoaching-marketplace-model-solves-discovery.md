@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 6 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 7 min read
 
 **On this page**
 
@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Discovery, not tools, is the bottleneck for most educators. How a shared marketplace listing works next to your own academy, where students really come from, and an honest account of what a marketplace can and cannot promise.
+A marketplace listing helps discovery by putting your courses in a shared app where students search by subject, exam and language, but it does not bring a guaranteed number of students; most will still come from your own YouTube, WhatsApp, Instagram and offline network. On AllCoaching the listing comes with every plan, next to your own academy on your domain and your own Android app, from ₹6,999 a year + 10% per sale or ₹3,999 a month at 0% commission, plus GST. If the listing is your only reason to sign up and you expect it to replace your own marketing, AllCoaching is not the fit. Here is how it works, and what it cannot do.
 
 ## Key takeaways
 

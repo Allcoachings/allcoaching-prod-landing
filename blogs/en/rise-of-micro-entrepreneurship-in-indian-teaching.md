@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/rise-of-micro-entrepreneurship-in-indian-teaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 7 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 7 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Creator Economy · One-Person Business · Low Fixed Cost · Distribution-First
+A teaching micro-entrepreneur is one educator who owns the subject, the brand, the students and the income, without an institute, and the model is growing because UPI, cheap smartphones and data, free distribution on YouTube and WhatsApp, and no-code platforms have removed most of the cost of starting. It is still not free, no income is guaranteed, and distribution is where most one-person businesses stall. If you want to run one, AllCoaching gives you the website, app, courses, tests and live classes.
+
+Plans start from ₹6,999 a year on Starter (+10% per sale) after a 7-day free trial. If you would rather have a salary and students handed to you, an institute job fits better.
 
 ## Key takeaways
 

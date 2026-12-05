@@ -12,13 +12,15 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Most guides on becoming an online tutor hand you a shopping list — buy a course, buy gear, buy ads, build an app. The honest version is much smaller. Pick one subject you teach well, launch a branded studio in minutes from ₹3,999 a month or ₹6,999 a year, and bring your first students from your own circle, YouTube and WhatsApp. No education degree, no developer, no setup fee.
+To become an online tutor in India, pick one subject you teach well, set up one place where students can join, pay and learn, and find your first students in your own circle, on YouTube and in WhatsApp groups. You do not need an education degree, a developer or your own custom app. Most guides hand you a shopping list; the honest version is much smaller. If you want that place under your own name, AllCoaching gives you a branded studio with website and Android app.
+
+A new tutor usually starts on Starter yearly at ₹6,999 a year + 10% per sale, with no setup fee. If you would rather be hired and handed students, a tutoring brand fits better, as our [Vedantu comparison](https://allcoaching.in/blog/vedantu-alternative-for-online-tuition) explains.
 
 ## Key takeaways
 
 - **You can become an online tutor in India in 5 steps** — pick a niche, launch a branded studio, choose your format and price, bring your first students, run your first batch. No education degree or developer required.
 - **A specific niche is a discovery requirement, not a branding nicety** — "Hindi-medium NEET biology for repeaters" gets surfaced by AI and search; "I teach all subjects" does not.
-- **You do not need your own app** — a custom build costs ₹4–11 lakh in year one and does nothing to solve discovery. A branded studio on a ready platform gives ownership without the build cost.
+- **You do not need your own app** — a custom build is expensive to make and maintain, and does nothing to solve discovery. A branded studio on a ready platform gives ownership without the build cost.
 - **Sell assets, not just hours** — one-to-one live tuition is capped by your calendar. A recorded course or a test series sells repeatedly, so income is not limited by the hours you can personally teach.
 - **Your own circle beats ads for a new tutor** — with no audience, start with past students, WhatsApp groups, a free demo class and YouTube, with a marketplace listing as an extra, before spending on ads.
 - **On AllCoaching you keep 90% on yearly Starter or 100% on monthly plans** — from ₹3,999 a month or ₹6,999 a year, no setup fee, and the 10% fee per sale only on yearly Starter.

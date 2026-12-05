@@ -12,11 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**The alternative to a Cuemath or Aakash franchise is a coaching brand under your own name, with your own website, app, courses and fees, started only when your franchise agreement allows it.** For some tutors, staying in the franchise is still the better choice; for others, owning the brand matters more. Your agreement decides what you can do and when.
+**The alternative to a Cuemath or Aakash franchise is a coaching brand under your own name, with your own website, app, courses and fees, started only when your franchise agreement allows it.** AllCoaching gives you that setup: a tutor leaving a franchise usually starts on yearly Starter at ₹6,999 + 10% per sale and switches to Starter monthly at ₹3,999 with 0% commission once fees pass about ₹39,000 a month (+ GST). Stay in the franchise if you want a head office to supply the brand, the syllabus and the student enquiries: on your own, finding students is your job.
 
-We are AllCoaching, so read this knowing who wrote it. Every fact about another company comes from its own website, linked and dated. This guide is not legal or financial advice: we cannot read your contract, so we tell you which clauses to read and when to ask a lawyer.
-
-We checked both companies on 24 Oct 2026. Neither publishes current franchise terms. Aakash's only franchise page we found is a 2019 application form that is marked closed. Cuemath now presents online maths tutoring mainly for US students and publishes no tutor or franchise programme. So any claim you read about their current franchise fees, revenue share or territory rules should be checked with them directly.
+We are AllCoaching, so read this knowing who wrote it. Facts about other companies come from their own websites, checked 24 Oct 2026: neither publishes current franchise terms (Aakash's only franchise page is a closed 2019 form; Cuemath now presents tutoring mainly for US students), so check any fee or territory claim with them directly. This is not legal advice; we tell you which clauses to read and when to ask a lawyer.
 
 ## Key takeaways
 

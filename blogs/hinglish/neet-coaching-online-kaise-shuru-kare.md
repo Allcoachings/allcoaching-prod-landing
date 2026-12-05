@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-NEET coaching online shuru karne ka asli sawal yeh nahi hai ki "mujhe Biology aati hai ya nahi", woh to aapko aati hai. Asli rukawat structure aur distribution hai: content ko ek clear study-path kaise banayein, aur aspirants tak kaise pahunchein, bina building, staff ya bade budget ke. Yeh honest Hinglish guide ghar se ek branded app par NEET coaching shuru karne ka poora roadmap deti hai, live classes, test series aur PYQ ke saath.
+Ghar se NEET coaching online shuru karne ke liye ek subject chuno (aksar Biology), NCERT ke hisaab se ek clear study-path banao, lectures ke saath PYQ aur test series rakho, aur aspirants tak YouTube, Instagram aur WhatsApp se pahuncho. Building, staff ya bada budget nahi chahiye; asli kaam structure aur distribution hai. AllCoaching par aapka branded app aur website, live classes aur ranked test series ke saath, ready milta hai.
+
+Starter yearly Rs 6,999 + har sale par 10% se shuru hai (GST alag, 7 din free trial). Agar aap chahte hain ki platform hi students laaye ya questions khud bana de, to AllCoaching sahi fit nahi hai.
 
 ## Key takeaways
 

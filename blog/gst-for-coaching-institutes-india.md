@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Coaching fees in India attract **18% GST under SAC 999293**, and registration becomes mandatory once aggregate turnover crosses **₹20 lakh** (₹10 lakh in special-category states) — because a coaching centre is not an educational institution under GST law and gets no exemption. The part most institute owners lose money on is not the rate; it is the input tax credit they never claim. **This is general information, not tax advice — consult a chartered accountant.**
+Coaching fees in India attract **18% GST under SAC 999293**, and registration becomes mandatory once aggregate turnover crosses **₹20 lakh** (₹10 lakh in special-category states) — because a coaching centre is not an educational institution under GST law and gets no exemption. The part most institute owners lose money on is not the rate; it is the input tax credit they never claim. **This is general information, not tax advice — consult a chartered accountant.** If you also sell courses online on AllCoaching, its plan fees are billed with 18% GST, which a registered institute can generally claim as input tax credit; the platform does not file your returns or decide whether GST applies to your fees.
 
 ## Key takeaways
 

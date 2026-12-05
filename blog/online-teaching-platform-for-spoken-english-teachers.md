@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-teaching-platform-for-spoken-english-teachers · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 23 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 24 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Every other teaching category in India has an exam. Board students get marks, NEET aspirants get mock scores, CA students get results. Spoken English has nothing — no test, no rank, no external proof. That single absence explains the empty batches, the week-three dropouts, and why good trainers struggle to sell.
+A spoken English trainer needs a platform built around speaking, not video libraries: small live batches where every learner actually talks, a recorded day-one baseline to show progress, cohorts with a fixed start and end, and a place to sell under your own name. AllCoaching covers that with live classes (built-in room, Zoom or YouTube Live), batches with attendance, recorded lessons and PDFs, and checkout on your own website and Android app. A trainer starting out usually takes yearly Starter at ₹6,999 a year plus 10% per sale (plus GST).
+
+If you teach one-to-one and already get paid by UPI, a Zoom account may be all you need; and no platform supplies learners. The deeper problem is that spoken English has no exam, no marks and no rank, which explains the week-three dropouts and why good trainers struggle to sell.
 
 ## Key takeaways
 

@@ -30,7 +30,8 @@
  "audience": "Indian coaching educators and institute owners putting a course website and LMS on their own domain",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "An LMS with a custom domain means your whole teaching business — recorded courses, live classes, PDF notes, test series, student logins and checkout — is served at a web address <strong>you own</strong>. In 2026 connecting one takes <strong>two DNS records</strong> and a few minutes, not a developer and a fortnight. Here is exactly how it works, what every kind of provider actually charges for it, and the one thing a domain will never do for you."
+  "An LMS with a custom domain serves your recorded courses, live classes, PDF notes, test series, student logins and checkout at a web address <strong>you own</strong>, and connecting one takes <strong>two DNS records</strong> and a few minutes, not a developer. AllCoaching includes your own domain on every plan, from ₹6,999 a year plus 10% per sale or ₹3,999 a month at 0% commission (plus GST), alongside a free yourname.allcoaching.in address.",
+  "Below: exactly how the connection works, what each kind of provider charges for it, and the one thing a domain will never do for you. It is an address, not an audience; if you need a free plan, or a platform that brings students to your door, this is not the setup for you."
  ],
  "takeaways": [
   "<strong>Two DNS records do all the work</strong> — a TXT record that proves the domain is yours, and a CNAME that points it at the platform.",

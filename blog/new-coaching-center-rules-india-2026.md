@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-India's coaching rules changed — no guaranteed ranks, no under-16 enrolment, real consequences for misleading ads, and new data duties. The honest reframe: regulation targets deception, not teaching. Here is what changed, and why the transparent educator wins.
+India's 2024 coaching rules ban guaranteed ranks and unverifiable success claims in ads, bar enrolling students under 16, and require transparent fees and refunds; the DPDP Act 2023 adds duties on student data, including verifiable parental consent for minors. The rules target deception, not teaching, and states implement them in their own way, so check your state's version too. AllCoaching does not give legal advice or register your centre, but it supports the honest setup the rules reward.
+
+That means published course prices, test results with rank and percentile you can point to, and a brand of your own, from ₹6,999 a year + 10% per sale (+ GST). Here is what changed, and why the transparent educator wins.
 
 ## Key takeaways
 

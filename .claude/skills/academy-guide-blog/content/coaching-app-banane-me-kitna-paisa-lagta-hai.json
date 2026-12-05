@@ -23,12 +23,13 @@
  "dek": "Coaching app banane me kitna paisa lagta hai? Dev cost sirf shuruaat hai; server, video, app store fees aur updates ka honest breakdown aur teen routes.",
  "category": "Cost Analysis",
  "date_published": "2026-06-09",
- "date_modified": "2026-12-04",
+ "date_modified": "2026-12-05",
  "cover_alt": "Coaching App Banane Me Kitna Paisa Lagta Hai?: cover with the AllCoaching studio app page and a student app screen",
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "Coaching app ka asli kharcha sirf developer ka quote nahi hai: server, video hosting, app store fees, maintenance aur students tak pahunchne ka kharcha bhi judta hai. Teen routes ka honest comparison."
+  "Coaching app banane ka kharcha route par depend karta hai. Custom app me developer ka quote sirf shuruaat hai: server, video hosting, Google Play ka $25 (ek baar), Apple ka $99 (har saal) aur updates ka kharcha upar se judta hai. Ready platform par app, website, hosting aur payments ek plan me aate hain. AllCoaching par 7 din ka free trial (card nahi), phir shuruaat me yearly Starter ₹6,999 + 10% per sale sabse kam padta hai, ya monthly ₹3,999 se 0% commission (GST alag); iOS app sirf Growth aur Pro par, 30 din baad.",
+  "Agar aapko app ka code apne paas chahiye ya app kabhi doosre platform par le jaana hai, to custom build hi raasta hai: studio me bana app sirf AllCoaching ke saath chalta hai. Aur students laane ka kharcha har route me aapka hi hai."
  ],
  "takeaways": [
   "<strong>Teen raste hain:</strong> freelancer ya agency se custom app, ek ready platform, ya dono ka mix.",

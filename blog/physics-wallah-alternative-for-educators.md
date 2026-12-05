@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-For a teacher, the real alternative to Physics Wallah is not another company to join but an academy of your own: a website on your own domain and your own Android app (iOS app on Growth and Pro, after 30 days), which you build yourself and can often run alongside a teaching role, if your contract allows it. Physics Wallah (PW) is a coaching brand for JEE, NEET and classes 6–12 that hires faculty. It is not software a teacher subscribes to, so the comparison is between three paths: teach for PW, build your own academy, or do both.
+For a teacher, the real alternative to Physics Wallah is not another company to join but an academy of your own: a website on your own domain and your own Android app (iOS app on Growth and Pro, after 30 days), which you build yourself and can often run alongside a teaching role, if your contract allows it. Physics Wallah (PW) is a coaching brand for JEE, NEET and classes 6–12 that hires faculty. It is not software a teacher subscribes to, so the comparison is between three paths: teach for PW, build your own academy, or do both. We are AllCoaching, and we sell the software for the second path, so read this knowing who wrote it.
 
-Teaching for a big brand has real advantages. It brings students you did not have to find, a set syllabus and batch structure, a team around you and, where it is offered, a regular payout. Your own academy brings something different: a name, a student list and a price that stay with you. Neither is right for everyone.
+Teaching for a big brand has real advantages. It brings students you did not have to find, a set syllabus and batch structure, a team around you and, where it is offered, a regular payout. Your own academy brings something different: a name, a student list and a price that stay with you; on AllCoaching it starts at ₹6,999 a year plus 10% per sale (+ GST), after a 7-day free trial. If you want students handed to you and a regular payout from the first month, teaching for a brand is the better choice.
 
-We are AllCoaching, and we sell the software for the second path, so read this knowing who wrote it. To keep it fair, we only state what PW and the other brands publish on their own websites, checked on 24 Oct 2026, and we say plainly where staying with a big brand is the better choice.
+To keep it fair, we only state what PW and the other brands publish on their own websites, checked on 24 Oct 2026, and we say plainly where staying with a big brand is the better choice.
 
 ## Key takeaways
 

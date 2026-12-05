@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Digital marketing for a coaching institute works when every channel points to one place you own: an academy website on your own domain with a clear course page, a free demo class and UPI checkout, measured by paid enrolments rather than likes. Build that foundation first, add two organic channels you can keep up every week, and use paid ads only once you can see what each enrolment costs.
+Digital marketing for a coaching institute works when every channel points to one place you own: an academy website on your own domain with a clear course page, a free demo class and UPI checkout, measured by paid enrolments rather than likes. Build that foundation first, add two organic channels you can keep up every week, and use paid ads only once you can see what each enrolment costs. AllCoaching can be that owned place, though it is somewhere to send traffic, not a source of it.
 
-You might run a NEET and JEE centre in Kota, teach SSC maths in Hindi from Patna, prepare UPSC aspirants online, or sell spoken English, yoga or music classes across India. The channels are the same for all of you; the order is not. This guide maps every channel, shows which to start with for an offline centre, an online exam batch and a skill course, and links to the deeper guide for each one.
+It gives you an academy website on your domain with course pages, UPI checkout and Meta Pixel and Google Tag Manager, from ₹6,999 a year + 10% per sale or ₹3,999 a month at 0% commission, plus GST. If you want someone to run your ads and posts, hire an agency and point its work at your own site. This guide maps every channel and which to start with for an offline centre, an online exam batch and a skill course.
 
 Every Google, YouTube and Meta rule below comes from the platform's own help pages, checked in October 2026 and linked in Sources. Example budgets and results are labelled illustrative.
 

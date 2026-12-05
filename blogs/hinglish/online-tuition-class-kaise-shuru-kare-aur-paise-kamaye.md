@@ -12,13 +12,15 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Online tuition shuru karna aasaan hai, mushkil hai pehle 10 paying students laana aur trust banana. Yeh beginner-friendly guide batati hai: bina investment online tuition kaise shuru kare, kya chahiye, kitni fees rakhe, paise kamaane ke 5 tarike, aur students bina ad budget kaise laaye.
+Online tuition shuru karne ke liye ek subject aur class chuniye, phone ya laptop aur internet se live batch chalaiye, pehle 3-5 students apne circle se laaiye, free demo dijiye aur fees UPI se lijiye. Paise paanch tarikon se aate hain: monthly batch fee, recorded course, test series, notes PDF aur 1-on-1 mentorship. Jab aap apne naam ka app aur website chahte hain, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru kar sakte hain (GST alag).
+
+Agar abhi sirf 2-4 bachche padhate hain, to WhatsApp aur UPI kaafi hai, platform ki zaroorat nahi. Aur koi bhi platform students laakar nahi deta; pehle students aapki mehnat se aayenge.
 
 ## Key takeaways
 
 - **Online tuition class bina investment shuru ho sakti hai.** Sirf ek subject me expertise, smartphone ya laptop, aur internet chahiye. AllCoaching par kuch clicks me branded studio set hota hai, bina coding, plan Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%) se.
 - **Paise kamaane ke 5 models hain:** monthly live batch fee, ek baar wala recorded course, test series, notes PDF, aur premium 1-on-1 mentorship. Beginner ek model se shuru karke baaki add karta hai.
-- **Beginner fees ranges:** monthly batch usually Rs 300-1,500, full course Rs 999-4,999, subject aur level par depend. School subjects ki fees competitive exams se kam hoti hai.
+- **Beginner fees ranges (illustrative):** monthly batch usually Rs 300-1,500, full course Rs 999-4,999, subject aur level par depend. School subjects ki fees competitive exams se kam hoti hai.
 - **Sabse bada bottleneck students hain, content nahi.** Pehle 3-5 students apne circle se, phir free demo, YouTube aur referrals se; AllCoaching marketplace listing ek extra hai, guarantee nahi.
 - **Educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai.** Student ne pay kiya, paisa Razorpay settlement se (aam taur par T+2) aapke bank account me.
 - **Consistent income 2-3 batches ke baad build hoti hai** jab reviews aur word-of-mouth chalte hain. Retention (students ka bane rehna) long-term earning ki asli chaabi hai.
@@ -200,7 +202,7 @@ Paanch tarike hain: monthly live batch fee, ek baar wala recorded course, test s
 
 **Online tuition ki fees kitni rakhe?**
 
-Beginner ke liye monthly batch fee usually Rs 300-1,500 aur full-course price Rs 999-4,999 ke beech rehti hai, subject aur level par depend karta hai. School subjects ki fees competitive exam coaching se kam hoti hai. Shuru me launch discount dena initial reviews aur momentum banata hai; results aane par fees badhaa sakte hain.
+Example ke taur par (illustrative range), beginner ke liye monthly batch fee usually Rs 300-1,500 aur full-course price Rs 999-4,999 ke beech rehti hai, subject aur level par depend karta hai. School subjects ki fees competitive exam coaching se kam hoti hai. Shuru me launch discount dena initial reviews aur momentum banata hai; results aane par fees badhaa sakte hain.
 
 **Online tuition padhane ke liye kya chahiye?**
 
@@ -228,7 +230,7 @@ Haan. Starter plan par bhi studio white-labeled hai: aapka naam, logo, colors st
 
 **Online tuition se paisa kab tak aana shuru hota hai?**
 
-Jaise hi pehla student paid batch ya course join karta hai, payment aapke bank account me 90% credit ho jaata hai. Bahut se beginners pehle mahine me hi apna first earning dekh lete hain. Consistent income usually 2-3 batches ke baad build hoti hai jab reviews aur word-of-mouth chalna shuru karta hai.
+Jaise hi pehla student paid batch ya course join karta hai, payment Razorpay settlement se (aam taur par T+2) aapke bank account me aata hai: monthly plans par 100%, yearly Starter par 10% platform fee ke baad 90%. Pehli earning pehle mahine me bhi aa sakti hai. Consistent income usually 2-3 batches ke baad build hoti hai jab reviews aur word-of-mouth chalna shuru karta hai.
 
 ## Sources
 

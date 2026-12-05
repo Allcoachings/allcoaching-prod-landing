@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Online home tuition shuru karne ka asli sawal yeh nahi hai ki "mujhe padhana aata hai ya nahi", agar aap already tuition padhate hain to woh aapke paas hai. Asli kaam structure, reach aur payment automation hai: apne mohalle se nikal kar kisi bhi sheher ke students tak kaise pahunchein, fees chasing kaise band karein, bina apna teaching style badle. Yeh honest Hinglish guide ghar se ek branded app par online home tuition shuru karne ka poora roadmap deti hai, live batches, board-pattern practice aur doubt-solving ke saath.
+Online home tuition shuru karne ke liye ek class aur board chuniye, live batch ka fixed time rakhiye, har chapter ke baad board-pattern test dijiye, doubts ke liye alag slot rakhiye, aur fees ek link se lijiye jahan pay karte hi access mil jaaye. Aapka teaching style wahi rehta hai; badalta hai reach, structure aur fees ka tareeka. AllCoaching par live classes, tests aur PDF notes aapke apne app aur website par chalte hain; shuruaat ke liye yearly Starter, ₹6,999 saal + har sale par 10% (GST alag).
+
+Sirf ek-do bachchon ke liye Google Meet aur UPI kaafi hai. Aur agar timetable, transport, payroll wala school ERP chahiye, ya platform se students milne ki ummeed hai, to AllCoaching sahi fit nahi hai.
 
 ## Key takeaways
 

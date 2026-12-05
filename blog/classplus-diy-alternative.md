@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Classplus DIY is the self-serve entry point to Classplus: a sign-up and login page at classplusapp.com/diy, headed "Setup your website in couple of clicks", which Classplus's own blog menu labels "Create your own App". Behind it is Classplus's coaching app and website product, which its pricing page lists at ₹29,999 for one year. If you only want to log in, the page is classplusapp.com/diy/login.
+Classplus DIY is the self-serve entry point to Classplus: a sign-up and login page at classplusapp.com/diy, headed "Setup your website in couple of clicks", which Classplus's own blog menu labels "Create your own App". Behind it is Classplus's coaching app and website product, which its pricing page lists at ₹29,999 for one year. If you only want to log in, the page is classplusapp.com/diy/login. If you want a self-serve alternative, AllCoaching is the one we make.
 
-You probably searched for it after a YouTube ad or a friend's recommendation. You teach SSC maths or NEET biology, or you run a spoken English batch, and you want an app with your name on it without hiring a developer. "DIY" sounds like exactly that. The useful question is what the do-it-yourself part covers, and what still depends on someone else.
+It gives you your own website and domain, your own Android app on your own Play Console account, from ₹6,999 a year plus 10% per sale, or ₹3,999 a month at 0% commission, plus GST, after a 7-day free trial. If you want a team to build and run the app for you, or a platform that markets you to students, it is not the fit.
 
-This guide reads Classplus's own pages, quotes them, marks what they leave unstated, and then lists what to check in any self-serve coaching app: own app or shared app, whose developer account, your domain, fees, data export and switching. If you are already comparing several platforms, our [Classplus alternatives guide](https://allcoaching.in/blog/classplus-alternative-for-coaching-institutes) covers six of them.
+This guide quotes Classplus's own pages, marks what they leave unstated, and lists what to check in any self-serve coaching app. Comparing several platforms? Our [Classplus alternatives guide](https://allcoaching.in/blog/classplus-alternative-for-coaching-institutes) covers six of them.
 
 ## Key takeaways
 

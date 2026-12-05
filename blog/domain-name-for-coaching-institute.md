@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To get a domain name for your coaching institute, shortlist a few short names that are easy to say, check them for hyphens, numbers and trademarks, buy the best one in your own name from any registrar, switch on privacy and auto-renew, then add the DNS records your academy platform shows you. A typical.in or.com costs about ₹600–1,200 a year. Most of the work is choosing the name; the technical part is a few copied records.
+To get a domain name for your coaching institute, shortlist a few short names that are easy to say, check them for hyphens, numbers and trademarks, buy the best one in your own name from any registrar, switch on privacy and auto-renew, then add the DNS records your academy platform shows you. A typical.in or.com costs about ₹600–1,200 a year. Most of the work is choosing the name; the technical part is a few copied records. If your academy runs on AllCoaching, connecting the domain is free on every plan and HTTPS is switched on for you.
 
-Maybe you run a NEET biology batch in Patna and students know you as "Sharma Sir", or you teach spoken English to working adults over Zoom. Your course link today is a long platform address or a WhatsApp forward. A name like sharmabiology.in is something a parent can hear once on a phone call and type correctly.
+Plans start at ₹6,999 a year plus 10% per sale, after a 7-day free trial. You still buy the domain yourself, in your own name. If you only want a one-page brochure site with no courses to sell, a simple website builder fits better.
 
-This guide covers the practical side: choosing the name, choosing the ending, buying it safely, keeping it renewed, understanding A, CNAME and TXT records, and connecting it to your academy. If you are still deciding whether your academy should live on its own domain at all, read [why an LMS with a custom domain matters](https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india) first, then come back here.
+This guide covers choosing the name and ending, buying it safely, keeping it renewed, the A, CNAME and TXT records, and connecting it to your academy. If you are still deciding whether your academy should live on its own domain at all, read [why an LMS with a custom domain matters](https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india) first, then come back here.
 
 ## Key takeaways
 

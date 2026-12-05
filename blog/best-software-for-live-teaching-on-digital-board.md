@@ -12,14 +12,16 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Almost every guide to this answers the wrong question. The software matters far less than one fact about your audience: they are watching on a six-inch phone, not your monitor. Get that right and free tools are enough. Get it wrong and no purchase will save the class.
+For most teachers the best software for live teaching on a digital board is free: OpenBoard (or any whiteboard you like) to write, your class platform to broadcast, and a PDF export for the notes. What decides the class is not the software but one fact about your audience: they watch on a six-inch phone, not your monitor, so write bigger and put fewer lines on each board. AllCoaching is not a whiteboard app; it fits once you want to run those live classes for a paid batch and publish each board as notes.
+
+Plans run from ₹6,999 a year on Starter (+10% per sale) or ₹3,999 a month at 0% commission. If you only teach a few students for free, the free stack alone is enough.
 
 ## Key takeaways
 
 - **The free stack is enough** — OpenBoard for writing, your class platform for delivery, PDF export for notes. Paid software rarely fixes what is actually broken.
 - **Calibrate for a six-inch phone, not your monitor** — thicker strokes, larger text, and roughly 6–8 lines per board before turning the page.
 - **Google Jamboard is discontinued** — app and hardware both. Do not build a workflow on it; prefer tools you can export from.
-- **An interactive flat panel does not improve an online class** — a ₹2,500–₹4,500 pen tablet produces the same output on the student's screen.
+- **An interactive flat panel does not improve an online class** — an entry-level pen tablet (check current prices) produces the same output on the student's screen.
 - **Every board is a PDF page you could sell** — most teachers erase their entire year of teaching output instead of publishing it as chapter-wise notes.
 - **On AllCoaching the studio starts at ₹3,999 a month or ₹6,999 a year** — live classes, board notes published to a batch, no setup fee, 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
 

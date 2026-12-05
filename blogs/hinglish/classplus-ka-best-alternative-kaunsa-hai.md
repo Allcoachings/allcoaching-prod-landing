@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Classplus ka best alternative is baat par depend karta hai ki aap badalna kya chahte ho: kamaane se pehle diya jaane wala paisa, app aur website par aapka kitna control hai, ya aap kis tarah ki teaching karte ho. Agar aapko apni website aur apna app chahiye, sab bina sales call ke khud banana hai, aur monthly plan par 0% commission chahiye (har sale ka 100% aapka), to AllCoaching sabse close fit hai. Test-series wali academy ke liye Learnyst strong hai. Jiske paas pehle se YouTube ya Instagram audience hai, uske liye Graphy bana hai. Aur agar aapka institute saal ka lagbhag ₹2.3 lakh se zyada bech raha hai, to Classplus par hi rehna kaagaz par sasta pad sakta hai.
+Classplus ka best alternative is baat par depend karta hai ki aap badalna kya chahte ho: kamaane se pehle diya jaane wala paisa, app aur website par aapka kitna control hai, ya aap kis tarah ki teaching karte ho. Agar aapko apni website aur apna app chahiye, sab bina sales call ke khud banana hai, to AllCoaching sabse close fit hai: shuruaat mein yearly Starter (₹6,999 saal + har sale par 10%), aur mahine ki sales lagbhag ₹39,000 se upar jaaye to ₹3,999/mahina wala monthly Starter, 0% commission par; GST alag. Test-series wali academy ke liye Learnyst strong hai, aur jiske paas pehle se YouTube ya Instagram audience hai, uske liye Graphy bana hai.
 
-Hum AllCoaching hain, to yeh dhyaan mein rakh kar padhiye ki yeh guide kisne likhi hai. Fair rakhne ke liye har competitor ka price usi company ki website se liya hai, link aur check karne ki date ke saath, aur jahan doosra platform humse behtar fit hai, wahan seedha bola hai.
+Agar aap kabhi kuch pay nahi karna chahte, ya aapko koi team chahiye jo app bana kar aapke liye chalaye, to AllCoaching sahi fit nahi hai. Aur agar aapka institute saal ka lagbhag ₹2.3 lakh se zyada bech raha hai, to Classplus par hi rehna kaagaz par sasta pad sakta hai.
 
-Classplus ab apni website par price dikhata hai: ₹29,999 ek saal ke liye aur ₹39,999 do saal ke liye. Us page par GST, aapki sales par koi fee, ya renewal price nahi likha. Kuch bhi compare karne se pehle yahi teen sawaal poochhiye.
+Hum AllCoaching hain, to yeh dhyaan mein rakh kar padhiye. Har competitor ka price usi company ki website se liya hai, link aur date ke saath; Classplus apni website par ₹29,999 ek saal aur ₹39,999 do saal ke liye dikhata hai; GST, sales fee aur renewal price us page par nahi likha.
 
 ## Key takeaways
 

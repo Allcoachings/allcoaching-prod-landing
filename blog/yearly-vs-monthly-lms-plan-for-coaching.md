@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-If your coaching sells about ₹30,000 of courses a month, take the yearly plan with a fee, not the monthly plan at 0%: on AllCoaching that is Growth yearly at ₹12,999 a year + 7.5% per sale, which comes to about ₹39,999 for the year, against ₹47,988 for twelve months of Starter monthly. It costs ₹7,989 less over the year, and it includes your own iOS app after 30 days. Monthly at 0% becomes the lower-cost choice only when your course sales pass about ₹39,000 a month.
+If your coaching sells about ₹30,000 of courses a month, take the yearly plan with a fee, not the monthly plan at 0%: on AllCoaching that is Growth yearly at ₹12,999 a year + 7.5% per sale, which comes to about ₹39,999 for the year, against ₹47,988 for twelve months of Starter monthly. It costs ₹7,989 less over the year, and it includes your own iOS app after 30 days. Monthly at 0% becomes the lower-cost choice only when your course sales pass about ₹39,000 a month. Both are paid plans after a 7-day free trial; if you need a tool that stays free, AllCoaching is not the fit.
 
 You have already decided to get your own LMS, with a website and an app in your academy's name. Now you are stuck on the plan screen. One option has a small price and takes a percentage of every sale. The other has a bigger price and takes nothing. "0% commission" sounds like the obvious winner, and for many educators it is the more expensive choice.
 

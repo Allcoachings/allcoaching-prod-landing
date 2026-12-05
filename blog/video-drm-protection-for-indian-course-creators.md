@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/video-drm-protection-for-indian-course-creators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 20 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Video DRM protection for Indian course creators is a spectrum, not a switch: true hardware DRM is enterprise-grade and costly, it still cannot stop a second camera, and most educators are better served by a practical, layered stack — plus the one defence piracy cannot beat: a legit course so affordable and alive that copying is not worth it. This guide explains what video DRM really is, how piracy actually happens in India, and what protection you actually need.
+Most Indian course creators do not need enterprise hardware DRM. Video DRM is a spectrum, not a switch: piracy here is mostly shared logins, screen recording and Telegram leaks, and no DRM stops a second camera, so a layered stack works better — streaming behind a student login, a visible watermark, device limits and fast takedowns, plus a course priced and updated so that a copy is not worth it. AllCoaching gives every plan a DRM player and watermarks, with videos streamed inside your academy rather than handed out as files.
+
+Plans start from ₹6,999 a year plus 10% per sale (plus GST). If a client contract requires specific Widevine or FairPlay licensing, confirm that in writing with any vendor, us included, before you sign.
 
 ## Key takeaways
 

@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-If you are looking for a Spayee alternative, know first that spayee.com now redirects to Graphy, so former Spayee users are effectively on Graphy today; if you are looking for a Learnyst alternative, the right choice depends on whether you need Learnyst's test engine and content protection or want your own website and app at a lower fixed cost. For an educator who wants a website on their own domain and their own Android app (iOS app on Growth and Pro, after 30 days), set up without a sales call, AllCoaching is the closest fit. For test-heavy academies that need DRM video protection, staying on Learnyst or looking at Testpress makes sense.
+If you are looking for a Spayee alternative, know first that spayee.com now redirects to Graphy, so former Spayee users are effectively on Graphy today; if you are looking for a Learnyst alternative, the right choice depends on whether you need Learnyst's test engine and content protection or want your own website and app at a lower fixed cost. For an educator who wants a website on their own domain and their own Android app (iOS app on Growth and Pro, after 30 days), set up without a sales call, AllCoaching is the closest fit; most new academies start on Starter yearly at ₹6,999 a year plus 10% per sale (+ GST), after a 7-day free trial. For test-heavy academies that need DRM video protection, staying on Learnyst or looking at Testpress makes sense.
 
 We are AllCoaching, so read this knowing who wrote it. Every competitor price below comes from that company's own website, with the link and the date we checked it (24 Oct 2026), and we say where another platform fits better than ours.
 

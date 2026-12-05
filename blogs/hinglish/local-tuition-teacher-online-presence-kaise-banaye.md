@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Ek local tuition teacher apni online presence aise banata hai ki ek ajnabi student use khud dhoondh le, reviews se bharosa kare, aur fees bhi de — sirf Instagram account khol lena kaafi nahi. Yeh digital-literacy guide aapko offline se online le jaane ka step-by-step playbook deti hai: Google Business Profile, WhatsApp, reviews aur ek discoverable studio.
+Local tuition teacher ki online presence teen cheezon se banti hai: reviews wala ek verified Google Business Profile, ek WhatsApp Business number, aur ek page jaha parent fees aur batch dekh kar seedha enroll kar sake. Sirf Instagram account kholna presence nahi hai; asli presence tab hai jab ek ajnabi parent aapko "tuition near me" me dhoondh le aur bharosa kare. Google profile aur WhatsApp free hain. Enroll aur payment wala page aur apna app chahiye to AllCoaching Rs 6,999 saal + 10% per sale se deta hai, 7 din free trial ke saath. Yeh aapke liye students nahi laata aur reviews nahi likhwata; batch pehle se bhari hai aur online fees nahi leni, to abhi sirf Google profile kaafi hai.
 
 ## Key takeaways
 
@@ -21,7 +21,7 @@ Ek local tuition teacher apni online presence aise banata hai ki ek ajnabi stude
 - **Online presence ke 6 building blocks:** Google Business Profile, WhatsApp Business, ek branded aur enrollable studio, short-video content, reviews, aur extra ke roop me ek marketplace listing.
 - **Sirf social accounts se naye students nahi aate.** Woh tab kaam karte hain jab presence discoverable (Google search aur apne channels) aur enrollable (fees plus classes ek jagah) ho.
 - **AllCoaching par branded studio aur payments ki suvidha Rs 6,999/year (Starter plan) se milti hai** — monthly plans par 0% commission (100% aapka), yearly Starter par 10% fee per sale (90% aapka). Yeh offline ko replace nahi, multiply karti hai.
-- **"Free" DIY presence ka hidden cost Rs 10,000-50,000+ per saal tak ja sakta hai:** alag-alag website, ads aur agency ka kharcha plus khud-marketing; integrated marketplace listing ek extra channel hai, guarantee nahi.
+- **"Free" DIY presence ka hidden cost (udaharan ke liye, andaza) Rs 10,000-50,000+ per saal tak ja sakta hai:** alag-alag website, ads aur agency ka kharcha plus khud-marketing; integrated marketplace listing ek extra channel hai, guarantee nahi.
 
 ## Asli sawal account nahi, dhoonde jaana hai.
 
@@ -211,7 +211,7 @@ Aapko offline band karne ki zaroorat nahi, best tareeka hybrid hai. Apne current
 
 **Online presence banane me kitna kharcha aata hai?**
 
-Bahut kam, agar sahi tareeke se karein. Google Business Profile, WhatsApp Business aur social accounts free hain. Ek DIY website (domain Rs 800-1,500 per saal, hosting, payment plugin) Rs 10,000-50,000+ per saal tak ja sakti hai. AllCoaching par branded studio, payments aur marketplace listing ka plan Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10% fee per sale) se hai.
+Bahut kam, agar sahi tareeke se karein. Google Business Profile, WhatsApp Business aur social accounts free hain. Ek DIY website me domain, hosting aur payment plugin ka saalana kharcha alag se lagta hai; apne domain aur hosting provider ka current rate check kar lein. AllCoaching par branded studio, payments aur marketplace listing ka plan Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10% fee per sale) se hai.
 
 **Bina website ke online presence ban sakti hai?**
 

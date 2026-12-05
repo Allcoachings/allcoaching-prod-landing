@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/how-to-optimize-coaching-website-for-ai-agents · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 7 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 8 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Generative Engine Optimization · Structured Data · Entity Authority · Answer Engines
+To get a coaching website cited by ChatGPT, Gemini, Perplexity and Google's AI answers, write pages that answer one student's or parent's question in the first lines, add structured data that matches the visible text, keep your academy's name and details identical everywhere, allow the AI crawlers in robots.txt, publish an llms.txt, and show a named author and fresh dates. Nothing guarantees a citation, and anyone selling a guaranteed AI rank is overstating it. If your academy runs on AllCoaching, you get your own website on your own domain with a page builder, blog, and Google Analytics and Tag Manager plugins.
+
+Plans start from ₹6,999 a year plus 10% per sale. AllCoaching does not write the pages, earn the mentions or promise AI visibility; that work stays with you.
 
 ## Key takeaways
 

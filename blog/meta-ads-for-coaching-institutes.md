@@ -12,11 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Meta ads for a coaching institute work when four things line up: an objective that matches the result you want (usually Sales or Leads), an audience that fits the course, a reel that teaches something real, and a course page on your own domain where Meta Pixel can see the enrolment. Get those four right and Facebook and Instagram become a predictable way to fill a batch. Miss one and you pay for likes, chats and form fills that never become fees.
+Meta ads for a coaching institute work when four things line up: an objective that matches the result you want (usually Sales or Leads), an audience that fits the course, a reel that teaches something real, and a course page on your own domain where Meta Pixel can see the enrolment. Get those right and Facebook and Instagram become a predictable way to fill a batch. AllCoaching can be that course page, on your own domain with UPI checkout, from ₹6,999 a year + 10% per sale (+ GST).
 
-You might teach NEET biology to droppers in Kota, run an SSC maths batch in Hindi from Patna, or sell a spoken English course to working adults across India. The setup is different for each, and this guide shows both kinds: deadline-driven exam batches and evergreen skill courses.
-
-Every Meta fact below comes from the Meta Business Help Centre, checked in October 2026 and linked in Sources. Example budgets and results are labelled illustrative.
+Neither Meta nor AllCoaching can promise enrolments. If you have no course page yet, or cannot test a small budget for a few weeks, start with organic reels and WhatsApp first. Every Meta fact below comes from the Meta Business Help Centre, checked in October 2026 and linked in Sources; example budgets and results are labelled illustrative.
 
 ## Key takeaways
 

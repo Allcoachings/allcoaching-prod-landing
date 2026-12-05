@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A defence exam coach who wants to sell their own courses online needs a practice built for both halves of the exam under their own brand: a written test engine with ranks, and a live SSB-preparation layer that cannot be pre-recorded. On AllCoaching that is included from ₹3,999/mo or ₹6,999/yr — 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keep 90% or 100%.
+A defence exam coach selling online needs an app that covers both halves of the exam under their own brand: a written test engine with negative marking, a timer and all-India rank for NDA, CDS and AFCAT papers, and live classes for the SSB layer, because psych-test practice, group discussions and mock interviews cannot be pre-recorded. AllCoaching includes both on every plan. A coach starting out usually picks yearly Starter at ₹6,999 a year plus 10% per sale; once sales pass about ₹39,000 a month, monthly Starter at ₹3,999 with 0% commission costs less (plus GST).
+
+It does not come with a ready-made question bank or write questions for you, and it will not bring aspirants: you set the papers and bring the first batch.
 
 ## Key takeaways
 

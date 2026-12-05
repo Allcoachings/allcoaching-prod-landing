@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To move a paid coaching batch from a WhatsApp group to your own online academy, list every tool the batch uses today, set up the academy, upload your old lessons and notes as one organised course, add UPI and card checkout, announce a switch-over date to your students with a clear message, keep the WhatsApp group only for announcements, and personally follow up with anyone who has not moved. Done in that order, most batches move in two to four weeks without losing students.
+To move a paid coaching batch from a WhatsApp group to your own online academy, list every tool the batch uses today, set up the academy, upload your old lessons and notes as one organised course, add UPI and card checkout, announce a switch-over date to your students with a clear message, keep the WhatsApp group only for announcements, and personally follow up with anyone who has not moved. Done in that order, most batches move in two to four weeks without losing students. AllCoaching covers the academy part, from Starter yearly at ₹6,999 + 10% per sale after a 7-day free trial; if your group is small and free and you collect no fees, WhatsApp alone is still enough.
 
 Perhaps this is your week. Admissions come through a Google Form. Fees arrive on UPI and the proof arrives as a screenshot in your personal chat. The Zoom link goes into the group every evening. Notes sit in a Drive folder that three people have edit access to. A new student joins in the third month and asks for everything from the first two. None of this is wrong; it is how a huge number of Indian educators started teaching online, because WhatsApp is where students already are.
 

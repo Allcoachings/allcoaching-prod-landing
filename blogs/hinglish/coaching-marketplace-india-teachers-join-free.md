@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/hinglish/coaching-marketplace-india-teachers-join-free · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 10 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 10 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Coaching marketplace par listing se students mil sakte hain? Honest jawab: listing ek extra channel hai. Apni academy, apna app aur marketplace listing ek saath — price, fee aur kya expect karein, sab saaf.
+Coaching marketplace par listing se kuch naye students mil sakte hain, par guarantee nahi: listing ek extra darwaza hai, main students aapke YouTube, WhatsApp, Instagram aur offline batch se hi aayenge. AllCoaching par listing alag se join nahi karni padti; har plan me aapki apni website aur Android app ke saath included hai.
+
+AllCoaching free nahi hai. 7 din ka free trial (card nahi), phir naye teacher ke liye yearly Starter ₹6,999/saal + har sale par 10%, ya monthly ₹3,999 se 0% commission, GST alag. Agar aap sirf free listing chahte ho, ya chahte ho ki platform hi students laa kar de, to yeh aapke liye sahi nahi hai.
 
 ## Key takeaways
 
@@ -20,7 +22,7 @@ Coaching marketplace par listing se students mil sakte hain? Honest jawab: listi
 - **AllCoaching par marketplace listing alag se join nahi hoti** — har plan me included hai, aapki apni academy (website + app) ke saath.
 - **AllCoaching free nahi hai.** 7 din free trial (card nahi), phir yearly Starter ₹6,999/saal + 10% fee per sale, ya monthly ₹3,999 se 0% commission (GST alag).
 - **Big EdTech par padhane me reach milti hai, par students platform ke rehte hain** aur terms platform tay karta hai.
-- **Apni academy me brand, price aur student data aapke paas rehte hain.** Plan chalte hue data kabhi bhi export kar sakte ho; band karne par 30 din tak.
+- **Apni academy me brand, price aur student data aapke paas rehte hain.** Plan chalte hue transactions, ranks aur attendance ki CSV export kar sakte ho; band karne par 30 din tak export ka time milta hai.
 - **Specific niche aur saaf listing** (subject, exam, bhasha) marketplace aur Google dono me dikhne me madad karti hai.
 
 ## "Free coaching app kaise banayein?" — sahi sawaal kya hai.

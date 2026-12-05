@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**None of the coaching platforms we checked gives you a full paid stack (your own app, website, live classes, tests and payments) free for good, but you can start without paying upfront.** AllCoaching gives a 7-day free trial with no card, Edmingle a 7-day free start, Exly's Starter plan and TagMango's Basic plan charge no fixed fee and take a commission on sales instead, and free tools such as YouTube Live, Google Forms and WhatsApp cover the basics if you stitch them together.
+**None of the coaching platforms we checked gives you a full paid stack (your own app, website, live classes, tests and payments) free for good, but you can start without paying upfront.** AllCoaching gives a 7-day free trial with no card, Edmingle a 7-day free start, Exly's Starter plan and TagMango's Basic plan charge no fixed fee and take a commission on sales instead, and free tools such as YouTube Live, Google Forms and WhatsApp cover the basics if you stitch them together. If you need a plan that stays free for good, AllCoaching is not it; it fits an educator ready to pay once the trial shows the academy works.
 
 Teachmint itself does not list prices. Its website, as it loaded for us on 24 Oct 2026, leads with Teachmint X, an AI classroom device, and asks you to book a demo. Its India pages did not load from our connection, so an India price list cannot be ruled out. Ask Teachmint directly what its paid plan costs.
 

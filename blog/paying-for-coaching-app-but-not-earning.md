@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-If your coaching app has charged you more than it earned you for three months or longer, cancel at the next renewal — because a fee that arrives before your income makes every slow month a pure loss. But cancelling the subscription is not quitting online teaching. Here is the honest math, and the move.
+If your coaching app has charged you more than it earned you for three months or longer, cancel at the next renewal — because a fee that arrives before your income makes every slow month a pure loss. Cancelling is not quitting online teaching: move to a plan that earns mainly when you do. On AllCoaching, yearly Starter is ₹6,999 a year plus 10% of each sale (plus GST), so a month with no sales adds no platform fee; above about ₹39,000 of sales a month, the ₹3,999 monthly plan at 0% commission costs less.
+
+If you have sold almost nothing in those months, a cheaper platform will not fix it; the gap is reach, and this guide covers that too. Here is the honest math, and the move.
 
 ## Key takeaways
 

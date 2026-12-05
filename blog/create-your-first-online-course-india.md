@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To create an online course in India, choose one clear outcome for one group of students, split the syllabus into modules of 5–15 minute lessons, record them on your phone with a clip-on mic, add PDF notes and a test to every module, offer one free demo lesson, and test the whole course with 5–10 students before you sell it. You do not need a studio, an editor or a developer to do any of this.
+To create an online course in India, choose one clear outcome for one group of students, split the syllabus into modules of 5–15 minute lessons, record them on your phone with a clip-on mic, add PDF notes and a test to every module, offer one free demo lesson, and test the whole course with 5–10 students before you sell it. You do not need a studio, an editor or a developer to do any of this. When it is ready to sell, AllCoaching keeps the videos, PDFs and tests together in your own academy, on your own website and Android app.
 
-Maybe you teach NEET biology to a batch of thirty in Kota or Patna and want students from other cities to learn from you. Maybe you teach SSC maths in Hindi on YouTube, spoken English to working adults on Zoom, yoga to a morning group, or classical vocal music on weekends. You already know how to teach. What feels new is turning that teaching into a course: something a student can buy, open on a phone and finish without you in the room.
+A first course usually starts on yearly Starter at ₹6,999 a year plus 10% per sale (plus GST), after a 7-day free trial. If you only want to share a few free lessons with your current batch, a YouTube playlist or WhatsApp group is enough, and you do not need a paid platform yet.
 
-This guide covers the whole build, in order: picking the topic and outcome, structuring modules and lessons, choosing between video, PDF, tests and live classes, a recording setup on a budget, teaching on camera, editing with free tools, Hindi and regional medium with captions, the free demo lesson, uploading and organising everything in your academy, the pilot batch and how to keep the course up to date. If you have not set up an academy yet, read [how to start an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps) alongside this; that guide covers sign-up, domain and payments, and this one goes deep on the course itself.
+If you have not set up an academy yet, read [how to start an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps) alongside this; that guide covers sign-up, domain and payments.
 
 ## Key takeaways
 

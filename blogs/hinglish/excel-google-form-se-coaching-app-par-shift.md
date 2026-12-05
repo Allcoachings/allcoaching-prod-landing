@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Excel aur Google Form se coaching chalana ek duct-tape stack hai: Sheet me fees, Form se admission, Drive me notes, aur sab kuch beech me aapka manual kaam. Yeh honest Hinglish guide batati hai ki us scattered system ko ek branded app par kaise shift karein, jaha enrollment, payment aur access ek hi automatic flow ban jaate hain, aur aapka data dobara enter kiye bina migrate ho jaata hai.
+Excel aur Google Form se app par shift karne ka tareeka simple hai: pehle student list ek saaf sheet me laaiye (naam, phone, batch, fees), phir use coaching app par bulk import kijiye, ek batch pehle shift kijiye, aur naye admission sirf app ke payment link se lijiye. Kuch hafte dono saath chalaiye, phir sheet band. AllCoaching par bulk student import hai, aur enrollment, payment aur course access ek hi flow me hote hain. Shuruaat Starter yearly se: Rs 6,999 saal + har sale par 10%, ya Rs 3,999 mahina 0% commission par (+ GST), 7 din free trial ke baad. Agar fees sab cash me aati hai aur aap online kuch nahi bechte, to abhi sheet hi kaafi hai; aur school ERP (timetable, transport, payroll) chahiye to yeh woh tool nahi hai.
 
 ## Key takeaways
 

@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The best Kajabi alternative in India is the one that fits how your students pay and how much of the academy you want to own: for an educator who wants a website on their own domain, their own Android app (iOS app on Growth and Pro, after 30 days) and UPI checkout in rupees, set up without a sales call, AllCoaching is the closest fit. Exly and TagMango suit coaches who sell sessions, memberships and webinars with built-in automation. Graphy suits creators selling to an audience they already have. And Kajabi itself stays a strong choice if you sell worldwide in dollars and use its marketing tools every day.
+The best Kajabi alternative in India is the one that fits how your students pay and how much of the academy you want to own: for an educator who wants a website on their own domain, their own Android app (iOS app on Growth and Pro, after 30 days) and UPI checkout in rupees, set up without a sales call, AllCoaching is the closest fit, from ₹6,999 a year + 10% per sale on Starter yearly or ₹3,999 a month at 0% commission, plus GST. Exly and TagMango suit coaches who sell sessions, memberships and webinars with built-in automation. Graphy suits creators selling to an audience they already have. And Kajabi itself stays a strong choice if you sell worldwide in dollars and use its marketing tools every day.
 
 We are AllCoaching, so read this knowing who wrote it. Every competitor price below comes from that company's own pricing page, with the link and the date we checked it, and we say plainly where another platform fits better than ours.
 

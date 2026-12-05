@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To record UPSC lectures and sell them online you need three things — clear audio, a way to show slides and handwritten answer-writing on screen, and an access-controlled place to sell — not a film studio. This guide walks through the gear that actually matters (audio first), the recording settings that keep files small, the record-to-sell workflow, and how to host the finished lectures without a separate hosting bill.
+To record UPSC lectures and sell them online you need three things — clear audio, a way to show slides and handwritten answer-writing on screen, and an access-controlled place to sell — not a film studio. On AllCoaching, that place is your own academy website and Android app, where lectures stream behind a student login with a DRM player and watermark, storage included; a UPSC educator starting out usually picks yearly Starter at ₹6,999 a year plus 10% per sale (plus GST).
+
+It will not find aspirants for you: your YouTube, Telegram and existing batch still do that. This guide covers the gear that matters (audio first), recording settings that keep files small, and the record-to-sell workflow.
 
 ## Key takeaways
 

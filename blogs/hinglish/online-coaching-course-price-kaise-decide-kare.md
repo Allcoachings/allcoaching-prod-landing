@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Price decide karne ka asli sawal "kitna charge karu" nahi hai, balki kis cheez ke liye charge kar raha hu hai. Zyadatar educators darr ke maare apni fee kam rakhte hain, aur kam price ulta value ka galat signal de deta hai. Yeh honest Hinglish guide batati hai ki apne course ya coaching ka sahi price kaise decide karein, value-based pricing, tiers aur free demo ke saath, bina underprice kiye.
+Course ka price student ko milne wale result se decide kijiye, video ke ghanton se nahi. Pehle sochiye student ko kya milega, phir milte-julte options ka price dekhiye, aur phir hisaab lagaiye ki platform fee, gateway charge aur GST ke baad aapke haath me kitna aata hai. Darr ke maare fee kam mat rakhiye; bahut kam price aksar value ka galat signal deta hai. Shuruaat ek free demo aur 2-3 paid tiers se kijiye. AllCoaching par price aap khud set karte ho: yearly Starter ₹6,999 saal + har sale par 10%, ya monthly ₹3,999 se 0% commission, GST alag. Platform aapke liye sahi price tay nahi karta, aur na hi students ki guarantee deta hai.
 
 ## Key takeaways
 
@@ -21,7 +21,7 @@ Price decide karne ka asli sawal "kitna charge karu" nahi hai, balki kis cheez k
 - **Value-based pricing sabse strong tareeqa hai.** Price apne cost ya competitor se nahi, student ko milne wali value se set karein.
 - **Free demo plus 2-3 paid tiers banayein.** Free demo trust banata hai; tiers choice dete hain aur average revenue badhate hain.
 - **Sahi price ek calculation nahi, ek experiment hai.** Ek price set karein, batch chalayein, conversion dekhein, aur adjust karein.
-- **AllCoaching par aap apna price khud control karte hain.** Tiers, free demo, aur jab chahe price change, koi forced platform discount nahi; 90% revenue educator ko.
+- **AllCoaching par aap apna price khud control karte hain.** Tiers, free demo, aur jab chahe price change, koi forced platform discount nahi; monthly plan par har sale ka 100% aapka, yearly Starter par 90%.
 
 ## Asli sawal kitna nahi, kis cheez ke liye hai.
 

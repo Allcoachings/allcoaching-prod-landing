@@ -30,7 +30,8 @@
  "audience": "Indian course creators and educators selling video courses online in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "Video DRM protection for Indian course creators is a <em>spectrum, not a switch</em>: true hardware DRM is enterprise-grade and costly, it still cannot stop a second camera, and most educators are better served by a practical, layered stack — plus the one defence piracy cannot beat: a legit course so affordable and alive that copying is not worth it. This guide explains what video DRM really is, how piracy actually happens in India, and what protection you actually need."
+  "Most Indian course creators do not need enterprise hardware DRM. Video DRM is a <em>spectrum, not a switch</em>: piracy here is mostly shared logins, screen recording and Telegram leaks, and no DRM stops a second camera, so a layered stack works better — streaming behind a student login, a visible watermark, device limits and fast takedowns, plus a course priced and updated so that a copy is not worth it. AllCoaching gives every plan a DRM player and watermarks, with videos streamed inside your academy rather than handed out as files.",
+  "Plans start from ₹6,999 a year plus 10% per sale (plus GST). If a client contract requires specific Widevine or FairPlay licensing, confirm that in writing with any vendor, us included, before you sign."
  ],
  "takeaways": [
   "<strong>Video DRM is a spectrum, not a switch</strong> — basic encryption, access control, and hardware DRM (Widevine, FairPlay, PlayReady) are different layers at very different costs and complexity.",

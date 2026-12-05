@@ -12,11 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The best Toppr or Extramarks alternative for a K-12 teacher is usually not another big platform but a tuition academy under your own name: your own website, your own app, chapter-wise lessons, tests and live doubt classes that parents pay you for directly. If you would rather earn without selling, teaching for an online tuition platform is the other honest path, and many teachers do both.
+The best Toppr or Extramarks alternative for a K-12 teacher is usually not another big platform but a tuition academy under your own name: your own website, your own app, chapter-wise lessons, tests and live doubt classes that parents pay you for directly. If you would rather earn without selling, teaching for an online tuition platform is the other honest path, and many teachers do both. AllCoaching is software for the first path; a tutor starting out usually takes yearly Starter at ₹6,999 a year plus 10% per sale (plus GST). It is the wrong fit if you want ready-made K-12 content, a school ERP with timetable and transport, or a platform that brings students. We are AllCoaching, so every fact about another company below comes from its own website, linked and dated.
 
-We are AllCoaching, so read this knowing who wrote it. To keep it fair, every fact about another company comes from its own website, linked and dated, and we say plainly where another path suits you better than ours.
-
-Two facts shape this guide. Toppr's website did not respond when we checked on 24 Oct 2026, so we cannot describe its current product or teacher terms. Extramarks describes itself as a provider of solutions for schools, teachers, students and parents, and lists no educator programme or prices on its homepage. So this is less a product-versus-product comparison and more a guide to your choices as a K-12 teacher.
+Toppr's website did not respond when we checked on 24 Oct 2026, and Extramarks lists no educator programme or prices on its homepage, so this is a guide to your choices as a K-12 teacher more than a product comparison.
 
 ## Key takeaways
 

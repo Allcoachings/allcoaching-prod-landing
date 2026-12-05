@@ -12,11 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To write a course description that sells, say who the course is for and what they will be able to do after it, list exactly what is inside in numbers, show real proof that you can teach, state the price honestly and answer the questions students ask before paying. A student should know in ten seconds whether the course is for them.
+To write a course description that sells, say who the course is for and what they will be able to do after it, list exactly what is inside in numbers, show real proof that you can teach, state the price honestly and answer the questions students ask before paying. A student should know in ten seconds whether the course is for them. On AllCoaching you write the title, description and price in the studio, and they appear on the course page of your own website and app; plans start at ₹6,999 a year plus 10% per sale (plus GST), after a 7-day free trial. You still write the words yourself, and a better page cannot create demand from nobody: if no one has seen your teaching yet, start with free content first.
 
-Maybe you teach NEET biology to droppers, SSC CGL maths in Hindi, or spoken English to freshers. Your free videos get views. But the course page says "Best biology course by an experienced teacher. Join now", and students either message you on WhatsApp with the same five questions or never buy.
-
-This guide fixes that page in seven steps, with before-and-after examples for exam and skill courses, a title formula, honest proof when you have no reviews yet, Hindi and Hinglish tips and course page SEO. If the course is not built yet, start with [how to create your first online course](https://allcoaching.in/blog/create-your-first-online-course-india).
+This guide fixes the page in seven steps, with before-and-after examples, a title formula, honest proof when you have no reviews yet, and Hindi and Hinglish tips. If the course is not built yet, start with [how to create your first online course](https://allcoaching.in/blog/create-your-first-online-course-india).
 
 ## Key takeaways
 
@@ -26,7 +24,7 @@ This guide fixes that page in seven steps, with before-and-after examples for ex
 - **Use only real proof:** a free sample lesson, your teaching record and genuine student feedback collected with permission. Never invent reviews or results.
 - **Most visitors scan:** in Nielsen's study, 79% of test users scanned any new page and only 16% read word by word.
 - **Put a FAQ on the course page** with the questions students already ask you on WhatsApp.
-- **On AllCoaching, saving a course creates its page with SEO meta, schema and checkout;** you edit the title, description and price.
+- **On AllCoaching, you write the course title, description and price in the studio,** and they show on the course page of your academy website and app.
 
 ## What is a course description?
 
@@ -42,7 +40,7 @@ The right side is not wordier; it is specific. Specific copy is also easier for 
 
 Name the student and the result, write an outcome-first title, open with who it is for, list what is inside in numbers, add real proof, frame the price with a FAQ, and optimise the page for search with one clear button. Work in that order; each step feeds the next.
 
-Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
+Creating a course: title, description, banner, language, access period and price. The course page and checkout come ready in the studio; you write the description.
 
 1. **Name the student and the result** Write one sentence: who the course is for and what they can do after it.
 2. **Write an outcome-first title** Combine outcome, exam or skill, who it is for and format, in about 60 characters.
@@ -330,7 +328,7 @@ Yes. A specific title, a unique meta description, a short keyword URL and a syll
 
 **Does AllCoaching create the course page for me?**
 
-Yes. On AllCoaching a course page with SEO meta, schema and checkout is created automatically when you save a course, and you edit its title, description and price in the studio. Every plan starts with a 7-day free trial with no card needed.
+You create the course in the studio with its title, description, banner and price, and it appears on your academy website and app for students to buy. You write and edit the description yourself. Every plan starts with a 7-day free trial with no card needed.
 
 ## Sources
 

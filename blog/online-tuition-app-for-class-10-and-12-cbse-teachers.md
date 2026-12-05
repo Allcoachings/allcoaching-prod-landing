@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-You teach the most-taught syllabus in India, which means the explanation you offer is available free, everywhere, from people with better cameras. The good news is that explanation is not what board families are buying. This is what they are actually paying for — and what your app has to do to deliver it.
+A Class 10 and 12 CBSE teacher needs a tuition app built around practice, not lectures: chapter-wise tests, solved previous-year papers, a sample-paper plan before boards, and something to show parents every month. Board families can find explanations free anywhere; correction and accountability are what they pay for. AllCoaching covers that with batches and attendance, test series with solutions and rank, notes and live doubt classes, under your own name. A tutor starting with one or two subjects fits Starter yearly at ₹6,999 + 10% per sale (+ GST). If you mostly need a school ERP (timetables, transport, payroll), or a free app for a handful of students, look elsewhere.
 
 ## Key takeaways
 

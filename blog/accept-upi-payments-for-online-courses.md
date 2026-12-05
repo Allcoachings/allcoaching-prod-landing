@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To accept UPI payment for online courses, you need three things: a payment route that verifies each payment, a KYC-approved account that pays out to your bank, and a link between that payment and the student's course access. The simplest reliable setup is a checkout on your own course page, run through a payment gateway such as Razorpay, that opens the course the moment UPI confirms.
+To accept UPI payment for online courses, you need three things: a payment route that verifies each payment, a KYC-approved account that pays out to your bank, and a link between that payment and the student's course access. The simplest reliable setup is a checkout on your own course page, run through a payment gateway such as Razorpay, that opens the course the moment UPI confirms. If you want that checkout without building it, AllCoaching puts UPI and card payment on your own academy website and Android app on every plan.
 
-Most educators start differently. You teach SSC maths in Hindi on YouTube, students message you on WhatsApp, and you send a UPI QR code. It works for ten students. At fifty, you are matching screenshots to bank entries at midnight and adding people to groups by hand.
+Plans run from yearly Starter at ₹6,999 plus 10% per sale while you start, or ₹3,999 a month at 0% commission once sales grow, plus GST. Selling to a handful of students a year? A Razorpay payment link costs less and is enough.
 
 This guide is the how-to. To compare gateways and their charges side by side, read our [UPI payment gateway comparison for online courses](https://allcoaching.in/blog/best-upi-payment-gateway-for-online-courses).
 
@@ -25,7 +25,7 @@ This guide is the how-to. To compare gateways and their charges side by side, re
 - **An individual educator can complete Razorpay KYC with a personal PAN and a bank account with IFSC**, verified through CKYC or DigiLocker, with video KYC as the fallback.
 - **UPI has transaction limits.** RBI described the general cap as ₹1 lakh per transaction and proposed ₹5 lakh for payments to hospitals and educational institutions in December 2023; very high fees may need instalments or cards.
 - **Test every checkout from a budget Android phone on mobile data** before you announce a batch, because that is how many of your students will pay.
-- **On AllCoaching, UPI and card checkout is part of every plan**, payouts reach your bank automatically through Razorpay, and you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan.
+- **On AllCoaching, UPI and card checkout is part of every plan**, payouts follow Razorpay settlement (usually T+2), and you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan.
 
 ## What does accepting UPI payments for online courses mean?
 

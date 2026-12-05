@@ -12,12 +12,14 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-No capital. No commute. No fixed hours. If you can teach one thing well, you already have what it takes — and a phone is enough to turn it into a real income from home, on your schedule, keeping 90% of what you earn.
+A homemaker in India can start teaching online with a phone and one thing she knows well: a school subject, spoken English, music, a craft. Teach a free demo to people who already know you, then sell a small live batch or a recorded course in the hours that suit your house. When you want it under your own name, AllCoaching gives you a website and app after a 7-day free trial with no card; starting out, yearly Starter at ₹6,999 + 10% per sale (+ GST) costs least.
+
+If you plan to teach two or three neighbours' children, WhatsApp and UPI are enough and you do not need a platform yet. And no app, ours included, brings students by itself: your first ones come from your own circle.
 
 ## Key takeaways
 
 - **You need a skill and a phone, not money or a degree** — genuine knowledge of one thing is enough to begin.
-- **Online removes the barriers women face** — no capital, no commute, no fixed hours, no permission needed.
+- **Online removes the barriers women face** — no setup fee, no commute, no fixed hours, no permission needed.
 - **You can teach what you already know** — school subjects, spoken English, music, art, a craft, a language.
 - **Starting is free for 7 days** — on AllCoaching there is no setup fee, no card; you keep 90% on yearly Starter or 100% on monthly plans.
 - **It fits your day** — record when the house is quiet and sell again and again, or teach in one chosen slot.

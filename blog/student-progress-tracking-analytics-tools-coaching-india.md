@@ -12,14 +12,16 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Most Indian coaching institute managers track attendance and call it analytics. The advanced 2026 operational guide for owners and operations heads who want to scale past that ceiling — six analytics layers, cohort retention curves, Faculty Effectiveness Index, drop-off risk scoring, and the decisions that actually move retention and revenue.
+To track student progress properly, a coaching institute needs more than attendance: test scores by chapter, rank movement and attendance trends, reviewed weekly by batch, so you can act on a slipping student before they stop paying. Spreadsheets can hold this for one batch; across several, you need tools that collect it for you. AllCoaching covers the test and attendance side on every plan.
+
+That means rank, percentile, solutions and leaderboards on each test, attendance by batch, and CSV exports of ranks and attendance, from ₹6,999 a year plus 10% per sale (plus GST). The platform does not score drop-off risk or build a faculty index for you; the six analytics layers below show how to build those on top.
 
 ## Key takeaways
 
-- **Attendance tracking captures 1 signal per student; advanced analytics captures 25–50** — watch time, lesson completion, test trends, doubt velocity, weak-topic proficiency, drop-off probability, exam-readiness. The signal count alone is the difference between describing the past and predicting the future.
+- **Attendance tracking captures one signal per student; advanced analytics captures many** — watch time, lesson completion, test trends, doubt velocity, weak-topic proficiency, drop-off probability, exam-readiness. The signal count alone is the difference between describing the past and predicting the future.
 - **Six analytics layers define management-grade tracking** — individual proficiency, batch health, Faculty Effectiveness Index, content performance heatmap, cohort retention curves, and drop-off risk scoring. Missing any one layer leaves a class of operational decisions unmade.
-- **A 300-student institute on Excel misses 30–40% of at-risk students** before the intervention window closes — and consumes 8–14 hours per week of management time on data reconciliation that no decision was ever made from.
-- **Drop-off risk scoring can recover at-risk paid students** when an institute moves from reactive attendance reviews to proactive 14–28 day predictive intervention with automated WhatsApp + parent + faculty workflows.
+- **An institute that runs on Excel spots at-risk students late**, often after the intervention window has closed, and spends management hours each week reconciling data instead of acting on it.
+- **Drop-off risk scoring can recover at-risk paid students** when an institute moves from reactive attendance reviews to proactive, early intervention with automated WhatsApp + parent + faculty workflows.
 - **Faculty Effectiveness Index normalises across exam categories and batch sizes** — combining proficiency improvement, doubt-resolution velocity, retention rate, and student satisfaction into one fair, comparable per-teacher score that drives batch allocation decisions.
 - **Learner Lifetime Value (LLV) can be a multiple of the initial fee** for Indian competitive-exam coaching institutes when test series, revision packages, and longitudinal upgrades are operationally surfaced. Optimising for LLV instead of ARPS can lift annual revenue on the same student base.
 

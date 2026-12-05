@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**Educators usually leave subscription platforms because a fixed fee is paid before any student has paid them, and in a slow year that fee eats a large share of what they earn.** Pay-as-you-sell pricing, where most of the cost is a percentage of sales, moves the cost to when money is actually coming in. But it is not always cheaper: once your sales are high, a fixed fee can cost less.
+**Educators usually leave subscription platforms because a fixed fee is paid before any student has paid them, and in a slow year that fee eats a large share of what they earn.** Pay-as-you-sell pricing, where most of the cost is a percentage of sales, moves the cost to when money is actually coming in. But it is not always cheaper: once your sales are high, a fixed fee can cost less. AllCoaching's own plans sit on both sides of that line.
 
 So the real question is not "subscription or not". It is which pricing model fits your sales today and next year. This guide compares the two models with prices from each platform's own website, checked on 24 Oct 2026, and computes where each one wins.
 
-We are AllCoaching, and our own plans sit on both sides: the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, and yearly Starter is ₹6,999 plus 10% on sales. Read this knowing who wrote it. We say plainly where a fixed-fee plan, or another pay-as-you-sell platform, costs less than ours.
+We are AllCoaching: the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, and yearly Starter is ₹6,999 plus 10% on sales. If you sell under about ₹20,000 a month, our Starter yearly is the pay-as-you-sell option; above about ₹39,000 a month, Starter monthly at 0% costs less (prices + GST). Read this knowing who wrote it. We say plainly where a fixed-fee plan, or another pay-as-you-sell platform, costs less than ours.
 
 ## Key takeaways
 

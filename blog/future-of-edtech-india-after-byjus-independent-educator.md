@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Edtech is not dead — one model died. The venture-funded, burn-for-growth super app broke; what replaces it is not another giant but thousands of vertical, independent, owned-brand educators. Here is what died, what survived, and why the future is individual.
+Edtech in India is not dead after Byju's; one model died. The venture-funded super app that spent more to win a student than the student paid broke when cheap capital ended, and the room it left is going to independent educators who teach one exam or skill under their own name. If you are one of them, AllCoaching gives you the website, app and payments a giant once had to build, from ₹6,999 a year + 10% per sale or ₹3,999 a month at 0% commission (+ GST).
+
+What it cannot give you is Byju's ad budget: finding students stays your job, and no platform should promise otherwise. Here is what died, what survived, and why the future is individual.
 
 ## Key takeaways
 
@@ -196,7 +198,7 @@ It may be the best time yet. The demand for online education is proven and large
 
 **How does AllCoaching fit into the post-Byju's edtech future?**
 
-AllCoaching is the picks-and-shovels infrastructure for the independent-educator era. It gives an individual educator the branded app, hosting and payments that once required a giant's capital — from Rs 3,999 a month or Rs 6,999 a year, with the educator keeping 90% of every sale and owning their brand and students. Instead of one company trying to be the next super app, AllCoaching already equips 500+ educators to run their own vertical, profitable businesses, which is the shape the market is actually moving toward.
+AllCoaching is the picks-and-shovels infrastructure for the independent-educator era. It gives an individual educator the branded app, hosting and payments that once required a giant's capital — from Rs 3,999 a month at 0% commission (the educator keeps 100% of every sale) or Rs 6,999 a year with a 10% fee per sale, with the educator owning their brand and students. Instead of one company trying to be the next super app, AllCoaching equips independent educators to run their own vertical businesses, which is the shape the market is actually moving toward.
 
 **Will big edtech companies come back?**
 

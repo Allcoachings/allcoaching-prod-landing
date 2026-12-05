@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-An online course launch plan is a dated schedule that takes one paid course from idea to first enrolments: in 30 days, you check demand and set the price in week 1, build the academy and course page in week 2, warm up your audience in week 3, and open enrolment, follow up and plan the next batch in week 4. The plan matters more than the launch day itself, because students buy from an educator they have already watched, trusted and been told about in advance.
+An online course launch plan is a dated schedule that takes one paid course from idea to first enrolments: in 30 days, you check demand and set the price in week 1, build the academy and course page in week 2, warm up your audience in week 3, and open enrolment, follow up and plan the next batch in week 4. The plan matters more than the launch day itself, because students buy from an educator they have already watched, trusted and been told about in advance. If you build on AllCoaching, start its 7-day free trial in week 2.
 
-Maybe you teach SSC maths in Hindi on YouTube and your comments keep asking for a full course. Or you run a spoken English batch on WhatsApp and want to move it to a proper paid course. Either way, the risk is the same: you spend three months recording, announce the course one evening, and hear nothing back.
+For a first launch, yearly Starter at ₹6,999 a year plus 10% per sale (plus GST) keeps the fixed cost low. No platform does week 3 for you: if you have no audience yet, spend a month on free content before you launch.
 
 This guide breaks the month into small, dated tasks, with a printable checklist at the end. If you have not made the course yet, start with [how to create your first online course in India](https://allcoaching.in/blog/create-your-first-online-course-india); this plan picks up from there.
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 23 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 22 min read
 
 **On this page**
 
@@ -14,7 +14,7 @@ Start your online academy today. **7 days free.**
 
 If you stop paying an LMS, your academy normally goes offline to students, you get a limited window to export your student list, payment records and content, and after that the platform deletes what it was storing for you. So for an educator with about 400 students, pick a platform where the domain and the app listing are in your own name, the student list and sales records export to a spreadsheet, and the grace period is written in the terms. On AllCoaching that means: offline at the end of the paid period, 30 days to export or come back, then uploaded videos are deleted; monthly plans from ₹3,999 a month + GST can be stopped any month, and there are no refunds on paid plans.
 
-Maybe you teach SSC maths to 400 students across two offline batches and a WhatsApp group, or you run a NEET biology test series and your current app is in someone else's name. You are comparing platforms, every one of them shows you how to get in, and none of them shows you the way out. The time to ask is now, before your courses and students are inside.
+AllCoaching is not the fit if you want a refund for unused months on a yearly plan, or an app you can carry to another platform: the app built in the studio only works with AllCoaching. The time to ask these questions is now, before your courses and students are inside.
 
 This guide gives you the eight exit questions to send to any platform, what you can normally take with you and what you cannot, a seven-step routine for keeping your own copies, and our own answers. If you have already decided to move, the how-to is in our guide on [switching coaching apps without losing your students](https://allcoaching.in/blog/switch-coaching-apps-without-losing-students); this one is about what to check before you sign.
 

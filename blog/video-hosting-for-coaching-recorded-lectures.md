@@ -14,9 +14,7 @@ Start your online academy today. **7 days free.**
 
 If your coaching has 200+ hours of recorded lectures on a hard disk and Google Drive and you want only paid students to watch them inside your own app and website, use an LMS with private video hosting built in, not unlisted YouTube or Drive links. On AllCoaching that is the Starter yearly plan at ₹6,999 a year plus a 10% fee per sale (prices + 18% GST) if your lectures folder is under about 500 GB and your course sales are under about ₹20,000 a month. Starter includes 512 GB of private hosting; Growth includes 1 TB; storage can be extended on any plan, and every plan starts with a 7-day free trial, no card needed.
 
-The reason is simple. A link can be forwarded, and a file can be copied. Paid lectures need to sit behind a student login that is tied to the payment, play in a protected player, and carry the student's name on screen. That takes the easy routes away. It does not make copying impossible, and this guide says so plainly further down.
-
-Below: what "only paid students can watch" really needs, the four options side by side, how many GB your 200 hours will take, what each plan includes, a table to find your own situation, and seven steps to move the library in the right order.
+If the lectures are meant to be free and public, YouTube does that at no cost and you do not need this. Paid lectures need to sit behind a student login tied to the payment, play in a protected player and carry the student's name on screen. That takes the easy copying routes away; it does not make copying impossible, and this guide says so plainly further down.
 
 ## Key takeaways
 

@@ -12,9 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**An online academy is your own school on the internet: one place, under your name, where students find your courses, pay, learn and come back for the next batch.** It is bigger than a single course and more yours than a channel or a marketplace page.
-
-Maybe you teach SSC maths in Hindi and your YouTube channel is growing. Maybe you run a NEET batch from a rented room in Kota or Patna, or you teach spoken English and yoga to working adults over Zoom. In each case students already trust you. What is missing is a proper home for that trust: a place that collects fees, gives access, holds your notes and tests, and carries your brand.
+**An online academy is your own school on the internet: one place, under your name, where students find your courses, pay, learn and come back for the next batch.** It is bigger than a single course and more yours than a channel or a marketplace page. On AllCoaching you build one yourself: a website on your own domain, your own Android app, courses, tests and UPI checkout, from ₹6,999 a year + 10% per sale or ₹3,999 a month at 0% commission (prices + GST), after a 7-day free trial. If you only teach a handful of students for free, a WhatsApp group and a YouTube playlist may be all you need for now.
 
 That home is what people mean by an online academy. This guide explains the meaning, the parts, the types (with Indian examples), how it works from sign-up to first sale, what it costs, and how to tell if you are ready. If you already know you want one, our [step-by-step guide to starting an online academy](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps) is the next read.
 

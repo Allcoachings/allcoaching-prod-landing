@@ -28,7 +28,8 @@
  "audience": "Indian online tutors and coaching educators with questions about GST and income tax in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "It is one of the most common worries that stops a tutor from going paid: <em>will I be hit with GST and tax?</em> The honest, reassuring answer is that most small tutors fall below the GST threshold and do not need GST at all — but income tax still applies on net income. This plain-English overview explains the broad shape of both, so you can stop worrying and start the right way. <strong>This is general information, not tax advice — consult a chartered accountant.</strong>"
+  "Most small online tutors in India do not need GST: registration is generally required only once turnover crosses Rs 20 lakh a year (Rs 10 lakh in special-category states). Income tax is separate and still applies to your net income under your slab, whatever your turnover. Above the GST threshold, non-exempt coaching is generally taxed at 18%. If you sell courses from your own academy, AllCoaching keeps your sales and settlement records in one place and exports transactions as CSV for your accountant. <strong>This is general information, not tax advice — consult a chartered accountant.</strong>",
+  "AllCoaching does not register you for GST or file any return, so it is no substitute for a CA."
  ],
  "takeaways": [
   "<strong>Most small tutors do not need GST</strong> — GST registration is generally required only above Rs 20 lakh annual turnover (Rs 10 lakh in special-category states), as of 2026.",

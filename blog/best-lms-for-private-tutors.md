@@ -12,15 +12,13 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The best LMS for private tutors is one login that runs small-batch live classes, recordings, notes, tests and UPI fee collection under your own name, at a price that fits one person rather than an institute. If you teach fewer than about 10 one-to-one students and sell nothing recorded, you may not need one yet.
+The best LMS for private tutors is one login that runs small-batch live classes, recordings, notes, tests and UPI fee collection under your own name, at a price that fits one person rather than an institute. On AllCoaching a tutor starting out usually pays least on yearly Starter, ₹6,999 a year + 10% of sales (+ 18% GST), after a 7-day free trial with no card. If you teach fewer than about 10 one-to-one students and sell nothing recorded, you may not need one yet, and if you need something that never costs anything, or a platform that finds students for you, AllCoaching is not it.
 
-Maybe you teach Class 9 and 10 maths at home in the evenings, a few JEE students one-to-one on weekends, or spoken English to working adults on Zoom. Your notes live on WhatsApp, your recordings in Drive, your fees in UPI screenshots. It works, until a parent asks for last month's marks or a student in another city asks how to join.
-
-This guide lists what a solo tutor actually needs from an LMS, what to skip, when it is worth paying for, the cost maths with illustrative numbers, the four kinds of option, and a one-week plan to move.
+Maybe you teach Class 9 and 10 maths at home in the evenings, or spoken English to working adults on Zoom, with notes on WhatsApp and fees in UPI screenshots. This guide lists what a solo tutor actually needs from an LMS, what to skip, the cost maths with illustrative numbers, the four kinds of option, and a one-week plan to move.
 
 ## Key takeaways
 
-- **A tutor needs nine things:** live classes for small batches, recordings, notes and PDFs, tests with results, UPI fee collection, something parents can see, your own brand and app, certificates and bulk import of existing students.
+- **A tutor needs nine things:** live classes for small batches, recordings, notes and PDFs, tests with results, UPI fee collection, something parents can see, your own brand and app, attendance for each batch, and bulk import of existing students.
 - **Skip institute features** such as branches, staff payroll, transport and hostel modules; a solo tutor pays for them and never uses them.
 - **Rule of thumb, not a statistic:** under about 10 one-to-one students in one city, with nothing recorded to sell, a spreadsheet and WhatsApp are still enough.
 - **Open links leak:** Google says anyone with an "Anyone with the link" Drive link can open the file without signing in, and YouTube says unlisted videos can be shared by anyone with the link.
@@ -51,7 +49,7 @@ If your main problem today is keeping track of who owes you money, start with ou
 
 ## What a private tutor actually needs from an LMS
 
-A private tutor needs nine things from an LMS: live classes for small batches, recordings, notes and PDFs, tests with results, fee collection by UPI, something parents can see, your own brand and app, certificates for skill courses, and bulk import of the students you already have. Check these nine and ignore the rest of the feature list.
+A private tutor needs nine things from an LMS: live classes for small batches, recordings, notes and PDFs, tests with results, fee collection by UPI, something parents can see, your own brand and app, attendance for each batch, and bulk import of the students you already have. Check these nine and ignore the rest of the feature list.
 
 Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.
 
@@ -64,7 +62,7 @@ Students on a course: progress, live classes attended, last active and amount pa
 | Fees by UPI | No more matching screenshots | Checkout with UPI and cards; access opens on payment; payouts to your bank |
 | Parent visibility | The parent pays, the child studies | What a parent can see, and how you share it |
 | Own brand and app | Students should remember your name | Your logo and domain; an Android app in your name |
-| Certificates | Spoken English, music and coding students want proof | Auto-issued on completion, with a unique ID |
+| Attendance for each batch | Parents ask who attended, and you need to see who is slipping | Attendance marked per batch and class, exportable for your records |
 | Bulk import | You already have students | Upload from Excel or Google Sheet in one go |
 
 One thing worth knowing about free links: Google's Drive help says that with "Anyone with the link", anyone on the internet who has the link can open the file without signing in to a Google account.2 That is fine for a free worksheet and a problem for notes that parents paid for.
@@ -75,7 +73,7 @@ Institute software is built for many teachers, branches and staff, so much of it
 
 #### Worth paying for as a tutor
 
-Courses with video, PDF and tests; live classes; UPI checkout that opens access; your own website and app; certificates; student import; a clear monthly or yearly price.
+Courses with video, PDF and tests; live classes; UPI checkout that opens access; your own website and app; attendance for each batch; student import; a clear monthly or yearly price.
 
 #### Usually not needed yet
 
@@ -162,7 +160,7 @@ If you already run a batch on WhatsApp, our step-by-step guide to moving a [What
 
 AllCoaching gives a private tutor their own academy: a website on your own domain and your own Android app on every plan, with courses that hold video, PDFs and tests, live classes and UPI checkout in one studio. It works like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling.
 
-For the tutor's nine needs: live classes run on YouTube Live or Zoom from inside the course, unlimited on every plan, plus built-in live classroom hours (20, 50 or 90 hours a month on monthly plans and 5, 10 or 15 on yearly plans). Test series have auto-grading, negative marking, rank and percentile, a leaderboard and an anti-cheat screen lock in the app. If you need completion certificates for a skill course, check during the trial what the studio offers today. You can bulk-import your students from Excel or a Google Sheet. Students pay by UPI or card, with automatic Razorpay payouts to your bank. The iOS app comes on Growth and Pro, after 30 days. For parents, use the update routine above.
+For the tutor's nine needs: live classes run on YouTube Live or Zoom from inside the course, unlimited on every plan, plus built-in live classroom hours (20, 50 or 90 hours a month on monthly plans and 5, 10 or 15 on yearly plans). Test series have auto-grading, negative marking, rank and percentile, a leaderboard and an anti-cheat screen lock in the app. If you need completion certificates for a skill course, check during the trial what the studio offers today. You can bulk-import your students from Excel or a Google Sheet, and mark attendance for each batch, with a CSV export. Students pay by UPI or card, with payouts to your bank on Razorpay settlement, usually T+2. The iOS app comes on Growth and Pro, after 30 days. For parents, use the update routine above.
 
 Pricing is published: a 7-day free trial with no card needed, then monthly plans at 0% commission (Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month) or yearly plans with a fee per sale (Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%), all + 18% GST. A tutor just starting usually fits yearly Starter; move to monthly when your sales pass about ₹4 lakh a year. The [pricing page](https://allcoaching.in/pricing) lists every plan.
 

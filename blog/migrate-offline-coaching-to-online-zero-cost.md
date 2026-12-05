@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Most offline coaching teachers think going online requires money, tech skills, and a big team — but that belief is outdated. In 2026 you no longer need to build an app or hire a developer — a ready-made academy platform replaces lakhs of build cost with a small published plan price. This is the practical, fear-free playbook for Indian coaching teachers ready to move beyond classroom walls.
+An offline coaching teacher can move online at low cost by recording lessons on a phone, running live classes on Zoom or YouTube Live, and selling both through a ready-made academy platform instead of paying a developer to build an app. Keep the offline batch at full price and add a cheaper online tier, so the fees you already collect stay safe. On AllCoaching, a centre whose online sales start under about ₹20,000 a month fits Starter yearly at ₹6,999 + 10% per sale; a centre already collecting more than about ₹39,000 a month online should take Starter monthly at ₹3,999 with 0% commission (prices + GST). If what you really need is school ERP, with timetables, transport and payroll, this is the wrong tool. Here is the practical playbook.
 
 ## Key takeaways
 
-- **The build cost of going online has collapsed.** The ₹3–15 lakh that once gated this transition (app development, hosting, payment integration) is replaced by a platform plan: on AllCoaching, from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, after a 7-day free trial.
+- **The build cost of going online has collapsed.** The custom build that once gated this transition (app development, hosting, payment integration) is replaced by a platform plan: on AllCoaching, from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, after a 7-day free trial.
 - **Geographic reach is the biggest change** — online classes let you teach beyond the 5–15 km radius of your centre. How much that adds depends on your subject, language and consistency.
 - **The hybrid pricing model works well** — keep the offline tier at full price and add an online tier at a lower price. It protects existing revenue while adding online reach.
 - **Digitising a lesson takes a phone and a few hours** when the teaching content already exists. No studio, no professional camera, no editor needed to start.

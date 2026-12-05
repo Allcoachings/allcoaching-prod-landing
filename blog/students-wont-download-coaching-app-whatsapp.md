@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/students-wont-download-coaching-app-whatsapp · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-When students refuse to download your coaching app and only want WhatsApp, the fix is not to convince them to install it — it is to stop making the install the first step, keep WhatsApp as the place you reach and talk to them, and move the course and payment to a link they open in the browser, on your own academy website.
+When students refuse to download your coaching app and only want WhatsApp, the fix is not to convince them to install it — it is to stop making the install the first step, keep WhatsApp as the place you reach and talk to them, and move the course and payment to a link they open in the browser, on your own academy website. AllCoaching gives you that website on your own domain: a student taps the course link in WhatsApp, pays by UPI and starts, with your own Android app there for those who want it. Yearly Starter at ₹6,999 a year plus 10% per sale (plus GST) is the usual start.
+
+If your course is a few free voice notes and PDFs for one batch, staying on WhatsApp alone is fine.
 
 ## Key takeaways
 

@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Apni coaching ka NEET ya JEE test series app bina commission ke banane ka matlab hai: sectional tests, full mocks aur All India rank apne khud ke brand ke naam se bechna — kisi aggregator ke naam se nahi, jo aksar revenue ka bada hissa le leta hai. AllCoaching par yeh Rs 3,999/mahina (0% commission) ya Rs 6,999/saal (10% per sale) se hota hai — 90–100% aapka.
+NEET ya JEE test series bina commission ke bechne ke liye apne brand ka app aur website chahiye, jahan sectional tests, full mocks, negative marking, rank-percentile aur detailed solutions hon, aur student ka payment seedha aapke account me settle ho. AllCoaching par monthly plans (Rs 3,999 se) par 0% commission hai, yahi asli "bina commission". Shuruaat me, jab sales lagbhag Rs 39,000/mahina se kam ho, yearly Starter Rs 6,999 + 10% per sale sasta padta hai (GST alag).
+
+Agar aap chahte hain ki platform khud questions banaye (AI se ya kisi team se) ya students laakar de, to AllCoaching fit nahi hai. Questions, solutions aur aspirants, teeno aapke.
 
 ## Key takeaways
 

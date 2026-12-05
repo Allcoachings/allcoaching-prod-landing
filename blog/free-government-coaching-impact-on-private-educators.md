@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-On **15 August 2026**, from the Red Fort, the Prime Minister announced **free online coaching for competitive exams**, saying coaching classes burden the poor and the middle class, and that the government would combine **digital public infrastructure with India's teachers** to deliver it. No scheme name, mechanism or timeline was announced. Here is what that actually changes for a private educator — and, more usefully, what it does not.
+It depends on what you sell. If you sell accountability for a student's result (tests, correction, personal attention), free government coaching is unlikely to hurt you; if you sell access to recorded lectures in large batches, it adds to pressure that free YouTube, SWAYAM and DIKSHA content already put on you. The 15 August 2026 announcement of free online coaching for competitive exams came with no scheme name, mechanism or timeline, so there is nothing to restructure around yet. If you want to lean toward what free content cannot replace, AllCoaching runs ranked test series, batches with attendance and live doubt classes under your own name.
+
+It costs from ₹6,999 a year plus 10% per sale (plus GST). It will not shield you from a free scheme or bring you students; if your only edge is price, no platform fixes that.
 
 ## Key takeaways
 

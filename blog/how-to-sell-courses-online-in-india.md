@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-sell-courses-online-in-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To sell courses online in India, pick one course your students already ask you for, check the demand for free, record a small but complete version, put it on a course page with UPI checkout, and launch it to the people who already know you. Ten students at ₹999, or five at ₹1,999, is roughly ₹10,000 (illustrative). That first ₹10,000 is the hardest, and it is the one this guide is about.
+To sell courses online in India, pick one course your students already ask you for, check the demand for free, record a small but complete version, put it on a course page with UPI checkout, and launch it to the people who already know you. Ten students at ₹999, or five at ₹1,999, is roughly ₹10,000 (illustrative). If you want that course page under your own name, AllCoaching gives you the page, checkout and your own Android app after a 7-day free trial; at this stage yearly Starter, ₹6,999 + 10% per sale (+ GST), costs least.
 
-Maybe you teach SSC CGL maths in Hindi and your YouTube comments keep asking for a full course. Maybe you coach NEET biology in a small batch, teach spoken English to working adults on Zoom, or run morning yoga classes on WhatsApp. What is missing is a course a stranger can find, pay for and start on their own.
+It will not find your first buyers for you, and if you only want to test one small course with a few people, a payment link is enough to start. That first ₹10,000 is the hardest, and it is the one this guide is about.
 
 This guide is the whole path in eight steps, with examples from exam and skill teaching. Each step links to a deeper guide when you need one. If you are still deciding whether you need a full academy at all, start with [what an online academy is](https://allcoaching.in/blog/what-is-an-online-academy), then come back here.
 

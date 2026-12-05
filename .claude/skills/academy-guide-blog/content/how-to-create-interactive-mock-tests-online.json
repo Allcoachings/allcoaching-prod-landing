@@ -30,7 +30,8 @@
  "audience": "Indian coaching institute owners, exam-preparation educators, EdTech operations leaders, and independent test-series creators building interactive online mock tests in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "Most coaching institutes are still shipping PDF mock tests in a market that quietly stopped attempting them. The 2026 playbook for building interactive online mock tests — auto-graded, educator-reviewed, leaderboard-ranked, and engineered to compound student engagement rather than measure it."
+  "<strong>To create an interactive mock test online, write or draft your MCQs, review every answer key, add them to a test portal, set marks, negative marking, a timer and attempt limits, and publish it so students get an instant score, rank, solutions and a leaderboard.</strong> The analytics then show which topics to fix in the next test. A PDF test does none of this. AllCoaching includes this test series portal on every plan, inside your own website and Android app.",
+  "Most educators starting a series pick yearly Starter at ₹6,999 a year plus 10% per sale (plus GST). The platform does not generate questions: you draft them yourself or with ChatGPT, Gemini or Claude and check each one. For a free one-off quiz in your own class, Google Forms is enough."
  ],
  "takeaways": [
   "<strong>PDF mock tests get attempted 1–2x per student per published test</strong> on average across the Indian coaching base; equivalent-content interactive online mocks get attempted 4–7x by the same students. The gap is engagement architecture, not content quality.",
