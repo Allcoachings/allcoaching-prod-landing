@@ -12,16 +12,16 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Three paths Indian educators use to run live classes on mobile in 2026 — **consumer apps (YouTube, Meet, Zoom)**, a **custom-built app** from a developer team, or a **purpose-built educator app** that can go live the same day you sign up. Real costs and setup time inside.
+To run live classes on a phone, go live free on **YouTube, Meet or Zoom** for open classes, and move your paid batches to a **purpose-built educator app**, where only students who paid can join and the class sits next to the course. A **custom-built app** is the third path, but it means paying a developer to build and maintain it. On AllCoaching, every plan includes live classes through YouTube Live, Zoom or a built-in live room, which students join from your own academy app, from ₹6,999 a year plus 10% per sale or ₹3,999 a month at 0% commission (plus GST). If your classes are free and public, YouTube alone is enough, and no platform will bring you the audience.
 
 ## Key takeaways
 
-- **Three paths for mobile live classes in India 2026** — consumer apps (YouTube/Meet/Zoom), custom-built coaching apps (₹3–8 lakh build), and purpose-built educator platforms like AllCoaching (same-day go-live, typically). Each has a real cost and a real fit-band.
+- **Three paths for mobile live classes in India 2026** — consumer apps (YouTube/Meet/Zoom), custom-built coaching apps, and purpose-built educator platforms like AllCoaching. Each has a real cost and a real fit-band.
 - **Consumer apps work below 50 students but break above it** — no payment gating, no automated attendance, no integration with course content or fee management. The operational overhead falls entirely on the educator.
-- **Custom-built coaching apps cost ₹3–8 lakh upfront + ₹50K–₹2L/year maintenance** + ₹5K–₹15K/month infrastructure. Economic only for very large institutes; capital trap for a typical educator.
-- **Purpose-built educator platforms go live once your first course is ready** from signup with WebRTC streaming, payment-gated access, automated attendance, auto-recording, replay, and a marketplace listing as an extra — from ₹3,999 a month or ₹6,999 a year.
-- **Stage-based decision matrix** — Stage 1 (trying out, <50 students): consumer apps. Stage 2 (growing, 50–500): purpose-built platform. Stage 3 (established, 500+): purpose-built or custom build with specific reasons.
-- **AllCoaching's go-live walkthrough** — signup, profile creation, batch setup, schedule live class, share student link. The workflow that previously required ₹3–8 lakh of custom development is now a few steps inside one educator login.
+- **Custom-built coaching apps mean a large upfront build** plus yearly maintenance and monthly infrastructure costs. They make sense mainly for very large institutes.
+- **Purpose-built educator platforms go live once your first course is ready** with payment-gated access, live classes through YouTube Live, Zoom or a built-in room, batches with attendance, and a marketplace listing as an extra — from ₹3,999 a month or ₹6,999 a year.
+- **Stage-based decision matrix** — Stage 1 (trying out, under 50 students): consumer apps. Stage 2 (growing, 50–500): purpose-built platform. Stage 3 (established, 500+): purpose-built or custom build with specific reasons.
+- **AllCoaching's setup walkthrough** — sign up, create your academy, set up a batch, schedule a live class and share the link with enrolled students, all inside one studio login.
 
 ## The 3 paths Indian educators use today.
 

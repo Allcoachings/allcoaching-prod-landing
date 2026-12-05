@@ -12,16 +12,18 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Most coaching businesses don't lose students at admission — they lose them in the 72 hours after, when fragmented, manual onboarding fails to convert paid signups into engaged learners. This is the modern operational playbook for fixing that gap end-to-end.
+To automate student onboarding, tie enrolment to payment: the moment a student pays, the course should open on their login, with no screenshot to check and no one adding them to a group by hand. After that, one welcome message with the first lesson, and a check in week one on who has not started, catch most of the students who would otherwise drift away. AllCoaching handles that payment-to-access step on every plan, on your own website and Android app.
+
+It also lets you bulk-import the students you already have. Plans start at ₹6,999 a year plus 10% per sale, or ₹3,999 a month at 0% commission, plus GST. It is not a school ERP: if you need transport, timetables or payroll, choose a different tool.
 
 ## Key takeaways
 
-- **Manual student onboarding takes 4–7 days** and consumes 15–30 minutes of staff time per student in a typical manual setup. Automated onboarding compresses this to under 90 seconds from payment confirmation to first lesson access.
+- **Manual student onboarding takes days** and staff time for every student: checking payments, creating logins and adding people to groups. Automated onboarding opens the first lesson as soon as the payment confirms.
 - **Payment-linked enrollment is the architectural foundation** — successful payment auto-creates the student record in the corresponding batch, eliminating the manual reconciliation step that consumes most of the legacy onboarding cycle.
-- **OTP-anchored login eliminates the password-creation step** that causes 20–35% of paid students to abandon login on first attempt in legacy username-password workflows.
-- **Multi-channel welcome communication (WhatsApp + SMS + email)** reaches paid students through whichever channel they actively monitor. WhatsApp typically captures 70–85% engagement; SMS and email serve as fallbacks for the remaining audience.
-- **Drop-off detection workflows recover 15–25% of paid students** who would otherwise silently churn in week one — automated re-engagement nudges via WhatsApp, parent notifications, and support-team alerts catch the silent drop-offs before they become refund requests.
-- **AI-driven adjacent-content recommendation post-enrollment** increases per-student revenue 30–60% in the first 90 days by surfacing companion test series, supplementary PDFs, and related live classes to newly-enrolled students.
+- **OTP-anchored login removes the password-creation step**, a common point where paid students get stuck on their first login in username-password workflows.
+- **Multi-channel welcome communication (WhatsApp + SMS + email)** reaches paid students through whichever channel they actively monitor. For many Indian students that is WhatsApp; SMS and email serve as fallbacks.
+- **Drop-off detection workflows recover paid students** who would otherwise silently churn in week one — automated re-engagement nudges via WhatsApp, parent notifications, and support-team alerts catch the silent drop-offs before they become refund requests.
+- **Recommending related content after enrolment** can raise revenue per student by surfacing companion test series, supplementary PDFs, and related live classes to newly-enrolled students.
 
 ## What Student Onboarding Actually Is
 

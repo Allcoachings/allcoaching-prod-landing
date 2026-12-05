@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-SSC is one of India's largest exam-coaching opportunities — and one of its most crowded. This playbook shows how to pick an SSC sub-niche, build the test-series product aspirants actually pay for, market where SSC aspirants already and earn — ₹6,999/year (Starter plan).
+To teach SSC online and earn, pick one sub-niche where you are strongest (CGL maths, English, reasoning, GA, or a Hindi-medium batch), make a PYQ-based test series with ranks your main product, and market it where aspirants already are, timed to notification, admit-card and result dates. SSC is one of India's largest exam-coaching markets and one of its most crowded, so a narrow niche wins. AllCoaching runs that test series (negative marking, timer, rank and percentile) on your own website and Android app; most new SSC educators start on Starter yearly at ₹6,999 + 10% per sale, plus GST. It does not write your questions or bring aspirants, so if you need either, it is not the fit.
 
 ## Key takeaways
 
@@ -20,7 +20,7 @@ SSC is one of India's largest exam-coaching opportunities — and one of its mos
 - **Pick one SSC sub-niche** — a subject (CGL Maths, English, GA, Reasoning), a tier, or a language — where you are strongest. A narrow niche gets found and trusted faster than "all SSC."
 - **The test series is the product SSC aspirants pay for most** — PYQ-based mock tests with speed practice and ranks, usually a bigger earner than the concept course itself.
 - **Market where SSC aspirants already are:** free PYQ PDF or sectional test as a lead magnet, concept shorts on YouTube and Telegram, and pushes timed to notification, admit-card, and result dates.
-- **SSC earns through volume, not premium pricing.** Keep an accessible price (batch ₹199–999, test series ₹149–799) and win on reaching many price-sensitive aspirants; a large Hindi-medium audience is often underserved.
+- **SSC earns through volume, not premium pricing.** Keep an accessible price (illustrative: batch ₹199–999, test series ₹149–799) and win on reaching many price-sensitive aspirants; a large Hindi-medium audience is often underserved.
 - **AllCoaching is from ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% per sale (plus GST)**, and a listing on its marketplace app is an extra channel, not a guarantee of aspirants.
 
 ## Found and trusted — not just present.

@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Generative AI · MCQ Authoring · Bloom Calibration · Hallucination Safeguards
+Yes, generative AI can create quizzes: ChatGPT, Claude or Gemini can draft MCQs with options, an answer key and an explanation from your chapter notes in seconds. It is safe for students only when the drafts are grounded in your source PDFs and an educator checks every item before it is published. Treat AI as a fast first draft, not the author. AllCoaching does not generate questions; it is where the reviewed questions go to work.
+
+They run as tests with negative marking, a timer, rank and solutions on your own website and Android app, from ₹6,999 a year plus 10% per sale (plus GST). If you want one tool that writes and publishes questions for you, this is not it.
 
 ## Key takeaways
 
@@ -21,7 +23,7 @@ Generative AI · MCQ Authoring · Bloom Calibration · Hallucination Safeguards
 - **The 10 mandatory capabilities** of a credible AI quiz engine in 2026 are exam-pattern templates, Bloom-distribution control, IRT difficulty calibration, source-grounded RAG, distractor plausibility rules, multi-LLM routing, hallucination citations, multi-language output, step-by-step solutions, and a one-click faculty review grid.
 - **Hallucination drops sharply compared with naive prompting** when three safeguards stack: retrieval-augmented generation against verified source PDFs, structured per-item source citations, and a mandatory faculty review gate before publish.
 - **The right LLM is not one LLM** — in 2026 the production pattern is Claude 4.x for long-form reasoning (NEET Biology, UPSC GS), GPT-5 for numerical (JEE Physics, JEE Chemistry, CA Foundation), and Gemini 2.x for multimodal (diagrams, lab images, native Hindi and regional output). A good workflow routes by item type.
-- **The 7-day rollout** from manual hand-authoring to AI-assisted authoring as the default workflow runs Day 1 inventory → Day 7 cutover with a parallel-run validation week on Day 6 — typically improving bank-refresh velocity 6–10×.
+- **The 7-day rollout** from manual hand-authoring to AI-assisted authoring as the default workflow runs Day 1 inventory → Day 7 cutover with a parallel-run validation week on Day 6, so the question bank can be refreshed much faster.
 
 ## What Automated Quiz Creation actually means in 2026.
 

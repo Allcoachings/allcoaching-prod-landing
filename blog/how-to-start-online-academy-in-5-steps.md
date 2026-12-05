@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To start an online academy, you need five steps: plan one course for one clear group of students, sign up on an academy platform and choose a plan, upload that course, connect your own domain, and start selling through a checkout that takes UPI and cards. Done in that order, a single educator can go from idea to first paid student in a couple of weeks.
+To start an online academy, you need five steps: plan one course for one clear group of students, sign up on an academy platform and choose a plan, upload that course, connect your own domain, and start selling through a checkout that takes UPI and cards. Done in that order, a single educator can go from idea to first paid student in a couple of weeks. On AllCoaching all five steps happen inside a 7-day free trial with no card.
 
-Maybe you teach SSC maths in Hindi and your YouTube channel is growing. Maybe you run a NEET biology batch from a rented room, or you teach spoken English to working adults over Zoom in the evenings. Students already trust you. But fees arrive as screenshots on WhatsApp, notes live in Drive links, and nobody is sure who paid for which batch.
+For a first course selling under about ₹20,000 a month, Starter yearly at ₹6,999 + 10% per sale is the low-risk plan; above about ₹39,000 a month, Starter monthly at ₹3,999 and 0% commission costs less (prices + GST). If you want someone to build and run the academy for you, or you teach a few students for free, a full academy platform is more than you need.
 
 This guide walks through the five steps with the sub-steps inside each: what to prepare, which plan to pick, how to structure the first course, how to connect a domain, how payments and access work, and what to do in launch week. If you are still deciding whether you need one at all, start with [what an online academy is](https://allcoaching.in/blog/what-is-an-online-academy), then come back here.
 

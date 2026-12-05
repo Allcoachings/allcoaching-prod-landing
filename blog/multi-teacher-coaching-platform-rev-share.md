@@ -12,16 +12,18 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-On AllCoaching a multi-teacher institute pays either ₹3,999 a month at 0% commission (it keeps 100%) or ₹6,999 a year plus a 10% fee per sale (it keeps 90%), with team seats included in the plan — no per-teacher fee for a teacher who has not started earning. For an institute with five or more teachers, that pricing model, not the feature list, is the decision that matters most. This guide compares revenue share against subscription at institute scale, and shows exactly how multi-teacher support and the split work.
+For an institute with five or more teachers, the pricing model matters more than the feature list, and AllCoaching charges per plan, not per teacher. Monthly Starter costs ₹3,999 a month at 0% commission and includes 5 team seats (10 on Growth, 20 on Pro); the yearly plans carry 1, 3 and 5 seats, so a five-person team on yearly needs Pro at ₹24,999 plus 5% per sale. All prices are plus GST.
+
+The platform pays the institute; how you split income with your teachers stays your own arrangement. If you need payroll or automatic teacher-wise payouts, AllCoaching is not the fit. This guide compares revenue share, per-seat and flat pricing at institute scale.
 
 ## Key takeaways
 
 - **At 5+ teachers the decision is the pricing model** — most platforms host video and tests competently, so what diverges is how the platform charges: a fixed fee, a share of each sale, or per teacher seat.
 - **Per-seat subscriptions charge for headcount** — the bill rises with every teacher login, whether or not that teacher is earning yet.
 - **AllCoaching offers two shapes, neither per teacher** — monthly plans at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month; keep 100%), or yearly plans with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5%, ₹24,999 + 5%).
-- **Team seats come with the plan** — 3 on Starter, 5 on Growth, 7 on Pro (you plus 2, 4 or 6 teachers), each with a separate login and their own batches.
+- **Team seats come with the plan** — 5, 10 or 20 on the monthly Starter, Growth and Pro plans, and 1, 3 or 5 on the yearly plans, each with a separate login.
 - **The split is platform-to-institute** — the platform takes 0% (monthly) or its yearly fee per sale; how the institute pays its teachers is its own internal arrangement.
-- **Illustrative breakeven** — below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that, a monthly 0% plan usually leaves the institute more.
+- **Illustrative breakeven** — below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that, a monthly 0% plan usually leaves the institute more. Yearly Starter has one seat, so a teaching team needs Growth or Pro yearly (3 or 5 seats) or a monthly plan (5, 10 or 20 seats).
 
 ## The reframe: pricing model, not feature list.
 
@@ -89,7 +91,7 @@ Question Often Asked
 
 ### We rotate teachers and run seasonal batches — does revenue share really fit better?
 
-Often, yes. **On a yearly plan the fee per sale applies only when students pay**, so a quiet pre-exam lull adds no commission; on a monthly plan you pay a flat fee at 0% commission and can stop any month. Institutes with very uneven seasons and lower sales usually suit yearly Starter; those selling steadily above about ₹4 lakh a year usually keep more on a monthly plan.
+Often, yes. **On a yearly plan the fee per sale applies only when students pay**, so a quiet pre-exam lull adds no commission; on a monthly plan you pay a flat fee at 0% commission and can stop any month. Institutes with very uneven seasons and lower sales usually suit a yearly plan (Starter has one seat, so teams need Growth or Pro yearly); those selling steadily above about ₹4 lakh a year usually keep more on a monthly plan.
 
 ## Discovery, per teacher, not just the institute.
 
@@ -173,7 +175,7 @@ It is a platform where a coaching institute runs several teachers under one bran
 
 **Is revenue share or subscription better for an institute with 5 or more teachers?**
 
-It depends on sales. A per-seat subscription rises with every teacher you add. On AllCoaching, below about ₹4 lakh of yearly sales, yearly Starter (₹6,999 + 10% per sale) usually costs least; above that, a monthly plan at 0% commission usually leaves more (illustrative, before GST). Either way, adding a teacher within your plan's seats does not raise the bill.
+It depends on sales. A per-seat subscription rises with every teacher you add. On AllCoaching, yearly Starter (₹6,999 + 10% per sale) has one seat, so a team of five or more teachers needs yearly Pro (₹24,999 + 5% per sale, 5 seats) or a monthly plan at 0% commission (5, 10 or 20 seats); at steady sales the monthly plan usually leaves more (illustrative, before GST). Either way, adding a teacher within your plan's seats does not raise the bill.
 
 **How does the revenue split work on AllCoaching for an institute?**
 
@@ -189,7 +191,7 @@ Separate teacher logins under one branded studio come with the plan's team seats
 
 **How much does a multi-teacher coaching platform cost?**
 
-On AllCoaching it is from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale, with team seats included and no per-teacher fee. By contrast, a self-built or white-label app can run several lakh in Year 1, and a per-seat subscription platform bills a fixed fee that grows with teacher count regardless of how much each teacher earns. Once the institute sells steadily, monthly plans (₹3,999, ₹5,999 or ₹7,999 a month, with 5, 10 or 20 seats) charge a flat fee with 0% commission; below about ₹4 lakh of yearly sales yearly Starter usually suits the institute best, above that a monthly plan usually leaves the institute more (illustrative, before GST).
+On AllCoaching it is from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale, with team seats included and no per-teacher fee. By contrast, a self-built or white-label app can run several lakh in Year 1, and a per-seat subscription platform bills a fixed fee that grows with teacher count regardless of how much each teacher earns. Once the institute sells steadily, monthly plans (₹3,999, ₹5,999 or ₹7,999 a month, with 5, 10 or 20 seats) charge a flat fee with 0% commission; below about ₹4 lakh of yearly sales yearly Starter usually suits a single-teacher institute best, but it has one seat, so a team needs Growth or Pro yearly (3 or 5 seats) or a monthly plan; above that a monthly plan usually leaves the institute more (illustrative, before GST).
 
 **Can each teacher manage their own batches and content?**
 

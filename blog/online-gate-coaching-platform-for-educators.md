@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A GATE educator can sell branch-wise courses and full-length mock tests on AllCoaching — subject-wise recorded courses, a topic-to-full-length test ladder with NAT questions and all-India ranks, and PYQ solutions, all under your own brand from ₹3,999 a month at 0% commission (keep 100%) or ₹6,999 a year with a 10% fee per sale (keep 90%). The reframe that matters: GATE is not one exam — it is roughly thirty parallel papers, and your branch is a whole market.
+**A GATE educator can sell branch-wise recorded courses, full-length mocks with all-India ranks and PYQ solutions on AllCoaching, under their own brand.** Teaching one branch and selling under about ₹20,000 a month? Start on Starter yearly at ₹6,999 + 10% per sale. Past about ₹39,000 a month, Starter monthly at ₹3,999 and 0% commission, where you keep 100%, costs less. Prices + GST.
+
+The platform does not write questions or bring aspirants; if you want either done for you, it is not the fit. The reframe that matters: GATE is roughly thirty parallel papers, and your branch is a whole market.
 
 ## Key takeaways
 

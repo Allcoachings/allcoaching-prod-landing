@@ -12,15 +12,17 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The best online JEE coaching platform for an independent teacher is not the one with the longest feature list — it is the one that solves the two things you cannot solve alone: structure and distribution. This guide explains what a JEE platform must actually do for Physics, Chemistry and Maths, the own-app versus YouTube versus marketplace decision, and a six-step way to start from home, with a 7-day free trial before you pick a plan.
+An independent JEE teacher needs a platform that gives Physics, Chemistry and Maths a study path (concept, worked example, graded practice, mock) and runs ranked test series with negative marking, all under your own name. AllCoaching does that on your own website and Android app. Most teachers start on Starter yearly at ₹6,999 a year plus 10% per sale; if many of your aspirants use iPhones, Growth yearly at ₹12,999 plus 7.5% adds the iOS app after 30 days (+ 18% GST).
+
+What it will not do is bring aspirants to you or write your questions. If you have no audience yet and want one handed to you, teaching for an established coaching brand is the easier first step. This guide covers what a JEE platform must do, own app versus YouTube versus marketplace, and six steps to start from home, with a 7-day free trial.
 
 ## Key takeaways
 
 - **The best JEE platform solves structure and distribution, not feature count** — those are the two things a solo educator cannot build alone.
 - **JEE needs more than a video host** — problem sets, ranked test series, PYQ and doubt-solving are what aspirants actually pay for.
 - **JEE Main and JEE Advanced demand a study path** — concept to worked example to graded practice to mock, not a flat playlist.
-- **An owned academy and app beat YouTube or a custom build** — ownership and full control together, from Rs 3,999 a month or Rs 6,999 a year instead of Rs 4-11 lakh.
-- **Payment is the access event** — a student pays and access is granted instantly, expiring automatically on lapse, with no manual collection.
+- **An owned academy and app beat YouTube or a custom build** — ownership and full control together, from Rs 3,999 a month or Rs 6,999 a year plus a fee per sale, without the cost and months of a custom build.
+- **Payment is the access event** — a student pays and access is granted instantly, with no manual collection.
 - **On AllCoaching the educator keeps 100% on monthly plans (0% commission, from Rs 3,999 a month) or 90% on yearly Starter (Rs 6,999 a year plus a 10% fee per sale).**
 
 ## Structure and distribution, not features.
@@ -39,7 +41,7 @@ If feature count is the wrong lens, what is the right one? A JEE platform should
 2. **Capability 02. Topic-wise problem sets** Graded practice problems organised by topic and difficulty — the part of JEE prep that actually builds speed and accuracy.
 3. **Capability 03. Ranked test series and PYQ** Full-length mocks and previous-year sets with negative marking, a timer and a rank, so a student knows where they stand.
 4. **Capability 04. Structured doubt-solving** Threaded or live doubt resolution that turns a recorded course into responsive coaching, which matters most in a problem-heavy subject.
-5. **Capability 05. Automated payments and access** Payment-to-access that grants entry on payment and expires on lapse, so you collect nothing by hand and keep your time for teaching.
+5. **Capability 05. Automated payments and access** Payment-to-access that grants entry on payment, so you collect nothing by hand and keep your time for teaching.
 6. **Capability 06. Reach beyond your contacts** Free demo content and shareable course links that reach students not already in your contacts; finding them stays the single hardest job for a solo educator.
 
 The first one or two are table stakes; any platform can host a video. **The difference between a tool and a coaching platform is whether it does the back four** — graded practice, ranks, doubt-solving and reach. That is the checklist worth carrying into any comparison.
@@ -72,7 +74,7 @@ Once the platform choice is made, starting is fast. This is the exact sequence f
 2. **Launch a branded app (a few clicks)** Create your branded JEE app on AllCoaching with mobile OTP — your logo, colours and subject. 7-day free trial, then from Rs 3,999 a month or Rs 6,999 a year. Live classes, recorded lessons, problem sets and test series live in one place.
 3. **Structure PCM content into a course** Organise chapter-wise lectures, concept notes and worked examples into a proper course or batch, so students get a clear path through the syllabus rather than scattered videos.
 4. **Add problem sets and ranked test series** Build topic-wise problem sets, full mocks and PYQ sets with auto-evaluation, rank and percentile. For JEE, this is the part aspirants pay for most.
-5. **Switch on payments, automate access** Turn on UPI, card and net-banking checkout. Payment becomes access: pay and access is instant, lapse and it expires, no manual collection. You keep 90% on yearly Starter or 100% on monthly plans.
+5. **Switch on payments, automate access** Turn on UPI, card and net-banking checkout. Payment becomes access: pay and access is instant, no manual collection. You keep 90% on yearly Starter or 100% on monthly plans.
 6. **Share free demo content** Post free demo lectures and a free mock on YouTube, Instagram and WhatsApp to build a first batch; a marketplace listing is only an extra.
 
 ## Beyond lectures: problem sets and ranks.
@@ -184,7 +186,7 @@ The best platform for an independent JEE teacher is not the one with the longest
 
 **How much does it cost to start online JEE coaching on a platform?**
 
-On a ready platform like AllCoaching it starts with a 7-day free trial, then Rs 3,999 a month at 0% commission or Rs 6,999 a year plus a 10% fee per sale (excl. GST) — no setup fee and no coding. The educator keeps 100% on monthly plans or 90% on yearly Starter. Building a custom JEE app instead can run to Rs 4-11 lakh in the first year plus months of work, which is why a ready platform is the practical route for an independent teacher.
+On a ready platform like AllCoaching it starts with a 7-day free trial, then Rs 3,999 a month at 0% commission or Rs 6,999 a year plus a 10% fee per sale (excl. GST) — no setup fee and no coding. The educator keeps 100% on monthly plans or 90% on yearly Starter. Building a custom JEE app instead costs lakhs in agency fees plus months of work, which is why a ready platform is the practical route for an independent teacher.
 
 **Can I start JEE coaching online without an institute or team?**
 
@@ -200,11 +202,11 @@ JEE tests Physics, Chemistry and Maths through multi-concept, numerical problem-
 
 **Should I build my own JEE app or use a ready platform?**
 
-For an independent teacher or small team, a ready platform is better. A custom app gives ownership but costs roughly Rs 4-11 lakh in year one, takes months, and carries the burden of hosting, maintenance and updates. A ready educator platform gives the branded app from Rs 3,999 a month or Rs 6,999 a year, with hosting and payments built in. A custom build only makes sense at large scale with a real budget.
+For an independent teacher or small team, a ready platform is better. A custom app gives ownership but costs lakhs in agency fees, takes months, and carries the burden of hosting, maintenance and updates. A ready educator platform gives the branded app from Rs 3,999 a month or Rs 6,999 a year, with hosting and payments built in. A custom build only makes sense at large scale with a real budget.
 
 **How does payment and access work on a JEE coaching app?**
 
-Payment is the access event: a student pays through UPI, card or net-banking and is granted access to the course or test series instantly, with no manual step from you. When a subscription lapses, access expires automatically. You are not verifying screenshots or adding members by hand, so your time stays on teaching, and you keep 90% of revenue on yearly Starter or 100% on monthly plans.
+Payment is the access event: a student pays through UPI, card or net-banking and is granted access to the course or test series instantly, with no manual step from you. You are not verifying screenshots or adding members by hand, so your time stays on teaching, and you keep 90% of revenue on yearly Starter or 100% on monthly plans.
 
 **How will JEE aspirants discover my coaching?**
 

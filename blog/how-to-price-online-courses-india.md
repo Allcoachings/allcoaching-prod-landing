@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-price-online-courses-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To price an online course in India, start from the value of the outcome to your student, check it against what similar options cost, then work out what you keep after platform fees, gateway charges, GST and yearly costs. If the take-home does not justify your hours, change the offer or the price before you publish, not after.
+To price an online course in India, start from the value of the outcome to your student, check it against what similar options cost, then work out what you keep after platform fees, gateway charges, GST and yearly costs. If the take-home does not justify your hours, change the offer or the price before you publish, not after. On AllCoaching, that platform line is easy to plug in.
 
-Most educators do the opposite. You teach SSC maths in Hindi on YouTube, a student asks for a paid course, and you pick ₹499 because it feels safe. A year later you have more students than you can support and less money than you expected.
+Yearly Starter is ₹6,999 plus 10% of each sale, and the monthly plans take 0% commission from ₹3,999 a month, both plus GST; above roughly ₹39,000 of monthly sales, the monthly plan leaves you more. No platform, ours included, sets the right price for you or guarantees the students who pay it.
 
 This guide gives you the method, seven pricing models, a worked revenue calculator with a fill-in worksheet, and the signals that tell you when to raise your price. Every rupee figure in it is illustrative; your outcome, audience and alternatives decide the real number.
 

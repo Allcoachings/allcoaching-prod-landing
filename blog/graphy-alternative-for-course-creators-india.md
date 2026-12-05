@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The best Graphy alternative depends on what you sell and what you want to own: for an educator who wants a website on their own domain and their own Android app (iOS app on Growth and Pro, after 30 days), set up without a sales call, AllCoaching is the closest fit; for selling sessions and digital products to followers, Exly; for mock tests, Learnyst; and for a dollar-paying global audience, Kajabi. If Graphy already works for you and your sales are steady, staying is a reasonable choice.
+The best Graphy alternative depends on what you sell and what you want to own: for an educator who wants a website on their own domain and their own Android app (iOS app on Growth and Pro, after 30 days), set up without a sales call, AllCoaching is the closest fit; for selling sessions and digital products to followers, Exly; for mock tests, Learnyst; and for a dollar-paying global audience, Kajabi. On AllCoaching a new academy usually starts on Starter yearly, ₹6,999 a year plus 10% per sale (+ GST), after a 7-day free trial; if you want to pay nothing until your first sale, Exly's no-upfront-fee plan suits you better. If Graphy already works for you and your sales are steady, staying is a reasonable choice.
 
 We are AllCoaching, so read this knowing who wrote it. Every competitor price below comes from that company's own pricing page, with the link and the date we checked it, and we say where another platform fits better than ours.
 

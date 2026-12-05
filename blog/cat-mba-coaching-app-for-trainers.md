@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A CAT or MBA-entrance trainer launches a high-ticket program on AllCoaching by designing a capped mentorship cohort, building percentile mocks, and running evening mock-analysis sessions — under their own brand, from ₹6,999 a year, keeping 90% on yearly Starter or 100% on monthly plans with a platform fee only on sales. High-ticket is not a price tag; it is a positioning decision the seat cap makes honest.
+**A CAT or MBA-entrance trainer selling a premium program needs percentile-based mocks, evening live sessions for mock analysis, and a cohort small enough that the price stays honest.** AllCoaching gives you the mocks, live classes and batches under your own brand, and you decide the seat count. A new trainer under about ₹20,000 of monthly sales should start on Starter yearly (₹6,999 a year + 10% per sale); once a cohort brings in more than about ₹39,000 a month, Starter monthly at ₹3,999 and 0% commission costs less. Prices + GST.
+
+It is not the fit if you expect the platform to fill the cohort, or want software to write your DILR sets: the aspirants and the questions come from you. High-ticket is a positioning decision, and the seat cap is what makes it believable.
 
 ## Key takeaways
 

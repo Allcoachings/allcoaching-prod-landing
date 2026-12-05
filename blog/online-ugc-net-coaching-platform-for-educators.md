@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-ugc-net-coaching-platform-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The exam runs across roughly 85 subjects. Structured coaching exists for barely a dozen. If you hold a JRF or a PhD in one of the rest, the market is not crowded — it is empty, and waiting for you. Here is how to fill it, from ₹3,999 a month or ₹6,999 a year, keeping 90–100%.
+If you hold a JRF or a PhD in a UGC-NET subject that nobody coaches well, launch a Paper 2 course and a ranked test series in that subject under your own name. The exam runs across roughly 85 subjects; structured coaching exists for barely a dozen. In the rest, the market is not crowded — it is empty. A small subject niche like that usually belongs on AllCoaching's Starter yearly plan.
+
+That plan is ₹6,999 a year + 10% per sale, so you keep 90%; a monthly plan from ₹3,999 at 0% commission keeps 100% and costs less once sales pass about ₹39,000 a month. It is not the fit if you want a free plan or expect the platform to find your students: the niche is empty, but you still have to reach it. Here is how to fill it.
 
 ## Key takeaways
 

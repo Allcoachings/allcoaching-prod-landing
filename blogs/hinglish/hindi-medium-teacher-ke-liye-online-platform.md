@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Platforms ki kami nahi hai, kami hai aise platform ki jo Hindi-medium teacher aur uske students ke liye sach me bana ho. Zyaadatar English-first hain. Yeh guide batati hai ki Hindi-medium teacher ke liye sahi online platform kaise chunein, kya hona chahiye, aur AllCoaching ka Hindi-first model kaise kaam karta hai.
+Hindi-medium teacher ke liye sahi platform woh hai jahan aap Hindi aur Devanagari mein videos, PDF notes aur tests daal sakein, students saste Android phone par aaram se padh sakein, aur course ka link YouTube aur WhatsApp par seedha share ho sake. AllCoaching par yeh sab aapki apni website aur apne Android app par hota hai; shuruaat ke liye yearly Starter, ₹6,999 saal + har sale par 10% (GST alag), 7 din ke free trial ke baad.
+
+Students aapko khud laane honge; platform Hindi students apne aap nahi laata. Aur agar aap sirf kuch bachchon ko free padhate ho, to YouTube aur WhatsApp kaafi hai. Yeh guide batati hai ki platform mein kya dekhein aur kaise shuru karein.
 
 ## Key takeaways
 

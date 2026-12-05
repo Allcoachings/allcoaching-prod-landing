@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-teach-online-without-showing-your-face-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The camera was never the lesson. Students come to learn, not to look at you — and a clear voice over a clean screen teaches as well or better. Here is exactly how to build a real teaching income without ever appearing on camera, keeping 90% of what you earn.
+Yes, you can teach online in India without showing your face. Record your voice over slides, a screen or a digital whiteboard, buy a decent microphone before any camera, and sell the course on a page where students pay and get access. Students pay for clear explanations; a free sample lesson, results and honest reviews build the trust a face would. AllCoaching can put that course on your own website and Android app.
+
+Its Starter yearly plan costs Rs 6,999 a year plus 10% per sale, so you keep 90%; monthly plans from Rs 3,999 take 0% commission (+ 18% GST). It will not make the videos or bring an audience for you. That still comes from your free faceless lessons on YouTube or Instagram.
 
 ## Key takeaways
 

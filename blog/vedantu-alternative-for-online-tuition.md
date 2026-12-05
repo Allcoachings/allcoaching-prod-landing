@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Instead of teaching through Vedantu, a tutor can run their own online tuition: live batches, recordings, notes and tests on a website with their own domain and their own Android app (iOS app on Growth and Pro, after 30 days), where they set the fee and keep the student list. Vedantu calls itself "the top choice for LIVE online classes for K1 to K12". For a teacher, it is a place to apply and teach, not software to buy, so the real comparison is between teaching with Vedantu, running your own tuition, or both.
+Instead of teaching through Vedantu, a tutor can run their own online tuition: live batches, recordings, notes and tests on a website with their own domain and their own Android app (iOS app on Growth and Pro, after 30 days), where they set the fee and keep the student list. Vedantu calls itself "the top choice for LIVE online classes for K1 to K12". For a teacher, it is a place to apply and teach, not software to buy, so the real comparison is between teaching with Vedantu, running your own tuition, or both. A tutor starting their own tuition on AllCoaching usually takes Starter yearly, ₹6,999 a year + 10% per sale; if you want students found for you and a timetable handed to you, teaching with Vedantu is the better fit.
 
 Teaching with a brand like Vedantu has clear advantages. Students are found for you, timetables and technology are handled, and Vedantu publishes what it says teachers can earn. Running your own tuition gives you your own fee, your own batch size and parents who know your name. You also have to find the students.
 

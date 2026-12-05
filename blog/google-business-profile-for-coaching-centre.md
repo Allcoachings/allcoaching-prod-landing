@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A Google Business Profile for a coaching centre is the free listing that puts your centre on Google Search and Google Maps, with your address, phone, hours, photos, reviews and website, so students searching "coaching near me" can find, call and visit you. If students come to your classroom, it is the first piece of local SEO to get right.
+A Google Business Profile for a coaching centre is the free listing that puts your centre on Google Search and Google Maps, with your address, phone, hours, photos, reviews and website, so students searching "coaching near me" can find, call and visit you. If students come to your classroom, it is the first piece of local SEO to get right. If you also sell courses online, the profile's website link can point to an AllCoaching academy on your own domain.
 
-Maybe you run a NEET and JEE centre in Patna, or a spoken English institute in Indore, and parents keep saying they "searched on Google but couldn't find you". Or you made a profile years ago and never touched it again. Either way, the profile is free, and getting it right is mostly about following Google's rules and keeping it current.
+Google allows a profile only for a place students can visit or a tutor who travels to them, so an online-only academy is generally not eligible. AllCoaching plans start from ₹6,999 a year + 10% per sale (+ GST), and the platform does not create, verify or manage the Google profile itself; that part stays with you.
 
 This guide covers eligibility, setup and verification, the name and category rules, what to fill in, how to earn genuine reviews, which website to link, and how to connect your centre to an online academy. It builds on our [beginner's guide to online academy SEO](https://allcoaching.in/blog/seo-for-online-academy-beginners-guide).
 

@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-An LMS with a custom domain means your whole teaching business — recorded courses, live classes, PDF notes, test series, student logins and checkout — is served at a web address **you own**. In 2026 connecting one takes **two DNS records** and a few minutes, not a developer and a fortnight. Here is exactly how it works, what every kind of provider actually charges for it, and the one thing a domain will never do for you.
+An LMS with a custom domain serves your recorded courses, live classes, PDF notes, test series, student logins and checkout at a web address **you own**, and connecting one takes **two DNS records** and a few minutes, not a developer. AllCoaching includes your own domain on every plan, from ₹6,999 a year plus 10% per sale or ₹3,999 a month at 0% commission (plus GST), alongside a free yourname.allcoaching.in address.
+
+Below: exactly how the connection works, what each kind of provider charges for it, and the one thing a domain will never do for you. It is an address, not an audience; if you need a free plan, or a platform that brings students to your door, this is not the setup for you.
 
 ## Key takeaways
 

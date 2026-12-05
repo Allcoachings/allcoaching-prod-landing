@@ -21,13 +21,13 @@
  "dek": "A fair comparison of a cloud LMS and a self-hosted setup such as WordPress with Tutor LMS or LearnDash, for Indian coaching institutes and tutors. Prices from each official site, dated, and a clear answer on when self-hosting is worth it.",
  "category": "Compare",
  "date_published": "2026-05-19",
- "date_modified": "2026-12-04",
+ "date_modified": "2026-12-05",
  "checked": "24 Oct 2026",
  "cover_alt": "Cloud LMS vs Self-Hosted for Coaching: cover with the AllCoaching studio order detail and a student app screen",
  "audience": "Coaching institute owners, tutors and independent educators in India choosing between a cloud LMS and a self-hosted LMS",
  "intro": [
-  "<strong>For most coaching institutes and tutors, a cloud LMS is the better choice, because the platform runs the hosting, security, updates, apps and payment setup while you teach.</strong> A self-hosted LMS, such as WordPress with the Tutor LMS or LearnDash plugin, gives you full control of the code and the server, and it also makes all of that work yours. Self-hosting is worth it when you already have a developer, already run a busy WordPress site, or must keep data on servers you control.",
-  "We are AllCoaching, a cloud LMS, so read this knowing who wrote it. To keep it fair, the plugin prices below come from each vendor's own pricing page, in US dollars exactly as published, with the date we checked them. We also say plainly where self-hosting is the better call.",
+  "<strong>For most coaching institutes and tutors, a cloud LMS is the better choice, because the platform runs the hosting, security, updates, apps and payment setup while you teach.</strong> A self-hosted LMS, such as WordPress with the Tutor LMS or LearnDash plugin, gives you full control of the code and the server, and it also makes all of that work yours. Self-hosting is worth it when you already have a developer, already run a busy WordPress site, or must keep data on servers you control. We are AllCoaching, a cloud LMS, so read this knowing who wrote it.",
+  "AllCoaching starts at ₹6,999 a year plus 10% per sale, or ₹3,999 a month at 0% commission (+ GST), after a 7-day free trial. To keep it fair, the plugin prices below come from each vendor's own pricing page, in US dollars exactly as published, with the date we checked them. We also say plainly where self-hosting is the better call.",
   "The short version of the trade-off: self-hosting is cheaper on software and more flexible, but you buy your own hosting, keep plugins and WordPress updated, secure the site, connect your own payment gateway, and build a mobile app separately if you want one. A cloud LMS bundles those jobs into one plan."
  ],
  "takeaways": [

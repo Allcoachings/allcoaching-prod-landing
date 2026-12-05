@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Apna coaching app kaise banaye free in 2026? Honest Hinglish mega guide — 3 real paths (DIY, white-label SaaS, apni academy ready platform par), the hidden costs most educators don't see, and how AllCoaching gives full app infrastructure after a 7-day free trial, from ₹3,999/month at 0% commission or ₹6,999/year + 10%.
+Seedha jawab: 2026 me poori tarah free coaching app (hosting, payments aur Play Store app ke saath) koi serious platform nahi deta. Bilkul free shuru karna hai to YouTube, WhatsApp aur UPI se chalaiye; apne naam ka app chahiye to developer se banwane ke bajay ek ready platform sabse kam kharche aur kam time ka raasta hai. AllCoaching par 7 din free trial hai, card nahi chahiye. Uske baad naye educator ke liye Starter yearly sahi rehta hai: ₹6,999 saal + har sale par 10%; sales ₹39,000 mahina ke upar jaaye to Starter monthly ₹3,999 par 0% commission (+ 18% GST). Aap chahte hain ki platform hamesha muft rahe, ya koi aur aapka app bana kar chalaye, to AllCoaching aapke liye nahi hai. Neeche teen paths aur unke hidden kharche hain.
 
 ## Key takeaways
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-coaching-academy-without-coding · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-You can create an online academy without a developer by using a no-code academy platform: sign up, pick a template, add your brand, build your first course from ready-made blocks, set up UPI checkout and connect your own domain. If your first module is already recorded, the build itself fits into one evening.
+You can create an online academy without a developer by using a no-code academy platform: sign up, pick a template, add your brand, build your first course from ready-made blocks, set up UPI checkout and connect your own domain. If your first module is already recorded, the build itself fits into one evening. On AllCoaching that costs ₹6,999 a year + 10% per sale on Starter yearly, plus GST, after a 7-day free trial with no card. If you need custom software beyond what any platform offers, or want someone else to build and run it, a developer or agency is the better choice.
 
 Picture a chemistry teacher in Lucknow with eighteen years of NEET and Class 12 batches behind him. Every time he thinks about going online, the same words stop him: app development, payment gateway, hosting, backend, developer. His teaching is ready. The technology, he assumes, is not something he can do himself.
 

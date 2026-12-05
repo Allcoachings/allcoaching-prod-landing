@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Drop-off is not a failure of student willpower — it is a failure of architecture: onboarding, early engagement, accountability. Fix the design and students who would have quit, finish. Here is where they leave, why, and the systems that keep them.
+To reduce student drop-off in online coaching, fix the first week: give every student a quick win in the first session, a clear path through the course, weekly tests with visible progress, attendance someone follows up on, and a group they belong to. Drop-off is a design problem, not a willpower problem. AllCoaching gives you the pieces, batches with attendance, test series with rank and leaderboard, live classes, from ₹6,999 a year + 10% per sale (+ GST).
+
+It does not send automatic reminders or chase absent students for you; the calls and messages stay your job. Here is where students leave, why, and the systems that keep them.
 
 ## Key takeaways
 

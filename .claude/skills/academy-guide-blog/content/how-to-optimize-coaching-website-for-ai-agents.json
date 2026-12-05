@@ -24,12 +24,13 @@
  "dek": "Make your coaching website readable and citable by ChatGPT, Perplexity, Gemini and Google AI Overviews: six GEO layers, a 14-day playbook and honest limits.",
  "category": "AI & Search",
  "date_published": "2026-05-29",
- "date_modified": "2026-12-04",
+ "date_modified": "2026-12-05",
  "cover_alt": "How to Optimize a Coaching Website for AI Agents: cover with the AllCoaching studio domain page and a student app screen",
  "audience": "Indian coaching educators, institute owners, and edtech marketers optimizing their web presence for AI-driven discovery in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "Generative Engine Optimization · Structured Data · Entity Authority · Answer Engines"
+  "To get a coaching website cited by ChatGPT, Gemini, Perplexity and Google's AI answers, write pages that answer one student's or parent's question in the first lines, add structured data that matches the visible text, keep your academy's name and details identical everywhere, allow the AI crawlers in robots.txt, publish an llms.txt, and show a named author and fresh dates. Nothing guarantees a citation, and anyone selling a guaranteed AI rank is overstating it. If your academy runs on AllCoaching, you get your own website on your own domain with a page builder, blog, and Google Analytics and Tag Manager plugins.",
+  "Plans start from ₹6,999 a year plus 10% per sale. AllCoaching does not write the pages, earn the mentions or promise AI visibility; that work stays with you."
  ],
  "takeaways": [
   "<strong>GEO (generative engine optimization)</strong> means making your pages easy for AI engines to parse, trust and quote.",

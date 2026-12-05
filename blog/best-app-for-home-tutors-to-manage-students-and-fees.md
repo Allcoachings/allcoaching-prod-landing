@@ -12,14 +12,16 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Every home tutor runs the same business out of five places at once — a diary, a chat thread, a payments app, a notebook, and their own memory. Nothing is wrong with that system until it quietly stops working, somewhere past twenty students. This is what to track, what to ignore, and how to run all of it from one app from ₹3,999 a month or ₹6,999 a year.
+Once you teach more than about twenty students at home, move them into one app that holds each student's record, batch, fee history and online payment, instead of splitting the business across a diary, chats and a UPI app. On AllCoaching that usually means Starter: ₹6,999 a year plus 10% on fees paid through it while those stay under about ₹20,000 a month, or ₹3,999 a month at 0% commission once they pass about ₹39,000 (Growth yearly sits in between; prices + 18% GST, 7-day free trial, no card).
+
+With fifteen students who pay in cash, a notebook still works, and there is no free plan to park on until then. AllCoaching is also not a school ERP, so there is no transport, payroll or timetable module. Below: what to track, what to ignore, and how to run it from one place.
 
 ## Key takeaways
 
 - **Six fields cover everything a home tutor needs** — name and class, parent contact, days and timing, fee and cycle, outstanding amount, and a progress note. The rest is software offering you fields you will not use.
 - **The diary breaks between 15 and 25 students** — not loudly, but by degrading: partial payments forgotten, reminders unsure, same-name students confused, dues left unasked.
 - **Outstanding dues is the one number you cannot be unsure about** — and it is precisely the number a notebook and a chat thread report least reliably.
-- **Institute software is priced for institutes** — the smallest tier commonly runs ₹500–₹2,000 per month plus a setup charge, for features built around staff you do not have.
+- **Institute software is priced for institutes** — often with a setup charge, for features built around staff you do not have.
 - **Automating the reminder solves an emotional problem, not a technical one** — most unpaid tuition in India is not refusal, it is something nobody asked about at the right moment.
 - **On AllCoaching it is included in every plan** — student records with fee history, batches, UPI and card collection, no setup fee, and 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
 
@@ -238,7 +240,7 @@ A tutor's own white-labelled space carrying their name, where students are enrol
 
 **What is the best app for home tutors to manage students and fees in India?**
 
-The best app for a home tutor is the one that keeps students, batches, fees and communication in a single place rather than solving only one of them. Judge any option against five things: a student record with contact and history, a schedule you can see at a glance, per-student dues visible without arithmetic, payment collection tied to that student record, and automated reminders. Institute ERP software does all of this but is built for two hundred students and priced accordingly, typically ₹500–₹2,000 a month plus setup at the smallest tier. An educator studio such as AllCoaching covers much of the same ground for an individual tutor from ₹3,999 a month or ₹6,999 a year, with UPI and card collection, and 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
+The best app for a home tutor is the one that keeps students, batches, fees and communication in a single place rather than solving only one of them. Judge any option against five things: a student record with contact and history, a schedule you can see at a glance, per-student dues visible without arithmetic, payment collection tied to that student record, and automated reminders. Institute ERP software does all of this but is built for two hundred students and priced accordingly. An educator studio such as AllCoaching covers much of the same ground for an individual tutor from ₹3,999 a month or ₹6,999 a year, with UPI and card collection, and 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
 
 **Do I need an app if I only have 10 to 15 students?**
 
@@ -250,7 +252,7 @@ Yes, up to a point, and that point arrives somewhere between fifteen and twenty-
 
 **How much does a student and fee management app cost for a home tutor?**
 
-It ranges from ₹0 to roughly ₹25,000 a year depending on what you pick. Institute-focused fee software starts around ₹500–₹2,000 per month at the smallest tier, often with a one-time setup charge, and is built for organisations with staff and multiple batches. A spreadsheet costs nothing in rupees but costs your evenings and offers no reminders or payment collection. An educator studio keeps setup simple — on AllCoaching there is no setup fee, and the platform charges 0% commission on every monthly plan or 10% per sale on yearly Starter.
+It depends on what you pick. Institute-focused fee software often adds a one-time setup charge, and is built for organisations with staff and multiple batches. A spreadsheet costs nothing in rupees but costs your evenings and offers no reminders or payment collection. An educator studio keeps setup simple — on AllCoaching there is no setup fee, and the platform charges 0% commission on every monthly plan or 10% per sale on yearly Starter.
 
 **What should a home tutor track for each student?**
 

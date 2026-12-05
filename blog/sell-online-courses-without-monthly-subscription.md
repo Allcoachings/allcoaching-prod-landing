@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-You can sell online courses without a monthly subscription in two ways: a pay-per-sale platform that takes a percentage of every sale and charges no fixed fee, or one annual plan with a smaller fee on sales (or none). Pay-per-sale usually costs least while sales are small; an annual plan costs less once yearly sales grow, from about ₹5 lakh in the examples below. If you are happy to pay monthly, a plan with 0% commission and no lock-in can leave you more once sales are steady.
+You can sell online courses without a monthly subscription in two ways: a pay-per-sale platform that takes a percentage of every sale and charges no fixed fee, or one annual plan with a smaller fee on sales (or none). Pay-per-sale usually costs least while sales are small; an annual plan costs less once yearly sales grow, from about ₹5 lakh in the examples below. If you are happy to pay monthly, a plan with 0% commission and no lock-in can leave you more once sales are steady. AllCoaching offers both: yearly plans with no monthly bill from ₹6,999 + 10% per sale, and monthly plans at 0% from ₹3,999, plus GST. If you want to pay nothing at all until your first sale, a pure pay-per-sale platform fits better than any AllCoaching plan.
 
 Most educators meet the monthly bill at the worst moment. You teach SSC maths in Hindi on YouTube, or spoken English on Instagram, and decide to sell your first course. The platform you like bills you every month, in the months you sell well and in the months you sell nothing, such as the weeks after an exam when students disappear.
 

@@ -23,12 +23,12 @@
  "dek": "How AI can personalise coaching in 2026: what works today, what is early, three honest limits, and a 30-day starter plan for educators.",
  "category": "Teaching & Content",
  "date_published": "2026-05-22",
- "date_modified": "2026-12-04",
+ "date_modified": "2026-12-05",
  "cover_alt": "Role of AI in Personalized Learning for Coaching: cover with the AllCoaching studio app build page and a student app screen",
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "How AI can personalise coaching in 2026 — diagnosis, practice, doubt help and timely nudges — which parts work today, which are early, and how a coaching educator can start without a data-science team."
+  "AI can personalise coaching today in a few practical ways: breaking test results down by chapter, flagging students whose scores or attendance are slipping, helping you draft practice questions that you then check, and answering routine doubts. Fully adaptive learning paths and AI tutoring in regional languages are still early, and the teacher still decides what each student does next. AllCoaching does not generate questions or tests with AI. What it gives you is the data to personalise from — test series with rank, percentile and solutions, batch attendance and CSV exports — in one academy on your own domain and app, from ₹6,999 a year plus 10% per sale (plus GST). If AI question generation is the main thing you need, pick a dedicated tool for it."
  ],
  "takeaways": [
   "<strong>Personalisation is a loop:</strong> diagnose, assign practice, re-check, intervene. AI can speed up each step; it does not replace the teacher.",

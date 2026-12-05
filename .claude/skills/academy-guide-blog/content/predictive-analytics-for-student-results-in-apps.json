@@ -28,7 +28,7 @@
  "audience": "Indian coaching institute owners, independent educators, and edtech decision-makers evaluating predictive analytics and early-warning systems for student results in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "Predictive Analytics · Early-Warning Systems · Leading Indicators · NEET / JEE Outcomes"
+  "<strong>Predictive analytics in a coaching app can flag students likely to slip weeks before a mock result does, using leading signals such as falling logins, unfinished lessons and a dropping test-score trend, but the flag only helps if a teacher acts on it.</strong> Prediction is the easy part; the call, the extra test or the doubt session is the value. AllCoaching is not a prediction tool. It gives you the raw signal in one place: test series with rank and percentile, batches with attendance, and CSV exports of ranks and attendance to analyse, from ₹6,999 a year + 10% per sale (+ GST). If you need a built-in at-risk model, look elsewhere."
  ],
  "takeaways": [
   "<strong>Prediction is the easy part; intervention is the value.</strong> A fairly simple model on good data flags risk well — but a prediction nobody acts on changes no result. The action the flag triggers is the whole product.",
@@ -36,7 +36,7 @@
   "<strong>Features beat algorithms.</strong> Most accuracy comes from feature engineering — \"login frequency falling versus a student's own baseline\" — and from the action threshold, not from a fancy model. A simple, interpretable classifier usually wins on thin data.",
   "<strong>Data density is the real bottleneck.</strong> Prediction is trustworthy only when a meaningful share of learning happens in one place; behaviour scattered across YouTube, PDFs, and WhatsApp gives a signal too thin to predict anything.",
   "<strong>An at-risk score is a prompt, never a verdict.</strong> Read it through precision and recall — catch real risk without crying wolf — and use it to direct a teacher's attention, not to label or rank-and-shame a child. Under the DPDP Act 2023, the flag must trigger help, not punishment.",
-  "<strong>Prediction does not solve enrolment — discovery does.</strong> Analytics improves the results and retention of students you already have; it does not find new ones. That is why it belongs inside an ecosystem that also supplies reach."
+  "<strong>Prediction does not solve enrolment — discovery does.</strong> Analytics improves the results and retention of students you already have; it does not find new ones. That is why it belongs next to the channels that bring you new students."
  ],
  "sections": [
   {

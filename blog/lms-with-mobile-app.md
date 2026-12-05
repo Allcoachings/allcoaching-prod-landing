@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-An LMS with a mobile app can mean three different things: a shared app where your course sits inside the platform's own app, your own white-label app published under your name on Google Play and the App Store, or a mobile website that students open in a browser or add to their home screen as a PWA. They look similar in a sales pitch, but they differ on brand, on who owns the store listing and on what happens if you ever switch.
+An LMS with a mobile app can mean three different things: a shared app where your course sits inside the platform's own app, your own white-label app published under your name on Google Play and the App Store, or a mobile website that students open in a browser or add to their home screen as a PWA. They look similar in a sales pitch, but they differ on brand, on who owns the store listing and on what happens if you ever switch. AllCoaching is the second kind.
 
-Maybe you teach NEET biology to students in Patna and Ranchi, and every one of them studies on an Android phone. Or you run a spoken English batch and parents keep asking, "Is there an app?". So you start comparing LMS platforms, and every pricing page says "mobile app included". The real question is: whose app?
+Every AllCoaching plan includes your own Android app, published on your own Play Console; the iOS app comes on Growth and Pro after 30 days on the plan. Without iOS, yearly Starter (₹6,999 a year + 10% per sale) is the usual start; if you need iOS and sell under about ₹40,000 a month, yearly Growth (₹12,999 + 7.5%); GST extra. If you want a vendor to publish the app under its own developer account so you never touch a store console, AllCoaching is not that.
 
-This guide explains the three kinds of app, why the app matters for students in India, a comparison table, the 12 things to check before you pay, and 7 steps to choose an LMS and publish your app. If you have already decided you want an app in your own name, our guide to [getting a white-label app for educators in India](https://allcoaching.in/blog/white-label-app-for-educators-india) goes deeper on that one option.
+For the own-app option in depth, see [getting a white-label app for educators in India](https://allcoaching.in/blog/white-label-app-for-educators-india).
 
 ## Key takeaways
 

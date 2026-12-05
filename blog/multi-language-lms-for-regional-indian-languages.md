@@ -12,13 +12,12 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Indian educators searching for a multi-language LMS are usually **solving the wrong problem**. The real bottleneck for Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi, Odia, Assamese, and Urdu teachers is not UI translation — it is **content discovery in the learner's language**. That is a discovery problem, not an LMS feature.
+If you teach in Hindi, Tamil, Telugu, Bengali, Marathi or another Indian language, you do not need an LMS that translates its menus into twelve languages; you need one where every course title, lesson, PDF and test can be in **your** language, and a way for learners who search in that language to find you. Menu translation is what most "multi-language LMS" lists sell. **Content discovery in the learner's language** is the real problem. For one educator or a small academy teaching in one regional language (or Hinglish), AllCoaching fits: your own website and app with all content in your language, from Starter yearly at ₹6,999 + 10% per sale. If you run a school that needs the platform interface itself in several languages, or a free self-hosted system, look at Moodle instead.
 
 ## Key takeaways
 
 - **The "multi-language LMS" category solves UI translation, not content discovery** — Moodle, Canvas, Teachable, Thinkific, Graphy, Classplus all translate menus but leave educators and students to handle language-matching manually.
 - **India has 22 scheduled languages under the Eighth Schedule of the Constitution** — Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Urdu, Kannada, Odia, Malayalam, Punjabi, Assamese plus 10 more — all endorsed by NEP 2020 as mediums of instruction.
-- **Standalone multi-language LMS costs ₹24K–₹3L per year** in India — Moodle self-hosted (₹24K–₹3L hosting + plugin maintenance), Canvas (₹50K–₹2L+ institutional), Teachable (₹42K+ basic), Thinkific (₹34K–₹2L), Graphy/Classplus (₹35K–₹3L+) — none of which solves regional discovery.
 - **On AllCoaching you teach in your own language** — Hindi, Tamil, Telugu, Bengali, Marathi or another Indian language, or Hinglish — on your own academy and app, with a marketplace listing where students browse by language as an extra.
 - **Regional-language courses can convert well** with students who prefer that language — lower comprehension friction, higher cultural fit and less crowded competition all help, though results vary.
 - **NEP 2020's mother-tongue mandate creates structural demand** for regional-language online teaching content — the policy explicitly prioritises mother-tongue instruction till at least Grade 5 (preferably Grade 8) and endorses regional-language education through higher education.

@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The right Skool or Circle.so alternative in India depends on what your members are really paying for: if it is a structured study batch with live classes, tests and notes, sold in rupees with UPI checkout under your own app and domain, AllCoaching fits; if it is a discussion feed with posts, levels and member chat, a community platform such as Skool, Circle.so or India's TagMango fits better.
+The right Skool or Circle.so alternative in India depends on what your members are really paying for: if it is a structured study batch with live classes, tests and notes, sold in rupees with UPI checkout under your own app and domain, AllCoaching fits; if it is a discussion feed with posts, levels and member chat, a community platform such as Skool, Circle.so or India's TagMango fits better. For a study batch selling under about ₹20,000 a month, AllCoaching Starter yearly at ₹6,999 + 10% per sale (+ GST) is the plan to start on.
 
 We are AllCoaching, so read this knowing who wrote it. Every competitor price below comes from that company's own pricing page, with the link and the date we checked it, and we say plainly where another platform fits better than ours. That includes the community feed itself, which is not a feature we list today.
 

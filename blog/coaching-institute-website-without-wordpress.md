@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/coaching-institute-website-without-wordpress · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -12,18 +12,18 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-You can create a coaching institute website without WordPress or a developer by using a hosted academy platform: pick a theme, edit the text, colours and logo, add your courses with prices, connect your own domain and publish. Hosting, security updates, course pages, student login and UPI checkout come built in, so there are no plugins to install or patch.
+You can create a coaching institute website without WordPress or a developer by using a hosted academy platform: pick a theme, edit the text, colours and logo, add your courses with prices, connect your own domain and publish. Hosting, security updates, course pages, student login and UPI checkout come built in, so there are no plugins to install or patch. AllCoaching works this way.
 
-Maybe you run a JEE and NEET centre in Kota with three batches and a WhatsApp number painted on the board. Maybe you teach spoken English or yoga online, and a cousin once set up a WordPress site that now shows an update warning every time you log in. Either way, students ask the same three questions before they join: what do you teach, what does it cost, and how do I pay. A good coaching website answers all three on a phone, in under a minute.
+Start with the 7-day free trial; a new centre usually fits yearly Starter at ₹6,999 plus 10% per sale, and the ₹3,999 monthly plan at 0% commission pays off once sales pass about ₹39,000 a month (plus GST). Your own domain and Android app come on every plan. If you only want a brochure site with a blog, or school ERP features such as timetables and transport, WordPress or an ERP is the better choice.
 
-This guide covers the pages a coaching website needs, the build steps, how course pages get found on Google, how payments work, the legal pages to add, what it costs, and when WordPress is still the better choice. If you want a full academy with courses, tests and live classes, read [how to start an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps) alongside it.
+For a full academy with courses, tests and live classes, read [how to start an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps) alongside this guide.
 
 ## Key takeaways
 
 - **A coaching institute website needs seven pages:** home, courses with prices, about the teacher, results (only if real), free content, contact with WhatsApp, and policies.
 - **WordPress itself is free software, but a coaching site on it is a stack:** hosting, a theme and page builder, an LMS plugin, a payment plugin, video hosting, security and updates, and a separate app.
 - **A hosted academy platform replaces the stack with one login:** pick a theme, edit text, colours and logo, add courses, connect your domain and publish.
-- **Course pages can be SEO-ready by default:** on AllCoaching, a course page with SEO meta, schema and checkout is created when you save a course.
+- **Give every course its own page:** a clear title, the syllabus as text, the price and a checkout, so students and Google can both understand it.
 - **Build for the phone first.** Google indexes the mobile version of a site, and most students in tier-2 and tier-3 towns will open your link on a phone.
 - **Add privacy, terms and refund pages before you sell.** Payment gateways and students both look for them.
 - **On AllCoaching:** a 7-day free trial with no card, then monthly plans at 0% commission from ₹3,999 a month or yearly plans from ₹6,999 plus a fee per sale, plus GST, with your own domain free to connect and your own Android app on every plan.

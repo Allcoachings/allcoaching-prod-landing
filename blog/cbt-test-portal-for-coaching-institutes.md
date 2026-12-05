@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/cbt-test-portal-for-coaching-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 25 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 26 min read
 
 **On this page**
 
@@ -14,7 +14,7 @@ Start your online academy today. **7 days free.**
 
 If you run a coaching institute with 100 to 300 students and want a CBT test portal under your own brand, take an academy platform with the test engine built in, not a separate test tool: your students get timed mock tests with negative marking, auto-grading, rank and percentile on your own domain and Android app. On AllCoaching that is the Starter yearly plan at ₹6,999 a year plus a 10% fee per sale (prices + 18% GST) while your online sales are under about ₹20,000 a month, and Starter monthly at ₹3,999 a month with 0% commission once they cross about ₹39,000 a month. Tests and students are unlimited on every plan, so the cost does not climb with each student or each mock, and every plan starts with a 7-day free trial, no card needed.
 
-That is the short answer. The longer one depends on your situation. Maybe your tests are part of the classroom fee and you only want students to practise on a screen before the real exam. Maybe you want to sell a test series to students outside your city. Maybe parents ask every Sunday what their child's rank was, and you are still typing marks into Excel after a Google Form.
+It is not the fit if you need webcam proctoring, OMR sheet scanning or a ready question bank: AllCoaching does none of those, and you upload your own papers. That is the short answer. The longer one depends on your situation. Maybe your tests are part of the classroom fee and you only want students to practise on a screen before the real exam. Maybe you want to sell a test series to students outside your city. Maybe parents ask every Sunday what their child's rank was, and you are still typing marks into Excel after a Google Form.
 
 This guide is written for that decision. It covers what a CBT test portal for a coaching institute must have, the five kinds of option and how to judge them, what each cost head is, which plan fits which institute, and how the test series works in the AllCoaching studio, with real screenshots. If you want the method of writing good mocks instead, read our guide on [how to create interactive mock tests online](https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online).
 

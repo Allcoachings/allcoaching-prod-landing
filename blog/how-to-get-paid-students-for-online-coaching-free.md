@@ -12,9 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-You can get students online without ads by teaching useful lessons in public on YouTube, Instagram, WhatsApp and Telegram, offering a free sample lesson or free live class, and sending everyone to a course page where they can pay. It takes a weekly routine and a few months, not an ad budget.
-
-Maybe you teach SSC maths in Hindi and have 800 YouTube subscribers but no paid batch yet. Or you run a NEET centre in a tier-2 city and want online students without spending on Meta ads. Or you teach yoga or spoken English and your reels get likes, but nobody asks for the fee. The fix is the same: the right channels, one clear offer, and a path from free to paid.
+You can get students online without ads by teaching useful lessons in public on YouTube, Instagram, WhatsApp and Telegram, offering a free sample lesson or free live class, and sending everyone to a course page where they can pay. It takes a weekly routine and a few months, not an ad budget. Every channel needs somewhere to send people. If you want that course page on your own website and Android app, AllCoaching gives you one from ₹6,999 a year plus 10% per sale, or ₹3,999 a month at 0% commission once you sell more than about ₹39,000 a month (+ GST), after a 7-day free trial. It is software, not an audience: it will not bring students for you, and no honest platform guarantees enrolments.
 
 This guide covers nine organic channels with concrete how-tos, a free-to-paid ladder, a 7-step playbook and a weekly routine you can start this week.
 

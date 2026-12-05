@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/hinglish/branded-mobile-app-for-tutors-under-10000-free · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Haan, fixed fee ₹10,000 se kam me apna branded app mil sakta hai — par sales par fee, GST aur store accounts bhi jodiye. Published prices ke saath honest 2026 Hinglish guide.
+Haan, ₹10,000 se kam fixed fee me apna branded app mil sakta hai. AllCoaching ka yearly Starter ₹6,999 saal (GST alag) hai, sales par 10% fee ke saath, aur usme aapke apne Play Console account par aapka Android app aur apna domain dono included hain. iOS app Starter par nahi milta; woh Growth ya Pro par, plan ke 30 din baad milta hai.
+
+Par headline price poora kharcha nahi hai: sales fee, GST, Google Play ($25 ek baar) aur domain bhi jodiye. App khud students bhi nahi laata. Agar aapko hamesha ke liye free app chahiye, ya aap sirf 4-5 bachchon ko free padhate ho, to yeh aapke liye fit nahi hai.
 
 ## Key takeaways
 

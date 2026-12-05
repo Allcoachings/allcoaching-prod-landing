@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**App fatigue is the reluctance students feel to download, sign up for and keep one more app, and in Indian online education it shows up as students who never get past your install step.** The fix for an educator is not a better app pitch. It is an academy that works in the browser on your own domain first, with your own app offered to the students who want it.
+**App fatigue is the reluctance students feel to download, sign up for and keep one more app, and in Indian online education it shows up as students who never get past your install step.** The fix for an educator is not a better app pitch. It is an academy that works in the browser on your own domain first, with your own app offered to the students who want it. AllCoaching gives you both on every plan, a website on your domain and your own Android app, starting at Starter yearly for ₹6,999 + 10% per sale. If you want a platform whose app already has students in it and sends them to you, AllCoaching is not that.
 
 Picture a Class 12 NEET student in Gaya. Her phone has 64 GB of storage, a school app, YouTube, WhatsApp, Telegram, two test-series apps and an app from a teacher she tried last year. Her monthly data pack runs out around the 20th. You send her a link to your new biology batch and the first thing it asks is to install another app. She closes it and goes back to YouTube.
 

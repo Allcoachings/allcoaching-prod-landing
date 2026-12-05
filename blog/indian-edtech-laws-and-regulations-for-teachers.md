@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A **scannable, plain-English reference** to the 11 most important Indian laws every online teacher must know in 2026 — what each one requires, what happens if you ignore it, and which obligations a platform handles on your behalf.
+An online teacher in India mainly has to handle tax (GST once you cross the registration threshold, and income tax every year), student data under the DPDP Act, 2023 (parental consent for anyone under 18), consumer law on refunds and honest course claims, ASCI rules for ads, POCSO and safe conduct with minors, the IT Rules and copyright. Most of these stay with you as the seller, whichever platform you use; on AllCoaching, the platform side (hosting, payment processing, DRM and watermarks, and the platform's own policies) is covered. Not legal advice.
+
+AllCoaching does not file your GST, write your refund policy or give legal advice; for those, use a CA or lawyer. Below: the 11 laws in plain English, what each requires and what happens if you ignore it.
 
 ## Key takeaways
 

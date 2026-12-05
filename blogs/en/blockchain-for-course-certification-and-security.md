@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Verifiable Credentials · Cryptographic Hashing · Tamper-Evidence · DigiLocker & NAD
+Most coaching institutes do not need a blockchain to secure course certificates. A certificate whose content is hashed and signed by the issuer, with a public link anyone can check, gives the same tamper-evidence at far less cost; keep personal data off any public chain because of the DPDP Act, 2023, and for formal academic records India already uses DigiLocker and the National Academic Depository. AllCoaching is not a credential issuer, so if verified certificates are the core of what you sell, use a dedicated credential service.
+
+Where AllCoaching fits is the course itself: selling it under your own brand with DRM video and watermarked PDFs, from ₹6,999 a year + 10% per sale (+ GST).
 
 ## Key takeaways
 
@@ -319,7 +321,7 @@ Yes, through a revocation mechanism — but how cleanly depends on the architect
 
 **What should I look for in a platform's course certificates?**
 
-Look for certificates that carry a tamper-evident hash and an issuer signature, a public verification link anyone can check without contacting you, a revocation path, and personal data kept off any public chain. Ask your platform which of these it supports before you rely on it; this design delivers tamper-evidence, independent verification and revocation without wallet-and-key friction for students. Crucially, a certificate carries weight when it is issued under the educator's own academy brand, where their reputation, reviews, and track record are visible, so the credential carries trust signals a standalone tamper-proof PDF never could. The educator gets verifiable security plus the issuer reputation that makes a certificate actually valued, included on every plan with no separate fee.
+Look for certificates that carry a tamper-evident hash and an issuer signature, a public verification link anyone can check without contacting you, a revocation path, and personal data kept off any public chain. Ask your platform which of these it supports before you rely on it; this design delivers tamper-evidence, independent verification and revocation without wallet-and-key friction for students. Crucially, a certificate carries weight when it is issued under the educator's own academy brand, where their reputation, reviews, and track record are visible, so the credential carries trust signals a standalone tamper-proof PDF never could.
 
 **Does a tamper-proof certificate make my course more valuable?**
 

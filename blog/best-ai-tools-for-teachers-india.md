@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The best AI tools, by the job they do — lesson plans, quizzes, slides, video, marketing. Plus the part every other list skips: AI makes content fast, but a folder of AI-made notes earns nothing. Here is how to turn it into income.
+For most teachers in India, three kinds of AI tool cover the work: a general assistant such as ChatGPT, Gemini or Claude for lesson plans, notes and practice questions; Canva for slides and worksheets; and an AI video or voice tool for short explainers. Use them as drafters and check every answer before a student sees it, because raw AI output can be confidently wrong. What none of them does is sell, and that is the gap AllCoaching fills.
+
+If you want that material to earn, AllCoaching gives you an academy under your own name to host and sell it, from ₹6,999 a year + 10% per sale (Starter) or ₹3,999 a month at 0% commission, plus GST. It does not generate questions or content for you; if that is the main thing you need, a dedicated AI quiz tool is the better pick.
 
 ## Key takeaways
 

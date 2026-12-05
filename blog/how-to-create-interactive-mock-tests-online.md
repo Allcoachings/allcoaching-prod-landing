@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Most coaching institutes are still shipping PDF mock tests in a market that quietly stopped attempting them. The 2026 playbook for building interactive online mock tests — auto-graded, educator-reviewed, leaderboard-ranked, and engineered to compound student engagement rather than measure it.
+To create an interactive mock test online, write or draft your MCQs, review every answer key, add them to a test portal, set marks, negative marking, a timer and attempt limits, and publish it so students get an instant score, rank, solutions and a leaderboard. The analytics then show which topics to fix in the next test. A PDF test does none of this. AllCoaching includes this test series portal on every plan, inside your own website and Android app.
+
+Most educators starting a series pick yearly Starter at ₹6,999 a year plus 10% per sale (plus GST). The platform does not generate questions: you draft them yourself or with ChatGPT, Gemini or Claude and check each one. For a free one-off quiz in your own class, Google Forms is enough.
 
 ## Key takeaways
 

@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The honest answer: AI is replacing the commodity of explanation — not the educator. It cannot replace trust, accountability, mentorship, or the brand a student chooses. The teachers at risk are the pure explainers; the ones who win use AI as leverage and own their students.
+**No. AI tutors will take over much of the explaining in coaching, but not the teacher students trust to plan the syllabus, check progress and hold them to it.** The teachers at risk are pure explainers with no relationship, brand or outcome attached to their work; those who let AI draft faster and spend the saved time on mentoring and tests gain. If you want that brand and student relationship to be your own, AllCoaching gives you an academy under your name, from ₹6,999 a year + 10% per sale or ₹3,999 a month at 0% commission, plus GST. It is not an AI tutor and does not generate questions or tests; if that is what you are shopping for, look at dedicated AI tools.
 
 ## Key takeaways
 

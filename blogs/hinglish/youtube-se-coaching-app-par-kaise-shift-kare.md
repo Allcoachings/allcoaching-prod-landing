@@ -12,14 +12,14 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-YouTube subscribers aapke nahi hain, woh ek rented audience hain. Yeh honest Hinglish guide batati hai ki apne serious learners ko apne owned branded coaching app par kaise le jaaye, YouTube ka discovery toda bina, aur AllCoaching ka shorts-to-app funnel kaise kaam karta hai.
+YouTube se coaching app par shift karne ka sahi tareeka YouTube chhodna nahi hai: free lessons aur Shorts YouTube par rakho, aur full course, test series aur live doubt classes apne branded app par becho, har video me ek hi link ke saath. Subscribers ek rented audience hain; app par aaya student aapka hai. Channel chhota hai aur sales ₹20,000/mahina se kam, to AllCoaching yearly Starter (₹6,999/saal + har sale par 10%) se shuru karo; ₹39,000/mahina se upar monthly Starter ₹3,999 par 0% commission behtar hai. GST alag. Agar viewers abhi paid course ke liye ready nahi hain, to koi app madad nahi karega; pehle content aur trust banao.
 
 ## Key takeaways
 
 - **YouTube se coaching app par shift karne ka matlab YouTube chhodna nahi hai.** Sahi approach: YouTube ko top-of-funnel discovery rakho, aur serious learners ko owned branded app par convert karte raho. Donon saath chalte hain.
 - **YouTube subscribers ek rented audience hain.** Algorithm reach decide karta hai, aapke paas student ka contact ya data nahi, aur ad-revenue ka bada hissa platform leta hai. Ownership aur direct relationship missing hai.
-- **Owned branded coaching app par aap 90% revenue rakhte hain.** AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%, YouTube ke low-RPM ad model ke ulta.
-- **Migration ka 6-step playbook:** branded studio launch (60 sec), best free lessons mirror, paid depth layer, har video par single CTA, loyal-subscriber launch offer, aur marketplace listing on (extra). Pehla paid batch usually 2 weeks me.
+- **Owned branded coaching app par aap yearly Starter par 90% aur monthly plans par 100% revenue rakhte hain.** AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%, YouTube ke low-RPM ad model ke ulta.
+- **Migration ka 6-step playbook:** branded studio launch, best free lessons mirror, paid depth layer, har video par single CTA, loyal-subscriber launch offer, aur marketplace listing on (extra).
 - **Rule simple hai, free hook YouTube par, paid depth owned app par.** Shorts aur concept clips discovery ke liye; full course, live doubt classes, test series, notes app par jiske liye students paisa dete hain.
 - **AllCoaching ka marketplace listing ek extra darwaza hai.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
 

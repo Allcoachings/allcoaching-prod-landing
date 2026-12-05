@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The best app for a CLAT or law-entrance coach carries both halves of the job under the coach's own brand: passage-faithful legal-reasoning tests with ranks and negative marking, and discussion-led live classes where answers are defended out loud. On AllCoaching that is included from ₹3,999/mo or ₹6,999/yr — 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keep 90% or 100%.
+A CLAT or law-entrance coach needs an app that carries both halves of the job under their own brand: passage-based sectional drills and full mocks with negative marking, rank and percentile, and discussion-led live classes where answers are defended out loud. AllCoaching runs both from one studio. For a new or boutique batch, yearly Starter at ₹6,999 + 10% per sale costs least; once fees pass about ₹39,000 a month, move to Starter monthly at ₹3,999 with 0% commission (+ 18% GST).
+
+It is not the fit if you want passages or legal-GK questions written for you, by people or by AI, or if you expect the platform to send you aspirants. The passages, the argument and the audience stay yours.
 
 ## Key takeaways
 

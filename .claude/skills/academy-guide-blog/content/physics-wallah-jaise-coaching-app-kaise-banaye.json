@@ -28,10 +28,11 @@
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
-  "Bade edtech brands ki technology — live streaming, test engine, app — yeh guide ise simple bhasha me kholti hai, aur dikhati hai ki yeh poora stack aaj ek <em>akele educator</em> ko ek annual plan me kaise milta hai. Plus woh sach jo koi nahi batata: PW jaisa asli moat tech nahi, audience aur trust hai."
+  "<strong>PhysicsWallah jaisa coaching app banane ke liye aaj coding ya crores ki team nahi chahiye: branded app, live classes, test series aur UPI payments ready-made academy platform par mil jaate hain.</strong> Mushkil hissa tech nahi, audience aur trust hai, jo PW ne saalon ke YouTube content se banaya. AllCoaching par yeh stack aapke apne naam se milta hai.",
+  "Naya educator yearly Starter le (₹6,999/saal + har sale par 10%). Agar iOS app bhi chahiye, to Growth yearly (₹12,999 + 7.5%, plan par 30 din ke baad iOS), GST alag. Agar aap chahte ho ki app khud students laaye ya AI aapke test bana de, to AllCoaching woh nahi karta."
  ],
  "takeaways": [
-  "<strong>PhysicsWallah jaise app ka core tech ab commoditized aur affordable hai.</strong> Branded app, live classes, test series, payments — yeh poora stack AllCoaching par ₹6,999/year (Starter plan) milta hai, bina coding ke.",
+  "<strong>PhysicsWallah jaise app ka core tech ab commoditized aur affordable hai.</strong> Branded app, live classes, test series, payments — yeh poora stack AllCoaching par ₹6,999/year + 10% fee per sale (Starter plan) se milta hai, bina coding ke.",
   "<strong>App banana aur PW jaisa brand banana do alag cheezein hain.</strong> Tech aasaan ho gayi; asli mehnat teaching, audience, aur trust banane me hai — woh kisi software se nahi aata.",
   "<strong>PW ki success ka formula:</strong> strong teaching + ek bada YouTube audience (saalon me bana) + affordability + consistency. App ne us trust ko scale kiya, banaya nahi.",
   "<strong>Bade apps ki tech simple hai:</strong> live streaming infra, test engine, aur app+payments+CRM. Pehle isme crores aur team lagti thi; ab no-code studio me built-in.",

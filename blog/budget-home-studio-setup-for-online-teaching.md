@@ -12,15 +12,17 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The **exact ₹15,000 home studio** Indian teachers actually need to start teaching online — every item, real price ranges, 3 upgrade tiers, and the 5 mistakes that drain the budget without improving teaching quality.
+A home studio for online teaching in India can be built for around **₹15,000** (illustrative; check current prices): a USB condenser mic, an HD webcam or your phone, a ring light, a pen tablet, headphones, a tripod and a plain wall, with free software for recording and live classes. Spend on the mic first. Students forgive grainy video; they leave over echo. Once you are recording, AllCoaching is where you can sell those classes under your own name.
+
+You get your own website, Android app and DRM-protected video from ₹6,999 a year + 10% per sale on yearly Starter (+ 18% GST). The platform sells no equipment and will not find students for you, and if you only teach a few students live on Zoom, you do not need it yet. Below: every item, three upgrade tiers and the five mistakes that waste the budget.
 
 ## Key takeaways
 
-- **₹15,000 builds a complete home studio for online teaching** in 2026 — USB condenser mic (Maono PM422 ₹2,500–₹3,500), HD webcam (Logitech C270 or phone-as-webcam ₹0–₹2,000), LED ring light (₹800–₹1,500), pen tablet (XP-Pen Star G640 ₹2,500–₹3,500), headphones, tripod, plain backdrop, USB hub, free software.
+- **About ₹15,000 builds a complete home studio for online teaching** in 2026 (illustrative price ranges; check current listings before you buy) — USB condenser mic (Maono PM422 ₹2,500–₹3,500), HD webcam (Logitech C270 or phone-as-webcam ₹0–₹2,000), LED ring light (₹800–₹1,500), pen tablet (XP-Pen Star G640 ₹2,500–₹3,500), headphones, tripod, plain backdrop, USB hub, free software.
 - **Audio-first principle** — audio quality matters more than video quality. Students forgive grainy video; they cannot tolerate echo or muffled audio. The highest-leverage investment is a decent USB mic, not a DSLR camera.
-- **3-tier upgrade path** — Tier 1 Starter (₹15K), Tier 2 Growth (₹35K with upgraded mic + larger pen tablet + LED panel), Tier 3 Pro (₹1L with broadcast mic + DSLR + soundproofing). **Most educators stay at Tier 1 successfully for 2–3 years**.
+- **3-tier upgrade path** — Tier 1 (about ₹15K), Tier 2 (about ₹35K with upgraded mic + larger pen tablet + LED panel), Tier 3 (about ₹1L with broadcast mic + DSLR + soundproofing), all illustrative. **Tier 1 is enough for a long time**; upgrade only when a specific limit shows.
 - **The free software stack covers everything** — OBS Studio (recording + live), Audacity (audio editing), Zoom or Google Meet (live classes), Canva (slides), DaVinci Resolve (video editing). Zero software cost in Year 1.
-- **5 common mistakes drain ₹40,000–₹1,50,000 of budget** — buying a DSLR before a good mic, splurging on a green screen, over-investing in pen tablet upgrades, paying for premium video editing software, buying studio-grade backdrops instead of plain walls.
+- **5 common mistakes drain the budget** — buying a DSLR before a good mic, splurging on a green screen, over-investing in pen tablet upgrades, paying for premium video editing software, buying studio-grade backdrops instead of plain walls.
 - **The harder problem is finding students, not building a studio** — once the ₹15K kit is in place, sharing on YouTube, WhatsApp and community groups is what puts the content in front of students. Studio readiness + a sharing plan = the minimum viable launch in 2026.
 
 ## Why most teachers overspend on equipment.

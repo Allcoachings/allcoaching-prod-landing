@@ -14,9 +14,9 @@ Start your online academy today. **7 days free.**
 
 The teaching platforms that publish a 0% fee on your sales in 2026 all charge a fixed fee instead: Learnyst from ₹8,099 a month billed annually (₹97,188 a year), AllCoaching's monthly plans from ₹3,999 a month + GST (₹47,988 a year), TagMango Ultimate at ₹30,000 a month + GST, and Kajabi, Thinkific and Teachable's paid plans in US dollars. Zero commission is cheaper only once your sales are high enough to cover that fixed fee.
 
-We are AllCoaching, so read our entry with that in mind. Our monthly plans take 0% commission, so you keep 100% of every sale: Starter ₹3,999, Growth ₹5,999 and Pro ₹7,999 a month (Growth and Pro add the iOS app after 30 days; Pro adds 4K video and 2 TB of storage), plus GST, with no sales limit and no lock-in. Our yearly plans charge less upfront (₹6,999, ₹12,999 or ₹24,999 a year) plus a 10%, 7.5% or 5% platform fee; yearly Starter costs less than any 0% plan here until you sell about ₹4 lakh a year.
+We are AllCoaching, so read our entry with that in mind. Our monthly plans take 0% commission: Starter ₹3,999, Growth ₹5,999 and Pro ₹7,999 a month plus GST (Growth and Pro add the iOS app after 30 days), with no sales limit. If you sell less than about ₹4 lakh a year, a 0% plan is the wrong choice, ours included: our yearly Starter (₹6,999 a year + 10% per sale) costs less. And if you need a plan that stays free, we have none; every plan is paid after the 7-day free trial.
 
-Every competitor price below comes from that company's own pricing page, linked and dated (24 Oct 2026). Dollar prices are shown as published and exclude Indian GST. If you spot an error, write to contact@allcoaching.in and we will correct it.
+Every competitor price below comes from that company's own pricing page, linked and dated (24 Oct 2026). Dollar prices exclude Indian GST.
 
 ## Key takeaways
 

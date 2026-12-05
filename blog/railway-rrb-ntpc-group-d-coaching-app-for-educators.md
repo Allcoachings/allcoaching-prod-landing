@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-The best platform for an RRB NTPC or Group-D coach going independent is one that respects this exam's defining fact: the aspirant pool is genuinely mass-market and price-sensitive, so the product has to work through accessible pricing at scale, not a premium fee. On AllCoaching that is included from ₹3,999/mo or ₹6,999/yr — a 10% platform fee on yearly Starter or 0% commission on every monthly plan only on sales, keep 90% on yearly Starter or 100% on monthly plans.
+For an RRB NTPC or Group-D coach going independent, the right platform sells low-priced mock series in volume, in Hindi and regional languages, with CBT-pattern tests that show rank and percentile, because this aspirant pool is mass-market and price-sensitive. AllCoaching does that on your own website and Android app: start on yearly Starter at ₹6,999 plus 10% per sale, then move to the ₹3,999 monthly plan at 0% commission once sales pass about ₹39,000 a month (plus GST).
+
+If you expect the platform to find aspirants for you, or you only run a free Telegram group, it is not the fit.
 
 ## Key takeaways
 

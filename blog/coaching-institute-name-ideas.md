@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/coaching-institute-name-ideas · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To name a coaching institute, pick two or three words that are easy to say in Hindi and English, hint at your subject or the outcome students want, and work as a domain and social handle; then check the name on a domain registrar, the IP India trade mark search, Instagram, YouTube and the Play Store before you use it. The best names are plain, specific and free everywhere you need them.
+To name a coaching institute, pick two or three words that are easy to say in Hindi and English, hint at your subject or the outcome students want, and work as a domain and social handle; then check the name on a domain registrar, the IP India trade mark search, Instagram, YouTube and the Play Store before you use it. The best names are plain, specific and free everywhere you need them. Once you have chosen, AllCoaching turns the name into a free.allcoaching.in address at sign-up, then your own domain and Android app.
 
-Maybe you teach NEET biology in Lucknow and students call you "Ritu Ma'am", or you run spoken English batches on Zoom for working adults. Either way, the name goes on your website, app icon, certificates and every reel, so changing it later costs you the people who already know it.
+Maybe you teach NEET biology in Lucknow and students call you "Ritu Ma'am", or you run spoken English batches on Zoom for working adults. Either way, the name goes on your website, app icon and every reel, so changing it later costs you the people who already know it. Plans start from ₹6,999 a year on Starter (+10% per sale) after a 7-day free trial. AllCoaching will not search trade marks or register the name for you; those checks stay yours.
 
 This guide gives you six tests for a good name, five formulas to create one, 80 illustrative name ideas grouped by exam and skill, the checks to run, the names to avoid, and how to turn the winner into a brand on your own academy.
 
@@ -308,7 +308,7 @@ If you rename, keep the old name visible for a while, such as "Bio Sutra, former
 
 Brand name
 
-The name students know your academy by, used on your website, app, certificates, social profiles and ads.
+The name students know your academy by, used on your website, app, social profiles and ads.
 
 Domain name
 

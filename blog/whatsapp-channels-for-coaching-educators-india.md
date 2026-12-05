@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A Channel is a brilliant megaphone and a terrible classroom. Use it to broadcast, engage and pull students in — but never let it become the place your students and revenue live. The durable asset is an app you own; the Channel just feeds it.
+Use a WhatsApp Channel to broadcast to students and parents (a daily question, a class update, a new batch) and send followers to the place where they actually enrol and learn. A Channel is one-way and its reach is rented, so it should never be where your classes, payments or student list live. That destination can be your own AllCoaching academy: a website and Android app where students pay and study.
+
+AllCoaching costs from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale (+ GST), after a 7-day free trial. It does not post to your Channel or grow followers for you. If you teach one small batch that already pays you directly, a WhatsApp group and UPI may be all you need.
 
 ## Key takeaways
 

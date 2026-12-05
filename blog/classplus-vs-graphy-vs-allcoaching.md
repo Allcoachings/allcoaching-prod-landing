@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/classplus-vs-graphy-vs-allcoaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 13 min read
 
 **On this page**
 
@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**Classplus, Graphy and AllCoaching all let an Indian educator sell courses under their own brand, but they are built for different people.** Classplus is a coaching app and website sold on a listed yearly price. Graphy is an all-in-one platform aimed at creators selling to their own audience. AllCoaching is an academy you build yourself, like Shopify for coaching, with your own website, your own Android app (iOS app on Growth and Pro, after 30 days), and a 7-day free trial.
+Pick Classplus if you want a listed yearly price and your sales are already high, Graphy if you are a creator selling to a large audience you already have, and AllCoaching if you want to build your own website and Android app yourself, without a sales call. On AllCoaching a new educator usually starts on yearly Starter at ₹6,999 a year plus 10% per sale, and switches to the 0% monthly Starter (₹3,999 a month) once sales pass about ₹39,000 a month; GST extra, after a 7-day free trial. AllCoaching is not the fit if you expect the platform to bring students or want someone else to set up and run the academy for you.
 
-We are AllCoaching, so read this knowing who wrote it. Every Classplus and Graphy fact below comes from that company's own website, with the link and the date we checked it (24 Oct 2026), and we say where each of the others is the better choice.
+We are AllCoaching, so read this knowing who wrote it. Every Classplus and Graphy fact below comes from that company's own website, with the link and the date we checked it (24 Oct 2026).
 
-One thing we could not do is compare Graphy's rupee prices. Graphy publishes plans on graphy.com/pricing, but prices are shown by country and we could not confirm the Indian rupee plans on 24 Oct 2026. So this guide compares the three on how they work, trials, apps and ownership, and shows cost only for Classplus and AllCoaching, which both publish rupee prices.
+One thing we could not do is compare Graphy's rupee prices: graphy.com/pricing shows prices by country and we could not confirm the Indian plans on 24 Oct 2026. So cost is shown only for Classplus and AllCoaching, which both publish rupee prices.
 
 ## Key takeaways
 

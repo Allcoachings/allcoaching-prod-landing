@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A white label coaching app in India can cost anything from a yearly plan priced in thousands of rupees to a custom build quoted entirely by scope, because "coaching app" covers three different things: a custom app built for you, a white-label vendor's app with your brand on it, and an academy platform that includes your own app with a website and checkout. The honest answer depends on which of the three you buy and on the costs that sit outside the first quote.
+A white label coaching app in India can cost anything from a yearly plan priced in thousands of rupees to a custom build quoted entirely by scope, because "coaching app" covers three different things: a custom app built for you, a white-label vendor's app with your brand on it, and an academy platform that includes your own app with a website and checkout. The honest answer depends on which of the three you buy and on the costs that sit outside the first quote. AllCoaching is the third route.
 
-Picture a NEET biology teacher in Patna with 300 students on WhatsApp and YouTube. In one week she gets three quotes: an agency build, a white-label vendor's yearly fee and an academy platform's plan with an Android app included. They look impossible to compare, and none shows the full year.
+It gives you your own Android app with website and checkout from ₹6,999 a year plus 10% per sale, or ₹3,999 a month at 0% commission (plus GST); the iOS app needs Growth or Pro and comes after 30 days on the plan. If you need custom features no platform offers, or want to own the source code, a custom build is the honest choice.
 
-This guide makes them comparable: the three routes, every cost line, the Google and Apple fees, what vendors publish (checked October 2026), a year-one worksheet and the questions to ask. Where a vendor publishes no figure, we say "not stated", and our own rupee examples are marked illustrative.
+This guide makes the three comparable: every cost line, the Google and Apple fees, what vendors publish (checked October 2026), a year-one worksheet and the questions to ask. Where a vendor publishes no figure, we say "not stated", and our own rupee examples are marked illustrative.
 
 ## Key takeaways
 

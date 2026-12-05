@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-How much you can earn teaching online in India depends on four numbers you can work out today: how many students pay you in a year, what each pays, what share your platform takes, and what you spend on your plan, ads and tools. Income = students × price × (1 − platform fee) − plan cost − ads and tools. GST and income tax come after that, depending on your turnover and income.
+How much you can earn teaching online in India depends on four numbers you can work out today: how many students pay you in a year, what each pays, what share your platform takes, and what you spend on your plan, ads and tools. Income = students × price × (1 − platform fee) − plan cost − ads and tools. GST and income tax come after that, depending on your turnover and income. On AllCoaching, the platform part of that formula is published, so you can plug it straight in.
 
-Nobody publishes a reliable average for Indian online educators, and any single figure would describe almost no one. An SSC maths teacher in Hindi with a YouTube channel, a spoken English coach on Instagram and a three-teacher coaching institute in Lucknow can all be teaching online and earning wildly different amounts. What they share is the arithmetic.
+Nobody publishes a reliable average for Indian online educators, so distrust any single figure. On AllCoaching, yearly Starter at ₹6,999 + 10% per sale suits sales under about ₹20,000 a month, and above about ₹39,000 a month Starter monthly at ₹3,999 and 0% commission leaves you more (prices + GST). No platform, ours included, supplies the students in that formula; that number is yours to grow.
 
 This guide gives you that arithmetic. You will get the formula, a calculator you can use on this page, three worked examples (all illustrative), the effect of platform fees versus plan cost, the five levers that move the number, and where GST and income tax fit in. If you are still choosing what to sell, start with [what an online academy is](https://allcoaching.in/blog/what-is-an-online-academy), then come back with your own numbers.
 

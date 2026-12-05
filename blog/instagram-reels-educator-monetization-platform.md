@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-An Instagram Reels educator monetization platform is not Instagram itself — it is the app you own and funnel your Reels audience into. Instagram is the best free discovery engine in India; it is also a rented audience you cannot sell a structured course on. This guide shows the two-layer model — Reels for reach, your own branded app for the sale — and the funnel that turns views into paying students you keep.
+**The platform you monetize Instagram Reels on is not Instagram: it is a course app you own, linked from your bio, where a viewer pays by UPI and gets access straight away.** Reels bring the reach; the sale, the login and the repeat purchase happen on your own platform. For a Reels educator starting to sell, AllCoaching Starter yearly (₹6,999 a year + 10% per sale, + GST) gives you that branded website and Android app; once sales pass about ₹39,000 a month, Starter monthly at ₹3,999 and 0% commission costs less. If you earn only from brand deals and have no course to sell, you do not need a course platform yet. Below: the two-layer model and the funnel that turns views into paying students you keep.
 
 ## Key takeaways
 

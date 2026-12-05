@@ -12,9 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**Note, 4 Dec 2026:** 16 se 22 June 2026 tak Telegram India me Section 69A ke tahat block tha, aur 23 June se wapas chal raha hai. Isse ek baat saaf hai: ek order se platform kabhi bhi band ho sakta hai, isliye Telegram ko free funnel rakhiye par students, payments aur content apne app aur website par rakhiye; poori baat [Telegram ban guide](https://allcoaching.in/blog/telegram-ban-india-educators-students) me hai.
+Telegram channel se paid app par jaane ka seedha tareeka: Telegram ko free funnel rakhiye, aur paid content, payment aur access apne app aur website par le jaaiye, jahan student pay karte hi andar aata hai aur course ki validity khatm hote hi access band ho jaata hai. Screenshot verify karna aur haath se add-remove karna band. AllCoaching par yeh aapki apni website aur Android app par hota hai; shuruaat mein yearly Starter (₹6,999 saal + har sale par 10%), aur mahine ki sales lagbhag ₹39,000 se upar ho to ₹3,999/mahina wala monthly Starter, 0% commission par; GST alag.
 
-Telegram channel se paid app par jaane ka asli matlab monetize karna nahi, har payment ka manual kaam band karna hai. Telegram par aap content broadcast karte hain, par har payment aap haath se collect karte hain aur har member haath se add-remove karte hain. Yeh honest Hinglish guide batati hai ki us manual treadmill ko kaise khatm karein, ek branded paid app par jaha pay karte hi access milta hai aur lapse hote hi access expire ho jaata hai.
+Agar aapka channel poora free hai aur aap paise lena hi nahi chahte, to app ki zaroorat nahi. App naye members khud nahi laata; woh kaam Telegram aur YouTube hi karenge.
+
+**Note, 4 Dec 2026:** 16 se 22 June 2026 tak Telegram India me Section 69A ke tahat block tha, aur 23 June se wapas chal raha hai. Ek order se platform kabhi bhi band ho sakta hai, isliye students, payments aur content apne app aur website par rakhiye; poori baat [Telegram ban guide](https://allcoaching.in/blog/telegram-ban-india-educators-students) me hai.
 
 ## Key takeaways
 

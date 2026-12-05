@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/recorded-lecture-hosting-cheap-india-for-teachers · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 12 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 12 min read
 
 **On this page**
 
@@ -12,11 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**The lowest-cost way for an Indian teacher to host recorded lectures is to use hosting that is already included in the platform you sell from, with storage and streaming priced into the plan.** Buying cheap storage separately looks cheaper on day one, but the bill that grows is delivery, not storage.
+**The lowest-cost way for an Indian teacher to host recorded lectures is to use hosting that is already included in the platform you sell from, with storage and streaming priced into the plan.** Buying cheap storage separately looks cheaper on day one, but the bill that grows is delivery: every time a student streams a lecture, most providers charge for the data. On AllCoaching, hosting is part of every plan: yearly Starter at ₹6,999 a year plus 10% per sale includes 512 GB, Growth includes 1 TB, and storage can be extended on any plan (prices plus GST). If your lectures are free and public, YouTube costs nothing and is the better choice; paid hosting only makes sense when only paying students should watch.
 
-Most teachers searching for "cheap video hosting" compare storage prices. Storage is the small cost. The cost that grows is bandwidth: every time a student streams a lecture, the data travels to their phone, and most hosting providers bill for that by the gigabyte. A library of fifty lectures can cost almost nothing to store and still produce a large bill in the month a batch actually watches it.
-
-This guide explains the three parts of a hosting bill, compares the routes Indian teachers use, lists what good lecture hosting needs, and shows what AllCoaching includes in each plan.
+This guide explains the three parts of a hosting bill, compares the routes Indian teachers use and lists what good lecture hosting needs.
 
 ## Key takeaways
 

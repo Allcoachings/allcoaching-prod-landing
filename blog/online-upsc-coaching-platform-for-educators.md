@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A strong platform for a UPSC mentor to run mains answer-writing and ranked prelims test series online is your own branded studio on AllCoaching — from ₹3,999 a month at 0% commission (keep 100%) or ₹6,999 a year with a 10% fee per sale (keep 90%). Copies in, marked copies back, mocks every week: lectures are commoditised; your judgement on an aspirant's copy is not.
+A strong platform for a UPSC mentor to run mains answer-writing and ranked prelims test series online is your own branded studio on AllCoaching — from ₹3,999 a month at 0% commission (keep 100%) or ₹6,999 a year with a 10% fee per sale (keep 90%), plus GST. Copies in, marked copies back, mocks every week: lectures are commoditised; your judgement on an aspirant's copy is not.
+
+That judgement stays your work. AllCoaching does not mark answers with AI, write questions for you or find aspirants; if that is what you are looking for, it is not the fit.
 
 ## Key takeaways
 

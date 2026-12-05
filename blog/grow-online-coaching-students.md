@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To grow online coaching from 50 to 1,000 students, work in three stages: from 50 to 150, make your current students finish, improve and recommend you; from 150 to 400, build systems such as batches, test series, a timetable and a team; from 400 to 1,000, add channels such as YouTube, referrals and paid ads once the numbers pay back.
+To grow online coaching from 50 to 1,000 students, work in three stages: from 50 to 150, make your current students finish, improve and recommend you; from 150 to 400, build systems such as batches, test series, a timetable and a team; from 400 to 1,000, add channels such as YouTube, referrals and paid ads once the numbers pay back. Software only helps with the middle stage. On AllCoaching, an academy under about ₹20,000 of sales a month usually fits Starter yearly (₹6,999 + 10% per sale); a larger one with a team usually saves on a monthly plan at 0% commission from ₹3,999, with 5 team seats. No platform, ours included, supplies the students for stages one and three.
 
 Maybe you teach SSC maths in Hindi and your first 50 students came from YouTube and a few WhatsApp groups. Or you run a spoken English course from Indore and word of mouth has carried you this far. Now growth has slowed, doubts take your whole evening, and you are wondering whether ads are the answer.
 

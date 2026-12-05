@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**AppX vs Classplus comes down to how you want your app built and how much you want to know about price before you talk to sales.** AppX sets up a branded website and app for you, which its site says is delivered in days, but it lists no price. Classplus lists ₹29,999 for one year and ₹39,999 for two years, but does not state GST, any fee on your sales or the renewal price. If you would rather build the academy yourself, with a published price and a free trial, AllCoaching is a third option worth comparing.
+**AppX vs Classplus comes down to how you want your app built and how much you want to know about price before you talk to sales.** AppX sets up a branded website and app for you, which its site says is delivered in days, but it lists no price. Classplus lists ₹29,999 for one year and ₹39,999 for two years, but does not state GST, any fee on your sales or the renewal price. If you would rather build the academy yourself, with a published price and a free trial, AllCoaching is a third option worth comparing: Starter yearly is ₹6,999 a year + 10% per sale, or monthly plans start at ₹3,999 with 0% commission, plus GST. If you want someone else to set the app up for you, AppX's done-for-you model suits you better than AllCoaching, where you build it yourself in the studio.
 
 We are AllCoaching, so read this knowing who wrote it. Every AppX and Classplus fact below comes from that company's own website, with the link and the date we checked it (24 Oct 2026). Where the website is silent, we say so and turn it into a question you can ask in the demo.
 

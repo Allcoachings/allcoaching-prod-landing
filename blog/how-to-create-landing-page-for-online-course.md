@@ -1,6 +1,6 @@
 # How to Create a Landing Page for an Online Course — 2026
 
-> Stop spending 2–4 weeks and ₹15,000–₹50,000 on a course landing page. AllCoaching auto-generates the full page the moment your course is saved: SEO meta, schema
+> Stop spending weeks on a course landing page. On AllCoaching you build it with a drag-and-drop page builder on your own domain, with UPI and card checkout.
 
 Source: https://allcoaching.in/blog/how-to-create-landing-page-for-online-course · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
@@ -12,24 +12,25 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Most Indian educators spend **2–4 weeks and ₹15,000–₹50,000** building a course landing page in Unbounce, Leadpages, Webflow, or Elementor. AllCoaching ships the entire page the moment the course record is saved — SEO meta, schema, OG tags, UPI checkout, instructor block, modules, FAQ, all auto-populated. The educator writes **one sentence**.
+A course landing page needs one clear promise, who it is for, the syllabus, a free sample lesson, the instructor, the price with a working checkout, an FAQ and your refund terms, on a fast mobile page with its own title and description. You can build it in a page builder such as Webflow, Elementor or Unbounce, or inside the platform where you sell the course, so the page and the payment live in one place. On AllCoaching you build it in your academy website on your own domain, with UPI and card checkout and the course access together.
+
+That costs from ₹6,999 a year + 10% per sale on yearly Starter (+ 18% GST). If you run webinar funnels and need A/B tests, pop-ups and split traffic, a dedicated page builder fits better. Below: the parts every page needs and how to write each one.
 
 ## Key takeaways
 
-- **A course landing page is a deterministic function of the course record** — given course name, instructor, modules, pricing, language, the entire page can be auto-rendered without design decisions.
-- **DIY paths cost ₹15,000–₹50,000 and take 2–4 weeks** — Unbounce ₹14K–35K/yr, Leadpages ₹16K–28K/yr, Webflow ₹11K–26K/yr, Elementor Pro ₹4K–10K/yr plus 15–40 hours of design time per page.
+- **A course landing page follows from the course itself** — once the course name, teacher, modules, price and language are settled, writing the page is mostly filling in a proven structure, not a design project.
+- **DIY paths mean a separate builder subscription plus design time** — Unbounce, Leadpages, Webflow and Elementor Pro each bill on their own; check their current pricing pages before you choose.
 - **14 components are non-negotiable** — hero, instructor, modules, outcomes, prerequisites, language, pricing, checkout, social proof, FAQ, refund policy, mobile responsiveness, SEO meta, structured data. Missing any reduces ranking and conversion.
 - **6 SEO surfaces must be present** — title tag under 70 chars, meta description 150–280 chars, canonical URL, Open Graph tags with 1200x630 image, JSON-LD Course schema, LCP under 2.5s per Core Web Vitals.
-- **AllCoaching auto-generates the page from the course record** — page structure, SEO, schema, OG tags, instructor block, modules, pricing, UPI checkout, FAQ — all pre-populated. The educator's only manual input is one sentence (meta description).
-- **Auto-generated pages are built to out-convert hand-built ones** — structural reasons include enforced above-the-fold CTA, integrated UPI checkout, platform-controlled LCP, and verified instructor proof.
+- **On AllCoaching the course page lives in your academy website** — on your own domain, built with the page builder, with the course, price and UPI checkout in one place.
 
 ## What a course landing page must actually do.
 
 **"How do I create a landing page for an online course?"** As usually asked, the question assumes the educator's job is to assemble a page: pick a builder and template, write copy, hire a designer, connect a payment gateway, set the SEO tags, check the mobile layout, and only then start marketing. That assembly takes weeks and money before the first student sees the page, and for most independent Indian educators it is unnecessary work.
 
-A course landing page is mostly a function of the course record. Given the course name, instructor profile, modules, pricing, language and category, most of the page can be rendered automatically: hero, curriculum, instructor bio, FAQ, SEO tags and checkout. The field that most needs human judgment is the meta description: one sentence written for the buyer query you want to rank on.
+A course landing page follows from the course itself. Once the course name, instructor profile, modules, pricing, language and category are settled, the page is a known structure: hero, curriculum, instructor bio, FAQ, SEO tags and checkout. What needs your judgment is the words, above all the meta description: one sentence written for the buyer query you want to rank on.
 
-So the useful question is not "which page builder should I use?" but what page do I want generated from my course record, and what one sentence do I write for search? That points to [integrated platform architecture](https://allcoaching.in/blog/online-coaching-academy-without-coding) rather than vendor selection. This guide covers the 14 components every course page needs, the DIY routes, the SEO surfaces no page can skip, and how [AllCoaching](https://allcoaching.in) handles it.
+So the useful question is not "which page builder should I use?" but where do I build the page so the course and the checkout sit next to it, and what do I write on it? That points to [integrated platform architecture](https://allcoaching.in/blog/online-coaching-academy-without-coding) rather than vendor selection. This guide covers the 14 components every course page needs, the DIY routes, the SEO surfaces no page can skip, and how [AllCoaching](https://allcoaching.in) handles it.
 
 A course landing page has one job: turn a visitor into a paying student in one focused visit. Pages that also try to explain the whole institute, list every faculty member or sell three courses at once dilute that job.
 
@@ -43,7 +44,7 @@ So those four answers belong above the fold: what is this course called, who tea
 
 These are the 14 elements a course page needs to rank, convert and earn trust, in order from top to bottom.
 
-1. **Component 01 — Hero section. Course name + outcome statement + price + Buy-Now CTA above the fold** The first 480–680 pixels of mobile viewport. Must contain course name (H1), one-sentence outcome statement, price in ₹ with installment option if any, and a high-contrast UPI/card checkout button. This zone does most of the persuading.
+1. **Component 01 — Hero section. Course name + outcome statement + price + Buy-Now CTA above the fold** The first screen on a phone. Must contain course name (H1), one-sentence outcome statement, price in ₹ with installment option if any, and a high-contrast UPI/card checkout button. This zone does most of the persuading.
 2. **Component 02 — Instructor block. Photo + name + credentials + social proof** Indian course buyers buy the instructor as much as the course. Block must show face photo, full name, teaching credentials (years of experience, qualifications, exam results), and verifiable social proof (LinkedIn, YouTube channel, student outcomes). Credentials a buyer can check beat ones they have to take on trust.
 3. **Component 03 — Curriculum / Modules. Module names + lesson count + total duration** The full content map. Each module collapsible to lesson-level detail. Total hours, total lessons, total assignments visible. Buyers read this section before purchase even when they say they don't — it removes the "what am I actually getting" hesitation.
 4. **Component 04 — Outcome statements. "What will I be able to do after this course"** 3–6 specific outcomes the student will achieve. Not "you will understand biology" but something a student can picture, such as "you will finish every NCERT biology chapter with a timed test". Specific beats abstract.
@@ -62,7 +63,7 @@ Question Often Asked
 
 ### Do I really need all 14 components, or can I skip a few for speed?
 
-You can ship a 6-component minimum page (hero, price, CTA, instructor, curriculum, FAQ) and start collecting payments. The other eight are not decoration: outcome statements answer "what will I get", mobile layout affects both ranking and sales, and structured data affects search and AI citation. So yes, all 14, which is the case for a platform that fills them in for you.
+You can ship a 6-component minimum page (hero, price, CTA, instructor, curriculum, FAQ) and start collecting payments. The other eight are not decoration: outcome statements answer "what will I get", mobile layout affects both ranking and sales, and structured data affects search and AI citation. So yes, all 14; a good template gives you the slots, and you fill them in.
 
 ## The 4 DIY paths — honest 2026 costs.
 
@@ -98,15 +99,15 @@ However the page is built, six SEO surfaces are non-negotiable. Skip one and the
 
 Question Often Asked
 
-### If structured data is auto-generated, why do most WordPress course pages still skip it?
+### Why do so many WordPress course pages skip structured data?
 
-Because WordPress treats structured data as a separate plugin (RankMath, Yoast, Schema Pro), and many educators either never install one or never configure it. The documentation assumes SEO knowledge, and the validation tool (Google's Rich Results Test) looks intimidating. A platform that treats schema as part of the page avoids the problem; the trade-off is less control over exotic schema types, which course pages rarely need.
+Because WordPress treats structured data as a separate plugin (RankMath, Yoast, Schema Pro), and many educators either never install one or never configure it. The documentation assumes SEO knowledge, and the validation tool (Google's Rich Results Test) looks intimidating. Whatever you build on, run the published page through the Rich Results Test before you share it.
 
-## The integrated alternative — auto-generation from the course record.
+## The integrated alternative — build the page where you sell the course.
 
-[AllCoaching](https://allcoaching.in) treats the course page as an output of the course record. When you save a course in the studio, a course page with SEO meta, schema and checkout is created on your academy website (your free allcoaching.in subdomain or your own domain). You can edit the title, description and URL. Here is what the page covers:
+[AllCoaching](https://allcoaching.in) gives you a drag-and-drop page builder and course pages with UPI and card checkout on your academy website (your free allcoaching.in subdomain or your own domain). The checkout and hosting are ready; you write the page. Here is what to put on it:
 
-Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
+Creating a course: title, description, banner, language, access period and price. The course page and checkout come ready in the studio; you write the description.
 
 Capability 01 · Hero Section
 
@@ -116,15 +117,15 @@ The course name becomes the H1, with your description, the price and the checkou
 
 Capability 02 · Instructor Block
 
-### Auto-populated from educator profile
+### Photo, credentials and a short bio
 
-Your profile and branding carry onto every course page, so you write your bio once.
+Write your bio once and reuse it on each course page you build, so buyers see who teaches.
 
 Capability 03 · Modules & Curriculum
 
-### Auto-rendered from course module list
+### Show what is inside the course
 
-The course contents are shown from what you add in the studio and update when you add or reorder material.
+List the modules, videos, PDFs and tests so a buyer can see exactly what they get, and update it when you add material.
 
 Capability 04 · Pricing & Checkout
 
@@ -134,55 +135,55 @@ Price in ₹, with UPI and card checkout through Razorpay built in, so there is 
 
 Capability 05 · Social Proof
 
-### Ratings + testimonials populated as students enroll
+### Real reviews and testimonials
 
 Show only real reviews and testimonials; invented ones damage trust when they are spotted.
 
 Capability 06 · FAQ Section
 
-### Platform defaults + educator additions
+### Answer the buyer's last questions
 
 Answer the buyer questions the page does not already cover: refund policy, access duration, live schedule, doubt support. A visible FAQ can also be marked up with FAQPage schema.
 
 Capability 07 · SEO Meta & OG Tags
 
-### Title, canonical, OG image, Twitter card — all auto-generated
+### Title, description and share preview — written by you
 
-The title and canonical URL come from the course; you can edit the title, description and URL.
+Write a clear page title and description, and check how the link previews on WhatsApp before you share it.
 
 Capability 08 · Structured Data (JSON-LD)
 
 ### Course + BreadcrumbList + FAQPage + Organization
 
-Course schema is generated with the page, so you do not write JSON-LD by hand.
+Do not assume any builder adds Course schema for you: test the published page with Google's Rich Results Test and fix what is missing where your builder allows it.
 
 Capability 09 · Mobile + Core Web Vitals
 
-### Responsive layout enforced + LCP under 2s
+### Check it on a phone
 
-The layout is responsive by design, and images and hosting are handled by the platform rather than by plugins you maintain.
+Preview every page on a phone before you publish. Hosting is handled by the platform rather than by plugins you maintain.
 
-Because the page comes with the course, going from "new course" to a live page with checkout is a matter of filling in the course, not a [multi-week white-label or page-builder project](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
+Because the page builder, the course and the checkout sit in one studio, going from "new course" to a live page with checkout is a matter of building the course and writing the page, not a [multi-week white-label or page-builder project](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
 
 Question Often Asked
 
-### If everything is auto-generated, how is each educator's page differentiated from another's?
+### If many educators use the same templates, how is each page different?
 
-Through what only you can supply: **the course itself** (outcome, contents, credentials, price, language), **your customisation** (description, images, brand colours, FAQ, refund wording) and **real social proof** (reviews and results). What a template standardises is structure and technical SEO, which is exactly where hand-built pages tend to slip.
+Through what only you can supply: **the course itself** (outcome, contents, credentials, price, language), **your customisation** (description, images, brand colours, FAQ, refund wording) and **real social proof** (reviews and results). A template standardises layout and checkout; the words are yours.
 
-## 10-minute build playbook — course-create to live URL.
+## Build playbook on AllCoaching — course-create to live URL.
 
 Here is how a course page goes live on [AllCoaching](https://allcoaching.in/pricing), from sign-up to a published URL, in seven steps:
 
-1. **Minute 0–2 — Sign up + educator profile. Sign up at studio.allcoaching.in and complete educator profile** Add your logo, photo, bio and credentials once; they carry onto every course page.
-2. **Minute 2–3 — Create new course. Click "New Course". Enter course name + exam category + language** Course name becomes the page H1 and title tag. Category and language help students find it and feed the page's schema.
-3. **Minute 3–5 — Add modules and lessons. Build the module tree with lesson titles and durations** Add videos, PDFs and tests to the course; this becomes the curriculum students see.
-4. **Minute 5–6 — Set pricing. Enter price + GST display** Course price in ₹, and whether it is shown inclusive or exclusive of 18% GST (agree this with your CA). UPI and card checkout is built in — no separate gateway onboarding step.
-5. **Minute 6–8 — Write the meta description. The one manual SEO field — one sentence, 150–280 characters** Write one clear sentence for the buyer query you want to rank on (examples in the next section).
-6. **Minute 8–9 — Preview and customise (optional). Open the auto-generated page preview. Adjust hero image, brand colour, FAQ entries** Common tweaks: a course-specific banner, your brand colour, a few FAQ entries.
-7. **Minute 9–10 — Publish. Click Publish. Page is live with permanent URL + marketplace listing** The page is live on your academy website with SEO meta, schema and checkout. The course can also be listed in the AllCoaching marketplace app as an extra. Share the URL on WhatsApp, social and email.
+1. **Step 1 — Sign up + educator profile. Sign up at studio.allcoaching.in and complete educator profile** Add your logo, photo, bio and credentials.
+2. **Step 2 — Create new course. Click "New Course". Enter course name + exam category + language** Use the name students actually search for. Category and language help students find it.
+3. **Step 3 — Add modules and lessons. Build the module tree with lesson titles and durations** Add videos, PDFs and tests to the course; this becomes the curriculum students see.
+4. **Step 4 — Set pricing. Enter price + GST display** Course price in ₹, and whether it is shown inclusive or exclusive of 18% GST (agree this with your CA). UPI and card checkout is built in — no separate gateway onboarding step.
+5. **Step 5 — Write the page. Outcome, description, FAQ and a one-sentence meta description** Write the copy in the page builder; the meta description is one clear sentence for the buyer query you want to rank on (examples in the next section).
+6. **Step 6 — Preview and customise. Open the page preview on desktop and phone. Adjust hero image, brand colour, FAQ entries** Common tweaks: a course-specific banner, your brand colour, a few FAQ entries.
+7. **Step 7 — Publish. Click Publish. Page is live on your academy website** The page is live on your academy website with UPI and card checkout. The course can also be listed in the AllCoaching marketplace app as an extra. Share the URL on WhatsApp, social and email.
 
-**The DIY workflow asks you to assemble 14 components, configure 6 SEO surfaces, connect a payment gateway and test a mobile layout.** The integrated workflow asks you to fill in the course once and write one sentence.
+**The DIY workflow asks you to assemble 14 components, configure 6 SEO surfaces, connect a payment gateway and test a mobile layout.** The integrated workflow gives you the builder, hosting and checkout in one place, so your work is the course and the words on the page.
 
 ## Writing the one sentence — the meta description.
 
@@ -202,9 +203,9 @@ A structure that works is **outcome + specifics + price** in one sentence. The o
 
 Outcome in the first few words, length and format in the middle, price at the end. **This is the one place where your knowledge of the buyer query turns directly into clicks.**
 
-## Real conversion math — auto vs hand-built.
+## Conversion — template-built vs hand-built.
 
-Auto-generation only matters if the page converts. Our view, not a measured benchmark, is that **a template-built page often converts as well as a hand-built Unbounce or Elementor page on the same traffic**, because the template does not forget the basics: price above the fold, the teacher visible, curriculum shown, checkout without a redirect, a fast mobile page and schema for rich results.
+A faster build only matters if the page converts. Our view, not a measured benchmark, is that **a template-built page often converts as well as a hand-built Unbounce or Elementor page on the same traffic**, because the template does not forget the basics: price above the fold, the teacher visible, curriculum shown, checkout without a redirect, and a fast mobile page.
 
 A hand-built page can match that only if every one of those basics is right, and in our experience most hand-built pages get some of them wrong.
 
@@ -212,7 +213,7 @@ Conversion gaps compound. For example, an educator spending on Meta ads every mo
 
 ## The strategic conclusion — ship the page, teach the course.
 
-For most Indian course sellers, the landing page is not a creative project but an output of the course record plus one sentence of your own on the meta description.
+For most Indian course sellers, the landing page is not a design project: it is the course, a proven template and your own words, with the checkout on the same page.
 
 Use a hand-built page if (1) you treat the page design itself as part of your brand, (2) you have the budget to A/B test every element, or (3) you want a bespoke look a template cannot give. For most other educators, the integrated path ships faster and frees you to do the work only you can do: teach the course.
 
@@ -247,7 +248,7 @@ A single web page dedicated to selling one specific online course — distinct f
 
 Meta Description
 
-The **150–280 character HTML meta tag** that appears under a page title in Google search results, AI Overview previews, WhatsApp link previews, and social media unfurls. The single highest-leverage SEO field on any landing page — a well-written meta description can lift click-through-rate 30–60% over an auto-generated one. On AllCoaching it is the one manual field educators are asked to write.
+The **150–280 character HTML meta tag** that appears under a page title in Google search results, AI Overview previews, WhatsApp link previews, and social media unfurls. The single highest-leverage SEO field on any landing page — a well-written one earns the click.
 
 Open Graph Tag
 
@@ -255,7 +256,7 @@ A specific HTML meta tag format defined by [Facebook in 2010](https://en.wikiped
 
 Course Schema (JSON-LD)
 
-Structured data format defined by [Schema.org](https://en.wikipedia.org/wiki/Schema.org) for online courses. Includes properties — **provider, instructor, name, description, courseMode, educationalLevel, inLanguage, offers**. Required for Google's Course-rich-result eligibility. Auto-generated by AllCoaching from the course record fields.
+Structured data format defined by [Schema.org](https://en.wikipedia.org/wiki/Schema.org) for online courses. Includes properties — **provider, instructor, name, description, courseMode, educationalLevel, inLanguage, offers**. Required for Google's Course-rich-result eligibility. Test it with Google's Rich Results Test.
 
 LCP (Largest Contentful Paint)
 
@@ -263,65 +264,65 @@ Google's Core Web Vitals metric measuring how long until the largest content ele
 
 Page Builder
 
-Visual web design software for non-developers. Major Indian-market builders are **Unbounce (₹14K–35K/year), Leadpages (₹16K–28K/year), Webflow (₹11K–26K/year), Elementor Pro (₹4K–10K/year)**. All require 15–40 hours of self-design time per landing page plus separate payment gateway integration.
+Visual web design software for non-developers. Common builders are **Unbounce, Leadpages, Webflow and Elementor Pro**, each billed separately (check their current pricing pages). Standalone builders need design time per landing page plus a separate payment gateway integration.
 
 Core Web Vitals
 
-Google's user-experience metrics suite — **LCP, INP, CLS** — that became a ranking factor in 2021. Pages failing Core Web Vitals lose 8–22% organic ranking position vs equivalent-content pages that pass. AllCoaching enforces Core Web Vitals at the template level so every educator's pages pass by default.
+Google's user-experience metrics suite — **LCP, INP, CLS** — that became a ranking factor in 2021. Check your own pages in PageSpeed Insights.
 
 Above the Fold
 
-The portion of a web page **visible without scrolling** on the visitor's device. On mobile (70%+ of Indian course buyers), the above-the-fold area is roughly 480–680 pixels tall. Course landing pages must place name + outcome + price + CTA in this zone — every scroll the visitor makes loses 4–9% of conversion opportunity.
+The portion of a web page **visible without scrolling** on the visitor's device. On mobile, where most Indian course buyers browse, it is the first screen. Course landing pages should place name + outcome + price + CTA in this zone, because every scroll is a chance for the visitor to leave.
 
 CTA (Call to Action)
 
-The clickable button or link instructing the visitor to take the next conversion step — **"Enroll Now", "Buy Course", "Pay ₹4,999 via UPI"**. Strong CTAs are specific (name action + price), prominent (high contrast, large tap target), and repeated (hero + after curriculum + after testimonials + after FAQ). AllCoaching's auto-generated pages place 3–5 CTAs by default.
+The clickable button or link instructing the visitor to take the next conversion step — **"Enroll Now", "Buy Course", "Pay ₹4,999 via UPI"**. Strong CTAs are specific (name action + price), prominent (high contrast, large tap target), and repeated (hero + after curriculum + after testimonials + after FAQ).
 
 Conversion Rate
 
-The percentage of landing page visitors who complete the purchase. For Indian online course landing pages in 2026: **1.5–3.5% cold paid traffic, 4–9% warm retargeted, 2–5% general organic, 5–12% high-intent commercial search, 12–22% existing-student referrals**.
+The percentage of landing page visitors who complete the purchase. It varies widely by traffic source: **cold paid traffic usually converts lowest and referrals from existing students highest**. Measure your own rate per source rather than relying on industry averages.
 
 ## Frequently asked questions
 
 **How do I create a landing page for an online course in India in 2026?**
 
-There are three honest paths. First, hand-build with a page builder (Unbounce, Leadpages, Webflow, Elementor on WordPress) — typically 2–4 weeks and ₹15,000–₹50,000 including domain, hosting, builder subscription, design time, and gateway integration. Second, hire a designer or agency — ₹35,000–₹1,50,000 per page with 4–8 weeks turnaround. Third, use an integrated educator platform like AllCoaching where the landing page is auto-generated the moment the course record is saved. The integrated path takes 5–10 minutes from course-create to live URL versus 2–4 weeks for any DIY route.
+There are three honest paths. First, hand-build with a page builder (Unbounce, Leadpages, Webflow, Elementor on WordPress) — you pay for the domain, hosting and builder subscription, put in the design time, and integrate a payment gateway yourself. Second, hire a designer or agency — the most cash per page, and a new commission for every course. Third, use an integrated educator platform like AllCoaching, where you build the page with a drag-and-drop page builder on your own domain and the UPI and card checkout is already there. You still write the page; you skip the hosting, builder and gateway set-up.
 
 **What are the mandatory components of a course landing page?**
 
-Fourteen components are non-negotiable for a page that ranks and converts in 2026 — hero with course name + outcome + price + CTA above the fold, instructor bio block with photo and credentials, curriculum/modules breakdown, outcome statements, prerequisites, language, pricing display, UPI/card checkout, social proof, FAQ section, refund policy, mobile-first layout, page-level SEO (title, meta, OG, canonical), and structured data (Course schema, BreadcrumbList, FAQPage). Missing any of the 14 measurably reduces conversion and search ranking.
+Fourteen components are non-negotiable for a page that ranks and converts in 2026 — hero with course name + outcome + price + CTA above the fold, instructor bio block with photo and credentials, curriculum/modules breakdown, outcome statements, prerequisites, language, pricing display, UPI/card checkout, social proof, FAQ section, refund policy, mobile-first layout, page-level SEO (title, meta, OG, canonical), and structured data (Course schema, BreadcrumbList, FAQPage). Missing any of the 14 weakens the page for buyers or for search.
 
 **How much does a course landing page cost to build in 2026?**
 
-Honest 2026 costs in India — Unbounce or Leadpages ₹14,000–₹28,000/year + ₹2,000–₹8,000/year domain + 15–40 hours self-design time. WordPress + Elementor Pro ₹4,000–₹10,000/year subscription but 25–60 hours setup time. Freelance designer ₹15,000–₹40,000 per page. Agency ₹50,000–₹1,50,000 per page. AllCoaching includes a page for every course, ready-made landing pages (any 6, any 12 or all 16, depending on plan) and a page builder for up to 100 pages on every plan — no separate per-page cost, no builder subscription, no designer time required.
+It depends on the route. Unbounce or Leadpages bill a yearly subscription, plus a domain and your own design time. WordPress + Elementor Pro has a cheaper subscription but more setup time. A freelance designer or an agency charges per page. Check each vendor's current pricing page or get a written quote. AllCoaching includes a page for every course, ready-made landing pages (any 6, any 12 or all 16, depending on plan) and a page builder for up to 100 pages on every plan — no separate per-page cost, no builder subscription, no designer time required.
 
 **What SEO elements must every course landing page have?**
 
-Six SEO surfaces are non-negotiable — (1) title tag under 70 characters containing primary keyword, (2) meta description 150–280 characters, (3) canonical URL, (4) Open Graph tags with og:image at 1200x630 minimum, (5) JSON-LD structured data — Course schema + BreadcrumbList + FAQPage, (6) page speed under 2.5s LCP per Google's Core Web Vitals threshold. AllCoaching auto-generates all six surfaces from the course record at the moment of creation.
+Six SEO surfaces are non-negotiable — (1) title tag under 70 characters containing primary keyword, (2) meta description 150–280 characters, (3) canonical URL, (4) Open Graph tags with og:image at 1200x630 minimum, (5) JSON-LD structured data — Course schema + BreadcrumbList + FAQPage, (6) page speed under 2.5s LCP per Google's Core Web Vitals threshold. Whatever you build on, check all six on the published page before you share it.
 
 **Can I create a course landing page without a website?**
 
-Yes — and for most independent Indian educators in 2026 it's the right move. The traditional path was WordPress + page builder, which assumes the educator wants to run their own website infrastructure. The integrated alternative is an academy platform like AllCoaching where each course automatically receives a hosted landing page at a permanent URL like allcoaching.in/courses/your-course-slug. No domain registration, no hosting bill, no SSL certificate management, no builder subscription. AllCoaching also supports custom domain mapping at no extra cost.
+Yes — and for most independent Indian educators in 2026 it's the right move. The traditional path was WordPress + page builder, which assumes the educator wants to run their own website infrastructure. The integrated alternative is an academy platform like AllCoaching where you build the course page in a hosted academy website on your free allcoaching.in subdomain, with UPI and card checkout built in. No hosting bill, no SSL certificate management, no separate builder subscription. You can also connect your own domain.
 
 **What is the conversion rate for a typical online course landing page in India?**
 
-Honest 2026 conversion rates — paid traffic 1.5–3.5% cold, 4–9% warm retargeted. Organic search 2–5% general, 5–12% high-intent commercial. Direct referrals from existing students 12–22%. Key conversion levers are price clarity above the fold (raises conversion 18–28%), instructor social proof (15–22%), curriculum visibility (12–18%), one-click UPI checkout (8–14%). AllCoaching's auto-generated pages bake these proven conversion patterns into every page by default.
+There is no reliable published benchmark for Indian course pages, and rates vary widely by traffic source: cold paid traffic usually converts lowest, warm retargeted and high-intent search traffic better, and referrals from existing students best. The levers you control are price clarity above the fold, a visible instructor with real social proof, a visible curriculum and a checkout without a redirect. Measure your own rate per traffic source.
 
-**How does AllCoaching's auto-generated landing page work?**
+**How does building a course landing page on AllCoaching work?**
 
-When an educator creates a course in the AllCoaching educator panel, the system reads the course record — course name, instructor profile, modules, lessons, pricing plan, language, GST treatment under SAC 999293, prerequisites — and renders a fully populated landing page at a permanent URL. Hero, instructor block, modules, pricing, social proof, FAQ, SEO meta (title auto-generated from course name; meta description user-written or auto-summarised), Open Graph tags with 1200x630 social image, Course JSON-LD schema, BreadcrumbList, FAQPage — all platform-generated. The only manual educator input is the meta description sentence.
+You create the course in the AllCoaching studio — name, description, banner, language, access period, price, and the videos, PDFs and tests inside it. The course page and UPI and card checkout come ready on your academy website, on your free allcoaching.in subdomain or your own domain. You then write the page with the drag-and-drop page builder: hero, outcome, instructor block, curriculum, FAQ and refund terms. The words are yours; the hosting and checkout are handled.
 
 **Do I need to write the meta description myself on AllCoaching?**
 
-Yes — that is the one field where educator judgment matters. The meta description is the 150–280 character text that appears under your page title in Google search results and AI Overview previews. AllCoaching pre-fills a draft summarised from the course overview, but educators should review and tighten it to a single high-intent sentence written for the buyer query the educator wants to rank on. That single sentence does more for search ranking than any other field on the page. Everything else — page structure, schema, OG tags, checkout, instructor block, modules — is auto-populated.
+Yes. You write the page, and the meta description is part of it: the text that appears under your page title in Google search results and AI Overview previews. Make it a single high-intent sentence written for the buyer query you want to rank on. It does not rank the page by itself, but a clear one earns the click. The checkout and hosting are ready in the studio; the words are yours.
 
-**Can I customise the auto-generated landing page on AllCoaching?**
+**Can I customise my course landing page on AllCoaching?**
 
-Yes, across three layers. Content customisation — every text field is editor-controllable. Visual customisation — page templates, brand colour, hero image, instructor avatar. SEO customisation — meta description (recommended), canonical URL, custom Open Graph image, additional FAQ items. What educators cannot break is the underlying structure — Course schema, BreadcrumbList, mobile responsiveness, UPI checkout integration, and page speed are platform-controlled. The structural guardrails are why a beginner educator's auto-generated page often outranks a senior educator's hand-built Unbounce page on the same keyword.
+Yes. You build the page with the drag-and-drop page builder: choose a template, set your brand colour and hero image, and write every section yourself — outcome, instructor block, curriculum, FAQ and refund terms. The UPI and card checkout and the hosting are handled by the platform, so you do not configure a gateway or maintain plugins. Preview the page on a phone and run it through Google's Rich Results Test before you share it.
 
-**How does an auto-generated landing page compare to a hand-built one on conversion?**
+**How does a template-built landing page compare to a hand-built one on conversion?**
 
-In our view — not a measured benchmark — template-built landing pages often convert as well as or better than educator-built Unbounce or Elementor pages on the same traffic source. Structural reasons — enforced above-the-fold price + CTA + outcome, integrated UPI checkout (vs redirect that loses 6–14% of buyers), verified instructor profile (vs self-asserted), platform-enforced mobile responsiveness, Core Web Vitals platform-controlled (LCP under 2s vs 3.5–6s typical for WordPress + Elementor). Hand-built pages can match auto-generated conversion only with ₹50,000+ in CRO investment per page.
+In our view — not a measured benchmark — template-built landing pages often convert as well as or better than educator-built Unbounce or Elementor pages on the same traffic source. The reasons are structural — a template keeps price, CTA and outcome above the fold, the checkout sits on the page instead of behind a redirect, and the layout works on mobile. A hand-built page can match that when every one of those basics is right, which takes testing time and effort.
 
 ## Sources
 

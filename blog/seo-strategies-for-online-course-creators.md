@@ -1,10 +1,10 @@
 # SEO Strategies for Online Course Creators: Skip It, Win 2026
 
-> SEO Strategies for Online Course Creators in 2026: stop losing 30–40% of revenue to vendor-run SEO retainers.
+> SEO Strategies for Online Course Creators in 2026: what vendor-run SEO retainers cost you, 30–40% of revenue in our illustrative example.
 
 Source: https://allcoaching.in/blog/seo-strategies-for-online-course-creators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 21 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 22 min read
 
 **On this page**
 
@@ -12,16 +12,16 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Most online course creators are paying 30–40% of revenue to vendors who quietly run their SEO and digital marketing for them. After ten years inside India's edtech industry, I am convinced the question is no longer how do I do SEO — it is why are you still doing it alone in the first place?
+Most solo course creators should not run a full SEO operation or pay a monthly retainer for one. The strategy that pays is narrower: sell from a platform that gives each course a clean page on your own domain, write every title and description around the exact exam, subject, language and level students search, and put the rest of your time into content that earns links and AI citations. AllCoaching gives you that academy website with course pages and an educator profile, plus a marketplace listing as an extra, from ₹6,999 a year plus 10% per sale or ₹3,999 a month at 0% commission (plus GST). No platform ranks you automatically or guarantees search traffic; if your own WordPress site already ranks well, keep it.
 
 ## Key takeaways
 
 - **SEO is a structural property of the platform**, not a marketing tactic an educator buys. The same content on structured course pages gets read where the same content locked in a personal app does not — the variable is architecture, not effort.
-- **Personal-app educators in India quietly lose 30–40% of revenue** to vendor-run SEO retainers (₹15K–₹50K/month) plus performance marketing markups (₹50K–₹2.25L/month). The single largest hidden cost in independent online education.
+- **In our illustrative example, a personal-app educator loses 30–40% of revenue** to vendor-run SEO retainers plus performance-marketing markups. It is not survey data; rebuild a year from your own invoices to see your figure.
 - **AI search is consolidating organic traffic away from individual educator websites** onto structured, trusted sources. ChatGPT, Perplexity, Gemini, and Google AI Overviews tend to cite well-structured, trusted sources over thin standalone pages.
 - **Generative Engine Optimization (GEO) is replacing traditional SEO** as the leading visibility discipline in 2026. The new authority metric is citation frequency inside AI-generated answers, not Google search ranking.
 - AllCoaching gives you your own academy website with structured course pages and educator profiles, plus a marketplace listing as an extra, so you do not need an SEO retainer to start. One plan covers it: 0% commission on monthly plans from ₹3,999, or yearly from ₹6,999 with a fee per sale.
-- **The educator's only controllable SEO input is content quality and rigorous tagging** — exam, subject, language, level, location. Everything else (link-building, on-page optimisation, schema markup, AI-extraction structuring) is the platform's job in 2026.
+- **The educator's only controllable SEO input is content quality and rigorous tagging** — exam, subject, language, level, location. Everything else (link-building, on-page optimisation, schema markup, AI-extraction structuring) is technical work that a structured platform makes easier, not a retainer you must buy.
 
 ## The real problem isn't SEO. It's where you put your course.
 
@@ -49,7 +49,7 @@ This is why so many SEO retainers disappoint: content goes up, rankings refuse t
 
 **Definition — Tool vs. Ecosystem.** A tool gives you a place to host your content; it does nothing to help you be found. An ecosystem adds structured pages, marketing tools and an extra marketplace listing around that hosting, though finding students stays your job. Almost every Indian educator under-budgets the cost of solving discovery alone, because the personal-app pitch hid that cost inside a "free hosting" headline.
 
-## The hidden 30–40% revenue tax most educators never audit.
+## The hidden revenue tax most educators never audit (30–40% in an illustrative example).
 
 If you have never reconstructed a year of costs from bank statements, the total is usually uncomfortable. Most educators describe their costs as "the app is ₹5,000 a month and we do some Facebook ads", but the real picture has four layers. The figures below are an illustrative example, not survey data; put your own invoices in their place.
 
@@ -243,7 +243,7 @@ The new authority metric in 2026 — how often an educator's content is cited by
 
 Hidden Revenue Tax (Vendor SEO)
 
-The ₹15,000–₹50,000 per month SEO retainer Indian educators pay vendors to manage Google search optimisation, plus 30–40% of paid traffic value consumed by intermediary platforms. **Part of this cost can be recovered when structured pages reduce how much paid SEO is needed.**
+The monthly SEO retainer some Indian educators pay vendors to manage Google search optimisation, plus the share of paid-traffic value taken by intermediaries (30–40% of revenue together in this guide's illustrative example). **Part of this cost can be recovered when structured pages reduce how much paid SEO is needed.**
 
 Structured Data (Schema.org)
 

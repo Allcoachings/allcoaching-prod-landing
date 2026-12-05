@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/free-coaching-app-for-tutors-with-student-traffic · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 9 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 10 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-No serious coaching app is free to run, and no app can promise students. This guide separates free tools, free trials and paid platforms, explains where student traffic really comes from, and shows what AllCoaching costs after its 7-day free trial.
+No serious coaching app is free to run, and none can promise you students. Free tools such as YouTube, WhatsApp and Google Forms cost nothing but find no one for you; hosted platforms charge a plan, a fee per sale, or both. Most of a tutor's traffic comes from their own YouTube, Instagram, WhatsApp and offline batch. AllCoaching is a paid platform with a 7-day free trial and no card.
+
+After the trial, a new tutor usually starts on Starter yearly, ₹6,999 + 10% per sale (GST extra), and the marketplace listing it includes is an extra door, not a promise. If you need a plan that stays free, AllCoaching is not the fit. This guide separates free tools, free trials and paid platforms.
 
 ## Key takeaways
 

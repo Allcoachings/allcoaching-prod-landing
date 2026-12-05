@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A teacher's most valuable asset is the one skill they rarely monetise beyond a salary. This honest guide shows how to build a real side income from online coaching — without quitting, coding, or a big following — and the low-upfront path to start this month.
+A school teacher can build a side income from online coaching by selling one recorded course plus evening or weekend live classes in the subject they already teach, without quitting, coding or a big following. Check your employment terms first, and never coach your own school's current students for private fees. To test the idea, AllCoaching Starter yearly keeps the fixed cost small.
+
+It costs ₹6,999 a year + 10% per sale (+ GST), after a 7-day free trial, which suits sales under about ₹20,000 a month. It will not find students for you: your first buyers come from ex-students, parents and local groups. Here is the low-upfront path to start this month.
 
 ## Key takeaways
 

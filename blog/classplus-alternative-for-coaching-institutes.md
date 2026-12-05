@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/classplus-alternative-for-coaching-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**The best Classplus alternative depends on what you want to change: the price you pay before you earn, how much of the app and website you own, or the kind of teaching you do.** For an institute that wants its own website and Android app (iOS app on Growth and Pro, after 30 days), built without a sales call at a published price, AllCoaching is the closest fit. For a test-heavy exam academy, Learnyst is strong. For a creator selling to an existing audience, Graphy is built for that. And for an institute already selling above about ₹2.3 lakh a year, staying on Classplus can cost less on paper.
+**The best Classplus alternative depends on what you want to change: the price you pay before you earn, how much of the app and website you own, or the kind of teaching you do.** For an institute that wants its own website and Android app (iOS app on Growth and Pro, after 30 days), built without a sales call at a published price, AllCoaching is the closest fit, from ₹6,999 a year + 10% per sale on Starter yearly or ₹3,999 a month at 0% commission (plus GST). For a test-heavy exam academy, Learnyst is strong. For a creator selling to an existing audience, Graphy is built for that. And for an institute already selling above about ₹2.3 lakh a year, staying on Classplus can cost less on paper.
 
 We are AllCoaching, so read this knowing who wrote it. To keep it fair, every competitor price below comes from that company's own website, with the link and the date we checked it, and we say plainly where another platform fits better than ours.
 

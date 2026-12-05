@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-teach-yoga-fitness-classes-online-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -12,11 +12,13 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Your mat and a phone are the whole studio. No rent, no 3-kilometre radius, no landlord — a live batch at your chosen hour, a recorded program that keeps selling, and 90% of every fee staying with you.
+To teach yoga or fitness online in India, start with one live monthly batch run from a phone on a tripod, add a recorded beginner programme once that batch is steady, and collect fees through a proper checkout instead of UPI screenshots. A quiet corner, good light and a clip-on mic are enough; there is no studio rent to pay. If you want your own branded website and app for it, AllCoaching gives you both.
+
+The Starter plan is ₹6,999 a year plus 10% of each fee, so you keep 90%; the monthly plans keep 100% from ₹3,999 a month (both plus GST). It will not find students for you, though. Your Instagram, WhatsApp groups and local reputation still do that.
 
 ## Key takeaways
 
-- **A phone, a mat and a quiet corner are the whole studio** — no rent, no radius, no capital to start.
+- **A phone, a mat and a quiet corner are the whole studio** — no rent, no radius, no setup fee; plans start after a 7-day free trial.
 - **Live monthly batches make income recurring** — fees renew each month instead of restarting from zero.
 - **Four formats earn** — live batches, recorded signature programs, 1:1 training, corporate wellness.
 - **Illustrative math: 20 students × ₹1,000/month, keeping 90% ≈ ₹18,000/month recurring** — a second batch doubles it.

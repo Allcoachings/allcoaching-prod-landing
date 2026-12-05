@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-You just cleared the exam a junior is stuck on. You still remember every trap in it. That fresh memory is worth money — sell your notes, record a short course, keep 90% on yearly Starter or 100% on monthly plans, and let it earn even during your own exam weeks. No setup fee, around your timetable.
+Sell what you have just cleared: start with your own notes, then record a short course for juniors on the exam or subject you remember best, price it low, and share it in your college, WhatsApp and Telegram groups. Recorded notes and courses keep selling during your own exam weeks, so it fits around your timetable. On AllCoaching, yearly Starter at ₹6,999 a year plus 10% per sale (plus GST) suits a student starting small: no setup fee, after a 7-day free trial, and your own website and Android app.
+
+If you only want to tutor two or three juniors, a UPI ID and Google Meet are enough, and no platform will find buyers for you.
 
 ## Key takeaways
 
@@ -21,7 +23,7 @@ You just cleared the exam a junior is stuck on. You still remember every trap in
 - **Start by selling notes** — the easiest, no-filming product; you already made them for yourself.
 - **Recorded-first fits studies** — recorded notes and courses keep selling even during your own exam weeks.
 - **Illustrative: ₹199 notes/course × 100 students, keeping 90% ≈ ₹18,000** from work done once — real pocket money.
-- **₹6,999/year (Starter plan) on AllCoaching** — no capital, no setup fee, keep 90% on yearly Starter or 100% on monthly plans, pause anytime.
+- **₹6,999/year (Starter plan) on AllCoaching** — no setup fee; plans after a 7-day free trial; keep 90% on yearly Starter or 100% on monthly plans, pause anytime.
 
 ## Recency is your asset.
 

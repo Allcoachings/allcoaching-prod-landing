@@ -16,7 +16,7 @@ Strategy · 2026
 
 15 August 2026 ko PM Modi ne free online coaching announce ki. Private coaching educators par iska asli asar kya hoga, kis par khatra hai, aur ab kya karna chahiye.
 
-By Amit Ratan 22 min read
+By Amit Ratan 23 min read
 
 Read guide
 
@@ -44,7 +44,7 @@ Growth Guide · 2026
 
 Free demo class se students kaise laye? Demo poora course free dena nahi, trust banakar paid me convert karna hai.
 
-By Amit Ratan 14 min read
+By Amit Ratan 15 min read
 
 Read guide
 
@@ -114,7 +114,7 @@ Monetization Guide · 2026
 
 Instagram se course kaise beche? Reels se reach banao, link-in-bio se branded app par bhejo jaha payment-to-access automatic ho. DM UPI band, monthly plans par 0% commission.
 
-By Amit Ratan 15 min read
+By Amit Ratan 16 min read
 
 Read guide
 
@@ -134,7 +134,7 @@ Cost Analysis · 2026
 
 Coaching app banane me kitna paisa lagta hai? Dev cost sirf shuruaat hai; server, video, app store fees aur updates ka honest breakdown aur teen routes.
 
-By Amit Ratan 7 min read
+By Amit Ratan 8 min read
 
 Read guide
 
@@ -224,7 +224,7 @@ Platforms & Tools · 2026
 
 Branded mobile app for tutors under ₹10,000? Published prices, hidden costs to ask about, and AllCoaching yearly Starter at ₹6,999 with your own Android app.
 
-By Amit Ratan 13 min read
+By Amit Ratan 14 min read
 
 Read guide
 
@@ -234,7 +234,7 @@ Getting Started · 2026
 
 Zero investment online teaching business India: start from your phone on a 7-day free trial, then ₹6,999/year, and build toward your first paid students.
 
-By Amit Ratan 12 min read
+By Amit Ratan 13 min read
 
 Read guide
 
@@ -244,7 +244,7 @@ Getting Started · 2026
 
 Ghar se online UPSC coaching kaise shuru karein: stage niche, zaruri tools, pricing, pehle aspirants aur platform ka asli kharcha — honest 2026 guide.
 
-By Amit Ratan 7 min read
+By Amit Ratan 8 min read
 
 Read guide
 

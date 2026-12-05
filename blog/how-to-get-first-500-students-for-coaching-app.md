@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 12 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 12 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Most educators try to buy 500 students through paid ads. The steadier path is simpler — **publish where students already search and convert them on an academy you own**. Here is the 7-day launch, and what comes after.
+The steadiest way to your first 500 students is to publish free, useful lessons where students already search (YouTube, Instagram, Telegram, Google) and convert them on an academy you own, rather than buying them with ads. Expect the first sales from your own network within weeks and 500 over months of steady publishing; nobody can promise a date. AllCoaching is that owned-academy part: your website, Android app and UPI checkout.
+
+Starter yearly at ₹6,999 + 10% per sale (+ GST) keeps costs tied to sales while you are small. AllCoaching does not supply students. If you want a platform that sends buyers without you creating content, look elsewhere. Here is the 7-day launch, and what comes after.
 
 ## Key takeaways
 

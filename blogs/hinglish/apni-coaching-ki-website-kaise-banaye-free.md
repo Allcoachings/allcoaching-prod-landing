@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Free coaching website banana aasaan hai, mushkil hai aisi website jo students bhi laaye. Yeh step-by-step guide batati hai ki apni coaching ki website bina coding kaise banaye (free options aur 7 din free trial ke saath), aur kaise website ke saath payments aur marketplace listing ek hi jagah aaye.
+Coaching ki website free me ban sakti hai: Google Sites, Wix ya WordPress ka free version, ya social bio link se ek simple page bina coding live ho jaata hai. Par yeh sirf pages hain. Course bechne ke liye payment, student login, video aur tests alag se jodne padte hain, aur website khud students nahi laati. Agar website se courses bhi bechne hain, to AllCoaching par branded website bina coding banti hai, payments aur student login ke saath.
+
+7 din free trial (card nahi) ke baad shuruaat ke liye Starter yearly Rs 6,999 + har sale par 10% (GST alag). Agar aapko hamesha free website chahiye ya sirf ek info page, to AllCoaching aapke liye nahi hai; free builder kaafi hai.
 
 ## Key takeaways
 
@@ -20,7 +22,7 @@ Free coaching website banana aasaan hai, mushkil hai aisi website jo students bh
 - **Free website ke teen honest options hain:** general builders (Wix, WordPress, Google Sites free tier), social bio link, aur ek integrated coaching studio. Pehle do sirf pages dete hain; teesra website + business deta hai.
 - **Coaching website me sirf pages kaafi nahi.** Course hosting, student login, payment gateway, live classes, content protection aur discovery chahiye, jo ek plain website me nahi hote.
 - AllCoaching par branded website kuch clicks me, bina coding banti hai, 7 din free trial ke baad Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%) se, aur usme payments, student login aur marketplace listing pehle se jude hote hain.
-- **"Free" DIY website ka asli cost chhipa hota hai:** domain (Rs 800-1,500 per saal), hosting, SSL, payment plugin (1.5-3% + fees), aur maintenance milakar Rs 10,000-50,000+ per saal tak ja sakta hai.
+- **"Free" DIY website ka asli cost chhipa hota hai:** domain, hosting, SSL, payment plugin aur maintenance milakar (udaharan ke liye) Rs 10,000-50,000+ per saal tak ja sakta hai.
 - **Website akele students nahi laati.** Ek standalone website ko khud market karna padta hai; marketplace discovery se students exam ya subject search karke aapko dhoondh sakte hain (extra channel, guarantee nahi).
 
 ## Asli sawal brochure nahi, business hai.
@@ -198,7 +200,7 @@ Nahi. Ek website apne aap students nahi laati, woh ek brochure hai jise pehle lo
 
 **Coaching website banane ka cost kya hai?**
 
-DIY route par "free" website ka asli cost domain (Rs 800-1,500 per saal), hosting, SSL, payment plugin (1.5-3% + fees), aur maintenance milakar Rs 10,000-50,000+ per saal tak ja sakta hai. AllCoaching par branded website ke saath plan Rs 3,999/mahina (0% commission, 100% aapka) ya Rs 6,999/year (yearly Starter, 10% fee per sale) se hai; hosting included hai, free.allcoaching.in address milta hai aur apna domain bhi connect kar sakte hain.
+DIY route par "free" website ka asli cost domain, hosting, SSL, payment plugin ki fees aur maintenance milakar banta hai, aur har saal lagta hai; providers ke current rate check kar lein. AllCoaching par branded website ke saath plan Rs 3,999/mahina (0% commission, 100% aapka) ya Rs 6,999/year (yearly Starter, 10% fee per sale) se hai; hosting included hai, free.allcoaching.in address milta hai aur apna domain bhi connect kar sakte hain.
 
 **Coaching website me kya kya hona chahiye?**
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/role-of-ai-in-personalized-learning-for-coaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 6 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 7 min read
 
 **On this page**
 
@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-How AI can personalise coaching in 2026 — diagnosis, practice, doubt help and timely nudges — which parts work today, which are early, and how a coaching educator can start without a data-science team.
+AI can personalise coaching today in a few practical ways: breaking test results down by chapter, flagging students whose scores or attendance are slipping, helping you draft practice questions that you then check, and answering routine doubts. Fully adaptive learning paths and AI tutoring in regional languages are still early, and the teacher still decides what each student does next. AllCoaching does not generate questions or tests with AI. What it gives you is the data to personalise from — test series with rank, percentile and solutions, batch attendance and CSV exports — in one academy on your own domain and app, from ₹6,999 a year plus 10% per sale (plus GST). If AI question generation is the main thing you need, pick a dedicated tool for it.
 
 ## Key takeaways
 

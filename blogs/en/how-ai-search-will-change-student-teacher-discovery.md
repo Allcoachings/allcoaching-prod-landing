@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/how-ai-search-will-change-student-teacher-discovery · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 6 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 6 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Students increasingly ask ChatGPT, Gemini, Perplexity and Google AI Mode which teacher or course to choose. How AI search finds and cites educators, what an educator can control, and what no platform can promise.
+Students now ask ChatGPT, Gemini, Perplexity and Google AI Mode which course or teacher to pick, and get one answer that cites a few pages. An educator gets cited by having crawlable pages on their own website that answer specific searches, exam, subject, language, price and outcome, with a named author and consistent mentions elsewhere. Content locked inside an app behind a download is invisible to these tools. On AllCoaching your academy runs on your own domain with a page builder and blog, so those pages are yours.
+
+Plans start from ₹6,999 a year + 10% per sale (+ GST). No platform, AllCoaching included, can guarantee AI citations or rankings; you can only make your pages easier to read, trust and cite.
 
 ## Key takeaways
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/cloud-lms-vs-self-hosted-for-coaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
 
 **On this page**
 
@@ -12,9 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**For most coaching institutes and tutors, a cloud LMS is the better choice, because the platform runs the hosting, security, updates, apps and payment setup while you teach.** A self-hosted LMS, such as WordPress with the Tutor LMS or LearnDash plugin, gives you full control of the code and the server, and it also makes all of that work yours. Self-hosting is worth it when you already have a developer, already run a busy WordPress site, or must keep data on servers you control.
+**For most coaching institutes and tutors, a cloud LMS is the better choice, because the platform runs the hosting, security, updates, apps and payment setup while you teach.** A self-hosted LMS, such as WordPress with the Tutor LMS or LearnDash plugin, gives you full control of the code and the server, and it also makes all of that work yours. Self-hosting is worth it when you already have a developer, already run a busy WordPress site, or must keep data on servers you control. We are AllCoaching, a cloud LMS, so read this knowing who wrote it.
 
-We are AllCoaching, a cloud LMS, so read this knowing who wrote it. To keep it fair, the plugin prices below come from each vendor's own pricing page, in US dollars exactly as published, with the date we checked them. We also say plainly where self-hosting is the better call.
+AllCoaching starts at ₹6,999 a year plus 10% per sale, or ₹3,999 a month at 0% commission (+ GST), after a 7-day free trial. To keep it fair, the plugin prices below come from each vendor's own pricing page, in US dollars exactly as published, with the date we checked them. We also say plainly where self-hosting is the better call.
 
 The short version of the trade-off: self-hosting is cheaper on software and more flexible, but you buy your own hosting, keep plugins and WordPress updated, secure the site, connect your own payment gateway, and build a mobile app separately if you want one. A cloud LMS bundles those jobs into one plan.
 

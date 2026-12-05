@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-For a state-PSC educator, the best app is not the one with the longest feature list — it is the one that brings aspirants searching for your exam in their language, supports the products they pay for, and costs ₹6,999/year (Starter plan). This guide shows a UPPSC, BPSC or RAS teacher how to choose.
+For a UPPSC, BPSC or RAS educator, the best app is the one that lets you sell what state-PSC aspirants actually pay for (a PYQ test series, state GK and current affairs, mains answer-writing) in Hindi or your regional language, under your own name. AllCoaching does that on your own website and Android app; most state-PSC educators starting out fit Starter yearly at ₹6,999 a year + 10% per sale (plus GST), until sales pass about ₹20,000 a month. There is a 7-day free trial with no card.
+
+No app, ours included, brings aspirants to you. If you need something that costs nothing after the trial, or a platform that fills your batch, AllCoaching is not the fit. This guide shows how to choose.
 
 ## Key takeaways
 

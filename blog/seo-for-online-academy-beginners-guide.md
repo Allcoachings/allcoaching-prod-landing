@@ -12,11 +12,11 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Online academy SEO is the work of making your course pages, free resources and academy website easy for Google to understand, so that students searching for what you teach find you without you paying for every click. If you teach SSC maths in Hindi, NEET biology for droppers or spoken English for working adults, there are students typing those exact words into Google today. SEO decides whether they land on your academy or on someone else's.
+Online academy SEO is the work of making your course pages, free resources and academy website easy for Google to understand, so that students searching for what you teach find you without you paying for every click. If you teach SSC maths in Hindi, NEET biology for droppers or spoken English for working adults, there are students typing those exact words into Google today. SEO decides whether they land on your academy or on someone else's. If you build on AllCoaching, your academy runs on your own domain on every plan, so the rankings you earn stay yours.
 
-Most Indian educators grow on YouTube, Instagram and WhatsApp first. That works, but every one of those channels belongs to someone else, and the reach stops the day the feed moves on. A page on your own domain that ranks for a real student search keeps sending students for months, often years.
+YouTube, Instagram and WhatsApp reach stops the day the feed moves on; a page on your own domain that ranks keeps sending students for months. AllCoaching does not do the SEO work for you or promise traffic.
 
-This guide covers the basics in the order you should do them: how Google finds pages, how to research the keywords students type, how to structure your academy, how to set up each course page, the technical checks, the content that earns traffic, local search for coaching centres, links, AI search, and how to measure all of it in Google Search Console. It ends with a 90-day plan you can follow a few hours a week.
+This guide goes in order, from keywords and course pages to technical checks, local search, AI search and Google Search Console, and ends with a 90-day plan you can follow a few hours a week.
 
 ## Key takeaways
 

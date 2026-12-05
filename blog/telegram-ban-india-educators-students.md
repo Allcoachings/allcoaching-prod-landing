@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-On 16 June 2026 India blocked Telegram under Section 69A of the IT Act, ahead of the NEET-UG re-exam, after cheating rackets misused it. For the lakhs of educators and students who run study channels, notes and doubt-groups on it, the block is a shock — but the deeper lesson is not about one app. It is about what happens when your teaching business sits on borrowed ground, and the owned platform that fixes it.
+India blocked Telegram on 16 June 2026 under Section 69A of the IT Act, ahead of the NEET-UG re-exam, after cheating rackets misused it; the block ended on 22 June and service returned from 23 June. For educators the lesson outlasts that week: a paid batch run on a channel you do not own can be switched off overnight, taking your access control, payments and student list with it. That is teaching on borrowed ground. The fix is an owned platform. AllCoaching puts the batch on your own website and Android app, with access tied to payment, from ₹6,999 a year on Starter (+10% per sale). Keep Telegram or WhatsApp for free announcements; if you run only a free channel and charge nothing, you do not need a paid platform.
 
 ## Key takeaways
 

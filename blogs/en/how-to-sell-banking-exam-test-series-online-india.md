@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/how-to-sell-banking-exam-test-series-online-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 4 Dec 2026 · 7 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 7 min read
 
 **On this page**
 
@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-A practical playbook for selling an IBPS, SBI and RBI test series online: which exams to cover first, how to build and price the series, how to reach aspirants without paid ads, and what a platform costs.
+To sell a banking exam test series online, start with one exam (IBPS PO or SBI Clerk prelims), build full mocks and sectional tests yourself from the latest pattern and previous papers, price it in tiers with a free sample mock, and reach aspirants through YouTube, Telegram or WhatsApp before you spend on ads. Add SBI and RBI exams once the first series sells. AllCoaching runs the series with negative marking, timer, rank, percentile and solutions on your own website and app; a first series usually fits Starter yearly at ₹6,999 + 10% per sale. It does not write questions or bring aspirants, so if you want AI-made mocks or ready traffic, it is not the fit.
 
 ## Key takeaways
 

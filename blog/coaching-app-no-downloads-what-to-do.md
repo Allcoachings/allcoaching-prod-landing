@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-If you made your own coaching app and no students are downloading it, the fix is to stop asking for downloads — because "no downloads" is really two problems: nobody knows your app exists, and nobody wants to install yet another app. Here is the action plan for both.
+**If you made your own coaching app and no students are downloading it, stop leading with the download.** "No downloads" is two problems: nobody knows the app exists, and nobody wants to install another app before they have seen you teach. Fix discovery with free lessons on YouTube, WhatsApp and Instagram; fix adoption by letting students buy on a website first. Every AllCoaching plan gives you that website on your own domain next to your own Android app, so a student can pay and start in the browser.
+
+Starter yearly at ₹6,999 + 10% per sale (+ GST) suits an app that is not selling yet. Switching platforms will not fix an audience problem on its own, though. If nobody watches your free content, no app, ours included, will bring students in.
 
 ## Key takeaways
 
