@@ -270,7 +270,7 @@ Selling
 
 Publish a free diagnostic mock, sell a test series on its own, or bundle it with a course; use coupons for early-bird offers. Students pay by UPI or card, and access opens once the payment clears.
 
-The test portal sits inside the same academy that handles your courses, payments, notifications and your own branded app. **The student who pays for a course gets immediate access to its tests, and you can follow up with students who fall behind using notifications and the WhatsApp plugin.**
+The test portal sits inside the same academy that handles your courses, payments, notifications and your own branded app. **The student who pays for a course gets immediate access to its tests, and you can follow up with students who fall behind using notifications and the WhatsApp plugin.** If you are a JEE coaching with five teachers selling a test series with rank and percentile, see [which platform and plan fit a 5-teacher JEE institute](https://allcoaching.in/answers/jee-institute-5-teachers-test-series-platform).
 
 ## The Mobile-First Mock Test Experience
 

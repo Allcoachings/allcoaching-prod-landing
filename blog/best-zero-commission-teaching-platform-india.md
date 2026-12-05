@@ -292,7 +292,7 @@ A large fixed fee is the biggest risk. Choose a low fixed price or no fixed fee,
 
 ### Growing academy (₹5 to 18 lakh a year)
 
-Compare totals, not percentages. On published prices, AllCoaching Starter monthly at 0% commission (₹47,988 a year, no sales limit) costs less than the other 0% plans here across this range.
+Compare totals, not percentages. On published prices, AllCoaching Starter monthly at 0% commission (₹47,988 a year, no sales limit) costs less than the other 0% plans here across this range. If your current platform takes a cut of every sale, our answer on [how to keep 100% of your course sales](https://allcoaching.in/answers/keep-100-percent-of-course-sales-zero-commission) works out when the switch pays off.
 
 ### Large academy (above ₹18 lakh a year)
 

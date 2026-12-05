@@ -137,7 +137,7 @@ Three things decide between the plans that fit your headcount:
 
 Settings, then Plan: your plan and the Team seats tile from the Usage panel. Studio preview · sample data
 
-Seats are the only part that changes with team size. Students, courses and tests are not limited by plan, and there is no sales limit and no setup fee. There is no free plan after the 7-day trial and paid plans are not refunded, so add two teachers during the trial and watch them work before you pay. You can move to a bigger plan when the team grows. Full details are on the [pricing page](https://allcoaching.in/pricing).
+Seats are the only part that changes with team size. Students, courses and tests are not limited by plan, and there is no sales limit and no setup fee. There is no free plan after the 7-day trial and paid plans are not refunded, so add two teachers during the trial and watch them work before you pay. You can move to a bigger plan when the team grows. Full details are on the [pricing page](https://allcoaching.in/pricing). For a JEE institute where five teachers share the tests, see [which plan and test series setup suit a JEE coaching with 5 teachers](https://allcoaching.in/answers/jee-institute-5-teachers-test-series-platform).
 
 Build your own academy. Try it free for 7 days.
 

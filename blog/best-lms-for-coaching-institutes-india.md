@@ -362,7 +362,7 @@ One order, line by line: what the student paid, each deduction and what reaches 
 
 **The honest reading:** below about ₹4.8 lakh of sales a year, Exly Starter and TagMango Basic cost the least on paper, because they charge no upfront fee and the same 10% as AllCoaching Starter, though their custom website and app are paid add-ons. AllCoaching costs less than Classplus up to ₹2.3 lakh a year and less than Edmingle Core at every sales level we checked. Learnyst's 0%-fee Professional plan is ₹97,188 a year billed annually with a common app; AllCoaching's monthly plans are 0% commission with your own Android app from ₹3,999 a month (₹47,988 a year on Starter), with no sales limit. Above about ₹4.8 lakh that also costs less than Exly's best plan. We left Graphy out because we could not confirm its rupee prices, and the US-dollar platforms because their totals depend on the exchange rate.
 
-Run your own numbers in the [plan finder](https://allcoaching.in/pricing#finder), and see [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india) before you set fees.
+Run your own numbers in the [plan finder](https://allcoaching.in/pricing#finder), and see [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india) before you set fees. If your institute already has around 300 paying students and several teachers, see [which AllCoaching plan costs least for a coaching institute with 300 students](https://allcoaching.in/answers/coaching-institute-300-students-which-plan).
 
 Build your own academy. Try it free for 7 days.
 

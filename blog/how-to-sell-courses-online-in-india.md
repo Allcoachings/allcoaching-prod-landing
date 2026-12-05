@@ -66,7 +66,7 @@ Include four things: the outcome, the buyer, the language and the time it takes.
 
 Students buy the removal of a worry (losing marks, freezing in an interview), not coverage of topics. Lead with the result; the syllabus is the proof.
 
-A narrow name is also easier to find: "Class 12 CBSE Physics numericals in Hinglish" matches a real search, while "Complete physics for all classes" competes with everything. If you teach in Hindi, Hinglish or a regional language, put the language in the course name too.
+A narrow name is also easier to find: "Class 12 CBSE Physics numericals in Hinglish" matches a real search, while "Complete physics for all classes" competes with everything. If you teach in Hindi, Hinglish or a regional language, put the language in the course name too. A Hindi-medium tutor teaching Class 10 at home can follow [the first steps for a Hindi-medium home tutor's first online course](https://allcoaching.in/answers/hindi-medium-home-tutor-first-online-course).
 
 ## Step 2: How to validate demand before you record
 
@@ -249,7 +249,7 @@ These platforms give you a store or an app inside their system, a checkout, and 
 
 ### 3. Own-academy LMS (AllCoaching, Learnyst, Edmingle)
 
-An own-academy LMS builds an academy that carries your name: a website on your domain, your logo and colours, courses, test series and live classes, and on many plans an app in your name. The student enrols with your academy, and payment usually reaches you through a gateway account in your name. These platforms differ mostly in price, fee per sale and which plan includes the app.
+An own-academy LMS builds an academy that carries your name: a website on your domain, your logo and colours, courses, test series and live classes, and on many plans an app in your name. The student enrols with your academy, and payment usually reaches you through a gateway account in your name. These platforms differ mostly in price, fee per sale and which plan includes the app. If you sell only recorded courses with no live classes, see [the simplest setup to sell recorded courses under your own name](https://allcoaching.in/answers/sell-recorded-courses-only-simplest-setup).
 
 ### 4. DIY stacks (WordPress + an LMS plugin, Teachable, Thinkific)
 

@@ -57,7 +57,7 @@ Keep this list next to you while you read the options below. Most of the trouble
 
 ## What are the four realistic options for hosting recorded lectures?
 
-There are four realistic places to keep a coaching's recorded lectures: unlisted YouTube, Google Drive links, a standalone video host joined to a separate website, and an LMS with private hosting built in. The first two cost little and control little. The third controls a lot but needs building. The fourth joins hosting to payment and login.
+There are four realistic places to keep a coaching's recorded lectures: unlisted YouTube, Google Drive links, a standalone video host joined to a separate website, and an LMS with private hosting built in. The first two cost little and control little. The third controls a lot but needs building. The fourth joins hosting to payment and login. If recorded courses are all you sell, see [the simplest setup for selling recorded courses under your own name](https://allcoaching.in/answers/sell-recorded-courses-only-simplest-setup).
 
 What each route can and cannot do for paid lectures. YouTube and Drive points are from Google's own help pages.
 
@@ -226,7 +226,7 @@ Two cautions. Keep the hard disk: it is your master copy, and no platform should
 
 ## Can any video hosting stop your lectures being passed around?
 
-**No hosting can make piracy impossible; what good hosting does is remove the easy routes and make the remaining ones traceable.** Anyone who promises that your lectures can never be copied is selling a feeling.
+**No hosting can make piracy impossible; what good hosting does is remove the easy routes and make the remaining ones traceable.** Anyone who promises that your lectures can never be copied is selling a feeling. If your lectures are already turning up in Telegram groups, see [which platform protects course videos and what none can stop](https://allcoaching.in/answers/stop-course-video-piracy-which-platform).
 
 #### What private hosting changes
 

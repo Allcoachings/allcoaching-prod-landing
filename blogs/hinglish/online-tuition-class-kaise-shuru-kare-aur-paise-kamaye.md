@@ -60,7 +60,7 @@ Nahi. Students **outcome aur clarity ke liye paisa dete hain**. Agar aap concept
 
 ## Offline home tuition se online, kya badalta hai.
 
-Agar aap abhi ghar par bachche bulaakar ya unke ghar jaakar home tuition padhate hain, to online jaane par aapka teaching style nahi badalta. **Teen cheezein badalti hain: reach, structure aur fees.**
+Agar aap abhi ghar par bachche bulaakar ya unke ghar jaakar home tuition padhate hain, to online jaane par aapka teaching style nahi badalta. **Teen cheezein badalti hain: reach, structure aur fees.** Agar aap Hindi medium me Class 10 ke bachchon ko ghar par padhate hain aur pehla online course banana chahte hain, to [Hindi-medium home tutor apna pehla online course kaise shuru kare](https://allcoaching.in/answers/hindi-medium-home-tutor-first-online-course) wala jawab dekhiye.
 
 - **Reach:** aap sirf mohalle ke bachchon tak limited nahi. Jo student aapko dhoondh le, kisi bhi sheher se, woh usi batch me padh sakta hai, aur aapka time travel me nahi, padhane me jaata hai.
 - **Structure:** live classes, recorded lessons, notes, homework aur tests ek jagah, chapter-wise, taaki student aur parents ko ek clear path dikhe, shuru se board exam tak.

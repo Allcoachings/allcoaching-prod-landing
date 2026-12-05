@@ -78,7 +78,7 @@ Typical coverage by category, illustrative. Products differ, so read each one's 
 
 The same comparison as a table. Typical by category, illustrative.
 
-Read the table by your own pain. If the problem is "who paid for which course and who has access", you need the LMS half. If it is "who owes the third instalment and which bus route", you need the ERP half. Some institutes need both, and running an academy platform for courses next to a simple ERP or accounts ledger for the campus is a normal set-up.
+Read the table by your own pain. If the problem is "who paid for which course and who has access", you need the LMS half. If it is "who owes the third instalment and which bus route", you need the ERP half. Some institutes need both, and running an academy platform for courses next to a simple ERP or accounts ledger for the campus is a normal set-up. If your centre teaches offline today and wants to add live online classes and recorded lectures, see [which platform and plan fit an offline coaching going hybrid](https://allcoaching.in/answers/offline-coaching-going-hybrid-which-platform).
 
 For the fee side on its own, see our guide to [fee collection and receipt software for coaching institutes](https://allcoaching.in/blog/automated-fee-management-software-for-teachers).
 
@@ -97,7 +97,7 @@ For the fee side on its own, see our guide to [fee collection and receipt softwa
 
 AllCoaching prices exclude 18% GST; the yearly fee per sale is plus GST. Team seats include the Owner. Checked 1 December 2026.
 
-One more case sits between the first two rows: four or five logins but low online sales. Illustrative maths, before GST and gateway charges: Pro yearly (₹24,999 + 5% per sale, 5 seats) costs less than twelve months of Starter monthly (₹47,988) until your course sales pass about ₹4.6 lakh a year.
+One more case sits between the first two rows: four or five logins but low online sales. Illustrative maths, before GST and gateway charges: Pro yearly (₹24,999 + 5% per sale, 5 seats) costs less than twelve months of Starter monthly (₹47,988) until your course sales pass about ₹4.6 lakh a year. If you run a bigger institute with around 300 paying students and eight teachers, see [which plan costs least for a 300-student coaching institute](https://allcoaching.in/answers/coaching-institute-300-students-which-plan).
 
 ## How do you judge student management software? Eight questions
 

@@ -45,7 +45,7 @@ Threat 02
 
 ### Telegram Channel Redistribution
 
-Telegram is currently the dominant Indian course-piracy distribution surface. Pirated lectures are uploaded to private and public channels — often within hours of release — and shared with thousands of members. Some channels operate as paid resale operations, charging a fraction of the original price. **Once content reaches a public Telegram channel, every additional day before takedown costs measurable enrollments.** Speed of detection and takedown is the defining variable here.
+Telegram is currently the dominant Indian course-piracy distribution surface. Pirated lectures are uploaded to private and public channels — often within hours of release — and shared with thousands of members. Some channels operate as paid resale operations, charging a fraction of the original price. **Once content reaches a public Telegram channel, every additional day before takedown costs measurable enrollments.** Speed of detection and takedown is the defining variable here. If your own recorded lectures keep appearing on Telegram, see [which platform protects course videos, and what no platform can stop](https://allcoaching.in/answers/stop-course-video-piracy-which-platform).
 
 Threat 03
 

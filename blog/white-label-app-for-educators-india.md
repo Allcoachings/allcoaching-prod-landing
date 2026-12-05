@@ -104,7 +104,7 @@ Apple App Review Guidelines 4.2.6, checked 6 Nov 2026[4]
 
 For an academy, "the provider of the app's content" is you. Not every vendor works this way. Learnyst's pricing page, for example, says: "Apps will be available in Google Play store & Apple App store under Learnyst's Developer Account" (checked 6 Nov 2026).5 That is a legitimate model, but it means the publisher name and the listing stay with the vendor if you move.
 
-When educators come to us from an agency-built app, the first thing we ask is which Play Console account the app sits in, and the answer is not always clear to them. Find out before you sign, and get the answer in writing.
+When educators come to us from an agency-built app, the first thing we ask is which Play Console account the app sits in, and the answer is not always clear to them. Find out before you sign, and get the answer in writing. If you are already in that position, see [where to move when an agency keeps your coaching app's Play Store account](https://allcoaching.in/answers/leaving-agency-built-coaching-app).
 
 Question educators ask
 
