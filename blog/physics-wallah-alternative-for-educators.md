@@ -80,7 +80,7 @@ Question educators ask
 
 ### Can I teach for PW and run my own academy at the same time?
 
-It depends on your contract, so read it first. Some teaching agreements include exclusivity or non-compete clauses, and some say who owns the lessons and notes you create. PW does not publish its faculty terms, so we cannot tell you what yours says. If a clause is unclear, ask PW in writing or speak to a lawyer. This guide is not legal advice.
+It depends on your contract, so read it first. Some teaching agreements include exclusivity or non-compete clauses, and some say who owns the lessons and notes you create. PW does not publish its faculty terms, so we cannot tell you what yours says. If a clause is unclear, ask PW in writing or speak to a lawyer. This guide is not legal advice. Our answer for [ed-tech faculty starting their own channel or academy](https://allcoaching.in/answers/edtech-faculty-start-own-youtube-or-academy) lists what to check in your agreement first.
 
 ### 4. Side batches that have outgrown WhatsApp
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 24 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 25 min read
 
 **On this page**
 
@@ -27,7 +27,7 @@ Most educators starting a series pick yearly Starter at ₹6,999 a year plus 10%
 
 ## What an Interactive Mock Test Actually Is
 
-When a mock test series stops being attempted, usually around the second or third paper, most educators assume the questions are the problem. Usually they are not. The problem is the stretch between "test published" and "student finished, scored and learned from it": a static, slow, manual process that does not hold a student's attention.
+When a mock test series stops being attempted, usually around the second or third paper, most educators assume the questions are the problem. Usually they are not. The problem is the stretch between "test published" and "student finished, scored and learned from it": a static, slow, manual process that does not hold a student's attention. For a Class 6–8 Olympiad or foundation batch, see [which test settings and plan fit](https://allcoaching.in/answers/olympiad-foundation-class-6-8-test-series).
 
 This guide is the end-to-end playbook for creating interactive online mock tests: the blueprint, the authoring workflow, where AI helps, the analytics, and the mistakes to avoid, so that testing becomes a loop from **blueprint → question → attempt → score → rank → remediation → repeat**.
 

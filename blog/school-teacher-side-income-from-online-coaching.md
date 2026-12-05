@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -101,7 +101,7 @@ Start with whichever you can deliver consistently. If your evenings are unpredic
 
 ## Staying ethical alongside a school job.
 
-This is the section most "side hustle" pitches skip, and it matters most. A side income is only worth it if it does not put your main job or your integrity at risk. Three honest rules: **first, check your employment terms.** Many private-school contracts permit outside teaching, but some government-school service rules restrict private tuition — read your own contract and service rules before you start, and when in doubt, ask.
+This is the section most "side hustle" pitches skip, and it matters most. A side income is only worth it if it does not put your main job or your integrity at risk. Three honest rules: **first, check your employment terms.** Many private-school contracts permit outside teaching, but some government-school service rules restrict private tuition — read your own contract and service rules before you start, and when in doubt, ask. If you teach in a government school, first read [what RTE Section 28 and the conduct rules say for government teachers](https://allcoaching.in/blog/can-government-teachers-do-online-coaching).
 
 **Second, do not coach your own school's current students for private fees** — it creates a conflict of interest and can breach school policy. Teach students beyond your school: other schools, other cities, a broader exam audience. Third, keep your side brand separate from your school identity, and keep your school hours fully committed to your school.
 

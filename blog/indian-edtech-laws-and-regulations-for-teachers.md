@@ -22,7 +22,7 @@ AllCoaching does not file your GST, write your refund policy or give legal advic
 
 ## The 11 laws — at a glance.
 
-Use this table as your reference card. Each row tells you the law, what it controls, and the worst-case penalty for ignoring it. The rest of the guide expands each one in plain English.
+Use this table as your reference card. Each row tells you the law, what it controls, and the worst-case penalty for ignoring it. The rest of the guide expands each one in plain English. Government teachers have one more rule to check before any of these: see [can a government teacher do online coaching](https://allcoaching.in/blog/can-government-teachers-do-online-coaching).
 
 **The strategic reframe.** Some of these obligations sit with the platform you publish on, but most stay with you as the seller. A well-built platform takes on the infrastructure — hosting, payments, content protection, its own policies — so your share is mainly tax, honest claims, refunds and safe conduct.
 
