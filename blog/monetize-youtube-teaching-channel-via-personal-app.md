@@ -73,7 +73,7 @@ Beyond the capital, you become responsible for app-store approvals, Android frag
 
 > "Building your own app gives you ownership of the technology — and ownership of every operational problem the technology produces. Most YouTube creators dramatically underestimate the second half of that sentence."
 
-The math works only for a narrow band: a very large channel that has already sold meaningful course revenue through Razorpay links, Telegram, WhatsApp or another platform. Below that, a custom app is usually a capital trap. The right order is: prove conversion first, scale it second, own the platform third.
+The math works only for a narrow band: a very large channel that has already sold meaningful course revenue through Razorpay links, Telegram, WhatsApp or another platform. Below that, a custom app is usually a capital trap. The right order is: prove conversion first, scale it second, own the platform third. If a few dozen students already pay you on UPI, see [which platform suits a YouTube teacher with 40 paying students](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform).
 
 Question Often Asked
 

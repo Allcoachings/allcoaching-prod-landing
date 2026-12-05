@@ -151,7 +151,7 @@ Some vendors publish no prices at all and sell through a demo. AppX, for example
 
 ## Hidden costs to check in year one and year two
 
-The costs that surprise educators are rarely hidden on purpose; they sit in places a first quote does not cover: renewal, the fee on each sale, GST, an iOS add-on, store accounts, design changes and data export. Ask about each one before you sign, and get the answers in writing.
+The costs that surprise educators are rarely hidden on purpose; they sit in places a first quote does not cover: renewal, the fee on each sale, GST, an iOS add-on, store accounts, design changes and data export. Ask about each one before you sign, and get the answers in writing. For the iOS line on its own, see [which plan includes your own iPhone app and what Apple charges separately](https://allcoaching.in/answers/neet-tutor-own-ios-app-which-plan).
 
 Common surprises after signing, and what to ask for instead.
 

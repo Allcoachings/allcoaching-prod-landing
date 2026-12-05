@@ -145,7 +145,7 @@ The plan pick by situation. Approximate thresholds, before GST and gateway charg
 | Many students on iPhones, sales under about ₹40,000 a month | Growth yearly: ₹12,999 a year + 7.5% per sale | Own iOS app comes on Growth and Pro, after 30 days |
 | Own iOS app and sales above about ₹78,000 a month | Growth monthly: ₹5,999 a month, 0% commission | iOS with 0% commission on every sale |
 
-Between about ₹40,000 and ₹78,000 a month with an iOS app, Pro yearly (₹24,999 a year + 5% per sale) is the middle step. Plans also differ in video storage, built-in live classroom hours and team seats, so if you also plan to host recorded lectures, check those on the [pricing page](https://allcoaching.in/pricing) before you choose.
+Between about ₹40,000 and ₹78,000 a month with an iOS app, Pro yearly (₹24,999 a year + 5% per sale) is the middle step. Plans also differ in video storage, built-in live classroom hours and team seats, so if you also plan to host recorded lectures, check those on the [pricing page](https://allcoaching.in/pricing) before you choose. If you run a JEE coaching with five teachers, see [which test series platform and plan fit a 5-teacher JEE coaching](https://allcoaching.in/answers/jee-institute-5-teachers-test-series-platform).
 
 ## How does the test series work on AllCoaching?
 

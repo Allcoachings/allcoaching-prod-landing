@@ -42,7 +42,7 @@ None of these is wrong, but the choice decides who students think they are learn
 
 ## Why the app matters for an LMS in India
 
-**In India the phone is the classroom: Android had 94.84% of mobile operating system share in India in October 2026 according to StatCounter, and iOS had 5.1%.**1 StatCounter measures share of web traffic from mobile devices, not phones sold, but the direction is clear. If your students are on a phone, they are almost certainly on Android.
+**In India the phone is the classroom: Android had 94.84% of mobile operating system share in India in October 2026 according to StatCounter, and iOS had 5.1%.**1 StatCounter measures share of web traffic from mobile devices, not phones sold, but the direction is clear. If your students are on a phone, they are almost certainly on Android. If many of yours still use iPhones, see [which plan gives a NEET tutor their own iOS app](https://allcoaching.in/answers/neet-tutor-own-ios-app-which-plan).
 
 - **Android first.** An own Android app matters more than iOS for most Indian academies.
 - **Modest phones and patchy data.** Many students in tier-2 and tier-3 towns use budget phones with little storage, on mobile data. Ask how video quality adjusts and how heavy the app is.

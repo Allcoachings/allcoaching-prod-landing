@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 22 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 23 min read
 
 **On this page**
 
@@ -93,7 +93,7 @@ You can normally take your student list, your payment and payout records, your o
 | Watch history, test attempts, ranks | Only what you export | Which reports can be downloaded before you leave |
 | Free sub-address (yourname.platform.in) | No | It belongs to the platform, so print your own domain on banners |
 
-The store rules explain why the developer account matters so much. Google Play does let an app move between developer accounts, and when it does, "Google Play transfers your apps' users, download statistics, ratings and reviews, content ratings, and store listing information to your new account".1 Apple says the same about its store: during and after a transfer, "the app retains its reviews and ratings, and users continue to receive updates".2 But in both stores the transfer is started from the account that holds the app today. If that account is a vendor's, the move depends on the vendor agreeing to it.
+The store rules explain why the developer account matters so much. Google Play does let an app move between developer accounts, and when it does, "Google Play transfers your apps' users, download statistics, ratings and reviews, content ratings, and store listing information to your new account".1 Apple says the same about its store: during and after a transfer, "the app retains its reviews and ratings, and users continue to receive updates".2 But in both stores the transfer is started from the account that holds the app today. If that account is a vendor's, the move depends on the vendor agreeing to it. If an agency built your app and keeps the Play Store account, see [how to leave an agency-built coaching app and own it yourself](https://allcoaching.in/answers/leaving-agency-built-coaching-app).
 
 Domains work the same way. ICANN, the body that coordinates domain names, tells registrants: "it is your right to transfer your domain name registrations between registrars".3 That right belongs to the registrant, the person in whose name the domain is registered. Make sure that person is you.
 

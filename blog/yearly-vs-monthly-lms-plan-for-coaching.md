@@ -111,9 +111,9 @@ You are not forced to stay in one tier. The real question is which of all six pl
 
 The blue line is the lowest-cost plan at each sales level when you do not need an iOS app.
 
-Read your own row, not the nearest round number. An educator selling ₹10,000 a month pays ₹18,999 for the year on Starter yearly and ₹47,988 on Starter monthly. At ₹1.5 lakh a month the picture reverses: Starter monthly is still ₹47,988, while Pro yearly, the lowest of the yearly plans at that level, is ₹1,14,999.
+Read your own row, not the nearest round number. An educator selling ₹10,000 a month pays ₹18,999 for the year on Starter yearly and ₹47,988 on Starter monthly. At ₹1.5 lakh a month the picture reverses: Starter monthly is still ₹47,988, while Pro yearly, the lowest of the yearly plans at that level, is ₹1,14,999. If the fee on every sale is what bothers you most, see [how to keep 100% of your course sales on a 0% monthly plan](https://allcoaching.in/answers/keep-100-percent-of-course-sales-zero-commission).
 
-These are course sales through your academy's checkout. Offline fees collected in cash at your centre do not pass through the platform, so leave them out of the sum.
+These are course sales through your academy's checkout. Offline fees collected in cash at your centre do not pass through the platform, so leave them out of the sum. If you teach on YouTube and a few dozen students already pay you on UPI, see [which platform and plan suit a YouTube teacher with 40 paying students](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform).
 
 ## What changes if you need your own iOS app?
 
@@ -191,7 +191,7 @@ So the order is needs first, then cost. Strike out the plans that cannot run you
 
 ₹30,000 a month lands on Growth yearly in both lanes.
 
-Two overrides to the table. If you need more than 3 team seats or more than 10 built-in live-room hours a month, move to the plan that has them even if it costs more. And if you sit within a few thousand rupees of a line, the difference in cost is small either way, so let features and cash flow decide.
+Two overrides to the table. If you need more than 3 team seats or more than 10 built-in live-room hours a month, move to the plan that has them even if it costs more. And if you sit within a few thousand rupees of a line, the difference in cost is small either way, so let features and cash flow decide. For a larger institute with 300 paying students and eight teachers, the maths is worked through in [which plan fits a coaching institute with 300 students](https://allcoaching.in/answers/coaching-institute-300-students-which-plan).
 
 ## When is AllCoaching not the right fit?
 

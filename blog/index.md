@@ -236,7 +236,7 @@ Start an academy · 2026
 
 Before you put 400 students on an LMS, ask 8 exit questions: student list, payment records, domain, app listing, videos, grace period, lock-in and refunds.
 
-By Amit Ratan 22 min read
+By Amit Ratan 23 min read
 
 Read guide
 

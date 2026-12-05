@@ -120,7 +120,7 @@ Send one reminder with a date, then plan around them. Publish a fresh app in you
 
 ## Which option fits you?
 
-If the agency cooperates and you like the app, stay, but move the accounts into your name; if every change costs extra and the accounts will not move, rebuild on a platform where you hold them from the start. The plan depends on your monthly course sales and on whether you need an iOS app.
+If the agency cooperates and you like the app, stay, but move the accounts into your name; if every change costs extra and the accounts will not move, rebuild on a platform where you hold them from the start. The plan depends on your monthly course sales and on whether you need an iOS app. For the plan, cost and steps in one place, see [where to move when an agency holds your coaching app's Play Store account](https://allcoaching.in/answers/leaving-agency-built-coaching-app).
 
 | Your situation | Pick | Why |
 | --- | --- | --- |

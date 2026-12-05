@@ -225,7 +225,7 @@ Send one reminder with a date, then plan around them. Publish a fresh app in you
 
 ## Which option fits you?
 
-If the agency cooperates and you like the app, stay, but move the accounts into your name; if every change costs extra and the accounts will not move, rebuild on a platform where you hold them from the start. The plan depends on your monthly course sales and on whether you need an iOS app.
+If the agency cooperates and you like the app, stay, but move the accounts into your name; if every change costs extra and the accounts will not move, rebuild on a platform where you hold them from the start. The plan depends on your monthly course sales and on whether you need an iOS app. For the plan, cost and steps in one place, see where to move when an agency holds your coaching app's Play Store account.
 
 
 
@@ -775,7 +775,7 @@ Own iOS app and sales above about ₹78,000 a monthGrowth monthly: ₹5,999 a mo
 Prices exclude 18% GST. The fee per sale applies to yearly plans; 0% commission applies to monthly plans. Every plan starts with a 7-day free trial, no card needed.
 
 
-Between about ₹40,000 and ₹78,000 a month with an iOS app, Pro yearly (₹24,999 a year + 5% per sale) is the middle step. Plans also differ in video storage, built-in live classroom hours and team seats, so if you also plan to host recorded lectures, check those on the pricing page before you choose.
+Between about ₹40,000 and ₹78,000 a month with an iOS app, Pro yearly (₹24,999 a year + 5% per sale) is the middle step. Plans also differ in video storage, built-in live classroom hours and team seats, so if you also plan to host recorded lectures, check those on the pricing page before you choose. If you run a JEE coaching with five teachers, see which test series platform and plan fit a 5-teacher JEE coaching.
 
 
 
@@ -1796,7 +1796,7 @@ Three things decide between the plans that fit your headcount:
 
 Settings, then Plan: your plan and the Team seats tile from the Usage panel. Studio preview · sample data
 
-Seats are the only part that changes with team size. Students, courses and tests are not limited by plan, and there is no sales limit and no setup fee. There is no free plan after the 7-day trial and paid plans are not refunded, so add two teachers during the trial and watch them work before you pay. You can move to a bigger plan when the team grows. Full details are on the pricing page.
+Seats are the only part that changes with team size. Students, courses and tests are not limited by plan, and there is no sales limit and no setup fee. There is no free plan after the 7-day trial and paid plans are not refunded, so add two teachers during the trial and watch them work before you pay. You can move to a bigger plan when the team grows. Full details are on the pricing page. For a JEE institute where five teachers share the tests, see which plan and test series setup suit a JEE coaching with 5 teachers.
 
 
 Build your own academy. Try it free for 7 days.
@@ -2171,7 +2171,7 @@ Typical coverage by category, illustrative. Products differ, so read each one's 
 
 The same comparison as a table. Typical by category, illustrative.
 
-Read the table by your own pain. If the problem is "who paid for which course and who has access", you need the LMS half. If it is "who owes the third instalment and which bus route", you need the ERP half. Some institutes need both, and running an academy platform for courses next to a simple ERP or accounts ledger for the campus is a normal set-up.
+Read the table by your own pain. If the problem is "who paid for which course and who has access", you need the LMS half. If it is "who owes the third instalment and which bus route", you need the ERP half. Some institutes need both, and running an academy platform for courses next to a simple ERP or accounts ledger for the campus is a normal set-up. If your centre teaches offline today and wants to add live online classes and recorded lectures, see which platform and plan fit an offline coaching going hybrid.
 
 For the fee side on its own, see our guide to fee collection and receipt software for coaching institutes.
 
@@ -2199,7 +2199,7 @@ Classroom-only institute, nothing sold online, and you need fee instalments, due
 
 AllCoaching prices exclude 18% GST; the yearly fee per sale is plus GST. Team seats include the Owner. Checked 1 December 2026.
 
-One more case sits between the first two rows: four or five logins but low online sales. Illustrative maths, before GST and gateway charges: Pro yearly (₹24,999 + 5% per sale, 5 seats) costs less than twelve months of Starter monthly (₹47,988) until your course sales pass about ₹4.6 lakh a year.
+One more case sits between the first two rows: four or five logins but low online sales. Illustrative maths, before GST and gateway charges: Pro yearly (₹24,999 + 5% per sale, 5 seats) costs less than twelve months of Starter monthly (₹47,988) until your course sales pass about ₹4.6 lakh a year. If you run a bigger institute with around 300 paying students and eight teachers, see which plan costs least for a 300-student coaching institute.
 
 
 
@@ -2622,7 +2622,7 @@ Keep this list next to you while you read the options below. Most of the trouble
 
 ## What are the four realistic options for hosting recorded lectures?
 
-There are four realistic places to keep a coaching's recorded lectures: unlisted YouTube, Google Drive links, a standalone video host joined to a separate website, and an LMS with private hosting built in. The first two cost little and control little. The third controls a lot but needs building. The fourth joins hosting to payment and login.
+There are four realistic places to keep a coaching's recorded lectures: unlisted YouTube, Google Drive links, a standalone video host joined to a separate website, and an LMS with private hosting built in. The first two cost little and control little. The third controls a lot but needs building. The fourth joins hosting to payment and login. If recorded courses are all you sell, see the simplest setup for selling recorded courses under your own name.
 
 
 
@@ -2911,7 +2911,7 @@ Two cautions. Keep the hard disk: it is your master copy, and no platform should
 
 ## Can any video hosting stop your lectures being passed around?
 
-No hosting can make piracy impossible; what good hosting does is remove the easy routes and make the remaining ones traceable. Anyone who promises that your lectures can never be copied is selling a feeling.
+No hosting can make piracy impossible; what good hosting does is remove the easy routes and make the remaining ones traceable. Anyone who promises that your lectures can never be copied is selling a feeling. If your lectures are already turning up in Telegram groups, see which platform protects course videos and what none can stop.
 
 
 
@@ -3098,7 +3098,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** Before you put 400 students on an LMS, ask 8 exit questions: student list, payment records, domain, app listing, videos, grace period, lock-in and refunds.
 
-Amit RatanUpdated 5 Dec 2026 · 22 min read
+Amit RatanUpdated 5 Dec 2026 · 23 min read
 
 
 On this page
@@ -3254,7 +3254,7 @@ Free sub-address (yourname.platform.in)NoIt belongs to the platform, so print yo
 
 
 
-The store rules explain why the developer account matters so much. Google Play does let an app move between developer accounts, and when it does, "Google Play transfers your apps' users, download statistics, ratings and reviews, content ratings, and store listing information to your new account".1 Apple says the same about its store: during and after a transfer, "the app retains its reviews and ratings, and users continue to receive updates".2 But in both stores the transfer is started from the account that holds the app today. If that account is a vendor's, the move depends on the vendor agreeing to it.
+The store rules explain why the developer account matters so much. Google Play does let an app move between developer accounts, and when it does, "Google Play transfers your apps' users, download statistics, ratings and reviews, content ratings, and store listing information to your new account".1 Apple says the same about its store: during and after a transfer, "the app retains its reviews and ratings, and users continue to receive updates".2 But in both stores the transfer is started from the account that holds the app today. If that account is a vendor's, the move depends on the vendor agreeing to it. If an agency built your app and keeps the Play Store account, see how to leave an agency-built coaching app and own it yourself.
 
 Domains work the same way. ICANN, the body that coordinates domain names, tells registrants: "it is your right to transfer your domain name registrations between registrars".3 That right belongs to the registrant, the person in whose name the domain is registered. Make sure that person is you.
 
@@ -3718,9 +3718,9 @@ Sales a monthStarter yearlyGrowth yearlyPro yearlyStarter monthlyLowest₹10,000
 
 The blue line is the lowest-cost plan at each sales level when you do not need an iOS app.
 
-Read your own row, not the nearest round number. An educator selling ₹10,000 a month pays ₹18,999 for the year on Starter yearly and ₹47,988 on Starter monthly. At ₹1.5 lakh a month the picture reverses: Starter monthly is still ₹47,988, while Pro yearly, the lowest of the yearly plans at that level, is ₹1,14,999.
+Read your own row, not the nearest round number. An educator selling ₹10,000 a month pays ₹18,999 for the year on Starter yearly and ₹47,988 on Starter monthly. At ₹1.5 lakh a month the picture reverses: Starter monthly is still ₹47,988, while Pro yearly, the lowest of the yearly plans at that level, is ₹1,14,999. If the fee on every sale is what bothers you most, see how to keep 100% of your course sales on a 0% monthly plan.
 
-These are course sales through your academy's checkout. Offline fees collected in cash at your centre do not pass through the platform, so leave them out of the sum.
+These are course sales through your academy's checkout. Offline fees collected in cash at your centre do not pass through the platform, so leave them out of the sum. If you teach on YouTube and a few dozen students already pay you on UPI, see which platform and plan suit a YouTube teacher with 40 paying students.
 
 
 
@@ -3820,7 +3820,7 @@ Approximate, before 18% GST and payment-gateway charges; the yearly platform fee
 
 ₹30,000 a month lands on Growth yearly in both lanes.
 
-Two overrides to the table. If you need more than 3 team seats or more than 10 built-in live-room hours a month, move to the plan that has them even if it costs more. And if you sit within a few thousand rupees of a line, the difference in cost is small either way, so let features and cash flow decide.
+Two overrides to the table. If you need more than 3 team seats or more than 10 built-in live-room hours a month, move to the plan that has them even if it costs more. And if you sit within a few thousand rupees of a line, the difference in cost is small either way, so let features and cash flow decide. For a larger institute with 300 paying students and eight teachers, the maths is worked through in which plan fits a coaching institute with 300 students.
 
 
 
@@ -5013,7 +5013,7 @@ None of these is wrong, but the choice decides who students think they are learn
 
 ## Why the app matters for an LMS in India
 
-In India the phone is the classroom: Android had 94.84% of mobile operating system share in India in October 2026 according to StatCounter, and iOS had 5.1%.1 StatCounter measures share of web traffic from mobile devices, not phones sold, but the direction is clear. If your students are on a phone, they are almost certainly on Android.
+In India the phone is the classroom: Android had 94.84% of mobile operating system share in India in October 2026 according to StatCounter, and iOS had 5.1%.1 StatCounter measures share of web traffic from mobile devices, not phones sold, but the direction is clear. If your students are on a phone, they are almost certainly on Android. If many of yours still use iPhones, see which plan gives a NEET tutor their own iOS app.
 
 
 - Android first. An own Android app matters more than iOS for most Indian academies.
@@ -8040,7 +8040,7 @@ Apple App Review Guidelines 4.2.6, checked 6 Nov 2026[4]
 
 For an academy, "the provider of the app's content" is you. Not every vendor works this way. Learnyst's pricing page, for example, says: "Apps will be available in Google Play store & Apple App store under Learnyst's Developer Account" (checked 6 Nov 2026).5 That is a legitimate model, but it means the publisher name and the listing stay with the vendor if you move.
 
-When educators come to us from an agency-built app, the first thing we ask is which Play Console account the app sits in, and the answer is not always clear to them. Find out before you sign, and get the answer in writing.
+When educators come to us from an agency-built app, the first thing we ask is which Play Console account the app sits in, and the answer is not always clear to them. Find out before you sign, and get the answer in writing. If you are already in that position, see where to move when an agency keeps your coaching app's Play Store account.
 
 
 Question educators ask
@@ -13844,7 +13844,7 @@ One order, line by line: what the student paid, each deduction and what reaches 
 Your sales in a yearAllCoaching (best plan)ExlyClassplusLearnystEdmingleNo sales yet₹6,999 (Starter yearly)₹0₹29,999₹27,000₹89,988₹1 lakh₹16,999 (Starter yearly)₹10,000₹29,999₹37,000₹89,988₹3 lakh₹35,499 (Growth yearly)₹30,000₹29,999₹57,000₹89,988₹5 lakh₹47,988 (Starter monthly)₹50,000₹29,999₹77,000₹89,988₹10 lakh₹47,988 (Starter monthly)₹90,000₹29,999₹97,188₹89,988Plan price + published fee on sales, lowest-cost plan per row, before GST. Exly: Starter, Pro or Premium; app and website are add-ons. Classplus: listed price; fee on sales not stated. Learnyst: Launcher or Professional (annual), taxes extra. Edmingle: Core billed annually; fee on sales not stated.
 The honest reading: below about ₹4.8 lakh of sales a year, Exly Starter and TagMango Basic cost the least on paper, because they charge no upfront fee and the same 10% as AllCoaching Starter, though their custom website and app are paid add-ons. AllCoaching costs less than Classplus up to ₹2.3 lakh a year and less than Edmingle Core at every sales level we checked. Learnyst's 0%-fee Professional plan is ₹97,188 a year billed annually with a common app; AllCoaching's monthly plans are 0% commission with your own Android app from ₹3,999 a month (₹47,988 a year on Starter), with no sales limit. Above about ₹4.8 lakh that also costs less than Exly's best plan. We left Graphy out because we could not confirm its rupee prices, and the US-dollar platforms because their totals depend on the exchange rate.
 
-Run your own numbers in the plan finder, and see how to price online courses in India before you set fees.
+Run your own numbers in the plan finder, and see how to price online courses in India before you set fees. If your institute already has around 300 paying students and several teachers, see which AllCoaching plan costs least for a coaching institute with 300 students.
 
 
 Build your own academy. Try it free for 7 days.
@@ -17269,7 +17269,7 @@ Topics describe a syllabus. Outcomes describe what the student gets.
 
 Students buy the removal of a worry (losing marks, freezing in an interview), not coverage of topics. Lead with the result; the syllabus is the proof.
 
-A narrow name is also easier to find: "Class 12 CBSE Physics numericals in Hinglish" matches a real search, while "Complete physics for all classes" competes with everything. If you teach in Hindi, Hinglish or a regional language, put the language in the course name too.
+A narrow name is also easier to find: "Class 12 CBSE Physics numericals in Hinglish" matches a real search, while "Complete physics for all classes" competes with everything. If you teach in Hindi, Hinglish or a regional language, put the language in the course name too. A Hindi-medium tutor teaching Class 10 at home can follow the first steps for a Hindi-medium home tutor's first online course.
 
 
 
@@ -17577,7 +17577,7 @@ These platforms give you a store or an app inside their system, a checkout, and 
 
 ### 3. Own-academy LMS (AllCoaching, Learnyst, Edmingle)
 
-An own-academy LMS builds an academy that carries your name: a website on your domain, your logo and colours, courses, test series and live classes, and on many plans an app in your name. The student enrols with your academy, and payment usually reaches you through a gateway account in your name. These platforms differ mostly in price, fee per sale and which plan includes the app.
+An own-academy LMS builds an academy that carries your name: a website on your domain, your logo and colours, courses, test series and live classes, and on many plans an app in your name. The student enrols with your academy, and payment usually reaches you through a gateway account in your name. These platforms differ mostly in price, fee per sale and which plan includes the app. If you sell only recorded courses with no live classes, see the simplest setup to sell recorded courses under your own name.
 
 
 
@@ -18427,7 +18427,7 @@ What a Class 10 or 12 teacher gets from ₹3,999 a month or ₹6,999 a year
 
 - Marketplace listing (extra) — board students browsing by class, subject and language may come across you.
 
-The economics are predictable for a teacher who has not started earning online yet. After a 7-day free trial you pick one plan: monthly from ₹3,999 at 0% commission, so every fee you collect stays yours, or yearly from ₹6,999 with a 10% fee only on what you sell through it. The batch and test machinery is part of the plan, with no setup fee. Your own domain and Android app are included in every plan.
+The economics are predictable for a teacher who has not started earning online yet. After a 7-day free trial you pick one plan: monthly from ₹3,999 at 0% commission, so every fee you collect stays yours, or yearly from ₹6,999 with a 10% fee only on what you sell through it. The batch and test machinery is part of the plan, with no setup fee. Your own domain and Android app are included in every plan. If you tutor Class 10 students at home in Hindi medium and have never sold online, see how a Hindi-medium home tutor can start a first online course.
 
 The part that compounds is your reputation. A board teacher's hardest year is the first, because your reputation is local, your student list is short, and referral has not started working yet. A marketplace listing is a small extra, not a replacement for your own outreach — a Class 12 Chemistry teacher in Hindi may be seen by students browsing for exactly that — and by the second session, referrals from your own results begin to carry the growth. The free channels that compound alongside it are in how to get paid students for online coaching free.
 
@@ -44925,7 +44925,7 @@ Nahi. Students outcome aur clarity ke liye paisa dete hain. Agar aap concept ach
 
 ## Offline home tuition se online, kya badalta hai.
 
-Agar aap abhi ghar par bachche bulaakar ya unke ghar jaakar home tuition padhate hain, to online jaane par aapka teaching style nahi badalta. Teen cheezein badalti hain: reach, structure aur fees.
+Agar aap abhi ghar par bachche bulaakar ya unke ghar jaakar home tuition padhate hain, to online jaane par aapka teaching style nahi badalta. Teen cheezein badalti hain: reach, structure aur fees. Agar aap Hindi medium me Class 10 ke bachchon ko ghar par padhate hain aur pehla online course banana chahte hain, to Hindi-medium home tutor apna pehla online course kaise shuru kare wala jawab dekhiye.
 
 
 - Reach: aap sirf mohalle ke bachchon tak limited nahi. Jo student aapko dhoondh le, kisi bhi sheher se, woh usi batch me padh sakta hai, aur aapka time travel me nahi, padhane me jaata hai.
@@ -55186,7 +55186,7 @@ Selling
 
 Publish a free diagnostic mock, sell a test series on its own, or bundle it with a course; use coupons for early-bird offers. Students pay by UPI or card, and access opens once the payment clears.
 
-The test portal sits inside the same academy that handles your courses, payments, notifications and your own branded app. The student who pays for a course gets immediate access to its tests, and you can follow up with students who fall behind using notifications and the WhatsApp plugin.
+The test portal sits inside the same academy that handles your courses, payments, notifications and your own branded app. The student who pays for a course gets immediate access to its tests, and you can follow up with students who fall behind using notifications and the WhatsApp plugin. If you are a JEE coaching with five teachers selling a test series with rank and percentile, see which platform and plan fit a 5-teacher JEE institute.
 
 
 
@@ -57748,7 +57748,7 @@ Beyond the capital, you become responsible for app-store approvals, Android frag
 
 "Building your own app gives you ownership of the technology — and ownership of every operational problem the technology produces. Most YouTube creators dramatically underestimate the second half of that sentence."
 
-The math works only for a narrow band: a very large channel that has already sold meaningful course revenue through Razorpay links, Telegram, WhatsApp or another platform. Below that, a custom app is usually a capital trap. The right order is: prove conversion first, scale it second, own the platform third.
+The math works only for a narrow band: a very large channel that has already sold meaningful course revenue through Razorpay links, Telegram, WhatsApp or another platform. Below that, a custom app is usually a capital trap. The right order is: prove conversion first, scale it second, own the platform third. If a few dozen students already pay you on UPI, see which platform suits a YouTube teacher with 40 paying students.
 
 
 Question Often Asked
@@ -58822,7 +58822,7 @@ Some vendors publish no prices at all and sell through a demo. AppX, for example
 
 ## Hidden costs to check in year one and year two
 
-The costs that surprise educators are rarely hidden on purpose; they sit in places a first quote does not cover: renewal, the fee on each sale, GST, an iOS add-on, store accounts, design changes and data export. Ask about each one before you sign, and get the answers in writing.
+The costs that surprise educators are rarely hidden on purpose; they sit in places a first quote does not cover: renewal, the fee on each sale, GST, an iOS add-on, store accounts, design changes and data export. Ask about each one before you sign, and get the answers in writing. For the iOS line on its own, see which plan includes your own iPhone app and what Apple charges separately.
 
 
 
@@ -63824,7 +63824,7 @@ Illustrative ranges; prices exclude GST and payment-gateway charges.
 
 ## The Educator's Strategic Choice
 
-At the start we asked how to move offline coaching online at low cost. The precise answer: at zero build cost, with no required ad budget, for a small published plan price. You keep teaching offline, add an online tier, tell the people who already trust you, and grow from there.
+At the start we asked how to move offline coaching online at low cost. The precise answer: at zero build cost, with no required ad budget, for a small published plan price. You keep teaching offline, add an online tier, tell the people who already trust you, and grow from there. If your centre wants both live online classes and recorded lectures, see which platform and plan fit an offline coaching going hybrid.
 
 The educators who make this move well will not be the ones with the biggest budgets. They will be the ones who start, publish consistently, and keep the student relationship in an academy they own.
 
@@ -64009,7 +64009,7 @@ Threat 02
 
 ### Telegram Channel Redistribution
 
-Telegram is currently the dominant Indian course-piracy distribution surface. Pirated lectures are uploaded to private and public channels — often within hours of release — and shared with thousands of members. Some channels operate as paid resale operations, charging a fraction of the original price. Once content reaches a public Telegram channel, every additional day before takedown costs measurable enrollments. Speed of detection and takedown is the defining variable here.
+Telegram is currently the dominant Indian course-piracy distribution surface. Pirated lectures are uploaded to private and public channels — often within hours of release — and shared with thousands of members. Some channels operate as paid resale operations, charging a fraction of the original price. Once content reaches a public Telegram channel, every additional day before takedown costs measurable enrollments. Speed of detection and takedown is the defining variable here. If your own recorded lectures keep appearing on Telegram, see which platform protects course videos, and what no platform can stop.
 
 
 Threat 03
@@ -64741,7 +64741,7 @@ A large fixed fee is the biggest risk. Choose a low fixed price or no fixed fee,
 
 ### Growing academy (₹5 to 18 lakh a year)
 
-Compare totals, not percentages. On published prices, AllCoaching Starter monthly at 0% commission (₹47,988 a year, no sales limit) costs less than the other 0% plans here across this range.
+Compare totals, not percentages. On published prices, AllCoaching Starter monthly at 0% commission (₹47,988 a year, no sales limit) costs less than the other 0% plans here across this range. If your current platform takes a cut of every sale, our answer on how to keep 100% of your course sales works out when the switch pays off.
 
 
 
@@ -65486,7 +65486,7 @@ Every UPI or card payment passes through a gateway with its own fee. Razorpay's 
 
 ### 3. A fee on every sale
 
-Exly Starter and TagMango Basic take 10%, Teachable Starter 7.5%. AllCoaching takes 0% on every monthly plan and 10%, 7.5% or 5% on its yearly plans. A percentage costs little at small sales and grows with you: 10% of ₹10 lakh is ₹1 lakh a year.
+Exly Starter and TagMango Basic take 10%, Teachable Starter 7.5%. AllCoaching takes 0% on every monthly plan and 10%, 7.5% or 5% on its yearly plans. A percentage costs little at small sales and grows with you: 10% of ₹10 lakh is ₹1 lakh a year. Already paying a cut on every sale? See how an educator keeps 100% of course sales on a monthly 0% plan.
 
 
 

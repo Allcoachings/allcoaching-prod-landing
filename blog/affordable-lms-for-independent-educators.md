@@ -91,7 +91,7 @@ Every UPI or card payment passes through a gateway with its own fee. Razorpay's 
 
 ### 3. A fee on every sale
 
-Exly Starter and TagMango Basic take 10%, Teachable Starter 7.5%. AllCoaching takes 0% on every monthly plan and 10%, 7.5% or 5% on its yearly plans. A percentage costs little at small sales and grows with you: 10% of ₹10 lakh is ₹1 lakh a year.
+Exly Starter and TagMango Basic take 10%, Teachable Starter 7.5%. AllCoaching takes 0% on every monthly plan and 10%, 7.5% or 5% on its yearly plans. A percentage costs little at small sales and grows with you: 10% of ₹10 lakh is ₹1 lakh a year. Already paying a cut on every sale? See [how an educator keeps 100% of course sales on a monthly 0% plan](https://allcoaching.in/answers/keep-100-percent-of-course-sales-zero-commission).
 
 ### 4. Your own app
 

@@ -215,7 +215,7 @@ Illustrative ranges; prices exclude GST and payment-gateway charges.
 
 ## The Educator's Strategic Choice
 
-At the start we asked how to move offline coaching online at low cost. The precise answer: **at zero build cost, with no required ad budget, for a small published plan price**. You keep teaching offline, add an online tier, tell the people who already trust you, and grow from there.
+At the start we asked how to move offline coaching online at low cost. The precise answer: **at zero build cost, with no required ad budget, for a small published plan price**. You keep teaching offline, add an online tier, tell the people who already trust you, and grow from there. If your centre wants both live online classes and recorded lectures, see [which platform and plan fit an offline coaching going hybrid](https://allcoaching.in/answers/offline-coaching-going-hybrid-which-platform).
 
 The educators who make this move well will not be the ones with the biggest budgets. They will be the ones who start, publish consistently, and keep the student relationship in an academy they own.
 
