@@ -251,7 +251,7 @@ So a 40-hour Excel or Tally course at 1080p sits well inside 512 GB of storage, 
 
 Post a few free lessons on YouTube to be found, and put the paid course on your own academy, where only enrolled students can play it. An unlisted YouTube link or a Google Drive folder can be forwarded to anyone; a course on your own academy plays only after login and payment.
 
-On AllCoaching you upload the exported MP4s to the studio, group them into modules, and sell the course on your own website and your own Android app. Each video plays in a DRM player with the student's name as a watermark, and your logo can sit on videos and PDFs. It does not make copying impossible, but it makes casual sharing much harder than a Drive link. See how video DRM protects course videos.
+On AllCoaching you upload the exported MP4s to the studio, group them into modules, and sell the course on your own website and your own Android app. Each video plays in a DRM player with the student's name as a watermark, and your logo can sit on videos and PDFs. It does not make copying impossible, but it makes casual sharing much harder than a Drive link. See how video DRM protects course videos. For a coding course in particular, see which plan fits a Python or web development trainer.
 
 
 The video library: every lesson with its course, length and views. Studio preview · sample data.
@@ -897,7 +897,7 @@ A course completion certificate is a document issued by the academy that ran a c
 
 The line between the two is set by law. Section 22 of the University Grants Commission Act, 1956 says: "The right of conferring or granting degrees shall be exercised only by a University established or incorporated by or under a Central Act, a Provincial Act or a State Act or an institution deemed to be a University under section 3 or an institution specially empowered by an Act of Parliament to confer or grant degrees."1 The UGC also publishes a state-wise list of fake universities; the list on its site, dated February 2026, names 32 of them.2
 
-Government-linked certification exists for skills too, and it is a separate system from your academy. Yoga is the clearest example: the Yoga Certification Board describes itself as "established by Ministry of Ayush, Government of India" and as "the only Board which has been set up by any Government for certification in the field of Yoga".3 For vocational skills, the National Skill Development Corporation works "under the aegis of the Ministry of Skill Development and Entrepreneurship".5 A certificate from your academy is not part of either system unless that body has approved you.
+Government-linked certification exists for skills too, and it is a separate system from your academy. Yoga is the clearest example: the Yoga Certification Board describes itself as "established by Ministry of Ayush, Government of India" and as "the only Board which has been set up by any Government for certification in the field of Yoga".3 For vocational skills, the National Skill Development Corporation works "under the aegis of the Ministry of Skill Development and Entrepreneurship".5 A certificate from your academy is not part of either system unless that body has approved you. A worked example for a skill trainer: a Tally and GST course with certificates.
 
 
 
@@ -1299,6 +1299,454 @@ Can I charge more for my course because it comes with a certificate?Price the co
 Amit Ratan
 Founder & CEO, AllCoaching
 Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Certificates are part of Courses in the AllCoaching studio, and our own courses page calls them a proof of completion, not an accredited degree; this guide keeps to that line, and every legal and government fact here links to its official page, checked 1 December 2026.
+
+---
+
+# Course Leaked on Telegram? What to Do Today (India 2026)
+
+**Source:** https://allcoaching.in/blog/course-leaked-on-telegram-what-to-do  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Your paid course is on Telegram, YouTube or Google Drive. Save evidence, report through each official copyright form, use Indian law, and trace the leaker.
+
+Amit RatanUpdated 5 Dec 2026 · 21 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+If your paid course has turned up on Telegram, YouTube, Google Drive or Instagram, do three things today: save evidence of every copy (links, screenshots, dates), report each copy through that platform's own copyright channel, and find out whose account it came from. Telegram takes copyright complaints about public channels, groups and bots at dmca@telegram.org, but says of private groups and chats: "We do not process any requests related to them."1 YouTube takes removal requests in YouTube Studio,2 Google takes legal removal requests, including for files on Drive, through a webform where you choose the product the content is on,3 and Meta has a copyright form for Instagram and Facebook.56 Behind all of these, the Copyright Act, 1957 makes knowing infringement an offence under section 63.7
+
+Takedowns are reactive: a copy you remove today can come back tomorrow, and no tool stops a student filming the screen. What a student-name watermark does is tell you whose account leaked. If you were selling through Drive links, unlisted YouTube or a Telegram channel, AllCoaching moves your course into your own academy with a DRM player and each student's name as a watermark, from yearly Starter at ₹6,999 a year + 10% per sale (+ GST). It is not the fit if you want someone else to fight leaks for you or a promise that nothing will ever leak. This is not legal advice.
+
+
+
+
+
+
+## Key takeaways
+
+
+- Evidence first, reports second: save the link, a full-screen screenshot with the date and time, the channel or uploader name and your own original file before you report anything. Removed content cannot be screenshotted later.
+
+- Telegram: public channels, groups and bots that infringe your copyright go to dmca@telegram.org, sent by the copyright owner or an authorised agent. Telegram does not process requests about private groups and chats.
+
+- YouTube and Google Drive: YouTube's copyright removal request is "a legal process" filed in YouTube Studio; for Drive, Google asks for the specific URL of each file and a separate notice for each Google product.
+
+- Indian law: Copyright Act section 51 defines infringement, section 55 gives civil remedies (injunction, damages, accounts), and section 63 makes knowing infringement punishable with 6 months to 3 years in prison and a fine of ₹50,000 to ₹2 lakh.
+
+- IT Rules 2021: a platform's Grievance Officer must acknowledge a complaint within 24 hours and resolve it within 15 days. The faster 72-hour track excludes copyright complaints.
+
+- The next leak: a student-name watermark tells you whose account a copy came from. On AllCoaching every plan has a DRM player and watermarks; yearly Starter is ₹6,999 + 10% per sale (+ GST).
+
+
+
+
+
+
+
+## What to do when your course is leaked: the plan in seven steps
+
+
+Evidence, ownership proof, the leaking account, platform reports, a log, escalation if needed, and then the fix. Each step is explained in the sections below.
+
+- Save evidence before you reportFor every copy, save the exact link, a full-screen screenshot with the date and time, the channel or uploader name and who told you.
+
+- Gather proof the course is yoursKeep your original videos and PDFs, their upload dates in your studio and your sales records ready.
+
+- Find the leaking accountLook for a student-name watermark on the leaked frames and pages, match it with your student list, and cut that account's access as your terms allow.
+
+- Report each copy on its own platformdmca@telegram.org for public Telegram channels, YouTube Studio's removal request, Google's legal removal webform for Drive, and Meta's copyright form for Instagram and Facebook.
+
+- Log every reportWrite down the date, link, reference number and reply for each report, and check the links again after a few days.
+
+- Escalate when neededWrite to the platform's Grievance Officer if a report stalls, and see a copyright lawyer or the police if someone is selling your course.
+
+- Close the gapStop sending files, stream inside your own academy behind a login, watermark with each student's name, set an access period and release in parts.
+
+
+
+
+
+
+
+
+## What should I do in the first hour after finding my course leaked?
+
+
+Do not message the channel owner, do not post about it publicly and do not report anything yet. First save evidence of every copy you can find, because once a report works, the proof disappears with the copy.
+
+For each copy, write one line in a sheet:
+
+- The exact link: the t.me/... address or @username for Telegram, the youtube.com/watch link for a video, the drive.google.com link for a file or folder, the post or profile link for Instagram and Facebook. Every platform below asks for the specific link, not a home page.123
+
+- A full-screen screenshot with your phone or computer clock visible, showing the channel name, the post, the file name and, if shown, the member or view count.
+
+- The date and time you found it, and who told you (a student, a parent, another teacher).
+
+- Your original: the source video or PDF and where it lives in your studio, with its upload date. This is how you show the work is yours.
+
+- Any sign of who leaked it: a name or phone number watermarked on the frames or pages, a batch name, a file name only one batch received.
+
+Search beyond the first copy. Leaked courses usually travel as a set: a Telegram channel that posts the videos often links a Drive folder for the PDFs, and an Instagram page advertises the channel. List them all before you start reporting, so one report does not alert the others.
+
+If you find that people are selling your course, note the price, the UPI ID or payment link and the seller's contact. That matters later if you go to a lawyer or the police.
+
+
+
+
+
+
+## How do I report the leak on Telegram, YouTube, Google Drive, Instagram and Facebook?
+
+
+Use each platform's own copyright channel, from your account as the copyright owner. These are the routes each platform publishes, checked on 5 Dec 2026. Forms change, so open the platform's current help page before you file.
+
+Where the copy isOfficial channelWhat the platform asks for
+
+Telegram public channel, group, bot or sticker setEmail dmca@telegram.org1Links to the content (t.me/... or @...). "Such requests should only be submitted by the copyright owner or an agent authorized to act on the owner's behalf."1
+Telegram private group or chatNo copyright route. Telegram: "We do not process any requests related to them."1Find the leaking account and cut its access (see below).
+A YouTube videoYouTube Studio: Content detection, then New removal request. Or email copyright@youtube.com2Your contact details, a description of your work, direct links to each video, two legal statements and your signature (full legal name).2
+A Google Drive file or folderGoogle's Report Content for Legal Reasons webform: choose the product and the reason3"The specific URL(s) of the content you want to report", what is wrong and why, and a separate notice for each Google product.3
+An Instagram post, reel or profileThe copyright report form linked from Instagram's Copyright help page (Meta Intellectual Property Reporting Form, choose Copyright)5The link to the content and a description of your work. Instagram says it "can't provide you with legal advice".5
+A Facebook post, page or groupFacebook's copyright report form, facebook.com/help/ipreporting/report/copyright6The link to the content and a description of your work.
+
+Official routes as published on each platform's help pages, checked 5 Dec 2026. Check the current page before filing.
+
+### Telegram: public channels by email, everything else by the Report button
+
+Telegram's FAQ answers the question directly: "If you see a bot, channel, sticker set, or other content that is a part of Telegram's public platform and is infringing on your copyright, kindly submit a complaint to dmca@telegram.org."1 For other illegal content it points to the in-app Report button (tap or press and hold the message on Android and iOS, right-click on Desktop and Web) and to abuse@telegram.org, asking you to "include links (like t.me/... or @...)".1
+
+A clear email names you as the copyright owner, lists your course and each original lesson, gives every t.me link (one per line), says the material was copied without your permission, and asks for removal. Keep it factual. Send one email per channel so each can be tracked.
+
+### YouTube: the removal request is a legal process
+
+YouTube calls its copyright removal request "a legal process".2 Two options on its form are useful for a course: you can schedule the removal to take effect in 7 days, which "gives the uploader 7 days to take action and avoid a copyright strike", and when you file in YouTube Studio you can choose to prevent future copies of the same content from being uploaded.2 YouTube also warns: "Do not submit false information." Misuse "may result in the termination of your account or other legal consequences."2 Report only what is actually yours.
+
+### Google Drive: one URL per file, one notice per product
+
+For a copyright complaint, use Google's legal removal webform. Google asks you to include "the specific URL(s) of the content you want to report, as opposed to the link to the website's home page", and says that if the content "appears in multiple Google products, please submit a separate notice for each relevant product". You get an email confirmation and a reference number.3 Google also suggests flagging the content in the product first: in Drive, open the file and choose Help, then Report.4
+
+### Instagram and Facebook: Meta's copyright forms
+
+Instagram's Copyright help page says: "If you believe someone is using your copyrighted work without your permission, you can report it to us by filling out this form."5 Facebook's Copyright page has the same line and links its own form.6 Pages that advertise "full batch free" usually point to a Telegram channel or Drive folder, so report the advertising post and the source together.
+
+
+
+
+
+
+## How do I find which student leaked my course?
+
+
+Look at the leaked copy for a watermark. If your videos or PDFs carry each student's name or phone number, the leaked frames and pages show whose account the copy came from, unless someone has cropped or blurred it.
+
+- Open the leaked video and PDF and pause on several frames and pages. Note any name, number or batch code.
+
+- Match it with your student list: name, phone, batch and purchase date.
+
+- If there is no watermark, compare what was leaked with who received it: which batch got that file, on which date, through which link.
+
+Be careful with what this proves. A watermark tells you which account the copy came from; it does not prove which person filmed or forwarded it, because students do share logins. Treat it as the start of a conversation, not a verdict.
+
+What you can do with the account:
+
+- Cut access to that account, as your course terms allow.
+
+- Talk to the student or parent privately. Many leaks are a student forwarding to a friend, not a business.
+
+- Do not name or shame the student in public. A public accusation can create a legal problem for you that is bigger than the leak.
+
+For a private Telegram group, this is your main lever, because Telegram does not process copyright requests about private groups.1
+
+
+PDF notes with each student's name as a watermark: a leaked page shows whose account it came from. Studio preview · sample data.
+
+
+
+
+
+
+
+## What does Indian law say about leaking a paid course?
+
+
+Copying and sharing your paid course without permission is copyright infringement under the Copyright Act, 1957, and doing it knowingly is an offence under section 63.7 You have civil remedies (an injunction and damages through a court) and a criminal route (a police complaint). This is not legal advice; for your own case, speak to a lawyer who handles copyright.
+
+### Section 51: when copyright is infringed
+
+Section 51 says copyright is infringed when any person, without a licence from the owner, "does anything, the exclusive right to do which is by this Act conferred upon the owner of the copyright", or "distributes either for the purpose of trade or to such an extent as to affect prejudicially the owner of the copyright" any infringing copies of the work.7 Re-uploading your lectures to a channel, or selling them, fits that language.
+
+### Section 55: civil remedies
+
+Under section 55(1), the owner "shall, except as otherwise provided by this Act, be entitled to all such remedies by way of injunction, damages, accounts and otherwise as are or may be conferred by law for the infringement of a right."7 In practice that means a civil suit, which is slow and costs money. It is worth it against a seller who earns from your course, rarely against one student.
+
+### Section 63: the offence
+
+Section 63 says any person who "knowingly infringes or abets the infringement of" the copyright in a work "shall be punishable with imprisonment for a term which shall not be less than six months but which may extend to three years and with fine which shall not be less than fifty thousand rupees but which may extend to two lakh rupees".7 A proviso lets the court give less where the infringement "has not been made for gain in the course of trade or business".7 Section 64(1) lets a police officer "not below the rank of a sub-inspector" seize infringing copies without a warrant.7
+
+### The IT Rules 2021: platform Grievance Officers
+
+The IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 require platforms to make reasonable efforts so that users do not share information that "infringes any patent, trademark, copyright or other proprietary rights" (rule 3(1)(b)(iv), as amended in 2022).8 Every platform covered must publish the name and contact of a Grievance Officer, who, after the 2022 amendment, must "acknowledge the complaint within twenty-four hours and resolve such complaint within a period of fifteen days from the date of its receipt".8
+
+Many articles say platforms must remove pirated content within 72 hours. Read the rule: the 72-hour track applies to removal requests under rule 3(1)(b) "except sub-clauses (i), (iv) and (ix)", and sub-clause (iv) is the copyright one.8 So for a copyright complaint, plan on the 15-day timeline. If you are not satisfied with the Grievance Officer's decision, rule 3A provides an appeal to a Grievance Appellate Committee "within a period of thirty days".8
+
+The copies we read were published on 5 Dec 2026: the Act on IP India's site and the IT Rules as the 2021 and 2022 Gazette notifications. Laws are amended, so check the current text, or ask your lawyer to, before you rely on a section.
+
+
+
+
+
+
+## When should I send a legal notice or file a police or cyber crime complaint?
+
+
+Report to the platform first. Go to a lawyer when someone is selling your course, when copies keep coming back after takedowns, or when a platform does not act. Go to the police when the seller is a business earning from your work.
+
+SituationSensible next step
+
+One public Telegram channel or Drive folder posted your course for freePlatform report. Log the reference number and check the link again after a few days.
+A student forwarded files to friends or a private groupCut that account's access and talk to the student or parent. No platform route exists for private Telegram groups.1
+The same uploader keeps re-posting after removalsReport each new copy, then write to the platform's Grievance Officer with your earlier reference numbers.8
+Someone sells your course for money (UPI, paid channel, resale site)A legal notice through a copyright lawyer, and a police complaint citing sections 51 and 63.7
+A large operation with your course among many othersA lawyer, for a civil suit and an injunction under section 55.7
+
+A rough guide, not legal advice. Your lawyer decides the route for your case.
+
+### Legal notice
+
+A legal notice from a lawyer tells the seller what you own, what they copied, which sections apply and what you want: stop, remove and account for what they earned. Take your evidence sheet, your original files and your sales records to the lawyer. Do not write threats yourself.
+
+### Police or cyber crime complaint
+
+You can complain at your local police station, citing section 63 of the Copyright Act. The government's cyber crime reporting portal is cybercrime.gov.in; we could not open it when we checked on 5 Dec 2026, so look at the portal's current complaint categories before you file there, or ask at the police station. Bring printed screenshots, the links, proof of ownership and the seller's payment details.
+
+
+
+
+
+
+## What should I not do when my course leaks?
+
+
+Most mistakes on the day of a leak come from anger: public accusations, false reports and fighting the pirates in their own channels.
+
+### Avoid
+
+- Posting the student's name, photo or number publicly.
+
+- Reporting content that is not yours, or reporting a fair review or criticism of your course. YouTube warns that misuse can end your account.2
+
+- Joining the channel to argue, or paying someone who promises to "delete every copy".
+
+- Re-uploading your whole course for free in panic. You can never take that back.
+
+### Do
+
+- Keep a dated log of every copy, report and reference number.
+
+- Tell your paying students calmly that the official course is the only one you update, answer doubts on and test.
+
+- Release new lessons in parts, so a leak loses only what is already out.
+
+- Fix the delivery gap before the next batch starts.
+
+
+
+
+
+
+## How do I reduce the next leak?
+
+
+No tool stops every leak, because anyone can film a screen with a second phone. What works is closing the easy routes and making every copy traceable. Our guides on protecting course content from piracy for free and video DRM protection for Indian educators go deep on each layer; here is the short version for the week after a leak.
+
+- Stop sending files. Open Drive links, unlisted YouTube videos and files posted in Telegram or WhatsApp groups are copies the moment you share them. Stream videos inside your academy behind each student's login instead.
+
+- Watermark with the student's name. On videos and PDFs, so a leaked copy points to an account. A visible watermark can be cropped; it still turns most leaks from anonymous into traceable.
+
+- Use a DRM player. It raises the effort needed to rip a video. It does not stop a camera pointed at the screen.
+
+- Set an access period. A course that expires after the exam is worth less to resell.
+
+- Release in parts and keep updating. Live doubt classes, new tests and fresh PDFs are things a leaked folder never has.
+
+- Search once a week. Your course name and your own name on Telegram, YouTube and Google. Early copies are easier to remove.
+
+If your batch ran on a Telegram channel, the June 2026 block showed the other risk of borrowed ground; see what the Telegram ban meant for educators. For hosting recorded lectures properly, read video hosting for coaching recorded lectures.
+
+
+Your student list in the studio: match a watermarked name to an account and cut its access. Studio preview · sample data.
+
+
+
+
+
+
+
+## Which option fits your situation?
+
+
+Find your situation; the right step depends on where the copy is and whether someone is earning from it.
+
+Your situationWhat to do nowIs AllCoaching for you?
+
+You sell through Drive links or unlisted YouTube, and a folder leakedReport the copies; stop sending files.Yes. Move delivery into your own academy with a DRM player and student-name watermarks. Yearly Starter to begin.
+Your paid batch runs in a Telegram or WhatsApp groupReport public copies; cut the leaking account; plan the move.Yes, for the paid part. Keep the group for free announcements.
+Your course is already on a platform with watermarks, and it still leakedRead the watermark, cut that account, report the copies.Only if your current platform lacks what you need. Switching does not stop filming.
+A business is selling your courseEvidence, then a lawyer's notice and a police complaint.Not the fix for this. A platform cannot take legal action for you.
+You only share free contentReport copies that misuse your name.No. You do not need a paid academy for free content.
+
+Takedown requests are filed by you, as the copyright owner, or by a lawyer acting for you.
+
+
+
+
+
+
+## Where AllCoaching fits, and where it does not
+
+
+AllCoaching works before the leak, not after it. Every plan streams your videos inside your own academy with a DRM player, puts each student's name as a watermark, and adds your logo to videos and PDFs. Takedown requests still go from you, as the copyright owner. And no platform, ours included, can stop a student filming the screen with a second phone.
+
+What else is in the studio that helps here: a course access period, so a course can expire after the exam; an export of your student list, so a watermarked name can be matched to an account; and your own website on your own domain and your own Android app on your own Play Console account, so your course is not sitting in someone else's channel. Payouts follow Razorpay settlement, usually T+2 days.
+
+- Yearly plans (lower fixed fee, small fee per sale): Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
+
+- Monthly plans (0% commission): Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.
+
+- All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. The iOS app is on Growth and Pro, after 30 days.
+
+Illustrative: with course sales under about ₹20,000 a month, yearly Starter usually costs least; between about ₹20,000 and ₹39,000 a month, yearly Growth; above that, monthly Starter at 0% commission usually leaves you more (before GST and gateway charges). AllCoaching does not bring you students and does not chase pirates for you; it gives you a place to sell where every copy carries a name.
+
+
+A new course with an access period, so access can end after the exam. Studio preview · sample data.
+
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Takedown request
+A request to a platform to remove content that infringes your rights. YouTube calls its copyright removal request "a legal process", so file only for work you own.
+Copyright owner
+The person who owns the copyright in a work, usually the educator who made the course. Telegram and YouTube accept copyright complaints only from the owner or an authorised agent.
+Infringing copy
+A copy of a work made or shared without the owner's permission. Section 51 of the Copyright Act covers distributing infringing copies for trade or to an extent that prejudices the owner.
+Intermediary
+A platform that hosts or carries other people's content, such as a messaging app, video site or cloud drive. The IT Rules 2021 set its due-diligence and grievance duties in India.
+Grievance Officer
+The person a platform names to handle user complaints under the IT Rules 2021. Must acknowledge a complaint within 24 hours and resolve it within 15 days.
+Watermark
+A visible name, number or logo placed on a video or PDF. A student-name watermark shows whose account a leaked copy came from, unless it is cropped or blurred.
+DRM player
+A video player that controls how a video can be played and makes it harder to download or rip. It cannot stop a second camera filming the screen.
+Legal notice
+A formal letter, usually sent by a lawyer, telling someone what right they have infringed and what you want them to do. Often the first step before a civil suit or police complaint.
+
+
+
+
+
+
+## Frequently asked questions
+
+My paid course is being shared on a Telegram channel. How do I get it removed?If the channel is public, email dmca@telegram.org as the copyright owner with the t.me links to each post and a description of your course. Telegram's FAQ says such requests should come only from the copyright owner or an authorised agent. If it is a private group, Telegram says it does not process requests about private groups and chats, so find the leaking account and cut its access.
+
+Someone uploaded my course videos to YouTube. What should I do?File a copyright removal request in YouTube Studio under Content detection, then New removal request, with your contact details, a description of your work, the direct link to each video and your signature. YouTube calls this a legal process. You can schedule the removal for 7 days and ask YouTube to prevent future copies.
+
+My PDF notes are on a Google Drive link going around WhatsApp groups. Can I get it taken down?Yes, through Google's Report Content for Legal Reasons webform. Google asks for the specific URL of each file rather than a home page, and a separate notice for each Google product. You get an email confirmation and a reference number. Inside Drive you can also open the file and choose Help, then Report.
+
+Is leaking a paid course a crime in India?Section 63 of the Copyright Act, 1957 makes knowingly infringing copyright an offence, punishable with imprisonment of six months to three years and a fine of ₹50,000 to ₹2 lakh, with a lower sentence possible where it was not done for gain in trade or business. Section 55 gives civil remedies such as an injunction and damages. This is not legal advice; ask a copyright lawyer about your case.
+
+Do platforms have to remove pirated content within 72 hours under the IT Rules?Not for copyright. Under the IT Rules 2021 as amended in 2022, a Grievance Officer must acknowledge a complaint within 24 hours and resolve it within 15 days. The 72-hour track for removal requests excludes sub-clause (iv) of rule 3(1)(b), which is the one about copyright.
+
+How can I find out which student leaked my course?Look for a watermark on the leaked video frames or PDF pages. If your platform puts each student's name or number on the content, it shows whose account the copy came from, unless it was cropped. It does not prove who filmed it, since logins get shared, so treat it as a lead and talk to the student privately.
+
+Should I send a legal notice or go to the police?Report to the platform first. A legal notice through a copyright lawyer makes sense when someone is selling your course or keeps re-uploading after takedowns. A police complaint under section 63 makes sense against a business earning from your work. Take your evidence log, original files and the seller's payment details.
+
+Can any platform stop my course from leaking completely?No. Anyone can film a screen with a second phone. A DRM player makes ripping harder, streaming behind a login stops casual file sharing, and a student-name watermark makes copies traceable. On AllCoaching every plan has a DRM player and watermarks, from yearly Starter at ₹6,999 + 10% per sale (+ GST), but no platform can promise zero leaks.
+
+
+
+
+
+
+## Sources
+
+
+- Telegram, "Telegram FAQ", questions "There's illegal content on Telegram. How do I take it down?" and "A bot or channel is infringing on my copyright. What do I do?", telegram.org/faq, checked 5 Dec 2026.
+
+- YouTube Help, "Submit a copyright removal request", support.google.com/youtube/answer/2807622, checked 5 Dec 2026.
+
+- Google Legal Help, "Report Content for Legal Reasons", support.google.com/legal/answer/3110420, checked 5 Dec 2026.
+
+- Google Docs Editors Help, "Report a violation" (Google Drive section), support.google.com/docs/answer/2463296, checked 5 Dec 2026.
+
+- Instagram Help Center, "Copyright", help.instagram.com/535503073130320, and the Meta Intellectual Property Reporting Form, help.instagram.com/contact/552695131608132, checked 5 Dec 2026.
+
+- Facebook Help Center, "Copyright", facebook.com/help/1020633957973118, with the report form at facebook.com/help/ipreporting/report/copyright, checked 5 Dec 2026.
+
+- Intellectual Property India (Copyright Office, DPIIT), "The Copyright Act, 1957 (14 of 1957)", Chapter XI (sections 51, 52), Chapter XII (section 55) and Chapter XIII (sections 63, 64), ipindia.gov.in/pages/copyright/chapter, checked 5 Dec 2026.
+
+- Ministry of Electronics and Information Technology, Gazette notifications G.S.R. 139(E) of 25 February 2021 (Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021) and G.S.R. 794(E) of 28 October 2022 (Amendment Rules, 2022), rules 3(1)(b), 3(2)(a) and 3A, copy published by the High Court of Tripura, thc.nic.in (PDF), checked 5 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Every platform procedure and legal provision in this guide is quoted from the official page or a government copy of the text, checked on 5 Dec 2026. It is not legal advice.
 
 ---
 
@@ -3513,6 +3961,465 @@ Kya AllCoaching mera GST return file karta hai?Nahi. AllCoaching har fee ka chec
 Amit Ratan
 Founder & CEO, AllCoaching
 Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. GST rate, SAC code, thresholds and invoice fields are checked against official GST Council / CBIC flyers on 5 Dec 2026. This is general information, not tax advice.
+
+---
+
+# Course Telegram Par Leak Ho Gaya? Kya Karein (2026 Guide)
+
+**Source:** https://allcoaching.in/blogs/hinglish/course-leak-telegram-par-kya-kare  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Paid course Telegram, YouTube ya Drive par leak ho gaya? Saboot kaise rakhein, official copyright report kahan karein, Copyright Act kya kehta hai, leaker kaise pakdein.
+
+Amit RatanUpdated 5 Dec 2026 · 20 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+Agar kisi student ne bataya "sir, aapka poora batch Telegram par free me chal raha hai", to aaj teen kaam kijiye: har copy ka saboot rakhiye (link, screenshot, tareekh), har copy ko usi platform ke official copyright channel par report kijiye, aur pata kijiye copy kis account se nikli. Telegram public channel, group aur bot ki copyright complaint dmca@telegram.org par leta hai, lekin private group aur chat ke baare me saaf kehta hai: "We do not process any requests related to them."1 YouTube par YouTube Studio se removal request jaati hai,2 Google Drive ke liye Google ka legal removal webform hai,3 aur Instagram ke liye Meta ka copyright form.5 Copyright Act 1957 ka section 63 jaan-boojh kar copyright todna apradh maanta hai.7
+
+Sach yeh hai ki takedown baad ka ilaaj hai: aaj hati copy kal phir aa sakti hai, aur doosre phone se screen record karna koi tool nahi rok sakta. Student ke naam ka watermark yeh batata hai ki leak kis account se hua. Agar aap Drive link, unlisted YouTube ya Telegram group se course bech rahe the, to AllCoaching par course aapki apni academy me DRM player aur har student ke naam ke watermark ke saath chalta hai, yearly Starter ₹6,999 saal + 10% per sale se (GST alag). Agar aap chahte hain ki koi aur aapke liye pirates se lade, ya guarantee chahiye ki kabhi leak nahi hoga, to yeh aapke liye nahi hai. Yeh legal advice nahi hai.
+
+
+
+
+
+
+## Key takeaways
+
+
+- Pehle saboot, phir report: link, tareekh aur time ke saath poori screen ka screenshot, channel ka naam aur apni original file. Copy hat gayi to baad me saboot nahi milega.
+
+- Telegram: public channel, group ya bot ki copyright complaint dmca@telegram.org par, sirf copyright owner ya uska authorised agent bheje. Private group aur chat par Telegram request process nahi karta.
+
+- YouTube aur Drive: YouTube ki copyright removal request "a legal process" hai, YouTube Studio se. Drive ke liye Google har file ka specific URL aur har product ke liye alag notice maangta hai.
+
+- Kanoon: Copyright Act ka section 51 infringement batata hai, section 55 civil remedy (injunction, damages) deta hai, aur section 63 me 6 mahine se 3 saal tak jail aur ₹50,000 se ₹2 lakh tak jurmana hai.
+
+- IT Rules 2021: platform ka Grievance Officer 24 ghante me complaint acknowledge aur 15 din me resolve kare. 72 ghante wala fast track copyright complaint par nahi lagta.
+
+- Agla leak: student ke naam ka watermark batata hai copy kis account se nikli. AllCoaching ke har plan me DRM player aur watermark hai; yearly Starter ₹6,999 + 10% per sale se (GST alag).
+
+
+
+
+
+
+
+## Seedha jawab: gussa baad me, saboot pehle
+
+
+Leak ka pata chalte hi channel waale ko message mat kijiye, WhatsApp status ya YouTube par post mat kijiye, aur turant report bhi mat kijiye. Pehle har copy ka saboot sambhaliye, kyonki report kaam kar gayi to copy ke saath saboot bhi gayab ho jaata hai.
+
+Ek Google Sheet ya diary me har copy ki ek line banaiye:
+
+- Exact link: Telegram ka t.me/... ya @username, YouTube video ka watch link, Drive file ya folder ka link, Instagram post ya profile ka link. Har platform specific link maangta hai, home page nahi.123
+
+- Poori screen ka screenshot, jisme phone ya computer ki ghadi dikhe, aur channel ka naam, post, file ka naam aur members ya views bhi.
+
+- Kab mila aur kisne bataya: student, parent ya koi doosra teacher.
+
+- Aapki original file: asli video ya PDF, aur studio me uski upload date. Isi se saabit hoga ki course aapka hai.
+
+- Leaker ka koi nishaan: frame ya page par kisi student ka naam ya number, batch ka naam, ya woh file jo sirf ek batch ko mili thi.
+
+Ek copy milne par ruk mat jaiye. Leak course aksar set me ghoomta hai: Telegram channel par video, Drive folder me PDF, aur Instagram page par "full batch free" ka promotion. Report shuru karne se pehle sab list kar lijiye, taaki ek report se baaki saavdhaan na ho jaayein.
+
+Agar koi aapka course bech raha hai (₹99 me poora batch, UPI ID ke saath), to price, UPI ID ya payment link aur bechne waale ka contact zaroor note kijiye. Lawyer ya police ke paas yahi kaam aayega.
+
+
+
+
+
+
+## Course leak hone par kya karein: 7 kadam
+
+
+Saboot, ownership ka saboot, leak account, platform report, record, zaroorat ho to aage, aur phir gap band. Har kadam neeche ke hisson me samjhaya hai.
+
+- Report se pehle saboot rakhiyeHar copy ka exact link, tareekh aur time ke saath poori screen ka screenshot, channel ya uploader ka naam, aur kisne bataya, sheet me likhiye.
+
+- Course aapka hai, iska saboot taiyaar rakhiyeOriginal video aur PDF, studio me unki upload date aur sales record ek jagah rakhiye.
+
+- Leak wala account dhoondhiyeLeak frame aur page par student ke naam ka watermark dekhiye, student list se milaaiye, aur terms ke hisaab se us account ka access band kijiye.
+
+- Har copy uske platform par report kijiyePublic Telegram channel ke liye dmca@telegram.org, YouTube Studio ki removal request, Drive ke liye Google ka legal removal webform, aur Instagram ya Facebook ke liye Meta ka copyright form.
+
+- Har report likh kar rakhiyeTareekh, link, reference number aur jawab note kijiye, aur kuch din baad link dobara check kijiye.
+
+- Zaroorat ho to aage badhiyeReport atak jaaye to platform ke Grievance Officer ko likhiye; koi bech raha ho to copyright lawyer ya police ke paas jaaiye.
+
+- Gap band kijiyeFile bhejna band, apni academy me login ke peeche stream, har student ke naam ka watermark, access period aur hisson me release.
+
+
+
+
+
+
+
+
+## Telegram channel se course kaise hatwaayein?
+
+
+Public channel, group ya bot hai to dmca@telegram.org par copyright complaint bhejiye. Private group hai to Telegram copyright request process nahi karta; wahan leaker ka account dhoondhna hi aapka raasta hai.
+
+Telegram ke FAQ me likha hai: "If you see a bot, channel, sticker set, or other content that is a part of Telegram's public platform and is infringing on your copyright, kindly submit a complaint to dmca@telegram.org."1 Saath me shart bhi: "such requests should only be submitted by the copyright owner or an agent authorized to act on the owner's behalf."1 Yaani complaint aap khud bhejiye, ya aapka lawyer.
+
+Doosre illegal content ke liye Telegram app ka Report button batata hai (Android aur iOS par message par tap ya long press, Desktop aur Web par right-click) aur abuse@telegram.org, aur kehta hai ki email me "include links (like t.me/... or @...)".1
+
+### Email me kya likhein (udaharan ka dhaancha)
+
+Email English me likhiye, chhota aur seedha. Yeh sirf ek udaharan hai, legal draft nahi:
+
+- Subject: Copyright infringement: [aapke course ka naam]
+
+- Aap kaun hain: naam, academy ka naam, aur yeh ki aap is course ke copyright owner hain.
+
+- Aapka kaam: course ka naam, kitne lessons, kab banaya, aur jahan official roop se bikta hai uska link.
+
+- Copy kahan hai: har t.me link alag line me.
+
+- Kya chahiye: "This material was copied without my permission. Please remove it."
+
+- Contact: email aur phone.
+
+Har channel ke liye alag email bhejiye, taaki track ho sake. Jawab aur tareekh apni sheet me likhte jaiye.
+
+Paid batch hi Telegram group me chal raha tha? To yeh leak ek bade sawal ka hissa hai; Telegram channel se paid app par kaise jaayein padhiye.
+
+
+
+
+
+
+## YouTube, Google Drive, Instagram aur Facebook par report kahan karein?
+
+
+Har platform ka apna official copyright raasta hai, aur sab copyright owner se hi report lete hain. Yeh tarike 5 Dec 2026 ko check kiye; form badal sakte hain, isliye file karne se pehle platform ka current help page kholiye.
+
+Copy kahan haiOfficial raastaKya dena hoga
+
+YouTube videoYouTube Studio me Content detection, phir New removal request; ya copyright@youtube.com par email2Aapka contact, apne kaam ka description, har video ka direct link, do legal statements aur signature (poora legal naam)2
+Google Drive file ya folderGoogle ka Report Content for Legal Reasons webform: product aur reason chuniye3Har file ka specific URL, kya galat hai aur kyon, aur har Google product ke liye alag notice3
+Instagram post, reel ya profileInstagram ke Copyright help page se linked form (Meta Intellectual Property Reporting Form, Copyright chuniye)5Content ka link aur apne kaam ka description
+Facebook post, page ya groupfacebook.com/help/ipreporting/report/copyright6Content ka link aur apne kaam ka description
+
+Har platform ke help page se, 5 Dec 2026 ko check kiya.
+
+### YouTube: do kaam ke options
+
+YouTube copyright removal request ko "a legal process" kehta hai.2 Form me aap removal ko 7 din baad lagne ke liye schedule kar sakte hain, jisse uploader ko "7 days to take action and avoid a copyright strike" milte hain, aur YouTube Studio se file karne par aage ki copies rokne ka option bhi hai.2 YouTube ki chetavani bhi yaad rakhiye: "Do not submit false information." Galat istemaal se account band ho sakta hai.2 Sirf wahi report kijiye jo sach me aapka hai.
+
+### Google Drive: har file ka URL
+
+Google kehta hai ki webform me "the specific URL(s) of the content you want to report" daaliye, home page ka link nahi, aur content kai Google products par hai to har product ke liye alag notice. File karne par email confirmation aur reference number aata hai.3 Drive me file kholkar Help, phir Report se bhi flag kar sakte hain.4
+
+### Instagram aur Facebook
+
+Instagram ka Copyright page kehta hai: "If you believe someone is using your copyrighted work without your permission, you can report it to us by filling out this form."5 Facebook ke Copyright page par bhi yahi line aur apna form hai.6 "Batch free" wale page aksar Telegram ya Drive ka link dete hain, isliye promotion post aur asli copy dono report kijiye.
+
+
+
+
+
+
+## Kaise pata karein ki kis student ne course leak kiya?
+
+
+Leak hui copy me watermark dhoondhiye. Agar aapke video ya PDF par har student ka naam ya phone number aata hai, to leak hue frame aur page batate hain ki copy kis account se nikli, jab tak kisi ne use crop ya blur na kiya ho.
+
+- Leak video ko kai jagah pause kijiye aur PDF ke kai page dekhiye. Koi naam, number ya batch code note kijiye.
+
+- Use apni student list se milaaiye: naam, phone, batch aur kharidne ki tareekh.
+
+- Watermark nahi hai to dekhiye kaun si file kis batch ko, kis din, kis link se gayi thi.
+
+Ek baat dhyaan rakhiye: watermark account batata hai, insaan nahi. Bachche login share karte hain, isliye ise shuruaati suraag maaniye, faisla nahi.
+
+### Account milne par kya karein
+
+- Us account ka access band kijiye, jitna aapki course terms allow karti hain.
+
+- Student ya parent se akele me baat kijiye. Aksar yeh business nahi hota, bas dost ko forward kiya hota hai.
+
+- Batch group me naam lekar sharminda mat kijiye. Public ilzaam aapke liye leak se badi kanooni mushkil bana sakta hai.
+
+
+PDF notes par har student ka naam: leak page batata hai copy kis account se nikli. Studio preview · sample data.
+
+
+
+
+
+
+
+## Course leak karna kanoon me kya hai? Copyright Act aur IT Rules
+
+
+Bina permission aapka paid course copy karke baantna Copyright Act 1957 ke tahat copyright infringement hai, aur jaan-boojh kar karna section 63 me apradh hai.7 Aapke paas civil raasta (court se injunction aur damages) aur criminal raasta (police complaint) dono hain. Yeh legal advice nahi hai; apne case ke liye copyright ka kaam karne waale lawyer se baat kijiye.
+
+SectionAsli text (chhota hissa)Seedhi bhasha me
+
+Section 51"distributes either for the purpose of trade or to such an extent as to affect prejudicially the owner of the copyright"7Bina licence aapke course ki copy baantna, chahe bechne ke liye ho ya itna ki aapko nuksaan ho, infringement hai.
+Section 55(1)"remedies by way of injunction, damages, accounts and otherwise"7Court se rok (injunction), harjaana aur kamaai ka hisaab maang sakte hain.
+Section 63"imprisonment for a term which shall not be less than six months but which may extend to three years and with fine which shall not be less than fifty thousand rupees but which may extend to two lakh rupees"7Jaan-boojh kar infringement: 6 mahine se 3 saal jail aur ₹50,000 se ₹2 lakh jurmana. Business ke liye na ho to court kam saza de sakta hai.
+Section 64(1)"Any police officer, not below the rank of a sub-inspector"7Sub-inspector ya usse upar ka police officer infringing copies bina warrant ke zabt kar sakta hai.
+
+IP India par chhape Copyright Act ke text se, 5 Dec 2026 ko check kiya.
+
+### IT Rules 2021: Grievance Officer aur 15 din
+
+IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021 ke hisaab se platform ko users ko aisi information share karne se rokne ki koshish karni hai jo "infringes any patent, trademark, copyright or other proprietary rights" (rule 3(1)(b)(iv), 2022 ke amendment ke baad).8 Platform ko apne Grievance Officer ka naam aur contact publish karna hai, aur woh "acknowledge the complaint within twenty-four hours and resolve such complaint within a period of fifteen days".8
+
+Internet par aksar sunte hain ki "72 ghante me piracy hatani padegi". Rule padhiye: 72 ghante wala track rule 3(1)(b) ke removal requests par hai, "except sub-clauses (i), (iv) and (ix)", aur sub-clause (iv) hi copyright wala hai.8 Isliye copyright complaint ke liye 15 din maan kar chaliye. Grievance Officer ke faisle se santusht nahi hain to rule 3A ke tahat Grievance Appellate Committee me "within a period of thirty days" appeal ho sakti hai.8
+
+Kanoon badalte rehte hain. Kisi section par bharosa karne se pehle current text dekhiye, ya lawyer se dikhwaaiye. Kanoon ki aur baatein teachers ke liye edtech laws wali guide me hain.
+
+
+
+
+
+
+## Legal notice ya police complaint kab karein?
+
+
+Pehle platform par report. Lawyer ke paas tab jaaiye jab koi aapka course bech raha ho, takedown ke baad bhi copy baar-baar aaye, ya platform kuch na kare. Police ke paas tab jab bechne waala aapke kaam se kamaai kar raha ho.
+
+- Ek public channel ya Drive folder ne free me daala: platform report, reference number note, kuch din baad link dobara check.
+
+- Student ne doston ko ya private group me bheja: account band, student ya parent se baat. Private Telegram group ka platform raasta nahi hai.1
+
+- Ek hi uploader baar-baar daal raha hai: har nayi copy report kijiye, phir purane reference number ke saath platform ke Grievance Officer ko likhiye.8
+
+- Koi paise lekar bech raha hai: copyright lawyer se legal notice, aur section 51 aur 63 ke saath police complaint.7
+
+### Legal notice
+
+Lawyer ka notice bechne waale ko batata hai ki kaam aapka hai, usne kya copy kiya, kaun se section lagte hain aur aap kya chahte hain: band karo, hatao, kamaai ka hisaab do. Apni saboot wali sheet, original files aur sales record lawyer ko dijiye. Khud dhamki bhare message mat likhiye.
+
+### Police ya cyber crime complaint
+
+Apne local police station me Copyright Act ke section 63 ke saath complaint de sakte hain. Sarkar ka cyber crime reporting portal cybercrime.gov.in hai; 5 Dec 2026 ko check karte waqt woh hamare liye khula nahi, isliye wahan file karne se pehle portal ki current complaint categories dekhiye, ya police station me poochhiye. Saath me printed screenshot, links, ownership ka saboot aur bechne waale ki payment details le jaaiye.
+
+
+
+
+
+
+## Apne paying students ko kya bolein?
+
+
+Shaant aur chhota message bhejiye: official course hi update hota hai, usi par doubt solve hote hain aur test hote hain. Dar ya gussa mat dikhaiye.
+
+Udaharan (apne shabdon me badal lijiye):
+
+Kuch log hamare course ki purani copy share kar rahe hain. Naye lessons, live doubt class, test series aur updated notes sirf aapke login par milte hain. Agar aapko koi link mile to humein bataiye. Shukriya.
+
+### Mat kijiye
+
+- Student ka naam, photo ya number public karna.
+
+- Jo aapka nahi hai uski report, ya kisi review ya criticism ki report.2
+
+- Pirate channel me jaakar behas, ya "har copy delete" ka vaada karne waale ko paise dena.
+
+- Ghabra kar poora course free me daal dena. Yeh wapas nahi hota.
+
+### Kijiye
+
+- Har copy, report aur reference number ki tareekh ke saath list.
+
+- Naye lessons hisson me release, taaki leak me sirf purana hissa jaaye.
+
+- Live doubt class aur naye test, jo leak folder me kabhi nahi hote.
+
+- Agle batch se pehle delivery ka gap band.
+
+
+
+
+
+
+## Agla leak kaise kam karein?
+
+
+Koi tool har leak nahi rok sakta, kyonki doosre phone se screen record karna hamesha mumkin hai. Kaam yeh karta hai: aasaan raaste band kijiye aur har copy par naam ho. Har layer ki poori baat course ko piracy se free me kaise bachayein aur video DRM guide me hai; leak ke baad wale hafte ke liye chhoti list:
+
+- File bhejna band kijiye. Drive link, unlisted YouTube aur Telegram ya WhatsApp group me daali file share karte hi copy ban jaati hai. Video apni academy me har student ke login ke peeche stream kijiye. WhatsApp group se paid course bech rahe hain to yeh khaas zaroori hai.
+
+- Student ke naam ka watermark. Video aur PDF dono par, taaki leak copy kisi account tak pahunche.
+
+- DRM player. Video rip karna mushkil hota hai. Camera se screen record karna nahi rukta.
+
+- Access period. Exam ke baad expire hone wala course bechne layak kam hota hai.
+
+- Hisson me release aur update. Live class, naye test aur fresh notes leak folder me nahi hote.
+
+- Hafte me ek baar search. Telegram, YouTube aur Google par apne course aur apna naam. Jaldi mili copy aasaani se hat-ti hai.
+
+
+Student apne login se aapki app me padhta hai: academy home, lesson player aur library. Demo academy ke saath dikhaya gaya.
+
+
+
+
+
+
+
+## AllCoaching kab kaam ka hai, aur kab nahi
+
+
+AllCoaching leak se pehle kaam aata hai, baad me nahi. Har plan me video aapki apni academy me DRM player ke saath stream hote hain, har student ka naam watermark ke roop me aata hai, aur video aur PDF par aapka logo. Takedown request phir bhi aap, copyright owner ke taur par, bhejte hain. Aur koi platform, hum bhi, doosre phone se screen record hone se nahi rok sakta.
+
+Aapki situationAbhi kya kareinAllCoaching?
+
+Drive link ya unlisted YouTube se bechte hain, folder leak huaCopies report kijiye, file bhejna band.Haan. Delivery apni academy me, DRM player aur naam ke watermark ke saath. Yearly Starter se shuru.
+Paid batch Telegram ya WhatsApp group me chalta haiPublic copy report, leak account band, shift ka plan.Haan, paid hisse ke liye. Group free announcements ke liye rakhiye.
+Course pehle se watermark wale platform par hai, phir bhi leak huaWatermark padhiye, account band, copies report.Sirf tab jab aapke platform me zaroori cheez nahi hai. Platform badalne se camera recording nahi rukti.
+Koi business aapka course bech raha haiSaboot, phir lawyer ka notice aur police complaint.Iska ilaaj nahi. Platform aapki taraf se kanooni karyavahi nahi kar sakta.
+Sirf free content dete hainNaam ka galat istemaal karne wali copies report kijiye.Nahi. Free content ke liye paid academy ki zaroorat nahi.
+
+Takedown aap khud ya aapka lawyer file karta hai.
+
+Studio me aur kya madad karta hai: course ka access period, student list ka export (watermark wala naam account se milaane ke liye), aapke apne domain par website aur aapke apne Play Console account par aapki Android app. Payout Razorpay settlement par, aam taur par T+2 din.
+
+- Yearly plans (kam fixed fee, har sale par chhoti fee): Starter ₹6,999 saal + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
+
+- Monthly plans (0% commission): Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 mahina.
+
+- Sab prices + 18% GST; payment gateway charges alag. 7 din free trial, card nahi chahiye. iOS app Growth aur Pro par, 30 din baad.
+
+Udaharan (illustrative): course sales ₹20,000 mahina se kam ho to yearly Starter aam taur par sabse kam padta hai; ₹20,000 se ₹39,000 mahina ke beech yearly Growth; usse upar monthly Starter 0% commission par zyada bachata hai (GST aur gateway charges se pehle). AllCoaching students nahi laata aur aapke liye pirates ke peeche nahi bhaagta; yeh aapko bechne ki jagah deta hai jahan har copy par naam hota hai. Poori English guide: course leaked on Telegram, what to do.
+
+
+Studio me student list: watermark wala naam account se milaaiye aur access band kijiye. Studio preview · sample data.
+
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Takedown request
+Platform se woh content hatane ki request jo aapka copyright todta hai. YouTube ise "a legal process" kehta hai, isliye sirf apne kaam ke liye file kijiye.
+Copyright owner
+Jis kaam par copyright hai uska maalik, aam taur par course banane waala educator. Telegram aur YouTube copyright complaint sirf owner ya uske authorised agent se lete hain.
+Infringing copy
+Owner ki permission ke bina bani ya baanti gayi copy. Copyright Act ka section 51 aisi copies baantne ko infringement maanta hai.
+Intermediary
+Woh platform jo doosron ka content host ya aage bhejta hai, jaise messaging app, video site ya cloud drive. Bharat me iski zimmedariyan IT Rules 2021 me hain.
+Grievance Officer
+IT Rules 2021 ke tahat platform ka naamit adhikari jo user complaints dekhta hai. 24 ghante me acknowledge, 15 din me resolve.
+Watermark
+Video ya PDF par dikhne wala naam, number ya logo. Student ke naam ka watermark batata hai leak copy kis account se nikli, jab tak crop ya blur na ho.
+DRM player
+Aisa video player jo video download ya rip karna mushkil banata hai. Doosre camera se screen record hone se nahi rok sakta.
+Legal notice
+Lawyer ka formal letter jo batata hai ki kaun sa adhikaar toda gaya aur aap kya chahte hain. Civil case ya police complaint se pehle aksar pehla kadam.
+
+
+
+
+
+
+## Frequently asked questions
+
+कोर्स टेलीग्राम पर लीक हो गया तो क्या करें?Pehle har copy ka link aur tareekh ke saath screenshot rakhiye. Channel public hai to copyright owner ke taur par dmca@telegram.org par t.me links ke saath complaint bhejiye. Private group hai to Telegram aisi request process nahi karta, isliye watermark se leak account dhoondhiye aur uska access band kijiye. Yeh legal advice nahi hai.
+
+Mera paid batch ek Telegram channel par free me chal raha hai. Channel kaise band karwaun?Telegram poora channel band karne ka vaada nahi karta; woh public channel, group ya bot par copyright complaint dmca@telegram.org par leta hai, jo sirf copyright owner ya uska authorised agent bheje. Har post ka t.me link, apne course ka description aur yeh likhiye ki bina permission copy hua hai. Har channel ke liye alag email bhejiye.
+
+Kisi ne mere lecture YouTube par daal diye. Kya karun?YouTube Studio me Content detection, phir New removal request se copyright removal request bhejiye: apna contact, kaam ka description, har video ka direct link aur signature. YouTube ise legal process kehta hai. Aap removal 7 din ke liye schedule kar sakte hain aur aage ki copies rokne ka option chun sakte hain.
+
+Mere notes ka Google Drive link WhatsApp groups me ghoom raha hai. Kya hat sakta hai?Haan, Google ke Report Content for Legal Reasons webform se. Google har file ka specific URL maangta hai, home page nahi, aur har Google product ke liye alag notice. Email par confirmation aur reference number aata hai. Drive me file kholkar Help, phir Report se bhi flag kar sakte hain.
+
+क्या कोर्स लीक करना अपराध है?Copyright Act 1957 ka section 63 jaan-boojh kar copyright todna apradh maanta hai: 6 mahine se 3 saal tak jail aur ₹50,000 se ₹2 lakh tak jurmana, aur business ke liye na ho to court kam saza de sakta hai. Section 55 me injunction aur damages jaise civil raaste hain. Yeh legal advice nahi hai; apne case ke liye copyright lawyer se baat kijiye.
+
+Kya IT Rules ke hisaab se platform ko 72 ghante me pirated course hatana padta hai?Copyright ke liye nahi. IT Rules 2021 (2022 amendment ke baad) me Grievance Officer ko complaint 24 ghante me acknowledge aur 15 din me resolve karni hai. 72 ghante wala track rule 3(1)(b) ke sub-clause (iv) ko chhodta hai, jo copyright wala hai.
+
+Kaise pata karun ki kis student ne leak kiya?Leak video ke frame aur PDF ke page par watermark dekhiye. Agar platform har student ka naam ya number lagata hai, to woh batata hai copy kis account se nikli, jab tak crop na kiya ho. Yeh saabit nahi karta ki record kisne kiya, kyonki login share hote hain, isliye student se akele me baat kijiye.
+
+Kya koi app ya platform course leak poori tarah rok sakta hai?Nahi. Doosre phone se screen record karna koi nahi rok sakta. DRM player rip karna mushkil karta hai, login ke peeche stream file sharing rokta hai, aur student ke naam ka watermark copy ko traceable banata hai. AllCoaching ke har plan me DRM player aur watermark hai, yearly Starter ₹6,999 + 10% per sale se (GST alag), lekin zero leak ka vaada koi platform nahi kar sakta.
+
+
+
+
+
+
+## Sources
+
+
+- Telegram, "Telegram FAQ", questions "There's illegal content on Telegram. How do I take it down?" and "A bot or channel is infringing on my copyright. What do I do?", telegram.org/faq, checked 5 Dec 2026.
+
+- YouTube Help, "Submit a copyright removal request", support.google.com/youtube/answer/2807622, checked 5 Dec 2026.
+
+- Google Legal Help, "Report Content for Legal Reasons", support.google.com/legal/answer/3110420, checked 5 Dec 2026.
+
+- Google Docs Editors Help, "Report a violation" (Google Drive section), support.google.com/docs/answer/2463296, checked 5 Dec 2026.
+
+- Instagram Help Center, "Copyright", help.instagram.com/535503073130320, and the Meta Intellectual Property Reporting Form, help.instagram.com/contact/552695131608132, checked 5 Dec 2026.
+
+- Facebook Help Center, "Copyright", facebook.com/help/1020633957973118, with the report form at facebook.com/help/ipreporting/report/copyright, checked 5 Dec 2026.
+
+- Intellectual Property India (Copyright Office, DPIIT), "The Copyright Act, 1957 (14 of 1957)", Chapter XI (section 51), Chapter XII (section 55) and Chapter XIII (sections 63, 64), ipindia.gov.in/pages/copyright/chapter, checked 5 Dec 2026.
+
+- Ministry of Electronics and Information Technology, Gazette notifications G.S.R. 139(E) of 25 February 2021 (Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021) and G.S.R. 794(E) of 28 October 2022 (Amendment Rules, 2022), rules 3(1)(b), 3(2)(a) and 3A, copy published by the High Court of Tripura, thc.nic.in (PDF), checked 5 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Is guide me har platform ka tarika aur har kanooni section official page ya sarkari copy se quote kiya gaya hai, 5 Dec 2026 ko check kiya. Yeh legal advice nahi hai.
 
 ---
 
@@ -6789,7 +7696,7 @@ Typical coverage by category, illustrative. Products differ, so read each one's 
 
 The same comparison as a table. Typical by category, illustrative.
 
-Read the table by your own pain. If the problem is "who paid for which course and who has access", you need the LMS half. If it is "who owes the third instalment and which bus route", you need the ERP half. Some institutes need both, and running an academy platform for courses next to a simple ERP or accounts ledger for the campus is a normal set-up. If your centre teaches offline today and wants to add live online classes and recorded lectures, see which platform and plan fit an offline coaching going hybrid.
+Read the table by your own pain. If the problem is "who paid for which course and who has access", you need the LMS half. If it is "who owes the third instalment and which bus route", you need the ERP half. Some institutes need both, and running an academy platform for courses next to a simple ERP or accounts ledger for the campus is a normal set-up. If your centre teaches offline today and wants to add live online classes and recorded lectures, see which platform and plan fit an offline coaching going hybrid. If the app is only for students you already teach offline, see a private app for enrolled students only.
 
 For the fee side on its own, see our guide to fee collection and receipt software for coaching institutes.
 
@@ -8368,7 +9275,7 @@ For the reader selling ₹30,000 a month the answer does not change: Growth year
 
 ## When does cash flow matter more than total cost?
 
-Cash flow matters more when the first payment is the problem, not the yearly total: a yearly plan asks for the whole price on day one, while a monthly plan spreads a larger total into twelve equal debits. At ₹30,000 of sales a month, Growth yearly has cost you more than Starter monthly for the first seven months, and less from month eight.
+Cash flow matters more when the first payment is the problem, not the yearly total: a yearly plan asks for the whole price on day one, while a monthly plan spreads a larger total into twelve equal debits. At ₹30,000 of sales a month, Growth yearly has cost you more than Starter monthly for the first seven months, and less from month eight. For a single season, see a 3-month crash course: monthly or yearly.
 
 
 
@@ -22859,7 +23766,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** Online tuition app for Class 10 and 12 CBSE teachers, 2026: what board students pay for, how the academic calendar becomes your plan, and what to charge.
 
-Amit RatanUpdated 5 Dec 2026 · 22 min read
+Amit RatanUpdated 5 Dec 2026 · 23 min read
 
 
 On this page
@@ -22907,7 +23814,7 @@ An online tuition app for Class 10 and 12 CBSE teachers has to do something a ge
 
 Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
-This distinction matters more for board teachers than for anyone else in Indian tutoring, and the reason is scale. You teach a syllabus that millions of students follow simultaneously, which means your explanation of quadratic equations competes with several thousand free explanations of the same thing, many of them produced with budgets you cannot match. A NEET or UPSC mentor sells scarcity of expertise; a CBSE Class 10 Maths teacher cannot, because the expertise is genuinely abundant. What is not abundant is attention, correction and accountability delivered to one specific child through one specific academic year.
+This distinction matters more for board teachers than for anyone else in Indian tutoring, and the reason is scale. You teach a syllabus that millions of students follow simultaneously, which means your explanation of quadratic equations competes with several thousand free explanations of the same thing, many of them produced with budgets you cannot match. A NEET or UPSC mentor sells scarcity of expertise; a CBSE Class 10 Maths teacher cannot, because the expertise is genuinely abundant. What is not abundant is attention, correction and accountability delivered to one specific child through one specific academic year. Teaching commerce? See a Class 11–12 commerce tutor with 60 students.
 
 Board teachers often voice the same worry: "parents can get all this free on YouTube, so why will they pay me?" The honest answer is that they will not pay you for the thing that is free — and they were never paying for it. They pay for the syllabus finishing on time, for the tests being set and marked, and for someone answerable in March. This guide is about building the business around that, and about what the software has to do to support it. If you teach a small offline batch and parents only want recordings, you may not need an app yet.
 
@@ -27358,7 +28265,7 @@ We are AllCoaching, so read this knowing who wrote it. Facts about other compani
 
 ## The short answer: stay, or build your own brand when your agreement allows
 
-A franchise tutor has two honest options: stay in the franchise while it works for you, or build a coaching brand of your own when your agreement allows. Which one fits depends on your contract, your local reputation and how much of the marketing you want to own.
+A franchise tutor has two honest options: stay in the franchise while it works for you, or build a coaching brand of your own when your agreement allows. Which one fits depends on your contract, your local reputation and how much of the marketing you want to own. For an abacus or Vedic maths teacher, see an own app for kids practice and parent fees.
 
 If youPickWhyYour agreement is active and still works for youStay for nowRead exit, territory and non-compete clauses and plan aheadYou want your own name on a website and appAllCoachingOwn domain and Android app on every plan (iOS on Growth and Pro, after 30 days), 7-day free trialYou run a JEE or NEET centre built on mock testsLearnystTest-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plansYou sell above ₹2.3 lakh a year and want a flat priceClassplusLists ₹29,999 a year; ask about GST and any fee on salesYour agreement decides when. This decides which. Checked 24 Oct 2026; Learnyst 27 Nov 2026.
 If you are mid-agreement, the useful work now is preparation: read the agreement, note the dates, and plan the academy you will open when you are free to.
@@ -38062,7 +38969,7 @@ The specific app is Telegram, the trigger is NEET and the date is June 2026. The
 
 ## What actually happened.
 
-Telegram was blocked in India because cheating rackets were using it to defraud candidates of the NEET-UG 2026 re-examination — not because of anything educators or students did on it. Strip away the panic and the timeline is specific. NEET-UG 2026, India's single medical-entrance examination, was cancelled after a multi-state paper leak that affected over 2.27 million aspirants[1], and a re-examination was scheduled for 21 June 2026. Ahead of that re-exam, the National Testing Agency reported that cheating rackets were using Telegram to circulate fake or leaked papers and — through the app's message-editing feature — to manipulate timestamps and fabricate evidence that a leak had occurred. On that recommendation, the Ministry of Electronics and Information Technology invoked Section 69A of the Information Technology Act, 2000 to block the app.
+Telegram was blocked in India because cheating rackets were using it to defraud candidates of the NEET-UG 2026 re-examination — not because of anything educators or students did on it. Strip away the panic and the timeline is specific. NEET-UG 2026, India's single medical-entrance examination, was cancelled after a multi-state paper leak that affected over 2.27 million aspirants[1], and a re-examination was scheduled for 21 June 2026. Ahead of that re-exam, the National Testing Agency reported that cheating rackets were using Telegram to circulate fake or leaked papers and — through the app's message-editing feature — to manipulate timestamps and fabricate evidence that a leak had occurred. On that recommendation, the Ministry of Electronics and Information Technology invoked Section 69A of the Information Technology Act, 2000 to block the app. If your own paid course is being shared there, see what to do when your course is leaked on Telegram.
 
 The block ran from 16 June to 22 June 2026, and access returned on 23 June, two days after the re-exam[2]. A second order required Telegram to keep its message-editing feature disabled in India until 30 June 2026, targeting the exact mechanism the rackets used to fake leak evidence. During the block, Telegram was delisted from Google Play and Apple's App Store in India, and existing users found the app unusable[3]. Telegram challenged the order as unconstitutional, and the Delhi High Court dismissed its petition on 19 June.
 
@@ -40314,7 +41221,7 @@ Udemy is different from the others: it is a marketplace, not software you buy. P
 
 ## The short answer: keep the reach, own the relationship
 
-Udemy and your own academy do different jobs. Udemy brings learners who are already shopping on Udemy. Your own academy is where students who know your name buy directly from you, at your price, and stay in your student list. Pick by what you need next.
+Udemy and your own academy do different jobs. Udemy brings learners who are already shopping on Udemy. Your own academy is where students who know your name buy directly from you, at your price, and stay in your student list. Pick by what you need next. Our answer for a Udemy instructor adding their own academy works out the plan at your own sales.
 
 If youPickWhyYour own academy, app and prices, with UPI checkoutAllCoachingOwn domain and Android app on every plan; 0% commission monthly from ₹3,999, or ₹6,999/yr + 10%Your main product is mock testsLearnystTest-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plansYou also sell sessions and webinarsExlyStarter: no yearly fee + 10%; app add-on from ₹60,000/yrYou have no audience yet, or sell worldwideUdemy (keep)Global marketplace with its own learners; revenue share set by Udemy's termsChecked 24 Oct 2026; Learnyst 27 Nov 2026.
 
@@ -44418,7 +45325,7 @@ Automated reality (app)
 
 Pay karo, access turant. Owned app par checkout complete hote hi access usi second mil jaata hai, aapko kuch karne ki zaroorat hi nahi.
 
-Pehli sachchai, access aapki memory par chalta hai, system par nahi. Lapse hone par remove karna aapko yaad rakhna padta hai; bhool gaye to leakage. Doosri, content forward ho jaata hai, Telegram me invite link ya message forward karna trivial hai, isliye ek paid member ka content kai free riders tak pahunch jaata hai. Teesri, koi structure nahi, Course 1 ka lesson 5 chat scroll me kahin daba hota hai; student dhoondh nahi paata, progress track nahi hoti. Chauthi, koi data nahi, aapke paas student ka payment history, analytics, ya yeh pata nahi ki kaun churn karne wala hai. Yeh koi Telegram-bashing nahi hai, Telegram exactly woh karta hai jiske liye bana hai: broadcast. Misalignment tab aati hai jab aap usse ek structured paid business banane ki ummeed karte hain.
+Pehli sachchai, access aapki memory par chalta hai, system par nahi. Lapse hone par remove karna aapko yaad rakhna padta hai; bhool gaye to leakage. Doosri, content forward ho jaata hai, Telegram me invite link ya message forward karna trivial hai, isliye ek paid member ka content kai free riders tak pahunch jaata hai. Teesri, koi structure nahi, Course 1 ka lesson 5 chat scroll me kahin daba hota hai; student dhoondh nahi paata, progress track nahi hoti. Chauthi, koi data nahi, aapke paas student ka payment history, analytics, ya yeh pata nahi ki kaun churn karne wala hai. Yeh koi Telegram-bashing nahi hai, Telegram exactly woh karta hai jiske liye bana hai: broadcast. Misalignment tab aati hai jab aap usse ek structured paid business banane ki ummeed karte hain. Agar aapka paid course kisi channel par leak ho gaya hai, to course leak hone par kya karein padhiye.
 
 
 Question Often Asked
@@ -45668,7 +46575,7 @@ No app, ours included, brings aspirants to you. If you need something that costs
 
 ## The real question behind "best app".
 
-For a state-PSC coaching educator, the best app is the one where an aspirant searching for your exam in their language finds you, enrols, and practises on the exact state pattern — not the one with the longest feature list. Most "best app" comparisons line up video hosting, test engines, and live-class tools and declare a winner. But for a UPPSC, BPSC or RAS teacher, those features are table stakes; every serious platform has them. The decisive differences lie elsewhere, and the usual lists never mention them. For a Hindi-medium UPPSC coaching in Prayagraj, see how a Prayagraj UPPSC coaching goes online and which plan fits a five-person team.
+For a state-PSC coaching educator, the best app is the one where an aspirant searching for your exam in their language finds you, enrols, and practises on the exact state pattern — not the one with the longest feature list. Most "best app" comparisons line up video hosting, test engines, and live-class tools and declare a winner. But for a UPPSC, BPSC or RAS teacher, those features are table stakes; every serious platform has them. The decisive differences lie elsewhere, and the usual lists never mention them. For a Hindi-medium UPPSC coaching in Prayagraj, see how a Prayagraj UPPSC coaching goes online and which plan fits a five-person team. For a teacher-recruitment exam rather than a PSC, see BPSC TRE coaching with a test series.
 
 This matters because state PSC is not one market — it is dozens. UPPSC in Uttar Pradesh, BPSC in Bihar, RAS through RPSC in Rajasthan, MPPSC, MPSC, TNPSC, WBPSC and more, each with its own syllabus, exam pattern, and dominant study language. A teacher who coaches BPSC mains in Hindi has almost nothing in common, operationally, with a national English-medium UPSC brand — yet most coaching apps are designed for the latter. So the right question is not "which app has the most features", but "which app is built for a state-PSC educator and the aspirants they actually teach". If you sell RAS or REET test series from Jaipur, see which plan suits a Jaipur RAS and REET coaching that sells in bursts before each exam. Two worked examples: a Marathi-medium MPSC coaching in Pune and a Tamil-medium TNPSC coaching in Chennai.
 
@@ -46497,7 +47404,7 @@ One honest limit: no platform, ours included, brings CTET aspirants to you. Your
 
 The best online platform for a CTET coaching teacher is the one that lets you build recorded batches that sell across every exam cycle and makes them easy to find for aspirants already searching for your exam — not the one with the most polished live-class tools. Most "which platform" comparisons line up live streaming, whiteboards and attendance trackers. For a CTET teacher, those are table stakes; the decision that actually moves your income is whether the platform turns your teaching into a reusable, discoverable asset.
 
-This matters because of what CTET actually is. It is an evergreen, cyclical, asynchronously-studied exam — the Central Teacher Eligibility Test, conducted by CBSE for aspiring teachers of classes I to VIII, with a Child Development and Pedagogy core that barely changes year to year, exam cycles that repeat, and aspirants who are mostly working people, college students, or B.Ed candidates fitting study around their day. Each of those three traits points to the same conclusion: recorded content is the highest-leverage product a CTET teacher can sell, and the platform should be chosen to make recorded batches work.
+This matters because of what CTET actually is. It is an evergreen, cyclical, asynchronously-studied exam — the Central Teacher Eligibility Test, conducted by CBSE for aspiring teachers of classes I to VIII, with a Child Development and Pedagogy core that barely changes year to year, exam cycles that repeat, and aspirants who are mostly working people, college students, or B.Ed candidates fitting study around their day. Each of those three traits points to the same conclusion: recorded content is the highest-leverage product a CTET teacher can sell, and the platform should be chosen to make recorded batches work. Coaching for a state teacher-recruitment exam instead? See BPSC TRE coaching in Bihar.
 
 So this guide refuses the surface framing. Instead of "which platform has the best features", the real question is: which platform lets me record the evergreen syllabus once, sell it across cycles, and make it easy for aspirants to find me? When a CTET teacher first comes to us, the question we steer them away from is "live or recorded for my first batch" — because for this exam the answer is almost always recorded-first, and the platform should make that the default. This is the same distribution-first logic behind choosing the best app for any exam-niche educator: the tool is rarely the bottleneck; reusable content and discovery are.
 
@@ -46787,7 +47694,7 @@ Plans start from ₹6,999 a year plus 10% per sale (plus GST). If a client contr
 
 Video DRM protection for Indian course creators matters most against the low-tech majority of piracy — file sharing, login sharing, and Telegram leaks — not against someone cracking Widevine, because no DRM can close the analog hole. So the honest first question is not "which DRM should I buy" but "how much protection is actually worth its cost for me". No DRM, however expensive, can make a video impossible to copy, because a person can always point a second camera at the screen. So protection is never about perfection; it is about raising the cost and friction of piracy enough that copying is not worth the effort, and about making your legit course clearly more valuable than any leaked file.
 
-Educators who treat piracy as a purely technical problem either overspend on enterprise DRM they do not need or freeze, afraid any course they sell will be stolen. Piracy is a business problem with a partly-technical answer: technology reduces casual leakage, and the durable defence is what your official version offers that a static copy never can.
+Educators who treat piracy as a purely technical problem either overspend on enterprise DRM they do not need or freeze, afraid any course they sell will be stolen. Piracy is a business problem with a partly-technical answer: technology reduces casual leakage, and the durable defence is what your official version offers that a static copy never can. When a copy still gets out, see what to do when your course is leaked for the takedown steps.
 
 This guide explains what video DRM is, how course piracy actually happens in India, and what protection an Indian educator needs — separating the threats worth engineering against from the ones no software can stop.
 
@@ -61031,7 +61938,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** Looking for a Hindi LMS or a multi-language LMS? Translated menus are not enough. Best practices for Hindi, Marathi, Tamil and Bengali academies in 2026.
 
-Amit RatanUpdated 5 Dec 2026 · 22 min read
+Amit RatanUpdated 5 Dec 2026 · 23 min read
 
 
 On this page
@@ -61077,7 +61984,7 @@ If you teach in Hindi, Tamil, Telugu, Bengali, Marathi or another Indian languag
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
-The actual bottleneck for a Hindi-medium NEET coach in Patna, a Tamil-medium SSC trainer in Madurai, a Telugu-medium UPSC mentor in Vijayawada, or a Marathi-medium board-exam tutor in Nashik is not the LMS interface language. It is content discovery — how does a Tamil-preferring NEET aspirant in Coimbatore find a Tamil-medium NEET biology teacher in the first place? Google Search prioritises English-medium content because most of the indexed web is English. YouTube's algorithm prioritises engagement-rich English channels. Personal websites start with no traffic. The structural answer for regional-language educators is not a better translated menu; it is teaching in their language and being visible where students who prefer it already search.
+The actual bottleneck for a Hindi-medium NEET coach in Patna, a Tamil-medium SSC trainer in Madurai, a Telugu-medium UPSC mentor in Vijayawada, or a Marathi-medium board-exam tutor in Nashik is not the LMS interface language. It is content discovery — how does a Tamil-preferring NEET aspirant in Coimbatore find a Tamil-medium NEET biology teacher in the first place? Google Search prioritises English-medium content because most of the indexed web is English. YouTube's algorithm prioritises engagement-rich English channels. Personal websites start with no traffic. The structural answer for regional-language educators is not a better translated menu; it is teaching in their language and being visible where students who prefer it already search. Two worked plans: a Bengali-medium WBCS coaching in Kolkata and a Telugu-medium TGPSC and APPSC coaching in Hyderabad.
 
 So the right question is not "which multi-language LMS should I pick?" It is — where will students who prefer my language and live in my region actually find me? Once reframed, the answer reorganises around how students actually find teachers rather than container selection. This guide walks through the 22 scheduled Indian languages, NEP 2020's mother-tongue mandate, the honest failure modes of every standalone multi-language LMS option, and how a regional-language educator can be found — with AllCoaching as one way to run the academy.
 
@@ -68682,7 +69589,7 @@ Even billion-dollar platforms cannot completely eliminate piracy — but they in
 
 The video library: every lecture with its course, length and views. Sample data.
 
-Piracy has no single technical fix: attackers adapt, and the educators who do best close the easy leak paths and keep a steady routine of checks and takedowns. The stakes are real — India's e-learning sector is estimated to lose roughly ₹2,000 crore a year to course piracy, with researchers documenting over 5,000 course-piracy groups on Telegram (more than a thousand of them carrying 10,000+ members each)[1] — a leakage problem that scales precisely as fast as India's EdTech market itself, which IBEF pegs at around ₹64,875 crore (US$7.5 billion) today and a projected ₹2,50,850 crore by 2030.[2] No public data measures how much revenue each protection layer saves, but every layer that closes an easy leak path keeps more paying students paying.
+Piracy has no single technical fix: attackers adapt, and the educators who do best close the easy leak paths and keep a steady routine of checks and takedowns. The stakes are real — India's e-learning sector is estimated to lose roughly ₹2,000 crore a year to course piracy, with researchers documenting over 5,000 course-piracy groups on Telegram (more than a thousand of them carrying 10,000+ members each)[1] — a leakage problem that scales precisely as fast as India's EdTech market itself, which IBEF pegs at around ₹64,875 crore (US$7.5 billion) today and a projected ₹2,50,850 crore by 2030.[2] No public data measures how much revenue each protection layer saves, but every layer that closes an easy leak path keeps more paying students paying. If a leak has already happened, our guide to what to do when your course is leaked on Telegram walks through evidence, takedown forms and the law.
 
 Course piracy is a family of attacks, each with its own mechanics and its own defense.
 

@@ -1,0 +1,80 @@
+{
+ "slug": "course-leak-telegram-par-kya-kare",
+ "figures": [
+  {
+   "name": "cover",
+   "bg": "dark",
+   "glows": [
+    [
+     72,
+     58,
+     0.55,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "Course leak · pehla din",
+     "x": 56,
+     "y": 64,
+     "size": 11,
+     "ls": "0.16em",
+     "color": "rgba(255,255,255,.6)",
+     "w": 340,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "text",
+     "html": "Course Telegram par leak ho gaya? <span class=bl>Aaj kya karein.</span>",
+     "x": 56,
+     "y": 92,
+     "size": 32,
+     "weight": 700,
+     "lh": 1.08,
+     "ls": "-0.03em",
+     "w": 330
+    },
+    {
+     "type": "text",
+     "html": "Saboot, official report form, Indian kanoon, aur agla leak kaise pakdein.",
+     "x": 56,
+     "y": 262,
+     "size": 14,
+     "weight": 300,
+     "lh": 1.45,
+     "color": "rgba(255,255,255,.72)",
+     "w": 290
+    },
+    {
+     "type": "window",
+     "src": "studio/pdfs-upload-watermark",
+     "crop": [
+      330,
+      338,
+      950,
+      410
+     ],
+     "x": 425,
+     "y": 70,
+     "w": 350,
+     "url": "studio.allcoaching.in"
+    },
+    {
+     "type": "phone",
+     "src": "student/pdf-viewer-m",
+     "crop": [
+      0,
+      430
+     ],
+     "x": 385,
+     "y": 205,
+     "w": 165,
+     "z": 3
+    }
+   ],
+   "css": ".ph .sb{color:#fff}.ph .sb .ic i{background:#fff}"
+  }
+ ]
+}

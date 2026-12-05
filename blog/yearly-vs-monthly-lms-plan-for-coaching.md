@@ -137,7 +137,7 @@ For the reader selling ₹30,000 a month the answer does not change: Growth year
 
 ## When does cash flow matter more than total cost?
 
-Cash flow matters more when the first payment is the problem, not the yearly total: a yearly plan asks for the whole price on day one, while a monthly plan spreads a larger total into twelve equal debits. At ₹30,000 of sales a month, Growth yearly has cost you more than Starter monthly for the first seven months, and less from month eight.
+Cash flow matters more when the first payment is the problem, not the yearly total: a yearly plan asks for the whole price on day one, while a monthly plan spreads a larger total into twelve equal debits. At ₹30,000 of sales a month, Growth yearly has cost you more than Starter monthly for the first seven months, and less from month eight. For a single season, see [a 3-month crash course: monthly or yearly](https://allcoaching.in/answers/crash-course-3-months-monthly-or-yearly).
 
 Illustrative. After month 1 you have paid ₹15,249 on Growth yearly and ₹3,999 on Starter monthly; by month 8 it is ₹30,999 against ₹31,992.
 

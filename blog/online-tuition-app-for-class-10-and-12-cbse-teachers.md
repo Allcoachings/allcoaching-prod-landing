@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-tuition-app-for-class-10-and-12-cbse-teachers · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 22 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 23 min read
 
 **On this page**
 
@@ -29,7 +29,7 @@ An online tuition app for Class 10 and 12 CBSE teachers has to do something a ge
 
 Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
-This distinction matters more for board teachers than for anyone else in Indian tutoring, and the reason is scale. You teach a syllabus that millions of students follow simultaneously, which means **your explanation of quadratic equations competes with several thousand free explanations of the same thing**, many of them produced with budgets you cannot match. A NEET or UPSC mentor sells scarcity of expertise; a CBSE Class 10 Maths teacher cannot, because the expertise is genuinely abundant. What is not abundant is attention, correction and accountability delivered to one specific child through one specific academic year.
+This distinction matters more for board teachers than for anyone else in Indian tutoring, and the reason is scale. You teach a syllabus that millions of students follow simultaneously, which means **your explanation of quadratic equations competes with several thousand free explanations of the same thing**, many of them produced with budgets you cannot match. A NEET or UPSC mentor sells scarcity of expertise; a CBSE Class 10 Maths teacher cannot, because the expertise is genuinely abundant. What is not abundant is attention, correction and accountability delivered to one specific child through one specific academic year. Teaching commerce? See [a Class 11–12 commerce tutor with 60 students](https://allcoaching.in/answers/class-11-12-commerce-tutor-60-students).
 
 Board teachers often voice the same worry: "parents can get all this free on YouTube, so why will they pay me?" The honest answer is that they will not pay you for the thing that is free — and they were never paying for it. They pay for the syllabus finishing on time, for the tests being set and marked, and for someone answerable in March. This guide is about building the business around that, and about what the software has to do to support it. If you teach a small offline batch and parents only want recordings, [you may not need an app yet](https://allcoaching.in/answers/class-10-tutor-recorded-backup-lectures).
 

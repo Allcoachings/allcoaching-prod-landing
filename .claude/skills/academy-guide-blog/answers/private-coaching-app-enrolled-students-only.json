@@ -1,0 +1,171 @@
+{
+  "slug": "private-coaching-app-enrolled-students-only",
+  "order": 59,
+  "title": "Private Coaching App Only for My Enrolled Students",
+  "description": "I run offline coaching and want an app only for my own students: no public selling, no marketplace. How to keep it private, which plan by team size, and the cost.",
+  "keywords": [
+    "private app for coaching students only",
+    "coaching app only for enrolled students",
+    "closed student app for coaching institute",
+    "coaching app without public selling",
+    "private lms for offline coaching"
+  ],
+  "situation": "Private app, own students only",
+  "question": "I run an offline coaching and want an app only for the students already enrolled with me. <b>Can I keep it private, with no public selling and no marketplace listing, and which plan do I need?</b>",
+  "who": [
+    "Offline coaching centre",
+    "About 200 enrolled students",
+    "Owner + 2 teachers need logins",
+    "Fees collected at the centre"
+  ],
+  "short_answer": "Take AllCoaching on the <b>yearly Growth plan: ₹12,999 a year</b>, which gives you and two teachers a login each. Bulk-import your enrolled students from Excel or a Google Sheet, add them to their batch courses, and use the access lock and crawl settings in Preferences to keep the academy closed to the public; check in the 7-day free trial exactly what a visitor who is not your student sees. With fees still paid at the centre there is no per-sale fee; if you teach alone, yearly Starter at ₹6,999 is enough.",
+  "pick": [
+    [
+      "Pick for 3 people",
+      "Yearly Growth",
+      "₹12,999 a year · 3 seats"
+    ],
+    [
+      "Cost with fees paid at the centre",
+      "₹12,999 a year",
+      "Before GST; no per-sale fee"
+    ],
+    [
+      "Team size decides",
+      "Alone: Starter · 5: Pro",
+      "₹6,999 or ₹24,999 a year"
+    ]
+  ],
+  "not_fit": [
+    "<b>You need a full school ERP.</b> Transport, hostel, salaries and board report cards are not what the studio does; it runs batches, attendance, tests, notes, recordings and online fees.",
+    "<b>Your students rarely use a phone or the internet at home.</b> A private app helps only if students open it. For paper-only batches, a register may be all you need.",
+    "<b>Each parent needs a separate login.</b> Courses, tests and notices reach the student's account. Check in the 7-day free trial whether that works for your families.",
+    "<b>You want the app to bring you new admissions.</b> This setup keeps the academy closed. If you want strangers to find and buy courses, leave the access lock off and publish course pages instead."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/students.webp",
+    "alt": "AllCoaching studio course Students tab: enrolled, active this week, average progress and live attendance, with each student's progress, last active date and status",
+    "caption": "Inside a course you see only the students you added: progress, live attendance and when each one was last active. Studio preview · sample data."
+  },
+  "why": [
+    [
+      "Your list, not a checkout",
+      "Bulk-import your enrolled students from Excel or a Google Sheet and add each one to their batch course. Access comes from you adding them, so nobody has to find or buy anything."
+    ],
+    [
+      "Closed to the public",
+      "Preferences in the studio has an access lock, and crawl settings for Google, Bing and AI crawlers. Before launch, use the 7-day free trial to check on a phone that is not a student's what the website and app show."
+    ],
+    [
+      "The marketplace is not the point",
+      "Listing on the AllCoaching marketplace is an extra channel, never the reason for the plan. If you want your courses kept off it, ask us on WhatsApp at +91 98899 77262 before you publish."
+    ],
+    [
+      "Batches, tests and notes in one app",
+      "Your own Android app on your own Play Console, with batches and attendance, tests with rank and percentile, notes and recordings in a DRM player with watermarks, and push notifications. Yearly Growth adds your own iOS app after 30 days."
+    ]
+  ],
+  "maths": {
+    "h2": "Logins first, then cost",
+    "head": [
+      "People who need a login",
+      "Yearly Starter · 1 seat",
+      "Yearly Growth · 3 seats",
+      "Yearly Pro · 5 seats",
+      "Monthly Growth · 10 seats"
+    ],
+    "rows": [
+      [
+        "Just you",
+        "₹6,999",
+        "₹12,999",
+        "₹24,999",
+        "₹71,988"
+      ],
+      [
+        "You + 2 teachers (you today)",
+        "Too few seats",
+        "₹12,999",
+        "₹24,999",
+        "₹71,988"
+      ],
+      [
+        "You + 4 teachers",
+        "Too few seats",
+        "Too few seats",
+        "₹24,999",
+        "₹71,988"
+      ],
+      [
+        "6 to 10 people",
+        "Too few seats",
+        "Too few seats",
+        "Too few seats",
+        "₹71,988"
+      ]
+    ],
+    "best": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caption": "Platform cost for a year when fees are paid at the centre (no sales through the academy checkout), before 18% GST. Monthly Starter also has 5 seats but costs ₹47,988 a year. If you start collecting fees through the app, the yearly per-sale fee applies. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Will people who are not my students see or buy my courses?",
+      "Turn on the access lock in Preferences and switch off search-engine crawling in the crawl settings. Then use the 7-day free trial to check what a visitor who is not your student sees on the website and in the app before you invite the batch."
+    ],
+    [
+      "Will my courses appear on the AllCoaching marketplace?",
+      "The marketplace listing is an extra channel on every plan, not something your academy needs. If you do not want your courses listed there, ask us on WhatsApp at +91 98899 77262 before you publish."
+    ],
+    [
+      "How do I add 200 students without each one signing up?",
+      "Bulk-import them from Excel or a Google Sheet, then add them to the right batch and course. Export the student list as CSV whenever you need it."
+    ],
+    [
+      "What if I collect fees through the app later?",
+      "Then the 7.5% per-sale fee applies on yearly Growth. Automatic fee reminders and access expiry come with it. Above about ₹4.7 lakh of fees a year through the app, monthly Starter at 0% (5 seats, no iOS app) costs less."
+    ],
+    [
+      "We have more than 5 teachers. Which plan then?",
+      "Monthly Growth at ₹5,999 a month has 10 seats and monthly Pro at ₹7,999 a month has 20, both with 0% commission and your own iOS app after 30 days."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Coaching app only for my enrolled students, not for public sale"
+    ],
+    [
+      "en",
+      "How do I make a private app for my coaching institute's students?"
+    ],
+    [
+      "en-Latn",
+      "Sirf apne coaching ke students ke liye private app chahiye, public me courses nahi bechne"
+    ],
+    [
+      "hi",
+      "सिर्फ अपनी कोचिंग के छात्रों के लिए प्राइवेट ऐप कैसे बनाएं?"
+    ],
+    [
+      "en",
+      "Closed student app for an offline institute, without a marketplace listing"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/student-management-software-for-coaching-institutes",
+      "Student management for coaching institutes"
+    ],
+    [
+      "/blog/automate-student-onboarding-for-coaching-app",
+      "Add students to your coaching app automatically"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

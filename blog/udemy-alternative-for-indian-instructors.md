@@ -30,7 +30,7 @@ Udemy is different from the others: it is a marketplace, not software you buy. P
 
 ## The short answer: keep the reach, own the relationship
 
-Udemy and your own academy do different jobs. Udemy brings learners who are already shopping on Udemy. Your own academy is where students who know your name buy directly from you, at your price, and stay in your student list. Pick by what you need next.
+Udemy and your own academy do different jobs. Udemy brings learners who are already shopping on Udemy. Your own academy is where students who know your name buy directly from you, at your price, and stay in your student list. Pick by what you need next. Our answer for [a Udemy instructor adding their own academy](https://allcoaching.in/answers/udemy-instructor-add-own-academy) works out the plan at your own sales.
 
 | If you | Pick | Why |
 | --- | --- | --- |
