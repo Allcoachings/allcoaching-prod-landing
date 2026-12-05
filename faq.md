@@ -1,6 +1,6 @@
 # AllCoaching FAQ 2026 — 0% Commission Plans, 39 Answers
 
-> AllCoaching FAQ: 0% commission on every monthly plan from ₹3,999, or yearly from ₹6,999, a 7-day free trial, plus platform, GST/DPDP, marketplace, payouts and data.
+> AllCoaching FAQ: yearly plans from ₹6,999 or monthly with 0% commission from ₹3,999, a 7-day free trial, plus platform, GST/DPDP, marketplace, payouts and data.
 
 Source: https://allcoaching.in/faq · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 

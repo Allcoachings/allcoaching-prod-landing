@@ -1,6 +1,6 @@
 # Build Your Own LMS — 7 days free, from ₹3,999/month
 
-> Build your own LMS in a few clicks: courses, tests, live classes and payments, on your own domain and app. 0% commission from ₹3,999/month. 7 days free.
+> Build your own LMS in a few clicks: courses, tests, live classes and payments, on your own domain and app. Yearly from ₹6,999, or 0% commission monthly. 7 days free.
 
 Source: https://allcoaching.in/start · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 

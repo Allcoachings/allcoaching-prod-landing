@@ -35618,7 +35618,7 @@ Yearly cost of each plan = plan price + platform fee on sales, before GST; month
 
 - Above about ₹4.7 lakh, monthly Starter at 0% costs least (₹3,999 a month, ₹47,988 a year), with no sales limit, and every extra sale is 100% yours.
 
-- Monthly Growth and Pro, and yearly Pro, are never the lowest cost on price alone; choose them for capacity, not for a lower fee: more storage and streaming, more team seats, 4K video on Pro, the iOS app on Growth and Pro, and a premium theme on yearly Pro.
+- Monthly Growth and Pro, and yearly Pro, are never the lowest cost on price alone; choose them for capacity, not for a lower fee: more storage and streaming, more team seats, 4K video on Pro and the iOS app on Growth and Pro.
 
 
 Every plan includes your own white-label Android app, a website on your own domain, unlimited videos via YouTube and unlimited live classes through YouTube Live or Zoom, plus built-in live classroom hours, so between plans the choice is mostly cost plus capacity. The iOS app is on Growth and Pro, after 30 days. Upgrades take effect on payment, with the unexpired value of your current plan credited, and monthly plans can be stopped any month.
@@ -70561,7 +70561,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 ## AllCoaching Pricing 2026 — Yearly from ₹6,999, or 0% Monthly
 
 **Source:** https://allcoaching.in/pricing  
-**Summary:** 0% commission from ₹3,999 a month, or yearly plans from ₹6,999 with a small fee per sale. Your own app, unlimited YouTube video and live. 7 days free.
+**Summary:** Yearly plans from ₹6,999 with a small fee per sale, or monthly from ₹3,999 with 0% commission. Your own app, unlimited YouTube video and live. 7 days free.
 
 Pricing
 
@@ -70974,7 +70974,7 @@ Start 7-day free trialAsk on WhatsApp
 ## AllCoaching FAQ 2026 — 0% Commission Plans, 39 Answers
 
 **Source:** https://allcoaching.in/faq  
-**Summary:** AllCoaching FAQ: 0% commission on every monthly plan from ₹3,999, or yearly from ₹6,999, a 7-day free trial, plus platform, GST/DPDP, marketplace, payouts and data.
+**Summary:** AllCoaching FAQ: yearly plans from ₹6,999 or monthly with 0% commission from ₹3,999, a 7-day free trial, plus platform, GST/DPDP, marketplace, payouts and data.
 
 Updated 16 May 2026
 
@@ -72722,7 +72722,7 @@ Own Android and iOS apps (iOS after 30 days), 1 TB storage and 1 TB streaming a 
 Pro₹7,999/mo · monthly
 
 Keep 100%0% commission
-Own Android and iOS apps (iOS after 30 days), 4K, 2 TB storage and 2 TB streaming a month, 90 live classroom hours, all premium themes
+Own Android and iOS apps (iOS after 30 days), 4K, 2 TB storage and 2 TB streaming a month, 90 live classroom hours
 
 
 Starter₹6,999/yr · yearly
@@ -72740,7 +72740,7 @@ Own Android and iOS apps (iOS after 30 days), 1 TB storage and 1 TB streaming a 
 Pro₹24,999/yr · yearly
 
 Keep 95%5% fee + GST
-Own Android and iOS apps (iOS after 30 days), 4K, 3 TB storage and 3 TB streaming a month, premium theme included
+Own Android and iOS apps (iOS after 30 days), 4K, 3 TB storage and 3 TB streaming a month, 15 live classroom hours
 
 
 The same three plans, paid two ways: monthly with 0% commission, autopay and no lock-in, or yearly for a lower fixed fee and a small fee per sale. There is no sales limit on any plan. Prices exclude GST. Every plan starts with a 7-day free trial, no card needed to start. Full details on the pricing page.

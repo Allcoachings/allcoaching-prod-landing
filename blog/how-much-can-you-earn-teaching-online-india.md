@@ -90,7 +90,7 @@ AllCoaching offers both, priced before GST. Yearly plans have a lower fixed pric
 - **Below ₹2.4 lakh** of yearly sales, yearly Starter costs least.
 - **₹2.4 lakh to about ₹4.7 lakh,** yearly Growth costs least.
 - **Above about ₹4.7 lakh,** monthly Starter at 0% costs least (₹3,999 a month, ₹47,988 a year), with no sales limit, and every extra sale is 100% yours.
-- **Monthly Growth and Pro, and yearly Pro,** are never the lowest cost on price alone; choose them for capacity, not for a lower fee: more storage and streaming, more team seats, 4K video on Pro, the iOS app on Growth and Pro, and a premium theme on yearly Pro.
+- **Monthly Growth and Pro, and yearly Pro,** are never the lowest cost on price alone; choose them for capacity, not for a lower fee: more storage and streaming, more team seats, 4K video on Pro and the iOS app on Growth and Pro.
 
 Every plan includes your own white-label Android app, a website on your own domain, unlimited videos via YouTube and unlimited live classes through YouTube Live or Zoom, plus built-in live classroom hours, so between plans the choice is mostly cost plus capacity. The iOS app is on Growth and Pro, after 30 days. Upgrades take effect on payment, with the unexpired value of your current plan credited, and monthly plans can be stopped any month.
 

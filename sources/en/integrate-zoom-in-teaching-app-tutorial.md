@@ -124,7 +124,7 @@ schema_extra:
       price: '7999'
       priceCurrency: INR
       unitText: MONTH
-    description: 'Pro plan, ₹7,999 a month (excl. GST) with 0% commission: the educator keeps 100% of every sale. 2 TB video storage and 2 TB streaming a month, 4K, own Android and iOS app, all premium themes.'
+    description: 'Pro plan, ₹7,999 a month (excl. GST) with 0% commission: the educator keeps 100% of every sale. 2 TB video storage and 2 TB streaming a month, 4K, own Android and iOS app (iOS after 30 days).'
     availability: https://schema.org/InStock
     areaServed:
       '@type': Country
@@ -152,7 +152,7 @@ schema_extra:
       price: '24999'
       priceCurrency: INR
       unitText: ANN
-    description: Pro plan, ₹24,999 a year (excl. GST) with a 5% fee per sale (the educator keeps 95%). 3 TB video storage and 3 TB streaming a month, 4K, own Android and iOS app, one premium theme included.
+    description: Pro plan, ₹24,999 a year (excl. GST) with a 5% fee per sale (the educator keeps 95%). 3 TB video storage and 3 TB streaming a month, 4K, own Android and iOS app (iOS after 30 days).
     availability: https://schema.org/InStock
     areaServed:
       '@type': Country

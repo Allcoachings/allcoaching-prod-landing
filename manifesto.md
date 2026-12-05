@@ -330,7 +330,7 @@ Own Android and iOS apps (iOS after 30 days), 1 TB storage and 1 TB streaming a 
 
 Keep 100% 0% commission
 
-Own Android and iOS apps (iOS after 30 days), 4K, 2 TB storage and 2 TB streaming a month, 90 live classroom hours, all premium themes
+Own Android and iOS apps (iOS after 30 days), 4K, 2 TB storage and 2 TB streaming a month, 90 live classroom hours
 
 **Starter** ₹6,999/yr · yearly
 
@@ -348,7 +348,7 @@ Own Android and iOS apps (iOS after 30 days), 1 TB storage and 1 TB streaming a 
 
 Keep 95% 5% fee + GST
 
-Own Android and iOS apps (iOS after 30 days), 4K, 3 TB storage and 3 TB streaming a month, premium theme included
+Own Android and iOS apps (iOS after 30 days), 4K, 3 TB storage and 3 TB streaming a month, 15 live classroom hours
 
 The same three plans, paid two ways: monthly with 0% commission, autopay and no lock-in, or yearly for a lower fixed fee and a small fee per sale. There is no sales limit on any plan. Prices exclude GST. Every plan starts with a 7-day free trial, no card needed to start. Full details on [the pricing page](https://allcoaching.in/pricing).
 
