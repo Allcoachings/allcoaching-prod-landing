@@ -1,0 +1,166 @@
+{
+  "slug": "neet-pg-faculty-qbank-test-series",
+  "order": 48,
+  "title": "NEET PG Faculty: Sell a QBank and Test Series Online",
+  "description": "I teach NEET PG and INI-CET and want to sell my own QBank, test series and video lectures. The plan, the cost at ₹8 lakh of sales, and when it is not the fit.",
+  "keywords": [
+    "neet pg qbank platform",
+    "sell neet pg test series online",
+    "ini-cet test series platform for faculty",
+    "neet pg faculty own app",
+    "medical pg qbank selling platform india"
+  ],
+  "situation": "NEET PG faculty · own QBank",
+  "question": "I teach NEET PG and INI-CET. <b>Which platform lets me sell my own QBank, test series and lectures?</b>",
+  "who": [
+    "NEET PG / INI-CET faculty",
+    "QBank and grand tests, some video",
+    "Students on Android and iPhone",
+    "About ₹8 lakh of sales a year (illustrative)"
+  ],
+  "short_answer": "Sell it on AllCoaching on the <b>yearly Pro plan: ₹24,999 a year plus a 5% fee per sale</b>. You build the QBank as subject-wise tests with timer, negative marking, random question order, solutions, rank, percentile and leaderboard, and put lectures on the DRM player with each student's name as a watermark. At 200 students paying ₹4,000 (₹8 lakh, illustrative) the platform costs ₹64,999 a year before GST; below about ₹4.8 lakh, yearly Growth costs less.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Pro",
+      "₹24,999 a year + 5% per sale"
+    ],
+    [
+      "Cost at ₹8 lakh of sales",
+      "₹64,999 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Switch when",
+      "Sales pass ~₹9.4 lakh",
+      "Then monthly Growth at 0% costs less"
+    ]
+  ],
+  "not_fit": [
+    "<b>Your QBank needs a custom-test builder.</b> Here the QBank is tests you build: subject-wise and topic-wise sets with solutions. If students must assemble their own tests by subject and difficulty, or most questions are image-based, check both in the 7-day free trial before you announce anything.",
+    "<b>You need the anti-cheat lock on website tests.</b> The screen lock works in your app, not on the website test. Ask students to take grand tests in the app.",
+    "<b>Your contract with a platform or institute limits private teaching.</b> Read your agreement before you sell under your own name. The software cannot settle that for you.",
+    "<b>You want students handed to you.</b> Buyers come from your Telegram, YouTube, Instagram and past batches; the marketplace listing is only an extra channel."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/test-rules.webp",
+    "alt": "AllCoaching studio test series editor: question list with marks and minus marks, and rules for time, marks each, wrong-answer penalty, attempts, explanations and public leaderboard",
+    "caption": "Setting up a test: time, marks, the wrong-answer penalty, attempt limits, explanations after the test and a public leaderboard."
+  },
+  "why": [
+    [
+      "Grand tests that behave like a mock",
+      "Timer with auto-submit, negative marking you set, attempt limits, random question order, rank, percentile, leaderboard and solutions. Questions import from Word or CSV. Set marks to the current pattern on the official NBEMS and AIIMS websites before each session, as patterns can change."
+    ],
+    [
+      "Lectures that are harder to share",
+      "Recorded lectures play on the DRM player with each student's name as a watermark, and PDF notes carry your logo and the student's name. Pro streams in 4K with 3 TB of video storage."
+    ],
+    [
+      "Analysis students pay for",
+      "Each attempt gets section-wise and topic-wise analysis, and you can export ranks as CSV for a toppers list or your own review."
+    ],
+    [
+      "Pro fits a QBank at this size",
+      "5 team seats with roles (Owner, Editor, Analyst) so co-authors can add questions, 15 hours a month of built-in live classroom, your own Android app and your own iOS app after 30 days on the plan."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": [
+      "Your yearly sales",
+      "Yearly Growth",
+      "Yearly Pro",
+      "Monthly Growth (0%)"
+    ],
+    "rows": [
+      [
+        "₹3 lakh",
+        "₹35,499",
+        "₹39,999",
+        "₹71,988"
+      ],
+      [
+        "₹6 lakh",
+        "₹57,999",
+        "₹54,999",
+        "₹71,988"
+      ],
+      [
+        "₹8 lakh (illustrative)",
+        "₹72,999",
+        "₹64,999",
+        "₹71,988"
+      ],
+      [
+        "₹12 lakh",
+        "₹1,02,999",
+        "₹84,999",
+        "₹71,988"
+      ]
+    ],
+    "best": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "caption": "Total platform cost for a year: plan price plus any per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue. Starter is left out because it is Android only and your students use iPhones too."
+  },
+  "followups": [
+    [
+      "Can I sell the QBank, test series and lectures separately?",
+      "Yes. Make each one a course with its own price and access period, or put them together in one course for a combined price."
+    ],
+    [
+      "Does the anti-cheat lock work on website tests?",
+      "No. The anti-cheat screen lock works in your app only. Tests on the website have the timer, negative marking and attempt limits, but not the lock."
+    ],
+    [
+      "Does AllCoaching write the questions for me?",
+      "No. You write the questions and solutions and import them from Word or CSV. The studio does not generate questions."
+    ],
+    [
+      "Do my students get an iPhone app?",
+      "On Growth and Pro, yes: your own iOS app after 30 days on the plan, published on your own App Store Connect account (Apple charges US$99 a year). The Android app is on every plan, on your own Play Console (US$25 once to Google)."
+    ],
+    [
+      "How do I end access after the exam?",
+      "Set an access period on each course, for example up to the exam month. Access ends on its own, and fee reminders go out automatically for renewals."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Best platform for NEET PG faculty to sell their own QBank"
+    ],
+    [
+      "en",
+      "How to sell an INI-CET test series under my own name"
+    ],
+    [
+      "en-Latn",
+      "NEET PG ka apna QBank aur test series kaise bechu, kaunsa platform lu?"
+    ],
+    [
+      "hi",
+      "नीट पीजी फैकल्टी अपना क्यूबैंक और टेस्ट सीरीज़ ऑनलाइन कैसे बेचे?"
+    ],
+    [
+      "en",
+      "Own app for medical PG test series with rank and percentile"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/online-neet-coaching-platform-for-educators",
+      "Online NEET coaching platform for educators"
+    ],
+    [
+      "/blog/how-to-stop-cheating-in-online-coaching-tests",
+      "How to stop cheating in online coaching tests"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

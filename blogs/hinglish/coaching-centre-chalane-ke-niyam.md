@@ -95,7 +95,7 @@ Guidelines ke section 6 me saat cheezein hain jo koi coaching center nahi karega
 
 Saath hi website par tutors ki qualification, courses, duration, hostel (agar hai), fees, easy exit policy, refund policy, kitne students ne coaching li aur kitne higher education me admission tak pahunche, yeh sab updated hona chahiye.
 
-> Niyam padhaai par rok nahi lagata. Woh jhoothi guarantee, chhupi fees aur bahut chhote bachchon par dabaav par rok lagata hai.
+> Niyam padhaai par rok nahi lagata. Woh jhoothi guarantee, chhupi fees aur bahut chhote bachchon par dabaav par rok lagata hai. Sarkari teachers ke liye alag niyam hain: [sarkari teacher online coaching kar sakta hai ya nahi](https://allcoaching.in/blogs/hinglish/sarkari-teacher-online-coaching-kar-sakta-hai) dekhiye.
 
 Ads ke liye Central Consumer Protection Authority (CCPA) ki 2024 ki alag guidelines bhi hain jo guaranteed rank aur jhoothe success claims rokti hain; unka detail [new coaching rules 2026 (English)](https://allcoaching.in/blog/new-coaching-center-rules-india-2026) me hai.
 

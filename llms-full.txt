@@ -14,6 +14,812 @@ See also: https://allcoaching.in/llms.txt (summary index) and https://allcoachin
 
 ---
 
+# Best Screen Recorder for Software Tutorials (India, 2026)
+
+**Source:** https://allcoaching.in/blog/best-screen-recorder-for-software-tutorials  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Best screen recorder for software tutorials on Excel, Tally, coding or AutoCAD: OBS, ShareX, Camtasia, Loom and more, with free limits checked 5 Dec 2026.
+
+Amit RatanUpdated 5 Dec 2026 · 18 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+For most Indian educators recording software tutorials (Excel, TallyPrime, Python, Photoshop, AutoCAD), the best screen recorder to start with is OBS Studio: it is free and open source, runs on Windows, macOS and Linux, and keeps your microphone and computer sound as separate sources1. If you want cursor effects, zoom on small menus and keystroke labels in one app, Camtasia does all three, at US$179.88 a year list price for Essentials (checked 5 Dec 2026)9. For quick region clips, ShareX or the Windows Snipping Tool are enough; on a Mac, Shift-Command-5 with Show Mouse Clicks is a good start5.
+
+If you want to sell those tutorials rather than post them free, host them on your own academy. On AllCoaching they play in a DRM player with each student's name as a watermark, on your website and your own Android app. A solo educator starting out usually fits yearly Starter, ₹6,999 a year plus 10% per sale (plus GST). If you only publish free videos on YouTube, you do not need it.
+
+
+
+
+
+
+## Key takeaways
+
+
+- A software tutorial is not a lecture. Students copy your clicks, so the recorder must show the cursor, small menus and shortcuts clearly, not just your voice and slides.
+
+- OBS Studio is the free default (Windows, macOS, Linux, open source)1. Camtasia is the paid all-in-one for cursor effects, zoom animations and keystroke callouts810.
+
+- Free plans have limits that matter for tutorials. Loom Starter caps screen recordings at 5 minutes and 720p6; ScreenPal free records up to 15 minutes and leaves out system audio7 (both checked 5 Dec 2026).
+
+- Readability beats resolution. Record at 1080p, but enlarge the software first: zoom Excel to 125–150%, use an 18–20 pt code font, and keep one task per video.
+
+- Export MP4 (H.264) at 1080p. YouTube's recommended 1080p bitrate of 8 Mbps works out to about 3.6 GB an hour; screen recordings are usually smaller11.
+
+- To sell, host on your own academy with DRM and student-name watermarks. Start on yearly Starter (₹6,999 + 10% per sale); move to a monthly plan at 0% commission once sales pass about ₹4 lakh a year. Prices exclude GST.
+
+
+
+
+
+
+
+## Which screen recorder should you use for software tutorials?
+
+Pick by the job, not the brand: OBS Studio if you want free and full control, Camtasia if you want click effects, zoom and keystrokes without extra work, and your computer's built-in recorder for short clips. The table below is the short version for the most common situations of an Indian educator teaching software.
+
+Your situationPickWhy
+
+Excel or Tally course on a Windows laptop, nothing to spendOBS StudioFree and open source; window capture, webcam and a per-source audio mixer1
+Quick 1–3 minute fixes ("how to unhide columns") on WindowsShareX or Snipping ToolRegion capture in a few clicks; Snipping Tool opens the clip in Clipchamp to trim23
+Teaching on a MacBook (coding, Photoshop, Final Cut)Shift-Command-5 or QuickTimeBuilt in; records a selected area and can show mouse clicks5
+Paid course where every click and shortcut must be visibleCamtasiaCursor effects, zoom animations and keystroke callouts in one editor810
+Short doubt replies sent as a linkLoomFast sharing; free Starter is 5 minutes per recording and up to 720p6
+
+Free limits and prices from each vendor's official page, checked 5 Dec 2026. They change; check before you commit.
+
+If your lessons are mostly slides, a whiteboard or a talking head rather than software, read our guide to free tools for teachers to record lectures instead. This post is only about recording software on screen.
+
+
+
+
+
+
+## What a software tutorial recorder must do (that a lecture recorder does not)
+
+In a software tutorial the student is copying your hands, so the recorder must make the cursor, small text, shortcuts and sound easy to follow. A lecture can survive a slightly soft picture. An Excel tutorial where the student cannot read the formula bar cannot.
+
+### The seven checks
+
+- Region or window capture. Record only the software window, not your whole desktop with WhatsApp popping up. OBS, ShareX, Snipping Tool and the Mac toolbar all let you choose an area or window1235.
+
+- A visible cursor and clicks. A small arrow on a 15-inch screen disappears on a phone. The Mac's Show Mouse Clicks puts a black circle around the pointer on each click5; Camtasia lets you smooth, resize or reposition the cursor after recording8.
+
+- Zoom on the area you are working in. Ribbon buttons, Tally menus and Photoshop panels are tiny. Camtasia adds zoom animations "to draw attention to key actions"10; with free tools, enlarge the software before you record (see below) or zoom in your editor.
+
+- Shortcuts shown on screen. TallyPrime, VS Code and Photoshop are full of shortcuts. Camtasia has keystroke callouts10. The official pages of the free tools above do not list a keystroke display, so say each shortcut aloud and add a text label while editing.
+
+- Mic and system audio on separate tracks. You rarely need the computer's sound in an Excel lesson, but you do for a music software or video editing course. OBS has a mixer with noise suppression per source1; Camtasia records system audio and mic as independent layers8. ScreenPal's free plan does not record system audio7.
+
+- Clean 1080p (and 4K only where detail needs it). 1080p is enough for most software. Loom's free 720p6 is fine for a doubt reply, soft for a paid AutoCAD lesson.
+
+- Easy cuts and a sensible export. You will fumble a click in every take. You need a quick trim (ShareX has a video trimmer2; Snipping Tool sends clips to Clipchamp3) and an MP4 export that is not 10 GB for 20 minutes.
+
+Question educators ask
+
+
+
+### Is a free screen recorder good enough for a paid software course?
+
+Yes, for most courses. OBS Studio or the Mac toolbar record clean 1080p. What a paid tool like Camtasia saves you is editing time on cursor effects, zoom and keystroke labels. Start free; pay only when editing becomes the bottleneck.
+
+
+
+
+
+
+
+## Screen recorders for tutorials compared (checked 5 Dec 2026)
+
+Seven tools cover almost every Indian educator: three free desktop recorders, two built-in options, and two paid apps. Every limit and price below comes from the vendor's own page, checked on 5 Dec 2026. Where the page did not say, we left it out.
+
+ToolRuns onPrice or free limit (official page)Good for tutorialsWatch out
+
+OBS Studio1Windows 10/11, macOS 13+, LinuxFree, open sourceWindow capture, webcam, audio mixer with noise suppressionTakes an evening to learn; no click zoom or keystroke display listed
+ShareX2WindowsFree, open source, no accountScreen recording and GIF, region capture, video trimmerWindows only; plain interface
+Snipping Tool + Clipchamp34Windows 11Built in; Clipchamp free exports up to 1080p, no watermarkWindows + Shift + R, draw a box, Edit in Clipchamp4K export is on Clipchamp premium; test audio before a long take
+Mac toolbar / QuickTime5macOSBuilt inSelected area, Show Mouse Clicks, microphone choiceApple's guide lists a microphone option only
+Loom6Browser and desktopFree: 25 videos, 5 min per recording, up to 720p. Business US$18 per user a monthInstant share link720p and 5 minutes are tight for paid lessons
+ScreenPal7Desktop and browserFree: up to 15 min per recording, no system audio. SOLO Deluxe US$4 a month, billed yearly (list)Simple recorder with basic editingNo computer sound on the free plan
+Camtasia89DesktopEssentials US$179.88, Create US$249, Pro US$599 a year (list; lower first-year offers; free trial)Cursor effects, zoom animations, keystroke callouts, separate audio layersPaid, priced in US$
+
+Prices are the vendors' own figures in US$ before any Indian taxes. ScreenPal showed a sale price on the day we checked.
+
+### OBS Studio: the free default
+
+OBS describes itself as "free and open source software for video recording and live streaming"1. For a tutorial, make one scene with a Window Capture of Excel or your code editor, add your mic, and optionally a small webcam in a corner. Its mixer lets you add noise suppression to the mic only1, which matters in a house near a busy road. What OBS does not do on its own is make the cursor bigger or zoom on clicks; you do that by enlarging the software and zooming in an editor.
+
+### ShareX and Snipping Tool: quick Windows clips
+
+ShareX is free, open source and needs no account2. Its capture menu has screen recording, GIF recording and region capture, plus a video trimmer2. GIFs are handy for one-step answers like "where is Remove Duplicates" on a course page. Windows 11's Snipping Tool records a box you draw (Windows logo key + Shift + R) and opens the result in Clipchamp to trim3; Clipchamp's free plan exports up to 1080p without a watermark4.
+
+### Mac: Shift-Command-5 and QuickTime
+
+Press Shift-Command-5, choose the whole screen, a window or a selected area, then open Options to pick a microphone and turn on Show Mouse Clicks5. QuickTime Player (File > New Screen Recording) does the same5. For coding and design tutorials on a MacBook, this is enough for your first course.
+
+### Loom and ScreenPal: quick, but mind the caps
+
+Loom is the fastest way to send a recorded answer as a link. Its free Starter plan allows 25 videos, 5 minutes per screen recording and up to 720p6, so treat it as a doubt-reply tool, not a course recorder. ScreenPal's free plan records up to 15 minutes at a time but does not record system audio7.
+
+### Camtasia: when editing time is the problem
+
+Camtasia records screen, camera, system audio and microphone "as independent data layers" and lets you smooth, resize or reposition the cursor after recording8. It adds zoom animations and keystroke callouts in the editor10. The list prices are US$179.88 (Essentials), US$249 (Create) and US$599 (Pro) a year, with lower first-year offers and free trials9. It earns its cost if you publish many hours of Tally or AutoCAD lessons where every shortcut must be on screen.
+
+
+
+
+
+
+## Settings that make Excel, Tally and code readable on a phone
+
+Most of your students will watch on a phone, so enlarge the software, record 1080p, and remove everything that is not the lesson. These settings matter more than which recorder you pick.
+
+- Resolution: set the screen or the recorded window to 1920 × 1080 (16:9). A 4K desktop recorded at full size makes Excel cells tiny once it is shrunk to a phone.
+
+- Enlarge the software, not the video: Excel zoom 125–150%, code editor font 18–20 pt, terminal font the same, Windows display scaling at 125% if text is still small.
+
+- Frame rate: 30 fps is plenty for menus and typing. Software tutorials rarely need 60.
+
+- Clean screen: turn on Do Not Disturb, close WhatsApp desktop and email, hide bookmarks and personal tabs.
+
+- Dummy data only: record Tally with a sample company and Excel with made-up names. Never show a client's GSTIN, PAN, bank details or a student's phone number.
+
+- Audio: a wired lapel or USB mic close to your mouth; record the mic on its own track; add computer sound only when the software makes sound that matters. Our home studio setup guide covers mics and light.
+
+### Tips by software
+
+SoftwareWhat students missFix while recording
+
+Excel / Google SheetsThe formula bar and the selected cellZoom 130%, keep the formula bar visible, say every shortcut aloud
+TallyPrimeKeyboard shortcuts, because Tally is keyboard-ledSpeak each key; add keystroke labels in editing; use a sample company
+Python, Java, web developmentSmall code and terminal output18–20 pt font, high-contrast theme, one function per video
+Photoshop / CanvaWhich panel or tool you clickedHide unused panels; zoom on the tool panel in editing
+AutoCAD / design softwareThin lines and the command lineKeep the command line visible; consider 4K for fine detail
+
+General recording practice, not vendor claims.
+
+Teaching without a webcam is common in software courses, and it works. If you want to stay off camera completely, see how to teach online without showing your face.
+
+
+
+
+
+
+## How to record a software tutorial, step by step
+
+Record one task per video, enlarged and clean, then cut the mistakes and export a 1080p MP4. The seven steps below take a first lesson from blank screen to upload.
+
+- Pick the recorder for the jobOBS Studio for free full control, ShareX or Snipping Tool for quick Windows clips, Shift-Command-5 on a Mac, Camtasia if you want cursor effects, zoom and keystroke callouts built in.
+
+- Set the screen to 1080p and enlarge the softwareRecord a 1920 × 1080 window. Zoom Excel to 125–150% and set code fonts to 18–20 pt so text stays readable on a phone.
+
+- Clean the screen and use dummy dataTurn on Do Not Disturb, close chat and email apps, and use a sample company or made-up names, never a real client's GSTIN or bank details.
+
+- Set up audio on separate tracksPut the mic on its own track and add computer sound only when it matters. Record a 30-second test and listen on earphones.
+
+- Record one task per videoKeep each lesson to one outcome, such as VLOOKUP with an exact match. Say every shortcut aloud as you press it.
+
+- Edit: cut, zoom and labelCut pauses and wrong clicks, zoom on small areas, and add text labels for shortcuts if your recorder cannot show them.
+
+- Export MP4 (H.264) at 1080p and uploadExport at 1080p, check the file plays, and upload it as a protected lesson in the right course module.
+
+
+Plan short lessons. "VLOOKUP with an exact match" is one video; "Excel complete course" is a module of twenty. Short lessons are easier to re-record when the software updates its menus.
+
+
+
+
+
+
+## Editing cuts and export size for upload
+
+Cut silences and wrong clicks, add a zoom or label where the action is small, and export MP4 (H.264) at 1080p. That is YouTube's recommended container and codec, and most course platforms accept it11.
+
+### What to cut
+
+Remove the first seconds while you start the recorder, long pauses while a file loads, and any wrong click you corrected. Keep a correction if it teaches something ("if you see #N/A here, it means…"). Free editors such as Clipchamp handle these cuts4.
+
+### How big will the files be?
+
+File size is roughly bitrate × time. YouTube recommends 8 Mbps for 1080p and 35–45 Mbps for 4K at standard frame rates11. At those rates:
+
+ExportBitrate (YouTube recommendation)Per hour40-hour course
+
+1080p, 30 fps8 Mbpsabout 3.6 GBabout 144 GB
+4K, 30 fps35–45 Mbpsabout 16–20 GBabout 630–810 GB
+
+Illustrative upper estimates. Screen recordings are usually smaller because most of the screen does not change. Your exported folder size is the real number.
+
+So a 40-hour Excel or Tally course at 1080p sits well inside 512 GB of storage, and only 4K libraries need the larger plans. More on sizing a library in our guide to video hosting for recorded lectures.
+
+
+
+
+
+
+## Where to host and sell your software tutorials
+
+Post a few free lessons on YouTube to be found, and put the paid course on your own academy, where only enrolled students can play it. An unlisted YouTube link or a Google Drive folder can be forwarded to anyone; a course on your own academy plays only after login and payment.
+
+On AllCoaching you upload the exported MP4s to the studio, group them into modules, and sell the course on your own website and your own Android app. Each video plays in a DRM player with the student's name as a watermark, and your logo can sit on videos and PDFs. It does not make copying impossible, but it makes casual sharing much harder than a Drive link. See how video DRM protects course videos.
+
+
+The video library: every lesson with its course, length and views. Studio preview · sample data.
+
+Software courses need practice files and notes next to the videos. A module can hold video lessons, PDF notes and tests in the order you drag them, so "Chapter 3: GST in Tally" can carry the lesson, the PDF of steps and a short quiz.
+
+
+Course content: one module per chapter, holding videos, PDFs and tests. Studio preview · sample data.
+
+
+
+Shortcut sheets and notes as PDFs, with your logo and each student's name as a watermark. Studio preview · sample data.
+
+Free previews can stay on YouTube: every plan includes unlimited YouTube video in your branded player, and uploaded videos use your plan's storage. Students buy with UPI or card, and payouts go to your bank on Razorpay's settlement cycle, usually T+2 days.
+
+
+What students see in your app: your academy home, the lesson player and their library. Student view · sample data.
+
+
+### Which plan fits a software tutorial educator
+
+Your situationPlanWhy
+
+Solo educator starting out, sales under about ₹4 lakh a yearStarter yearly: ₹6,999 a year + 10% per saleLowest fixed cost; 512 GB of storage holds a large 1080p library
+Selling steadily, above about ₹4 lakh a yearStarter monthly: ₹3,999 a month, 0% commissionKeep 100% of each sale; stop any month
+Students on iPhone, or a small team editing videosGrowth yearly: ₹12,999 a year + 7.5%Own iOS app after 30 days, 1 TB, 3 team seats
+4K tutorials (AutoCAD, design) or a library above 1 TBPro yearly: ₹24,999 a year + 5%4K video, 3 TB storage, own iOS app after 30 days
+
+All prices exclude 18% GST; the fee per sale applies to yearly plans and is plus GST; payment-gateway charges are separate. Growth and Pro are also available monthly at ₹5,999 and ₹7,999 with 0% commission. Storage can be extended on any plan. Thresholds are illustrative.
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+
+## When AllCoaching is not the right fit
+
+If you only post free tutorials on YouTube, need a free plan, or expect a platform to bring buyers for you, AllCoaching is not the right choice. We would rather say that here than after you sign up.
+
+- Free channel only. If YouTube ad income is your model, a recorder plus YouTube is all you need.
+
+- You need a free plan. There is none. Every plan starts with a 7-day free trial, no card needed, and then it is paid.
+
+- You want students supplied. Your courses can also be discovered on the AllCoaching app, but buyers come mainly from your own YouTube, Instagram, WhatsApp and search traffic.
+
+It is the right fit when you want the paid course under your own name: your domain, your Android app on your own Play Console, your student list, exportable any time. To protect lessons further, read how to protect course content from piracy.
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Screen recording
+Capturing what is on a computer or phone screen as a video, usually with your voice and sometimes a webcam.
+Region capture
+Recording only a chosen rectangle or window instead of the whole desktop, so notifications and other apps stay out of the lesson.
+Cursor highlighting
+A visual effect that makes the pointer or each click easier to see, such as the circle from the Mac's Show Mouse Clicks.
+Zoom animation
+An edit that enlarges part of the screen for a few seconds so a small menu or cell can be read, then returns to the full view.
+Keystroke callout
+An on-screen label showing the keys pressed, such as Ctrl + Shift + L, so students can follow keyboard shortcuts.
+System audio
+The sound your computer itself plays, recorded separately from your microphone.
+Bitrate
+How much data a video uses per second, in Mbps. It decides file size: about 3.6 GB an hour at 8 Mbps.
+DRM (digital rights management)
+Protection that lets a video play only for signed-in, enrolled students inside the player, making casual downloading and sharing harder.
+
+
+
+
+
+
+## Frequently asked questions
+
+What is the best screen recorder for software tutorials on a Windows laptop for free?OBS Studio is the strongest free choice: it is free and open source, captures a single window, and has an audio mixer with noise suppression. For short clips, ShareX or the Windows 11 Snipping Tool (Windows logo key + Shift + R) are quicker.
+
+I teach Excel and Tally in Hindi. Which recorder shows my keyboard shortcuts on screen?Camtasia has keystroke callouts that display shortcuts in the video. The official pages of OBS, ShareX, Snipping Tool and the Mac toolbar do not list a keystroke display, so with those, say each shortcut aloud and add a text label while editing.
+
+Is Loom good for recording a full paid software course?Not on the free plan. Loom Starter allows 25 videos, 5 minutes per screen recording and up to 720p (checked 5 Dec 2026), which suits quick doubt replies more than a paid course.
+
+Should I record software tutorials in 1080p or 4K?1080p for most software, after enlarging the interface. Use 4K only for fine detail such as AutoCAD drawings. At YouTube's recommended bitrates, 1080p is about 3.6 GB an hour and 4K about 16 to 20 GB an hour, so 4K needs far more storage.
+
+How do I record my voice and the computer sound together for a tutorial?Use a recorder that keeps them separate: OBS Studio has a mixer with each source on its own control, and Camtasia records system audio and microphone as independent layers. ScreenPal's free plan does not record system audio.
+
+How do I make the cursor and clicks visible in a screen recording on Mac?Press Shift-Command-5, open Options and turn on Show Mouse Clicks. A black circle appears around the pointer each time you click. QuickTime Player has the same option.
+
+Where can I sell my recorded software tutorials in India without them being shared freely?Host them on your own academy where videos play only after login and payment. On AllCoaching, lessons play in a DRM player with each student's name as a watermark, on your own website and Android app. Plans start at ₹6,999 a year plus 10% per sale, or ₹3,999 a month at 0% commission, plus GST.
+
+Mera Excel course hai, 40 ghante ka. Kaunsa AllCoaching plan lun?A 40-hour course at 1080p is usually well under 512 GB, so Starter is enough. Starting out, take Starter yearly at ₹6,999 a year plus 10% per sale; once sales pass about ₹4 lakh a year, Starter monthly at ₹3,999 with 0% commission usually leaves more. Prices exclude GST.
+
+
+
+
+
+
+## Sources
+
+
+- OBS Project, "OBS Studio: free and open source software for video recording and live streaming" (system requirements and features). obsproject.com (checked 5 Dec 2026).
+
+- ShareX, "ShareX: screen capture, file sharing and productivity tool" (free and open source, Windows; capture and screen recording menu). getsharex.com (checked 5 Dec 2026).
+
+- Microsoft Support, "Use Snipping Tool to capture screenshots" (video snips, Windows logo key + Shift + R, Edit in Clipchamp). support.microsoft.com (checked 5 Dec 2026).
+
+- Clipchamp, "Pricing" (free plan: up to 1080p export, no watermark, screen, camera and voice recorder; 4K on premium). clipchamp.com/en/pricing (checked 5 Dec 2026).
+
+- Apple Support, "Take a screenshot or screen recording on Mac" (Shift-Command-5, selected portion, Show Mouse Clicks, QuickTime Player). support.apple.com/en-in/102618 (checked 5 Dec 2026).
+
+- Loom, "Pricing" (Starter: 25 videos, 5 minutes per screen recording, up to 720p; Business US$18 per user a month). loom.com/pricing (checked 5 Dec 2026).
+
+- ScreenPal, "Plans" (free: record up to 15 minutes at a time, system audio not included; SOLO Deluxe listed at US$4 a month billed yearly). screenpal.com/plans (checked 5 Dec 2026).
+
+- TechSmith, "Camtasia" (record screen, camera, system audio and microphone as separate layers; cursor editing after recording). techsmith.com/camtasia (checked 5 Dec 2026).
+
+- TechSmith Store, "Buy Camtasia" (Essentials US$179.88, Create US$249, Pro US$599 list prices, lower first-year offers; free trials with limits). techsmith.com/store/camtasia (checked 5 Dec 2026).
+
+- TechSmith Learn, "Animations in depth" (zoom animations to draw attention to key actions) and "Add arrows, shapes and callouts" (keystroke callouts). techsmith.com/learn (checked 5 Dec 2026).
+
+- YouTube Help, "YouTube recommended upload encoding settings" (MP4, H.264; 1080p at 8 Mbps and 4K at 35–45 Mbps for standard frame rates). support.google.com/youtube/answer/1722171 (checked 5 Dec 2026).
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide is written from AllCoaching's side. Every tool limit and price is taken from the vendor's official page on 5 Dec 2026 and linked below; our own plan prices are checked against the studio plan screen.
+
+---
+
+# Can a Government Teacher Do Online Coaching? Rules 2026
+
+**Source:** https://allcoaching.in/blog/can-government-teachers-do-online-coaching  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Can a government teacher do paid online coaching or start a YouTube channel? What RTE Section 28 and CCS Conduct Rule 15 say, and how to ask for permission.
+
+Amit RatanUpdated 5 Dec 2026 · 18 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+If you are a government school teacher, you usually cannot do paid online coaching, private tuition or run your own paid online academy while in service unless your employer gives you written permission. For schools under the RTE Act (classes 1 to 8), Section 28 says: "No teacher shall engage himself or herself in private tuition or private teaching activity."1 Central government employees need "the previous sanction of the Government" before any trade, business or other employment under Rule 15 of the CCS (Conduct) Rules, 1964,3 and state government teachers follow their own state's conduct rules, which vary.
+
+So read the rules on your appointment letter, ask your department in writing and keep the reply. Even a free YouTube channel can need permission. AllCoaching is not the fit while your rules bar private teaching; it is for when you are free to teach: after retirement or resignation, as a private-school teacher whose contract allows it, or with written permission, starting on yearly Starter at ₹6,999 a year + 10% per sale (+ GST). This is not legal advice.
+
+
+
+
+
+
+## Key takeaways
+
+
+- RTE Act Section 28: "No teacher shall engage himself or herself in private tuition or private teaching activity." The Act covers classes 1 to 8, and its definition of school includes government, aided and unaided schools.
+
+- CCS (Conduct) Rule 15: central government employees need the Government's previous sanction before any trade, business or other employment. Only honorary social or charitable work and occasional literary, artistic or scientific work are exempt.
+
+- State teachers follow state rules, which vary. Your appointment letter, service book and district education office tell you which ones apply.
+
+- Even a free YouTube channel can need permission; a monetised one earns money, which brings in the rules on business and fees. Ask in writing first.
+
+- Running the academy in a relative's name is not a loophole. If you teach, you are teaching; CCS Rule 15 covers business done "directly or indirectly".
+
+- AllCoaching is for when you are free to teach privately: retired, resigned, a private-school teacher whose contract allows it, or with written permission. Yearly Starter ₹6,999 + 10% per sale to begin (+ GST).
+
+
+
+
+
+
+
+## Can a government teacher do paid online coaching?
+
+
+Usually not while you are in service, unless your employer has given you permission in writing. Three sets of rules decide it, and which one applies depends on who employs you.
+
+Who you areRule that decidesWhat the text saysWhat to do
+
+Teacher in a school covered by the RTE Act (classes 1 to 8)RTE Act 2009, Section 28"No teacher shall engage himself or herself in private tuition or private teaching activity."1Do not teach privately for money. Ask your department before any outside teaching, paid or free.
+Central government employeeCCS (Conduct) Rules 1964, Rule 15No trade or business and no other employment "except with the previous sanction of the Government".3Apply for sanction in writing. Start only after a written yes.
+State government teacherYour state's government servants' conduct rules, plus any education department order on private tuitionVaries by stateRead your state's rules and ask your controlling officer in writing.
+Teacher of a central autonomous school bodyThe conduct rules your organisation has adoptedSet by your organisationAsk your office which rules apply to you, then apply in writing.
+
+Read the rules that apply to your post. Your employer's reading decides, not a blog post.
+
+This guide quotes the official text of each rule, explains what it covers and what it leaves unclear, and lists the paths that are open to you: written permission, waiting until you retire or resign, and what you can do in the meantime. It is not legal advice. For your own case, ask your department or a service-law lawyer.
+
+
+
+
+
+
+## What RTE Act Section 28 actually says
+
+
+Section 28 of the Right of Children to Free and Compulsory Education Act, 2009 is one line long: "Prohibition of private tuition by teacher.—No teacher shall engage himself or herself in private tuition or private teaching activity."1
+
+No teacher shall engage himself or herself in private tuition or private teaching activity.
+
+Two definitions in the same Act set its reach:
+
+- Elementary education: section 2(f) defines it as "the education from first class to eighth class".1
+
+- School: section 2(n) defines it as "any recognised school imparting elementary education", and lists four kinds: schools run by the government or a local authority, aided schools, schools of a "specified category" (Kendriya Vidyalaya, Navodaya Vidyalaya, Sainik School and others notified), and unaided schools.1
+
+The Ministry of Education's clarification on the Act gives the reason for Section 28: "This provision will ensure that teachers do not use their position for commercial gain through private tuition, which is a source of harassment to children and parents."2
+
+### What Section 28 leaves unclear
+
+- "Private teaching activity" is not defined in the Act. Whether a paid online course, a test series or a free YouTube channel counts is a question for your state and your employer, not something the text answers by itself.
+
+- The wording does not separate government and private schools. It says "no teacher", and the Act's definition of school includes unaided private schools. How each state applies it is set by the state.
+
+- Section 28 itself names no penalty. Discipline comes through the service rules that apply to you, which is why your employer's reading matters most.
+
+So if you teach classes 1 to 8 in a government school, read Section 28 as a clear "no" to private tuition, and treat anything close to it, including online classes for money, as something to clear in writing first.
+
+
+
+
+
+
+## Central government employees: CCS (Conduct) Rules, Rule 15
+
+
+Rule 15(1) of the Central Civil Services (Conduct) Rules, 1964 says that no Government servant shall, "except with the previous sanction of the Government", "(a) engage directly or indirectly in any trade or business, or (b) negotiate for, or undertake, any other employment".3 A paid online academy is a business, and teaching for a coaching company is other employment, so both need sanction first.
+
+The rules apply, with listed exceptions, "to every person appointed to a civil service or post (including a civilian in Defence Service) in connection with the affairs of the Union" (Rule 1(3)).3 If you are not sure whether that is you, your appointment letter and your office will tell you.
+
+### What you may do without sanction
+
+Rule 15(2) lists work a Government servant may do "without the previous sanction of the Government", including:3
+
+- "(a) undertake honorary work of a social or charitable nature, or"
+
+- "(b) undertake occasional work of a literary, artistic or scientific character".
+
+Read the words closely: honorary means unpaid, and occasional means now and then. A regular paid course or a weekly batch is neither. The same sub-rule adds that the employee "shall discontinue taking part in such activities, if so directed by the Government".3
+
+### Three more lines that matter for online teaching
+
+- Fees: Rule 15(4): "no Government servant may accept any fee for any work done by him for any private or public body or any private person without the sanction of the prescribed authority."3
+
+- Media: Rule 15(1)(f) lists taking part in "a privately produced media programme including video magazine" among the things that need previous sanction, and Rule 8(1) says no Government servant shall, without previous sanction, "own wholly or in part, or conduct or participate in the editing or management of, any newspaper or other periodical publication or electronic media."3 How these apply to a YouTube channel is for your department to decide; ask before you start one.
+
+- Family: Rule 15(3): "Every Government servant shall report to the Government if any member of his family is engaged in a trade or business".3
+
+The copy DoPT publishes is marked "As amended upto 31.12.2014". Later office memoranda can add detail, so ask your office for the current position when you apply.
+
+
+
+
+
+
+## State government teachers: your state's conduct rules decide
+
+
+Most government school teachers are state employees, and their outside work is governed by their state's government servants' conduct rules and by orders of the state education department, not by the central CCS rules. These differ from state to state, so no single answer covers every state.
+
+Where to look:
+
+- your appointment letter and service book, which name the rules you are under;
+
+- your state's government servants' conduct rules, usually on the state personnel or general administration department website;
+
+- any order or circular from your state education department on private tuition by teachers;
+
+- your Block or District Education Officer's office, who can tell you the current position in writing.
+
+If you teach classes 1 to 8, Section 28 of the RTE Act applies in addition to your state's rules. If you teach classes 9 to 12, check whether your state has a separate order that covers you.
+
+
+
+
+
+
+## Can a government teacher start a YouTube channel?
+
+
+Not automatically. A free educational channel can still need permission, and a monetised one earns money, which brings in the rules on business and fees. Ask in writing before you upload.
+
+The reasons, from the texts above:
+
+- for central government employees, Rule 8(1) covers owning or conducting "electronic media" and Rule 15(1)(f) covers "a privately produced media programme including video magazine", both "except with the previous sanction of the Government";3
+
+- ad income or memberships are money from outside work, which Rule 15(1)(a) and 15(4) tie to sanction;3
+
+- for classes 1 to 8, a channel that teaches the syllabus can look like "private teaching activity" under RTE Section 28, which the Act does not define.1
+
+Some departments do allow free educational content with conditions, and some departments ask teachers to make digital content as part of official duty. That is exactly why the answer comes from your office, not from the internet. If you get permission, follow its conditions to the letter: free or paid, monetised or not, no promotion of your own paid classes, no recording in school time, and nothing aimed at your own school's students for money.
+
+
+For later, once you are free to teach privately: scheduling a class on YouTube, the built-in classroom or Zoom. Studio preview · sample data.
+
+
+
+
+
+
+
+## Can my spouse or a relative run the academy in their name?
+
+
+Putting the academy in a relative's name while you do the teaching is not a loophole, and we do not recommend it. If you record the lessons and take the classes, you are the one teaching.
+
+- Rule 15(1)(a) of the CCS (Conduct) Rules bars engaging "directly or indirectly" in trade or business without sanction.3
+
+- Rule 15(3) requires a Government servant to report to the Government if a family member "is engaged in a trade or business".3
+
+- RTE Section 28 is about the teacher's own activity, not whose name is on the bank account.1
+
+A family member can of course run their own academy where they do the teaching. If you are in service and want to help, ask your office first, and report it where your rules say you must.
+
+
+
+
+
+
+## The paths that are open to you
+
+
+There are four honest paths: get written permission, do only what your rules allow without it, wait until you retire or resign, or, if you teach in a private school, check your contract and your state's rules.
+
+### 1. Ask for written permission
+
+Describe exactly what you want to do (free or paid, which platform, how many hours, outside school hours, not your own students) and ask your controlling authority for a written reply. The steps are below.
+
+### 2. Stay inside what your rules allow
+
+For central government employees, Rule 15(2) allows honorary social or charitable work and "occasional work of a literary, artistic or scientific character" without sanction.3 That is narrow. A regular course, a paid batch or a test series is not occasional honorary work.
+
+### 3. Wait until you retire or resign
+
+Once you leave service, the conduct rules of that post stop deciding what you teach, though it is worth checking whether your pension or exit terms say anything about work after leaving. Many teachers use the years before retirement to note down what they would teach: the chapters students struggle with, the questions they ask every year. Planning in your notebook is not teaching anyone. Recording or publishing is what to clear first. When you are free, our guide on how retired teachers can earn online in India shows the next steps.
+
+### 4. Private-school teachers: check, then start
+
+If you teach in a private school, your contract and your state's rules decide. Section 28 of the RTE Act says "no teacher" and the Act's definition of school includes unaided schools, so a teacher of classes 1 to 8 should check this too.1 Where your contract and state allow it, read how a school teacher can build a side income from online coaching, and never coach your own school's current students for private fees.
+
+
+
+
+
+
+## How to ask your department for permission, step by step
+
+
+Write one clear application through the proper channel, describe the activity exactly, and start nothing until you hold a written reply. A verbal "theek hai" from a senior is not permission.
+
+- Find out which rules apply to youCheck your appointment letter and service book: RTE Act Section 28 for classes 1 to 8, the CCS (Conduct) Rules for central government posts, or your state's conduct rules.
+
+- Read the rule text yourselfRead the official text, not a summary. Note the exact words on private tuition, business, other employment, fees and media.
+
+- Write down exactly what you want to doFree or paid, recorded or live, which platform, how many hours a week, outside school hours, which students (never your own school's students for money), and whether there is any income.
+
+- Apply through the proper channelAddress your controlling authority through your head of institution, attach the description, and keep a copy with the date it was received.
+
+- Wait for a written replyStart nothing on a verbal yes. If there is no reply, follow up in writing.
+
+- Follow the conditions and ask again if anything changesKeep the letter safe, stay inside its conditions, and apply again before you add paid classes, ads or a new platform.
+
+
+If the answer is no, the answer is no. Keep the reply, and come back to your plan when you retire, resign or the rules change.
+
+
+
+
+
+
+## Which option fits you
+
+
+Find your situation in the table; the right next step depends on your post, not on how good your teaching is.
+
+Your situationNext stepIs AllCoaching for you now?
+
+Government school teacher, classes 1 to 8, no permissionDo not teach privately for money. Ask in writing if you want to do anything outside school.No. Not while the rules bar it.
+Central government employee who wants to sell a courseApply for previous sanction under Rule 15.Only after a written sanction that covers a paid academy.
+State government teacher who wants a free YouTube channelAsk your controlling officer in writing; follow the conditions.No. A free channel does not need a paid academy.
+Teacher with written permission for a paid courseStay inside the permission: hours, students, platform.Yes, if the permission covers it. Start small, on yearly Starter.
+Retired or resigned government teacherTurn your best subject into a course or a small live batch.Yes. Yearly Starter to begin.
+Private-school teacher whose contract and state allow itStart with a weekend batch or one recorded course.Yes. Yearly Starter to begin.
+
+When in doubt, the written word of your employer decides.
+
+
+
+
+
+
+## Where AllCoaching fits, and where it does not
+
+
+AllCoaching is not the fit while your service rules bar private teaching. We do not check your service rules, we cannot give you permission, and a platform does not change what your rules say. Our answer to a government teacher who asks us about starting is the same as this page: get the written permission first, or wait until you are free.
+
+When you are free to teach privately, after retirement or resignation, as a private-school teacher whose contract allows it, or with written permission that covers a paid academy, AllCoaching gives you your own academy in your own name: a website on your own domain, your own Android app published on your own Play Console account, recorded courses, live classes on YouTube Live, Zoom or the built-in classroom, test series with rank and percentile, and UPI checkout with payouts to your bank on Razorpay's settlement cycle, usually T+2 days.
+
+- Yearly plans (lower fixed fee, small fee per sale): Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
+
+- Monthly plans (0% commission): Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.
+
+- All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. The iOS app is on Growth and Pro, after 30 days.
+
+Most teachers who are just starting after retirement begin on yearly Starter, because the fixed cost is small while sales are small. Illustrative: below about ₹4 lakh of sales a year, yearly Starter usually costs least; above that, a monthly plan usually leaves more. AllCoaching does not bring you students; they come from your name, your former pupils and what you share.
+
+
+When you are free to teach: a course built from modules of videos, PDFs, tests and live classes. Studio preview · sample data.
+
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Private tuition
+Teaching students for a fee outside the school's own classes. RTE Act Section 28 bars it for teachers in schools the Act covers (classes 1 to 8).
+Private teaching activity
+The wider phrase used in RTE Act Section 28 alongside private tuition. The Act does not define it, so its reach is set by states and employers.
+Previous sanction
+Permission from the Government given before an activity starts. CCS (Conduct) Rule 15 requires it for trade, business or other employment by a central government employee.
+Elementary education
+Defined in section 2(f) of the RTE Act as "the education from first class to eighth class".
+Conduct rules
+Rules that govern how a government employee behaves in and outside office, including outside work. Central employees follow the CCS (Conduct) Rules, 1964; state employees follow their state's rules.
+Honorary work
+Unpaid work. CCS (Conduct) Rule 15(2) lets a Government servant undertake honorary work of a social or charitable nature without previous sanction.
+Prescribed authority
+The officer named by the Government to decide a matter. Under CCS (Conduct) Rule 15(4), a fee for work done for others needs this authority's sanction.
+
+
+
+
+
+
+## Frequently asked questions
+
+I am a government primary school teacher. Can I take paid online tuition in the evening?Under Section 28 of the RTE Act, which covers classes 1 to 8, "No teacher shall engage himself or herself in private tuition or private teaching activity." Teaching online for money in the evening is still private tuition, so do not start without written permission from your department. This is not legal advice; your employer's reading of your rules decides.
+
+Can a government teacher start a YouTube channel?Not automatically. A monetised channel earns money, which brings in the rules on business and fees, and for central government employees the CCS (Conduct) Rules also need previous sanction for owning or conducting electronic media and for privately produced media programmes. Some departments allow free educational content with conditions. Ask your office in writing before you upload.
+
+Is a free YouTube channel allowed for a government teacher if I do not monetise it?It may still need permission. For central government employees, Rule 8(1) and Rule 15(1)(f) of the CCS (Conduct) Rules cover electronic media and privately produced media programmes, and for classes 1 to 8 the RTE Act bars private teaching activity, which it does not define. Your department decides, so get a written answer first.
+
+I am a central government employee. Can I sell an online course on weekends?Rule 15(1) of the CCS (Conduct) Rules says no Government servant shall, except with the previous sanction of the Government, engage directly or indirectly in any trade or business or undertake any other employment. Selling a course is a business, so apply for sanction and wait for a written yes. Only honorary work and occasional literary, artistic or scientific work are exempt.
+
+I teach in a state government school. Which rules apply to me?Your state's government servants' conduct rules and any state education department order on private tuition, plus RTE Act Section 28 if you teach classes 1 to 8. The rules vary by state. Your appointment letter, service book and Block or District Education Officer can tell you which ones apply.
+
+Can my wife or brother run the online academy in their name while I teach?This is not a loophole and we do not recommend it. If you record the lessons and take the classes, you are the one teaching. CCS Rule 15 covers business done directly or indirectly, and Rule 15(3) asks a Government servant to report a family member's trade or business.
+
+Can a retired government teacher start an online academy?Yes, once you have left service, the conduct rules of that post stop deciding what you teach, though it is worth checking your pension or exit terms. A retired teacher can sell a recorded course, a small live batch or a test series in their own name. On AllCoaching, most start on yearly Starter at ₹6,999 a year plus 10% per sale (plus GST), after a 7-day free trial with no card.
+
+Does RTE Section 28 apply to private school teachers too?The wording is "No teacher", and the Act's definition of school includes unaided private schools that teach classes 1 to 8. How each state applies it is set by the state, so a private-school teacher should read their contract and their state's rules and ask if unsure. This is not legal advice.
+
+Can AllCoaching tell me if I am allowed to teach online?No. AllCoaching does not check service rules and cannot give permission. Only your employer can. AllCoaching is the right tool once you are free to teach privately: after retirement or resignation, as a private-school teacher whose contract allows it, or with written permission that covers a paid academy.
+
+
+
+
+
+
+## Sources
+
+
+- Government of India, "The Right of Children to Free and Compulsory Education Act, 2009" (last updated 26-7-2021), sections 2(f), 2(n) and 28, published by the Ministry of Education, Department of School Education and Literacy, dsel-education.gov.in (PDF), checked 5 Dec 2026.
+
+- Ministry of Education, Department of School Education and Literacy, "The Right of Children to Free and Compulsory Education Act, 2009: Clarification on Provisions" (section-wise rationale, dated 31 January 2012), dsel-education.gov.in (PDF), checked 5 Dec 2026.
+
+- Department of Personnel and Training, "Central Civil Services (Conduct) Rules, 1964 (Updated)", as amended up to 31.12.2014, rules 1(3), 8 and 15, dopt.gov.in (PDF), checked 5 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. This guide quotes the official text of the RTE Act and the CCS (Conduct) Rules from government websites, checked on 5 Dec 2026. It is not legal advice.
+
+---
+
 # Course Completion Certificate in My Academy Name: Which LMS?
 
 **Source:** https://allcoaching.in/blog/course-completion-certificate-for-online-courses  
@@ -1527,7 +2333,7 @@ Guidelines ke section 6 me saat cheezein hain jo koi coaching center nahi karega
 
 Saath hi website par tutors ki qualification, courses, duration, hostel (agar hai), fees, easy exit policy, refund policy, kitne students ne coaching li aur kitne higher education me admission tak pahunche, yeh sab updated hona chahiye.
 
-Niyam padhaai par rok nahi lagata. Woh jhoothi guarantee, chhupi fees aur bahut chhote bachchon par dabaav par rok lagata hai.
+Niyam padhaai par rok nahi lagata. Woh jhoothi guarantee, chhupi fees aur bahut chhote bachchon par dabaav par rok lagata hai. Sarkari teachers ke liye alag niyam hain: sarkari teacher online coaching kar sakta hai ya nahi dekhiye.
 
 Ads ke liye Central Consumer Protection Authority (CCPA) ki 2024 ki alag guidelines bhi hain jo guaranteed rank aur jhoothe success claims rokti hain; unka detail new coaching rules 2026 (English) me hai.
 
@@ -3427,6 +4233,396 @@ AllCoaching par kaunsa plan meri kamai ke liye sahi hai?Saal ki sales lagbhag �
 Amit Ratan
 Founder & CEO, AllCoaching
 Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Yeh guide AllCoaching ki taraf se hai: plan prices studio ke plan screen se check kiye hain, har kamai ka number udaharan hai, aur bahar ke figures unke source se link hain.
+
+---
+
+# Sarkari Teacher Online Coaching, YouTube Kar Sakta Hai?
+
+**Source:** https://allcoaching.in/blogs/hinglish/sarkari-teacher-online-coaching-kar-sakta-hai  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Kya sarkari teacher online coaching, tuition ya YouTube channel chala sakta hai? RTE Section 28, CCS Rule 15, state niyam aur permission ka sahi tarika.
+
+Amit RatanUpdated 5 Dec 2026 · 17 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+Sarkari teacher naukri me rehte hue paid online coaching, tuition ya apni paid online academy aam taur par tabhi chala sakta hai jab vibhag ne likhit permission di ho. Class 1-8 wale schools ke liye RTE Act ka Section 28 kehta hai: "No teacher shall engage himself or herself in private tuition or private teaching activity."1 Central karmchari ko CCS (Conduct) Rules 1964 ke Rule 15 ke hisaab se kisi bhi business ya doosri naukri se pehle sarkar ki "previous sanction" chahiye,3 aur state ke teachers par apne state ke conduct rules lagte hain, jo har state me alag hain.
+
+Isliye appointment letter me likhe niyam padhiye, vibhag se likhit me poochhiye aur jawab sambhaal kar rakhiye; free YouTube channel ke liye bhi permission lag sakti hai. Jab tak niyam rokte hain, AllCoaching aapke liye nahi hai. Yeh tab ke liye hai jab aap free hon: retirement ya resignation ke baad, private school me jahan contract allow kare, ya likhit permission ke saath, yearly Starter ₹6,999 saal + 10% per sale se (GST alag). Yeh legal advice nahi hai.
+
+
+
+
+
+
+## Key takeaways
+
+
+- RTE Section 28: "No teacher shall engage himself or herself in private tuition or private teaching activity." Act class 1-8 par hai, aur school ki definition me sarkari, aided aur unaided school sab hain.
+
+- CCS Rule 15: central karmchari ko trade, business ya doosri employment se pehle sarkar ki previous sanction chahiye. Sirf honorary samajik kaam aur kabhi-kabhaar ka sahityik, kalaatmak ya vaigyanik kaam bina sanction ke.
+
+- State teacher par state ke niyam: har state alag. Appointment letter, service book aur BEO/DEO office batayenge kaun se niyam lagte hain.
+
+- Free YouTube channel ke liye bhi permission lag sakti hai; monetised channel se kamaai business aur fee wale niyamon me aati hai. Upload se pehle likhit me poochhiye.
+
+- Patni ya bhai ke naam par academy loophole nahi hai. Padhane wale aap hain to kaam aapka hai; CCS Rule 15 "directly or indirectly" business dono rokta hai.
+
+- AllCoaching tab ke liye hai jab aap free hon: retire, resign, private school teacher jahan contract allow kare, ya likhit permission ke saath. Yearly Starter ₹6,999 + 10% per sale se (GST alag).
+
+
+
+
+
+
+
+## Seedha jawab: naukri me rehte hue, bina likhit permission ke nahi
+
+
+Agar aap sarkari teacher hain, to paid online coaching, tuition ya apni paid academy naukri ke dauran tab tak mat shuru kijiye jab tak aapke vibhag ne likhit me permission na di ho. Kaun sa niyam lagega, yeh is par depend karta hai ki aap kis school me aur kis sarkar ke under padhate hain.
+
+- Class 1 se 8 padhate hain (primary / upper primary): RTE Act 2009 ka Section 28 seedha kehta hai ki koi bhi teacher private tuition ya private teaching activity nahi karega.1
+
+- Central government ke karmchari hain: CCS (Conduct) Rules 1964 ka Rule 15 kehta hai ki sarkar ki "previous sanction" (pehle se manzoori) ke bina koi trade, business ya doosri employment nahi.3
+
+- State government ke teacher hain (TGT, PGT, LT grade, lecturer, primary): aapke state ke conduct rules (Hindi me aksar "aacharan niyamavali") aur shiksha vibhag ke orders lagte hain. Yeh har state me alag hain.
+
+- Kisi central autonomous school sangathan me hain: jo conduct rules aapke sangathan ne apnaaye hain, wahi lagenge. Office se likhit me poochhiye.
+
+Is post me har niyam ka asli sarkari text quote kiya gaya hai, saath me yeh bhi ki text kya saaf nahi batata, YouTube channel par kya sochna hai, aur permission maangne ka sahi tarika. Yeh legal advice nahi hai. Aakhri faisla aapke vibhag ka hai.
+
+
+
+
+
+
+## RTE Act Section 28 me asal me kya likha hai?
+
+
+Section 28 sirf ek line ka hai: "Prohibition of private tuition by teacher.—No teacher shall engage himself or herself in private tuition or private teaching activity."1 Matlab: koi bhi teacher khud ko private tuition ya private teaching activity me nahi lagayega.
+
+No teacher shall engage himself or herself in private tuition or private teaching activity.
+
+Isi Act ki do definitions batati hain ki yeh kahan lagta hai:
+
+- Elementary education (section 2(f)): "the education from first class to eighth class", yaani class 1 se 8.1
+
+- School (section 2(n)): koi bhi recognised school jo elementary education deta hai: sarkari ya local body ka school, aided school, "specified category" school (jaise Kendriya Vidyalaya, Navodaya Vidyalaya, Sainik School) aur unaided school.1
+
+Ministry of Education ka clarification iska kaaran batata hai: "This provision will ensure that teachers do not use their position for commercial gain through private tuition, which is a source of harassment to children and parents."2 Seedhe shabdon me: teacher apni post ka faayda private tuition se kamaane me na uthaye.
+
+### Text kya saaf nahi batata
+
+- "Private teaching activity" ki definition Act me nahi hai. Online paid course, test series ya free YouTube channel isme aata hai ya nahi, yeh aapka state aur vibhag tay karta hai.
+
+- Shabd "no teacher" hai, sarkari aur private ka farq text me nahi likha, aur school ki definition me unaided private school bhi shaamil hai. Har state ise kaise lagata hai, woh state tay karta hai.
+
+- Section 28 me khud koi saza nahi likhi. Karyavahi aapke service rules ke through hoti hai, isliye vibhag ki samajh sabse zaroori hai.
+
+
+
+
+
+
+## Sarkari teacher YouTube channel bana sakta hai? Free wala bhi?
+
+
+Apne aap nahi. Free educational channel ke liye bhi permission lagti ho sakti hai, aur monetised channel se paisa aata hai, jo business aur fee wale niyamon me aata hai. Upload se pehle likhit me poochhiye.
+
+Kyon, yeh text se samjhiye:
+
+- Central karmchari: CCS Rule 8(1) kehta hai ki previous sanction ke bina koi Government servant "own wholly or in part, or conduct or participate in the editing or management of, any newspaper or other periodical publication or electronic media" nahi karega, aur Rule 15(1)(f) me "a privately produced media programme including video magazine" bhi sanction wali list me hai.3
+
+- Ad ka paisa, membership, Super Thanks: yeh bahar ke kaam se kamaai hai. CCS Rule 15(4): "no Government servant may accept any fee for any work done by him for any private or public body or any private person without the sanction of the prescribed authority."3
+
+- Class 1-8 ke teacher: syllabus padhane wala channel RTE Section 28 ki "private teaching activity" jaisa dikh sakta hai, jiski definition Act me nahi hai.1
+
+Kuch vibhag free educational content conditions ke saath allow karte hain, aur kai jagah teachers se official kaam ke taur par digital content banwaya bhi jaata hai. Isi wajah se jawab aapke office se aana chahiye, kisi YouTuber ki video se nahi. Permission mile to uski har shart maaniye: free ya paid, monetisation on ya off, apni paid class ka promotion nahi, school time me recording nahi, aur apne school ke bachchon se paise nahi.
+
+Naam chhupa kar ya bina chehre wala channel bhi koi raasta nahi hai. Channel aapka hai to kaam bhi aapka hai, chahe screen par naam ho ya na ho.
+
+
+Baad ke liye, jab aap private padhane ke liye free hon: live classes YouTube Live, Zoom ya built-in classroom par. Studio preview · sample data.
+
+
+
+
+
+
+
+## Central sarkari karmchari: CCS (Conduct) Rule 15 kya kehta hai?
+
+
+Rule 15(1) ke hisaab se koi bhi Government servant, "except with the previous sanction of the Government", "(a) engage directly or indirectly in any trade or business, or (b) negotiate for, or undertake, any other employment" nahi karega.3 Paid online academy business hai, aur kisi coaching company ke liye padhana doosri employment hai. Dono ke liye pehle manzoori chahiye.
+
+Yeh rules (kuch listed exceptions ke saath) "every person appointed to a civil service or post (including a civilian in Defence Service) in connection with the affairs of the Union" par lagte hain (Rule 1(3)).3 Aap is me aate hain ya nahi, yeh aapka appointment letter aur office batayega.
+
+### Bina sanction ke kya kar sakte hain
+
+Rule 15(2) kuch kaam bina previous sanction ke allow karta hai, jaise:3
+
+- "(a) undertake honorary work of a social or charitable nature" (bina paise ka samajik ya charitable kaam)
+
+- "(b) undertake occasional work of a literary, artistic or scientific character" (kabhi-kabhaar ka sahityik, kalaatmak ya vaigyanik kaam)
+
+Shabd dhyaan se padhiye: honorary yaani bina paise, occasional yaani kabhi-kabhaar. Har hafte ka paid batch ya bikne wala course in dono me nahi aata. Aur sarkar kahe to yeh kaam bhi band karna padta hai: "he shall discontinue taking part in such activities, if so directed by the Government".3
+
+DoPT jo copy publish karta hai us par "As amended upto 31.12.2014" likha hai. Baad ke office memorandum aur detail jod sakte hain, isliye apply karte waqt office se current position poochhiye.
+
+
+
+
+
+
+## State government teacher: aapke state ke niyam tay karte hain
+
+
+Zyaadatar sarkari school teacher state ke karmchari hain, aur unke bahar ke kaam par state ke conduct rules aur shiksha vibhag ke orders lagte hain, central CCS rules nahi. Har state ke shabd aur shartein alag hain, isliye ek jawab sab states par fit nahi hota.
+
+Kahan dekhein:
+
+- apna appointment letter aur service book: usme likha hota hai aap kaun se niyamon ke under hain;
+
+- state ke government servants' conduct rules (aacharan niyamavali), aam taur par karmik ya samanya prashasan vibhag ki website par;
+
+- shiksha vibhag ka koi order ya circular jo teachers ki private tuition par ho;
+
+- BEO ya DEO office, jo current position likhit me bata sakta hai.
+
+Class 1-8 padhate hain to state ke niyamon ke saath RTE Section 28 bhi lagega. Class 9-12 padhate hain to dekhiye ki aapke state ka koi alag order aap par lagta hai ya nahi.
+
+
+
+
+
+
+## Paanch galatfehmiyan jo teachers ko mushkil me daal sakti hain
+
+
+Inme se koi bhi tarika niyam ko badalta nahi; agar padhane wale aap hain, to padhana aapka hi maana jaayega.
+
+GalatfehmiSach
+
+"Academy patni ya bhai ke naam par khol dunga, padhaunga main."Yeh loophole nahi hai, aur hum ise recommend nahi karte. CCS Rule 15(1)(a) business ko "directly or indirectly" dono tarah rokta hai, aur Rule 15(3) kehta hai ki family member ke trade ya business ki report sarkar ko deni hai.3
+"Doosre zile ya doosre state ke bachche padhaunga, to chalega."Section 28 me "no teacher" likha hai, bachche kahan ke hain iska farq nahi. Rule 15 bhi business par hai, student ke address par nahi.
+"Free padhaunga, to koi permission nahi chahiye."Zaroori nahi. Free channel ke liye bhi media aur teaching activity wale niyam lag sakte hain. Likhit me poochhiye.
+"Bina chehre ka channel banaunga, kisi ko pata nahi chalega."Pakde jaane ka sawal nahi, niyam ka sawal hai. Channel aapka hai to kaam aapka hai.
+"Sirf notes PDF bechunga, padhaunga nahi."Bechna business hai. CCS Rule 15(1)(a) me trade ya business dono shaamil hain.3
+
+Shak ho to vibhag ka likhit jawab hi aakhri baat hai.
+
+
+
+
+
+
+## Permission kaise maangein: application ka tarika, step by step
+
+
+Proper channel se ek saaf application dijiye, kaam ko bilkul exact likhiye, aur likhit jawab aane tak kuch shuru mat kijiye. Kisi senior ka zubaani "theek hai" permission nahi hai.
+
+- Pata kijiye kaun se niyam lagte hainAppointment letter aur service book dekhiye: class 1-8 ke liye RTE Section 28, central post ke liye CCS (Conduct) Rules, ya state ke conduct rules.
+
+- Niyam ka asli text khud padhiyeSummary nahi, official text padhiye. Private tuition, business, doosri employment, fee aur media par jo shabd hain, note kijiye.
+
+- Kaam bilkul exact likhiyeFree ya paid, recorded ya live, kaun sa platform, hafte me kitne ghante, school time ke baad, kaun se students (apne school ke bachchon se kabhi fees nahi), aur koi kamaai hogi ya nahi.
+
+- Proper channel se application dijiyeHead of institution ke through controlling authority ko application dijiye, aur receiving ki tareekh ke saath copy rakhiye.
+
+- Likhit jawab ka intezaar kijiyeZubaani haan par kuch shuru mat kijiye. Jawab na aaye to likhit me reminder dijiye.
+
+- Shartein maaniye, kuch badle to dobara poochhiyeLetter sambhaal kar rakhiye, uski shartein maaniye, aur paid class, ads ya naya platform jodne se pehle dobara apply kijiye.
+
+
+
+### Application me kya likhein (udaharan ka dhaancha)
+
+Yeh sirf ek udaharan hai; apne vibhag ka format ho to wahi use kijiye.
+
+- Vishay: online shaikshik kaam ke liye anumati hetu.
+
+- Aap kaun hain: naam, pad, school, employee ID.
+
+- Kya karna chahte hain: jaise "class 10 maths ke free video YouTube par" ya "retirement ke baad shuru hone wale course ki taiyaari"; free hai ya paid, monetisation on hoga ya nahi.
+
+- Kab: school time ke baad, hafte me kitne ghante.
+
+- Kaun se students: apne school ke bachchon se koi fees nahi.
+
+- Vinati: kis niyam ke under anumati chahiye, aur likhit jawab ki maang.
+
+Jawab "na" ho to "na" hi maaniye. Letter sambhaal kar rakhiye, aur retirement, resignation ya niyam badalne par apna plan dobara uthaiye.
+
+
+
+
+
+
+## AllCoaching kab aapke kaam ka hai, aur kab nahi
+
+
+Jab tak aapke service rules private padhana rokte hain, AllCoaching aapke liye nahi hai. Hum aapke service rules check nahi karte, permission nahi de sakte, aur koi platform aapke niyam nahi badalta. Koi sarkari teacher humse shuru karne ke baare me poochhe, to hamara jawab wahi hai jo is page par hai: pehle likhit permission, ya free hone tak intezaar.
+
+Aapki situationKya kareinAllCoaching abhi?
+
+Sarkari primary / upper primary teacher, permission nahiPaise ke liye private padhana nahi. Kuch bhi karna ho to likhit me poochhiye.Nahi.
+Central karmchari, course bechna chahte hainRule 15 ke under previous sanction ka application.Sirf likhit sanction ke baad, jo paid academy cover kare.
+State teacher, sirf free YouTube chahiyeControlling officer se likhit me poochhiye, shartein maaniye.Nahi. Free channel ke liye paid academy ki zaroorat nahi.
+Paid course ki likhit permission mil gayiPermission ki shartein: ghante, students, platform.Haan, agar permission isko cover karti hai. Yearly Starter se shuru.
+Retire ho gaye ya resign kar diyaApna sabse strong subject course ya chhote live batch me badaliye.Haan. Yearly Starter se shuru.
+Private school teacher, contract aur state niyam allow karte hainWeekend batch ya ek recorded course se shuru.Haan. Yearly Starter se shuru.
+
+Aakhri faisla aapke employer ke likhit shabdon ka hai.
+
+Jab aap free hon, AllCoaching par aapki apni academy aapke naam se chalti hai: apne domain par website, apne Play Console account par apna Android app, recorded courses, YouTube Live, Zoom ya built-in classroom me live classes, rank aur percentile wali test series, aur UPI checkout jiska paisa Razorpay settlement se (aam taur par T+2 din) aapke bank me aata hai.
+
+- Yearly plans (kam fixed fee, har sale par chhoti fee): Starter ₹6,999 saal + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
+
+- Monthly plans (0% commission): Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 mahina.
+
+- Sab prices + 18% GST; payment gateway charges alag. 7 din free trial, card nahi chahiye. iOS app sirf Growth aur Pro par, 30 din baad.
+
+Udaharan (illustrative): saal ki bikri ₹4 lakh se kam ho to yearly Starter aam taur par sabse kam padta hai; usse zyada ho to monthly plan zyada bachata hai. AllCoaching students laakar nahi deta; students aapke naam, purane shishyon aur aapke share kiye content se aate hain.
+
+
+Jab aap padhane ke liye free hon: students ko aapke naam ki academy, lesson player aur library dikhti hai. Student view · sample data.
+
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+
+
+## Retirement ya resignation se pehle kya taiyaari kar sakte hain?
+
+
+Apni diary me yeh likhna ki aap kya padhayenge, kisi ko padhana nahi hai; record karna, publish karna ya bechna woh kaam hai jo pehle clear karna chahiye.
+
+- Subject aur level chuniye: jaise class 10 maths, TET ki taiyaari, ya Sanskrit vyakaran: jisme aapke purane students sabse zyada atakte the.
+
+- Chapter list aur aam galtiyan likhiye: har saal jo sawal bachche poochhte the, wahi aapke pehle course ke lessons ban sakte hain.
+
+- Apne niyam check kijiye: pension ya exit terms me naukri chhodne ke baad ke kaam par kuch likha hai ya nahi.
+
+- Free hone ke baad: pehle chhota live batch ya ek recorded course, 7 din ke free trial me setup dekh kar.
+
+Aage ka raasta English me retired teachers online kaise kama sakte hain aur Hinglish me online tuition class kaise shuru kare me hai. Private school teacher hain aur niyam allow karte hain, to school teacher ki side income padhiye. Poori English guide: can a government teacher do online coaching.
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Private tuition
+School ki apni class ke bahar fees lekar padhana. RTE Section 28 ise un teachers ke liye rokta hai jo Act ke dayre wale schools (class 1-8) me hain.
+Private teaching activity
+RTE Section 28 me private tuition ke saath likha bada shabd. Act me iski definition nahi hai, isliye iska dayra state aur vibhag tay karte hain.
+Previous sanction
+Kaam shuru hone se pehle sarkar ki manzoori. CCS Rule 15 central karmchari ke trade, business ya doosri employment ke liye ise zaroori banata hai.
+Elementary education
+RTE Act ke section 2(f) me "the education from first class to eighth class", yaani class 1 se 8.
+Conduct rules (aacharan niyamavali)
+Sarkari karmchari ke office ke andar aur bahar ke vyavhaar, bahar ke kaam samet, ke niyam. Central karmchari ke liye CCS (Conduct) Rules 1964, state karmchari ke liye state ke apne niyam.
+Honorary work
+Bina paise ka kaam. CCS Rule 15(2) samajik ya charitable honorary kaam bina previous sanction ke allow karta hai.
+Proper channel
+Application ko apne seedhe adhikari (jaise head of institution) ke through upar bhejna, taaki woh record me rahe aur sahi adhikari tak pahunche.
+
+
+
+
+
+
+## Frequently asked questions
+
+Main sarkari primary teacher hoon. Kya shaam ko online paid tuition le sakta hoon?RTE Act ka Section 28, jo class 1-8 par lagta hai, kehta hai: "No teacher shall engage himself or herself in private tuition or private teaching activity." Shaam ko online paise lekar padhana bhi private tuition hai, isliye vibhag ki likhit permission ke bina shuru mat kijiye. Yeh legal advice nahi hai; aapke niyamon ka matlab vibhag tay karta hai.
+
+क्या सरकारी शिक्षक यूट्यूब चैनल बना सकता है?Apne aap nahi. Monetised channel se paisa aata hai jo business aur fee wale niyamon me aata hai, aur central karmchari ke liye CCS (Conduct) Rules me electronic media aur privately produced media programme ke liye bhi previous sanction chahiye. Kuch vibhag free educational content conditions ke saath allow karte hain. Upload se pehle office se likhit me poochhiye.
+
+Free YouTube channel chalaun, monetisation off rakhun, to bhi permission chahiye?Ho sakta hai. Central karmchari ke liye CCS Rule 8(1) aur Rule 15(1)(f) electronic media aur private media programme ko cover karte hain, aur class 1-8 ke teacher ke liye RTE Act private teaching activity rokta hai, jiski definition Act me nahi hai. Vibhag tay karta hai, isliye pehle likhit jawab lijiye.
+
+Main central government karmchari hoon. Weekend par online course bech sakta hoon?CCS (Conduct) Rules ka Rule 15(1) kehta hai ki sarkar ki previous sanction ke bina koi Government servant directly ya indirectly trade ya business nahi karega, na doosri employment lega. Course bechna business hai, isliye sanction ke liye apply kijiye aur likhit haan ka intezaar kijiye. Sirf honorary kaam aur kabhi-kabhaar ka sahityik, kalaatmak ya vaigyanik kaam chhoot me hai.
+
+State government school me TGT ya PGT hoon. Mujh par kaun se niyam lagte hain?Aapke state ke government servants' conduct rules aur shiksha vibhag ka koi order jo private tuition par ho; class 1-8 padhate hain to RTE Section 28 bhi. Har state ke niyam alag hain. Appointment letter, service book aur BEO ya DEO office batayega kaun se niyam lagte hain.
+
+Patni ke naam par online academy khol dun aur padhaun main, to chalega?Yeh loophole nahi hai aur hum ise recommend nahi karte. Lessons aap record karte hain aur class aap lete hain, to padhane wale aap hain. CCS Rule 15 business ko directly ya indirectly dono tarah rokta hai, aur Rule 15(3) family member ke trade ya business ki report sarkar ko dene ko kehta hai.
+
+Retire hone ke baad sarkari teacher apni online academy khol sakta hai?Haan, naukri chhodne ke baad us post ke conduct rules yeh tay nahi karte ki aap kya padhayenge, par apni pension ya exit terms ek baar check kar lijiye. Retired teacher apne naam se recorded course, chhota live batch ya test series bech sakta hai. AllCoaching par zyaadatar log yearly Starter ₹6,999 saal + 10% per sale (GST alag) se shuru karte hain, 7 din ke free trial ke baad, card ke bina.
+
+Kya AllCoaching bata sakta hai ki mujhe online padhane ki permission hai ya nahi?Nahi. AllCoaching service rules check nahi karta aur permission nahi de sakta; yeh sirf aapka employer de sakta hai. AllCoaching tab sahi tool hai jab aap private padhane ke liye free hon: retirement ya resignation ke baad, private school me jahan contract allow kare, ya likhit permission ke saath jo paid academy ko cover kare.
+
+
+
+
+
+
+## Sources
+
+
+- Government of India, "The Right of Children to Free and Compulsory Education Act, 2009" (last updated 26-7-2021), sections 2(f), 2(n) and 28, published by the Ministry of Education, Department of School Education and Literacy, dsel-education.gov.in (PDF), checked 5 Dec 2026.
+
+- Ministry of Education, Department of School Education and Literacy, "The Right of Children to Free and Compulsory Education Act, 2009: Clarification on Provisions" (section-wise rationale, dated 31 January 2012), dsel-education.gov.in (PDF), checked 5 Dec 2026.
+
+- Department of Personnel and Training, "Central Civil Services (Conduct) Rules, 1964 (Updated)", as amended up to 31.12.2014, rules 1(3), 8 and 15, dopt.gov.in (PDF), checked 5 Dec 2026.
+
+- AllCoaching pricing, allcoaching.in/pricing.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Is guide me RTE Act aur CCS (Conduct) Rules ka text sarkari websites se quote kiya gaya hai, 5 Dec 2026 ko check kiya. Yeh legal advice nahi hai.
 
 ---
 
@@ -9372,7 +10568,7 @@ The question we hear most from educators setting up their academy is "YouTube or
 
 ## Audience size: how many students can join each one?
 
-YouTube Live is a broadcast built for large audiences, which is why it suits free public classes and webinars; Zoom's free Basic plan allows 100 participants per meeting, and so does its Pro plan.5 Zoom's pricing page lists 300 participants on its Business plan and mentions a Large Meeting add-on for bigger groups.
+YouTube Live is a broadcast built for large audiences, which is why it suits free public classes and webinars; Zoom's free Basic plan allows 100 participants per meeting, and so does its Pro plan.5 Zoom's pricing page lists 300 participants on its Business plan and mentions a Large Meeting add-on for bigger groups. A guitar or keyboard teacher has its own needs here: see selling music lessons and live classes online.
 
 Audience also means discovery. A public YouTube live can appear on your channel, in search and in recommendations, so a strong free class can bring students who have never heard of you. A Zoom meeting is invisible to anyone without the link; you bring every participant yourself, usually from a WhatsApp group or Instagram.
 
@@ -21713,7 +22909,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 
 This distinction matters more for board teachers than for anyone else in Indian tutoring, and the reason is scale. You teach a syllabus that millions of students follow simultaneously, which means your explanation of quadratic equations competes with several thousand free explanations of the same thing, many of them produced with budgets you cannot match. A NEET or UPSC mentor sells scarcity of expertise; a CBSE Class 10 Maths teacher cannot, because the expertise is genuinely abundant. What is not abundant is attention, correction and accountability delivered to one specific child through one specific academic year.
 
-Board teachers often voice the same worry: "parents can get all this free on YouTube, so why will they pay me?" The honest answer is that they will not pay you for the thing that is free — and they were never paying for it. They pay for the syllabus finishing on time, for the tests being set and marked, and for someone answerable in March. This guide is about building the business around that, and about what the software has to do to support it.
+Board teachers often voice the same worry: "parents can get all this free on YouTube, so why will they pay me?" The honest answer is that they will not pay you for the thing that is free — and they were never paying for it. They pay for the syllabus finishing on time, for the tests being set and marked, and for someone answerable in March. This guide is about building the business around that, and about what the software has to do to support it. If you teach a small offline batch and parents only want recordings, you may not need an app yet.
 
 
 
@@ -29319,7 +30515,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** How a NEET teacher starts their own app in 2026 to sell biology test series and recorded lectures: why biology is the wedge, and a 7-day free trial to begin.
 
-Amit RatanUpdated 5 Dec 2026 · 18 min read
+Amit RatanUpdated 5 Dec 2026 · 19 min read
 
 
 On this page
@@ -29368,7 +30564,7 @@ A NEET teacher can start their own app to sell biology test series and recorded 
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
-The question most NEET teachers actually ask is a platform question — where do I put my lectures, my tests, my students? — but underneath it is an ownership question, the same one we examined for the giants' faculty seats in the Physics Wallah alternative for educators. Teach inside someone else's brand and your results compound to their name; teach on your own app and every batch, review and topper compounds to yours. The second path no longer needs capital or code. The exam educators we see grow are rarely the ones offering everything; they become the known name for one subject, in one exam, often in one language.
+The question most NEET teachers actually ask is a platform question — where do I put my lectures, my tests, my students? — but underneath it is an ownership question, the same one we examined for the giants' faculty seats in the Physics Wallah alternative for educators. Teach inside someone else's brand and your results compound to their name; teach on your own app and every batch, review and topper compounds to yours. The second path no longer needs capital or code. The exam educators we see grow are rarely the ones offering everything; they become the known name for one subject, in one exam, often in one language. Teaching NEET PG or INI-CET instead? See selling a QBank and test series as NEET PG faculty.
 
 Below: the NEET market, why biology is the natural wedge, what the app must contain, the test series, and the economics of a batch you own.
 
@@ -30013,7 +31209,7 @@ Question educators ask
 
 ### Can I teach for PW and run my own academy at the same time?
 
-It depends on your contract, so read it first. Some teaching agreements include exclusivity or non-compete clauses, and some say who owns the lessons and notes you create. PW does not publish its faculty terms, so we cannot tell you what yours says. If a clause is unclear, ask PW in writing or speak to a lawyer. This guide is not legal advice.
+It depends on your contract, so read it first. Some teaching agreements include exclusivity or non-compete clauses, and some say who owns the lessons and notes you create. PW does not publish its faculty terms, so we cannot tell you what yours says. If a clause is unclear, ask PW in writing or speak to a lawyer. This guide is not legal advice. Our answer for ed-tech faculty starting their own channel or academy lists what to check in your agreement first.
 
 
 
@@ -30926,7 +32122,7 @@ A retired teacher in India can earn a real second income online in 2026 by doing
 
 What made you a good teacher was not the blackboard or the bell; it was judgement earned over years: knowing that this concept always confuses students, that this exam question is really testing that, that a nervous child needs reassurance before rigour. Retirement did not take that. It took the tiring part (travel, standing, the crowd, the timetable), and online teaching lets you keep the valuable half and drop the exhausting half.
 
-This is the retiree's version of the same experience-first start as side income for school teachers and how a homemaker starts teaching online.
+This is the retiree's version of the same experience-first start as side income for school teachers and how a homemaker starts teaching online. If you are still in government service, what the rules say for government teachers explains why many wait until retirement.
 
 
 
@@ -42658,7 +43854,7 @@ The platform pays the institute; how you split income with your teachers stays y
 
 A multi-teacher coaching platform on revenue share is one where an institute runs several teachers under a single branded studio and pays the platform partly or wholly as a share of sales rather than per teacher seat — and for an institute with five or more teachers, the pricing model, not the feature list, is the decision that matters most. Most owners compare dashboards, video players and test engines and find them broadly similar. They are. What differs is how you pay.
 
-At institute scale the platform cost stops being a small fixed line. Whatever the platform charges is applied across your whole faculty and carried through every slow month. A per-seat fee that looks reasonable for one teacher becomes a large controllable expense at five, eight or twelve — especially when some teachers are new and not yet earning.
+At institute scale the platform cost stops being a small fixed line. Whatever the platform charges is applied across your whole faculty and carried through every slow month. A per-seat fee that looks reasonable for one teacher becomes a large controllable expense at five, eight or twelve — especially when some teachers are new and not yet earning. Running two branches under one app? See one app with separate batches and fees per branch.
 
 So the right question is not "which platform has the most features" but "which pricing shape fits our sales and our headcount". This guide lays out the options honestly, how the split actually works, and what to check before you commit — the same discipline behind choosing a zero-commission teaching platform in India, applied to a faculty.
 
@@ -43850,7 +45046,7 @@ An Instagram Reels educator monetization platform is not Instagram itself — it
 
 This matters because the mistake is structural, not tactical. You can post the perfect Reel, go viral, gain ten thousand followers in a week — and still have no clean way to sell them a ₹2,000 course, because Instagram has no course player, no access-controlled lessons, one solitary link in your bio, and no record of who those followers are that you actually keep. The reach is real; the monetization surface underneath it is missing. So educators improvise — selling in DMs, collecting payments by UPI screenshot, sharing a Google Drive link by hand — and call that monetization, when it is really just friction with extra steps.
 
-The honest model separates the two jobs. Instagram is the discovery engine; a platform you own is the monetization engine, and the craft is moving a viewer cleanly from the first to the second. The educators who earn well from social reach are not the ones with the most followers; they built somewhere for that reach to land before they chased the next viral Reel.
+The honest model separates the two jobs. Instagram is the discovery engine; a platform you own is the monetization engine, and the craft is moving a viewer cleanly from the first to the second. The educators who earn well from social reach are not the ones with the most followers; they built somewhere for that reach to land before they chased the next viral Reel. If you already have a large following but few sales, this answer on low course sales walks through the path from reel to paid course.
 
 
 
@@ -44429,7 +45625,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** Best app for state PSC coaching educators (UPPSC, BPSC, RAS) in 2026: choose by vernacular support, a PYQ test-series stack and your plan to reach aspirants, not features.
 
-Amit RatanUpdated 5 Dec 2026 · 16 min read
+Amit RatanUpdated 5 Dec 2026 · 17 min read
 
 
 On this page
@@ -44474,7 +45670,7 @@ No app, ours included, brings aspirants to you. If you need something that costs
 
 For a state-PSC coaching educator, the best app is the one where an aspirant searching for your exam in their language finds you, enrols, and practises on the exact state pattern — not the one with the longest feature list. Most "best app" comparisons line up video hosting, test engines, and live-class tools and declare a winner. But for a UPPSC, BPSC or RAS teacher, those features are table stakes; every serious platform has them. The decisive differences lie elsewhere, and the usual lists never mention them. For a Hindi-medium UPPSC coaching in Prayagraj, see how a Prayagraj UPPSC coaching goes online and which plan fits a five-person team.
 
-This matters because state PSC is not one market — it is dozens. UPPSC in Uttar Pradesh, BPSC in Bihar, RAS through RPSC in Rajasthan, MPPSC, MPSC, TNPSC, WBPSC and more, each with its own syllabus, exam pattern, and dominant study language. A teacher who coaches BPSC mains in Hindi has almost nothing in common, operationally, with a national English-medium UPSC brand — yet most coaching apps are designed for the latter. So the right question is not "which app has the most features", but "which app is built for a state-PSC educator and the aspirants they actually teach". If you sell RAS or REET test series from Jaipur, see which plan suits a Jaipur RAS and REET coaching that sells in bursts before each exam.
+This matters because state PSC is not one market — it is dozens. UPPSC in Uttar Pradesh, BPSC in Bihar, RAS through RPSC in Rajasthan, MPPSC, MPSC, TNPSC, WBPSC and more, each with its own syllabus, exam pattern, and dominant study language. A teacher who coaches BPSC mains in Hindi has almost nothing in common, operationally, with a national English-medium UPSC brand — yet most coaching apps are designed for the latter. So the right question is not "which app has the most features", but "which app is built for a state-PSC educator and the aspirants they actually teach". If you sell RAS or REET test series from Jaipur, see which plan suits a Jaipur RAS and REET coaching that sells in bursts before each exam. Two worked examples: a Marathi-medium MPSC coaching in Pune and a Tamil-medium TNPSC coaching in Chennai.
 
 Which exam and which language you teach predicts whether your aspirants will ever find you. This is the same distribution-first logic behind any honest comparison of the best coaching apps: the tool is rarely the bottleneck; discovery is.
 
@@ -47398,7 +48594,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** A school teacher's most valuable asset is the one skill they rarely monetise beyond a salary.
 
-Amit RatanUpdated 5 Dec 2026 · 14 min read
+Amit RatanUpdated 5 Dec 2026 · 15 min read
 
 
 On this page
@@ -47545,7 +48741,7 @@ Start with whichever you can deliver consistently. If your evenings are unpredic
 
 ## Staying ethical alongside a school job.
 
-This is the section most "side hustle" pitches skip, and it matters most. A side income is only worth it if it does not put your main job or your integrity at risk. Three honest rules: first, check your employment terms. Many private-school contracts permit outside teaching, but some government-school service rules restrict private tuition — read your own contract and service rules before you start, and when in doubt, ask.
+This is the section most "side hustle" pitches skip, and it matters most. A side income is only worth it if it does not put your main job or your integrity at risk. Three honest rules: first, check your employment terms. Many private-school contracts permit outside teaching, but some government-school service rules restrict private tuition — read your own contract and service rules before you start, and when in doubt, ask. If you teach in a government school, first read what RTE Section 28 and the conduct rules say for government teachers.
 
 Second, do not coach your own school's current students for private fees — it creates a conflict of interest and can breach school policy. Teach students beyond your school: other schools, other cities, a broader exam audience. Third, keep your side brand separate from your school identity, and keep your school hours fully committed to your school.
 
@@ -48396,7 +49592,7 @@ Agar aap abhi ghar par bachche bulaakar ya unke ghar jaakar home tuition padhate
 
 - Fees: payment event hi access event ban jaata hai. Student ya parent pay karta hai to batch ka access turant milta hai, validity khatm hote hi apne aap band, har mahine fees yaad dilaane ki zaroorat nahi.
 
-Shift risky nahi hai, kyunki yeh aapki offline tuition ko replace nahi, expand karta hai. Sabse aasaan pehla online batch aapke existing offline students hain: unhe app par shift kijiye, phir naye students jodiye jo pehle distance ki wajah se nahi aa paate the. Bahut tutors shuruaat me offline aur online dono saath chalaate hain, phir dheere dheere online par zyada focus karte hain. Apni local pehchaan online kaise le jaayein, yeh local tuition teacher ki online presence wale guide me hai.
+Shift risky nahi hai, kyunki yeh aapki offline tuition ko replace nahi, expand karta hai. Sabse aasaan pehla online batch aapke existing offline students hain: unhe app par shift kijiye, phir naye students jodiye jo pehle distance ki wajah se nahi aa paate the. Bahut tutors shuruaat me offline aur online dono saath chalaate hain, phir dheere dheere online par zyada focus karte hain. Apni local pehchaan online kaise le jaayein, yeh local tuition teacher ki online presence wale guide me hai. Agar aap sarkari teacher hain, to pehle sarkari teacher online coaching kar sakta hai ya nahi padhiye.
 
 
 Question Often Asked
@@ -58285,7 +59481,7 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Summary:** Build interactive online mock tests students actually finish: auto-grading, all-India ranks, live analytics and leaderboards in your own studio.
 
-Amit RatanUpdated 5 Dec 2026 · 24 min read
+Amit RatanUpdated 5 Dec 2026 · 25 min read
 
 
 On this page
@@ -58329,7 +59525,7 @@ Most educators starting a series pick yearly Starter at ₹6,999 a year plus 10%
 ## What an Interactive Mock Test Actually Is
 
 
-When a mock test series stops being attempted, usually around the second or third paper, most educators assume the questions are the problem. Usually they are not. The problem is the stretch between "test published" and "student finished, scored and learned from it": a static, slow, manual process that does not hold a student's attention.
+When a mock test series stops being attempted, usually around the second or third paper, most educators assume the questions are the problem. Usually they are not. The problem is the stretch between "test published" and "student finished, scored and learned from it": a static, slow, manual process that does not hold a student's attention. For a Class 6–8 Olympiad or foundation batch, see which test settings and plan fit.
 
 This guide is the end-to-end playbook for creating interactive online mock tests: the blueprint, the authoring workflow, where AI helps, the analytics, and the mistakes to avoid, so that testing becomes a loop from blueprint → question → attempt → score → rank → remediation → repeat.
 
@@ -59889,7 +61085,7 @@ The Constitution of India recognises 22 scheduled languages[1] under the Eighth 
 
 The exam-prep numbers tell a more layered story. NEET (UG) 2024 was offered in 13 languages: of roughly 24 lakh candidates, the largest share — about 18.92 lakh wrote in English, and around 3.57 lakh in Hindi[4], with Bengali, Tamil, Telugu, Gujarati, Marathi, Assamese, Odia, Kannada, and Urdu making up the remaining mediums. UPSC offers all 22 scheduled languages plus English for Mains guide. SSC offers 13 regional languages. CBSE and ICSE permit regional-language answer scripts at multiple grades. State boards default to their state language — Maharashtra to Marathi, Tamil Nadu to Tamil, Karnataka to Kannada, West Bengal to Bengali. The demand-side for regional-language exam-prep content is structurally enormous, yet the supply side — the educators producing online content — is heavily concentrated in English and Hinglish.
 
-The supply gap is the opportunity. Tamil-medium NEET biology, Telugu-medium SSC reasoning, Marathi-medium CA foundation, Bengali-medium JEE chemistry, Gujarati-medium UPSC general studies — search for any of them and you will find far fewer online courses than in English. A regional-language educator entering these categories in 2026 faces less competition density and more language-aligned student preference than an English-medium educator in the same vertical — which is exactly why the how to get first 500 students for coaching app problem is structurally easier in an underserved regional vertical than in the crowded English one.
+The supply gap is the opportunity. Tamil-medium NEET biology, Telugu-medium SSC reasoning, Marathi-medium CA foundation, Bengali-medium JEE chemistry, Gujarati-medium UPSC general studies — search for any of them and you will find far fewer online courses than in English. A regional-language educator entering these categories in 2026 faces less competition density and more language-aligned student preference than an English-medium educator in the same vertical — which is exactly why the how to get first 500 students for coaching app problem is structurally easier in an underserved regional vertical than in the crowded English one. For a worked plan, see a Tamil-medium TNPSC coaching in Chennai.
 
 
 
@@ -62144,7 +63340,7 @@ General comparison. Individual vendors and agencies differ, so check each writte
 
 ### Custom development
 
-An agency designs and builds Android and iOS apps, an admin panel, a backend and usually a website. You pay for the build, then for hosting, fixes and the updates Google and Apple require each year. In return, you get features no ready-made product offers. Ask in writing who owns the code and store listings after you pay.
+An agency designs and builds Android and iOS apps, an admin panel, a backend and usually a website. You pay for the build, then for hosting, fixes and the updates Google and Apple require each year. In return, you get features no ready-made product offers. Ask in writing who owns the code and store listings after you pay. For one coaching worked through both routes, see hire an app development company or use a ready LMS.
 
 
 
@@ -63209,7 +64405,7 @@ AllCoaching does not file your GST, write your refund policy or give legal advic
 
 ## The 11 laws — at a glance.
 
-Use this table as your reference card. Each row tells you the law, what it controls, and the worst-case penalty for ignoring it. The rest of the guide expands each one in plain English.
+Use this table as your reference card. Each row tells you the law, what it controls, and the worst-case penalty for ignoring it. The rest of the guide expands each one in plain English. Government teachers have one more rule to check before any of these: see can a government teacher do online coaching.
 
 
 
@@ -65038,7 +66234,7 @@ A common free stack is OpenBoard for handwriting + OBS Studio for recording + Ca
 
 ## Category 1 — Free Desktop Screen Recording Tools
 
-Most lecture production happens on a desktop: slides, document walkthroughs, software demos and whiteboard captures from a tablet. These five options run from one-click simple to broadcast-grade.
+Most lecture production happens on a desktop: slides, document walkthroughs, software demos and whiteboard captures from a tablet. These five options run from one-click simple to broadcast-grade. If your lessons are software demos (Excel, Tally, coding or AutoCAD), our guide to the best screen recorder for software tutorials covers cursor highlighting, zoom, keystrokes and export settings.
 
 
 Tool 1 · Most Powerful Free Option
@@ -68982,7 +70178,7 @@ Every UPI or card payment passes through a gateway with its own fee. Razorpay's 
 
 ### 3. A fee on every sale
 
-Exly Starter and TagMango Basic take 10%, Teachable Starter 7.5%. AllCoaching takes 0% on every monthly plan and 10%, 7.5% or 5% on its yearly plans. A percentage costs little at small sales and grows with you: 10% of ₹10 lakh is ₹1 lakh a year. Already paying a cut on every sale? See how an educator keeps 100% of course sales on a monthly 0% plan.
+Exly Starter and TagMango Basic take 10%, Teachable Starter 7.5%. AllCoaching takes 0% on every monthly plan and 10%, 7.5% or 5% on its yearly plans. A percentage costs little at small sales and grows with you: 10% of ₹10 lakh is ₹1 lakh a year. Already paying a cut on every sale? See how an educator keeps 100% of course sales on a monthly 0% plan. If your budget is under ₹10,000 a year, see what that buys once GST is added.
 
 
 

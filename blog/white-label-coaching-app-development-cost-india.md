@@ -52,7 +52,7 @@ The three routes compared on upfront cost, yearly cost, changes and ownership.
 
 ### Custom development
 
-An agency designs and builds Android and iOS apps, an admin panel, a backend and usually a website. You pay for the build, then for hosting, fixes and the updates Google and Apple require each year. In return, you get features no ready-made product offers. Ask in writing who owns the code and store listings after you pay.
+An agency designs and builds Android and iOS apps, an admin panel, a backend and usually a website. You pay for the build, then for hosting, fixes and the updates Google and Apple require each year. In return, you get features no ready-made product offers. Ask in writing who owns the code and store listings after you pay. For one coaching worked through both routes, see [hire an app development company or use a ready LMS](https://allcoaching.in/answers/hire-app-development-company-or-ready-lms).
 
 ### White-label vendor
 

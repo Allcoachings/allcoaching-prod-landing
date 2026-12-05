@@ -1,0 +1,285 @@
+{
+ "slug": "best-screen-recorder-for-software-tutorials",
+ "dir": "blog",
+ "lang": "en-IN",
+ "title": "Best Screen Recorder for Software Tutorials (India, 2026)",
+ "description": "Best screen recorder for software tutorials on Excel, Tally, coding or AutoCAD: OBS, ShareX, Camtasia, Loom and more, with free limits checked 5 Dec 2026.",
+ "keywords": [
+  "screen recorder for software tutorials",
+  "best screen recording software for tutorials",
+  "best screen recorder for tutorials",
+  "screen recorder for excel tutorials",
+  "how to record tally tutorial",
+  "screen recorder for coding tutorials",
+  "OBS Studio for tutorials",
+  "Camtasia alternative free",
+  "screen recorder with cursor highlight",
+  "screen recorder with keystroke display",
+  "record system audio and mic",
+  "sell software tutorials online india"
+ ],
+ "h1": "Best Screen Recorder for<br/>\n      Software Tutorials <em>(2026)</em>",
+ "dek": "For Excel, Tally, coding, Photoshop and AutoCAD lessons: what the recorder must do, seven tools compared with official limits, settings for readable text, export size, and where to sell the course.",
+ "category": "EdTech Tools",
+ "date_published": "2026-12-05",
+ "date_modified": "2026-12-05",
+ "checked": "5 Dec 2026",
+ "cover_v": "20261205",
+ "cover_alt": "Best screen recorder for software tutorials: cover with the AllCoaching studio video library and a lesson playing in the student app",
+ "audience": "Indian educators who teach software (Excel, Tally, coding, Photoshop, AutoCAD) and want to record and sell screen-recorded tutorials",
+ "author_note": "This guide is written from AllCoaching's side. Every tool limit and price is taken from the vendor's official page on 5 Dec 2026 and linked below; our own plan prices are checked against the studio plan screen.",
+ "intro": [
+  "For most Indian educators recording software tutorials (Excel, TallyPrime, Python, Photoshop, AutoCAD), the best screen recorder to start with is <strong>OBS Studio</strong>: it is free and open source, runs on Windows, macOS and Linux, and keeps your microphone and computer sound as separate sources<sup><a href=\"#ref-1\">1</a></sup>. If you want cursor effects, zoom on small menus and keystroke labels in one app, <strong>Camtasia</strong> does all three, at US$179.88 a year list price for Essentials (checked 5 Dec 2026)<sup><a href=\"#ref-9\">9</a></sup>. For quick region clips, ShareX or the Windows Snipping Tool are enough; on a Mac, Shift-Command-5 with Show Mouse Clicks is a good start<sup><a href=\"#ref-5\">5</a></sup>.",
+  "If you want to sell those tutorials rather than post them free, host them on your own academy. On AllCoaching they play in a DRM player with each student's name as a watermark, on your website and your own Android app. A solo educator starting out usually fits yearly Starter, ₹6,999 a year plus 10% per sale (plus GST). If you only publish free videos on YouTube, you do not need it."
+ ],
+ "takeaways": [
+  "<strong>A software tutorial is not a lecture.</strong> Students copy your clicks, so the recorder must show the cursor, small menus and shortcuts clearly, not just your voice and slides.",
+  "<strong>OBS Studio is the free default</strong> (Windows, macOS, Linux, open source)<sup><a href=\"#ref-1\">1</a></sup>. <strong>Camtasia</strong> is the paid all-in-one for cursor effects, zoom animations and keystroke callouts<sup><a href=\"#ref-8\">8</a></sup><sup><a href=\"#ref-10\">10</a></sup>.",
+  "<strong>Free plans have limits that matter for tutorials.</strong> Loom Starter caps screen recordings at 5 minutes and 720p<sup><a href=\"#ref-6\">6</a></sup>; ScreenPal free records up to 15 minutes and leaves out system audio<sup><a href=\"#ref-7\">7</a></sup> (both checked 5 Dec 2026).",
+  "<strong>Readability beats resolution.</strong> Record at 1080p, but enlarge the software first: zoom Excel to 125–150%, use an 18–20 pt code font, and keep one task per video.",
+  "<strong>Export MP4 (H.264) at 1080p.</strong> YouTube's recommended 1080p bitrate of 8 Mbps works out to about 3.6 GB an hour; screen recordings are usually smaller<sup><a href=\"#ref-11\">11</a></sup>.",
+  "<strong>To sell, host on your own academy</strong> with DRM and student-name watermarks. Start on yearly Starter (₹6,999 + 10% per sale); move to a monthly plan at 0% commission once sales pass about ₹4 lakh a year. Prices exclude GST."
+ ],
+ "sections": [
+  {
+   "id": "quick-answer",
+   "h2": "Which screen recorder should you use for software tutorials?",
+   "toc": "Quick answer: which recorder",
+   "html": "<p><strong>Pick by the job, not the brand: OBS Studio if you want free and full control, Camtasia if you want click effects, zoom and keystrokes without extra work, and your computer's built-in recorder for short clips.</strong> The table below is the short version for the most common situations of an Indian educator teaching software.</p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Your situation</th><th>Pick</th><th>Why</th></tr></thead>\n<tbody>\n<tr><td>Excel or Tally course on a Windows laptop, nothing to spend</td><td>OBS Studio</td><td>Free and open source; window capture, webcam and a per-source audio mixer<sup><a href=\"#ref-1\">1</a></sup></td></tr>\n<tr><td>Quick 1–3 minute fixes (\"how to unhide columns\") on Windows</td><td>ShareX or Snipping Tool</td><td>Region capture in a few clicks; Snipping Tool opens the clip in Clipchamp to trim<sup><a href=\"#ref-2\">2</a></sup><sup><a href=\"#ref-3\">3</a></sup></td></tr>\n<tr><td>Teaching on a MacBook (coding, Photoshop, Final Cut)</td><td>Shift-Command-5 or QuickTime</td><td>Built in; records a selected area and can show mouse clicks<sup><a href=\"#ref-5\">5</a></sup></td></tr>\n<tr><td>Paid course where every click and shortcut must be visible</td><td>Camtasia</td><td>Cursor effects, zoom animations and keystroke callouts in one editor<sup><a href=\"#ref-8\">8</a></sup><sup><a href=\"#ref-10\">10</a></sup></td></tr>\n<tr><td>Short doubt replies sent as a link</td><td>Loom</td><td>Fast sharing; free Starter is 5 minutes per recording and up to 720p<sup><a href=\"#ref-6\">6</a></sup></td></tr>\n</tbody>\n<caption>Free limits and prices from each vendor's official page, checked 5 Dec 2026. They change; check before you commit.</caption>\n</table>\n</div>\n<p>If your lessons are mostly slides, a whiteboard or a talking head rather than software, read our guide to <a href=\"/blog/best-free-tools-for-teachers-to-record-lectures\">free tools for teachers to record lectures</a> instead. This post is only about recording software on screen.</p>"
+  },
+  {
+   "id": "what-matters",
+   "h2": "What a software tutorial recorder must do (that a lecture recorder does not)",
+   "toc": "Seven features that matter",
+   "html": "<p><strong>In a software tutorial the student is copying your hands, so the recorder must make the cursor, small text, shortcuts and sound easy to follow.</strong> A lecture can survive a slightly soft picture. An Excel tutorial where the student cannot read the formula bar cannot.</p>\n<h3>The seven checks</h3>\n<ol>\n<li><strong>Region or window capture.</strong> Record only the software window, not your whole desktop with WhatsApp popping up. OBS, ShareX, Snipping Tool and the Mac toolbar all let you choose an area or window<sup><a href=\"#ref-1\">1</a></sup><sup><a href=\"#ref-2\">2</a></sup><sup><a href=\"#ref-3\">3</a></sup><sup><a href=\"#ref-5\">5</a></sup>.</li>\n<li><strong>A visible cursor and clicks.</strong> A small arrow on a 15-inch screen disappears on a phone. The Mac's Show Mouse Clicks puts a black circle around the pointer on each click<sup><a href=\"#ref-5\">5</a></sup>; Camtasia lets you smooth, resize or reposition the cursor after recording<sup><a href=\"#ref-8\">8</a></sup>.</li>\n<li><strong>Zoom on the area you are working in.</strong> Ribbon buttons, Tally menus and Photoshop panels are tiny. Camtasia adds zoom animations \"to draw attention to key actions\"<sup><a href=\"#ref-10\">10</a></sup>; with free tools, enlarge the software before you record (see below) or zoom in your editor.</li>\n<li><strong>Shortcuts shown on screen.</strong> TallyPrime, VS Code and Photoshop are full of shortcuts. Camtasia has keystroke callouts<sup><a href=\"#ref-10\">10</a></sup>. The official pages of the free tools above do not list a keystroke display, so say each shortcut aloud and add a text label while editing.</li>\n<li><strong>Mic and system audio on separate tracks.</strong> You rarely need the computer's sound in an Excel lesson, but you do for a music software or video editing course. OBS has a mixer with noise suppression per source<sup><a href=\"#ref-1\">1</a></sup>; Camtasia records system audio and mic as independent layers<sup><a href=\"#ref-8\">8</a></sup>. ScreenPal's free plan does not record system audio<sup><a href=\"#ref-7\">7</a></sup>.</li>\n<li><strong>Clean 1080p (and 4K only where detail needs it).</strong> 1080p is enough for most software. Loom's free 720p<sup><a href=\"#ref-6\">6</a></sup> is fine for a doubt reply, soft for a paid AutoCAD lesson.</li>\n<li><strong>Easy cuts and a sensible export.</strong> You will fumble a click in every take. You need a quick trim (ShareX has a video trimmer<sup><a href=\"#ref-2\">2</a></sup>; Snipping Tool sends clips to Clipchamp<sup><a href=\"#ref-3\">3</a></sup>) and an MP4 export that is not 10 GB for 20 minutes.</li>\n</ol>\n{{q:Is a free screen recorder good enough for a paid software course?|Yes, for most courses. OBS Studio or the Mac toolbar record clean 1080p. What a paid tool like Camtasia saves you is editing time on cursor effects, zoom and keystroke labels. Start free; pay only when editing becomes the bottleneck.}}"
+  },
+  {
+   "id": "tools",
+   "h2": "Screen recorders for tutorials compared (checked 5 Dec 2026)",
+   "toc": "Seven tools compared",
+   "html": "<p><strong>Seven tools cover almost every Indian educator: three free desktop recorders, two built-in options, and two paid apps.</strong> Every limit and price below comes from the vendor's own page, checked on 5 Dec 2026. Where the page did not say, we left it out.</p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Tool</th><th>Runs on</th><th>Price or free limit (official page)</th><th>Good for tutorials</th><th>Watch out</th></tr></thead>\n<tbody>\n<tr><td>OBS Studio<sup><a href=\"#ref-1\">1</a></sup></td><td>Windows 10/11, macOS 13+, Linux</td><td>Free, open source</td><td>Window capture, webcam, audio mixer with noise suppression</td><td>Takes an evening to learn; no click zoom or keystroke display listed</td></tr>\n<tr><td>ShareX<sup><a href=\"#ref-2\">2</a></sup></td><td>Windows</td><td>Free, open source, no account</td><td>Screen recording and GIF, region capture, video trimmer</td><td>Windows only; plain interface</td></tr>\n<tr><td>Snipping Tool + Clipchamp<sup><a href=\"#ref-3\">3</a></sup><sup><a href=\"#ref-4\">4</a></sup></td><td>Windows 11</td><td>Built in; Clipchamp free exports up to 1080p, no watermark</td><td>Windows + Shift + R, draw a box, Edit in Clipchamp</td><td>4K export is on Clipchamp premium; test audio before a long take</td></tr>\n<tr><td>Mac toolbar / QuickTime<sup><a href=\"#ref-5\">5</a></sup></td><td>macOS</td><td>Built in</td><td>Selected area, Show Mouse Clicks, microphone choice</td><td>Apple's guide lists a microphone option only</td></tr>\n<tr><td>Loom<sup><a href=\"#ref-6\">6</a></sup></td><td>Browser and desktop</td><td>Free: 25 videos, 5 min per recording, up to 720p. Business US$18 per user a month</td><td>Instant share link</td><td>720p and 5 minutes are tight for paid lessons</td></tr>\n<tr><td>ScreenPal<sup><a href=\"#ref-7\">7</a></sup></td><td>Desktop and browser</td><td>Free: up to 15 min per recording, no system audio. SOLO Deluxe US$4 a month, billed yearly (list)</td><td>Simple recorder with basic editing</td><td>No computer sound on the free plan</td></tr>\n<tr><td>Camtasia<sup><a href=\"#ref-8\">8</a></sup><sup><a href=\"#ref-9\">9</a></sup></td><td>Desktop</td><td>Essentials US$179.88, Create US$249, Pro US$599 a year (list; lower first-year offers; free trial)</td><td>Cursor effects, zoom animations, keystroke callouts, separate audio layers</td><td>Paid, priced in US$</td></tr>\n</tbody>\n<caption>Prices are the vendors' own figures in US$ before any Indian taxes. ScreenPal showed a sale price on the day we checked.</caption>\n</table>\n</div>\n<h3>OBS Studio: the free default</h3>\n<p>OBS describes itself as \"free and open source software for video recording and live streaming\"<sup><a href=\"#ref-1\">1</a></sup>. For a tutorial, make one scene with a Window Capture of Excel or your code editor, add your mic, and optionally a small webcam in a corner. Its mixer lets you add noise suppression to the mic only<sup><a href=\"#ref-1\">1</a></sup>, which matters in a house near a busy road. What OBS does not do on its own is make the cursor bigger or zoom on clicks; you do that by enlarging the software and zooming in an editor.</p>\n<h3>ShareX and Snipping Tool: quick Windows clips</h3>\n<p>ShareX is free, open source and needs no account<sup><a href=\"#ref-2\">2</a></sup>. Its capture menu has screen recording, GIF recording and region capture, plus a video trimmer<sup><a href=\"#ref-2\">2</a></sup>. GIFs are handy for one-step answers like \"where is Remove Duplicates\" on a course page. Windows 11's Snipping Tool records a box you draw (Windows logo key + Shift + R) and opens the result in Clipchamp to trim<sup><a href=\"#ref-3\">3</a></sup>; Clipchamp's free plan exports up to 1080p without a watermark<sup><a href=\"#ref-4\">4</a></sup>.</p>\n<h3>Mac: Shift-Command-5 and QuickTime</h3>\n<p>Press Shift-Command-5, choose the whole screen, a window or a selected area, then open Options to pick a microphone and turn on Show Mouse Clicks<sup><a href=\"#ref-5\">5</a></sup>. QuickTime Player (File &gt; New Screen Recording) does the same<sup><a href=\"#ref-5\">5</a></sup>. For coding and design tutorials on a MacBook, this is enough for your first course.</p>\n<h3>Loom and ScreenPal: quick, but mind the caps</h3>\n<p>Loom is the fastest way to send a recorded answer as a link. Its free Starter plan allows 25 videos, 5 minutes per screen recording and up to 720p<sup><a href=\"#ref-6\">6</a></sup>, so treat it as a doubt-reply tool, not a course recorder. ScreenPal's free plan records up to 15 minutes at a time but does not record system audio<sup><a href=\"#ref-7\">7</a></sup>.</p>\n<h3>Camtasia: when editing time is the problem</h3>\n<p>Camtasia records screen, camera, system audio and microphone \"as independent data layers\" and lets you smooth, resize or reposition the cursor after recording<sup><a href=\"#ref-8\">8</a></sup>. It adds zoom animations and keystroke callouts in the editor<sup><a href=\"#ref-10\">10</a></sup>. The list prices are US$179.88 (Essentials), US$249 (Create) and US$599 (Pro) a year, with lower first-year offers and free trials<sup><a href=\"#ref-9\">9</a></sup>. It earns its cost if you publish many hours of Tally or AutoCAD lessons where every shortcut must be on screen.</p>"
+  },
+  {
+   "id": "settings",
+   "h2": "Settings that make Excel, Tally and code readable on a phone",
+   "toc": "Readable settings",
+   "html": "<p><strong>Most of your students will watch on a phone, so enlarge the software, record 1080p, and remove everything that is not the lesson.</strong> These settings matter more than which recorder you pick.</p>\n<ul>\n<li><strong>Resolution:</strong> set the screen or the recorded window to 1920 × 1080 (16:9). A 4K desktop recorded at full size makes Excel cells tiny once it is shrunk to a phone.</li>\n<li><strong>Enlarge the software, not the video:</strong> Excel zoom 125–150%, code editor font 18–20 pt, terminal font the same, Windows display scaling at 125% if text is still small.</li>\n<li><strong>Frame rate:</strong> 30 fps is plenty for menus and typing. Software tutorials rarely need 60.</li>\n<li><strong>Clean screen:</strong> turn on Do Not Disturb, close WhatsApp desktop and email, hide bookmarks and personal tabs.</li>\n<li><strong>Dummy data only:</strong> record Tally with a sample company and Excel with made-up names. Never show a client's GSTIN, PAN, bank details or a student's phone number.</li>\n<li><strong>Audio:</strong> a wired lapel or USB mic close to your mouth; record the mic on its own track; add computer sound only when the software makes sound that matters. Our <a href=\"/blog/budget-home-studio-setup-for-online-teaching\">home studio setup guide</a> covers mics and light.</li>\n</ul>\n<h3>Tips by software</h3>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Software</th><th>What students miss</th><th>Fix while recording</th></tr></thead>\n<tbody>\n<tr><td>Excel / Google Sheets</td><td>The formula bar and the selected cell</td><td>Zoom 130%, keep the formula bar visible, say every shortcut aloud</td></tr>\n<tr><td>TallyPrime</td><td>Keyboard shortcuts, because Tally is keyboard-led</td><td>Speak each key; add keystroke labels in editing; use a sample company</td></tr>\n<tr><td>Python, Java, web development</td><td>Small code and terminal output</td><td>18–20 pt font, high-contrast theme, one function per video</td></tr>\n<tr><td>Photoshop / Canva</td><td>Which panel or tool you clicked</td><td>Hide unused panels; zoom on the tool panel in editing</td></tr>\n<tr><td>AutoCAD / design software</td><td>Thin lines and the command line</td><td>Keep the command line visible; consider 4K for fine detail</td></tr>\n</tbody>\n<caption>General recording practice, not vendor claims.</caption>\n</table>\n</div>\n<p>Teaching without a webcam is common in software courses, and it works. If you want to stay off camera completely, see <a href=\"/blog/how-to-teach-online-without-showing-your-face-india\">how to teach online without showing your face</a>.</p>"
+  },
+  {
+   "id": "how-to",
+   "h2": "How to record a software tutorial, step by step",
+   "toc": "Step by step",
+   "html": "<p><strong>Record one task per video, enlarged and clean, then cut the mistakes and export a 1080p MP4.</strong> The seven steps below take a first lesson from blank screen to upload.</p>\n{{steps}}\n<p>Plan short lessons. \"VLOOKUP with an exact match\" is one video; \"Excel complete course\" is a module of twenty. Short lessons are easier to re-record when the software updates its menus.</p>"
+  },
+  {
+   "id": "edit-export",
+   "h2": "Editing cuts and export size for upload",
+   "toc": "Editing and export size",
+   "html": "<p><strong>Cut silences and wrong clicks, add a zoom or label where the action is small, and export MP4 (H.264) at 1080p.</strong> That is YouTube's recommended container and codec, and most course platforms accept it<sup><a href=\"#ref-11\">11</a></sup>.</p>\n<h3>What to cut</h3>\n<p>Remove the first seconds while you start the recorder, long pauses while a file loads, and any wrong click you corrected. Keep a correction if it teaches something (\"if you see #N/A here, it means…\"). Free editors such as Clipchamp handle these cuts<sup><a href=\"#ref-4\">4</a></sup>.</p>\n<h3>How big will the files be?</h3>\n<p>File size is roughly bitrate × time. YouTube recommends 8 Mbps for 1080p and 35–45 Mbps for 4K at standard frame rates<sup><a href=\"#ref-11\">11</a></sup>. At those rates:</p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Export</th><th>Bitrate (YouTube recommendation)</th><th>Per hour</th><th>40-hour course</th></tr></thead>\n<tbody>\n<tr><td>1080p, 30 fps</td><td>8 Mbps</td><td>about 3.6 GB</td><td>about 144 GB</td></tr>\n<tr><td>4K, 30 fps</td><td>35–45 Mbps</td><td>about 16–20 GB</td><td>about 630–810 GB</td></tr>\n</tbody>\n<caption>Illustrative upper estimates. Screen recordings are usually smaller because most of the screen does not change. Your exported folder size is the real number.</caption>\n</table>\n</div>\n<p>So a 40-hour Excel or Tally course at 1080p sits well inside 512 GB of storage, and only 4K libraries need the larger plans. More on sizing a library in our guide to <a href=\"/blog/video-hosting-for-coaching-recorded-lectures\">video hosting for recorded lectures</a>.</p>"
+  },
+  {
+   "id": "host-sell",
+   "h2": "Where to host and sell your software tutorials",
+   "toc": "Host and sell tutorials",
+   "html": "<p><strong>Post a few free lessons on YouTube to be found, and put the paid course on your own academy, where only enrolled students can play it.</strong> An unlisted YouTube link or a Google Drive folder can be forwarded to anyone; a course on your own academy plays only after login and payment.</p>\n<p>On AllCoaching you upload the exported MP4s to the studio, group them into modules, and sell the course on your own website and your own Android app. Each video plays in a DRM player with the student's name as a watermark, and your logo can sit on videos and PDFs. It does not make copying impossible, but it makes casual sharing much harder than a Drive link. See <a href=\"/blog/video-drm-protection-for-indian-course-creators\">how video DRM protects course videos</a>.</p>\n{{fig:_library/videos|AllCoaching studio videos library: lectures with status, course, length, views and comments, and Upload video|The video library: every lesson with its course, length and views. Studio preview · sample data.}}\n<p>Software courses need practice files and notes next to the videos. A module can hold video lessons, PDF notes and tests in the order you drag them, so \"Chapter 3: GST in Tally\" can carry the lesson, the PDF of steps and a short quiz.</p>\n{{fig:_library/curriculum|AllCoaching studio course content tab: modules holding video, PDF, test and live-class lessons, with drag to reorder|Course content: one module per chapter, holding videos, PDFs and tests. Studio preview · sample data.}}\n{{fig:_library/pdf-watermark|AllCoaching studio PDF upload: preview of a notes sheet with protection switches for logo, name watermark and download|Shortcut sheets and notes as PDFs, with your logo and each student's name as a watermark. Studio preview · sample data.}}\n<p>Free previews can stay on YouTube: every plan includes unlimited YouTube video in your branded player, and uploaded videos use your plan's storage. Students buy with UPI or card, and payouts go to your bank on Razorpay's settlement cycle, usually T+2 days.</p>\n{{fig:_library/student-learn|Student app screens of an academy on AllCoaching: the academy home, a lesson playing and the student library|What students see in your app: your academy home, the lesson player and their library. Student view · sample data.}}\n<h3>Which plan fits a software tutorial educator</h3>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Your situation</th><th>Plan</th><th>Why</th></tr></thead>\n<tbody>\n<tr><td>Solo educator starting out, sales under about ₹4 lakh a year</td><td>Starter yearly: ₹6,999 a year + 10% per sale</td><td>Lowest fixed cost; 512 GB of storage holds a large 1080p library</td></tr>\n<tr><td>Selling steadily, above about ₹4 lakh a year</td><td>Starter monthly: ₹3,999 a month, 0% commission</td><td>Keep 100% of each sale; stop any month</td></tr>\n<tr><td>Students on iPhone, or a small team editing videos</td><td>Growth yearly: ₹12,999 a year + 7.5%</td><td>Own iOS app after 30 days, 1 TB, 3 team seats</td></tr>\n<tr><td>4K tutorials (AutoCAD, design) or a library above 1 TB</td><td>Pro yearly: ₹24,999 a year + 5%</td><td>4K video, 3 TB storage, own iOS app after 30 days</td></tr>\n</tbody>\n<caption>All prices exclude 18% GST; the fee per sale applies to yearly plans and is plus GST; payment-gateway charges are separate. Growth and Pro are also available monthly at ₹5,999 and ₹7,999 with 0% commission. Storage can be extended on any plan. Thresholds are illustrative.</caption>\n</table>\n</div>\n{{cta}}"
+  },
+  {
+   "id": "not-fit",
+   "h2": "When AllCoaching is not the right fit",
+   "toc": "When it is not the fit",
+   "html": "<p><strong>If you only post free tutorials on YouTube, need a free plan, or expect a platform to bring buyers for you, AllCoaching is not the right choice.</strong> We would rather say that here than after you sign up.</p>\n<ul>\n<li><strong>Free channel only.</strong> If YouTube ad income is your model, a recorder plus YouTube is all you need.</li>\n<li><strong>You need a free plan.</strong> There is none. Every plan starts with a 7-day free trial, no card needed, and then it is paid.</li>\n<li><strong>You want students supplied.</strong> Your courses can also be discovered on the AllCoaching app, but buyers come mainly from your own YouTube, Instagram, WhatsApp and search traffic.</li>\n</ul>\n<p>It is the right fit when you want the paid course under your own name: your domain, your Android app on your own Play Console, your student list, exportable any time. To protect lessons further, read <a href=\"/blog/protect-course-content-from-piracy-for-free\">how to protect course content from piracy</a>.</p>"
+  }
+ ],
+ "steps": {
+  "name": "How to record a software tutorial for an online course",
+  "description": "Seven steps from picking a screen recorder to exporting and uploading a readable 1080p software lesson.",
+  "total_time": "PT90M",
+  "items": [
+   [
+    "Pick the recorder for the job",
+    "OBS Studio for free full control, ShareX or Snipping Tool for quick Windows clips, Shift-Command-5 on a Mac, Camtasia if you want cursor effects, zoom and keystroke callouts built in."
+   ],
+   [
+    "Set the screen to 1080p and enlarge the software",
+    "Record a 1920 × 1080 window. Zoom Excel to 125–150% and set code fonts to 18–20 pt so text stays readable on a phone."
+   ],
+   [
+    "Clean the screen and use dummy data",
+    "Turn on Do Not Disturb, close chat and email apps, and use a sample company or made-up names, never a real client's GSTIN or bank details."
+   ],
+   [
+    "Set up audio on separate tracks",
+    "Put the mic on its own track and add computer sound only when it matters. Record a 30-second test and listen on earphones."
+   ],
+   [
+    "Record one task per video",
+    "Keep each lesson to one outcome, such as VLOOKUP with an exact match. Say every shortcut aloud as you press it."
+   ],
+   [
+    "Edit: cut, zoom and label",
+    "Cut pauses and wrong clicks, zoom on small areas, and add text labels for shortcuts if your recorder cannot show them."
+   ],
+   [
+    "Export MP4 (H.264) at 1080p and upload",
+    "Export at 1080p, check the file plays, and upload it as a protected lesson in the right course module."
+   ]
+  ]
+ },
+ "faq": [
+  [
+   "What is the best screen recorder for software tutorials on a Windows laptop for free?",
+   "OBS Studio is the strongest free choice: it is free and open source, captures a single window, and has an audio mixer with noise suppression. For short clips, ShareX or the Windows 11 Snipping Tool (Windows logo key + Shift + R) are quicker."
+  ],
+  [
+   "I teach Excel and Tally in Hindi. Which recorder shows my keyboard shortcuts on screen?",
+   "Camtasia has keystroke callouts that display shortcuts in the video. The official pages of OBS, ShareX, Snipping Tool and the Mac toolbar do not list a keystroke display, so with those, say each shortcut aloud and add a text label while editing."
+  ],
+  [
+   "Is Loom good for recording a full paid software course?",
+   "Not on the free plan. Loom Starter allows 25 videos, 5 minutes per screen recording and up to 720p (checked 5 Dec 2026), which suits quick doubt replies more than a paid course."
+  ],
+  [
+   "Should I record software tutorials in 1080p or 4K?",
+   "1080p for most software, after enlarging the interface. Use 4K only for fine detail such as AutoCAD drawings. At YouTube's recommended bitrates, 1080p is about 3.6 GB an hour and 4K about 16 to 20 GB an hour, so 4K needs far more storage."
+  ],
+  [
+   "How do I record my voice and the computer sound together for a tutorial?",
+   "Use a recorder that keeps them separate: OBS Studio has a mixer with each source on its own control, and Camtasia records system audio and microphone as independent layers. ScreenPal's free plan does not record system audio."
+  ],
+  [
+   "How do I make the cursor and clicks visible in a screen recording on Mac?",
+   "Press Shift-Command-5, open Options and turn on Show Mouse Clicks. A black circle appears around the pointer each time you click. QuickTime Player has the same option."
+  ],
+  [
+   "Where can I sell my recorded software tutorials in India without them being shared freely?",
+   "Host them on your own academy where videos play only after login and payment. On AllCoaching, lessons play in a DRM player with each student's name as a watermark, on your own website and Android app. Plans start at ₹6,999 a year plus 10% per sale, or ₹3,999 a month at 0% commission, plus GST."
+  ],
+  [
+   "Mera Excel course hai, 40 ghante ka. Kaunsa AllCoaching plan lun?",
+   "A 40-hour course at 1080p is usually well under 512 GB, so Starter is enough. Starting out, take Starter yearly at ₹6,999 a year plus 10% per sale; once sales pass about ₹4 lakh a year, Starter monthly at ₹3,999 with 0% commission usually leaves more. Prices exclude GST."
+  ]
+ ],
+ "glossary": [
+  [
+   "screen-recording",
+   "Screen recording",
+   "Capturing what is on a computer or phone screen as a video, usually with your voice and sometimes a webcam."
+  ],
+  [
+   "region-capture",
+   "Region capture",
+   "Recording only a chosen rectangle or window instead of the whole desktop, so notifications and other apps stay out of the lesson."
+  ],
+  [
+   "cursor-highlighting",
+   "Cursor highlighting",
+   "A visual effect that makes the pointer or each click easier to see, such as the circle from the Mac's Show Mouse Clicks."
+  ],
+  [
+   "zoom-animation",
+   "Zoom animation",
+   "An edit that enlarges part of the screen for a few seconds so a small menu or cell can be read, then returns to the full view."
+  ],
+  [
+   "keystroke-callout",
+   "Keystroke callout",
+   "An on-screen label showing the keys pressed, such as Ctrl + Shift + L, so students can follow keyboard shortcuts."
+  ],
+  [
+   "system-audio",
+   "System audio",
+   "The sound your computer itself plays, recorded separately from your microphone."
+  ],
+  [
+   "bitrate",
+   "Bitrate",
+   "How much data a video uses per second, in Mbps. It decides file size: about 3.6 GB an hour at 8 Mbps."
+  ],
+  [
+   "drm",
+   "DRM (digital rights management)",
+   "Protection that lets a video play only for signed-in, enrolled students inside the player, making casual downloading and sharing harder."
+  ]
+ ],
+ "references": [
+  "OBS Project, \"OBS Studio: free and open source software for video recording and live streaming\" (system requirements and features). <a href=\"https://obsproject.com/\" target=\"_blank\" rel=\"noopener nofollow\">obsproject.com</a> (checked 5 Dec 2026).",
+  "ShareX, \"ShareX: screen capture, file sharing and productivity tool\" (free and open source, Windows; capture and screen recording menu). <a href=\"https://getsharex.com/\" target=\"_blank\" rel=\"noopener nofollow\">getsharex.com</a> (checked 5 Dec 2026).",
+  "Microsoft Support, \"Use Snipping Tool to capture screenshots\" (video snips, Windows logo key + Shift + R, Edit in Clipchamp). <a href=\"https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b\" target=\"_blank\" rel=\"noopener nofollow\">support.microsoft.com</a> (checked 5 Dec 2026).",
+  "Clipchamp, \"Pricing\" (free plan: up to 1080p export, no watermark, screen, camera and voice recorder; 4K on premium). <a href=\"https://clipchamp.com/en/pricing/\" target=\"_blank\" rel=\"noopener nofollow\">clipchamp.com/en/pricing</a> (checked 5 Dec 2026).",
+  "Apple Support, \"Take a screenshot or screen recording on Mac\" (Shift-Command-5, selected portion, Show Mouse Clicks, QuickTime Player). <a href=\"https://support.apple.com/en-in/102618\" target=\"_blank\" rel=\"noopener nofollow\">support.apple.com/en-in/102618</a> (checked 5 Dec 2026).",
+  "Loom, \"Pricing\" (Starter: 25 videos, 5 minutes per screen recording, up to 720p; Business US$18 per user a month). <a href=\"https://www.loom.com/pricing\" target=\"_blank\" rel=\"noopener nofollow\">loom.com/pricing</a> (checked 5 Dec 2026).",
+  "ScreenPal, \"Plans\" (free: record up to 15 minutes at a time, system audio not included; SOLO Deluxe listed at US$4 a month billed yearly). <a href=\"https://screenpal.com/plans\" target=\"_blank\" rel=\"noopener nofollow\">screenpal.com/plans</a> (checked 5 Dec 2026).",
+  "TechSmith, \"Camtasia\" (record screen, camera, system audio and microphone as separate layers; cursor editing after recording). <a href=\"https://www.techsmith.com/camtasia/\" target=\"_blank\" rel=\"noopener nofollow\">techsmith.com/camtasia</a> (checked 5 Dec 2026).",
+  "TechSmith Store, \"Buy Camtasia\" (Essentials US$179.88, Create US$249, Pro US$599 list prices, lower first-year offers; free trials with limits). <a href=\"https://www.techsmith.com/store/camtasia\" target=\"_blank\" rel=\"noopener nofollow\">techsmith.com/store/camtasia</a> (checked 5 Dec 2026).",
+  "TechSmith Learn, \"Animations in depth\" (zoom animations to draw attention to key actions) and \"Add arrows, shapes and callouts\" (keystroke callouts). <a href=\"https://www.techsmith.com/learn/tutorials/camtasia/animations-in-depth/\" target=\"_blank\" rel=\"noopener nofollow\">techsmith.com/learn</a> (checked 5 Dec 2026).",
+  "YouTube Help, \"YouTube recommended upload encoding settings\" (MP4, H.264; 1080p at 8 Mbps and 4K at 35–45 Mbps for standard frame rates). <a href=\"https://support.google.com/youtube/answer/1722171\" target=\"_blank\" rel=\"noopener nofollow\">support.google.com/youtube/answer/1722171</a> (checked 5 Dec 2026)."
+ ],
+ "citations": [
+  "https://obsproject.com/",
+  "https://getsharex.com/",
+  "https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b",
+  "https://clipchamp.com/en/pricing/",
+  "https://support.apple.com/en-in/102618",
+  "https://www.loom.com/pricing",
+  "https://screenpal.com/plans",
+  "https://www.techsmith.com/camtasia/",
+  "https://www.techsmith.com/store/camtasia",
+  "https://www.techsmith.com/learn/tutorials/camtasia/animations-in-depth/",
+  "https://support.google.com/youtube/answer/1722171",
+  "https://www.techsmith.com/learn/tutorials/camtasia/annotations/"
+ ],
+ "about": [
+  {
+   "name": "Screencast",
+   "sameAs": "https://en.wikipedia.org/wiki/Screencast"
+  },
+  {
+   "name": "OBS Studio",
+   "sameAs": "https://en.wikipedia.org/wiki/OBS_Studio"
+  },
+  {
+   "name": "Camtasia",
+   "sameAs": "https://en.wikipedia.org/wiki/Camtasia"
+  },
+  {
+   "name": "AllCoaching"
+  }
+ ],
+ "mentions": [
+  {
+   "name": "OBS Studio",
+   "url": "https://obsproject.com/"
+  },
+  {
+   "name": "ShareX",
+   "url": "https://getsharex.com/"
+  },
+  {
+   "name": "Clipchamp",
+   "url": "https://clipchamp.com/"
+  },
+  {
+   "name": "Loom",
+   "url": "https://www.loom.com/"
+  },
+  {
+   "name": "ScreenPal",
+   "url": "https://screenpal.com/"
+  },
+  {
+   "name": "Camtasia",
+   "url": "https://www.techsmith.com/camtasia/"
+  },
+  {
+   "name": "AllCoaching",
+   "url": "https://allcoaching.in"
+  }
+ ],
+ "related": [
+  "/blog/best-free-tools-for-teachers-to-record-lectures",
+  "/blog/video-hosting-for-coaching-recorded-lectures",
+  "/blog/video-drm-protection-for-indian-course-creators",
+  "/blog/budget-home-studio-setup-for-online-teaching"
+ ],
+ "og_description": "Best screen recorder for software tutorials on Excel, Tally, coding or AutoCAD: OBS, ShareX, Camtasia, Loom and more, with free limits checked 5 Dec 2026."
+}

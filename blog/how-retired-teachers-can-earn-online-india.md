@@ -31,7 +31,7 @@ A retired teacher in India can earn a real second income online in 2026 by doing
 
 What made you a good teacher was not the blackboard or the bell; it was judgement earned over years: knowing that this concept always confuses students, that this exam question is really testing that, that a nervous child needs reassurance before rigour. Retirement did not take that. It took the tiring part (travel, standing, the crowd, the timetable), and online teaching lets you keep the valuable half and drop the exhausting half.
 
-This is the retiree's version of the same experience-first start as [side income for school teachers](https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching) and [how a homemaker starts teaching online](https://allcoaching.in/blog/how-housewives-can-start-teaching-online-india).
+This is the retiree's version of the same experience-first start as [side income for school teachers](https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching) and [how a homemaker starts teaching online](https://allcoaching.in/blog/how-housewives-can-start-teaching-online-india). If you are still in government service, [what the rules say for government teachers](https://allcoaching.in/blog/can-government-teachers-do-online-coaching) explains why many wait until retirement.
 
 ## Why age is an advantage online.
 

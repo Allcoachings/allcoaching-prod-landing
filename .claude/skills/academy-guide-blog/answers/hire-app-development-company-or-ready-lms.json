@@ -1,0 +1,173 @@
+{
+  "slug": "hire-app-development-company-or-ready-lms",
+  "order": 42,
+  "title": "Hire an App Development Company or Use a Ready LMS?",
+  "description": "Should my coaching hire an LMS or app development company, or use a ready platform? Every cost line compared, the plan and when a custom build is the right call.",
+  "keywords": [
+    "lms development company vs ready platform",
+    "hire app developer for coaching app",
+    "custom coaching app or lms platform",
+    "build vs buy lms india",
+    "coaching app development company india"
+  ],
+  "situation": "Custom build or ready platform",
+  "question": "Agencies are quoting to build my coaching app and LMS. <b>Should I hire a development company or use a ready platform?</b>",
+  "who": [
+    "Coaching institute owner",
+    "Two or three teachers",
+    "Standard needs: courses, tests, live, app",
+    "Has agency quotes in hand"
+  ],
+  "short_answer": "If you need what most coaching academies need (courses, test series, live classes, checkout, your own app), use a ready platform: AllCoaching on the <b>yearly Growth plan, ₹12,999 a year plus a 7.5% fee per sale</b>, with 3 seats and your own iOS app after 30 days. At ₹4 lakh of yearly sales (illustrative) it costs ₹42,999 before GST, with no build fee. Hire a development company only for features no platform offers, or if you must own the source code.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% · iOS · 3 seats"
+    ],
+    [
+      "Cost at ₹4 lakh of sales",
+      "₹42,999 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Sales above ~₹4.8 lakh",
+      "Yearly Pro",
+      "₹24,999 a year + 5%"
+    ]
+  ],
+  "not_fit": [
+    "<b>Your teaching depends on a feature no platform has.</b> A custom simulator, a special exam format or an integration with your own systems is a case for a custom build.",
+    "<b>You must own the source code.</b> On AllCoaching you own your brand, domain, students and data, not the platform's code.",
+    "<b>You want someone else to set it up and run it.</b> AllCoaching is self-serve: you build pages and courses yourself in the studio.",
+    "<b>You already have a working custom app and a team to maintain it.</b> Then compare its yearly running cost with a plan before you move anything."
+  ],
+  "figure": {
+    "src": "/assets/blog/white-label-coaching-app-development-cost-india/three-routes.webp",
+    "alt": "Three ways to get a coaching app compared on upfront cost, yearly cost, who makes changes and what you own: a custom build by an agency, a white-label vendor, and an academy platform you build yourself",
+    "caption": "A custom build is quoted by scope and then costs hosting, fixes and updates every year; a platform is a plan plus a fee on sales."
+  },
+  "why": [
+    [
+      "Price the full year, not the build",
+      "A custom build has a one-time build quote and then yearly hosting, video streaming, fixes, app updates and store accounts. Ask every agency to price all of them for a full year, in writing."
+    ],
+    [
+      "Store accounts cost the same",
+      "Either way, your app should sit on your own accounts: Google Play US$25 once and Apple Developer US$99 a year. New personal Play accounts must run a closed test with at least 12 testers for 14 days (Play Console Help, checked October 2026)."
+    ],
+    [
+      "Changes without a developer",
+      "On a ready platform you change pages, courses and prices yourself in the studio. With a custom build each change is usually a paid developer task."
+    ],
+    [
+      "Ready today",
+      "Test series with rank and percentile, batches with attendance, team roles, DRM player with watermarks, live classes and Razorpay checkout already work. Start with a 7-day free trial, no card needed."
+    ]
+  ],
+  "maths": {
+    "h2": "Every cost line, side by side",
+    "head": [
+      "Cost line",
+      "Development company",
+      "AllCoaching yearly Growth"
+    ],
+    "rows": [
+      [
+        "Build",
+        "One-time quote, by scope",
+        "No build or setup fee"
+      ],
+      [
+        "Running cost each year",
+        "Hosting, video, fixes, updates: ask for a quote",
+        "₹12,999 + 7.5% per sale"
+      ],
+      [
+        "At ₹4 lakh of sales (illustrative)",
+        "Build quote + yearly running quote",
+        "₹42,999 a year"
+      ],
+      [
+        "Google Play / Apple accounts",
+        "US$25 once / US$99 a year",
+        "US$25 once / US$99 a year"
+      ],
+      [
+        "Each change or new feature",
+        "Usually a paid developer task",
+        "You, in the studio"
+      ],
+      [
+        "Source code",
+        "Yours if the contract says so",
+        "Not included; brand, domain, data are yours"
+      ]
+    ],
+    "best": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "caption": "AllCoaching figure before 18% GST and payment-gateway charges; Growth rises to ₹50,499 at ₹5 lakh, where yearly Pro (₹49,999) costs less. We do not quote agency prices: they depend on scope, so get every line in writing. Store fees are paid by you to Google and Apple on either route."
+  },
+  "followups": [
+    [
+      "What should I ask a development company before signing?",
+      "The build price, the yearly hosting and video cost, who pays for updates when Android or iOS changes, whose store accounts the app goes on, who owns the code and data, and the notice period. Get every answer in writing."
+    ],
+    [
+      "Can a ready platform look like my own app?",
+      "Yes. Your app carries your name and icon and is published on your own Play Console; your website runs on your own domain."
+    ],
+    [
+      "When is a custom build the right call?",
+      "When your teaching depends on features no platform offers, when you must own the source code, or when you have the budget and a team to maintain the app for years."
+    ],
+    [
+      "Can I start on a platform and build custom later?",
+      "Yes. Export your student list and data from the studio whenever you need it, and keep your domain, which stays in your name."
+    ],
+    [
+      "How fast can I start on AllCoaching?",
+      "You can set up during the 7-day free trial, with no card. The Android app is built in the studio and published on your own Play Console; the iOS app follows after 30 days on Growth or Pro."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Should I hire an LMS development company or use a ready platform?"
+    ],
+    [
+      "en",
+      "Custom coaching app vs ready-made LMS: which is better for my institute?"
+    ],
+    [
+      "en-Latn",
+      "Coaching app banwaun developer se ya ready platform le lun?"
+    ],
+    [
+      "hi",
+      "कोचिंग ऐप डेवलपमेंट कंपनी से बनवाऊँ या तैयार प्लेटफॉर्म लूँ?"
+    ],
+    [
+      "en",
+      "Build vs buy an LMS for a coaching institute in India"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/white-label-coaching-app-development-cost-india",
+      "White-label coaching app development cost in India"
+    ],
+    [
+      "/blog/agency-built-coaching-app-who-owns-it",
+      "Agency-built coaching app: who really owns it?"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

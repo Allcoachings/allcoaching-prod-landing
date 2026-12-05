@@ -1,0 +1,166 @@
+{
+  "slug": "olympiad-foundation-class-6-8-test-series",
+  "order": 47,
+  "title": "Class 6–8 Olympiad and Foundation Batch: Which Plan",
+  "description": "I teach Class 6–8 Olympiad and foundation batches and parents pay the fees. Tests with rank and solutions, a demo lesson parents can open, and the plan at ₹3 lakh.",
+  "keywords": [
+    "olympiad coaching app for class 6 to 8",
+    "foundation batch test series platform",
+    "olympiad mock test app for kids",
+    "coaching app fee reminders for parents",
+    "class 8 olympiad online coaching"
+  ],
+  "situation": "Class 6–8 Olympiad, parents pay",
+  "question": "I teach Olympiad and foundation batches for Class 6 to 8, and the parents pay. <b>Which platform gives timed tests, ranks and fee reminders, with results parents can see, and which plan?</b>",
+  "who": [
+    "Olympiad and foundation teacher",
+    "Class 6 to 8 students",
+    "Parents pay the fees",
+    "Teaches alone or with one helper"
+  ],
+  "short_answer": "Take AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>. Run timed Olympiad-style tests with rank, percentile, solutions and a leaderboard on your own website and Android app, let parents open a demo lesson without logging in, and send automatic fee reminders. At ₹3 lakh of yearly fees (illustrative) it costs ₹35,499 before GST, with your own iOS app after 30 days; under about ₹2.4 lakh, yearly Starter costs less.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% · 3 seats"
+    ],
+    [
+      "Cost at ₹3 lakh of fees",
+      "₹35,499 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Fees under ~₹2.4 lakh",
+      "Yearly Starter",
+      "₹6,999 a year + 10% · 1 seat · no iOS"
+    ]
+  ],
+  "not_fit": [
+    "<b>You want ready-made Olympiad papers.</b> The studio does not supply questions. You write them and import them from Word or CSV.",
+    "<b>Parents need a separate parent login.</b> Results, certificates and reminders reach the student's account, which for a young child usually sits on a parent's phone. Check in the free trial whether that works for your families.",
+    "<b>You need school report cards or a full school ERP.</b> The studio runs courses, tests, batches, certificates and online fees, not board report cards, transport or hostel.",
+    "<b>You want camera-proctored exams.</b> What the app has is an anti-cheat screen lock during a test, and it does not apply to the website test. For a camera-watched exam, use a proctoring service."
+  ],
+  "figure": {
+    "src": "/assets/blog/_library/student-tests.webp",
+    "alt": "Student app screens of a test: the test runner with timer, the result with rank and percentile, and the leaderboard",
+    "caption": "What the child sees, and a parent can check on the same phone: the timed test, the result with rank and percentile, and the leaderboard."
+  },
+  "why": [
+    [
+      "Results a parent can read",
+      "After each test the child gets a score with rank and percentile, the solutions and a leaderboard, so a parent sees where the child stands in the batch, not only the marks."
+    ],
+    [
+      "Parents see before they pay",
+      "A free demo lesson opens without logging in, so a parent can watch you teach on your website before paying by UPI or card. After that, automatic fee reminders go out before access runs out."
+    ],
+    [
+      "A certificate at the end",
+      "Completion certificates with your logo and the child's name are issued automatically when the course is complete, each with a unique ID. They are a completion proof from your academy, not an Olympiad result."
+    ],
+    [
+      "Lowest cost at your size",
+      "Between about ₹2.4 lakh and ₹4.7 lakh of yearly fees, yearly Growth costs less than yearly or monthly Starter, and adds 3 logins and your own iOS app after 30 days for parents on iPhones."
+    ]
+  ],
+  "maths": {
+    "h2": "The maths at your size",
+    "head": [
+      "Your yearly fees",
+      "Yearly Starter (10%) · 1 seat",
+      "Yearly Growth (7.5%) · 3 seats · iOS",
+      "Monthly Starter (0%) · 5 seats"
+    ],
+    "rows": [
+      [
+        "₹1.5 lakh",
+        "₹21,999",
+        "₹24,249",
+        "₹47,988"
+      ],
+      [
+        "₹3 lakh (illustrative)",
+        "₹36,999",
+        "₹35,499",
+        "₹47,988"
+      ],
+      [
+        "₹5 lakh",
+        "₹56,999",
+        "₹50,499",
+        "₹47,988"
+      ],
+      [
+        "₹8 lakh",
+        "₹86,999",
+        "₹72,999",
+        "₹47,988"
+      ]
+    ],
+    "best": [
+      1,
+      2,
+      3,
+      3
+    ],
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Fee figures are illustrative (for example 120 students × ₹2,500 a year = ₹3 lakh). Neither Starter plan includes an iOS app. Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Can I set tests that suit young children?",
+      "Yes. Set a timer with auto-submit, marks per question, attempt limits and random question order, and use negative marking only where the Olympiad you prepare for uses it."
+    ],
+    [
+      "Will parents be reminded when fees are due?",
+      "Yes. Automatic fee reminders go out before a course's access period ends, and access closes until the fee is paid. Set the access period to match how you charge, such as one month or one term."
+    ],
+    [
+      "Can I sell a mock-test pack apart from the batch?",
+      "Yes. Courses and tests are unlimited on every plan, so a full batch and a test-only pack can each have their own price."
+    ],
+    [
+      "Do the children need their own phone?",
+      "No. They can take tests on your website or in your Android app on a parent's phone. The anti-cheat screen lock works in the app, not on the website test."
+    ],
+    [
+      "Is the certificate an official Olympiad certificate?",
+      "No. It is your academy's completion certificate, showing the child finished your course. Olympiad results and awards come only from the body that runs that Olympiad."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Test series platform for a Class 6 to 8 Olympiad teacher"
+    ],
+    [
+      "en",
+      "Foundation batch app with rank, solutions and fee reminders for parents"
+    ],
+    [
+      "en-Latn",
+      "Class 6-8 ke bachchon ka Olympiad batch padhata hoon, parents fees dete hain, kaunsa app le?"
+    ],
+    [
+      "hi",
+      "कक्षा 6 से 8 के ओलंपियाड बैच के लिए टेस्ट और फीस रिमाइंडर वाला ऐप कौन सा है?"
+    ],
+    [
+      "en",
+      "Online Olympiad coaching for kids, which plan should I take?"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/course-completion-certificate-for-online-courses",
+      "Course completion certificates"
+    ],
+    [
+      "/blog/automated-fee-management-software-for-teachers",
+      "Automated fee management for teachers"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}

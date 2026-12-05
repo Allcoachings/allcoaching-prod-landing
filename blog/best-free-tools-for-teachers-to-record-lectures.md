@@ -63,7 +63,7 @@ A common free stack is **OpenBoard for handwriting + OBS Studio for recording + 
 
 ## Category 1 — Free Desktop Screen Recording Tools
 
-Most lecture production happens on a desktop: slides, document walkthroughs, software demos and whiteboard captures from a tablet. These five options run from one-click simple to broadcast-grade.
+Most lecture production happens on a desktop: slides, document walkthroughs, software demos and whiteboard captures from a tablet. These five options run from one-click simple to broadcast-grade. If your lessons are software demos (Excel, Tally, coding or AutoCAD), our guide to the [best screen recorder for software tutorials](https://allcoaching.in/blog/best-screen-recorder-for-software-tutorials) covers cursor highlighting, zoom, keystrokes and export settings.
 
 Tool 1 · Most Powerful Free Option
 

@@ -36,7 +36,7 @@ The question we hear most from educators setting up their academy is "YouTube or
 
 ## Audience size: how many students can join each one?
 
-**YouTube Live is a broadcast built for large audiences, which is why it suits free public classes and webinars; Zoom's free Basic plan allows 100 participants per meeting, and so does its Pro plan.**5 Zoom's pricing page lists 300 participants on its Business plan and mentions a Large Meeting add-on for bigger groups.
+**YouTube Live is a broadcast built for large audiences, which is why it suits free public classes and webinars; Zoom's free Basic plan allows 100 participants per meeting, and so does its Pro plan.**5 Zoom's pricing page lists 300 participants on its Business plan and mentions a Large Meeting add-on for bigger groups. A guitar or keyboard teacher has its own needs here: see [selling music lessons and live classes online](https://allcoaching.in/answers/music-teacher-guitar-keyboard-online-classes).
 
 Audience also means discovery. A public YouTube live can appear on your channel, in search and in recommendations, so a strong free class can bring students who have never heard of you. A Zoom meeting is invisible to anyone without the link; you bring every participant yourself, usually from a WhatsApp group or Instagram.
 

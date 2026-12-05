@@ -4,13 +4,43 @@
 
 Source: https://allcoaching.in/blogs/ · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-[All 186](https://allcoaching.in/blogs/) [English 155](https://allcoaching.in/blogs/en/) [हिन्दी 0](https://allcoaching.in/blogs/hi/) [Hinglish 31](https://allcoaching.in/blogs/hinglish/)
+[All 189](https://allcoaching.in/blogs/) [English 157](https://allcoaching.in/blogs/en/) [हिन्दी 0](https://allcoaching.in/blogs/hi/) [Hinglish 32](https://allcoaching.in/blogs/hinglish/)
 
 91 published · Newest first
 
 Newest first
 
 ## All guides.
+
+Compliance · 2026
+
+### Sarkari Teacher Online Coaching, YouTube Kar Sakta Hai?
+
+Kya sarkari teacher online coaching, tuition ya YouTube channel chala sakta hai? RTE Section 28, CCS Rule 15, state niyam aur permission ka sahi tarika.
+
+By Amit Ratan 17 min read
+
+Read guide
+
+Compliance · 2026
+
+### Can a Government Teacher Do Online Coaching? Rules 2026
+
+Can a government teacher do paid online coaching or start a YouTube channel? What RTE Section 28 and CCS Conduct Rule 15 say, and how to ask for permission.
+
+By Amit Ratan 18 min read
+
+Read guide
+
+EdTech Tools · 2026
+
+### Best Screen Recorder for Software Tutorials (India, 2026)
+
+Best screen recorder for software tutorials on Excel, Tally, coding or AutoCAD: OBS, ShareX, Camtasia, Loom and more, with free limits checked 5 Dec 2026.
+
+By Amit Ratan 18 min read
+
+Read guide
 
 Educator Guide · 2026
 
@@ -748,7 +778,7 @@ Exam Coaching · 2026
 
 How a NEET teacher starts their own app in 2026 to sell biology test series and recorded lectures: why biology is the wedge, and a 7-day free trial to begin.
 
-By Amit Ratan 18 min read
+By Amit Ratan 19 min read
 
 Read guide
 
@@ -1228,7 +1258,7 @@ Platforms & Tools · 2026
 
 Best app for state PSC coaching educators (UPPSC, BPSC, RAS) in 2026: choose by vernacular support, a PYQ test-series stack and your plan to reach aspirants, not features.
 
-By Amit Ratan 16 min read
+By Amit Ratan 17 min read
 
 Read guide
 
@@ -1288,7 +1318,7 @@ Side Income · 2026
 
 A school teacher's most valuable asset is the one skill they rarely monetise beyond a salary.
 
-By Amit Ratan 14 min read
+By Amit Ratan 15 min read
 
 Read guide
 
@@ -1608,7 +1638,7 @@ Teaching & Content · 2026
 
 Build interactive online mock tests students actually finish: auto-grading, all-India ranks, live analytics and leaderboards in your own studio.
 
-By Amit Ratan 24 min read
+By Amit Ratan 25 min read
 
 Read guide
 

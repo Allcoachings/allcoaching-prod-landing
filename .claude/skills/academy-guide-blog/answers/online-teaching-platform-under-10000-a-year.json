@@ -1,0 +1,173 @@
+{
+  "slug": "online-teaching-platform-under-10000-a-year",
+  "order": 41,
+  "title": "Online Teaching Platform Under ₹10,000 a Year?",
+  "description": "Is there an online teaching platform under ₹10,000 a year? Yearly Starter is ₹8,259 with GST, plus 10% per sale. What it really costs and when monthly is better.",
+  "keywords": [
+    "online teaching platform under 10000",
+    "lms under 10000 per year india",
+    "low cost teaching platform yearly",
+    "course platform yearly price india",
+    "teaching app yearly plan cost"
+  ],
+  "situation": "Budget under ₹10,000 a year",
+  "question": "I want my own teaching platform but my budget is small. <b>Is there one under ₹10,000 a year?</b>",
+  "who": [
+    "Solo educator starting out",
+    "First paid course or test series",
+    "Budget under ₹10,000 a year",
+    "Android app is enough for now"
+  ],
+  "short_answer": "AllCoaching's <b>yearly Starter plan is ₹6,999 a year, which is ₹8,259 with 18% GST</b>, plus a 10% platform fee (plus GST) on each sale, with payment-gateway charges separate. The fixed part fits under ₹10,000; the fee is taken from money students pay you, so the total stays under ₹10,000 only while yearly sales are under about ₹14,700. Above about ₹4.1 lakh of sales, monthly Starter at 0% costs less.",
+  "pick": [
+    [
+      "Pick",
+      "Yearly Starter",
+      "₹6,999 a year + 10% per sale"
+    ],
+    [
+      "Fixed cost with GST",
+      "₹8,259 a year",
+      "Fee per sale and gateway charges extra"
+    ],
+    [
+      "Sales above ~₹4.1 lakh",
+      "Monthly Starter",
+      "₹3,999 a month · 0%"
+    ]
+  ],
+  "not_fit": [
+    "<b>You need your total bill under ₹10,000 at any sales level.</b> The 10% fee grows with sales; above about ₹14,700 of yearly sales the total passes ₹10,000 with GST.",
+    "<b>You need an iPhone app.</b> Starter has no iOS app on yearly or monthly. Yearly Growth (₹12,999 + 7.5%) has it after 30 days.",
+    "<b>A premium theme is a must for you.</b> No plan includes one. The Classic theme is free; premium themes are ₹10,000 each, one-time, which alone is over this budget.",
+    "<b>You want a free plan.</b> There is none. You get a 7-day free trial, no card needed, then a paid plan."
+  ],
+  "figure": {
+    "src": "/assets/blog/yearly-vs-monthly-lms-plan-for-coaching/plan-picker.webp",
+    "alt": "AllCoaching studio plan picker: yearly Starter ₹6,999, Growth ₹12,999 and Pro ₹24,999 with 10%, 7.5% and 5% platform fees, and monthly Starter ₹3,999, Growth ₹5,999 and Pro ₹7,999 at 0%, all plus GST",
+    "caption": "Every AllCoaching price is published in the studio's plan picker, with GST and the per-sale fee shown next to it."
+  },
+  "why": [
+    [
+      "What ₹8,259 buys",
+      "Your academy website on your own domain, your own Android app on your own Play Console, unlimited courses and students, test series, Razorpay checkout, 512 GB of video storage and 5 hours a month of built-in live classroom."
+    ],
+    [
+      "The other costs, in full",
+      "Plus 10% per sale (plus GST), payment-gateway charges at the gateway's rate, your domain (about ₹600–1,200 a year at any registrar) and Google Play's US$25 one-time fee for your own Play Console."
+    ],
+    [
+      "The fee only follows sales",
+      "If you sell nothing, you pay no fee. At ₹50,000 of yearly sales (illustrative) the full platform cost is ₹14,159 with GST."
+    ],
+    [
+      "When monthly wins",
+      "Monthly Starter costs ₹47,988 a year (₹56,626 with GST) at 0%. It costs less than yearly Starter once sales pass about ₹4.1 lakh a year."
+    ]
+  ],
+  "maths": {
+    "h2": "The full cost with GST",
+    "head": [
+      "Your yearly sales",
+      "Yearly Starter (10%)",
+      "Yearly Growth (7.5%)",
+      "Monthly Starter (0%)"
+    ],
+    "rows": [
+      [
+        "No sales yet",
+        "₹8,259",
+        "₹15,339",
+        "₹56,626"
+      ],
+      [
+        "₹50,000 (illustrative)",
+        "₹14,159",
+        "₹19,764",
+        "₹56,626"
+      ],
+      [
+        "₹2 lakh",
+        "₹31,859",
+        "₹33,039",
+        "₹56,626"
+      ],
+      [
+        "₹4 lakh",
+        "₹55,459",
+        "₹50,739",
+        "₹56,626"
+      ],
+      [
+        "₹6 lakh",
+        "₹79,059",
+        "₹68,439",
+        "₹56,626"
+      ]
+    ],
+    "best": [
+      1,
+      1,
+      1,
+      2,
+      3
+    ],
+    "caption": "Total platform cost for a year including 18% GST on the plan price and on the per-sale fee; payment-gateway charges are separate. Sales figures are illustrative (for example 50 students × ₹1,000 = ₹50,000). Lowest cost in blue."
+  },
+  "followups": [
+    [
+      "Is ₹6,999 the full price?",
+      "No. ₹6,999 is before 18% GST, so ₹8,259 a year. On top come the 10% fee on each sale (plus GST) and payment-gateway charges."
+    ],
+    [
+      "Is there a cheaper plan?",
+      "Yearly Starter has the lowest fixed price of the six plans. There is no free plan, only a 7-day free trial with no card needed."
+    ],
+    [
+      "Does ₹6,999 include a premium theme?",
+      "No plan includes a premium theme. The Classic theme is free; premium themes are ₹10,000 each, one-time."
+    ],
+    [
+      "Is there a sales limit on Starter?",
+      "No. There is no sales limit on any plan."
+    ],
+    [
+      "Can I move to a monthly plan later?",
+      "Yes. When sales grow, choose a monthly plan in the studio; you can also upgrade any time, with unexpired paid value credited."
+    ]
+  ],
+  "variants": [
+    [
+      "en",
+      "Best online teaching platform under ₹10,000 a year in India"
+    ],
+    [
+      "en",
+      "LMS for a teacher with a yearly budget of ₹10,000"
+    ],
+    [
+      "en-Latn",
+      "10 hazaar ke andar saal bhar ka teaching app ya LMS kaunsa hai?"
+    ],
+    [
+      "hi",
+      "10,000 रुपये साल के बजट में ऑनलाइन पढ़ाने का प्लेटफॉर्म कौन सा है?"
+    ],
+    [
+      "en",
+      "Lowest yearly cost to start selling courses with my own app"
+    ]
+  ],
+  "next": [
+    [
+      "/blog/yearly-vs-monthly-lms-plan-for-coaching",
+      "Yearly or monthly plan: which costs less?"
+    ],
+    [
+      "/blog/migrate-offline-coaching-to-online-zero-cost",
+      "Take offline coaching online on a small budget"
+    ]
+  ],
+  "date_published": "2026-12-05",
+  "date_modified": "2026-12-05"
+}
