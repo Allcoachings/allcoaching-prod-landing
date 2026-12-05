@@ -112,9 +112,9 @@ Read guide
 
 Brand & website · 2026
 
-### Coaching Institute Name Ideas: 80 Names and How to Choose
+### Coaching Name Ideas: 80 Coaching Centre Names List (2026)
 
-Coaching institute name ideas: 80 illustrative names by exam and skill, five naming formulas, and how to check the domain, trade mark and handles before you choose.
+Coaching name ideas: a list of 80 coaching centre and institute names by exam and skill, Hindi and Sanskrit options, naming formulas, and domain and trade mark checks.
 
 By Amit Ratan 18 min read
 
@@ -192,9 +192,9 @@ Read guide
 
 Payments & selling · 2026
 
-### Classplus DIY: Login Link, Price and What You Get (2026)
+### Classplus DIY: Login, Price and Own-App Alternative (2026)
 
-Classplus DIY login is at classplusapp.com/diy/login. It is the self-serve sign-up to make your own app. Listed price ₹29,999 a year, what is not stated, and what to check.
+Classplus DIY login is at classplusapp.com/diy/login (checked 5 Dec 2026). Listed price ₹29,999 a year, what is not stated, and an option from ₹3,999 a month at 0%.
 
 By Amit Ratan 18 min read
 
@@ -344,7 +344,7 @@ Compliance · 2026
 
 ### GST for Coaching Institutes in India: Rates, ITC, Rules
 
-SAC 999293 is the GST code for commercial training and coaching services. GST rate: 18%. Registration at ₹20 lakh, input tax credit and reverse charge. Not tax advice.
+SAC 999293 covers commercial training and coaching: 18% GST as CGST plus SGST or IGST, registration above ₹20 lakh, tax invoices, ITC and reverse charge. Not tax advice.
 
 By Amit Ratan 27 min read
 
@@ -364,7 +364,7 @@ Studio & Equipment · 2026
 
 ### Best Software for Live Teaching on a Digital Board
 
-The best software for live teaching on a digital board in 2026 — what matters when your student watches on a phone, the free options compared, and the setup that works.
+Digital board software for teaching live in 2026: free options compared for students who watch on a phone, the hardware you need, and turning each board into notes.
 
 By Amit Ratan 20 min read
 
@@ -1214,7 +1214,7 @@ Tools · 2026
 
 ### Best Free Tools for Teachers to Record Lectures
 
-How to record video lectures on a laptop for free in 2026: OBS Studio, Loom, ScreenPal, DaVinci Resolve, CapCut and Descript, with honest pros and cons for teachers.
+Free screen recording software to record lectures and tutorials on a laptop: OBS Studio, Loom, ScreenPal, DaVinci Resolve, CapCut and Descript, with free-plan limits.
 
 By Amit Ratan 23 min read
 

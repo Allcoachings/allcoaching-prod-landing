@@ -1,6 +1,6 @@
-# Record Video Lectures on a Laptop Free: 6 Best Tools (2026)
+# Free Screen Recording Software for Teachers: 6 Tools (2026)
 
-> How to record video lectures on a laptop for free in 2026: OBS Studio, Loom, ScreenPal, DaVinci Resolve, CapCut and Descript, with honest pros and cons for teachers.
+> Free screen recording software to record lectures and tutorials on a laptop: OBS Studio, Loom, ScreenPal, DaVinci Resolve, CapCut and Descript, with free-plan limits.
 
 Source: https://allcoaching.in/blog/best-free-tools-for-teachers-to-record-lectures · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 

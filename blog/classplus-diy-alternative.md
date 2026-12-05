@@ -1,6 +1,6 @@
-# Classplus DIY: Login Link, Price and What You Get (2026)
+# Classplus DIY: Login, Price and Own-App Alternative (2026)
 
-> Classplus DIY login is at classplusapp.com/diy/login. It is the self-serve sign-up to make your own app. Listed price ₹29,999 a year, what is not stated, and what to check.
+> Classplus DIY login is at classplusapp.com/diy/login (checked 5 Dec 2026). Listed price ₹29,999 a year, what is not stated, and an option from ₹3,999 a month at 0%.
 
 Source: https://allcoaching.in/blog/classplus-diy-alternative · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 

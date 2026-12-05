@@ -1,6 +1,6 @@
-# Coaching Institute Name Ideas: 80 Names and How to Choose
+# Coaching Name Ideas: 80 Coaching Centre Names List (2026)
 
-> Coaching institute name ideas: 80 illustrative names by exam and skill, five naming formulas, and how to check the domain, trade mark and handles before you choose.
+> Coaching name ideas: a list of 80 coaching centre and institute names by exam and skill, Hindi and Sanskrit options, naming formulas, and domain and trade mark checks.
 
 Source: https://allcoaching.in/blog/coaching-institute-name-ideas · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
