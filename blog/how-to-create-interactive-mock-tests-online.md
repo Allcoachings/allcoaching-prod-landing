@@ -246,7 +246,7 @@ Delivery
 
 ### Mobile-First Attempt in the App and on the Web
 
-A timer, attempt limits and the anti-cheat screen lock in the app. The test you author on a laptop is attempted on the student's phone in your own Android app, or on the web.
+A timer, attempt limits and the anti-cheat screen lock in the app. The test you author on a laptop is attempted on the student's phone in your own Android app, or on the web. If copying in home tests is your worry, read [how to stop cheating in online tests](https://allcoaching.in/blog/how-to-stop-cheating-in-online-coaching-tests).
 
 Auto-Grading
 

@@ -1,0 +1,402 @@
+{
+ "slug": "course-completion-certificate-for-online-courses",
+ "figures": [
+  {
+   "name": "cover",
+   "bg": "dark",
+   "glows": [
+    [
+     72,
+     58,
+     0.55,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "Course completion certificate",
+     "x": 56,
+     "y": 64,
+     "size": 11,
+     "ls": "0.16em",
+     "color": "rgba(255,255,255,.6)",
+     "w": 360,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "text",
+     "html": "Certificates in <span class=bl>your academy's name.</span>",
+     "x": 56,
+     "y": 92,
+     "size": 38,
+     "weight": 700,
+     "lh": 1.08,
+     "ls": "-0.03em",
+     "w": 320
+    },
+    {
+     "type": "text",
+     "html": "Issued automatically when a student completes the course, with a unique ID to download and share.",
+     "x": 56,
+     "y": 232,
+     "size": 14,
+     "weight": 300,
+     "lh": 1.45,
+     "color": "rgba(255,255,255,.72)",
+     "w": 300
+    },
+    {
+     "type": "window",
+     "src": "studio/course-curriculum",
+     "crop": [
+      296,
+      320,
+      640,
+      470
+     ],
+     "x": 400,
+     "y": 56,
+     "w": 380
+    },
+    {
+     "type": "phone",
+     "src": "student/course-enrolled-m",
+     "crop": [
+      80,
+      640
+     ],
+     "x": 372,
+     "y": 196,
+     "w": 160,
+     "z": 3
+    },
+    {
+     "type": "html",
+     "x": 560,
+     "y": 268,
+     "z": 4,
+     "html": "<div style=\"position:relative;width:210px;background:#fff;border-radius:5.8px;padding:5.2px;box-shadow:0 1px 2px rgba(21,21,21,.05),0 24px 50px -18px rgba(21,21,21,.35)\"><div style=\"border:1px solid #DADDF5;border-radius:3.5px;padding:12.8px 15.2px 10.5px;text-align:center;background:linear-gradient(180deg,#FBFBFF,#fff)\"><div style=\"position:relative;\"><div style=\"display:flex;align-items:center;justify-content:center;gap:4.1px\"><span style=\"width:12.8px;height:12.8px;border-radius:3.5px;background:#2B44FF;color:#fff;display:grid;place-items:center;font:700 7.0px/1 Inter\">Y</span><span style=\"font:700 7.3px/1 Inter;letter-spacing:-.01em\">Your Academy</span></div></div><div style=\"position:relative;margin-top:8.2px\"><div style=\"font:500 4.7px/1 JetBrains Mono;letter-spacing:.22em;color:#2B44FF;text-transform:uppercase\">Certificate of Completion</div></div><div style=\"font:400 5.2px/1 Inter;color:#8A8F9E;margin-top:5.8px\">This is to certify that</div><div style=\"position:relative;margin-top:3.5px\"><div style=\"font:700 12.8px/1.1 Inter;letter-spacing:-.03em;color:#151515\">Student A</div></div><div style=\"position:relative;margin-top:4.7px\"><div style=\"font:400 5.5px/1.35 Inter;color:#3A3D47\">has completed <b style=\"font-weight:600;color:#151515\">Spoken English: 60-Day Speaking Course</b></div></div><div style=\"position:relative;margin-top:2.9px\"><div style=\"font:400 5.0px/1.3 Inter;color:#6B7080\">Completed 32 lessons and the final test · 1 Dec 2026</div></div><div style=\"display:flex;justify-content:space-between;align-items:flex-end;margin-top:10.5px;text-align:left\"><div style=\"position:relative;\"><div style=\"font:500 4.4px/1.3 JetBrains Mono;color:#6B7080\">Certificate ID<br><span style=\"color:#151515\">YA-2026-000123</span></div></div><div style=\"position:relative;text-align:right\"><div style=\"width:52.5px;border-top:1px solid #C9CCD6;margin-left:auto\"></div><div style=\"font:400 4.4px/1.3 Inter;color:#6B7080;margin-top:2.3px\">Issued by Your Academy</div></div></div><div style=\"position:relative;\"><div style=\"font:400 4.1px/1.35 Inter;color:#8A8F9E;margin-top:7.0px;padding-top:4.7px;border-top:1px solid #EEF0F4\">Records completion of a course run by Your Academy. Not a government or university qualification.</div></div></div><div style=\"position:absolute;top:-5.8px;right:8.2px;background:#151515;color:#fff;font:500 4.4px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;padding:2.9px 4.7px;border-radius:2.9px\">Illustrative sample</div></div>",
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "name": "is-is-not",
+   "h": 370,
+   "glows": [
+    [
+     30,
+     50,
+     0.2,
+     420
+    ]
+   ],
+   "layers": [
+    {
+     "type": "html",
+     "x": 30,
+     "y": 78,
+     "html": "<div style=\"position:relative;width:290px;background:#fff;border-radius:8.1px;padding:7.2px;box-shadow:0 1px 2px rgba(21,21,21,.05),0 24px 50px -18px rgba(21,21,21,.35)\"><div style=\"border:1px solid #DADDF5;border-radius:4.8px;padding:17.7px 20.9px 14.5px;text-align:center;background:linear-gradient(180deg,#FBFBFF,#fff)\"><div style=\"position:relative;\"><div style=\"display:flex;align-items:center;justify-content:center;gap:5.6px\"><span style=\"width:17.7px;height:17.7px;border-radius:4.8px;background:#2B44FF;color:#fff;display:grid;place-items:center;font:700 9.7px/1 Inter\">Y</span><span style=\"font:700 10.1px/1 Inter;letter-spacing:-.01em\">Your Academy</span></div></div><div style=\"position:relative;margin-top:11.3px\"><div style=\"font:500 6.4px/1 JetBrains Mono;letter-spacing:.22em;color:#2B44FF;text-transform:uppercase\">Certificate of Completion</div></div><div style=\"font:400 7.2px/1 Inter;color:#8A8F9E;margin-top:8.1px\">This is to certify that</div><div style=\"position:relative;margin-top:4.8px\"><div style=\"font:700 17.7px/1.1 Inter;letter-spacing:-.03em;color:#151515\">Student A</div></div><div style=\"position:relative;margin-top:6.4px\"><div style=\"font:400 7.7px/1.35 Inter;color:#3A3D47\">has completed <b style=\"font-weight:600;color:#151515\">Spoken English: 60-Day Speaking Course</b></div></div><div style=\"position:relative;margin-top:4.0px\"><div style=\"font:400 6.8px/1.3 Inter;color:#6B7080\">Completed 32 lessons and the final test · 1 Dec 2026</div></div><div style=\"display:flex;justify-content:space-between;align-items:flex-end;margin-top:14.5px;text-align:left\"><div style=\"position:relative;\"><div style=\"font:500 6.0px/1.3 JetBrains Mono;color:#6B7080\">Certificate ID<br><span style=\"color:#151515\">YA-2026-000123</span></div></div><div style=\"position:relative;text-align:right\"><div style=\"width:72.5px;border-top:1px solid #C9CCD6;margin-left:auto\"></div><div style=\"font:400 6.0px/1.3 Inter;color:#6B7080;margin-top:3.2px\">Issued by Your Academy</div></div></div><div style=\"position:relative;\"><div style=\"font:400 5.6px/1.35 Inter;color:#8A8F9E;margin-top:9.7px;padding-top:6.4px;border-top:1px solid #EEF0F4\">Records completion of a course run by Your Academy. Not a government or university qualification.</div></div></div><div style=\"position:absolute;top:-8.1px;right:11.3px;background:#151515;color:#fff;font:500 6.0px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;padding:4.0px 6.4px;border-radius:4.0px\">Illustrative sample</div></div>"
+    },
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "It is",
+     "x": 352,
+     "y": 30,
+     "size": 9.5,
+     "ls": "0.12em",
+     "color": "#2B44FF",
+     "w": 220,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "card",
+     "x": 352,
+     "y": 52,
+     "w": 232,
+     "pad": 16,
+     "html": "<div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#151515;margin:0 0 0px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#EEF0FF;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span>Your academy's own proof that a student finished your course</span></div>"
+    },
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "It is not",
+     "x": 352,
+     "y": 150,
+     "size": 9.5,
+     "ls": "0.12em",
+     "color": "#6B7080",
+     "w": 220,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "card",
+     "x": 352,
+     "y": 172,
+     "w": 232,
+     "pad": 16,
+     "html": "<div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#151515;margin:0 0 12px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#FDECEC;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#D64545\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>A government certificate</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#151515;margin:0 0 12px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#FDECEC;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#D64545\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>A university degree</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#151515;margin:0 0 12px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#FDECEC;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#D64545\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>A licence to practise</span></div><div style=\"display:flex;gap:10px;align-items:center;font:500 13px/1.3 Inter;color:#151515;margin:0 0 0px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#FDECEC;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#D64545\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>A job guarantee</span></div>"
+    }
+   ]
+  },
+  {
+   "name": "what-to-put",
+   "h": 360,
+   "glows": [
+    [
+     35,
+     50,
+     0.2,
+     440
+    ]
+   ],
+   "layers": [
+    {
+     "type": "html",
+     "x": 52,
+     "y": 60,
+     "html": "<div style=\"position:relative;width:320px;background:#fff;border-radius:8.9px;padding:8.0px;box-shadow:0 1px 2px rgba(21,21,21,.05),0 24px 50px -18px rgba(21,21,21,.35)\"><div style=\"border:1px solid #DADDF5;border-radius:5.3px;padding:19.6px 23.1px 16.0px;text-align:center;background:linear-gradient(180deg,#FBFBFF,#fff)\"><div style=\"position:relative;\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;position:absolute;left:-24.9px;top:50%;transform:translateY(-50%)\">1</span><div style=\"display:flex;align-items:center;justify-content:center;gap:6.2px\"><span style=\"width:19.6px;height:19.6px;border-radius:5.3px;background:#2B44FF;color:#fff;display:grid;place-items:center;font:700 10.7px/1 Inter\">Y</span><span style=\"font:700 11.1px/1 Inter;letter-spacing:-.01em\">Your Academy</span></div></div><div style=\"position:relative;margin-top:12.4px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;position:absolute;left:-24.9px;top:50%;transform:translateY(-50%)\">2</span><div style=\"font:500 7.1px/1 JetBrains Mono;letter-spacing:.22em;color:#2B44FF;text-transform:uppercase\">Certificate of Completion</div></div><div style=\"font:400 8.0px/1 Inter;color:#8A8F9E;margin-top:8.9px\">This is to certify that</div><div style=\"position:relative;margin-top:5.3px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;position:absolute;left:-24.9px;top:50%;transform:translateY(-50%)\">3</span><div style=\"font:700 19.6px/1.1 Inter;letter-spacing:-.03em;color:#151515\">Student A</div></div><div style=\"position:relative;margin-top:7.1px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;position:absolute;left:-24.9px;top:50%;transform:translateY(-50%)\">4</span><div style=\"font:400 8.4px/1.35 Inter;color:#3A3D47\">has completed <b style=\"font-weight:600;color:#151515\">Spoken English: 60-Day Speaking Course</b></div></div><div style=\"position:relative;margin-top:4.4px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;position:absolute;left:-24.9px;top:50%;transform:translateY(-50%)\">5</span><div style=\"font:400 7.6px/1.3 Inter;color:#6B7080\">Completed 32 lessons and the final test · 1 Dec 2026</div></div><div style=\"display:flex;justify-content:space-between;align-items:flex-end;margin-top:16.0px;text-align:left\"><div style=\"position:relative;\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;position:absolute;left:-24.9px;top:50%;transform:translateY(-50%)\">6</span><div style=\"font:500 6.7px/1.3 JetBrains Mono;color:#6B7080\">Certificate ID<br><span style=\"color:#151515\">YA-2026-000123</span></div></div><div style=\"position:relative;text-align:right\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;position:absolute;right:-24.9px;top:50%;transform:translateY(-50%)\">7</span><div style=\"width:80.0px;border-top:1px solid #C9CCD6;margin-left:auto\"></div><div style=\"font:400 6.7px/1.3 Inter;color:#6B7080;margin-top:3.6px\">Issued by Your Academy</div></div></div><div style=\"position:relative;\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;position:absolute;left:-24.9px;top:50%;transform:translateY(-50%)\">8</span><div style=\"font:400 6.2px/1.35 Inter;color:#8A8F9E;margin-top:10.7px;padding-top:7.1px;border-top:1px solid #EEF0F4\">Records completion of a course run by Your Academy. Not a government or university qualification.</div></div></div><div style=\"position:absolute;top:-8.9px;right:12.4px;background:#151515;color:#fff;font:500 6.7px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;padding:4.4px 7.1px;border-radius:4.4px\">Illustrative sample</div></div>"
+    },
+    {
+     "type": "card",
+     "x": 404,
+     "y": 34,
+     "w": 186,
+     "pad": 16,
+     "html": "<div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;margin:0 0 11px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;flex:none\">1</span><span>Academy name and logo</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;margin:0 0 11px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;flex:none\">2</span><span>Certificate of Completion</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;margin:0 0 11px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;flex:none\">3</span><span>Student's full name</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;margin:0 0 11px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;flex:none\">4</span><span>Exact course name</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;margin:0 0 11px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;flex:none\">5</span><span>What completing meant, and the date</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;margin:0 0 11px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;flex:none\">6</span><span>Unique certificate ID</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;margin:0 0 11px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;flex:none\">7</span><span>Who issued it</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;margin:0 0 0px\"><span style=\"display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#2B44FF;color:#fff;font:700 9px/1 Inter;flex:none\">8</span><span>One honest line</span></div>"
+    }
+   ]
+  },
+  {
+   "name": "course-setup",
+   "h": 350,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     500
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/courses-new-course",
+     "crop": [
+      296,
+      120,
+      642,
+      300
+     ],
+     "x": 24,
+     "y": 34,
+     "w": 420
+    },
+    {
+     "type": "window",
+     "src": "studio/courses-new-course",
+     "crop": [
+      956,
+      170,
+      320,
+      290
+     ],
+     "chrome": false,
+     "x": 380,
+     "y": 120,
+     "w": 206,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "A title students will show",
+     "x": 40,
+     "y": 296,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    },
+    {
+     "type": "pill",
+     "text": "Your banner",
+     "x": 470,
+     "y": 80,
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "modules-completion",
+   "h": 470,
+   "glows": [
+    [
+     55,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/course-curriculum",
+     "crop": [
+      296,
+      320,
+      640,
+      640
+     ],
+     "x": 60,
+     "y": 20,
+     "w": 430
+    },
+    {
+     "type": "pill",
+     "text": "A test as the last lesson",
+     "x": 400,
+     "y": 300,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    },
+    {
+     "type": "pill",
+     "text": "Video, document, test, live class",
+     "x": 330,
+     "y": 62,
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "brand-profile",
+   "h": 410,
+   "glows": [
+    [
+     50,
+     50,
+     0.2,
+     500
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/domain-list",
+     "crop": [
+      440,
+      206,
+      330,
+      96
+     ],
+     "x": 30,
+     "y": 130,
+     "w": 360
+    },
+    {
+     "type": "phone",
+     "src": "student/home-m",
+     "crop": [
+      0,
+      640
+     ],
+     "x": 386,
+     "y": 34,
+     "w": 200,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "Your own domain",
+     "x": 40,
+     "y": 70,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    },
+    {
+     "type": "pill",
+     "text": "The same name on your academy site",
+     "x": 60,
+     "y": 300,
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "student-side",
+   "h": 430,
+   "glows": [
+    [
+     50,
+     55,
+     0.22,
+     480
+    ]
+   ],
+   "layers": [
+    {
+     "type": "phone",
+     "src": "student/course-modules-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 34,
+     "y": 30,
+     "w": 190
+    },
+    {
+     "type": "phone",
+     "src": "student/course-enrolled-m",
+     "crop": [
+      80,
+      700
+     ],
+     "x": 200,
+     "y": 62,
+     "w": 190,
+     "z": 2
+    },
+    {
+     "type": "html",
+     "x": 382,
+     "y": 150,
+     "z": 3,
+     "rot": 2,
+     "html": "<div style=\"position:relative;width:210px;background:#fff;border-radius:5.8px;padding:5.2px;box-shadow:0 1px 2px rgba(21,21,21,.05),0 24px 50px -18px rgba(21,21,21,.35)\"><div style=\"border:1px solid #DADDF5;border-radius:3.5px;padding:12.8px 15.2px 10.5px;text-align:center;background:linear-gradient(180deg,#FBFBFF,#fff)\"><div style=\"position:relative;\"><div style=\"display:flex;align-items:center;justify-content:center;gap:4.1px\"><span style=\"width:12.8px;height:12.8px;border-radius:3.5px;background:#2B44FF;color:#fff;display:grid;place-items:center;font:700 7.0px/1 Inter\">Y</span><span style=\"font:700 7.3px/1 Inter;letter-spacing:-.01em\">Your Academy</span></div></div><div style=\"position:relative;margin-top:8.2px\"><div style=\"font:500 4.7px/1 JetBrains Mono;letter-spacing:.22em;color:#2B44FF;text-transform:uppercase\">Certificate of Completion</div></div><div style=\"font:400 5.2px/1 Inter;color:#8A8F9E;margin-top:5.8px\">This is to certify that</div><div style=\"position:relative;margin-top:3.5px\"><div style=\"font:700 12.8px/1.1 Inter;letter-spacing:-.03em;color:#151515\">Student A</div></div><div style=\"position:relative;margin-top:4.7px\"><div style=\"font:400 5.5px/1.35 Inter;color:#3A3D47\">has completed <b style=\"font-weight:600;color:#151515\">Spoken English: 60-Day Speaking Course</b></div></div><div style=\"position:relative;margin-top:2.9px\"><div style=\"font:400 5.0px/1.3 Inter;color:#6B7080\">Completed 32 lessons and the final test · 1 Dec 2026</div></div><div style=\"display:flex;justify-content:space-between;align-items:flex-end;margin-top:10.5px;text-align:left\"><div style=\"position:relative;\"><div style=\"font:500 4.4px/1.3 JetBrains Mono;color:#6B7080\">Certificate ID<br><span style=\"color:#151515\">YA-2026-000123</span></div></div><div style=\"position:relative;text-align:right\"><div style=\"width:52.5px;border-top:1px solid #C9CCD6;margin-left:auto\"></div><div style=\"font:400 4.4px/1.3 Inter;color:#6B7080;margin-top:2.3px\">Issued by Your Academy</div></div></div><div style=\"position:relative;\"><div style=\"font:400 4.1px/1.35 Inter;color:#8A8F9E;margin-top:7.0px;padding-top:4.7px;border-top:1px solid #EEF0F4\">Records completion of a course run by Your Academy. Not a government or university qualification.</div></div></div><div style=\"position:absolute;top:-5.8px;right:8.2px;background:#151515;color:#fff;font:500 4.4px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;padding:2.9px 4.7px;border-radius:2.9px\">Illustrative sample</div></div>"
+    },
+    {
+     "type": "pill",
+     "text": "Your progress, module by module",
+     "x": 380,
+     "y": 30,
+     "tone": "blue",
+     "z": 4
+    },
+    {
+     "type": "pill",
+     "text": "Issued on completion",
+     "x": 430,
+     "y": 96,
+     "icon": "check",
+     "z": 4
+    },
+    {
+     "type": "pill",
+     "text": "Download and share",
+     "x": 440,
+     "y": 360,
+     "icon": "check",
+     "z": 4
+    }
+   ]
+  }
+ ]
+}

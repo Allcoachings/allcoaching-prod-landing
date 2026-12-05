@@ -173,7 +173,7 @@ The Results tab shows attempts, the average score and the top score, then the to
 
 The rank table with score, accuracy, time and percentile, and Export ranks. Studio preview · sample data. Student names and scores are placeholders.
 
-Each test has its own time limit and the paper submits itself when the time ends, you decide how many attempts a student gets, and a student who tries to leave mid-test is asked to confirm first. In the app, the test runs with an anti-cheat screen lock. Tags on a test feed topic-wise analytics, so you can see which chapter the batch is losing marks in. All of this is listed on the [test series feature page](https://allcoaching.in/features/test-series).
+Each test has its own time limit and the paper submits itself when the time ends, you decide how many attempts a student gets, and a student who tries to leave mid-test is asked to confirm first. In the app, the test runs with an anti-cheat screen lock. Tags on a test feed topic-wise analytics, so you can see which chapter the batch is losing marks in. All of this is listed on the [test series feature page](https://allcoaching.in/features/test-series). For the settings and paper habits that make copying slow, see [how to stop cheating in online tests for your coaching](https://allcoaching.in/blog/how-to-stop-cheating-in-online-coaching-tests).
 
 ### 4. One test, inside the courses you sell
 

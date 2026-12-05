@@ -39,7 +39,9 @@ Used in ads, social, WhatsApp and `blogs/hinglish/`. Roman script, natural mix (
 | No setup fee | "No setup fee" |
 | Video | "Unlimited YouTube video in your branded player; uploaded video within your plan's storage" |
 | Live | "Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours" |
-| Tests | "Test series with auto-grading, negative marking, rank and percentile, leaderboard and solutions, and an anti-cheat screen lock in the app" (no random order: not in the code, 4 Dec 2026) |
+| Tests | "Test series with auto-grading, negative marking, rank and percentile, leaderboard and solutions, random question order, and an anti-cheat screen lock in the app" (owner, 5 Dec 2026) |
+| Certificates | "Course completion certificates for your students" (owner, 5 Dec 2026; a completion proof, not an accredited degree) |
+| Student export | "Export your student list" (owner, 5 Dec 2026) |
 | Import | "Bulk-import your students from Excel or Google Sheet" (owner, 4 Dec 2026) |
 | Course pages | "A course page with SEO, schema and checkout is created when you save a course" |
 | Payments | "UPI and card checkout; payouts go to your bank automatically" |
@@ -50,7 +52,7 @@ Used in ads, social, WhatsApp and `blogs/hinglish/`. Roman script, natural mix (
 | Self-serve | "No sales call, no developer, set it up yourself" |
 
 ### UNVERIFIED — leave out or ask the owner
-NOT FOUND IN CODE (checked 1–4 Dec 2026 in the studio, student web, student app and both backends) — do not claim in new content until the owner confirms it is live: course completion certificates · random question or option order (the studio saves shuffle as off on every test) · student-list export from a course · a screen lock on the WEBSITE test (see below) · App Store Connect steps in the studio (the App page is Android only; iPhone is marked "Later"). Existing live pages that say these wait for the owner's decision. Owner-confirmed on 2026-12-04 although the checked code did not show them: bulk student import ("import hai") and an anti-cheat screen lock in the app ("screen lock bhi hai app me"). Write "bulk-import students" and "anti-cheat screen lock in the app"; never say the lock works on the website test or that it is a full-screen browser lock.
+NOT FOUND IN CODE (checked 1–4 Dec 2026 in the studio, student web, student app and both backends) — do not claim in new content until the owner confirms it is live: a screen lock on the WEBSITE test (see below) · App Store Connect steps in the studio (the App page is Android only; iPhone is marked "Later"). Existing live pages that say these wait for the owner's decision. Owner-confirmed on 2026-12-04 although the checked code did not show them: bulk student import ("import hai") and an anti-cheat screen lock in the app ("screen lock bhi hai app me"). Owner-confirmed on 2026-12-05 (item 11): course completion certificates, random question order, student-list export, 500+ educators, automatic fee reminders and access expiry, push notifications, course pages built automatically with SEO and schema, Pro 4K video and live-room hours. Claim them plainly. Write "bulk-import students" and "anti-cheat screen lock in the app"; never say the lock works on the website test or that it is a full-screen browser lock.
 
 AI recommendation/matching · Widevine/FairPlay or other named DRM standards · forensic watermarking · takedown SLAs · student-traffic or marketplace-visit numbers · refund rates · earnings statistics · "set up in X minutes" as a promise (say "in a few clicks" / "same day, typically") · studio-v5 mock-up numbers (referral %, discount stats, verification badge, community stats) · live-classroom add-on plan prices.
 

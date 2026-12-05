@@ -72,10 +72,8 @@ RULES = [
     ('free-start', 'ERROR', r'single rupee of investment|you have paid nothing|risks? nothing to begin|provided free by (educator )?platforms|free ho chuka|free-tier (me )?included', 'any'),
     ('marketplace-promise', 'ERROR', r'marketplace-backed (studio|platform)|studio (that lives )?inside a (student |shared )?marketplace|marketplace[^.]{0,40}\b(brings?|supplies|routes) (you )?(new )?students|marketplace discovery is included', 'any'),
     # --- not found in code, owner decision pending (references/04 UNVERIFIED) ---
-    ('random-order', 'REVIEW', r'random(i[sz]ed)? (question|option)s?( and option)?( order)?|shuffl(e|ed|es|ing) (the )?(questions|options)|question (order )?shuffl', 'ours_pos'),
-    ('certificates', 'REVIEW', r'\b(completion |branded |auto(matic)?(ally)? |digital )?certificates?\b', 'ours_pos'),
+    # certificates, random order and student export: owner-confirmed 2026-12-05 (item 11), rules removed.
     ('fullscreen-lock', 'REVIEW', r'full[- ]screen (anti[- ]cheat )?(lock|mode|exam)', 'ours_pos'),
-    ('student-export', 'REVIEW', r'export (the |your )?student (list|contacts)', 'ours_pos'),
 ]
 RULES = [(i, s, re.compile(p, re.I), m) for i, s, p, m in RULES]
 COMP = re.compile(COMPETITORS, re.I)
