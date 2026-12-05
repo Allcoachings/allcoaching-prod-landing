@@ -14,6 +14,985 @@ See also: https://allcoaching.in/llms.txt (summary index) and https://allcoachin
 
 ---
 
+# Course Completion Certificate in My Academy Name: Which LMS?
+
+**Source:** https://allcoaching.in/blog/course-completion-certificate-for-online-courses  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** For skill educators: a course completion certificate is your academy's own proof, not a government or university award. What to print on it and which plan fits.
+
+Amit RatanUpdated 5 Dec 2026 · 23 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+If you run a skill course such as spoken English, coding, design, Tally or yoga teacher training and your students ask for a certificate at the end, take a platform that issues the certificate in your own academy's name, automatically, when a student completes the course, with the student's name and a unique certificate ID on it. On AllCoaching that is part of Courses: certificates carry your branding, are issued automatically on completion, and students can download and share them. For an educator whose course sales are under about ₹20,000 a month, the fit is the Starter yearly plan at ₹6,999 a year plus a 10% fee per sale (prices + 18% GST), with a 7-day free trial and no card needed.
+
+One thing has to be said before anything else. A course completion certificate is your academy's own certificate. It is not a government certificate, a university degree or diploma, or a licence to practise, and no platform can turn it into one. It says that this student finished this course with you. That is worth something to a student, as long as nobody pretends it is something else.
+
+This guide is for the educator whose students keep asking "sir, certificate milega?". It covers what a completion certificate is and is not, what to print on it, the wording for five kinds of skill course, what to check in a platform, how certificates work in the AllCoaching studio with real screenshots, and which plan fits. If you want the same topic in Hinglish, read students ko online certificate kaise de.
+
+
+
+
+
+
+## Key takeaways
+
+
+- A completion certificate is your academy's own proof that a student finished your course. It is not a government certificate, a university degree or a licence.
+
+- Only universities can grant degrees in India: section 22 of the UGC Act, 1956 says the right of conferring or granting degrees "shall be exercised only by a University" set up under an Act, a deemed university, or an institution empowered by Parliament.
+
+- Print eight things on it: your academy's name and logo, the words "Certificate of Completion", the student's full name, the exact course name, what completing meant and the date, a unique certificate ID, who issued it, and one honest line on what it is not.
+
+- Never write "government approved", "recognised", "diploma" or "degree" unless a body that can give that status has given it to you in writing.
+
+- On AllCoaching, certificates are part of Courses: they carry your branding, are issued automatically when a student completes the course, each has a unique ID, and students can download and share them.
+
+- Plan for most skill educators starting out: Starter yearly, ₹6,999 a year + 10% per sale, while course sales are under about ₹20,000 a month. Above about ₹39,000 a month, Starter monthly at ₹3,999 a month with 0% commission. Prices + 18% GST.
+
+- Every plan starts with a 7-day free trial, no card needed. There is no free plan and no refund on paid plans, so issue yourself a test certificate during the trial.
+
+
+
+
+
+
+
+## Which platform gives a completion certificate under my academy's name?
+
+Take a platform where your course runs under your own academy's name and the certificate is issued by that academy, automatically, when the student completes the course, with a unique ID on each one. A platform whose certificate shows its own name in large letters and yours in small ones is giving your students a certificate from the platform, which is a different thing.
+
+The reason this matters is that a completion certificate borrows all of its value from the name on it. If a student of your spoken English batch shows the certificate to a friend, the friend should see your academy, the course and the student's name. That is how a certificate brings you the next student.
+
+
+
+What a completion certificate is, and the four things it is not. Illustrative sample certificate, not a studio screenshot.
+
+The question we hear from skill educators is rarely "can I give a certificate". It is "my student asked if it is government approved, what do I say?". The honest answer is no, and the rest of this guide shows how to say that without losing the student.
+
+
+
+
+
+
+## What is a course completion certificate, and what is it not?
+
+A course completion certificate is a document issued by the academy that ran a course, stating that a named student completed that course on a given date. It records a fact about your course. It does not give the student a qualification that the government, a university or an employer is bound to accept.
+
+The line between the two is set by law. Section 22 of the University Grants Commission Act, 1956 says: "The right of conferring or granting degrees shall be exercised only by a University established or incorporated by or under a Central Act, a Provincial Act or a State Act or an institution deemed to be a University under section 3 or an institution specially empowered by an Act of Parliament to confer or grant degrees."1 The UGC also publishes a state-wise list of fake universities; the list on its site, dated February 2026, names 32 of them.2
+
+Government-linked certification exists for skills too, and it is a separate system from your academy. Yoga is the clearest example: the Yoga Certification Board describes itself as "established by Ministry of Ayush, Government of India" and as "the only Board which has been set up by any Government for certification in the field of Yoga".3 For vocational skills, the National Skill Development Corporation works "under the aegis of the Ministry of Skill Development and Entrepreneurship".5 A certificate from your academy is not part of either system unless that body has approved you.
+
+
+
+Your completion certificateGovernment-linked skill certificationUniversity degree or diploma
+
+Who issues itYour academyA government board or a body it has approvedA university, deemed university or institution empowered by Parliament
+What it saysThe student completed your courseThe student met that body's standardThe student earned a degree or diploma
+Who decides the standardYouThe certifying bodyThe university and its regulator
+Can you issue it yourselfYesOnly if that body has approved youNo
+Honest name for itCertificate of completionThe name that body gives itDegree or diploma
+
+A general map, not legal advice. For a specific course, ask the certifying body or a lawyer.
+
+
+
+
+### Is an academy's own certificate worth anything to a student?
+
+Yes, in three honest ways. It is a reason to finish the course, because a visible goal helps a student reach the last module. It is something to show: on a CV, in a portfolio, or to a parent who paid the fee. And it carries your academy's name to people who have never heard of you. What it cannot do is replace the skill. A design student is hired for the portfolio, a coder for the code, a spoken English student for how they speak in the interview.
+
+
+Question educators ask
+
+
+
+### My student wants a "government recognised" certificate. What do I tell them?
+
+Tell them plainly that your certificate is your academy's certificate of completion and not a government or university qualification. If they need a government-linked certificate, name the body that gives it for your field and offer your course as the preparation for it. A student who hears this before paying trusts you more than one who finds out later.
+
+
+
+
+
+
+
+## What should a course completion certificate say?
+
+A completion certificate should say eight things: your academy's name and logo, the words "Certificate of Completion", the student's full name, the exact course name, what completing meant and the date, a unique certificate ID, who issued it, and one honest line on what the certificate is not. Someone who has never met you should understand it in ten seconds.
+
+
+
+The eight elements on one page. Illustrative sample, not a studio screenshot.
+
+
+- Your academy's name and logo. The issuer comes first. Use the same name as your website and app.
+
+- "Certificate of Completion". Use these words. "Diploma", "degree" and "certification" all promise more than a completion certificate gives.
+
+- The student's full name, spelt the way they want it on a CV. Ask for it at enrolment.
+
+- The exact course name. "Spoken English: 60-Day Speaking Course" is clear. "English Mastery Programme" tells a reader nothing.
+
+- What completing meant, and the date. For example the number of lessons or weeks, and whether there was a final test.
+
+- A unique certificate ID. A number that belongs to this certificate only, so that you can confirm it is real when someone asks.
+
+- Who issued it. Your name and role, or the academy's name again.
+
+- One honest line. For example: "This certificate records completion of a course run by [your academy]. It is not a government or university qualification."
+
+
+Not every platform lets you print all eight on the certificate itself. What cannot go on the certificate goes on the course page: the syllabus, the duration, how completion is counted and the honest line. Our guide on how to write a course description covers that page.
+
+
+
+
+#### Wording that is safe
+
+"Certificate of completion from [your academy]". "Has completed the 12-week Web Design Foundations course". "Completed 32 lessons and the final test". "Certificate ID: YA-2026-000123".
+
+
+
+#### Wording to avoid
+
+"Government approved" or "govt. recognised". "Diploma" or "degree". "Certified professional". "ISO certified course". "100% job guarantee". The logo of a ministry, a university or a software company that has not authorised you.
+
+
+There is a consumer-law reason for care as well. The Central Consumer Protection Authority's Guidelines for Prevention of Misleading Advertisement in Coaching Sector, 2024, as summarised by the government's press release, prohibit false claims related to the "courses offered, their duration, faculty qualifications, fees, and refund policies" and to "job security promises".4 The guidelines define coaching in their own way and leave out some activities, so check whether they cover your class. Either way, the standard is the right one: say only what is true about your course and your certificate.
+
+
+
+
+
+
+## What should the certificate say for spoken English, coding, design, Tally or yoga teacher training?
+
+The certificate names the course and the fact of completion; the claim about what the student can now do belongs to the student's own work, and any outside recognition belongs to the body that gives it. The table below gives a safe line for five common skill courses.
+
+
+
+CourseA safe line on the certificatePut on the course pageDo not imply
+
+Spoken EnglishHas completed the 60-Day Speaking CourseLessons, speaking practice, how the final test worksA language level from an international test you do not conduct
+CodingHas completed Python for Beginners (10 weeks)Topics, projects built, tools usedThat the student is a "certified developer"
+DesignHas completed Graphic Design FoundationsProjects the student finishes for a portfolioAuthorisation by a software company
+Tally and accountingHas completed a course on accounting with TallyChapters, practice files, GST topics coveredThat the software's company issued or authorised the certificate, unless it has
+Yoga teacher trainingHas completed the 200-hour course of [your academy]Hours, syllabus, who taughtCertification by the Yoga Certification Board, which only that board and its approved bodies can give
+
+Examples of wording, not legal advice. Course names and hours are illustrative.
+
+
+Yoga teacher training needs one more sentence, because students often expect a certificate that lets them teach anywhere. The Yoga Certification Board runs its own certifications, with names such as Yoga Protocol Instructor, Yoga Wellness Instructor and Yoga Teacher and Evaluator.3 If your students want one of those, say on your course page that your course prepares them and that the board's own assessment is separate. Our guide on teaching yoga and fitness classes online has more on running such a course, and the one for spoken English teachers covers batches and practice sessions.
+
+
+
+
+
+
+## What should you check in a platform before you promise certificates?
+
+Check eight things: whose name is on the certificate, whether it is issued automatically, whether each one has a unique ID, whether the student can download it, how completion is counted, whether the course sits on your own domain, whether there is a charge per certificate, and what happens to issued certificates if you leave. Ask for the answers in writing, then test them in a trial.
+
+
+
+CheckWhy it mattersAsk the platform
+
+Whose nameThe certificate should build your academy, not the platformIs it issued under my brand and logo?
+Automatic issueMaking each one by hand stops working after one batchIs it issued when the student completes the course?
+Unique IDWithout one, a certificate is an image anyone can editDoes every certificate carry its own ID?
+Download and shareStudents want it on the phone and on LinkedInCan the student download and share it?
+Completion ruleYou must be able to explain what "completed" meansHow is completion counted?
+Own domainThe course page is where a stranger checks what the course wasIs my course on my own domain?
+Charge per certificateA per-certificate fee grows with every batchIs there any fee per certificate or per student?
+If you leaveStudents keep certificates for yearsWhat happens to issued certificates and student data?
+
+
+
+The last row is the one people skip. Before you choose, read what happens to your students and data if you leave an LMS, and keep your own list of certificates issued (student, course, date, ID) whichever platform you use. If an agency built your current app, who owns an agency-built coaching app is the question to settle first.
+
+
+
+
+
+
+## How do certificates work in the AllCoaching studio?
+
+On AllCoaching a certificate is part of a course: students work through the course module by module and, when they complete it, a certificate with your branding is issued automatically, with your logo, the student's name and a unique certificate ID, which the student can download and share. That is how our own courses page describes it, and the same page adds that a certificate "is a proof of completion, not an accredited degree". We ask educators to use that line with their students too.
+
+The screens below are real studio and app screens with sample data. They show the course that a certificate is issued for. We do not have a screenshot of a certificate to show here, so the certificate drawn earlier in this guide is an illustrative layout and not the studio's own design.
+
+
+
+### 1. Create the course with the name you want students to show
+
+In Courses you press New course and fill in the title, a short description, the description, your price and a banner. The course page, its web address and its checkout are created for you from these details. Since a certificate is tied to a course, choose a title that reads well when a student shows it to someone else.
+
+
+
+The New course screen: title, descriptions and banner. Studio preview · sample data.
+
+
+
+### 2. Build it module by module
+
+The Content tab holds your modules, one for each chapter or week, and each module holds lessons: videos, documents, tests and live classes. A test can be a lesson in the last module, so the assessment sits inside the course the student works through. Decide what a student must finish before you publish, and write it on the course page.
+
+
+
+The Content tab of a course: modules, lessons and the buttons to add more. Studio preview · sample data.
+
+
+
+### 3. Set your academy's name and logo
+
+Your academy has a public profile in the studio with a display name, a logo and a short description of what you teach. This is the brand students see on your academy's page, and certificates carry your branding. Your academy website runs on your own domain and your own Android app carries the same name; see academy website and mobile app.
+
+
+
+Your own domain in the studio, and the same academy name on your academy site. Studio preview and student view · sample data.
+
+
+
+### 4. The student enrols, finishes and downloads
+
+A student opens the course in your app or on your website, enrols, and works through the modules. On completion the certificate is issued automatically; you do not make it by hand or send it on WhatsApp. The student downloads it and shares it where they like.
+
+
+
+The student's side: modules and progress on real screens, with an illustrative sample certificate. Student view · sample data.
+
+Two limits, stated plainly. We describe only what our courses page and product notes confirm, so this guide does not promise a signature line, a custom template or a public verification page; start the trial, complete your own course as a test student and look at the certificate before you tell students what theirs will show. And AllCoaching does not make any certificate government or university recognised. Nothing can, except the bodies that hold that power.
+
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+
+## Which option fits you?
+
+Pick by two things: how much your courses sell in a month, and whether you need your own iOS app. Certificates are part of Courses and are not listed as a difference between plans. The thresholds below are approximate, before 18% GST and payment-gateway charges.
+
+
+
+Your situationPickWhy
+
+You teach one skill course, first batches, sales under about ₹20,000 a monthStarter yearly: ₹6,999 a year + 10% per saleLowest fixed fee; courses, tests and students are unlimited
+Two or three courses, sales of about ₹20,000 to ₹39,000 a monthGrowth yearly: ₹12,999 a year + 7.5% per saleThe lower fee per sale makes it cost less overall than Starter yearly
+Steady batches, sales above about ₹39,000 a monthStarter monthly: ₹3,999 a month, 0% commissionPast this point a flat monthly fee leaves more with you
+Many of your students use iPhones, sales under about ₹40,000 a monthGrowth yearly: ₹12,999 a year + 7.5% per saleYour own iOS app comes on Growth and Pro, after 30 days
+Own iOS app and sales of about ₹40,000 to ₹78,000 a monthPro yearly: ₹24,999 a year + 5% per saleThe lowest fee per sale among yearly plans
+Own iOS app and sales above about ₹78,000 a monthGrowth monthly: ₹5,999 a month, 0% commissioniOS app with no fee on sales
+Your students need a government-linked certificate or a degreeThe body that issues it, not a platformNo LMS can grant that status; you can still teach the preparation course
+One weekend workshop, 10 students, no course to hostA certificate made in a design toolYou do not need an academy platform for one event
+
+Plan prices exclude 18% GST. The fee per sale applies to yearly plans and is plus GST. Payment-gateway charges are separate.
+
+
+An illustrative example: a spoken English educator enrols 60 students in a year at ₹2,499 each, which is ₹1,49,940 in sales. On Starter yearly that is ₹6,999 plus a 10% fee of ₹14,994, a total of ₹21,993 for the year before GST and gateway charges, and the plan table lists no separate charge for each certificate. If the same educator grew to 25 students a month at ₹1,999, about ₹49,975 a month, Starter monthly at ₹3,999 a month with 0% commission would cost less. The full comparison is in yearly vs monthly LMS plan and on the pricing page.
+
+The apps are published on your own Google Play Console and App Store Connect accounts, and the store fees are yours to pay. If you are still deciding what kind of app you need, see LMS with mobile app.
+
+
+
+
+
+
+## How to set up a completion certificate for your skill course: 7 steps
+
+Decide what completing means, name the course, write the honest line, set your academy's name and logo, build the course in modules, test it as a student, then tell students exactly what they will get. One week is enough for a course you already teach.
+
+
+- Decide what completing meansWrite one sentence: which modules, lessons and tests a student must finish. This is the rule your certificate stands for, so keep it simple enough to explain to a parent.
+
+- Name the course as it should readChoose a course title that is clear to a stranger, such as Spoken English: 60-Day Speaking Course, because the certificate is tied to that course.
+
+- Write the honest linePut on the course page that students get a certificate of completion from your academy, and that it is not a government or university qualification.
+
+- Set your academy's name and logoStart the 7-day free trial, then add your academy's display name and logo so that the certificate carries your branding.
+
+- Build the course in modulesCreate the course, add a module for each chapter or week, and add videos, PDFs, tests and live classes as lessons inside them.
+
+- Complete it yourself as a test studentEnrol with a second login, finish the course and look at the certificate that is issued. Note exactly what it shows before you promise anything.
+
+- Tell students what they will getAnnounce the certificate with its real contents, keep your own list of certificates issued with student, course, date and ID, and answer the government-approved question the same way every time.
+
+
+Do step six before you announce the certificate. What you see on your own test certificate is what you can promise, and nothing more.
+
+
+
+
+
+
+## When is AllCoaching not the right pick for certificates?
+
+AllCoaching is not the right pick if you need a certificate that is government or university recognised, a permanently free tool, a certificate for an offline workshop with no online course, or a platform that brings you students. Better to know now than after the trial.
+
+
+
+
+#### A good fit if
+
+You teach a skill course online or want to move it online. You want the certificate in your academy's name, issued without your effort each time. You also want your course, website, app and payments in one studio, and you are ready to set it up yourself, without a developer or a sales call.
+
+
+
+#### Not for you if
+
+Your students need a government-linked certificate, a degree or a licence. You need a free plan (there is a 7-day free trial, then paid plans, with no refund on paid plans). You only want a certificate file for a one-day offline event. You expect the platform to bring you students, or you need AI-written tests or school ERP features such as timetable, transport or payroll.
+
+
+If a certificate for a single workshop is all you need this year, a design tool and a spreadsheet of certificate numbers will do the job. Come back to a platform when you have a course that runs batch after batch.
+
+
+
+
+
+
+## What mistakes do educators make with certificates?
+
+The common mistakes are calling it a diploma, using an official-looking logo, promising a job, issuing it to everyone who paid, and keeping no record of what was issued.
+
+
+- Calling it a diploma or degree. The word decides what the student expects. "Certificate of completion" is accurate and enough.
+
+- Borrowing a logo. A ministry emblem, a university crest or a software company's logo on your certificate says they stand behind it. Use only your own.
+
+- Selling the certificate, not the course. "Get certified in 7 days" brings students who want paper. They leave poor reviews when the paper does not get them a job.
+
+- A certificate for paying, not finishing. If everyone gets one on day one, it records a payment. Tie it to completing the course.
+
+- No record. A year later someone asks whether a certificate is real. The unique ID answers that only if you can look it up. Keep your own list as well; our guide to student management for coaching institutes shows what to track.
+
+- Pricing the course on the certificate. Price it on what the student learns. See how to price online courses in India.
+
+
+If your course ends with a proper exam and you want rank and percentile for every student, that is a test series, not a certificate; see CBT test portal for coaching institutes.
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Course completion certificate
+A document issued by the academy that ran a course, stating that a named student completed that course on a given date. It is the academy's own certificate.
+Accreditation
+Formal recognition of an institution or a course by a body that has the legal power to give it. A platform or an educator cannot give it to themselves.
+UGC
+The University Grants Commission, set up under the UGC Act, 1956. Section 22 of the Act limits the right to grant degrees to universities and institutions empowered by law.
+Yoga Certification Board
+A board established by the Ministry of Ayush, Government of India, for certification in the field of yoga.
+Unique certificate ID
+A number or code that belongs to one certificate only, used to confirm that the certificate was really issued.
+Auto-issued certificate
+A certificate that the platform issues on its own when a student completes the course, without the educator making it by hand.
+Completion criteria
+The rule for what a student must finish in a course before it counts as completed.
+Module
+A section of a course, usually one chapter or week, that holds lessons such as videos, PDFs, tests and live classes.
+
+
+
+
+
+
+## Frequently asked questions
+
+I run a spoken English course online. Which platform gives my students a completion certificate in my academy's name?Take a platform where the course runs under your own brand and the certificate is issued by your academy when a student completes the course. On AllCoaching, certificates are part of Courses: they carry your branding, are issued automatically on completion, each has a unique ID, and students can download and share them. For course sales under about ₹20,000 a month the Starter yearly plan fits, at ₹6,999 a year plus 10% per sale, plus 18% GST.
+
+Is a course completion certificate from my own academy valid or government recognised?It is valid as what it is: your academy's statement that the student completed your course. It is not a government certificate, a university degree or a licence. Under section 22 of the UGC Act, 1956, only universities and institutions empowered by law can grant degrees. Say this to students before they pay.
+
+What should I write on a certificate for my coding or design course?Write your academy's name and logo, the words Certificate of Completion, the student's full name, the exact course name, what completing meant and the date, a unique certificate ID and who issued it. Add one honest line that it is not a government or university qualification. Do not write certified developer, diploma or any company's name that has not authorised you.
+
+I teach yoga teacher training online. Can my academy's certificate say the student is a certified yoga teacher?It can say the student completed your course, with the hours and syllabus on your course page. Government certification in yoga is given by the Yoga Certification Board, set up by the Ministry of Ayush, and by bodies it has approved. If your students want that, tell them your course is the preparation and the board's assessment is separate.
+
+Sir, meri Tally aur accounting ki class hai, kya main apne institute ke naam se certificate de sakta hoon?Haan, aap apne institute ke naam se course completion certificate de sakte hain. Us par likhiye ki student ne aapka course complete kiya hai, course ka exact naam, date aur ek unique certificate ID. Yeh mat likhiye ki certificate software company ya government ne diya hai, jab tak unhone aapko likhit me authorise na kiya ho.
+
+Mere students poochte hain certificate government approved hai ya nahi, main kya bolun?Seedha boliye ki yeh aapki academy ka course completion certificate hai, government ya university ka certificate nahi. Iski value aapke course, student ke kaam aur aapki academy ke naam se aati hai. Jo student pehle sach sunta hai, woh aap par zyada bharosa karta hai.
+
+Do I have to make each certificate by hand, or can it be issued automatically when a student finishes?On a platform with certificates built into courses, you do not make them by hand. On AllCoaching the certificate is issued automatically when a student completes the course, with the student's name and a unique certificate ID, and the student downloads it.
+
+Which AllCoaching plan should a skill educator with one course and 50 to 60 students a year take?Starter yearly usually fits: ₹6,999 a year plus a 10% fee per sale, plus 18% GST, while course sales are under about ₹20,000 a month. If sales cross about ₹39,000 a month, Starter monthly at ₹3,999 a month with 0% commission costs less. If you need your own iOS app, look at Growth or Pro, where it comes after 30 days.
+
+Is there a free platform where I can host my course and give certificates forever?AllCoaching is not that. It has a 7-day free trial with no card needed, then paid plans, and no refund on paid plans. If you only need a certificate file for a small one-time workshop, a design tool is enough and you do not need an academy platform yet.
+
+Can I charge more for my course because it comes with a certificate?Price the course on what the student learns and can show afterwards. A certificate helps students finish and gives them something to share, but a course sold mainly on its certificate attracts students who want paper, and they are the first to be disappointed.
+
+
+
+
+
+
+## Sources
+
+
+- University Grants Commission, "The University Grants Commission Act, 1956", section 22 (Right to confer degrees). ugc.gov.in, checked 1 December 2026.
+
+- University Grants Commission, "State-wise list of Fake Universities as on February, 2026" (32 listed). ugc.gov.in, checked 1 December 2026.
+
+- Yoga Certification Board, Ministry of Ayush, Government of India, home page. yogacertificationboard.nic.in, checked 1 December 2026.
+
+- Press Information Bureau, "Central Consumer Protection Authority Issues Guidelines for Prevention of Misleading Advertisement in Coaching Sector", 13 November 2024. pib.gov.in, checked 1 December 2026.
+
+- National Skill Development Corporation, "About NSDC". nsdcindia.org, checked 1 December 2026.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Certificates are part of Courses in the AllCoaching studio, and our own courses page calls them a proof of completion, not an accredited degree; this guide keeps to that line, and every legal and government fact here links to its official page, checked 1 December 2026.
+
+---
+
+# How to Stop Cheating in Online Tests for My Coaching (2026)
+
+**Source:** https://allcoaching.in/blog/how-to-stop-cheating-in-online-coaching-tests  
+**Published:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Students copy in your weekly online tests from home? Eight methods that reduce it, what no tool can stop, and the test settings and plan that fit your coaching.
+
+Amit RatanUpdated 5 Dec 2026 · 22 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+If your students take weekly tests from home and you can see them copying, do five things this week: show the questions in a different order to each student, cut the time so there is no slack to ask a friend, allow one attempt, open the test for a short fixed window, and release answers and explanations only after everyone has finished. Then keep weekly tests low-stakes and hold anything that decides a scholarship, a batch or a prize in your classroom.
+
+No tool stops cheating fully, and you should distrust any that says it does. A student at home can always keep a second phone beside the screen. What you can do is make copying slower than solving, and take away the reason to copy. If you want this inside your own academy, an AllCoaching test series runs with an anti-cheat screen lock in the app, questions in random order for each student, a timer and an attempts limit; Starter yearly costs ₹6,999 a year plus a 10% fee per sale, plus GST, and tests and students are unlimited.
+
+
+
+
+
+
+## Key takeaways
+
+
+- Five settings do most of the work: random question order, a tight timer, one attempt, a short test window, and answers released after the window closes.
+
+- Paper design is the strongest method: questions that need working, changed numbers and two sets of the same paper beat any lock.
+
+- No tool stops a second phone: a screen lock controls the test screen, not the room. Nobody can honestly guarantee a cheat-proof home test.
+
+- Lower the stakes: weekly tests are practice. Keep prizes, scholarships and batch selection for a test held in your classroom.
+
+- Read the result, not only the score: a very short time taken, a sudden jump or a home score far above the classroom score tells you where to look.
+
+- On AllCoaching: anti-cheat screen lock in the app, random question order, timer, attempts limit, and a leaderboard with rank, accuracy, time and percentile. From ₹6,999 a year + 10% per sale, or ₹3,999 a month at 0% commission, plus GST.
+
+- Not offered: webcam proctoring, AI proctoring and face detection. If you need those, a dedicated proctoring service is the right pick.
+
+
+
+
+
+
+
+## Why do students copy in online tests taken from home?
+
+Students copy in home tests mainly because they can: nobody is watching, the answers travel on WhatsApp in seconds, and the marks feel important enough to protect. It is rarely about one dishonest batch. Change the opportunity and the reason, and most of the copying goes away.
+
+Research on university students points the same way. A systematic review of 19 studies and 4,672 participants in the Journal of Academic Ethics found that the most common reason students gave for cheating in online exams "was simply that there was an opportunity to do so".1 The authors also warn that the studies were small and self-reported, so read it as a direction, not a precise number. The students in those studies were in universities, not in coaching, but the mechanism is the one you are seeing.
+
+
+
+The five ways copying usually happens in a home test, and what works against each.
+
+In a weekly coaching test, copying usually takes one of five forms:
+
+
+- Screenshots in the group. One student photographs or screenshots the paper and shares it.
+
+- Same answers, same order. "1-B, 2-C, 3-A" is posted and everyone fills it in.
+
+- A second phone. The test runs on one device, a call or a search runs on the other.
+
+- The early finisher. A student who took the test at 6 pm passes the answers to a friend who takes it at 9 pm.
+
+- Another tab. The question is pasted into a search engine or an AI assistant.
+
+
+We hear this from educators who move their tests to AllCoaching: the first thing they notice is not low marks, it is marks that are too good and too similar. That is the pattern to design against.
+
+
+
+
+
+
+## What are the practical ways to reduce cheating in online tests?
+
+Eight methods reduce cheating in online tests: random question order, shuffled options or two sets, a tight time limit, one attempt, a short test window, late release of answers, a paper designed to resist copying, and lower stakes. None works alone. Together they make copying slower and less useful than solving the paper.
+
+
+
+Eight methods, in the order most educators can apply them. The blue tiles need no software at all.
+
+
+
+### 1. Show questions in a different order to each student
+
+When question 7 on one phone is question 22 on another, an answer string such as "1-B, 2-C" is useless. Students can still share by typing out the question, but that takes time they do not have. This is the single most useful setting, and it costs you nothing.
+
+
+
+### 2. Shuffle the options, or make two sets of the paper
+
+Option shuffling breaks "the answer is C". If your tool does not shuffle options, do it by hand: copy your paper, change the order of the options and a few numbers, and give Set A and Set B to different groups. Avoid "all of the above" and "both A and B" in papers where options move.
+
+
+
+### 3. Set a tight time limit for the paper
+
+Slack time is copying time. Start from the official pattern of your exam, then for a home chapter test give only what a prepared student needs. Illustrative: for 30 single-correct MCQs, 30 to 35 minutes, not an hour. A student who must find, read and trust a friend's answer inside one minute usually stops trying.
+
+
+
+### 4. Allow one attempt
+
+Unlimited attempts are right for practice sets and wrong for a ranked weekly test. With a second attempt, the first becomes a way to see the paper. Keep one attempt for the test that counts, and open a separate practice copy afterwards if you want students to retry.
+
+
+
+### 5. Open the test for a short, fixed window
+
+If the test is open from Saturday morning to Sunday night, the first student to finish becomes the answer key for the rest. Ask everyone to start at the same time, for example Sunday 7:00 pm, and close the test soon after the time limit ends. Announce the slot two days earlier so that nobody has a fair reason to be late.
+
+
+
+### 6. Release answers and explanations after everyone has finished
+
+Showing the correct answers to the first student who submits gives the paper away. Keep answers and explanations hidden until the window closes, then release them to all. Even a basic form tool can do this: Google Forms lets you release grades "Later, after manual review" instead of "Immediately after each submission".2
+
+
+
+### 7. Design the paper so copying is slow
+
+A recall question can be searched in five seconds. A two-step numerical with your own numbers cannot. This matters more than any setting, and the next section covers it.
+
+
+
+### 8. Lower the stakes of the weekly test
+
+Students protect marks that have consequences. If the weekly test decides who gets scolded on the parents' group, they will copy. Say clearly that weekly tests are for practice and diagnosis, and that the test that counts will be held in class.
+
+
+
+MethodWhat it works againstWhat it cannot stop
+
+Random question orderAnswer strings shared by question numberA friend reading out the full question
+Shuffled options or two sets"The answer is C"Sharing the answer text itself
+Tight time limitAsking, searching, waiting for the groupA helper sitting beside the student
+One attemptUsing the first attempt to see the paperA second account or a friend's login
+Short windowEarly finishers passing answers onStudents in the same room at the same time
+Late release of answersThe key leaking while the test is openStudents solving it together and sharing
+Paper designSearch engines and AI assistantsA stronger student solving it for a friend
+Low stakesThe reason to copyHabit, in a few students
+
+Each method closes one route and leaves another open, which is why you use several together.
+
+
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+
+## How do you design a question paper that is hard to copy?
+
+A paper is hard to copy when its questions need working, its numbers are your own, and no single screenshot is useful to the next student. You already write the paper every week, so this is a change of habit, not extra software.
+
+
+- Change the numbers. Take a standard problem and change the values, the units or what is asked. A searched solution then gives the wrong answer.
+
+- Prefer two-step questions. Application, assertion and reason, match the following, and statement-based questions take longer to pass on than a one-line fact.
+
+- Keep a larger question pool. Write 45 questions for a 30-question test. Use 30 this week in Set A, swap ten for Set B, and keep the rest for the retest. Over a term this becomes your own question bank.
+
+- Write your own language. A question in your wording, in Hindi or Hinglish where you teach that way, is harder to find online than a line lifted from a popular book.
+
+- Mix difficulty on purpose. Five questions that only a prepared student can solve separate real scores from copied ones, because copied papers tend to get the easy and hard ones right at the same rate.
+
+- Use negative marking. A wrong answer that costs marks makes a blindly forwarded answer risky to use.
+
+
+You may draft variations with an AI assistant such as ChatGPT, Gemini or Claude, but check every question and answer yourself before it goes into a paper. AllCoaching does not generate questions; you upload your own.
+
+If you are still building your first online paper, our guide on how to create mock tests online covers the format, and which CBT test portal to take for a coaching institute covers choosing the tool.
+
+
+
+
+
+
+## What can no online test tool stop?
+
+No online test tool can stop a second device, a person sitting next to the student, or a camera pointed at the screen. A lock controls the test screen. It does not control the room. Any product that promises a cheat-proof test from home is promising something it cannot see.
+
+
+
+What settings reduce on the test screen, and what stays possible in the room. Student view · sample data.
+
+Webcam and AI proctoring services exist, and the review cited above notes that remote proctoring "appeared to reduce the occurrence of cheating, although data were limited".1 They also need a camera, steady internet and consent from students and parents, which is a lot to ask for a weekly chapter test. AllCoaching does not offer webcam proctoring, AI proctoring or face detection.
+
+The exams your students are preparing for solve this problem with rooms, not software. The National Testing Agency runs its examinations at centres, in what its notices call "Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode", with invigilators and observers.3 Follow the same logic at your scale: home for practice, classroom for selection.
+
+
+Question educators ask
+
+
+
+### Can I make a home test completely cheat-proof?
+
+No. You can make copying slow, risky and not worth the effort for most students, and that is enough for a weekly practice test. For a test that decides money or a seat, bring students to your classroom.
+
+
+
+
+
+
+
+## Which option fits you?
+
+Pick by what the test decides and how you run your coaching: practice tests stay online with tight settings, selection tests go to the classroom, and the plan depends on how much you sell online in a month. Plan thresholds are approximate, before 18% GST and payment-gateway charges.
+
+
+
+Your situationPickWhy
+
+Weekly chapter tests from home, tests are part of your coaching fee, little sold onlineRandom order, one attempt, tight timer, short window. On AllCoaching: Starter yearly, ₹6,999 a year + 10% per saleLowest fixed fee; tests and students are unlimited
+You sell a test series online, under about ₹20,000 a monthStarter yearly: ₹6,999 a year + 10% per saleAt this level the fee per sale stays below a monthly plan
+Online sales of about ₹20,000 to ₹39,000 a monthGrowth yearly: ₹12,999 a year + 7.5% per saleThe lower fee per sale makes it cost less overall than Starter yearly
+Online sales above about ₹39,000 a monthStarter monthly: ₹3,999 a month, 0% commissionPast this point a flat monthly fee leaves more with you
+A scholarship, batch-selection or prize testYour classroom, with you in the roomNo home setting can see a second phone
+You must have webcam or AI proctoringA dedicated proctoring serviceAllCoaching does not offer it
+
+All prices plus 18% GST; the yearly fee per sale is plus GST. Own iOS app comes on Growth and Pro, after 30 days. Every plan starts with a 7-day free trial, no card needed.
+
+
+If many of your students use iPhones and you want your own iOS app, Growth yearly fits while online sales are under about ₹40,000 a month. The full comparison is in yearly or monthly plan for a coaching, and every figure is on the pricing page.
+
+
+
+
+
+
+## How does the AllCoaching studio reduce cheating in tests?
+
+An AllCoaching test runs with an anti-cheat screen lock in the app while the test is running and shows questions in random order for each student; you add the time limit, negative marking and number of attempts under Rules, and read rank, accuracy, time and percentile for every student under Results. The screens below are the real ones, with sample data. It reduces copying. It does not make a home test cheat-proof.
+
+
+
+### 1. Lock the screen and randomise the order
+
+While a student is taking a test, it stays in an anti-cheat screen lock in the app, which makes it harder to look things up in another window. Questions appear in random order for each student, so an answer string from one phone does not match the next. These two are described on the test series page. They work on the test screen only; a second phone is outside their reach.
+
+
+
+### 2. Set time, minus marks and attempts under Rules
+
+Each test has its own Rules: time in minutes, marks for each question, what a wrong answer costs, and attempts. The screen below shows "Three attempts"; for a ranked weekly test, choose one attempt. Each question shows its marks, minus marks, options and correct answer, so you can check the paper before students see it.
+
+
+
+The question list and the Rules card: time, marks each, wrong answer and attempts. Studio preview · sample data.
+
+
+
+### 3. Make a second set from the same paper
+
+The New test screen takes a Word (.docx) or CSV question paper written like the sample file, and brings in questions, options, answers and explanations. That makes a second set quick: copy your file, reorder the options, change the numbers, and upload it as another test. Options are not shuffled for you in the screens we checked, so do this step by hand when "the answer is C" is your problem.
+
+
+
+The New test screen: drop a Word or CSV paper, then set type, level and language. Studio preview · sample data.
+
+
+
+### 4. Open the test only for its window
+
+A test is published inside one or more of your courses, and its Status decides whether students can take it; the published state reads "Students in its courses can take it". Publish the test when your slot begins and change the status when it ends. You control the window by hand; we are not claiming a scheduled start and end time.
+
+
+
+A published test, the course it sits in, and its Status, which decides who can take it. Studio preview · sample data.
+
+
+
+### 5. Hold back explanations and read the leaderboard
+
+Under "After the test" there are two switches: "Show explanations", so students see why each answer is right, and "Public leaderboard", which shows the top 100 to everyone who took the test. Keep explanations off while the test is open and switch them on once the window has closed. Results then list every student with rank, score, accuracy, time and percentile, with filters for 24 hours, 7 days and all time, and an Export ranks button.
+
+
+
+The Results tab: time taken sits next to score and percentile, with the After the test switches. Studio preview · sample data. Names and scores are placeholders.
+
+Students take these tests on your academy website and in your own Android app, under your coaching's name. If you are moving off WhatsApp PDFs, from WhatsApp group to online academy shows the full move, and student management for coaching institutes covers importing your student list.
+
+
+
+
+
+
+## How do you spot copying after the test?
+
+Look at three things after every test: time taken against score, home score against classroom score, and wrong answers that match. Scores alone hide copying; these three show it.
+
+
+- Time against score. A full score in a fraction of the time limit deserves a second look. So does a paper submitted in seconds, which usually means the student opened it only to see the questions. A leaderboard that shows time next to score makes both visible.
+
+- Home against classroom. Hold one short classroom test a month on the same chapters. A student who scores 85% at home and 40% in class has told you what you need to know, without an argument.
+
+- Matching wrong answers. Two students getting the same questions right is normal. The same wrong options on the same hard questions is not. Export the ranks and compare the students you are unsure about.
+
+
+Do not accuse a student on one signal. Use it to decide who answers a question at the board on Monday. In our experience, a calm "explain how you solved question 12" settles more than any software report, and the rest of the batch notices.
+
+
+
+
+
+
+## How to set up a weekly online test that is hard to copy: 7 steps
+
+Announce the rules, write a paper with your own numbers, turn on random order, set a tight time and one attempt, open a short window, release answers afterwards, and review time against score. It takes one test cycle to settle in.
+
+
+- Announce the rules two days beforeTell students the slot, the time limit, that there is one attempt, and that weekly tests are practice while the test that counts is held in class.
+
+- Write the paper with your own numbersChange the values in standard problems, prefer two-step and statement-based questions, and write more questions than you need so that you have a second set.
+
+- Turn on random question orderMake sure each student sees the questions in a different order. If options are not shuffled by your tool, reorder them by hand in a second set.
+
+- Set a tight time limit, negative marking and one attemptGive only the time a prepared student needs, set what a wrong answer costs, and allow a single attempt for the ranked test.
+
+- Open the test for a short windowPublish the test when the slot begins and close it soon after the time limit ends, so early finishers cannot pass answers to late starters.
+
+- Release answers and explanations after the window closesKeep correct answers and explanations hidden while the test is open, then release them to everyone together.
+
+- Review time against scoreCheck very short times, sudden jumps and matching wrong answers, compare with one classroom test a month, and ask students to explain a question at the board.
+
+
+Run it for three weeks before you judge it. In the first week scores usually fall, and that fall is the honest baseline you were missing.
+
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+
+## What should you tell students and parents?
+
+Tell them three things before the first test: weekly tests are practice, the rank that counts comes from the classroom test, and a copied score only hides the chapter that needs work. A short message on the batch group is enough.
+
+Then remove the reasons to copy. Do not post weekly home-test ranks on the parents' group as a verdict. Praise improvement between two tests, not only the top three. Tell students that the exam they are preparing for will be taken alone, at a centre, with a timer. The student who copies every Sunday meets that screen for the first time on exam day.
+
+Parents can help with the one thing software cannot see: a quiet seat, one device, and nobody else in the room for 40 minutes.
+
+
+
+
+
+
+## When is AllCoaching not the right fit for this?
+
+AllCoaching is not the right fit if you need webcam or AI proctoring, a guarantee that nobody can cheat, AI-generated questions, a ready question bank, or a permanently free tool. It is better to know this before the trial than after.
+
+
+
+
+#### A good fit if
+
+You write your own papers and want them online under your coaching's name. You want a screen lock, random question order, a timer, an attempts limit and a leaderboard with rank and percentile, in the same studio as your courses, website, app and payments. You accept that home tests are for practice.
+
+
+
+#### Not for you if
+
+You need webcam proctoring, AI proctoring or face detection. You want a promise that no student can cheat. You need a free plan (there is a 7-day free trial, then paid plans). You want AI-written questions, or you expect the platform to bring you students. You need school ERP features such as timetable, transport or payroll.
+
+
+If you teach 15 students and run one quiz a month, a free form tool with late release of grades and a well-designed paper may be all you need this year. That is a fine answer. Come back when checking, ranking and "sir, meri rank kya hai?" start taking your Sundays.
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Random question order
+A test setting that shows the same questions in a different sequence to each student, so answers shared by question number do not match.
+Option shuffling
+Changing the order of the answer choices of a question between students or between sets of a paper.
+Anti-cheat screen lock in the app
+A test mode that keeps the test in full screen while it is running, to make it harder to look up answers in another window.
+Test window
+The fixed period during which a test is open for students to start and submit it.
+Attempt limit
+The number of times a student is allowed to take the same test.
+Question pool
+A larger set of questions on a topic from which different versions of a paper are made.
+Negative marking
+Marks deducted for a wrong answer, used by many competitive exams to discourage guessing.
+Percentile
+The percentage of test-takers who scored the same as or lower than a student.
+Proctoring
+Supervision of a test by a person or a camera-based service to check that the student follows the rules.
+
+
+
+
+
+
+## Frequently asked questions
+
+My students take weekly tests from home and share screenshots on WhatsApp. How do I stop it?You cannot block a screenshot or a photo taken with another phone, so make the screenshot useless. Show questions in a different order to each student, keep the time limit tight, allow one attempt, open the test for a short fixed window, and release answers only after the window closes. A shared screenshot then arrives too late and in the wrong order to help.
+
+Which online test software should I use for my coaching so that students cannot cheat?No software can promise that. Choose one with random question order, a timer, an attempts limit, a screen lock and results that show time taken with rank. AllCoaching test series has an anti-cheat screen lock in the app, random question order, and a leaderboard with rank and percentile; Starter yearly costs ₹6,999 a year plus a 10% fee per sale, plus GST, with a 7-day free trial and no card needed.
+
+Mere students online test me ek dusre se answer copy karte hain, kya karun?Sabse pehle question ka order har student ke liye alag kijiye, time kam rakhiye, sirf ek attempt dijiye aur test ek chhote fixed slot me kholiye, jaise Sunday shaam 7 baje. Answers aur explanations sabke submit karne ke baad hi dikhaiye. Weekly test ko practice boliye, aur jo test scholarship ya batch decide karta hai use classroom me lijiye. Koi bhi tool cheating poori tarah nahi rok sakta.
+
+Does AllCoaching have webcam or AI proctoring for online tests?No. AllCoaching does not offer webcam proctoring, AI proctoring or face detection. Its tests run with an anti-cheat screen lock in the app and show questions in random order for each student, with a timer and an attempts limit. If you must have proctoring, use a dedicated proctoring service or hold the test in your classroom.
+
+How much time should I give for an online chapter test so that students cannot ask each other?Give only what a prepared student needs. Start from the official pattern of your exam and remove the slack. As an illustrative guide, 30 single-correct MCQs fit in 30 to 35 minutes. A student who has to find and trust a friend's answer within a minute per question usually solves it instead.
+
+Should I give one attempt or unlimited attempts in my coaching's weekly test?One attempt for the ranked weekly test, unlimited for practice sets. With a second attempt, students use the first to see the paper and the second to score. If you want students to retry, open a separate practice copy after the results are out.
+
+A student keeps a second phone during my online test. Can any app detect that?A test app controls its own screen, not the room, so a second phone is outside its reach. Webcam proctoring services try to watch the room, with limits. For a weekly test, reduce the benefit instead: a tight timer, random order and questions that need working. For a test that decides money or a seat, hold it in the classroom.
+
+Online test me bacche Google ya AI se answer dhoondh lete hain, isse kaise bachein?Paper aisa banaiye jo search se na mile: standard question ke numbers badal dijiye, two-step aur statement-based questions rakhiye, apni language me likhiye aur negative marking lagaiye. Time itna tight rakhiye ki dhoondhne ka time na bache. Full-screen lock dusri window kholna mushkil karta hai, lekin dusra phone koi tool nahi rok sakta.
+
+How can I tell after the test which students copied?Compare time taken with score, home scores with classroom scores, and wrong answers between students. A full score in very little time, a home score far above the classroom score, or the same wrong options on the same hard questions are signals. Treat them as a reason to ask the student to explain a question, not as proof.
+
+What does it cost to run tests with anti-cheat settings for 100 students on AllCoaching?The plan is flat and tests and students are unlimited. Starter yearly is ₹6,999 a year plus a 10% fee per sale; Growth yearly is ₹12,999 plus 7.5%; Pro yearly is ₹24,999 plus 5%. Monthly plans are ₹3,999, ₹5,999 and ₹7,999 with 0% commission. Prices exclude 18% GST and payment-gateway charges are separate. If tests are part of your classroom fee and nothing is sold online, the platform cost on Starter yearly is ₹6,999 for the year.
+
+
+
+
+
+
+## Sources
+
+
+- Newton, P. M. and Essex, K., "How Common is Cheating in Online Exams and did it Increase During the COVID-19 Pandemic? A Systematic Review", Journal of Academic Ethics, 22(2), 323–343, published 4 August 2023. doi.org/10.1007/s10805-023-09485-5, checked 1 December 2026.
+
+- Google, "Create & grade quizzes with Google Forms", Google Docs Editors Help: release grades "Immediately after each submission" or "Later, after manual review". support.google.com, checked 1 December 2026.
+
+- National Testing Agency, official website: notices on examinations in "Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode", including empanelment of invigilators, observers and examination centres. nta.ac.in, checked 1 December 2026.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. We build the test series inside the AllCoaching studio, and the screenshots in this guide are the real screens with sample data. We say plainly what the studio does not do, and every outside fact links to its source, checked on 1 December 2026.
+
+---
+
 # Agency Built My Coaching App: How Do I Get Control Back?
 
 **Source:** https://allcoaching.in/blog/agency-built-coaching-app-who-owns-it  
@@ -819,7 +1798,7 @@ The Results tab shows attempts, the average score and the top score, then the to
 
 The rank table with score, accuracy, time and percentile, and Export ranks. Studio preview · sample data. Student names and scores are placeholders.
 
-Each test has its own time limit and the paper submits itself when the time ends, you decide how many attempts a student gets, and a student who tries to leave mid-test is asked to confirm first. In the app, the test runs with an anti-cheat screen lock. Tags on a test feed topic-wise analytics, so you can see which chapter the batch is losing marks in. All of this is listed on the test series feature page.
+Each test has its own time limit and the paper submits itself when the time ends, you decide how many attempts a student gets, and a student who tries to leave mid-test is asked to confirm first. In the app, the test runs with an anti-cheat screen lock. Tags on a test feed topic-wise analytics, so you can see which chapter the batch is losing marks in. All of this is listed on the test series feature page. For the settings and paper habits that make copying slow, see how to stop cheating in online tests for your coaching.
 
 
 
@@ -38265,12 +39244,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blogs/hinglish/students-ko-online-certificate-kaise-de  
 **Published:** 2026-06-10T09:00:00+05:30  
-**Updated:** 2026-12-04T09:00:00+05:30  
+**Updated:** 2026-12-05T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Students ko online course completion certificate kaise de? Branded, verifiable certificate auto-issue karein jo value badhaye, plus ek honest note ki yeh degree nahi.
 
-Amit RatanUpdated 4 Dec 2026 · 15 min read
+Amit RatanUpdated 5 Dec 2026 · 15 min read
 
 
 On this page
@@ -38281,7 +39260,7 @@ Start your online academy today. 7 days free.
 Start free trial
 
 
-Ek course completion certificate sirf ek kaagaz nahi hai, woh aapke course ki value, students ki motivation, aur aapka free word-of-mouth teeno ek saath badhata hai. Yeh practical Hinglish guide batati hai ki students ko ek branded, verifiable certificate kaise banayein aur auto-issue karein, plus ek honest note ki ek private educator ka certificate ek accredited government degree nahi hai.
+Students ko online certificate dene ka sabse seedha tareeka hai ki certificate aapke apne academy ke naam se, course complete hote hi apne aap issue ho, student ke naam aur ek unique certificate ID ke saath, aur student use download karke share kar sake. AllCoaching par yeh Courses ka hissa hai: certificate par aapka logo aur brand hota hai. Shuruaat me jab course sales mahine ke lagbhag ₹20,000 se kam ho, tab Starter yearly (₹6,999 saal + har sale par 10%, plus 18% GST) theek baithta hai, aur 7-day free trial bina card ke hai. Ek baat saaf rakhiye: private educator ka certificate ek completion proof hai, accredited government ya university degree nahi. Agar aapke students ko government-linked certificate chahiye, to woh issuing body se hi milega, kisi LMS se nahi.
 
 
 
@@ -38468,7 +39447,7 @@ Achhi khabar yeh hai ki ek honestly-positioned completion certificate ki value b
 
 ## Certificate ka asli answer.
 
-To "students ko online certificate kaise de" ka honest answer yeh hai: ek branded, verifiable certificate banayein jo completion ya achievement par mile, use auto-issue karein, aur use honestly position karein. Completion criteria, aapka logo, ek unique ID, aur auto-issue, yeh chaar cheezein ek random kaagaz ko ek meaningful, share-worthy document me badal deti hain. Aur sabse important, ise kabhi ek accredited degree ki tarah claim na karein; ek honest completion certificate ki value khud kaafi hai.
+To "students ko online certificate kaise de" ka honest answer yeh hai: ek branded, verifiable certificate banayein jo completion ya achievement par mile, use auto-issue karein, aur use honestly position karein. Completion criteria, aapka logo, ek unique ID, aur auto-issue, yeh chaar cheezein ek random kaagaz ko ek meaningful, share-worthy document me badal deti hain. Aur sabse important, ise kabhi ek accredited degree ki tarah claim na karein; ek honest completion certificate ki value khud kaafi hai. English me poori guide, certificate par kya likhein aur kaunsa plan, yahan hai: course completion certificate in your academy's name.
 
 As a structural pattern, hum dekhte hain ki jo educators certificate ka sabse achha use karte hain woh teen cheezein karte hain: woh certificate ko clear criteria se earn-able banate hain, woh use unique ID se verifiable banate hain, aur woh use honestly position karte hain. Pattern saaf hai:
 
@@ -55209,7 +56188,7 @@ Delivery
 
 ### Mobile-First Attempt in the App and on the Web
 
-A timer, attempt limits and the anti-cheat screen lock in the app. The test you author on a laptop is attempted on the student's phone in your own Android app, or on the web.
+A timer, attempt limits and the anti-cheat screen lock in the app. The test you author on a laptop is attempted on the student's phone in your own Android app, or on the web. If copying in home tests is your worry, read how to stop cheating in online tests.
 
 Auto-Grading
 

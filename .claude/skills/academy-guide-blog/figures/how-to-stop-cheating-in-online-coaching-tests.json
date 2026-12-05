@@ -1,0 +1,640 @@
+{
+ "slug": "how-to-stop-cheating-in-online-coaching-tests",
+ "figures": [
+  {
+   "name": "cover",
+   "bg": "dark",
+   "glows": [
+    [
+     72,
+     60,
+     0.55,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "Online tests · coaching",
+     "x": 56,
+     "y": 64,
+     "size": 11,
+     "ls": "0.16em",
+     "color": "rgba(255,255,255,.6)",
+     "w": 360,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "text",
+     "html": "Make copying in home tests <span class=bl>slow and not worth it.</span>",
+     "x": 56,
+     "y": 92,
+     "size": 36,
+     "weight": 700,
+     "lh": 1.08,
+     "ls": "-0.03em",
+     "w": 320
+    },
+    {
+     "type": "text",
+     "html": "Random order, a tight timer, one attempt, and time taken next to every score.",
+     "x": 56,
+     "y": 236,
+     "size": 14,
+     "weight": 300,
+     "lh": 1.45,
+     "color": "rgba(255,255,255,.72)",
+     "w": 290
+    },
+    {
+     "type": "window",
+     "src": "studio/tests-results-rank",
+     "crop": [
+      340,
+      462,
+      602,
+      428
+     ],
+     "x": 400,
+     "y": 64,
+     "w": 440,
+     "url": "studio.allcoaching.in"
+    },
+    {
+     "type": "phone",
+     "src": "student/test-runner-m",
+     "crop": [
+      0,
+      700
+     ],
+     "x": 372,
+     "y": 178,
+     "w": 170,
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "how-they-copy",
+   "h": 420,
+   "glows": [
+    [
+     75,
+     50,
+     0.16,
+     420
+    ]
+   ],
+   "layers": [
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "How students copy",
+     "x": 34,
+     "y": 26,
+     "size": 9.5,
+     "ls": "0.1em",
+     "color": "#6B7080",
+     "w": 260,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "What works against it",
+     "x": 330,
+     "y": 26,
+     "size": 9.5,
+     "ls": "0.1em",
+     "color": "#2B44FF",
+     "w": 260,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "card",
+     "x": 28,
+     "y": 54,
+     "w": 262,
+     "h": 56,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:12px;height:100%;padding:0 16px\"><span style=\"font:500 10px/1 JetBrains Mono;color:#8A8F9E\">01</span><span style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em\">Screenshots in the group</span></div>"
+    },
+    {
+     "type": "html",
+     "x": 296,
+     "y": 75,
+     "html": "<svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\"><path d=\"M3 8h10M9 4l4 4-4 4\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "type": "card",
+     "x": 322,
+     "y": 54,
+     "w": 262,
+     "h": 56,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:10px;height:100%;padding:0 16px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#EEF0FF;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span style=\"font:600 12.5px/1.25 Inter;color:#151515\">Tight timer, your own numbers</span></div>"
+    },
+    {
+     "type": "card",
+     "x": 28,
+     "y": 124,
+     "w": 262,
+     "h": 56,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:12px;height:100%;padding:0 16px\"><span style=\"font:500 10px/1 JetBrains Mono;color:#8A8F9E\">02</span><span style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em\">Same answers, same order</span></div>"
+    },
+    {
+     "type": "html",
+     "x": 296,
+     "y": 145,
+     "html": "<svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\"><path d=\"M3 8h10M9 4l4 4-4 4\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "type": "card",
+     "x": 322,
+     "y": 124,
+     "w": 262,
+     "h": 56,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:10px;height:100%;padding:0 16px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#EEF0FF;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span style=\"font:600 12.5px/1.25 Inter;color:#151515\">Random question order</span></div>"
+    },
+    {
+     "type": "card",
+     "x": 28,
+     "y": 194,
+     "w": 262,
+     "h": 56,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:12px;height:100%;padding:0 16px\"><span style=\"font:500 10px/1 JetBrains Mono;color:#8A8F9E\">03</span><span style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em\">A second phone</span></div>"
+    },
+    {
+     "type": "html",
+     "x": 296,
+     "y": 215,
+     "html": "<svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\"><path d=\"M3 8h10M9 4l4 4-4 4\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "type": "card",
+     "x": 322,
+     "y": 194,
+     "w": 262,
+     "h": 56,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:10px;height:100%;padding:0 16px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#EEF0FF;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span style=\"font:600 12.5px/1.25 Inter;color:#151515\">Classroom test for what counts</span></div>"
+    },
+    {
+     "type": "card",
+     "x": 28,
+     "y": 264,
+     "w": 262,
+     "h": 56,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:12px;height:100%;padding:0 16px\"><span style=\"font:500 10px/1 JetBrains Mono;color:#8A8F9E\">04</span><span style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em\">The early finisher</span></div>"
+    },
+    {
+     "type": "html",
+     "x": 296,
+     "y": 285,
+     "html": "<svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\"><path d=\"M3 8h10M9 4l4 4-4 4\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "type": "card",
+     "x": 322,
+     "y": 264,
+     "w": 262,
+     "h": 56,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:10px;height:100%;padding:0 16px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#EEF0FF;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span style=\"font:600 12.5px/1.25 Inter;color:#151515\">One short, fixed window</span></div>"
+    },
+    {
+     "type": "card",
+     "x": 28,
+     "y": 334,
+     "w": 262,
+     "h": 56,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:12px;height:100%;padding:0 16px\"><span style=\"font:500 10px/1 JetBrains Mono;color:#8A8F9E\">05</span><span style=\"font:700 13.5px/1.2 Inter;letter-spacing:-.01em\">Another tab</span></div>"
+    },
+    {
+     "type": "html",
+     "x": 296,
+     "y": 355,
+     "html": "<svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\"><path d=\"M3 8h10M9 4l4 4-4 4\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "type": "card",
+     "x": 322,
+     "y": 334,
+     "w": 262,
+     "h": 56,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:10px;height:100%;padding:0 16px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#EEF0FF;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span style=\"font:600 12.5px/1.25 Inter;color:#151515\">Two-step questions, screen lock in the app</span></div>"
+    }
+   ]
+  },
+  {
+   "name": "eight-methods",
+   "h": 400,
+   "glows": [
+    [
+     50,
+     50,
+     0.14,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "card",
+     "tone": "",
+     "x": 28,
+     "y": 26,
+     "w": 270,
+     "h": 72,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:14px;height:100%;padding:0 18px\"><span style=\"font:500 11px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.06em\">01</span><span><span style=\"display:block;font:700 14px/1.2 Inter;letter-spacing:-.01em;margin-bottom:4px\">Random question order</span><span style=\"display:block;font:400 11px/1.3 Inter;color:#6B7080\">A different sequence per student</span></span></div>"
+    },
+    {
+     "type": "card",
+     "tone": "",
+     "x": 312,
+     "y": 26,
+     "w": 270,
+     "h": 72,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:14px;height:100%;padding:0 18px\"><span style=\"font:500 11px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.06em\">02</span><span><span style=\"display:block;font:700 14px/1.2 Inter;letter-spacing:-.01em;margin-bottom:4px\">Shuffled options or two sets</span><span style=\"display:block;font:400 11px/1.3 Inter;color:#6B7080\">Breaks “the answer is C”</span></span></div>"
+    },
+    {
+     "type": "card",
+     "tone": "",
+     "x": 28,
+     "y": 110,
+     "w": 270,
+     "h": 72,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:14px;height:100%;padding:0 18px\"><span style=\"font:500 11px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.06em\">03</span><span><span style=\"display:block;font:700 14px/1.2 Inter;letter-spacing:-.01em;margin-bottom:4px\">Tight time limit</span><span style=\"display:block;font:400 11px/1.3 Inter;color:#6B7080\">No slack to ask or search</span></span></div>"
+    },
+    {
+     "type": "card",
+     "tone": "",
+     "x": 312,
+     "y": 110,
+     "w": 270,
+     "h": 72,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:14px;height:100%;padding:0 18px\"><span style=\"font:500 11px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.06em\">04</span><span><span style=\"display:block;font:700 14px/1.2 Inter;letter-spacing:-.01em;margin-bottom:4px\">One attempt</span><span style=\"display:block;font:400 11px/1.3 Inter;color:#6B7080\">No trial run to see the paper</span></span></div>"
+    },
+    {
+     "type": "card",
+     "tone": "",
+     "x": 28,
+     "y": 194,
+     "w": 270,
+     "h": 72,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:14px;height:100%;padding:0 18px\"><span style=\"font:500 11px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.06em\">05</span><span><span style=\"display:block;font:700 14px/1.2 Inter;letter-spacing:-.01em;margin-bottom:4px\">Short test window</span><span style=\"display:block;font:400 11px/1.3 Inter;color:#6B7080\">Everyone starts together</span></span></div>"
+    },
+    {
+     "type": "card",
+     "tone": "",
+     "x": 312,
+     "y": 194,
+     "w": 270,
+     "h": 72,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:14px;height:100%;padding:0 18px\"><span style=\"font:500 11px/1 JetBrains Mono;color:#2B44FF;letter-spacing:.06em\">06</span><span><span style=\"display:block;font:700 14px/1.2 Inter;letter-spacing:-.01em;margin-bottom:4px\">Late answer release</span><span style=\"display:block;font:400 11px/1.3 Inter;color:#6B7080\">Key hidden until all finish</span></span></div>"
+    },
+    {
+     "type": "card",
+     "tone": "blue",
+     "x": 28,
+     "y": 278,
+     "w": 270,
+     "h": 72,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:14px;height:100%;padding:0 18px\"><span style=\"font:500 11px/1 JetBrains Mono;color:#fff;letter-spacing:.06em\">07</span><span><span style=\"display:block;font:700 14px/1.2 Inter;letter-spacing:-.01em;margin-bottom:4px\">Paper design</span><span style=\"display:block;font:400 11px/1.3 Inter;color:rgba(255,255,255,.78)\">Own numbers, two-step questions</span></span></div>"
+    },
+    {
+     "type": "card",
+     "tone": "blue",
+     "x": 312,
+     "y": 278,
+     "w": 270,
+     "h": 72,
+     "pad": 0,
+     "html": "<div style=\"display:flex;align-items:center;gap:14px;height:100%;padding:0 18px\"><span style=\"font:500 11px/1 JetBrains Mono;color:#fff;letter-spacing:.06em\">08</span><span><span style=\"display:block;font:700 14px/1.2 Inter;letter-spacing:-.01em;margin-bottom:4px\">Low stakes</span><span style=\"display:block;font:400 11px/1.3 Inter;color:rgba(255,255,255,.78)\">Practice at home, selection in class</span></span></div>"
+    },
+    {
+     "type": "html",
+     "x": 30,
+     "y": 372,
+     "html": "<div style=\"display:flex;align-items:center;gap:8px;font:500 11px/1 Inter;color:#6B7080\"><span style=\"width:12px;height:12px;border-radius:4px;background:#2B44FF;display:block\"></span>Needs no software at all</div>"
+    }
+   ]
+  },
+  {
+   "name": "can-cannot",
+   "h": 410,
+   "glows": [
+    [
+     50,
+     50,
+     0.2,
+     380
+    ]
+   ],
+   "layers": [
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "On the test screen · reduced",
+     "x": 22,
+     "y": 26,
+     "size": 9.5,
+     "ls": "0.1em",
+     "color": "#2B44FF",
+     "w": 190,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "text",
+     "font": "mono",
+     "html": "In the room · no tool stops",
+     "x": 404,
+     "y": 26,
+     "size": 9.5,
+     "ls": "0.1em",
+     "color": "#6B7080",
+     "w": 190,
+     "style": "text-transform:uppercase"
+    },
+    {
+     "type": "card",
+     "x": 18,
+     "y": 104,
+     "w": 196,
+     "pad": 16,
+     "html": "<div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;color:#151515;margin:0 0 11px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#EEF0FF;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span>Answer strings shared by question number</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;color:#151515;margin:0 0 11px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#EEF0FF;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span>The key leaking while the test is open</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;color:#151515;margin:0 0 0px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#EEF0FF;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 5.2l2 2L8 3\" fill=\"none\" stroke=\"#2B44FF\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span>Searching in another tab</span></div>"
+    },
+    {
+     "type": "phone",
+     "src": "student/test-runner-m",
+     "crop": [
+      0,
+      590
+     ],
+     "x": 220,
+     "y": 52,
+     "w": 170,
+     "z": 2
+    },
+    {
+     "type": "card",
+     "x": 396,
+     "y": 104,
+     "w": 196,
+     "pad": 16,
+     "html": "<div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;color:#6B7080;margin:0 0 11px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#FDECEC;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#D64545\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>A second phone on the desk</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;color:#6B7080;margin:0 0 11px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#FDECEC;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#D64545\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>A helper sitting in the room</span></div><div style=\"display:flex;gap:9px;align-items:center;font:500 12px/1.3 Inter;color:#6B7080;margin:0 0 0px\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:#FDECEC;display:grid;place-items:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M3 3l4 4M7 3l-4 4\" stroke=\"#D64545\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></span><span>A photo of the screen</span></div>"
+    },
+    {
+     "type": "pill",
+     "text": "Home for practice, classroom for selection",
+     "x": 150,
+     "y": 348,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "rules",
+   "h": 430,
+   "glows": [
+    [
+     60,
+     45,
+     0.2,
+     500
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/tests-editor-rules",
+     "crop": [
+      340,
+      106,
+      602,
+      440
+     ],
+     "x": 22,
+     "y": 56,
+     "w": 400
+    },
+    {
+     "type": "window",
+     "src": "studio/tests-editor-rules",
+     "crop": [
+      976,
+      106,
+      300,
+      266
+     ],
+     "chrome": false,
+     "x": 380,
+     "y": 130,
+     "w": 210,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "Time, marks, wrong answer, attempts",
+     "x": 330,
+     "y": 16,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    },
+    {
+     "type": "pill",
+     "text": "Correct option on every question",
+     "x": 40,
+     "y": 392,
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "second-set",
+   "h": 400,
+   "glows": [
+    [
+     60,
+     45,
+     0.2,
+     500
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/tests-new-test",
+     "crop": [
+      324,
+      424,
+      634,
+      300
+     ],
+     "x": 22,
+     "y": 40,
+     "w": 410
+    },
+    {
+     "type": "window",
+     "src": "studio/tests-new-test",
+     "crop": [
+      976,
+      330,
+      300,
+      326
+     ],
+     "chrome": false,
+     "x": 384,
+     "y": 120,
+     "w": 206,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "Word or CSV paper, a second set in minutes",
+     "x": 40,
+     "y": 340,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    },
+    {
+     "type": "pill",
+     "text": "Type, level, language",
+     "x": 420,
+     "y": 80,
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "window",
+   "h": 400,
+   "glows": [
+    [
+     60,
+     45,
+     0.2,
+     500
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/tests-editor-questions",
+     "crop": [
+      324,
+      110,
+      634,
+      380
+     ],
+     "x": 22,
+     "y": 34,
+     "w": 410
+    },
+    {
+     "type": "window",
+     "src": "studio/tests-editor-questions",
+     "crop": [
+      976,
+      196,
+      300,
+      228
+     ],
+     "chrome": false,
+     "x": 384,
+     "y": 150,
+     "w": 206,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "Status decides who can take it",
+     "x": 384,
+     "y": 108,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    },
+    {
+     "type": "pill",
+     "text": "Published inside your course",
+     "x": 40,
+     "y": 350,
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "name": "results-signals",
+   "h": 480,
+   "glows": [
+    [
+     60,
+     45,
+     0.2,
+     520
+    ]
+   ],
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/tests-results-rank",
+     "crop": [
+      340,
+      462,
+      602,
+      428
+     ],
+     "x": 22,
+     "y": 30,
+     "w": 420
+    },
+    {
+     "type": "window",
+     "src": "studio/tests-results-rank",
+     "crop": [
+      976,
+      452,
+      300,
+      166
+     ],
+     "chrome": false,
+     "x": 380,
+     "y": 346,
+     "w": 210,
+     "z": 2
+    },
+    {
+     "type": "pill",
+     "text": "Time taken next to every score",
+     "x": 40,
+     "y": 400,
+     "tone": "blue",
+     "icon": "check",
+     "z": 3
+    }
+   ]
+  }
+ ]
+}

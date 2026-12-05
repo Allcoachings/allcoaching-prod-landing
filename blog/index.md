@@ -260,6 +260,26 @@ By Amit Ratan 19 min read
 
 Read guide
 
+Tests & assessments · 2026
+
+### How to Stop Cheating in Online Tests for My Coaching (2026)
+
+Students copy in your weekly online tests from home? Eight methods that reduce it, what no tool can stop, and the test settings and plan that fit your coaching.
+
+By Amit Ratan 22 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Course Completion Certificate in My Academy Name: Which LMS?
+
+For skill educators: a course completion certificate is your academy's own proof, not a government or university award. What to print on it and which plan fits.
+
+By Amit Ratan 23 min read
+
+Read guide
+
 Courses & content · 2026
 
 ### Which Video Hosting for My Coaching's Recorded Lectures?
