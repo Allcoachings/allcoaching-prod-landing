@@ -340,6 +340,16 @@ By Amit Ratan 13 min read
 
 Read guide
 
+Sell courses · 2026
+
+### NORCET Test Series on Your Own App: Guide for Nursing Faculty
+
+Teach NORCET aspirants and want to sell your own test series? The official exam pattern, how to build mocks with 1/3 negative marking, and which plan fits.
+
+By Amit Ratan 12 min read
+
+Read guide
+
 Marketing · 2026
 
 ### Online Academy SEO: The Beginner's Guide for Educators
