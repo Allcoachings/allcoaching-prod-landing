@@ -66,15 +66,15 @@
      "src": "student/test-runner-m",
      "crop": [
       0,
-      430
+      760
      ],
-     "x": 385,
-     "y": 205,
-     "w": 165,
-     "z": 3
+     "x": 372,
+     "y": 180,
+     "w": 208,
+     "z": 3,
+     "frame": "pro"
     }
-   ],
-   "css": ".ph .sb{color:#fff}.ph .sb .ic i{background:#fff}"
+   ]
   }
  ]
 }

@@ -14,7 +14,7 @@ cover = {"name": "cover", "bg": "dark", "glows": [[72, 58, 0.55, 520]], "layers"
     {"type": "text", "html": "What SEBI allows without registration, the 30-day data rule, and your own academy.", "x": 56, "y": 226, "size": 14, "weight": 300, "lh": 1.45,
      "color": "rgba(255,255,255,.72)", "w": 290},
     {"type": "window", "src": "studio/videos-library", "crop": [300, 50, 1000, 450], "x": 425, "y": 70, "w": 350, "url": "studio.allcoaching.in"},
-    {"type": "phone", "src": "student/video-player-m", "crop": [0, 430], "x": 385, "y": 205, "w": 165, "z": 3},
-], "css": DARKSB}
+    {"type": "phone", "src": "student/video-player-m", "crop": [0, 760], "x": 396, "y": 180, "w": 208, "z": 3, "frame": "pro"},
+]}
 json.dump({"slug": slug, "figures": [cover]}, open(os.path.join(HERE, slug + '.json'), 'w'), indent=1, ensure_ascii=False)
 print('wrote', slug)

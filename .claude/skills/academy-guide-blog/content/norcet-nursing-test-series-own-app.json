@@ -24,7 +24,7 @@
  "date_modified": "2026-12-10",
  "checked": "10 Dec 2026",
  "cover_alt": "NORCET test series on your own app: cover with the AllCoaching studio test rules editor and the student test runner on a phone",
- "cover_v": "20261210",
+ "cover_v": "20261210q",
  "audience": "Nursing faculty and nursing coaching institutes in India who prepare aspirants for AIIMS NORCET and other staff-nurse recruitment exams",
  "author_note": "The NORCET exam pattern is quoted from the AIIMS New Delhi notice for NORCET-8 (Notice No. 34/2025), checked on 10 Dec 2026. AIIMS can change the pattern for each cycle: always check the current notice on aiimsexams.ac.in before you build a series.",
  "intro": [
@@ -95,31 +95,97 @@
   "description": "Seven steps for nursing faculty selling a NORCET test series and course on their own academy.",
   "total_time": "P14D",
   "items": [
-   ["Read the current notice", "Download the NORCET notice for the coming cycle from aiimsexams.ac.in and note the questions, time, sections and negative marking."],
-   ["Plan the series", "Decide the number of topic tests, 18-minute sectional tests, full Prelims mocks and full Mains mocks, and a release calendar that ends before the exam."],
-   ["Write questions with explanations", "Write case-scenario questions for Mains, add images where they help, and explain why each wrong option is wrong."],
-   ["Set the test rules", "Time limit, marks per question, 1/3 negative marking, attempt limits, explanations and the leaderboard."],
-   ["Add classes and notes", "Recorded classes per subject, PDF notes and a few live revision sessions, with an access period that ends after the cycle."],
-   ["Set up your academy", "Sign up, choose a plan, upload your course and tests, connect your domain and publish your Android app on your own Play Console account."],
-   ["Launch with a free mock", "Share one free mock on YouTube and Telegram, then open the test-series pack and the full course."]
+   [
+    "Read the current notice",
+    "Download the NORCET notice for the coming cycle from aiimsexams.ac.in and note the questions, time, sections and negative marking."
+   ],
+   [
+    "Plan the series",
+    "Decide the number of topic tests, 18-minute sectional tests, full Prelims mocks and full Mains mocks, and a release calendar that ends before the exam."
+   ],
+   [
+    "Write questions with explanations",
+    "Write case-scenario questions for Mains, add images where they help, and explain why each wrong option is wrong."
+   ],
+   [
+    "Set the test rules",
+    "Time limit, marks per question, 1/3 negative marking, attempt limits, explanations and the leaderboard."
+   ],
+   [
+    "Add classes and notes",
+    "Recorded classes per subject, PDF notes and a few live revision sessions, with an access period that ends after the cycle."
+   ],
+   [
+    "Set up your academy",
+    "Sign up, choose a plan, upload your course and tests, connect your domain and publish your Android app on your own Play Console account."
+   ],
+   [
+    "Launch with a free mock",
+    "Share one free mock on YouTube and Telegram, then open the test-series pack and the full course."
+   ]
   ]
  },
  "faq": [
-  ["I teach NORCET on YouTube. Which platform should I use to sell my test series?", "If you want your own website and Android app with timed tests, 1/3 negative marking, explanations, rank and percentile, plus recorded classes and notes, AllCoaching fits. Start on yearly Starter at ₹6,999 a year + 10% per sale while sales are under about ₹20,000 a month; above about ₹39,000 a month, monthly Starter at 0% commission costs less. All prices + 18% GST."],
-  ["What is the NORCET Prelims pattern?", "In the NORCET-8 notice, Prelims is 100 MCQs of 100 marks in 90 minutes: 20 general knowledge and aptitude questions and 80 nursing questions, in 5 sections of 20 questions and 18 minutes each, with 1/3 mark deducted per wrong answer. It is qualifying only."],
-  ["What is the NORCET Mains pattern?", "In the NORCET-8 notice, Mains is 160 MCQs of 160 marks in 180 minutes, focused on case scenario-based questions, in 4 sections of 40 questions and 45 minutes each, with 1/3 negative marking. Mains decides rank."],
-  ["Can I set 1/3 negative marking in AllCoaching tests?", "Yes. Each test has its own negative marking setting, along with time limit, marks per question, attempt limits, explanations and a leaderboard with rank and percentile."],
-  ["Can AllCoaching lock each section with its own timer like NORCET?", "No. Each AllCoaching test has one timer. Make each Prelims section its own 18-minute test for sectional practice, and use full mocks for stamina."],
-  ["NORCET test series bechna hai apne app par, kaise shuru karun?", "Pehle current AIIMS notice padhiye, phir topic tests, 18 minute ke sectional tests aur full Mains mocks banaiye, har question par explanation ke saath. AllCoaching par yearly Starter ₹6,999 saal + 10% per sale hai, 18% GST alag. 7 din ka free trial, card nahi chahiye."],
-  ["Does AllCoaching write NORCET questions for me?", "No. There is no AI question generator. You write or upload your own questions; AllCoaching runs the tests, results, rank and leaderboard."]
+  [
+   "I teach NORCET on YouTube. Which platform should I use to sell my test series?",
+   "If you want your own website and Android app with timed tests, 1/3 negative marking, explanations, rank and percentile, plus recorded classes and notes, AllCoaching fits. Start on yearly Starter at ₹6,999 a year + 10% per sale while sales are under about ₹20,000 a month; above about ₹39,000 a month, monthly Starter at 0% commission costs less. All prices + 18% GST."
+  ],
+  [
+   "What is the NORCET Prelims pattern?",
+   "In the NORCET-8 notice, Prelims is 100 MCQs of 100 marks in 90 minutes: 20 general knowledge and aptitude questions and 80 nursing questions, in 5 sections of 20 questions and 18 minutes each, with 1/3 mark deducted per wrong answer. It is qualifying only."
+  ],
+  [
+   "What is the NORCET Mains pattern?",
+   "In the NORCET-8 notice, Mains is 160 MCQs of 160 marks in 180 minutes, focused on case scenario-based questions, in 4 sections of 40 questions and 45 minutes each, with 1/3 negative marking. Mains decides rank."
+  ],
+  [
+   "Can I set 1/3 negative marking in AllCoaching tests?",
+   "Yes. Each test has its own negative marking setting, along with time limit, marks per question, attempt limits, explanations and a leaderboard with rank and percentile."
+  ],
+  [
+   "Can AllCoaching lock each section with its own timer like NORCET?",
+   "No. Each AllCoaching test has one timer. Make each Prelims section its own 18-minute test for sectional practice, and use full mocks for stamina."
+  ],
+  [
+   "NORCET test series bechna hai apne app par, kaise shuru karun?",
+   "Pehle current AIIMS notice padhiye, phir topic tests, 18 minute ke sectional tests aur full Mains mocks banaiye, har question par explanation ke saath. AllCoaching par yearly Starter ₹6,999 saal + 10% per sale hai, 18% GST alag. 7 din ka free trial, card nahi chahiye."
+  ],
+  [
+   "Does AllCoaching write NORCET questions for me?",
+   "No. There is no AI question generator. You write or upload your own questions; AllCoaching runs the tests, results, rank and leaderboard."
+  ]
  ],
  "glossary": [
-  ["norcet", "NORCET", "Nursing Officer Recruitment Common Eligibility Test, run by <strong>AIIMS New Delhi</strong> for Nursing Officer posts at the AIIMS and other listed institutes."],
-  ["norcet-prelims", "NORCET Prelims", "Stage I: <strong>100 MCQs in 90 minutes</strong>, qualifying only."],
-  ["norcet-mains", "NORCET Mains", "Stage II: <strong>160 case-scenario MCQs in 180 minutes</strong>; decides rank."],
-  ["negative-marking", "Negative marking", "Marks deducted for a wrong answer. <strong>1/3 mark per wrong answer</strong> in both NORCET stages."],
-  ["sectional-test", "Sectional test", "A short test that copies one timed section of the exam, such as 20 questions in 18 minutes."],
-  ["percentile", "Percentile", "The share of test takers who scored below a student. Shown with rank on every result."]
+  [
+   "norcet",
+   "NORCET",
+   "Nursing Officer Recruitment Common Eligibility Test, run by <strong>AIIMS New Delhi</strong> for Nursing Officer posts at the AIIMS and other listed institutes."
+  ],
+  [
+   "norcet-prelims",
+   "NORCET Prelims",
+   "Stage I: <strong>100 MCQs in 90 minutes</strong>, qualifying only."
+  ],
+  [
+   "norcet-mains",
+   "NORCET Mains",
+   "Stage II: <strong>160 case-scenario MCQs in 180 minutes</strong>; decides rank."
+  ],
+  [
+   "negative-marking",
+   "Negative marking",
+   "Marks deducted for a wrong answer. <strong>1/3 mark per wrong answer</strong> in both NORCET stages."
+  ],
+  [
+   "sectional-test",
+   "Sectional test",
+   "A short test that copies one timed section of the exam, such as 20 questions in 18 minutes."
+  ],
+  [
+   "percentile",
+   "Percentile",
+   "The share of test takers who scored below a student. Shown with rank on every result."
+  ]
  ],
  "references": [
   "All India Institute of Medical Sciences, New Delhi, \"Nursing Officer Recruitment Common Eligibility Test (NORCET) 8\", Notice No. 34/2025, 24 Feb 2025, scheme of examination for Stage I and Stage II, <a href=\"https://docs.aiimsexams.ac.in/sites/1_Advertisement_NORCET_-8.Ver_2.0%5B1%5D.pdf\" target=\"_blank\" rel=\"noopener nofollow\">aiimsexams.ac.in</a>, checked 10 Dec 2026."
@@ -129,15 +195,40 @@
   "https://www.aiimsexams.ac.in/"
  ],
  "about": [
-  {"name": "All India Institutes of Medical Sciences", "sameAs": "https://en.wikipedia.org/wiki/All_India_Institutes_of_Medical_Sciences"},
-  {"name": "Nursing in India", "sameAs": "https://en.wikipedia.org/wiki/Nursing_in_India"},
-  {"name": "Multiple choice", "sameAs": "https://en.wikipedia.org/wiki/Multiple_choice"}
+  {
+   "name": "All India Institutes of Medical Sciences",
+   "sameAs": "https://en.wikipedia.org/wiki/All_India_Institutes_of_Medical_Sciences"
+  },
+  {
+   "name": "Nursing in India",
+   "sameAs": "https://en.wikipedia.org/wiki/Nursing_in_India"
+  },
+  {
+   "name": "Multiple choice",
+   "sameAs": "https://en.wikipedia.org/wiki/Multiple_choice"
+  }
  ],
  "mentions": [
-  {"name": "AIIMS New Delhi", "url": "https://www.aiims.edu/", "type": "GovernmentOrganization"},
-  {"name": "YouTube", "url": "https://www.youtube.com/", "type": "Organization"},
-  {"name": "Telegram", "url": "https://telegram.org/", "type": "Organization"},
-  {"name": "Razorpay", "url": "https://razorpay.com/", "type": "Organization"}
+  {
+   "name": "AIIMS New Delhi",
+   "url": "https://www.aiims.edu/",
+   "type": "GovernmentOrganization"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://www.youtube.com/",
+   "type": "Organization"
+  },
+  {
+   "name": "Telegram",
+   "url": "https://telegram.org/",
+   "type": "Organization"
+  },
+  {
+   "name": "Razorpay",
+   "url": "https://razorpay.com/",
+   "type": "Organization"
+  }
  ],
  "related": [
   "/blog/cbt-test-portal-for-coaching-institutes",

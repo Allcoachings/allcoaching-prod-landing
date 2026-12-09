@@ -55,6 +55,18 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;c
 .ph .sb .ic{display:flex;gap:3px;align-items:center}
 .ph .sb .ic i{display:block;background:#151515;border-radius:1px}
 .ph .nt{position:absolute;top:7px;left:50%;transform:translateX(-50%);width:58px;height:16px;border-radius:9px;background:#0E0E10;z-index:2}
+.ph.pro{border-radius:42px;padding:2.5px;background:linear-gradient(150deg,#8a8c93 0%,#3b3c42 14%,#1c1d21 45%,#2c2d32 80%,#7c7e85 100%);
+ box-shadow:0 0 0 .6px rgba(255,255,255,.18) inset,0 50px 90px -24px rgba(0,0,0,.85),0 18px 36px -12px rgba(0,0,0,.6),0 0 60px -10px rgba(43,68,255,.35)}
+.ph.pro .bz{border-radius:39.5px;padding:6.5px;background:#030304;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.ph.pro .scr{border-radius:33px}
+.ph.pro .nt{top:9px;width:54px;height:17px;border-radius:12px;background:#000;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04)}
+.ph.pro .nt:after{content:"";position:absolute;right:7px;top:5px;width:7px;height:7px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#2a3550,#05070c 70%)}
+.ph.pro .sb{height:36px;padding:2px 13px 0 24px;font:600 11px/1 Inter;letter-spacing:-.01em}
+.ph.pro .sb svg{display:block}
+.ph.pro .btn{position:absolute;width:3px;background:linear-gradient(90deg,#5a5c63,#26272c);border-radius:2px 0 0 2px}
+.ph.pro .btn.r{border-radius:0 2px 2px 0;background:linear-gradient(90deg,#26272c,#5a5c63)}
+.ph.pro .glare{position:absolute;inset:0;border-radius:33px;pointer-events:none;z-index:4;
+ background:linear-gradient(115deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.04) 22%,rgba(255,255,255,0) 40%)}
 .pill{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;height:30px;padding:0 13px 0 10px;border-radius:15px;
  font:600 11.5px/1 Inter;letter-spacing:-.005em;background:#fff;color:#151515;
  box-shadow:0 0 0 1px rgba(21,21,21,.06),0 6px 18px -4px rgba(21,21,21,.18)}
@@ -121,6 +133,17 @@ def layer(L):
         sb = ('<div class="sb"><span>9:41</span><span class="ic"><i style="width:3px;height:4px"></i><i style="width:3px;height:6px"></i>'
               '<i style="width:3px;height:8px"></i><i style="width:15px;height:7px;border-radius:2px;margin-left:3px"></i></span></div>')
         sbc = f'--sb:{L["sb"]};' if 'sb' in L else ''
+        if L.get('frame') == 'pro':
+            inner, h = crop_html(L['src'], 0, cy, 390, ch, w - 18, 390)
+            sb = ('<div class="sb"><span>9:41</span><span class="ic" style="gap:3px">'
+                  '<svg width="14" height="9" viewBox="0 0 16 10"><rect x="0" y="6.5" width="3" height="3.5" rx=".8" fill="#151515"/><rect x="4.3" y="4.5" width="3" height="5.5" rx=".8" fill="#151515"/><rect x="8.6" y="2.3" width="3" height="7.7" rx=".8" fill="#151515"/><rect x="12.9" y="0" width="3" height="10" rx=".8" fill="#151515"/></svg>'
+                  '<svg width="12" height="9" viewBox="0 0 14 10"><path d="M7 2.2c2 0 3.8.8 5.1 2l1-1C11.5 1.6 9.4.7 7 .7S2.5 1.6.9 3.2l1 1C3.2 3 5 2.2 7 2.2zm0 3c1.1 0 2.1.4 2.9 1.1l1-1C9.8 4.3 8.5 3.7 7 3.7s-2.8.6-3.9 1.6l1 1C4.9 5.6 5.9 5.2 7 5.2zM7 8.1l1.6-1.6C8.2 6.1 7.6 5.9 7 5.9s-1.2.2-1.6.6L7 8.1z" fill="#151515"/></svg>'
+                  '<svg width="21" height="10" viewBox="0 0 24 11"><rect x=".5" y=".5" width="20.5" height="10" rx="3" fill="none" stroke="#151515" stroke-opacity=".4"/><rect x="2" y="2" width="15" height="7" rx="1.8" fill="#151515"/><path d="M22.3 3.8v3.4c.7-.3 1.2-1 1.2-1.7s-.5-1.4-1.2-1.7z" fill="#151515" fill-opacity=".45"/></svg>'
+                  '</span></div>')
+            btns = ('<i class="btn" style="left:-3px;top:96px;height:22px"></i><i class="btn" style="left:-3px;top:136px;height:42px"></i>'
+                    '<i class="btn" style="left:-3px;top:188px;height:42px"></i><i class="btn r" style="right:-3px;top:156px;height:66px"></i>')
+            return (f'<div class="L ph pro" style="{style}width:{w}px;{sbc}">{btns}<div class="bz"><div class="scr">'
+                    f'<div class="nt"></div>{sb}{inner}<div class="glare"></div></div></div></div>')
         return f'<div class="L ph" style="{style}width:{w}px;{sbc}"><div class="scr"><div class="nt"></div>{sb}{inner}</div></div>'
     if t == 'pill':
         tone = L.get('tone', 'white')
