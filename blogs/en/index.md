@@ -14,6 +14,16 @@ Newest first
 
 Sell courses · 2026
 
+### UP PCS-J Coaching Online: Your Own App and Mock Tests (2026)
+
+Teach UP PCS-J aspirants and want your own app? The official 2026 Prelims and Mains pattern, how to build Law and GK mocks with 1/3 negative marking, and which plan fits.
+
+By Amit Ratan 11 min read
+
+Read guide
+
+Sell courses · 2026
+
 ### NORCET Test Series on Your Own App: Guide for Nursing Faculty
 
 Teach NORCET aspirants and want to sell your own test series? The official exam pattern, how to build mocks with 1/3 negative marking, and which plan fits.
