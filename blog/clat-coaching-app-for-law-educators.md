@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/clat-coaching-app-for-law-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 10 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -48,6 +48,8 @@ Test rules: time limit, marks, negative marking, attempts, explanations and a pu
 The fourth layer is the freshness engine: a **legal GK and current-affairs compendium, refreshed monthly** — the section that dates fastest, and the standing reason an aspirant opens your app between mocks rather than a competitor's. The fifth is measurement: section-wise accuracy and rank movement across the series, the progress discipline detailed in [student progress tracking and analytics tools for coaching](https://allcoaching.in/blog/student-progress-tracking-analytics-tools-coaching-india). Assembling passages at volume is craft-plus-workflow — the AI-assisted authoring pipeline in [an AI-based mock test generator for Indian exams](https://allcoaching.in/blog/ai-based-mock-test-generator-for-indian-exams) accelerates the drafting while the coach's judgement guards the traps.
 
 That is authored, not aggregated, and authorship deserves a byline, not a catalogue shelf.
+
+Teaching judiciary aspirants as well? See [UP PCS-J coaching on your own app](https://allcoaching.in/blog/up-pcs-j-judiciary-coaching-own-app), with the official Prelims and Mains pattern and 1/3 negative marking.
 
 ## Discussion-led live classes: the second half.
 
