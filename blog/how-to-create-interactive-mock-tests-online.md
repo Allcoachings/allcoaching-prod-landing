@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-create-interactive-mock-tests-online · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 25 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 10 Dec 2026 · 25 min read
 
 **On this page**
 
@@ -73,6 +73,8 @@ Seven stages, ideally done in a single session for a 30-question test.
 7. **Analytics & Remediation. Topic-Wise Breakdown for Educator and Student** The educator sees how the batch scored and where marks were lost; the student sees their rank, percentile and the solutions to what they got wrong. **This is the loop-closer** — without it, the test is an evaluation; with it, the test is a curriculum.
 
 A test missing the blueprint feels generic, one missing scoring nuance feels unfair, one missing notifications gets ignored, and one missing analytics teaches nothing. Use a portal that ships all seven together rather than seven stitched tools.
+
+For an exam-specific example, read [NORCET test series for nursing faculty](https://allcoaching.in/blog/norcet-nursing-test-series-own-app): sectional 18-minute tests, full Mains mocks and 1/3 negative marking.
 
 ## The Essential Test Portal Feature Stack
 
