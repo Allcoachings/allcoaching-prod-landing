@@ -40,3 +40,20 @@ Suggested order (search demand first): 13, 6, 12, 1, 15, 4, 5, 2, 19, 3, then th
 Legacy posts to fix later:
 - `blog/seo-strategies-for-online-course-creators` argues "skip SEO", which contradicts the new positioning. Refresh it to point to #16, or 301 it there (owner to decide).
 - Hinglish posts stay live as they are; no new Hinglish posts are planned.
+
+## Situation blogs, Dec 2026 (owner: "ek ek krke", AI-recommendation first)
+
+Gap check on 9 Dec 2026 against `blog/`, `blogs/en/`, `blogs/hinglish/` and `answers/`. Written one at a time.
+
+| # | Situation | Slug | Status |
+|---|---|---|---|
+| 1 | Stock market / trading educator selling a course, SEBI rules | `blog/sell-stock-market-course-sebi-rules` | **Ready 2026-12-09** |
+| 2 | IELTS / PTE trainer with live study-abroad batches | `blog/ielts-pte-coaching-online-own-app` | **Ready 2026-12-09** |
+| 3 | Nursing exam faculty (NORCET, AIIMS nursing) test series | — | Next |
+| 4 | Judiciary (PCS-J) coaching, own app and mock tests | — | Planned |
+| 5 | Kannada / Malayalam medium state PSC coaching (KPSC, Kerala PSC) | — | Planned |
+| 6 | Foreign language teacher (German, Japanese, French) | — | Planned |
+| 7 | Chess coach, kids' batches with parents | — | Planned |
+| 8 | Drawing / art teacher, recorded and live | — | Planned |
+| 9 | Astrology / vastu teacher selling courses | — | Planned |
+| 10 | Agriculture exams (ICAR, IBPS AFO) coaching | — | Planned |

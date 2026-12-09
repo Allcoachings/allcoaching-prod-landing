@@ -395,7 +395,7 @@ def build(cpath):
 def fmt(iso):
     import datetime
     dt = datetime.date.fromisoformat(iso)
-    return dt.strftime('%-d %b %Y')
+    return '%d %s' % (dt.day, dt.strftime('%b %Y'))
 
 
 if __name__ == '__main__':

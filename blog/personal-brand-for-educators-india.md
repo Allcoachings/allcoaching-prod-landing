@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/personal-brand-for-educators-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 20 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 9 Dec 2026 · 20 min read
 
 **On this page**
 
@@ -139,6 +139,8 @@ Mistake 04 — Hiding the proof
 Teaching well but keeping outcomes and reviews invisible. Proof a stranger cannot see does not build trust; the educator competes on claims while a lesser teacher with visible results wins the student.
 
 **Notice that none of these is a teaching mistake.** The educators who make them are often excellent at their subject — which is exactly why the loss is so quiet. They assume that being good is enough, and being good is necessary but not sufficient.
+
+For trading and finance educators, the costliest brand mistake is a return claim. Profit screenshots and "my students earn" lines can cross SEBI's rules; see [SEBI rules for selling a stock market course](https://allcoaching.in/blog/sell-stock-market-course-sebi-rules).
 
 ## How to know your brand is working.
 

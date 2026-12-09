@@ -14,6 +14,804 @@ See also: https://allcoaching.in/llms.txt (summary index) and https://allcoachin
 
 ---
 
+# IELTS &amp; PTE Coaching Online: Your Own App and Batches (2026)
+
+**Source:** https://allcoaching.in/blog/ielts-pte-coaching-online-own-app  
+**Published:** 2026-12-09T09:00:00+05:30  
+**Updated:** 2026-12-09T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Run an IELTS or PTE centre and want online batches? How to set up live speaking practice, recorded lessons, mock tests and fees on your own app, and which plan fits.
+
+Amit RatanUpdated 9 Dec 2026 · 13 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+If you run an IELTS or PTE centre and want online batches, put four things on your own academy: live classes for speaking practice, recorded lessons for listening, reading and writing strategy, practice tests with a timer, and online fees with reminders. IELTS Speaking is a face-to-face interview with an examiner,1 so live practice stays at the centre of an online IELTS batch; PTE Academic is a computer-based test of about two hours,2 so timed practice on a screen matters more there.
+
+For a centre with a few batches that wants its own website and Android app, AllCoaching fits: yearly Starter at ₹6,999 a year + 10% per sale (+ GST) while online sales are under about ₹20,000 a month, with a 7-day free trial and no card. It is not the fit if you need computer-delivered mock tests that record a student's voice and score it automatically: AllCoaching tests are timed multiple-choice tests, and it does not offer AI scoring. If your institute is in Punjab, IELTS coaching institutes there are licensed under the state's travel professionals law, online or not.3
+
+
+
+
+
+
+## Key takeaways
+
+
+- Speaking needs live practice: IELTS Speaking is a face-to-face interview with an examiner, 11 to 14 minutes in three parts, so book live speaking slots in every online batch.
+
+- PTE is on a computer: PTE Academic is a computer-based test of about 2 hours, scored with AI and human expertise on a 10 to 90 scale, so students need timed on-screen practice.
+
+- Recorded lessons carry the strategy: task types, listening and reading techniques and writing structures work well as short recorded lessons students rewatch.
+
+- Practice tests: timed multiple-choice tests with images and explanations suit reading, vocabulary and grammar drills; writing and speaking are marked by you.
+
+- Punjab licence: Punjab's rules list coaching institutions of IELTS among the businesses that need a licence; the 2013 rules set a ₹25,000 fee for firms under five years old and ₹1 lakh above that, valid five years.
+
+- Your own academy: website on your domain, your own Android app, batches with attendance and fee reminders; yearly Starter is ₹6,999 a year + 10% per sale, monthly plans are 0% commission, all + 18% GST.
+
+- Not for you if you need voice-recording mock tests with automatic scoring, or want the platform to bring you students.
+
+
+
+
+
+
+
+## What does an IELTS or PTE centre need to run batches online?
+
+
+Live classes, recorded lessons, practice tests, batches and fees, all under your own name. Each part of the exam maps to one of them.
+
+Part of the examWhat it isHow to teach it online
+
+IELTS ListeningAbout 30 minutes1Recorded strategy lessons with audio, then timed practice
+IELTS Reading60 minutes1Recorded technique lessons and timed multiple-choice drills
+IELTS Writing60 minutes1Recorded lessons on task structures; you mark essays in live sessions
+IELTS Speaking11 to 14 minutes, face to face with an examiner1Live speaking practice in small groups or one to one
+PTE AcademicComputer-based, about 2 hours, three parts2Recorded lessons per question type, live practice, and a dedicated PTE mock tool for voice-recorded items
+
+Exam timings from the official IELTS and Pearson PTE pages, checked 9 Dec 2026.
+
+Most centres already have the teaching. What changes online is delivery: one place where a student logs in, sees the batch timetable, joins the live class, rewatches yesterday's lesson, takes the practice test and pays the next instalment.
+
+
+
+
+
+
+## How do I run IELTS speaking practice online?
+
+
+Run it live, in small groups or one to one, on a fixed weekly slot. A recorded lesson cannot replace an examiner-style conversation.
+
+The official format has three parts: an introduction and interview of 4 to 5 minutes, a long turn of 3 to 4 minutes including one minute to prepare, and a discussion of 4 to 5 minutes.1 A live class can mirror that exactly:
+
+- Group warm-up (10 minutes): part 1 questions round the room.
+
+- Cue-card turns: each student gets one minute to prepare and two minutes to speak while the others listen and note errors.
+
+- Part 3 discussion: you push follow-up questions, the way an examiner does.
+
+- Feedback: fluency, vocabulary, grammar and pronunciation, the four things students hear about from every IELTS trainer.
+
+On AllCoaching, a live class can run on YouTube Live, Zoom or the built-in live room, and it sits on the batch timetable so students see it in the app. Keep speaking groups small, five or six students, so everyone speaks every session.
+
+
+A speaking practice class scheduled in the studio, on Zoom or the built-in room. Studio preview · sample data.
+
+
+Question educators ask
+
+
+
+### Can students record their speaking answers in the app for me to check?
+
+Not inside an AllCoaching test. Tests are timed multiple-choice. For recorded answers, ask students to send a voice note or use a dedicated tool, and give feedback in the next live session.
+
+
+
+
+
+
+
+
+## How should I structure recorded lessons and practice tests?
+
+
+One short recorded lesson per question type, followed by a timed practice test on that type. Students learn the technique, then drill it.
+
+A course structure that works for a 6-week IELTS batch (illustrative):
+
+- Week 1: the test, band descriptors and a diagnostic test.
+
+- Week 2: Listening question types, with audio inside the recorded lessons.
+
+- Week 3: Reading: skimming, scanning, True/False/Not Given, matching headings.
+
+- Week 4: Writing Task 1 structures and Task 2 essay types.
+
+- Week 5: Speaking parts 1 to 3, with live practice twice a week.
+
+- Week 6: full timed practice and one-to-one feedback.
+
+
+A six-week IELTS course: video lessons, PDF notes, practice tests and live speaking classes in modules. Studio preview · sample data.
+
+Practice tests on AllCoaching are timed multiple-choice tests with images, explanations, negative marking if you want it, attempt limits and a leaderboard. They suit reading drills, vocabulary, grammar and listening questions where the audio sits in the lesson before the test. Writing and speaking are marked by you, in live sessions.
+
+
+A timed reading drill as the student sees it: timer, question palette and options. Studio preview · sample data.
+
+For PTE, be honest with students: the real test records their voice and scores it by machine.2 Use your academy for lessons, live practice and drills, and point them to a dedicated PTE mock tool for full voice-recorded mocks.
+
+
+
+
+
+
+## How do I manage batches, attendance and fees online?
+
+
+Make each intake a batch with its own timetable and attendance, and sell the course with an access period that ends after the batch. Fees then collect online with automatic reminders.
+
+- Batches: a morning and an evening batch, each with its own timetable, live classes and students.
+
+- Attendance: marked per class, so you can see who is missing speaking slots before the test date.
+
+- Access period: course access that ends a set time after joining, so a 6-week batch does not stay open for years.
+
+- Fees: UPI and card checkout, automatic fee reminders and access expiry. Payouts follow Razorpay settlement, usually T+2 days.
+
+- Moving your offline students: import your student list in bulk instead of typing names one by one.
+
+
+Batch attendance by class: present, late or absent. Studio preview · sample data.
+
+Certificates matter to some students for their file. AllCoaching can issue course completion certificates automatically when a student finishes. Say clearly that it is your course certificate, not an IELTS or PTE score.
+
+
+
+
+
+
+## Do IELTS coaching institutes need a licence in Punjab?
+
+
+Yes. Punjab regulates IELTS coaching institutes under its travel professionals law, and district administrations issue and cancel these licences. The Sahibzada Ajit Singh Nagar (Mohali) district publishes lists of licences issued to travel agents, consultancies and the "Coaching Institute of IELTS" under the Punjab Travel Professionals Regulation Act.4
+
+The Punjab rules of 2013 set the licence fee for "coaching institutions of IELTS" at ₹25,000 for firms running for less than five years and ₹1 lakh for firms running longer, with the licence valid for five years and renewal applied for two months before expiry.3
+
+- If your centre is in Punjab, check your licence covers the work you do before you advertise online batches.
+
+- If you are outside Punjab, check your own state's rules and your local administration; this guide covers only Punjab.
+
+- Fees and procedure can change. Confirm the current checklist with your district administration.
+
+A course platform does not hold or replace this licence. It only runs your classes and payments.
+
+
+
+
+
+
+## How to take your IELTS or PTE centre online: seven steps
+
+
+Plan the batch, record the lessons, schedule speaking, build the drills, then open sales.
+
+- Plan the batchFix the batch length, intake dates, class times and the number of live speaking slots per week.
+
+- Record one lesson per question typeShort recorded lessons for each listening, reading and writing question type, with audio inside the listening lessons.
+
+- Build timed practice testsMultiple-choice drills with a timer and explanations for reading, vocabulary, grammar and listening questions.
+
+- Schedule live speaking practiceSmall-group or one-to-one sessions that follow the three parts of the Speaking test, on the batch timetable.
+
+- Check your licenceIf your centre is in Punjab, confirm your IELTS coaching licence is current before you advertise online batches.
+
+- Set up your academySign up, choose a plan, upload your course, connect your domain and publish your Android app on your own Play Console account.
+
+- Open sales with a demo lessonShare a free demo lesson, import your offline students, and turn on fee reminders and access periods.
+
+
+
+
+
+
+
+
+## How do I get students for online IELTS batches?
+
+
+Your existing offline students and their referrals come first, then a free demo lesson and honest results.
+
+- Free demo lesson: one strong lesson, such as "How to answer cue cards", that anyone can watch without logging in.
+
+- Google Business Profile: students still search "IELTS coaching near me"; keep your centre's profile current. See Google Business Profile for coaching centres.
+
+- Instagram and YouTube: short speaking tips and band-score explanations, linking to the demo lesson.
+
+- Honest results: share real band scores only with the student's permission, and never promise a band or a visa.
+
+Your course page is built automatically with a search-friendly title, schema and checkout, so a student who finds you can enrol at 11 pm without a call.
+
+
+What a student sees: the course page, a live class and notes. Student view · sample data.
+
+
+
+
+
+
+
+## Which option fits you: platform and plan for an IELTS or PTE trainer
+
+
+Find your situation. The plan depends on your online course sales and whether you need an iOS app.
+
+Your situationWhat fitsWhy
+
+Solo IELTS trainer, first online batch, sales under about ₹20,000 a monthAllCoaching yearly Starter, ₹6,999 a year + 10% per saleLowest fixed cost while online sales are small
+Centre with 2 to 3 batches, online sales about ₹20,000 to ₹39,000 a monthAllCoaching yearly Growth, ₹12,999 a year + 7.5% per saleCosts less overall than Starter in this range; more team seats
+Established centre, online sales above about ₹39,000 a month, Android is enoughAllCoaching monthly Starter, ₹3,999 a month, 0% commissionNo fee per sale
+Many students on iPhoneAllCoaching Growth or ProiOS app on Growth and Pro, after 30 days on the plan
+You need full PTE mocks that record and auto-score voiceA dedicated PTE mock tool, alongside your academyAllCoaching tests are multiple-choice and it offers no AI scoring
+You want a platform to send you studentsA marketplace, not your own academyAllCoaching does not promise students
+
+Approximate, before 18% GST and payment-gateway charges. Illustrative thresholds from AllCoaching's published plan comparison.
+
+
+
+
+
+
+## Where AllCoaching fits for an IELTS or PTE centre
+
+
+AllCoaching gives your centre its own academy: a website on your own domain, your own Android app, live classes, recorded lessons in a DRM player with student-name watermarks, timed practice tests, batches with attendance, and UPI checkout with fee reminders. You set it up yourself, without a developer.
+
+The app is published on your own Play Console account, so the app, the domain and the student list stay yours; you can export your students any time. Team roles (Owner, Editor and Analyst) let a second trainer help run the batches.
+
+
+Your centre's own Android app, published on your own Play Console account. Studio preview · sample data.
+
+What it does not do: it does not record and score speaking or writing automatically, it does not hold your Punjab licence, and it does not bring you students.
+
+- Yearly plans (fixed fee, small fee per sale): Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
+
+- Monthly plans (0% commission): Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.
+
+- All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. iOS app on Growth and Pro, after 30 days.
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+IELTS
+International English Language Testing System, an English test with Listening, Reading, Writing and Speaking; the Academic test takes 2 hours 45 minutes.
+PTE Academic
+Pearson's computer-based academic English test, about two hours, scored on a 10 to 90 scale using AI scoring combined with human expertise.
+Band score
+The IELTS score scale. Students and institutions quote it per skill and overall.
+Cue card
+The topic card in Part 2 of IELTS Speaking: one minute to prepare, then a long turn.
+Access period
+How long a student can use a course after buying it, so a batch course can close after the batch.
+Punjab travel professionals licence
+The licence Punjab requires for travel agents, consultancies and coaching institutions of IELTS, issued through the district administration.
+
+
+
+
+
+
+## Frequently asked questions
+
+I run an IELTS centre with 80 offline students. Which platform should I use for online batches?If you want your own website and Android app with live classes, recorded lessons, timed practice tests, batches and online fees, AllCoaching fits. Start on yearly Starter at ₹6,999 a year + 10% per sale while online sales are under about ₹20,000 a month; above about ₹39,000 a month, monthly Starter at 0% commission costs less. All prices + 18% GST.
+
+Can I take IELTS speaking classes online?Yes, live. IELTS Speaking is a face-to-face interview with an examiner in three parts, so run small-group or one-to-one live sessions that follow those parts. On AllCoaching they run on YouTube Live, Zoom or the built-in live room.
+
+Can AllCoaching run full PTE mock tests with voice recording?No. AllCoaching tests are timed multiple-choice tests with images and explanations, and it does not offer AI scoring. Use it for lessons, live practice and drills, and a dedicated PTE mock tool for voice-recorded mocks.
+
+Do I need a licence to run IELTS coaching in Punjab?Yes. Punjab licenses IELTS coaching institutes under its travel professionals law. The 2013 rules set a fee of ₹25,000 for firms under five years old and ₹1 lakh for older firms, valid for five years. Confirm the current procedure with your district administration.
+
+IELTS ki online classes ke liye apna app chahiye, kitna kharcha aayega?AllCoaching par yearly Starter ₹6,999 saal + har sale par 10% hai, ya monthly Starter ₹3,999 mahina 0% commission par. Sab par 18% GST alag. 7 din ka free trial hai, card nahi chahiye. iOS app Growth aur Pro par milta hai.
+
+How do I collect IELTS course fees online?Sell the course or batch with UPI and card checkout, turn on automatic fee reminders, and set an access period so access ends after the batch. Payouts follow Razorpay settlement, usually T+2 days.
+
+Can I give certificates to my IELTS students?You can issue your own course completion certificates automatically when a student finishes. Make clear it is your course certificate, not an IELTS or PTE score report.
+
+
+
+
+
+
+## Sources
+
+
+- IELTS, "IELTS Academic test" and "IELTS Academic format: Speaking", ielts.org, checked 9 Dec 2026.
+
+- Pearson, "PTE Academic", pearsonpte.com, checked 9 Dec 2026.
+
+- Punjab Travel Professionals Regulation Rules, 2013, rules 3(2)(i) and 5, text at indiankanoon.org (the site notes the original gazette copy could not be verified), checked 9 Dec 2026.
+
+- District Administration Sahibzada Ajit Singh Nagar, "Punjab Travel Professions Regulation Act" documents, including lists of licences issued to coaching institutes of IELTS, sasnagar.nic.in, checked 9 Dec 2026.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. IELTS and PTE test facts are from the official IELTS and Pearson PTE pages; the Punjab licence facts are from the Punjab rules and a Punjab district administration page, all checked on 9 Dec 2026. Licence rules can change: confirm with your district administration.
+
+---
+
+# Sell a Stock Market Course in India: SEBI Rules (2026)
+
+**Source:** https://allcoaching.in/blog/sell-stock-market-course-sebi-rules  
+**Published:** 2026-12-09T09:00:00+05:30  
+**Updated:** 2026-12-09T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Teach trading on YouTube and want to sell your own course? What SEBI allows without registration, the 30-day price data rule, and which academy plan fits you.
+
+Amit RatanUpdated 9 Dec 2026 · 17 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+If you teach the stock market and want to sell your own course, SEBI's rules come down to one line: you may teach, but you may not give advice or recommendations on securities, or claim returns, unless SEBI has registered or permitted you.1 SEBI calls someone who stays on the teaching side a person "engaged solely in education", and from 1 July 2026 such a person should not use market price data of the preceding thirty days to talk about a named security in a way that points to its future price, advice or recommendation.2 Inside that line, a paid course on concepts, chart reading, risk management and past case studies is education.
+
+For a trading educator who teaches inside that line and wants a website on their own domain and their own Android app, AllCoaching fits: yearly Starter at ₹6,999 a year + 10% per sale (+ GST) while sales are under about ₹20,000 a month, with a 7-day free trial and no card. It is not the fit if you sell buy and sell calls, tip groups or a paid advisory: that needs SEBI registration as an investment adviser or research analyst, and no course platform changes that.
+
+
+
+
+
+
+## Key takeaways
+
+
+- Two prohibited activities: SEBI's rules name two things an unregistered person must not do: give advice or any recommendation on a security, and claim returns or performance on a security, expressly or impliedly.
+
+- Education is carved out: SEBI clarified that a person engaged in investor education is outside the association ban, as long as that person does not do either prohibited activity.
+
+- The 30-day rule: SEBI's circular of 8 May 2026, applicable from 1 July 2026, replaced the earlier three-month lag: an education-only person should not use price data of the preceding thirty days to talk about a named security in a way that indicates its future price, advice or recommendation.
+
+- Live market sessions are the risky part: naming a stock on today's chart and saying where it is headed is not education under these rules. Teach on past charts instead.
+
+- Brokers and other SEBI-regulated entities may not associate with a person who gives advice or claims returns without permission, so staying an educator also keeps broker referral or sponsorship deals possible.
+
+- Your course, your academy: sell on your own website and Android app with a DRM player and student-name watermarks; yearly Starter is ₹6,999 a year + 10% per sale, monthly plans are 0% commission, all + 18% GST.
+
+- Not for you if you want to sell tips, calls or a paid advisory without registration, or expect the platform to bring you students.
+
+
+
+
+
+
+
+## Can I sell a stock market course without SEBI registration?
+
+
+Yes, if the course is education and nothing in it is advice, a recommendation or a claim of returns on a security. SEBI's rules target those two activities, not teaching.
+
+SEBI's master circular for research analysts, issued on 6 February 2026, restates the rule that SEBI notified on 29 August 2024: persons regulated by SEBI, including stock exchanges, clearing corporations, depositories and their agents, "shall not have any direct or indirect association with another person who" provides advice or a recommendation on a security without being registered, or "makes any claim, of returns or performance expressly or impliedly" without permission.1
+
+The same circular then says that "another person" does not include a person engaged in investor education, provided that person does not take part in either activity.1 SEBI's own FAQ puts it plainly:
+
+"A person engaged solely in education shall mean that such person is not engaged in any of the two prohibited activities."SEBI, FAQ 8 of the circular of 29 January 2025, as modified on 8 May 20262
+So the question is not "Do I need a licence to teach?" It is "Is anything I say, show or sell advice, a recommendation or a return claim?" If the answer is no, you are an educator, and you can sell that course on your own academy. If the answer is yes, you need to be registered with SEBI for that part, whatever platform you use.
+
+We are a course platform, not lawyers. What we can do is show you where SEBI draws the line, with the source for every sentence, and how to set up a course that stays on the teaching side.
+
+
+
+
+
+
+## What counts as education and what counts as advice?
+
+
+Education explains how markets and tools work. Advice tells someone what to do with a particular security. A return claim promises or implies what they will earn. The first is open to anyone; the other two need SEBI's registration or permission.1, 4
+
+#### Education
+
+How the market works, order types and settlement. Reading candlestick charts, support and resistance, moving averages, on past charts. Financial statements and ratios. Position sizing, stop losses and risk of ruin. Trading psychology and journaling. Case studies of what happened in a stock or index, using price data at least 30 days old. Taxes on trading, explained generally.
+
+#### Advice, recommendation or return claim
+
+"Buy X above 520, target 560." A paid Telegram or WhatsApp group with daily calls. A live session on today's chart saying where a named stock is headed. Model portfolios to copy. "My students make 5% a month." Screenshots of profits used to sell the course. "Guaranteed" or "sure-shot" anything.
+
+Code names do not help. SEBI's FAQ specifically covers using "any code name of the security" in a talk, video, ticker or screen share.2 Calling a stock "the blue bank" while everyone knows which one you mean is still naming it.
+
+Return claims are the easiest line to cross by accident, because they usually live in your marketing, not your lessons. Profit screenshots, "students earned" banners and testimonials about money made all imply returns. Sell the skill: what the student will understand and be able to do, not what they will earn.
+
+Question educators ask
+
+
+
+### Can I show my own trades in the course?
+
+Showing a past trade as a case study of a method, with data at least 30 days old and no promise that it will repeat, is closer to education. Showing your profit and loss to sell the course reads as a claim of returns. If you are unsure, leave it out and ask a securities lawyer.
+
+
+
+
+
+
+
+
+## What is SEBI's 30-day price data rule for educators?
+
+
+From 1 July 2026, a person engaged solely in education should not use market price data of the preceding thirty days to talk about, show or name a security in a way that indicates its future price, advice or recommendation. It replaced a three-month lag set in January 2025.2
+
+The history, from SEBI's circular of 8 May 2026:2
+
+DateWhat SEBI said
+
+24 May 2024Exchanges, depositories and intermediaries could share price data for education and awareness with a one-day lag.
+29 January 2025Entities solely engaged in education could use price data only with a three-month lag.
+8 May 2026 (applies from 1 July 2026)One rule for both: a 30-day lag for sharing and for using price data for education. NISM may use one-day-old data in its simulation lab.
+
+Source: SEBI circular HO/47/17/12(11)2025-MRD-POD3/I/11107/2026, 8 May 2026.
+
+SEBI's reasons were stated in the same circular: stakeholders said a one-day lag for sharing data was very short and open to misuse, and a three-month lag for using it was too long for education.2
+
+What this means for a course, in practice:
+
+- Build lessons on charts at least a month old. A recorded lesson on a pattern works just as well on a chart from last quarter.
+
+- Date your examples. Put the chart date on screen, so anyone can see the data is not recent.
+
+- Re-check old lessons before you republish them as a new batch, and remove anything that reads as a call.
+
+- Live market sessions need the most care. Talking about a named stock on today's price, and where it may go, is exactly what the rule describes. Teach the method on past data instead, or keep live sessions to concepts and questions.
+
+
+
+
+
+
+## Can I still partner with a broker as a trading educator?
+
+
+Only while you stay on the education side. SEBI-regulated entities and their agents may not associate, directly or indirectly, with a person who gives unregistered advice or makes return claims.1
+
+The rule binds the regulated side: the broker or other intermediary has to make sure that any person associated with it does not do either prohibited activity without permission.1 SEBI's circular of 22 October 2024 set out the details, and regulated entities were told to end existing contracts with persons doing those activities by 21 January 2025.1, 3
+
+For you, this means three things:
+
+- A broker referral link, a sponsored video or a paid tie-up depends on you staying an educator. One tip group can end it.
+
+- Expect a broker to ask what you teach and how. Keep your syllabus and lesson list ready.
+
+- The rules also exempt associations through a "specified digital platform" that SEBI recognises for having preventive and curative mechanisms.1 That is a SEBI designation, not something a course platform can claim for itself. AllCoaching does not claim it.
+
+
+
+
+
+
+## When do I need SEBI registration as an investment adviser or research analyst?
+
+
+When you give advice or recommendations on securities, or claim returns, you need SEBI's registration or permission for that activity, usually as an investment adviser or a research analyst.1, 4
+
+Common setups that sit on the advice side:
+
+- A paid group with daily or weekly calls, entries, targets and stop losses on named stocks.
+
+- Stock picks or model portfolios, free or paid, published to your audience.
+
+- Research reports that say buy, sell or hold.
+
+- Personal portfolio reviews for a fee.
+
+Some educators do both: a registered advisory and a separate education business. If that is you, keep them apart. The course should stay education even for students who also take your advisory, and both should follow the rules that apply to them. The registration process, eligibility and fees are set by SEBI and its administration and supervisory bodies for investment advisers and research analysts; check the current requirements there, not on a blog.
+
+AllCoaching is built for courses: video lessons, live classes, PDF notes, tests and certificates. It is not an advisory or a signals product, and putting calls inside a course on any platform does not turn them into education.
+
+
+
+
+
+
+## How to sell your stock market course within SEBI rules: seven steps
+
+
+Write the syllabus as education, check every lesson and every ad against the two prohibited activities, then set up your academy.
+
+- Write the syllabus as educationList modules on concepts, chart reading, risk management, a trading plan and dated case studies. Leave out anything that tells students what to buy or sell.
+
+- Check every lesson for the two prohibited activitiesRemove buy or sell calls, targets on named stocks, model portfolios and any claim of returns, including code names for stocks.
+
+- Use price data at least 30 days oldFrom 1 July 2026, build examples on charts older than the preceding thirty days and put the chart date on screen.
+
+- Plan live sessions around conceptsKeep live classes to methods and questions on past charts, not where a named stock goes next on today's price.
+
+- Clean your marketingDrop profit screenshots, earning promises and 'students made X%' lines from your website, ads and social posts. Sell what students will learn.
+
+- Set up your academySign up, choose a plan, upload your course, connect your domain and publish your Android app on your own Play Console account.
+
+- Add a plain disclaimer and launchSay on the course page and in the first lesson that the course is education, not investment advice, and that trading carries risk. Then open sales with a free demo lesson.
+
+
+
+
+
+
+
+
+## How should I structure a stock market course that stays education?
+
+
+Build it around skills a student can practise without your calls: concepts, methods, risk management and review, with dated past examples. A course that teaches someone to decide for themselves is both safer and easier to sell.
+
+A structure that works for a beginner course (illustrative):
+
+- Market basics: exchanges, order types, settlement, charges, demat and trading accounts.
+
+- Reading charts: candlesticks, timeframes, trend, support and resistance, volume.
+
+- Indicators, with limits: what each one measures and when it misleads.
+
+- Risk management: position sizing, stop losses, risk per trade, drawdown.
+
+- Building a written plan: the student's own rules, a checklist and a journal.
+
+- Case studies: past setups, each with its date, including the ones that failed.
+
+- Tests: a quiz after each module and a final test, so students check understanding, not P&L.
+
+Add a short disclaimer to the course page and the first lesson: what the course is, that it is not investment advice, and that trading carries risk of loss. Keep it plain; a disclaimer does not fix a lesson that gives calls.
+
+
+Modules for a trading course: video lessons, PDF notes, a test after each module and live sessions in one place. Studio preview · sample data.
+
+Tests matter more in this subject than most. A test series with negative marking, explanations and a leaderboard shows students what they have understood before they risk money. Rank and percentile reward learning, not trading results.
+
+
+Test rules: time limit, negative marking, attempts and explanations for a chart-reading quiz. Studio preview · sample data.
+
+
+
+
+
+
+
+## How do I market a trading course without making return claims?
+
+
+Market what the student will learn and be able to do. Never what they will earn. Return claims, expressed or implied, are one of the two activities SEBI's rules name.1
+
+Instead ofSay
+
+"Earn ₹50,000 a month from trading""Learn to read charts and size positions in 6 weeks"
+Profit screenshotsA sample lesson, the syllabus and your teaching record
+"Students made 30% this year"Reviews about the teaching: clarity, support, structure
+"Sure-shot strategy""A tested method, with its risks and when it fails"
+Free daily stock calls to build the listFree lessons on concepts, on past charts
+
+Applies to your website, ads, YouTube, Instagram, WhatsApp and Telegram, not only the course.
+
+Your YouTube channel is still the best place to find students. Keep the free videos educational, link to a free demo lesson students can watch without logging in, and let the course page do the selling: syllabus, lessons, reviews, price and a clear disclaimer. Course pages on AllCoaching are built automatically with search-friendly titles, schema and checkout. For more on turning a channel into sales, read how to monetise a YouTube teaching channel with your own app.
+
+
+The student's side: course page with the buy button, a live class and notes. Student view · sample data.
+
+
+
+
+
+
+
+## Which option fits you: platform and plan for a trading educator
+
+
+Find your situation. The plan depends on your monthly course sales and whether you need an iOS app; the SEBI line is the same on every platform.
+
+Your situationWhat fitsWhy
+
+YouTube trading educator, first paid course, sales under about ₹20,000 a monthAllCoaching yearly Starter, ₹6,999 a year + 10% per saleLowest fixed cost while sales are small; own website and Android app
+Established course, sales about ₹20,000 to ₹39,000 a monthAllCoaching yearly Growth, ₹12,999 a year + 7.5% per saleCosts less overall than Starter in this range
+Sales above about ₹39,000 a month, Android is enoughAllCoaching monthly Starter, ₹3,999 a month, 0% commissionNo fee per sale; you keep the course price
+Many students on iPhone, sales under about ₹40,000 a monthAllCoaching yearly GrowthiOS app on Growth and Pro, after 30 days on the plan
+You run a SEBI-registered advisory and want a separate education courseA course academy for the education part onlyKeep the advisory and the course apart
+You want to sell calls, tips or a signals group without registrationNot AllCoaching, and not any course platformThat is advice under SEBI's rules; it needs registration
+You want a platform to bring you studentsA marketplace, not your own academyAllCoaching does not promise students
+
+Approximate, before 18% GST and payment-gateway charges. Illustrative thresholds from AllCoaching's published plan comparison.
+
+
+
+
+
+
+## Where AllCoaching fits for a stock market educator
+
+
+AllCoaching gives you your own academy for the education side: a website on your own domain, your own Android app, recorded lessons in a DRM player with each student's name as a watermark, live classes, PDF notes, tests and UPI checkout. You set it up yourself, without a developer.
+
+Why that matters in this subject: trading courses are among the most copied online. A DRM player and a student-name watermark do not stop someone filming a screen, but they make shared copies traceable. Live classes run on YouTube Live, Zoom or the built-in room. Certificates on completion, automatic fee reminders and push notifications are part of the studio. The app is published on your own Play Console account, so the app is yours, as are your domain and your student list, which you can export.
+
+
+Recorded lessons in the studio, played to students in a DRM player with their name as a watermark. Studio preview · sample data.
+
+What AllCoaching does not do: it does not check your lessons for SEBI compliance, it is not a SEBI-specified digital platform, and it does not bring you students. The line in this guide is yours to hold.
+
+- Yearly plans (fixed fee, small fee per sale): Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
+
+- Monthly plans (0% commission): Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.
+
+- All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. iOS app on Growth and Pro, after 30 days. Payouts follow Razorpay settlement, usually T+2 days.
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Prohibited activities
+The two things SEBI's rules bar without registration or permission: advice or any recommendation on a security, and any claim of returns or performance on a security, expressly or impliedly.
+Person engaged solely in education
+SEBI's term for someone who teaches about the securities market and does not take part in either prohibited activity.
+Price data lag
+How old market price data must be before it is shared or used for education. 30 days from 1 July 2026, under SEBI's circular of 8 May 2026.
+Finfluencer
+A financial influencer: someone who talks about money and markets on social media. SEBI's rules do not use the word; they look at what the person does, not what they are called.
+Investment adviser (IA)
+A person registered with SEBI to give investment advice for a fee.
+Research analyst (RA)
+A person registered with SEBI to publish research and recommendations on securities.
+Specified digital platform
+A digital platform that SEBI specifies for having mechanisms to prevent and act on advice or return claims by unregistered persons. Associations through it are exempt from the ban.
+
+
+
+
+
+
+## Frequently asked questions
+
+I teach stock market on YouTube. Can I sell a paid course without SEBI registration?Yes, if the course is education and does not give advice or recommendations on securities or claim returns. SEBI's rules name those two activities, and SEBI clarified that a person engaged in investor education who stays away from them is outside the association ban. Calls, tips and return claims need SEBI registration or permission.
+
+What is SEBI's 30-day rule for trading educators?SEBI's circular of 8 May 2026, applicable from 1 July 2026, says a person engaged solely in education should not use market price data of the preceding thirty days to talk about, show or name a security, including by a code name, in a way that indicates its future price, advice or recommendation. It replaced the three-month lag set in January 2025.
+
+Can I take live market classes in my trading course?Live classes on concepts and on past charts are fine. Talking about a named stock on today's price and where it may go is what SEBI's 30-day rule describes, so it is not education under these rules. Teach the method on data at least 30 days old.
+
+Can I share my profit screenshots to sell my course?That reads as a claim of returns, which is one of the two activities SEBI's rules name. Market the skill instead: the syllabus, a free demo lesson and reviews about the teaching.
+
+Mera trading course hai, Telegram group mein calls bhi deta hoon. Kya ye allowed hai?Course education hai to theek hai, lekin calls dena advice hai, aur uske liye SEBI registration chahiye. Course aur calls ko ek saath bechna education nahi rehta. Registration ke bina calls band kariye, ya registered adviser ki tarah alag se kariye.
+
+Can I still earn broker referral income as a trading educator?Only while you stay on the education side. SEBI-regulated entities may not associate with a person who gives unregistered advice or makes return claims, so a tip group or a return claim can end a broker tie-up.
+
+Which platform should a stock market educator use to sell a course?If you want your own website and Android app with a DRM player, live classes, tests and UPI checkout, AllCoaching fits: yearly Starter at ₹6,999 a year + 10% per sale while sales are under about ₹20,000 a month, monthly plans at 0% commission above that, all + 18% GST. No platform makes advice legal without SEBI registration.
+
+Does AllCoaching check my course for SEBI compliance?No. AllCoaching is a course platform. It does not review lessons for SEBI compliance and is not a SEBI-specified digital platform. Keeping your content on the education side is your responsibility; ask a securities lawyer if you are unsure.
+
+
+
+
+
+
+## Sources
+
+
+- SEBI, "Master Circular for Research Analysts", HO/38/12/11(1)2026-MIRSD-POD/I/4360/2026, 6 Feb 2026, paragraph 21, "Association of persons regulated by the Board and their agents with certain persons", sebi.gov.in, checked 9 Dec 2026.
+
+- SEBI, "Norms for sharing and usage of price data for educational purposes", circular HO/47/17/12(11)2025-MRD-POD3/I/11107/2026, 8 May 2026, applicable from 1 July 2026, sebi.gov.in, checked 9 Dec 2026.
+
+- SEBI, "Association of persons regulated by the Board and their agents with certain persons", circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/143, 22 Oct 2024, and "Details/clarifications on provisions related to association of persons regulated by the Board, MIIs, and their agents with persons engaged in prohibited activities", SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2025/11, 29 Jan 2025, sebi.gov.in (Oct 2024) and sebi.gov.in (Jan 2025), checked 9 Dec 2026.
+
+- SEBI, "Master Circular for Investment Advisers", HO/38/12/11(2)2026-MIRSD-POD/I/4300/2026, 6 Feb 2026, the two prohibited activities under Regulation 16A of the SEBI (Intermediaries) Regulations, 2008, sebi.gov.in, checked 9 Dec 2026.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Every SEBI provision in this guide is quoted from SEBI's own circulars and master circulars on sebi.gov.in, checked on 9 Dec 2026. We are a course platform, not lawyers: this is not legal advice. For your own case, ask a securities lawyer or check with SEBI.
+
+---
+
 # Best Screen Recorder for Software Tutorials (India, 2026)
 
 **Source:** https://allcoaching.in/blog/best-screen-recorder-for-software-tutorials  
@@ -11410,12 +12208,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/youtube-live-vs-zoom-for-teachers  
 **Published:** 2026-11-04T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-09T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** YouTube Live vs Zoom for teachers, compared: audience size, chat and breakout rooms, paid-only access, recordings, free-tier limits, and which to use for each class.
 
-Amit RatanUpdated 5 Dec 2026 · 17 min read
+Amit RatanUpdated 9 Dec 2026 · 18 min read
 
 
 On this page
@@ -11462,8 +12260,6 @@ This guide compares the three on audience, interaction, privacy, recordings, low
 
 YouTube Live is a broadcast: one teacher, any number of viewers, chat as the only way back. Zoom is a meeting: everyone can unmute, share a screen and split into rooms, but the group is smaller and the free tier is short. A built-in live room is a classroom inside your own academy: it is made for the students who paid.
 
-
-
 The three side by side. Summary of YouTube Help and zoom.us/pricing, checked 4 Nov 2026; built-in room as seen in the AllCoaching studio. Logos belong to their owners; Zoom is shown by name only.
 
 The question we hear most from educators setting up their academy is "YouTube or Zoom?". The honest answer is usually "both, for different classes". A free Sunday revision class for anyone preparing for NEET wants reach, so it belongs on YouTube. A 25-student paid batch wants attendance and a door that only opens for those 25, so it does not.
@@ -11479,13 +12275,11 @@ YouTube Live is a broadcast built for large audiences, which is why it suits fre
 
 Audience also means discovery. A public YouTube live can appear on your channel, in search and in recommendations, so a strong free class can bring students who have never heard of you. A Zoom meeting is invisible to anyone without the link; you bring every participant yourself, usually from a WhatsApp group or Instagram.
 
-
 - Hundreds or thousands of viewers, mostly listening: YouTube Live.
 
 - Up to around 100, and they need to talk: Zoom.
 
 - Your paid batch, whatever its size: a live room that checks enrolment before it lets anyone in.
-
 
 If your free classes are the top of your funnel, our guide to getting paid students for online coaching without ads shows how to turn those viewers into enrolments.
 
@@ -11614,6 +12408,8 @@ From zoom.us/pricing, checked 4 Nov 2026. Paid prices vary by region and billing
 
 A 40-minute cap is enough for a short doubt session, but a 90-minute coaching class would need three separate meetings and three links. If Zoom is your main classroom, budget for a paid plan.
 
+For small speaking groups, such as IELTS speaking practice, Zoom or the built-in room usually beats a one-way stream; see IELTS and PTE coaching online.
+
 
 
 
@@ -11623,10 +12419,7 @@ A 40-minute cap is enough for a short doubt session, but a 90-minute coaching cl
 
 A built-in live classroom runs inside your own academy, so the class opens only for students enrolled in that course, attendance is recorded, the recording stays in the course, and each student's name is watermarked on the video. It solves the paid-access problem that open links cannot.
 
-
-
 What the AllCoaching built-in live classroom adds, as seen in the studio. Illustrative screen.
-
 
 - Paid-only access: students join from their course, after logging in, so a forwarded link does not let a stranger in.
 
@@ -11638,18 +12431,14 @@ What the AllCoaching built-in live classroom adds, as seen in the studio. Illust
 
 - Captions: in Hindi, Punjabi and English, useful for noisy rooms, low volume and revision.
 
-
 Here is how a live class is taken from the AllCoaching studio:
 
 Taking a live class from the AllCoaching studio (Hindi, with an English audio track).
 On AllCoaching, every plan includes unlimited live classes on YouTube Live or Zoom through the built-in integrations, plus built-in live classroom hours by plan: Starter, Growth and Pro monthly plans include 20, 50 and 90 hours a month, and the yearly plans 5, 10 and 15 hours a month. So you can keep free classes on YouTube, run doubt sessions on Zoom, and put the paid batch in the built-in room, all from one studio.
 
-
-
 Batches with attendance: present, late or absent, marked from time in the live class or by hand.
 
 Every plan starts with a 7-day free trial, no card needed. After that, monthly plans take 0% commission, from ₹3,999 a month, or yearly plans start at ₹6,999 a year with a fee per sale; prices exclude GST. The pricing page lists every plan.
-
 
 Build your own academy. Try it free for 7 days.
 
@@ -11775,6 +12564,32 @@ None of these tools will fill a batch on their own. What you control is a class 
 
 Live classes are one part of growth. The full plan is in grow online coaching from 50 to 1,000 students.
 
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
 
 
 
@@ -23407,12 +24222,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/online-teaching-platform-for-spoken-english-teachers  
 **Published:** 2026-08-07T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-09T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** An online teaching platform for spoken English teachers in 2026 — why the category has no exam, how to manufacture the progress learners cannot feel, and what to charge.
 
-Amit RatanUpdated 5 Dec 2026 · 24 min read
+Amit RatanUpdated 9 Dec 2026 · 24 min read
 
 
 On this page
@@ -23547,6 +24362,8 @@ Read the second column and the conclusion is unavoidable. In a sixty-minute clas
 
 This does not mean you can only ever teach small groups. It means separating what scales from what does not. Explanation, grammar, vocabulary and pronunciation drills are one-directional and scale perfectly — record them once and sell them to everyone. Speaking practice does not scale and must stay small. The workable structure is a recorded module library plus small live practice batches, which lets you serve many learners without pretending a class of thirty teaches anyone to speak. The mechanics of running the live half well on the phones your learners actually use are in how to conduct live classes on mobile apps.
 
+If you prepare students for IELTS or PTE rather than general spoken English, the setup changes: speaking practice has to follow the exam's three parts, and PTE is taken on a computer. See how to run IELTS and PTE coaching online on your own app.
+
 
 
 
@@ -23555,7 +24372,6 @@ This does not mean you can only ever teach small groups. It means separating wha
 ## What Your Platform Must Do
 
 With the format settled, the platform requirement becomes specific — and notably different from what a board teacher or an exam mentor needs. Judge any option against these five.
-
 
 The five-point test for a spoken English platform
 
@@ -23617,7 +24433,6 @@ The other half of discovery is where you show up. A new trainer with no audience
 
 What AllCoaching gives a spoken English trainer covers most of the five-point test above: live batches with attendance, cohort-style batches, material selling and fee collection, in one place carrying your own name. Keep the day-one and checkpoint recordings yourself, with each learner's permission.
 
-
 What a trainer gets from ₹3,999 a month or ₹6,999 a year
 
 - Mobile-OTP signup, running a batch within a day.
@@ -23648,7 +24463,6 @@ The compounding piece, in a category with no exam, is the record. A trainer who 
 The demand side is not in question. India's edtech market is projected to reach ₹2,50,850 crore (US$ 29 billion) by 2030[1], with the online segment compounding at close to 20% a year[2], and spoken English sits at the intersection of employability and aspiration for tens of millions of Indians. The constraint was never the number of learners. It was that a category with nothing to measure gives an honest trainer no way to prove they are worth the money.
 
 So the next action is one small thing, done before your next batch fills. Write down the single learner type you will serve and the situation you will get them through. Then, in your first session, ask everyone to record one minute introducing themselves — and keep it. Open studio.allcoaching.in, set up your studio, and create the cohort with a start and end date. Six weeks later you will play someone their own voice from day one, and watch them decide to stay.
-
 
 Build your own academy. Try it free for 7 days.
 
@@ -38567,12 +39381,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/personal-brand-for-educators-india  
 **Published:** 2026-06-16T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-09T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** The 2026 playbook for Indian educators to build a personal brand that compounds — on ground you own, not reach you rent: the five assets and the six-step build.
 
-Amit RatanUpdated 5 Dec 2026 · 20 min read
+Amit RatanUpdated 9 Dec 2026 · 20 min read
 
 
 On this page
@@ -38631,7 +39445,6 @@ The educators who last are rarely the ones with the biggest audience. They are t
 A personal brand for an educator is the sum of what students believe about you before they have met you. It is your reputation made portable — the trust, recognition and expectation attached to your name, travelling ahead of you into rooms you are not in.
 
 Read carefully, that definition rules out most of what educators mistake for a brand. It is not your logo, because a logo is a marker of a brand, not the brand itself. It is not your follower count, because numbers are reach, and reach is not the same as the trust that converts a stranger into a paying, returning student. It is not your production quality, because a beautifully edited video from an educator nobody trusts persuades no one. The brand is the residue — what is left in a student's mind, and on the internet, after the views have scrolled past: a clear sense of what you teach, how well, and whether you can be relied on.
-
 
 Question Often Asked
 
@@ -38692,8 +39505,6 @@ The compounding happens at the joins. A nameable niche makes your body of work m
 ## How a student trusts you before the first class.
 
 Trust before the first class is the whole point of a brand, and it is built from three things a stranger can verify without meeting you: specificity, proof and consistency. Specificity tells them exactly what you do; proof shows them you do it well; consistency tells them you will still be doing it next month. An educator who offers all three to someone who has never met them has, in effect, pre-sold the first class — which is what a brand is for.
-
-
 
 Reviews come from verified students, and you can reply to each one. Sample data.
 
@@ -38759,6 +39570,8 @@ Teaching well but keeping outcomes and reviews invisible. Proof a stranger canno
 
 Notice that none of these is a teaching mistake. The educators who make them are often excellent at their subject — which is exactly why the loss is so quiet. They assume that being good is enough, and being good is necessary but not sufficient.
 
+For trading and finance educators, the costliest brand mistake is a return claim. Profit screenshots and "my students earn" lines can cross SEBI's rules; see SEBI rules for selling a stock market course.
+
 
 
 
@@ -38791,7 +39604,6 @@ The deepest of the four is pricing power, because it is the hardest to fake. Two
 So the honest answer to "how do I build a personal brand as an educator in India" is: stop optimising for reach you rent, and start compounding trust you own. A brand is not the size of your audience; it is the weight of your name — what a student believes about you before the first class, and how easily they find you without an ad. You build it by standing for one thing, proving it with visible outcomes, housing it somewhere you control, and making it discoverable so the trust you earn keeps working while you sleep.
 
 You do not need a budget to begin, and you do not need permission. Take a phone, go to studio.allcoaching.in, and set up a branded home under your own name in a few clicks — then start the slow, compounding work of becoming the educator a stranger already trusts. The reach can come later; the brand is what you build first.
-
 
 Build your own academy. Try it free for 7 days.
 
@@ -63217,12 +64029,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/monetize-youtube-teaching-channel-via-personal-app  
 **Published:** 2026-05-14T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-09T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** How to monetize a YouTube teaching channel in India: turn subscribers into paying students, what to sell first, the conversion maths, and your own app to sell from.
 
-Amit RatanUpdated 5 Dec 2026 · 23 min read
+Amit RatanUpdated 9 Dec 2026 · 23 min read
 
 
 On this page
@@ -63274,7 +64086,6 @@ So the real choice is not which app to build but which monetization architecture
 
 Every serious YouTube teacher eventually looks beyond ads because the platform's economics for education content are weak. Advertisers pay the most for entertainment, lifestyle and tech-review audiences and the least for education, so the same hour of teaching earns far less per view than a lifestyle video.
 
-
 The Structural Mismatch
 
 ### YouTube Is Built for Brand Advertisers, Not Education Buyers
@@ -63298,8 +64109,6 @@ The phrase "personal app for my YouTube teaching channel" hides three different 
 
 Strategic Distinction
 
-
-
 ### Three Architectures, Three Outcomes
 
 Path 1: Build your own app from scratch. You hire a developer team, own the code, and ship a fully custom product on Play Store and App Store with your branding. Path 2: White-label app service. You rent a pre-built app template and customise the surface — branding, logo, theme — but the underlying product is shared across educators. Path 3: A self-serve academy platform. You get your own branded app and website ready-made — like Shopify for coaching — and the platform runs hosting, payments and app updates underneath. Each represents a different bet on where your time, capital, and risk should sit.
@@ -63315,7 +64124,6 @@ Path 1 appeals to creators who want to own everything; path 2 to those who want 
 
 Building your own app is the most capital-intensive option. Owning the technology, the brand and the student relationship are real benefits; the cost is what the pitch leaves out.
 
-
 Honest Capital Stack
 
 ### What a Custom YouTube-Teacher App Actually Costs in Year 1
@@ -63327,7 +64135,6 @@ Beyond the capital, you become responsible for app-store approvals, Android frag
 "Building your own app gives you ownership of the technology — and ownership of every operational problem the technology produces. Most YouTube creators dramatically underestimate the second half of that sentence."
 
 The math works only for a narrow band: a very large channel that has already sold meaningful course revenue through Razorpay links, Telegram, WhatsApp or another platform. Below that, a custom app is usually a capital trap. The right order is: prove conversion first, scale it second, own the platform third. If a few dozen students already pay you on UPI, see which platform suits a YouTube teacher with 40 paying students.
-
 
 Question Often Asked
 
@@ -63344,10 +64151,7 @@ Wait, and prove paid conversion first through a ready-made academy or simple pay
 
 White-label app services fill the gap between custom builds and doing nothing: your own app, your branding, a monthly fee, live in weeks. That looks like the sensible middle path, until you look at what the recurring cost buys and what it does not.
 
-
-
 Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
-
 
 What You Are Actually Renting
 
@@ -63358,7 +64162,6 @@ A white-label app service ships a template product — the same underlying codeb
 This is not inherently bad. Shared infrastructure can be more reliable than a solo build, cheaper, faster to launch and free of most operational headaches. For a creator who has already proven paid conversion, white-label services solve a real problem.
 
 The trap is in what they leave to you:
-
 
 - Discovery is still your problem. The white-label provider gives you a container; it does not give you traffic. Every install must come from your YouTube audience, your social channels, or your ad spend. Across hundreds of other white-label educators on the same underlying platform, none of them lend you any audience either.
 
@@ -63469,8 +64272,6 @@ For the small minority of creators with very large, proven paid audiences, a cus
 
 "Personal app vs YouTube" is not a substitution decision. The right setup is a hybrid: YouTube and your own academy each do the part of the funnel they are built for. The five steps below show how.
 
-
-
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 - Top of Funnel. Keep YouTube Free, Audience-Building, Pedagogically GenerousYouTube is unrivalled for discovery — search, recommendations and reach all work in your favour while the content is free. Do not paywall or gate YouTube videos, and do not push paid content inside the watch experience. Use YouTube to build the audience and show how you teach.
@@ -63482,6 +64283,8 @@ In the student app: the timed test, the result with rank and percentile, and the
 "YouTube is the best free reach engine a teacher has. An academy you own is where that reach becomes income. Pair them correctly and reach feeds sales, outcomes feed new videos, and the system improves with every cycle."
 
 None of this requires building or maintaining an app yourself.
+
+If your channel teaches the stock market or trading, check one more thing before you sell: SEBI separates education from advice. Read how to sell a stock market course within SEBI rules before you plan lessons or ads.
 
 
 

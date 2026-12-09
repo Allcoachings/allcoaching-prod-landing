@@ -18,7 +18,7 @@ Layer types (all x / y / w in css px of the canvas):
 Figure keys: name, h, bg light|dark|white|blue, glow [x%,y%] optional.
 No headline goes inside an in-article image: the caption carries it.
 """
-import json, os, subprocess, sys, tempfile, html as H
+import json, os, shutil, subprocess, sys, tempfile, html as H
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..'))
 FONTS = ('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1'
@@ -191,7 +191,7 @@ def main():
     js = os.path.join(tmp, 'r.js')
     open(js, 'w').write(JS)
     subprocess.run(['node', js, jp], check=True, cwd=tmp,
-                   env={**os.environ, 'NODE_PATH': subprocess.run(['npm', 'root', '-g'], capture_output=True, text=True).stdout.strip()})
+                   env={**os.environ, 'NODE_PATH': subprocess.run([shutil.which('npm') or 'npm', 'root', '-g'], capture_output=True, text=True).stdout.strip()})
     from PIL import Image
     for j in jobs:
         im = Image.open(j['png']).convert('RGB')

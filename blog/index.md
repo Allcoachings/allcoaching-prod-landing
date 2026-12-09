@@ -320,6 +320,26 @@ By Amit Ratan 24 min read
 
 Read guide
 
+Sell courses · 2026
+
+### Sell a Stock Market Course in India: SEBI Rules (2026)
+
+Teach trading on YouTube and want to sell your own course? What SEBI allows without registration, the 30-day price data rule, and which academy plan fits you.
+
+By Amit Ratan 17 min read
+
+Read guide
+
+Start an academy · 2026
+
+### IELTS & PTE Coaching Online: Your Own App and Batches (2026)
+
+Run an IELTS or PTE centre and want online batches? How to set up live speaking practice, recorded lessons, mock tests and fees on your own app, and which plan fits.
+
+By Amit Ratan 13 min read
+
+Read guide
+
 Marketing · 2026
 
 ### Online Academy SEO: The Beginner's Guide for Educators
