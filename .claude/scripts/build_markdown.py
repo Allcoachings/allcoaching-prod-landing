@@ -181,7 +181,7 @@ def link_markdown(html_path, md_path):
 
 def main():
     n = 0
-    for f in sorted(glob.glob('**/*.html', recursive=True)):
+    for f in sorted(p.replace(os.sep, '/') for p in glob.glob('**/*.html', recursive=True)):
         if f.startswith(SKIP_DIRS) or f in SKIP_FILES:
             continue
         md = convert(f)
