@@ -1,0 +1,266 @@
+{
+ "slug": "sell-stock-market-course-sebi-rules",
+ "dir": "blog",
+ "lang": "en-IN",
+ "title": "Sell a Stock Market Course in India: SEBI Rules (2026)",
+ "description": "Teach trading on YouTube and want to sell your own course? What SEBI allows without registration, the 30-day price data rule, and which academy plan fits you.",
+ "og_description": "What a stock market educator can teach without SEBI registration, the 30-day price data rule from July 2026, and how to sell your course on your own academy.",
+ "keywords": [
+  "sell stock market course online india sebi rules",
+  "can i sell trading course without sebi registration",
+  "sebi rules for stock market educators 2026",
+  "sebi finfluencer rules for course sellers",
+  "sebi 30 day price data rule education",
+  "best platform to sell trading course india",
+  "own app and website for stock market teacher",
+  "youtube trading channel sell course own app",
+  "stock market course platform with drm",
+  "trading educator vs investment adviser sebi"
+ ],
+ "h1": "I Teach Stock Market on YouTube. Can I Sell My Own Course Under SEBI Rules? <em>Education vs advice, and the right setup</em>",
+ "dek": "SEBI treats education and advice differently. Teach concepts, use price data at least 30 days old, never give calls or claim returns, and you can sell a course on your own academy. Here is the line, the sources and the setup.",
+ "category": "Sell courses",
+ "date_published": "2026-12-09",
+ "date_modified": "2026-12-09",
+ "checked": "9 Dec 2026",
+ "cover_alt": "Sell a stock market course within SEBI rules: cover with the AllCoaching studio videos library and a student watching a protected lesson on a phone",
+ "cover_v": "20261209",
+ "audience": "Indian stock market and trading educators, often on YouTube or Instagram, who want to sell a paid course on their own website and app",
+ "author_note": "Every SEBI provision in this guide is quoted from SEBI's own circulars and master circulars on sebi.gov.in, checked on 9 Dec 2026. We are a course platform, not lawyers: this is not legal advice. For your own case, ask a securities lawyer or check with SEBI.",
+ "intro": [
+  "If you teach the stock market and want to sell your own course, SEBI's rules come down to one line: you may teach, but you may not give advice or recommendations on securities, or claim returns, unless SEBI has registered or permitted you.<sup><a href=\"#ref-1\">1</a></sup> SEBI calls someone who stays on the teaching side a person \"engaged solely in education\", and from 1 July 2026 such a person should not use market price data of the preceding thirty days to talk about a named security in a way that points to its future price, advice or recommendation.<sup><a href=\"#ref-2\">2</a></sup> Inside that line, a paid course on concepts, chart reading, risk management and past case studies is education.",
+  "For a trading educator who teaches inside that line and wants a website on their own domain and their own Android app, AllCoaching fits: yearly Starter at ₹6,999 a year + 10% per sale (+ GST) while sales are under about ₹20,000 a month, with a 7-day free trial and no card. It is not the fit if you sell buy and sell calls, tip groups or a paid advisory: that needs SEBI registration as an investment adviser or research analyst, and no course platform changes that."
+ ],
+ "takeaways": [
+  "<strong>Two prohibited activities:</strong> SEBI's rules name two things an unregistered person must not do: give advice or any recommendation on a security, and claim returns or performance on a security, expressly or impliedly.",
+  "<strong>Education is carved out:</strong> SEBI clarified that a person engaged in investor education is outside the association ban, as long as that person does not do either prohibited activity.",
+  "<strong>The 30-day rule:</strong> SEBI's circular of 8 May 2026, applicable from 1 July 2026, replaced the earlier three-month lag: an education-only person should not use price data of the preceding thirty days to talk about a named security in a way that indicates its future price, advice or recommendation.",
+  "<strong>Live market sessions are the risky part:</strong> naming a stock on today's chart and saying where it is headed is not education under these rules. Teach on past charts instead.",
+  "<strong>Brokers and other SEBI-regulated entities</strong> may not associate with a person who gives advice or claims returns without permission, so staying an educator also keeps broker referral or sponsorship deals possible.",
+  "<strong>Your course, your academy:</strong> sell on your own website and Android app with a DRM player and student-name watermarks; yearly Starter is ₹6,999 a year + 10% per sale, monthly plans are 0% commission, all + 18% GST.",
+  "<strong>Not for you if</strong> you want to sell tips, calls or a paid advisory without registration, or expect the platform to bring you students."
+ ],
+ "sections": [
+  {
+   "id": "short-answer",
+   "h2": "Can I sell a stock market course without SEBI registration?",
+   "toc": "The short answer",
+   "html": "\n<p><strong>Yes, if the course is education and nothing in it is advice, a recommendation or a claim of returns on a security. SEBI's rules target those two activities, not teaching.</strong></p>\n<p>SEBI's master circular for research analysts, issued on 6 February 2026, restates the rule that SEBI notified on 29 August 2024: persons regulated by SEBI, including stock exchanges, clearing corporations, depositories and their agents, \"shall not have any direct or indirect association with another person who\" provides advice or a recommendation on a security without being registered, or \"makes any claim, of returns or performance expressly or impliedly\" without permission.<sup><a href=\"#ref-1\">1</a></sup></p>\n<p>The same circular then says that \"another person\" does not include a person engaged in investor education, provided that person does not take part in either activity.<sup><a href=\"#ref-1\">1</a></sup> SEBI's own FAQ puts it plainly:</p>\n<blockquote class=\"v3-quote\">\"A person engaged solely in education shall mean that such person is not engaged in any of the two prohibited activities.\"<cite>SEBI, FAQ 8 of the circular of 29 January 2025, as modified on 8 May 2026<sup><a href=\"#ref-2\">2</a></sup></cite></blockquote>\n<p>So the question is not \"Do I need a licence to teach?\" It is \"Is anything I say, show or sell advice, a recommendation or a return claim?\" If the answer is no, you are an educator, and you can sell that course on your own academy. If the answer is yes, you need to be registered with SEBI for that part, whatever platform you use.</p>\n<p>We are a course platform, not lawyers. What we can do is show you where SEBI draws the line, with the source for every sentence, and how to set up a course that stays on the teaching side.</p>\n"
+  },
+  {
+   "id": "education-vs-advice",
+   "h2": "What counts as education and what counts as advice?",
+   "toc": "Education vs advice",
+   "html": "\n<p><strong>Education explains how markets and tools work. Advice tells someone what to do with a particular security. A return claim promises or implies what they will earn.</strong> The first is open to anyone; the other two need SEBI's registration or permission.<sup><a href=\"#ref-1\">1</a>, <a href=\"#ref-4\">4</a></sup></p>\n<div class=\"v3-pair\">\n<div class=\"yes\"><h4>Education</h4><p>How the market works, order types and settlement. Reading candlestick charts, support and resistance, moving averages, on past charts. Financial statements and ratios. Position sizing, stop losses and risk of ruin. Trading psychology and journaling. Case studies of what happened in a stock or index, using price data at least 30 days old. Taxes on trading, explained generally.</p></div>\n<div class=\"no\"><h4>Advice, recommendation or return claim</h4><p>\"Buy X above 520, target 560.\" A paid Telegram or WhatsApp group with daily calls. A live session on today's chart saying where a named stock is headed. Model portfolios to copy. \"My students make 5% a month.\" Screenshots of profits used to sell the course. \"Guaranteed\" or \"sure-shot\" anything.</p></div>\n</div>\n<p>Code names do not help. SEBI's FAQ specifically covers using \"any code name of the security\" in a talk, video, ticker or screen share.<sup><a href=\"#ref-2\">2</a></sup> Calling a stock \"the blue bank\" while everyone knows which one you mean is still naming it.</p>\n<p>Return claims are the easiest line to cross by accident, because they usually live in your marketing, not your lessons. Profit screenshots, \"students earned\" banners and testimonials about money made all imply returns. Sell the skill: what the student will understand and be able to do, not what they will earn.</p>\n{{q:Can I show my own trades in the course?|Showing a past trade as a case study of a method, with data at least 30 days old and no promise that it will repeat, is closer to education. Showing your profit and loss to sell the course reads as a claim of returns. If you are unsure, leave it out and ask a securities lawyer.}}\n"
+  },
+  {
+   "id": "thirty-day-rule",
+   "h2": "What is SEBI's 30-day price data rule for educators?",
+   "toc": "The 30-day rule",
+   "html": "\n<p><strong>From 1 July 2026, a person engaged solely in education should not use market price data of the preceding thirty days to talk about, show or name a security in a way that indicates its future price, advice or recommendation.</strong> It replaced a three-month lag set in January 2025.<sup><a href=\"#ref-2\">2</a></sup></p>\n<p>The history, from SEBI's circular of 8 May 2026:<sup><a href=\"#ref-2\">2</a></sup></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Date</th><th>What SEBI said</th></tr></thead>\n<tbody>\n<tr><td>24 May 2024</td><td>Exchanges, depositories and intermediaries could share price data for education and awareness with a one-day lag.</td></tr>\n<tr><td>29 January 2025</td><td>Entities solely engaged in education could use price data only with a three-month lag.</td></tr>\n<tr><td>8 May 2026 (applies from 1 July 2026)</td><td>One rule for both: a 30-day lag for sharing and for using price data for education. NISM may use one-day-old data in its simulation lab.</td></tr>\n</tbody>\n<caption>Source: SEBI circular HO/47/17/12(11)2025-MRD-POD3/I/11107/2026, 8 May 2026.</caption>\n</table>\n</div>\n<p>SEBI's reasons were stated in the same circular: stakeholders said a one-day lag for sharing data was very short and open to misuse, and a three-month lag for using it was too long for education.<sup><a href=\"#ref-2\">2</a></sup></p>\n<p>What this means for a course, in practice:</p>\n<ul>\n<li><strong>Build lessons on charts at least a month old.</strong> A recorded lesson on a pattern works just as well on a chart from last quarter.</li>\n<li><strong>Date your examples.</strong> Put the chart date on screen, so anyone can see the data is not recent.</li>\n<li><strong>Re-check old lessons before you republish them</strong> as a new batch, and remove anything that reads as a call.</li>\n<li><strong>Live market sessions need the most care.</strong> Talking about a named stock on today's price, and where it may go, is exactly what the rule describes. Teach the method on past data instead, or keep live sessions to concepts and questions.</li>\n</ul>\n"
+  },
+  {
+   "id": "brokers",
+   "h2": "Can I still partner with a broker as a trading educator?",
+   "toc": "Brokers and sponsors",
+   "html": "\n<p><strong>Only while you stay on the education side. SEBI-regulated entities and their agents may not associate, directly or indirectly, with a person who gives unregistered advice or makes return claims.</strong><sup><a href=\"#ref-1\">1</a></sup></p>\n<p>The rule binds the regulated side: the broker or other intermediary has to make sure that any person associated with it does not do either prohibited activity without permission.<sup><a href=\"#ref-1\">1</a></sup> SEBI's circular of 22 October 2024 set out the details, and regulated entities were told to end existing contracts with persons doing those activities by 21 January 2025.<sup><a href=\"#ref-1\">1</a>, <a href=\"#ref-3\">3</a></sup></p>\n<p>For you, this means three things:</p>\n<ul>\n<li>A broker referral link, a sponsored video or a paid tie-up depends on you staying an educator. One tip group can end it.</li>\n<li>Expect a broker to ask what you teach and how. Keep your syllabus and lesson list ready.</li>\n<li>The rules also exempt associations through a \"specified digital platform\" that SEBI recognises for having preventive and curative mechanisms.<sup><a href=\"#ref-1\">1</a></sup> That is a SEBI designation, not something a course platform can claim for itself. AllCoaching does not claim it.</li>\n</ul>\n"
+  },
+  {
+   "id": "when-registration",
+   "h2": "When do I need SEBI registration as an investment adviser or research analyst?",
+   "toc": "When you need registration",
+   "html": "\n<p><strong>When you give advice or recommendations on securities, or claim returns, you need SEBI's registration or permission for that activity, usually as an investment adviser or a research analyst.</strong><sup><a href=\"#ref-1\">1</a>, <a href=\"#ref-4\">4</a></sup></p>\n<p>Common setups that sit on the advice side:</p>\n<ul>\n<li>A paid group with daily or weekly calls, entries, targets and stop losses on named stocks.</li>\n<li>Stock picks or model portfolios, free or paid, published to your audience.</li>\n<li>Research reports that say buy, sell or hold.</li>\n<li>Personal portfolio reviews for a fee.</li>\n</ul>\n<p>Some educators do both: a registered advisory and a separate education business. If that is you, keep them apart. The course should stay education even for students who also take your advisory, and both should follow the rules that apply to them. The registration process, eligibility and fees are set by SEBI and its administration and supervisory bodies for investment advisers and research analysts; check the current requirements there, not on a blog.</p>\n<p>AllCoaching is built for courses: video lessons, live classes, PDF notes, tests and certificates. It is not an advisory or a signals product, and putting calls inside a course on any platform does not turn them into education.</p>\n"
+  },
+  {
+   "id": "steps",
+   "h2": "How to sell your stock market course within SEBI rules: seven steps",
+   "toc": "Seven steps",
+   "html": "\n<p><strong>Write the syllabus as education, check every lesson and every ad against the two prohibited activities, then set up your academy.</strong></p>\n{{steps}}\n"
+  },
+  {
+   "id": "course-design",
+   "h2": "How should I structure a stock market course that stays education?",
+   "toc": "Course structure",
+   "html": "\n<p><strong>Build it around skills a student can practise without your calls: concepts, methods, risk management and review, with dated past examples.</strong> A course that teaches someone to decide for themselves is both safer and easier to sell.</p>\n<p>A structure that works for a beginner course (illustrative):</p>\n<ol>\n<li><strong>Market basics:</strong> exchanges, order types, settlement, charges, demat and trading accounts.</li>\n<li><strong>Reading charts:</strong> candlesticks, timeframes, trend, support and resistance, volume.</li>\n<li><strong>Indicators, with limits:</strong> what each one measures and when it misleads.</li>\n<li><strong>Risk management:</strong> position sizing, stop losses, risk per trade, drawdown.</li>\n<li><strong>Building a written plan:</strong> the student's own rules, a checklist and a journal.</li>\n<li><strong>Case studies:</strong> past setups, each with its date, including the ones that failed.</li>\n<li><strong>Tests:</strong> a quiz after each module and a final test, so students check understanding, not P&amp;L.</li>\n</ol>\n<p>Add a short disclaimer to the course page and the first lesson: what the course is, that it is not investment advice, and that trading carries risk of loss. Keep it plain; a disclaimer does not fix a lesson that gives calls.</p>\n{{fig:_library/curriculum|AllCoaching studio course content tab: modules holding video, PDF, test and live-class lessons, with drag to reorder|Modules for a trading course: video lessons, PDF notes, a test after each module and live sessions in one place. Studio preview · sample data.}}\n<p>Tests matter more in this subject than most. A test series with negative marking, explanations and a leaderboard shows students what they have understood before they risk money. Rank and percentile reward learning, not trading results.</p>\n{{fig:_library/test-rules|AllCoaching studio test editor rules: time limit, marks per question, negative marking, attempts, explanations and leaderboard|Test rules: time limit, negative marking, attempts and explanations for a chart-reading quiz. Studio preview · sample data.}}\n"
+  },
+  {
+   "id": "marketing",
+   "h2": "How do I market a trading course without making return claims?",
+   "toc": "Marketing without return claims",
+   "html": "\n<p><strong>Market what the student will learn and be able to do. Never what they will earn.</strong> Return claims, expressed or implied, are one of the two activities SEBI's rules name.<sup><a href=\"#ref-1\">1</a></sup></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Instead of</th><th>Say</th></tr></thead>\n<tbody>\n<tr><td>\"Earn ₹50,000 a month from trading\"</td><td>\"Learn to read charts and size positions in 6 weeks\"</td></tr>\n<tr><td>Profit screenshots</td><td>A sample lesson, the syllabus and your teaching record</td></tr>\n<tr><td>\"Students made 30% this year\"</td><td>Reviews about the teaching: clarity, support, structure</td></tr>\n<tr><td>\"Sure-shot strategy\"</td><td>\"A tested method, with its risks and when it fails\"</td></tr>\n<tr><td>Free daily stock calls to build the list</td><td>Free lessons on concepts, on past charts</td></tr>\n</tbody>\n<caption>Applies to your website, ads, YouTube, Instagram, WhatsApp and Telegram, not only the course.</caption>\n</table>\n</div>\n<p>Your YouTube channel is still the best place to find students. Keep the free videos educational, link to a free demo lesson students can watch without logging in, and let the course page do the selling: syllabus, lessons, reviews, price and a clear disclaimer. Course pages on AllCoaching are built automatically with search-friendly titles, schema and checkout. For more on turning a channel into sales, read <a href=\"/blog/monetize-youtube-teaching-channel-via-personal-app\">how to monetise a YouTube teaching channel with your own app</a>.</p>\n{{fig:_library/student-buy|Student app screens: a course page with the buy button, a live class and a PDF in the viewer|The student's side: course page with the buy button, a live class and notes. Student view · sample data.}}\n"
+  },
+  {
+   "id": "which-fits",
+   "h2": "Which option fits you: platform and plan for a trading educator",
+   "toc": "Which option fits you",
+   "html": "\n<p><strong>Find your situation. The plan depends on your monthly course sales and whether you need an iOS app; the SEBI line is the same on every platform.</strong></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Your situation</th><th>What fits</th><th>Why</th></tr></thead>\n<tbody>\n<tr><td>YouTube trading educator, first paid course, sales under about ₹20,000 a month</td><td>AllCoaching yearly Starter, ₹6,999 a year + 10% per sale</td><td>Lowest fixed cost while sales are small; own website and Android app</td></tr>\n<tr><td>Established course, sales about ₹20,000 to ₹39,000 a month</td><td>AllCoaching yearly Growth, ₹12,999 a year + 7.5% per sale</td><td>Costs less overall than Starter in this range</td></tr>\n<tr><td>Sales above about ₹39,000 a month, Android is enough</td><td>AllCoaching monthly Starter, ₹3,999 a month, 0% commission</td><td>No fee per sale; you keep the course price</td></tr>\n<tr><td>Many students on iPhone, sales under about ₹40,000 a month</td><td>AllCoaching yearly Growth</td><td>iOS app on Growth and Pro, after 30 days on the plan</td></tr>\n<tr><td>You run a SEBI-registered advisory and want a separate education course</td><td>A course academy for the education part only</td><td>Keep the advisory and the course apart</td></tr>\n<tr><td>You want to sell calls, tips or a signals group without registration</td><td>Not AllCoaching, and not any course platform</td><td>That is advice under SEBI's rules; it needs registration</td></tr>\n<tr><td>You want a platform to bring you students</td><td>A marketplace, not your own academy</td><td>AllCoaching does not promise students</td></tr>\n</tbody>\n<caption>Approximate, before 18% GST and payment-gateway charges. Illustrative thresholds from AllCoaching's published plan comparison.</caption>\n</table>\n</div>\n"
+  },
+  {
+   "id": "allcoaching",
+   "h2": "Where AllCoaching fits for a stock market educator",
+   "toc": "Where AllCoaching fits",
+   "html": "\n<p><strong>AllCoaching gives you your own academy for the education side: a website on your own domain, your own Android app, recorded lessons in a DRM player with each student's name as a watermark, live classes, PDF notes, tests and UPI checkout.</strong> You set it up yourself, without a developer.</p>\n<p>Why that matters in this subject: trading courses are among the most copied online. A DRM player and a student-name watermark do not stop someone filming a screen, but they make shared copies traceable. Live classes run on YouTube Live, Zoom or the built-in room. Certificates on completion, automatic fee reminders and push notifications are part of the studio. The app is published on your own Play Console account, so the app is yours, as are your domain and your student list, which you can export.</p>\n{{fig:_library/videos|AllCoaching studio videos library: lectures with status, course, length, views and comments, and Upload video|Recorded lessons in the studio, played to students in a DRM player with their name as a watermark. Studio preview · sample data.}}\n<p>What AllCoaching does not do: it does not check your lessons for SEBI compliance, it is not a SEBI-specified digital platform, and it does not bring you students. The line in this guide is yours to hold.</p>\n<ul>\n<li><strong>Yearly plans (fixed fee, small fee per sale):</strong> Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.</li>\n<li><strong>Monthly plans (0% commission):</strong> Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.</li>\n<li>All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. iOS app on Growth and Pro, after 30 days. Payouts follow Razorpay settlement, usually T+2 days.</li>\n</ul>\n{{cta}}\n"
+  }
+ ],
+ "steps": {
+  "name": "How to sell a stock market course within SEBI rules",
+  "description": "Seven steps for a trading educator who wants to sell a paid course on their own academy while staying on the education side of SEBI's rules.",
+  "total_time": "P7D",
+  "items": [
+   [
+    "Write the syllabus as education",
+    "List modules on concepts, chart reading, risk management, a trading plan and dated case studies. Leave out anything that tells students what to buy or sell."
+   ],
+   [
+    "Check every lesson for the two prohibited activities",
+    "Remove buy or sell calls, targets on named stocks, model portfolios and any claim of returns, including code names for stocks."
+   ],
+   [
+    "Use price data at least 30 days old",
+    "From 1 July 2026, build examples on charts older than the preceding thirty days and put the chart date on screen."
+   ],
+   [
+    "Plan live sessions around concepts",
+    "Keep live classes to methods and questions on past charts, not where a named stock goes next on today's price."
+   ],
+   [
+    "Clean your marketing",
+    "Drop profit screenshots, earning promises and 'students made X%' lines from your website, ads and social posts. Sell what students will learn."
+   ],
+   [
+    "Set up your academy",
+    "Sign up, choose a plan, upload your course, connect your domain and publish your Android app on your own Play Console account."
+   ],
+   [
+    "Add a plain disclaimer and launch",
+    "Say on the course page and in the first lesson that the course is education, not investment advice, and that trading carries risk. Then open sales with a free demo lesson."
+   ]
+  ]
+ },
+ "faq": [
+  [
+   "I teach stock market on YouTube. Can I sell a paid course without SEBI registration?",
+   "Yes, if the course is education and does not give advice or recommendations on securities or claim returns. SEBI's rules name those two activities, and SEBI clarified that a person engaged in investor education who stays away from them is outside the association ban. Calls, tips and return claims need SEBI registration or permission."
+  ],
+  [
+   "What is SEBI's 30-day rule for trading educators?",
+   "SEBI's circular of 8 May 2026, applicable from 1 July 2026, says a person engaged solely in education should not use market price data of the preceding thirty days to talk about, show or name a security, including by a code name, in a way that indicates its future price, advice or recommendation. It replaced the three-month lag set in January 2025."
+  ],
+  [
+   "Can I take live market classes in my trading course?",
+   "Live classes on concepts and on past charts are fine. Talking about a named stock on today's price and where it may go is what SEBI's 30-day rule describes, so it is not education under these rules. Teach the method on data at least 30 days old."
+  ],
+  [
+   "Can I share my profit screenshots to sell my course?",
+   "That reads as a claim of returns, which is one of the two activities SEBI's rules name. Market the skill instead: the syllabus, a free demo lesson and reviews about the teaching."
+  ],
+  [
+   "Mera trading course hai, Telegram group mein calls bhi deta hoon. Kya ye allowed hai?",
+   "Course education hai to theek hai, lekin calls dena advice hai, aur uske liye SEBI registration chahiye. Course aur calls ko ek saath bechna education nahi rehta. Registration ke bina calls band kariye, ya registered adviser ki tarah alag se kariye."
+  ],
+  [
+   "Can I still earn broker referral income as a trading educator?",
+   "Only while you stay on the education side. SEBI-regulated entities may not associate with a person who gives unregistered advice or makes return claims, so a tip group or a return claim can end a broker tie-up."
+  ],
+  [
+   "Which platform should a stock market educator use to sell a course?",
+   "If you want your own website and Android app with a DRM player, live classes, tests and UPI checkout, AllCoaching fits: yearly Starter at ₹6,999 a year + 10% per sale while sales are under about ₹20,000 a month, monthly plans at 0% commission above that, all + 18% GST. No platform makes advice legal without SEBI registration."
+  ],
+  [
+   "Does AllCoaching check my course for SEBI compliance?",
+   "No. AllCoaching is a course platform. It does not review lessons for SEBI compliance and is not a SEBI-specified digital platform. Keeping your content on the education side is your responsibility; ask a securities lawyer if you are unsure."
+  ]
+ ],
+ "glossary": [
+  [
+   "prohibited-activities",
+   "Prohibited activities",
+   "The two things SEBI's rules bar without registration or permission: <strong>advice or any recommendation on a security</strong>, and <strong>any claim of returns or performance</strong> on a security, expressly or impliedly."
+  ],
+  [
+   "solely-engaged-in-education",
+   "Person engaged solely in education",
+   "SEBI's term for someone who teaches about the securities market and does not take part in either prohibited activity."
+  ],
+  [
+   "price-data-lag",
+   "Price data lag",
+   "How old market price data must be before it is shared or used for education. <strong>30 days from 1 July 2026</strong>, under SEBI's circular of 8 May 2026."
+  ],
+  [
+   "finfluencer",
+   "Finfluencer",
+   "A financial influencer: someone who talks about money and markets on social media. SEBI's rules do not use the word; they look at what the person does, not what they are called."
+  ],
+  [
+   "investment-adviser",
+   "Investment adviser (IA)",
+   "A person registered with SEBI to give investment advice for a fee."
+  ],
+  [
+   "research-analyst",
+   "Research analyst (RA)",
+   "A person registered with SEBI to publish research and recommendations on securities."
+  ],
+  [
+   "specified-digital-platform",
+   "Specified digital platform",
+   "A digital platform that SEBI specifies for having mechanisms to prevent and act on advice or return claims by unregistered persons. Associations through it are exempt from the ban."
+  ]
+ ],
+ "references": [
+  "SEBI, \"Master Circular for Research Analysts\", HO/38/12/11(1)2026-MIRSD-POD/I/4360/2026, 6 Feb 2026, paragraph 21, \"Association of persons regulated by the Board and their agents with certain persons\", <a href=\"https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770375507051.pdf\" target=\"_blank\" rel=\"noopener nofollow\">sebi.gov.in</a>, checked 9 Dec 2026.",
+  "SEBI, \"Norms for sharing and usage of price data for educational purposes\", circular HO/47/17/12(11)2025-MRD-POD3/I/11107/2026, 8 May 2026, applicable from 1 July 2026, <a href=\"https://www.sebi.gov.in/legal/circulars/may-2026/norms-for-sharing-and-usage-of-price-data-for-educational-purposes_101293.html\" target=\"_blank\" rel=\"noopener nofollow\">sebi.gov.in</a>, checked 9 Dec 2026.",
+  "SEBI, \"Association of persons regulated by the Board and their agents with certain persons\", circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/143, 22 Oct 2024, and \"Details/clarifications on provisions related to association of persons regulated by the Board, MIIs, and their agents with persons engaged in prohibited activities\", SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2025/11, 29 Jan 2025, <a href=\"https://www.sebi.gov.in/legal/circulars/oct-2024/association-of-persons-regulated-by-the-board-and-their-agents-with-certain-persons_87837.html\" target=\"_blank\" rel=\"noopener nofollow\">sebi.gov.in (Oct 2024)</a> and <a href=\"https://www.sebi.gov.in/legal/circulars/jan-2025/details-clarifications-on-provisions-related-to-association-of-persons-regulated-by-the-board-miis-and-their-agents-with-persons-engaged-in-prohibited-activities_91356.html\" target=\"_blank\" rel=\"noopener nofollow\">sebi.gov.in (Jan 2025)</a>, checked 9 Dec 2026.",
+  "SEBI, \"Master Circular for Investment Advisers\", HO/38/12/11(2)2026-MIRSD-POD/I/4300/2026, 6 Feb 2026, the two prohibited activities under Regulation 16A of the SEBI (Intermediaries) Regulations, 2008, <a href=\"https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770375291405.pdf\" target=\"_blank\" rel=\"noopener nofollow\">sebi.gov.in</a>, checked 9 Dec 2026."
+ ],
+ "citations": [
+  "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770375507051.pdf",
+  "https://www.sebi.gov.in/legal/circulars/may-2026/norms-for-sharing-and-usage-of-price-data-for-educational-purposes_101293.html",
+  "https://www.sebi.gov.in/legal/circulars/oct-2024/association-of-persons-regulated-by-the-board-and-their-agents-with-certain-persons_87837.html",
+  "https://www.sebi.gov.in/legal/circulars/jan-2025/details-clarifications-on-provisions-related-to-association-of-persons-regulated-by-the-board-miis-and-their-agents-with-persons-engaged-in-prohibited-activities_91356.html",
+  "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770375291405.pdf"
+ ],
+ "about": [
+  {
+   "name": "Securities and Exchange Board of India",
+   "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India"
+  },
+  {
+   "name": "Technical analysis",
+   "sameAs": "https://en.wikipedia.org/wiki/Technical_analysis"
+  },
+  {
+   "name": "Financial literacy",
+   "sameAs": "https://en.wikipedia.org/wiki/Financial_literacy"
+  }
+ ],
+ "mentions": [
+  {
+   "name": "Securities and Exchange Board of India",
+   "url": "https://www.sebi.gov.in/",
+   "type": "GovernmentOrganization"
+  },
+  {
+   "name": "National Institute of Securities Markets",
+   "url": "https://www.nism.ac.in/",
+   "type": "EducationalOrganization"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://www.youtube.com/",
+   "type": "Organization"
+  },
+  {
+   "name": "Razorpay",
+   "url": "https://razorpay.com/",
+   "type": "Organization"
+  }
+ ],
+ "related": [
+  "/blog/monetize-youtube-teaching-channel-via-personal-app",
+  "/blog/personal-brand-for-educators-india",
+  "/blog/video-drm-protection-for-indian-course-creators",
+  "/blog/how-to-price-online-courses-india"
+ ]
+}

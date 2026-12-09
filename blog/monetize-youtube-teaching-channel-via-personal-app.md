@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/monetize-youtube-teaching-channel-via-personal-app · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 23 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 9 Dec 2026 · 23 min read
 
 **On this page**
 
@@ -184,6 +184,8 @@ In the student app: the timed test, the result with rank and percentile, and the
 > "YouTube is the best free reach engine a teacher has. An academy you own is where that reach becomes income. Pair them correctly and reach feeds sales, outcomes feed new videos, and the system improves with every cycle."
 
 None of this requires building or maintaining an app yourself.
+
+If your channel teaches the stock market or trading, check one more thing before you sell: SEBI separates education from advice. Read [how to sell a stock market course within SEBI rules](https://allcoaching.in/blog/sell-stock-market-course-sebi-rules) before you plan lessons or ads.
 
 ## A Professional Comparison: Build · White-Label · Self-Serve Academy
 
