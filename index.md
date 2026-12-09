@@ -4,15 +4,19 @@
 
 Source: https://allcoaching.in/ · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-For teachers, tutors and coaching institutes
+7-day free trial · no card needed
 
 # Your own online academy. Built by you.
 
-Your website and app, in your name. Upload a course, set a price, and students pay you by UPI. No developer, no agency.
+Your website, your app and UPI payments, in your name. Upload a course today. No developer, no agency.
 
 [Start free trial](https://studio.allcoaching.in/) See how it works
 
-7 days free, no card needed Plans from ₹6,999 a year 500+ educators
+Plans from ₹6,999 a year 500+ educators
+
+**yourname.in** Your domain · Connected
+
+**Paid by UPI · ₹4,999** Example sale
 
 **Your website** + **Your app** + **Courses, live & tests** + **UPI payments** = **Your academy**
 

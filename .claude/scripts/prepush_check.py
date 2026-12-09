@@ -39,7 +39,7 @@ def url_of(f):
     return SITE + (u[:-5] if u.endswith('/index') else u)
 
 pages = {}
-for f in sorted(glob.glob('**/*.html', recursive=True)):
+for f in sorted(p.replace(os.sep, '/') for p in glob.glob('**/*.html', recursive=True)):
     if f.startswith(SKIP) or f == '404.html':
         continue
     head = open(f, encoding='utf-8', errors='replace').read(6000)
