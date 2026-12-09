@@ -48,7 +48,7 @@ ErrorDocument 500 /404.html
 
   # 301 — legacy WordPress-era URLs still earning Search impressions (were 404)
   RewriteRule ^about-allcoaching/?$ /about [R=301,L,NE]
-  RewriteRule ^privacy-policy-allcoaching/?$ /privacy [R=301,L,NE]
+  RewriteRule ^privacy-policy(?:-allcoaching)?/?$ /privacy [R=301,L,NE]
   RewriteRule ^help/?$ /faq [R=301,L,NE]
   RewriteRule ^partners/?$ /about [R=301,L,NE]
   RewriteRule ^transparency/?$ /pricing [R=301,L,NE]
@@ -58,8 +58,8 @@ ErrorDocument 500 /404.html
   RewriteRule ^onboarding-skills(?:\.html)?/?$ /landing/skills [R=301,L,NE]
   RewriteRule ^onboarding(?:-competitive-exams|-school-tuition|2|hing2|hinglish)?(?:\.html)?/?$ /pricing [R=301,L,NE]
   RewriteRule ^community/?$ / [R=301,L,NE]
-  RewriteRule ^category/[a-z0-9-]+/?$ /blog/ [R=301,L,NE]
-  RewriteRule ^(?:video|classic|standard)-post/?$ /blog/ [R=301,L,NE]
+  RewriteRule ^(?:category|tag)/[a-z0-9-]+/?$ /blog/ [R=301,L,NE]
+  RewriteRule ^(?:video|classic|standard|audio|modern)-post/?$ /blog/ [R=301,L,NE]
 
   # 301 — /index and /index.html duplicate the homepage → canonical root
   RewriteRule ^index(?:\.html)?/?$ / [R=301,L,NE]
