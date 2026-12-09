@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/multi-language-lms-for-regional-indian-languages · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 23 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 10 Dec 2026 · 23 min read
 
 **On this page**
 
@@ -165,6 +165,8 @@ Operational sequence for setting up regional-language teaching on AllCoaching fr
 5. **Step 5: Publish, list, and share in your language** Publish the course, switch on your marketplace listing, and share free lessons in your language on YouTube and in the WhatsApp and Telegram groups your students use. Paid ads are optional; consistent free content in your language is what compounds.
 
 **An honest expectation.** How soon the first students arrive depends on your existing audience and how consistently you publish in your language; no platform can promise a date. Each additional lecture, PDF or test in your language gives students one more way to find and trust you.
+
+For a worked example in one language, see [Kerala PSC coaching in Malayalam on your own app](https://allcoaching.in/blog/kerala-psc-coaching-malayalam-own-app): bilingual mocks with 1/3 negative marking, Malayalam classes and notes.
 
 ## The strategic conclusion — teach in your tongue.
 

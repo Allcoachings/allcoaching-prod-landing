@@ -50,9 +50,9 @@ Gap check on 9 Dec 2026 against `blog/`, `blogs/en/`, `blogs/hinglish/` and `ans
 | 1 | Stock market / trading educator selling a course, SEBI rules | `blog/sell-stock-market-course-sebi-rules` | **Live 2026-12-10** |
 | 2 | IELTS / PTE trainer with live study-abroad batches | `blog/ielts-pte-coaching-online-own-app` | **Live 2026-12-10** |
 | 3 | Nursing exam faculty (NORCET, AIIMS nursing) test series | `blog/norcet-nursing-test-series-own-app` | **Live 2026-12-10** |
-| 4 | Judiciary (PCS-J) coaching, own app and mock tests | `blog/up-pcs-j-judiciary-coaching-own-app` | **Ready 2026-12-10** |
-| 5 | Kannada / Malayalam medium state PSC coaching (KPSC, Kerala PSC) | — | Next |
-| 6 | Foreign language teacher (German, Japanese, French) | — | Planned |
+| 4 | Judiciary (PCS-J) coaching, own app and mock tests | `blog/up-pcs-j-judiciary-coaching-own-app` | **Live 2026-12-10** |
+| 5 | Kannada / Malayalam medium state PSC coaching (KPSC, Kerala PSC) | `blog/kerala-psc-coaching-malayalam-own-app` (Kerala focus; KPSC site blocks automated checks, so KPSC pattern not stated) | **Ready 2026-12-10** |
+| 6 | Foreign language teacher (German, Japanese, French) | — | Next |
 | 7 | Chess coach, kids' batches with parents | — | Planned |
 | 8 | Drawing / art teacher, recorded and live | — | Planned |
 | 9 | Astrology / vastu teacher selling courses | — | Planned |

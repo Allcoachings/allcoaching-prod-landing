@@ -113,6 +113,8 @@ The 6-step sequence below takes a state-PSC educator from "which app?" to a live
 5. **Check the economics** Avoid a heavy upfront subscription or white-label fee a regional educator cannot justify. Prefer a published plan price with a small or zero fee per sale, so you keep the larger share.
 6. **Launch your own branded studio and share it** Sign up on studio.allcoaching.in with a mobile OTP, set your state-PSC branding, add a course and a PYQ test series, enable UPI payments, switch on your marketplace listing for your state exam and language, and share the link with your aspirants.
 
+Teaching in Malayalam? Read [Kerala PSC coaching in Malayalam on your own app](https://allcoaching.in/blog/kerala-psc-coaching-malayalam-own-app), with the Commission's OMR pattern and bilingual questions.
+
 ## The economics: why ₹6,999/year (Starter plan) matters.
 
 State-PSC economics are different from national-brand economics, and the best app respects that. A regional state-PSC educator usually teaches price-sensitive aspirants in tier-2 and tier-3 cities, pricing a batch or test series accessibly and winning on volume. **Against that reality, a several-lakh white-label app or a heavy monthly subscription is hard to justify** — the upfront cost arrives long before the revenue does, and the risk sits entirely on the educator.

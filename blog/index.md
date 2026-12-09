@@ -360,6 +360,16 @@ By Amit Ratan 11 min read
 
 Read guide
 
+Sell courses · 2026
+
+### Kerala PSC Coaching in Malayalam on Your Own App (2026)
+
+Teach Kerala PSC aspirants in Malayalam and want your own app? The official OMR pattern, how to build bilingual mocks with 1/3 negative marking, and which plan fits.
+
+By Amit Ratan 11 min read
+
+Read guide
+
 Marketing · 2026
 
 ### Online Academy SEO: The Beginner's Guide for Educators
