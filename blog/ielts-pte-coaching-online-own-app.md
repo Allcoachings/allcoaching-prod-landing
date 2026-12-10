@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/ielts-pte-coaching-online-own-app · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 9 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 10 Dec 2026 · 13 min read
 
 **On this page**
 
@@ -95,6 +95,8 @@ For PTE, be honest with students: the real test records their voice and scores i
 Batch attendance by class: present, late or absent. Studio preview · sample data.
 
 Certificates matter to some students for their file. AllCoaching can issue course completion certificates automatically when a student finishes. Say clearly that it is your course certificate, not an IELTS or PTE score.
+
+Teaching German as well? See [how to run Goethe A1 to B1 batches on your own app](https://allcoaching.in/blog/german-language-classes-online-own-app), with the official exam format and fees.
 
 ## Do IELTS coaching institutes need a licence in Punjab?
 

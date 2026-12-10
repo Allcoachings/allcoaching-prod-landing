@@ -14,6 +14,344 @@ See also: https://allcoaching.in/llms.txt (summary index) and https://allcoachin
 
 ---
 
+# Teach German Online: Goethe A1 to B1 Batches on Your Own App
+
+**Source:** https://allcoaching.in/blog/german-language-classes-online-own-app  
+**Published:** 2026-12-10T09:00:00+05:30  
+**Updated:** 2026-12-10T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Teach German to students and nurses headed for Germany and want your own app? The official Goethe A1 and B1 exam format, how to run batches and practice, and which plan fits.
+
+Amit RatanUpdated 10 Dec 2026 · 11 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+If you teach German to students going to Germany and want your own app, plan for long, live batches: the Goethe-Institut says reaching A1 takes 80 to 200 lessons of 45 minutes and B1 takes 350 to 650.1, 2 The exams test listening, reading, writing and speaking; B1's four modules can be taken one at a time.2
+
+For a German teacher who wants batches with a timetable and attendance, recorded grammar lessons, PDF worksheets, practice tests and fee collection on a website with their own domain and their own Android app, AllCoaching fits, from yearly Starter at ₹6,999 a year + 10% per sale (+ GST), with a 7-day free trial and no card. It is not the fit for marking listening, writing or speaking inside the app: tests are multiple-choice with text and images, so those skills are practised in live classes.
+
+
+
+
+
+
+## Key takeaways
+
+
+- A1: listening 20 minutes, reading 25, writing 20 and a 15-minute group speaking exam; ₹10,000 including GST at Goethe-Institut India, for the dates listed in Dec 2026.
+
+- B1: four modules, listening 40 minutes, reading 65, writing 60 and speaking 15 (in pairs); each module can be taken alone; ₹20,000 for all four or ₹5,000 per module, including GST, for the dates listed in Dec 2026.
+
+- Time to level: 80 to 200 lessons of 45 minutes for A1, 350 to 650 for B1, so most courses run as live batches over months.
+
+- Passport: since 1 Sep 2025, Goethe-Institut India accepts only a valid passport as ID for A1 to C2 exams.
+
+- Build the course: live batches with a timetable and attendance, recorded grammar, PDF worksheets, reading and vocabulary tests, and fee reminders.
+
+- Your own app: yearly Starter is ₹6,999 a year + 10% per sale; monthly plans are 0% commission; all + 18% GST.
+
+- Not for you if you need audio questions or automatic marking of writing and speaking inside tests.
+
+
+
+
+
+
+
+## What is the Goethe A1 and B1 exam format?
+
+
+Both exams test the four skills: listening, reading, writing and speaking. B1 is modular, so a student can retake only the module they failed.1, 2
+
+Goethe-Zertifikat A1: Start Deutsch 1Goethe-Zertifikat B1
+
+Listening20 minutes40 minutes
+Reading25 minutes65 minutes
+Writing20 minutes60 minutes
+Speaking15 minutes, in a group15 minutes, in pairs
+Fee in India₹10,000 incl. GST₹20,000 for all modules, or ₹5,000 per module, incl. GST
+Lessons to reach the level80 to 200 lessons of 45 minutes350 to 650 lessons of 45 minutes
+
+Source: Goethe-Institut Max Mueller Bhavan India, A1 and B1 exam pages, checked 10 Dec 2026. Fees as listed for the exam dates shown then.
+
+Since 1 September 2025, candidates for A1 to C2 exams in India must show a valid passport as their only ID.1 Tell students early, because a passport takes time.
+
+
+
+
+
+
+## How do I run German batches online?
+
+
+Group students by level (A1, A2, B1), give each batch a fixed timetable of live classes, and take attendance.
+
+
+A weekly timetable for an A1 batch. Studio preview · sample data.
+
+
+- Live classes: on YouTube Live, Zoom or the built-in room; most speaking practice happens here.
+
+- Attendance: marked per class, so you can see who is falling behind before the exam.
+
+- Fees: monthly or per level, with automatic fee reminders and access that ends when a fee is not paid.
+
+- Batch size (illustrative): keep speaking batches small, around 10 to 15, so everyone speaks each class.
+
+
+Attendance per class shows who needs a nudge. Studio preview · sample data.
+
+
+
+
+
+
+
+## How do students practise each skill between classes?
+
+
+Recorded lessons and tests cover reading, vocabulary and grammar; listening, writing and speaking need you, in live classes.
+
+SkillWhat works on AllCoachingWhat needs a live class
+
+ReadingTests with the text in the question or as an image, explanations in English or HindiDiscussing hard texts
+Vocabulary and grammarRecorded grammar lessons, PDF worksheets, short timed testsCorrecting common mistakes
+ListeningAudio played inside a recorded video lesson, with questions in a test after itPractice at exam speed
+WritingModel letters and emails as PDFsFeedback on each student's writing
+SpeakingRecorded model conversationsGroup and pair practice, as in the exam
+
+AllCoaching tests are multiple-choice with text and images; they do not play audio or mark writing and speaking.
+
+
+What a student sees between classes: recorded lessons, modules and worksheets. Student view · sample data.
+
+
+
+
+
+
+
+## How should I structure a German course from A1 to B1?
+
+
+One course per level, each with recorded grammar, worksheets, tests and its live batch, so a student buys the next level when they finish one.
+
+
+An A1 course: units with grammar videos, worksheets, tests and live classes. Studio preview · sample data.
+
+
+- Units: follow the topics of the level, such as introducing yourself, shopping, work and appointments.
+
+- Exam module: mock papers in the Goethe format at the end of each level.
+
+- Certificates: a course completion certificate in your academy's name when a student finishes a level.
+
+- A free demo lesson: students can watch it without logging in before they join a batch.
+
+The same setup works for Japanese (JLPT), French (DELF) and other languages; take the exam format from the official exam body for each.
+
+
+
+
+
+
+## How to launch your German classes online: seven steps
+
+
+Choose the levels, plan batches and units, record grammar, write tests, then open the first batch with a free demo lesson.
+
+- Choose your levelsDecide which levels you teach (A1, A2, B1 and beyond) and read the Goethe-Institut exam page for each.
+
+- Plan batches and unitsSet batch size, class days and times, and the units for each level.
+
+- Record grammar lessonsRecord short grammar and vocabulary lessons per unit, and add listening audio inside video lessons.
+
+- Write worksheets and testsAdd PDF worksheets and multiple-choice tests for reading, vocabulary and grammar, with explanations.
+
+- Set fees and remindersSet the price per level or per month, with automatic fee reminders and access that ends when a fee is not paid.
+
+- Set up your academySign up, choose a plan, upload your course, connect your domain and publish your Android app on your own Play Console account.
+
+- Open the first batchShare a free demo lesson on YouTube and Instagram, then open admissions for the first batch.
+
+
+
+
+
+
+
+
+## How do I price and sell German classes?
+
+
+Price per level, and be clear about what students get for it: batch hours, recorded lessons, worksheets and mock papers.
+
+- Per-level pricing: students budget for one level at a time, and the exam fee on top.
+
+- Nurses and job seekers: many need B1 or B2 for work in Germany; plan batches that run straight from A1 to B1.
+
+- Your YouTube and Instagram: short grammar tips and a link to the free demo lesson.
+
+- Honest results: share pass results only with the student's permission; never promise a pass or a job.
+
+For working out a price, see how to price your online course in India. For an exam-led language course with speaking batches, see IELTS and PTE coaching on your own app.
+
+
+What a student sees: the course page with the buy button, a live class and worksheets. Student view · sample data.
+
+
+
+
+
+
+
+## Which option fits you: platform and plan for German teachers
+
+
+Find your situation. The plan depends on your monthly sales, your team and whether you need an iOS app.
+
+Your situationWhat fitsWhy
+
+Solo German teacher, one or two batches, sales under about ₹20,000 a monthAllCoaching yearly Starter, ₹6,999 a year + 10% per saleLowest fixed cost while sales are small
+Language institute with several teachers, sales about ₹20,000 to ₹39,000 a monthAllCoaching yearly Growth, ₹12,999 a year + 7.5% per saleCosts less overall than Starter in this range; more team seats
+Full batches, sales above about ₹39,000 a month, Android is enoughAllCoaching monthly Starter, ₹3,999 a month, 0% commissionNo fee per sale
+Many students on iPhoneAllCoaching Growth or ProiOS app on Growth and Pro, after 30 days on the plan
+You need audio questions and automatic speaking or writing scoresA dedicated language-practice tool, alongside your academyAllCoaching tests are multiple-choice with text and images
+You want a platform to send you studentsA marketplace, not your own academyAllCoaching does not promise students
+
+Approximate, before 18% GST and payment-gateway charges. Illustrative thresholds from AllCoaching's published plan comparison.
+
+
+
+
+
+
+## Where AllCoaching fits for a German teacher
+
+
+AllCoaching gives you your own language academy: batches with a timetable and attendance, live classes, recorded lessons in a DRM player with student-name watermarks, watermarked PDF worksheets, timed tests with explanations, completion certificates, automatic fee reminders and UPI checkout. You set it up yourself, on your own domain and your own Android app.
+
+The app is published on your own Play Console account, so the app, the domain and the student list stay yours, and team roles (Owner, Editor and Analyst) let other teachers help. Payouts follow Razorpay settlement, usually T+2 days.
+
+
+Your own Android app, published on your own Play Console account. Studio preview · sample data.
+
+What it does not do: tests do not play audio or mark writing and speaking, it does not write lessons for you (there is no AI question generator), and it does not bring you students.
+
+- Yearly plans (fixed fee, small fee per sale): Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
+
+- Monthly plans (0% commission): Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.
+
+- All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. iOS app on Growth and Pro, after 30 days.
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+CEFR
+The Common European Framework of Reference for Languages, which describes six levels from A1 (beginner) to C2.
+Goethe-Zertifikat A1
+The Goethe-Institut's beginner German exam, Start Deutsch 1, with four parts and a group speaking test.
+Goethe-Zertifikat B1
+An intermediate German exam with four modules that can be taken separately.
+Module
+One skill section of an exam, such as listening or writing, that can be booked and passed on its own at B1.
+Batch
+A group of students who learn together on a fixed timetable of live classes.
+Fee reminder
+An automatic message to a student when a fee is due, with access ending if it is not paid.
+
+
+
+
+
+
+## Frequently asked questions
+
+I teach German online. Which platform should I use for my own app and batches?If you want your own website and Android app with batches, a timetable, attendance, live classes, recorded lessons, worksheets, tests and fee reminders, AllCoaching fits. Start on yearly Starter at ₹6,999 a year + 10% per sale while sales are under about ₹20,000 a month; above about ₹39,000 a month, monthly Starter at 0% commission costs less. All prices + 18% GST.
+
+What is the Goethe A1 exam format?The Goethe-Zertifikat A1: Start Deutsch 1 has listening (20 minutes), reading (25 minutes), writing (20 minutes) and a 15-minute group speaking exam. Goethe-Institut India listed it at ₹10,000 including GST in Dec 2026.
+
+Can B1 modules be taken separately?Yes. The Goethe-Zertifikat B1 has four modules (listening, reading, writing and speaking) that can be taken individually or in combination. Goethe-Institut India listed ₹5,000 per module or ₹20,000 for all four, including GST, in Dec 2026.
+
+How long does it take to reach B1 in German?The Goethe-Institut estimates 350 to 650 lessons of 45 minutes to reach B1, and 80 to 200 for A1, depending on the learner.
+
+Can AllCoaching tests play audio for listening practice?No. Tests are multiple-choice with text and images. Put the audio in a recorded video lesson and add the questions in a test after it, or practise listening in live classes.
+
+German classes apne app par kaise bechun?Level ke hisaab se batch banaiye, har batch ka timetable, live classes aur attendance rakhiye, grammar ke recorded lessons aur worksheets daliye. AllCoaching par yearly Starter ₹6,999 saal + 10% per sale hai, 18% GST alag. 7 din ka free trial, card nahi chahiye.
+
+Does the same setup work for Japanese or French classes?Yes. Batches, live classes, recorded lessons, worksheets and tests work the same. Take the exam format from the official body for each language, such as the JLPT for Japanese or DELF for French.
+
+
+
+
+
+
+## Sources
+
+
+- Goethe-Institut Max Mueller Bhavan India, "Goethe-Zertifikat A1: Start Deutsch 1": exam sections and durations, requirements, passport rule and listed fees, goethe.de, checked 10 Dec 2026.
+
+- Goethe-Institut Max Mueller Bhavan India, "Goethe-Zertifikat B1": the four modules and durations, requirements and listed fees, goethe.de, checked 10 Dec 2026.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Exam format, durations, fees and lesson estimates are taken from the Goethe-Institut Max Mueller Bhavan India pages for the Goethe-Zertifikat A1 and B1, checked on 10 Dec 2026. Fees and dates change: check goethe.de/india before you quote them to students.
+
+---
+
 # Kerala PSC Coaching in Malayalam on Your Own App (2026)
 
 **Source:** https://allcoaching.in/blog/kerala-psc-coaching-malayalam-own-app  
@@ -1049,12 +1387,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/ielts-pte-coaching-online-own-app  
 **Published:** 2026-12-09T09:00:00+05:30  
-**Updated:** 2026-12-09T09:00:00+05:30  
+**Updated:** 2026-12-10T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Run an IELTS or PTE centre and want online batches? How to set up live speaking practice, recorded lessons, mock tests and fees on your own app, and which plan fits.
 
-Amit RatanUpdated 9 Dec 2026 · 13 min read
+Amit RatanUpdated 10 Dec 2026 · 13 min read
 
 
 On this page
@@ -1208,6 +1546,8 @@ Make each intake a batch with its own timetable and attendance, and sell the cou
 Batch attendance by class: present, late or absent. Studio preview · sample data.
 
 Certificates matter to some students for their file. AllCoaching can issue course completion certificates automatically when a student finishes. Say clearly that it is your course certificate, not an IELTS or PTE score.
+
+Teaching German as well? See how to run Goethe A1 to B1 batches on your own app, with the official exam format and fees.
 
 
 
@@ -25219,12 +25559,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/online-teaching-platform-for-spoken-english-teachers  
 **Published:** 2026-08-07T09:00:00+05:30  
-**Updated:** 2026-12-09T09:00:00+05:30  
+**Updated:** 2026-12-10T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** An online teaching platform for spoken English teachers in 2026 — why the category has no exam, how to manufacture the progress learners cannot feel, and what to charge.
 
-Amit RatanUpdated 9 Dec 2026 · 24 min read
+Amit RatanUpdated 10 Dec 2026 · 24 min read
 
 
 On this page
@@ -25360,6 +25700,8 @@ Read the second column and the conclusion is unavoidable. In a sixty-minute clas
 This does not mean you can only ever teach small groups. It means separating what scales from what does not. Explanation, grammar, vocabulary and pronunciation drills are one-directional and scale perfectly — record them once and sell them to everyone. Speaking practice does not scale and must stay small. The workable structure is a recorded module library plus small live practice batches, which lets you serve many learners without pretending a class of thirty teaches anyone to speak. The mechanics of running the live half well on the phones your learners actually use are in how to conduct live classes on mobile apps.
 
 If you prepare students for IELTS or PTE rather than general spoken English, the setup changes: speaking practice has to follow the exam's three parts, and PTE is taken on a computer. See how to run IELTS and PTE coaching online on your own app.
+
+For a foreign-language example, read teach German online on your own app: live batches, recorded grammar and practice for Goethe A1 to B1.
 
 
 

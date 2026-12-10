@@ -17,16 +17,16 @@ Ad → `/landing/<page>` (on-page checkout: mobile OTP → name + academy → ye
 Coupon / plan deep links: `?plan=starter|growth|pro`, `?checkout=1`, `?code=COUPON`, `?ref=`. Bump `?v=` on CSS/JS after edits (1-year cache).
 
 ## Measurement setup (details in `08-tracking.md`)
-- Meta dataset **391186199904157** via GTM-T3KFKD3G. Optimise for **Lead** (OTP-verified number) first; switch to **Purchase** once there are ~50 purchases a week. StartTrial and CompleteRegistration are secondary signals.
+- Meta dataset **391186199904157** via GTM-T3KFKD3G. Optimise for **Lead** (OTP-verified number) first; switch to **Purchase** once there are ~50 clean educator purchases a week. StartTrial and CompleteRegistration are secondary signals. Decision re-confirmed 10 Dec 2026: about 20 unique Leads and 7 StartTrials a week, 0 educator Purchases, so StartTrial and Purchase are too thin to optimise on (Meta needs ~50 a week per ad set).
 - Google Ads **AW-11343265505**: Purchase is the only primary conversion; Lead, "Studio created", "Start trial" secondary. Turn on enhanced conversions.
 - Attribution: Meta 7-day click / 1-day view.
 - UTMs (Meta): `utm_source=facebook&utm_medium=paid&utm_campaign={{campaign.name}}&utm_content={{ad.name}}`. Google: auto-tagging (gclid) + `utm_source=google&utm_medium=cpc&utm_campaign=<name>`. YouTube: `utm_source=youtube&utm_medium=paid`.
 - **Never fire test events into production.** Verify with Meta Test Events / GTM Preview / Tag Assistant.
-- Known data issue until the developer fixes P1: learn-app student purchases leak into the educator dataset — read Purchase counts with care.
+- Known data issue until student-web ships the P1 fix (cause and branch in `08-tracking.md`): student logins on learn and academy sites initialise the educator pixel, so their PageViews and Purchases leak into the educator dataset. Read Purchase counts with care. Since GTM v51 (10 Dec 2026) the GTM ad tags no longer fire outside allcoaching.in / www / studio.
 
 ## Audiences (Meta)
 - **Interest/behaviour seeds:** teachers, tutors, coaching institutes, online teaching, educational content creators, YouTube education, competitive-exam interests (NEET, JEE, UPSC, SSC, banking), skill interests (yoga teaching, spoken English, digital marketing). Use broad + Advantage+ audience once Lead volume exists.
-- **Custom:** site visitors 30/90 d (`/pricing`, `/start`, landing pages), checkout openers who didn't verify (InitiateCheckout − Lead), trial starters who didn't pay, video viewers 50%+.
+- **Custom:** site visitors 30/90 d (`/pricing`, `/start`, landing pages), checkout openers who didn't verify (InitiateCheckout − Lead), trial starters who didn't pay, video viewers 50%+. **Always build website audiences with URL rules** (URL contains `allcoaching.in/` or `studio.allcoaching.in`), never "All website visitors": the dataset also receives student and academy traffic until P1 ships.
 - **Lookalikes** (later): paid educators, trial starters.
 - Geography: India; languages English + Hindi. Age 22–55.
 - Exclude: existing paid educators; students (don't target exam aspirants with educator ads).
@@ -43,13 +43,13 @@ Coupon / plan deep links: `?plan=starter|growth|pro`, `?checkout=1`, `?code=COUP
 Each ad: hook (pain) → proof (product moment) → offer (7-day free trial, no card; price line) → CTA.
 
 ## Copy bank (ready to use; English + Hinglish)
-- **Primary text (EN):** "Your own academy — website, Android app, courses, tests and live classes — under your name. 0% commission on every monthly plan, from ₹3,999 + GST. Start with a 7-day free trial, no card needed."
-- **Primary text (Hinglish):** "Apni website, apna Android app, courses, tests aur live classes — sab ek login me, aapke naam se. Monthly plans par 0% commission, ₹3,999 se (+GST). 7 din free trial, card nahi chahiye."
+- **Primary text (EN):** "Your own academy — website, Android app, courses, tests and live classes — under your name. Yearly plans from ₹6,999 + GST with a small fee per sale, or monthly with 0% commission from ₹3,999 + GST. Start with a 7-day free trial, no card needed."
+- **Primary text (Hinglish):** "Apni website, apna Android app, courses, tests aur live classes — sab ek login me, aapke naam se. Yearly plan ₹6,999 se (+GST, har sale par chhoti fee), ya monthly 0% commission ₹3,999 se (+GST). 7 din free trial, card nahi chahiye."
 - **Pain hook (Hinglish):** "Class links WhatsApp par, notes Drive par, fees alag links se? 5 jagah ka kaam, ek login me."
 - **Headlines (≤40 chars):** "Apna LMS. Apna brand." · "Your academy. Your name." · "0% commission. Your own app." · "Build your LMS in a few clicks" · "Your own NEET academy, live today"
 - **Descriptions:** "7-day free trial · no card needed" · "Own domain + Android app on every plan" · "Set it up yourself. No developer."
 - **CTA buttons:** Sign Up / Learn More (Meta) → landing page; on creative: "Start free trial" / "Apni academy banaiye".
-- **Price line (must be exact):** "0% commission on monthly plans from ₹3,999/month + GST · or yearly from ₹6,999 + fee per sale."
+- **Price line (must be exact, yearly first — owner 2026-11-25):** "Yearly from ₹6,999 + GST + fee per sale · or monthly with 0% commission from ₹3,999/month + GST."
 
 ## Google Ads
 - **Search themes:** create coaching app / own coaching app; LMS for coaching institute India; sell courses online India; online academy platform; course selling website; coaching app with own brand; Hindi: "coaching app kaise banaye", "apna app kaise banaye". Brand: AllCoaching / All Coaching.

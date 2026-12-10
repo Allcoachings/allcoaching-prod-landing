@@ -370,6 +370,16 @@ By Amit Ratan 11 min read
 
 Read guide
 
+Sell courses · 2026
+
+### Teach German Online: Goethe A1 to B1 Batches on Your Own App
+
+Teach German to students and nurses headed for Germany and want your own app? The official Goethe A1 and B1 exam format, how to run batches and practice, and which plan fits.
+
+By Amit Ratan 11 min read
+
+Read guide
+
 Marketing · 2026
 
 ### Online Academy SEO: The Beginner's Guide for Educators
