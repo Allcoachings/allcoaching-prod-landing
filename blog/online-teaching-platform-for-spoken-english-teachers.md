@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/online-teaching-platform-for-spoken-english-teachers · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 9 Dec 2026 · 24 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 10 Dec 2026 · 24 min read
 
 **On this page**
 
@@ -110,6 +110,8 @@ Read the second column and the conclusion is unavoidable. **In a sixty-minute cl
 This does not mean you can only ever teach small groups. It means **separating what scales from what does not.** Explanation, grammar, vocabulary and pronunciation drills are one-directional and scale perfectly — record them once and sell them to everyone. Speaking practice does not scale and must stay small. The workable structure is a recorded module library plus small live practice batches, which lets you serve many learners without pretending a class of thirty teaches anyone to speak. The mechanics of running the live half well on the phones your learners actually use are in [how to conduct live classes on mobile apps](https://allcoaching.in/blog/how-to-conduct-live-classes-on-mobile-apps).
 
 If you prepare students for IELTS or PTE rather than general spoken English, the setup changes: speaking practice has to follow the exam's three parts, and PTE is taken on a computer. See [how to run IELTS and PTE coaching online on your own app](https://allcoaching.in/blog/ielts-pte-coaching-online-own-app).
+
+For a foreign-language example, read [teach German online on your own app](https://allcoaching.in/blog/german-language-classes-online-own-app): live batches, recorded grammar and practice for Goethe A1 to B1.
 
 ## What Your Platform Must Do
 
