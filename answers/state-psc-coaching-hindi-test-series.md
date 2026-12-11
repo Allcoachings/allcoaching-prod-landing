@@ -6,13 +6,13 @@ Source: https://allcoaching.in/answers/state-psc-coaching-hindi-test-series · A
 
 Short answer
 
-Take AllCoaching on the **monthly Starter plan: ₹3,999 a month at 0% commission**. Sell a Hindi-medium and an English-medium test series as two courses, each with negative marking, rank, percentile and solutions, and give your three faculty their own logins. At ₹6 lakh of yearly sales (illustrative) the platform costs ₹47,988 a year before GST, and you keep 100% of each sale before gateway charges.
+Take AllCoaching on the **yearly Pro plan: ₹24,999 a year plus a 5% fee per sale**, with 7 seats. Sell a Hindi-medium and an English-medium test series as two courses, each with negative marking, rank, percentile and solutions, and give your three faculty their own logins. At ₹6 lakh of yearly sales (illustrative) the platform costs ₹54,999 a year before GST; under about ₹4.8 lakh yearly Growth costs less, and above about ₹9.4 lakh monthly Growth at 0% does.
 
-Pick **Monthly Starter** ₹3,999 a month · 0% · 5 seats
+Pick **Yearly Pro** ₹24,999 a year + 5% · 7 seats
 
-Cost at ₹6 lakh of sales **₹47,988 a year** Illustrative, before GST
+Cost at ₹6 lakh of sales **₹54,999 a year** Illustrative, before GST
 
-Sales under ~₹4.6 lakh **Yearly Pro** ₹24,999 a year + 5% · 5 seats
+Sales under ~₹4.8 lakh **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -20,7 +20,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 
 - **You need a Hindi/English switch on every question of one test.** Run two separate test series instead, and import a sample Devanagari paper from Word in the free trial before you announce dates.
 - **Your main product is mains answer-writing evaluation.** The studio's tests are objective and auto-graded; checking descriptive answers stays outside the test engine.
-- **Many of your students use iPhones.** Monthly Starter has no iOS app; monthly Growth, at ₹5,999 a month, adds it after 30 days.
+- **Your sales pass about ₹9.4 lakh a year.** Then monthly Growth, ₹5,999 a month at 0% commission with 5 seats, costs less than yearly Pro.
 - **You want a ready-made question bank.** AllCoaching does not supply or write questions; your faculty write them and import them from Word or CSV.
 
 Test rules for a prelims mock: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
@@ -29,17 +29,17 @@ Test rules for a prelims mock: time limit, marks, negative marking, attempts, ex
 
 1. **Two mediums, two courses** A Hindi-medium and an English-medium test series sit side by side with their own prices, so each student buys the paper in the language they will write the exam in.
 2. **Prelims-style mocks** Timer with auto-submit, negative marking, attempt limits, random question order, rank, percentile, leaderboard and solutions, and an anti-cheat screen lock in your app.
-3. **Faculty in their own logins** Monthly Starter has 5 seats: the owner plus three faculty as Editors, each uploading their own papers, with one to spare.
-4. **0% in a busy season** Test series sell in bursts before each prelims. A fixed ₹3,999 a month takes no commission from a big week.
+3. **Faculty in their own logins** Yearly Pro has 7 seats: the owner plus three faculty as Editors, each uploading their own papers, with three to spare. Students never use a seat.
+4. **A low fee in a busy season** Test series sell in bursts before each prelims. Yearly Pro takes 5% per sale, the lowest fee on a yearly plan, and adds your own iOS app after 30 days for students on iPhones.
 
 ## The maths at your size
 
-| Your yearly sales | Yearly Pro (5%) · 5 seats | Monthly Starter (0%) · 5 seats | Monthly Growth (0%) · 10 seats |
+| Your yearly sales | Yearly Growth (7.5%) · 5 seats | Yearly Pro (5%) · 7 seats | Monthly Growth (0%) · 5 seats |
 | --- | --- | --- | --- |
-| ₹3 lakh | ₹39,999 | ₹47,988 | ₹71,988 |
-| ₹6 lakh (illustrative) | ₹54,999 | ₹47,988 | ₹71,988 |
-| ₹10 lakh | ₹74,999 | ₹47,988 | ₹71,988 |
-| ₹14 lakh | ₹94,999 | ₹47,988 | ₹71,988 |
+| ₹3 lakh | ₹35,499 | ₹39,999 | ₹71,988 |
+| ₹6 lakh (illustrative) | ₹57,999 | ₹54,999 | ₹71,988 |
+| ₹10 lakh | ₹87,999 | ₹74,999 | ₹71,988 |
+| ₹14 lakh | ₹1,17,999 | ₹94,999 | ₹71,988 |
 
 ## Follow-up questions
 
@@ -57,11 +57,11 @@ Among the students who took the same test on your academy. The leaderboard shows
 
 **Can we run live current-affairs classes too?**
 
-Yes. Unlimited live classes on YouTube Live or Zoom, plus 20 hours a month of built-in live classroom on monthly Starter.
+Yes. Unlimited live classes on YouTube Live or Zoom, plus 15 hours a month of built-in live classroom on yearly Pro.
 
-**What if sales are lower after the exam?**
+**What if sales turn out lower or higher?**
 
-Monthly plans have no lock-in. If yearly sales settle below about ₹4.6 lakh, yearly Pro (₹24,999 + 5%) costs less and also has 5 seats.
+Below about ₹4.8 lakh a year, yearly Growth (₹12,999 + 7.5%, 5 seats) costs less; above about ₹9.4 lakh, monthly Growth (₹5,999 a month, 0%, 5 seats) does. You can upgrade any time and the unused value is credited; to move to a monthly plan, talk to support at renewal.
 
 ## Asked in other ways
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

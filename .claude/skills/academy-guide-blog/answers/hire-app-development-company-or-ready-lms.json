@@ -18,12 +18,12 @@
     "Standard needs: courses, tests, live, app",
     "Has agency quotes in hand"
   ],
-  "short_answer": "If you need what most coaching academies need (courses, test series, live classes, checkout, your own app), use a ready platform: AllCoaching on the <b>yearly Growth plan, ₹12,999 a year plus a 7.5% fee per sale</b>, with 3 seats and your own iOS app after 30 days. At ₹4 lakh of yearly sales (illustrative) it costs ₹42,999 before GST, with no build fee. Hire a development company only for features no platform offers, or if you must own the source code.",
+  "short_answer": "If you need what most coaching academies need (courses, test series, live classes, checkout, your own app), use a ready platform: AllCoaching on the <b>yearly Growth plan, ₹12,999 a year plus a 7.5% fee per sale</b>, with 5 seats and your own iOS app after 30 days. At ₹4 lakh of yearly sales (illustrative) it costs ₹42,999 before GST, with no build fee. Hire a development company only for features no platform offers, or if you must own the source code.",
   "pick": [
     [
       "Pick",
       "Yearly Growth",
-      "₹12,999 a year + 7.5% · iOS · 3 seats"
+      "₹12,999 a year + 7.5% · iOS · 5 seats"
     ],
     [
       "Cost at ₹4 lakh of sales",
@@ -169,5 +169,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

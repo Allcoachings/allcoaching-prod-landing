@@ -4,3 +4,6 @@
 *|free-plan|some platforms advertise a free plan
 *|rank-one|cheapest lms for early-stage educators
 *|ai-generation|does allcoaching generate questions with ai
+blog/separate-teacher-logins-for-coaching-institute.html|free-plan|you need a permanently free plan
+blog/separate-teacher-logins-for-coaching-institute.md|free-plan|you need a permanently free plan
+llms-full.txt|free-plan|you need a permanently free plan

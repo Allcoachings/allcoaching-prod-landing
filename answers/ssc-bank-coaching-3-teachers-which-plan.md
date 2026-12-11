@@ -6,40 +6,40 @@ Source: https://allcoaching.in/answers/ssc-bank-coaching-3-teachers-which-plan �
 
 Short answer
 
-Take AllCoaching's **monthly Starter plan: ₹3,999 a month, 0% commission, 5 team seats**. You and your 3 teachers each get a login, and mock tests come with a timer, negative marking, rank and percentile, solutions and a leaderboard next to your recorded classes. At 500 students paying ₹1,200 (₹6 lakh a year, illustrative) the platform costs ₹47,988 a year; yearly Growth has only 3 seats, so it does not fit four people.
+Take AllCoaching's **yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, with 7 team seats**. You and your 3 teachers each get a login, and mock tests come with a timer, negative marking, rank and percentile, solutions and a leaderboard next to your recorded classes. At 500 students paying ₹1,200 (₹6 lakh a year, illustrative) the platform costs ₹54,999 a year before GST; Starter has 3 seats, so it does not fit four people.
 
-Pick **Monthly Starter** ₹3,999 a month · 0% commission
+Pick **Yearly Pro** ₹24,999 a year + 5% · 7 seats
 
-Cost for a year **₹47,988** Before GST, at any sales level
+Cost at ₹6 lakh of sales **₹54,999 a year** Illustrative, before GST
 
-Under ~₹4.6 lakh of sales **Yearly Pro** ₹24,999 a year + 5% · 5 seats
+Under ~₹4.8 lakh of sales **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
 ## When AllCoaching is not the fit
 
 - **You want ready-made SSC and bank question banks.** AllCoaching gives you the test engine; your teachers write their own questions or import them from Word or CSV. It does not sell question banks or generate questions with AI.
-- **Many of your students want an iPhone app.** Monthly Starter has no iOS app. Monthly Growth (₹5,999 a month) or yearly Pro add it after 30 days on the plan.
+- **Your sales pass about ₹9.4 lakh a year.** Then monthly Growth, ₹5,999 a month at 0% commission with 5 seats, costs less than yearly Pro.
 - **You expect a marketplace to fill your batches.** Your students come from your own YouTube, Telegram and classroom; the marketplace listing is only an extra channel.
-- **Your sales stay under about ₹4.6 lakh a year.** Then yearly Pro, ₹24,999 plus 5% per sale, costs less and also has 5 seats.
+- **Your sales stay under about ₹4.8 lakh a year.** Then yearly Growth, ₹12,999 plus 7.5% per sale, costs less and still has 5 seats for the four of you.
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
 ## Why this pick
 
-1. **Four people, four logins** Give each teacher an Editor login and keep the Owner login yourself. Monthly Starter has 5 seats, so one is spare for an Analyst who checks sales.
+1. **Four people, four logins** Give each teacher an Editor login and keep the Owner login yourself. Yearly Pro has 7 seats, so three are spare, for example for an Analyst who checks sales.
 2. **Mock tests the way aspirants practise** Timer with auto-submit, negative marking, attempt limits, random question order, solutions, rank, percentile and a leaderboard, plus an anti-cheat screen lock in the app.
-3. **Recorded classes in the same academy** Upload lectures within 512 GB of storage (extendable) or add YouTube videos in your branded player, with each student's name as a watermark.
-4. **A flat bill as enrolments grow** SSC and bank courses sell at low prices in volume. At 0% commission the bill stays ₹3,999 a month whether you sell 300 enrolments or 3,000.
+3. **Recorded classes in the same academy** Upload lectures within 3 TB of video storage (extendable) or add YouTube videos in your branded player, with each student's name as a watermark.
+4. **A low fee as enrolments grow** SSC and bank courses sell at low prices in volume. Yearly Pro takes 5% per sale, the lowest fee on a yearly plan, and includes your own iOS app after 30 days. If sales pass about ₹9.4 lakh a year, monthly Growth at 0% keeps the bill at ₹5,999 a month.
 
 ## Plans with enough seats for four
 
-| Your yearly sales | Yearly Pro (5 seats) | Monthly Starter (5 seats) | Monthly Growth (10 seats) |
+| Your yearly sales | Yearly Growth (5 seats) | Yearly Pro (7 seats) | Monthly Growth (5 seats) |
 | --- | --- | --- | --- |
-| ₹3 lakh | ₹39,999 | ₹47,988 | ₹71,988 |
-| ₹4 lakh | ₹44,999 | ₹47,988 | ₹71,988 |
-| ₹6 lakh (illustrative) | ₹54,999 | ₹47,988 | ₹71,988 |
-| ₹10 lakh | ₹74,999 | ₹47,988 | ₹71,988 |
+| ₹3 lakh | ₹35,499 | ₹39,999 | ₹71,988 |
+| ₹4 lakh | ₹42,999 | ₹44,999 | ₹71,988 |
+| ₹6 lakh (illustrative) | ₹57,999 | ₹54,999 | ₹71,988 |
+| ₹10 lakh | ₹87,999 | ₹74,999 | ₹71,988 |
 
 ## Follow-up questions
 
@@ -61,7 +61,7 @@ Yes, in your own Android app and on your academy website. The anti-cheat screen 
 
 **Can we change plans later?**
 
-Yes. You can upgrade any time and the unused paid value is credited. To move from monthly to yearly, stop autopay first, then choose a yearly plan.
+Yes. You can upgrade any time and the unused paid value is credited. To move from a yearly plan to a monthly one, talk to support at renewal.
 
 ## Asked in other ways
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

@@ -30,7 +30,7 @@ The studio builds your Android app; you publish it on your own Google Play Conso
 1. **Everything moves into your name** Your domain stays at a registrar in your name, the app goes on your own Play Console, and the student list lives in your studio. Nobody else holds the keys.
 2. **Students come with you** Bulk-import students from Excel or a Google Sheet, then share the new website and app link on your WhatsApp groups.
 3. **No yearly build fee** You change pages, courses and prices yourself in the studio with a drag-and-drop page builder. There is no developer to pay for each change.
-4. **Growth fits a working institute** Yearly Growth has 3 team seats, 1 TB of video storage, 10 hours a month of built-in live classroom and your own iOS app after 30 days on the plan.
+4. **Growth fits a working institute** Yearly Growth has 5 team seats, 1 TB of video storage, 10 hours a month of built-in live classroom and your own iOS app after 30 days on the plan.
 
 ## The maths at your size
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation We are a JEE coaching with 5 teachers. Which platform should we use to sell an online test series with rank and percentile?](https://allcoaching.in/answers/jee-institute-5-teachers-test-series-platform)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 4 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

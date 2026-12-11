@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/coaching-app-no-downloads-what-to-do · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -83,7 +83,7 @@ Question Often Asked
 
 ### What's the catch — how does the platform make money?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). **What does not exist: a setup fee, a sales limit, or any claim on your students and content.** The marketplace listing is an optional extra; it is not a promise of students or sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). **What does not exist: a setup fee, a sales limit, or any claim on your students and content.** The marketplace listing is an optional extra; it is not a promise of students or sales.
 
 ## Your this-week action plan.
 

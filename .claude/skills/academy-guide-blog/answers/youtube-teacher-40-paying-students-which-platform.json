@@ -27,7 +27,7 @@
   "why": [
     ["Your students already know you", "You do not need discovery; you need checkout and delivery. Students pay on your own website by UPI or card through Razorpay checkout, and payouts reach your bank on Razorpay's settlement cycle, usually T+2 days, with instant settlement available."],
     ["Your YouTube videos keep working", "Every plan plays unlimited YouTube video inside your branded player. Paid lessons go on the DRM-protected player with each student's name as a watermark, so a shared link is not a free copy."],
-    ["One teacher needs one seat", "Yearly Starter has 1 team seat, 512 GB of video storage, 1080p and 5 hours a month of built-in live classroom. Unlimited live classes on YouTube Live or Zoom are on every plan."],
+    ["Room for a helper later", "Yearly Starter has 3 team seats (yours included), 512 GB of video storage, 1080p and 5 hours a month of built-in live classroom. Unlimited live classes on YouTube Live or Zoom are on every plan."],
     ["A small fixed cost while you are small", "Below about ₹2.4 lakh of yearly sales, yearly Starter costs least. Above that, yearly Growth does; above about ₹4.7 lakh, monthly Starter at 0% commission costs least."]
   ],
   "maths": {
@@ -40,7 +40,7 @@
       ["₹6 lakh", "₹66,999", "₹57,999", "₹47,988"]
     ],
     "best": [1, 2, 2, 3],
-    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue; at ₹2.4 lakh Starter and Growth cost the same and Growth adds iOS and 3 seats."
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue; at ₹2.4 lakh Starter and Growth cost the same and Growth adds iOS and 5 seats."
   },
   "followups": [
     ["Can I keep my videos on YouTube?", "Yes. Every AllCoaching plan plays unlimited YouTube video inside your own branded player. For paid lessons, upload the video to the DRM-protected player, which shows each student's name as a watermark."],
@@ -63,5 +63,5 @@
     ["/blog/yearly-vs-monthly-lms-plan-for-coaching", "Yearly or monthly plan: which costs less at your sales?"]
   ],
   "date_published": "2026-12-04",
-  "date_modified": "2026-12-04"
+  "date_modified": "2026-12-11"
 }

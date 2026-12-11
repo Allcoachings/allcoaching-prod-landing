@@ -21,7 +21,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 - **You want written answers checked online.** Tests are objective and auto-graded. Journal entries, ledgers, balance sheets and long answers are still checked on paper or in class.
 - **All your students are offline and pay in cash.** A register and UPI may be enough. Fee reminders and access expiry work when students pay through your academy.
 - **You need a whole-school ERP.** Report cards, transport and timetables for every class in a school belong in school software. AllCoaching runs your coaching batches, courses and tests.
-- **Your fees through the academy stay under about ₹2.4 lakh a year.** Then yearly Starter, ₹6,999 a year plus 10%, costs less, if you do not need the iOS app or a second teacher login.
+- **Your fees through the academy stay under about ₹2.4 lakh a year.** Then yearly Starter, ₹6,999 a year plus 10%, costs less, if you do not need the iOS app or more than 3 logins.
 
 Each batch gets a fixed timetable, one row per subject. Timetabled classes can run as live classes for that batch only.
 
@@ -30,7 +30,7 @@ Each batch gets a fixed timetable, one row per subject. Timetabled classes can r
 1. **One batch, offline and online** Make an Accountancy batch and an Economics batch. Online students join the live class from the app, offline students sit in your room, and attendance is marked from time in the live class or by hand.
 2. **Chapter tests before boards** Objective chapter tests and case-based questions with a timer, attempt limits, random question order and solutions. Each student sees rank and percentile, and you export ranks and attendance as CSV for parent meetings.
 3. **Fees that follow up on their own** Sell each month as a course with a one-month access period. Fee reminders go out automatically, and access ends if a student does not renew. Students pay by UPI or card through Razorpay.
-4. **Room for a second teacher** Yearly Growth has 3 team seats, so an economics teacher gets an Editor login. You also get your own Android app, your own iOS app after 30 days, and 10 built-in live classroom hours a month; Zoom or YouTube Live are unlimited.
+4. **Room for a second teacher** Yearly Growth has 5 team seats, owner included, so an economics teacher and others get Editor logins. You also get your own Android app, your own iOS app after 30 days, and 10 built-in live classroom hours a month; Zoom or YouTube Live are unlimited.
 
 ## The maths at your size
 
@@ -61,7 +61,7 @@ Export ranks and attendance as CSV and share them at parent meetings or on Whats
 
 **What if I add a third subject teacher?**
 
-Yearly Growth has 3 seats, owner included. For more, yearly Pro has 5, and monthly plans have 5, 10 or 20.
+Yearly Growth has 5 seats, owner included, so you can add up to four teachers. Pro has 7, and seats are the same on yearly and monthly billing.
 
 ## Asked in other ways
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

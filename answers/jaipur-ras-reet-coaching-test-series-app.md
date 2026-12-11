@@ -8,11 +8,11 @@ Short answer
 
 Take AllCoaching on the **monthly Starter plan: ₹3,999 a month at 0% commission**. Run RAS and REET as separate test series on your own website and Android app, with timed mocks, rank, percentile and solutions, and keep 100% of each sale before gateway charges. At ₹8 lakh of yearly sales (illustrative) the platform costs ₹47,988 before GST. If your yearly sales stay under about ₹4.7 lakh, yearly Growth costs less.
 
-Pick **Monthly Starter** ₹3,999 a month · 0% · 5 seats
+Pick **Monthly Starter** ₹3,999 a month · 0% · 3 seats
 
 Cost at ₹8 lakh of sales **₹47,988 a year** Illustrative, before GST
 
-Sales under ~₹4.7 lakh **Yearly Growth** ₹12,999 a year + 7.5% · 3 seats
+Sales under ~₹4.7 lakh **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -34,7 +34,7 @@ An early-bird coupon for a new series: percent or flat off, one course or all, w
 
 ## The maths at your size
 
-| Your yearly sales | Yearly Growth (7.5%) · 3 seats | Yearly Pro (5%) · 5 seats | Monthly Starter (0%) · 5 seats |
+| Your yearly sales | Yearly Growth (7.5%) · 5 seats | Yearly Pro (5%) · 7 seats | Monthly Starter (0%) · 3 seats |
 | --- | --- | --- | --- |
 | ₹3 lakh | ₹35,499 | ₹39,999 | ₹47,988 |
 | ₹5 lakh | ₹50,499 | ₹49,999 | ₹47,988 |
@@ -61,7 +61,7 @@ Yes. Questions, options and solutions can be in Hindi (Devanagari) or English. I
 
 **Should we take a yearly plan to save in slow months?**
 
-Decide from your real yearly sales: under about ₹4.7 lakh, yearly Growth costs less; above it, monthly Starter. To move from monthly to yearly, stop autopay first, then choose yearly.
+Decide from your real yearly sales: under about ₹2.4 lakh, yearly Starter costs least; from there to about ₹4.7 lakh, yearly Growth; above it, monthly Starter. To move from monthly to yearly, stop autopay first, then choose yearly.
 
 ## Asked in other ways
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

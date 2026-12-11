@@ -6,13 +6,13 @@ Source: https://allcoaching.in/answers/patna-ssc-railway-coaching-offline-to-onl
 
 Short answer
 
-Use AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**, which gives the owner and two teachers their own logins. Run each offline batch as an online batch with live classes on YouTube Live or Zoom, recordings, attendance and computer-based mocks like the real SSC and RRB exams. At ₹3 lakh of online sales in the first year (illustrative) the platform costs ₹35,499 before GST. Fees you collect in cash at the centre stay outside the platform.
+Use AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**, with 5 seats: the owner and two teachers each get their own login, with two to spare. Run each offline batch as an online batch with live classes on YouTube Live or Zoom, recordings, attendance and computer-based mocks like the real SSC and RRB exams. At ₹3 lakh of online sales in the first year (illustrative) the platform costs ₹35,499 before GST; under about ₹2.4 lakh, yearly Starter (3 seats, no iOS app) costs less. Fees you collect in cash at the centre stay outside the platform.
 
-Pick **Yearly Growth** ₹12,999 a year + 7.5% · 3 seats
+Pick **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Cost at ₹3 lakh online **₹35,499 a year** Illustrative, before GST
 
-Move up when **Online sales pass ~₹4.7 lakh** Monthly Starter (0%, 5 seats) then costs less
+Move up when **Online sales pass ~₹4.7 lakh** Monthly Starter (0%, 3 seats) then costs less
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -30,16 +30,16 @@ Live classes for each batch, in the built-in classroom, on YouTube Live or on Zo
 1. **Offline students move in one go** Bulk-import your current batch lists from Excel or a Google Sheet, then add each student to the right online batch. No one has to sign up from scratch.
 2. **Mocks that feel like the exam** SSC exams (Staff Selection Commission) and RRB exams (Railway Recruitment Boards) are computer-based. Students practise the same way: timed mocks with negative marking, auto-submit, rank, percentile and solutions, in Hindi or English, set to the current official notice.
 3. **Batches, attendance and fees** Batches with a timetable and attendance, automatic fee reminders and access expiry, and CSV exports of attendance and transactions for your accounts.
-4. **Three logins on one plan** Yearly Growth has 3 team seats: the owner as Owner and two teachers as Editors, each uploading their own classes, notes and tests.
+4. **Logins for the whole team** Yearly Growth has 5 team seats: the owner as Owner and two teachers as Editors, each uploading their own classes, notes and tests, with two seats spare for a new teacher or an office helper.
 
 ## The maths at your size
 
-| Your yearly sales | Yearly Growth · 3 seats | Yearly Pro · 5 seats | Monthly Starter (0%) · 5 seats |
-| --- | --- | --- | --- |
-| ₹1.5 lakh | ₹24,249 | ₹32,499 | ₹47,988 |
-| ₹3 lakh (illustrative) | ₹35,499 | ₹39,999 | ₹47,988 |
-| ₹6 lakh | ₹57,999 | ₹54,999 | ₹47,988 |
-| ₹10 lakh | ₹87,999 | ₹74,999 | ₹47,988 |
+| Your yearly sales | Yearly Starter · 3 seats | Yearly Growth · 5 seats | Yearly Pro · 7 seats | Monthly Starter (0%) · 3 seats |
+| --- | --- | --- | --- | --- |
+| ₹1.5 lakh | ₹21,999 | ₹24,249 | ₹32,499 | ₹47,988 |
+| ₹3 lakh (illustrative) | ₹36,999 | ₹35,499 | ₹39,999 | ₹47,988 |
+| ₹6 lakh | ₹66,999 | ₹57,999 | ₹54,999 | ₹47,988 |
+| ₹10 lakh | ₹1,06,999 | ₹87,999 | ₹74,999 | ₹47,988 |
 
 ## Follow-up questions
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

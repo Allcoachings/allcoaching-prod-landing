@@ -29,7 +29,7 @@ What your students see: your academy's name on the home screen, the course page 
 
 1. **Your students already know you** You do not need discovery; you need checkout and delivery. Students pay on your own website by UPI or card through Razorpay checkout, and payouts reach your bank on Razorpay's settlement cycle, usually T+2 days, with instant settlement available.
 2. **Your YouTube videos keep working** Every plan plays unlimited YouTube video inside your branded player. Paid lessons go on the DRM-protected player with each student's name as a watermark, so a shared link is not a free copy.
-3. **One teacher needs one seat** Yearly Starter has 1 team seat, 512 GB of video storage, 1080p and 5 hours a month of built-in live classroom. Unlimited live classes on YouTube Live or Zoom are on every plan.
+3. **Room for a helper later** Yearly Starter has 3 team seats (yours included), 512 GB of video storage, 1080p and 5 hours a month of built-in live classroom. Unlimited live classes on YouTube Live or Zoom are on every plan.
 4. **A small fixed cost while you are small** Below about ₹2.4 lakh of yearly sales, yearly Starter costs least. Above that, yearly Growth does; above about ₹4.7 lakh, monthly Starter at 0% commission costs least.
 
 ## The maths at your size
@@ -93,4 +93,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 - [Another situation We are a JEE coaching with 5 teachers. Which platform should we use to sell an online test series with rank and percentile?](https://allcoaching.in/answers/jee-institute-5-teachers-test-series-platform)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 4 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

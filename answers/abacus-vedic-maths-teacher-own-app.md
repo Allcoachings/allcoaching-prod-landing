@@ -8,11 +8,11 @@ Short answer
 
 Take AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**. Kids practise short timed drills with random question order and a leaderboard in your own Android app, and parents pay each month by UPI or card with automatic fee reminders. At 35 children paying ₹800 a month (₹3.36 lakh a year, illustrative) it costs ₹38,199 before GST, with your own iOS app after 30 days. If you still teach under a franchise, check your franchise agreement before you start under your own name.
 
-Pick **Yearly Growth** ₹12,999 a year + 7.5% · 3 seats
+Pick **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Cost at ₹3.36 lakh of fees **₹38,199 a year** Illustrative, before GST
 
-Fees under ~₹2.4 lakh **Yearly Starter** ₹6,999 a year + 10% · 1 seat · no iOS
+Fees under ~₹2.4 lakh **Yearly Starter** ₹6,999 a year + 10% · 3 seats · no iOS
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -30,11 +30,11 @@ A practice drill in the studio: set the time, marks, attempts and whether studen
 1. **Daily practice as short drills** Make each drill a short test with a timer and auto-submit, unlimited attempts and random question order, so a child can repeat it and get the sums in a new order. Rank, percentile and a leaderboard show where the child stands in the batch.
 2. **Monthly fees without chasing** Set each course's access to one month. Automatic fee reminders go out before it ends, access closes until the fee is paid, and parents pay by UPI or card. Payouts follow Razorpay settlement, usually T+2 days.
 3. **Levels as courses, with certificates** Make each level its own course. When a child completes it, a completion certificate with your logo and the child's name is issued automatically, with a unique ID. It is your academy's completion proof, not a franchise level certificate or an accredited qualification.
-4. **Your name on the app, iPhone too** Yearly Growth gives your own Android app on your own Play Console, your own iOS app after 30 days for parents on iPhones, and 3 logins for you and two helpers. Teach live on Zoom or YouTube Live, unlimited, or in the built-in classroom (10 hours a month).
+4. **Your name on the app, iPhone too** Yearly Growth gives your own Android app on your own Play Console, your own iOS app after 30 days for parents on iPhones, and 5 logins for you and up to four helpers. Teach live on Zoom or YouTube Live, unlimited, or in the built-in classroom (10 hours a month).
 
 ## The maths at your size
 
-| Your yearly fees | Yearly Starter (10%) · 1 seat | Yearly Growth (7.5%) · 3 seats · iOS | Monthly Starter (0%) · 5 seats |
+| Your yearly fees | Yearly Starter (10%) · 3 seats | Yearly Growth (7.5%) · 5 seats · iOS | Monthly Starter (0%) · 3 seats |
 | --- | --- | --- | --- |
 | ₹1.5 lakh | ₹21,999 | ₹24,249 | ₹47,988 |
 | ₹3.36 lakh (35 × ₹800 a month) | ₹40,599 | ₹38,199 | ₹47,988 |
@@ -60,7 +60,7 @@ Yes. Run unlimited live classes on Zoom or YouTube Live, or use the built-in cla
 
 **I am starting with only a few children. Which plan then?**
 
-Below about ₹2.4 lakh of yearly fees, yearly Starter at ₹6,999 a year plus 10% per sale costs less. It has one login and no iOS app. You can upgrade any time, with the unused value of your plan credited.
+Below about ₹2.4 lakh of yearly fees, yearly Starter at ₹6,999 a year plus 10% per sale costs less. It has 3 logins and no iOS app. You can upgrade any time, with the unused value of your plan credited.
 
 ## Asked in other ways
 
@@ -87,4 +87,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

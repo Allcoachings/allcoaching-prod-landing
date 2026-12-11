@@ -47,7 +47,7 @@ This file is the always-load core. Detail lives in `references/` — open the on
 | storage / streaming per month · quality | 512 GB / 512 GB · 1080p | 1 TB / 1 TB · 1080p | 3 TB / 3 TB · 4K |
 | built-in live classroom | 5 h/mo | 10 h/mo | 15 h/mo |
 | own iOS app | no | **yes, after 30 days** | **yes, after 30 days** |
-| team seats (yearly; monthly is 5 · 10 · 20, per `x_plans.py`) · ready-made landing pages | 1 · any 6 | 3 · any 12 | 5 · all 16 |
+| team seats (owner included; same on yearly and monthly, per `x_plans.py`) · ready-made landing pages | 3 · any 6 | 5 · any 12 | 7 · all 16 |
 
 **Every plan:** own Android app · storage can be extended · yearly platform fee is plus GST · gateway charges separate, payouts on Razorpay settlement (usually T+2, instant available) · no sales limit · no setup fee · unlimited YouTube video (branded player) · unlimited live classes on YouTube Live or Zoom · unlimited courses, tests, students · DRM and watermarking · free `<handle>.allcoaching.in` + own domain · page builder (up to 100 pages) · blog (up to 300 posts) · premium themes free for the first 2 months · plugins (YouTube, Zoom, WhatsApp, GA, Meta Pixel, Tag Manager, Play Console, App Store Connect) · coupons and lead forms · automatic payouts · marketplace listing. Prices **exclude 18% GST**; payment-gateway charges on student payments are separate.
 

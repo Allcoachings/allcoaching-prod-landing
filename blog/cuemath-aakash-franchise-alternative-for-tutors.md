@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/cuemath-aakash-franchise-alternative-for-tutors · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -227,7 +227,7 @@ Tests are the product. Plan your own test series and study material in your own 
 
 ### Centre with several teachers
 
-Look for separate teacher logins and batch ownership so the whole team moves together. AllCoaching gives team logins with roles on every monthly plan (yearly Starter has one seat); see [running a multi-teacher coaching platform](https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share).
+Look for separate teacher logins and batch ownership so the whole team moves together. AllCoaching gives team logins with roles on every plan (3 seats on Starter, 5 on Growth and 7 on Pro, yearly or monthly); see [running a multi-teacher coaching platform](https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share).
 
 ### Tutor still mid-agreement
 

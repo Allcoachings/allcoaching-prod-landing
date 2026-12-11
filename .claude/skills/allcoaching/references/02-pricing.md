@@ -14,7 +14,7 @@ Two ways to pay, same three plans. 7-day free trial on every plan, **no card nee
 | Video storage / streaming a month | 512 GB / 512 GB | 1 TB / 1 TB | 2 TB / 2 TB |
 | Video quality | 1080p | 1080p | 4K |
 | Built-in live classroom | 20 h/month | 50 h/month | 90 h/month |
-| Team seats | 5 | 10 | 20 |
+| Team seats | 3 | 5 | 7 |
 | Ready-made landing pages | any 6 | any 12 | all 16 |
 | Premium themes | none included (Classic free; premium ₹10,000 each, one-time) | same | same |
 | Own Android app | yes | yes | yes |
@@ -28,7 +28,7 @@ Two ways to pay, same three plans. 7-day free trial on every plan, **no card nee
 | Video storage / streaming a month | 512 GB / 512 GB | 1 TB / 1 TB | 3 TB / 3 TB |
 | Video quality | 1080p | 1080p | 4K |
 | Built-in live classroom | 5 h/month | 10 h/month | 15 h/month |
-| Team seats | 1 | 3 | 5 |
+| Team seats | 3 | 5 | 7 |
 | Ready-made landing pages | any 6 | any 12 | all 16 |
 | Premium themes | none included (Classic free; premium ₹10,000 each, one-time) | same | same |
 | Own Android app | yes | yes | yes |
@@ -62,7 +62,7 @@ Total yearly platform cost by yearly sales:
 | ₹6 lakh | ₹66,999 | ₹57,999 | ₹54,999 | ₹47,988 | ₹71,988 | ₹95,988 |
 | ₹10 lakh | ₹1,06,999 | ₹87,999 | ₹74,999 | ₹47,988 | ₹71,988 | ₹95,988 |
 | ₹20 lakh | ₹2,06,999 | ₹1,62,999 | ₹1,24,999 | ₹47,988 | ₹71,988 | ₹95,988 |
-Plans differ in storage, live hours, seats and iOS, so recommend by **needs first, then cost**: a solo educator starting out → yearly Starter; growing past ~₹4–5 lakh a year → a monthly plan (0%, keep 100%); needs iOS + 4K + bigger team → Pro (monthly if sales are high, yearly if lower). Always label such tables "illustrative".
+Plans differ in storage, live hours, seats and iOS, so recommend by **needs first, then cost**. Seats are the same on yearly and monthly (3 / 5 / 7, owner included), so seats never decide yearly vs monthly; more than 7 logins → ask the owner, never promise extra seats. a solo educator starting out → yearly Starter; growing past ~₹4–5 lakh a year → a monthly plan (0%, keep 100%); needs iOS + 4K + bigger team → Pro (monthly if sales are high, yearly if lower). Always label such tables "illustrative".
 
 ## Where each plan is bought
 - **Studio** (studio.allcoaching.in): all six plans; monthly via Razorpay autopay mandate.

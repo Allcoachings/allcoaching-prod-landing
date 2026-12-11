@@ -40,7 +40,7 @@
     "<b>Your mocks must copy GATE's exact screen.</b> The tests have a timer, question palette and negative marking; check numerical-answer and multiple-select questions and any calculator need in the free trial before you promise an identical GATE interface.",
     "<b>You want students handed to you.</b> Buyers come from your YouTube, Telegram and college contacts; the marketplace listing is only an extra channel.",
     "<b>You sell one PDF a year.</b> A UPI link is enough for that.",
-    "<b>You plan to hire teachers soon.</b> Yearly Starter has one login; with a team, look at yearly Growth (3 seats) or a monthly plan (5 or more)."
+    "<b>You plan to hire more than two teachers soon.</b> Yearly Starter has 3 logins, owner included; for a bigger team, look at Growth (5 seats) or Pro (7 seats)."
   ],
   "figure": {
     "src": "/assets/blog/_library/student-tests.webp",
@@ -61,8 +61,8 @@
       "Each attempt gets section-wise and topic-wise analysis, and you can export ranks as CSV for a toppers list."
     ],
     [
-      "One login is enough alone",
-      "Yearly Starter has one seat, 512 GB of video storage and 5 hours a month of built-in live classroom for doubt sessions. Your own Android app is included; publish it on your own Play Console when you are ready."
+      "Room to add a helper",
+      "Yearly Starter has 3 seats, owner included, 512 GB of video storage and 5 hours a month of built-in live classroom for doubt sessions. Your own Android app is included; publish it on your own Play Console when you are ready."
     ]
   ],
   "maths": {
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

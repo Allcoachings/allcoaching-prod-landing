@@ -23,7 +23,7 @@
     [
       "Pick",
       "Yearly Growth",
-      "₹12,999 a year + 7.5% · 3 seats"
+      "₹12,999 a year + 7.5% · 5 seats"
     ],
     [
       "Cost at ₹3.5 lakh of sales",
@@ -33,7 +33,7 @@
     [
       "Sales above ~₹4.7 lakh",
       "Monthly Starter",
-      "₹3,999 a month · 0% · 5 seats"
+      "₹3,999 a month · 0% · 3 seats"
     ]
   ],
   "not_fit": [
@@ -58,54 +58,54 @@
     ],
     [
       "Two people, two logins",
-      "Yearly Growth has 3 seats: you as Owner and your teacher as Editor, with one to spare. Billing and payouts stay with you."
+      "Yearly Growth has 5 seats: you as Owner and your teacher as Editor, with three to spare. Billing and payouts stay with you."
     ],
     [
       "Lowest cost at your size",
-      "Under about ₹4.7 lakh of yearly sales, yearly Growth costs less than yearly Pro or monthly Starter, and it includes 1 TB of video storage and your own iOS app after 30 days."
+      "From about ₹2.4 lakh to ₹4.7 lakh of yearly sales, yearly Growth costs less than any other plan, and it includes 1 TB of video storage and your own iOS app after 30 days."
     ]
   ],
   "maths": {
     "h2": "The maths at your size",
     "head": [
       "Your yearly sales",
-      "Yearly Growth (7.5%) · 3 seats",
-      "Yearly Pro (5%) · 5 seats",
-      "Monthly Starter (0%) · 5 seats"
+      "Yearly Starter (10%) · 3 seats",
+      "Yearly Growth (7.5%) · 5 seats",
+      "Monthly Starter (0%) · 3 seats"
     ],
     "rows": [
       [
         "₹1.5 lakh",
+        "₹21,999",
         "₹24,249",
-        "₹32,499",
         "₹47,988"
       ],
       [
         "₹3.5 lakh (illustrative)",
+        "₹41,999",
         "₹39,249",
-        "₹42,499",
         "₹47,988"
       ],
       [
         "₹5 lakh",
+        "₹56,999",
         "₹50,499",
-        "₹49,999",
         "₹47,988"
       ],
       [
         "₹8 lakh",
+        "₹86,999",
         "₹72,999",
-        "₹64,999",
         "₹47,988"
       ]
     ],
     "best": [
       1,
-      1,
+      2,
       3,
       3
     ],
-    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 350 students × ₹999 ≈ ₹3.5 lakh). Yearly Starter has 1 seat, so it cannot seat two people. Monthly Starter has no iOS app. Lowest cost in blue."
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 350 students × ₹999 ≈ ₹3.5 lakh). Every plan seats both of you: Starter has 3 seats and Growth 5, on yearly and monthly billing alike. Starter plans have no iOS app. Lowest cost in blue."
   },
   "followups": [
     [
@@ -126,7 +126,7 @@
     ],
     [
       "What if sales pass ₹4.7 lakh?",
-      "Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges."
+      "Monthly Starter (₹3,999 a month, 0%, 3 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges."
     ]
   ],
   "variants": [
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

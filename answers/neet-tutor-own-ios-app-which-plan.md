@@ -26,7 +26,7 @@ The iOS column: no on Starter, after 30 days on Growth and Pro, on both monthly 
 
 ## Why this pick
 
-1. **Growth is the lowest plan with iOS** Yearly Growth includes your own iOS app after 30 days on the plan, plus the Android app, 3 team seats and 1 TB of video storage.
+1. **Growth is the lowest plan with iOS** Yearly Growth includes your own iOS app after 30 days on the plan, plus the Android app, 5 team seats and 1 TB of video storage.
 2. **The app is yours** It is published on your own App Store Connect and Google Play Console accounts, in your academy's name. Apple reviews every app, so approval is Apple's decision.
 3. **iPhone students are not stuck meanwhile** Your website works in the iPhone browser from day one, with the same courses, tests and checkout.
 4. **Cost grows slowly with sales** Past about ₹4.8 lakh of yearly sales, yearly Pro costs less than Growth; past about ₹9.4 lakh, monthly Growth at 0% commission does.
@@ -87,4 +87,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 4 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

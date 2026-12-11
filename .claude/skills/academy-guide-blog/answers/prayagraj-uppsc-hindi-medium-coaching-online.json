@@ -18,22 +18,22 @@
     "Hindi medium",
     "Students mostly on Android phones"
   ],
-  "short_answer": "Take AllCoaching on the <b>yearly Pro plan: ₹24,999 a year plus a 5% fee per sale</b>, which seats the owner and four teachers. Sell Hindi-medium GS courses and a prelims test series from your own website and Android app, with mains notes as watermarked PDFs. At ₹4 lakh of yearly sales (illustrative) the platform costs ₹44,999 before GST. AllCoaching is software for your own academy; it does not run a coaching in Prayagraj or send you students.",
+  "short_answer": "Take AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>, whose 5 seats cover the owner and four teachers. Sell Hindi-medium GS courses and a prelims test series from your own website and Android app, with mains notes as watermarked PDFs. At ₹4 lakh of yearly sales (illustrative) the platform costs ₹42,999 before GST. AllCoaching is software for your own academy; it does not run a coaching in Prayagraj or send you students.",
   "pick": [
     [
       "Pick",
-      "Yearly Pro",
-      "₹24,999 a year + 5% · 5 seats"
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% · 5 seats"
     ],
     [
       "Cost at ₹4 lakh of sales",
-      "₹44,999 a year",
+      "₹42,999 a year",
       "Illustrative, before GST"
     ],
     [
-      "Sales above ~₹4.6 lakh",
-      "Monthly Starter",
-      "₹3,999 a month · 0% · 5 seats"
+      "Sales above ~₹4.8 lakh",
+      "Yearly Pro",
+      "₹24,999 a year + 5% · 7 seats"
     ]
   ],
   "not_fit": [
@@ -58,44 +58,44 @@
     ],
     [
       "Five people, five logins",
-      "Yearly Pro has 5 seats: the owner and four teachers, each uploading their own subject, with roles that keep reports and settings with the owner."
+      "Yearly Growth has 5 seats: the owner and four teachers, each uploading their own subject, with roles that keep reports and settings with the owner. If a sixth teacher joins, yearly Pro has 7 seats."
     ],
     [
       "Lowest cost at your size",
-      "Under about ₹4.6 lakh of yearly sales, yearly Pro costs less than any monthly plan that seats five, and still includes your own iOS app after 30 days and 3 TB of video storage."
+      "Under about ₹4.8 lakh of yearly sales, yearly Growth costs less than yearly Pro or any monthly plan that seats five, and still includes your own iOS app after 30 days and 1 TB of video storage."
     ]
   ],
   "maths": {
     "h2": "The maths at your size",
     "head": [
       "Your yearly sales",
-      "Yearly Pro (5%) · 5 seats",
-      "Monthly Starter (0%) · 5 seats",
-      "Monthly Growth (0%) · 10 seats"
+      "Yearly Growth (7.5%) · 5 seats",
+      "Yearly Pro (5%) · 7 seats",
+      "Monthly Growth (0%) · 5 seats"
     ],
     "rows": [
       [
         "₹2 lakh",
+        "₹27,999",
         "₹34,999",
-        "₹47,988",
         "₹71,988"
       ],
       [
         "₹4 lakh (illustrative)",
+        "₹42,999",
         "₹44,999",
-        "₹47,988",
         "₹71,988"
       ],
       [
         "₹6 lakh",
+        "₹57,999",
         "₹54,999",
-        "₹47,988",
         "₹71,988"
       ],
       [
         "₹10 lakh",
+        "₹87,999",
         "₹74,999",
-        "₹47,988",
         "₹71,988"
       ]
     ],
@@ -103,9 +103,9 @@
       1,
       1,
       2,
-      2
+      3
     ],
-    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 400 students × ₹999 ≈ ₹4 lakh). Yearly Starter (1 seat) and yearly Growth (3 seats) cannot seat five people. Lowest cost in blue."
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 400 students × ₹999 ≈ ₹4 lakh). Seats include the Owner and are the same on yearly and monthly plans; yearly and monthly Starter (3 seats) cannot seat five people. Lowest cost in blue."
   },
   "followups": [
     [
@@ -122,11 +122,11 @@
     ],
     [
       "Do students get an app in our name?",
-      "Yes. Your Android app goes on your own Google Play Console (US$25 once to Google). On Pro, your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple)."
+      "Yes. Your Android app goes on your own Google Play Console (US$25 once to Google). On Growth, your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple)."
     ],
     [
-      "What if sales pass ₹4.6 lakh?",
-      "Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges."
+      "What if sales pass ₹4.8 lakh?",
+      "Yearly Pro (₹24,999 a year + 5%, 7 seats) then costs less, and above about ₹9.4 lakh monthly Growth (₹5,999 a month, 0%, 5 seats) does. You can upgrade any time and the unused value is credited; to move to a monthly plan, talk to support at renewal."
     ]
   ],
   "variants": [
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

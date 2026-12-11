@@ -23,7 +23,7 @@
     [
       "Pick",
       "Yearly Growth",
-      "₹12,999 a year + 7.5% · 3 seats"
+      "₹12,999 a year + 7.5% · 5 seats"
     ],
     [
       "Cost at ₹3.36 lakh of fees",
@@ -33,7 +33,7 @@
     [
       "Fees under ~₹2.4 lakh",
       "Yearly Starter",
-      "₹6,999 a year + 10% · 1 seat · no iOS"
+      "₹6,999 a year + 10% · 3 seats · no iOS"
     ]
   ],
   "not_fit": [
@@ -62,16 +62,16 @@
     ],
     [
       "Your name on the app, iPhone too",
-      "Yearly Growth gives your own Android app on your own Play Console, your own iOS app after 30 days for parents on iPhones, and 3 logins for you and two helpers. Teach live on Zoom or YouTube Live, unlimited, or in the built-in classroom (10 hours a month)."
+      "Yearly Growth gives your own Android app on your own Play Console, your own iOS app after 30 days for parents on iPhones, and 5 logins for you and up to four helpers. Teach live on Zoom or YouTube Live, unlimited, or in the built-in classroom (10 hours a month)."
     ]
   ],
   "maths": {
     "h2": "The maths at your size",
     "head": [
       "Your yearly fees",
-      "Yearly Starter (10%) · 1 seat",
-      "Yearly Growth (7.5%) · 3 seats · iOS",
-      "Monthly Starter (0%) · 5 seats"
+      "Yearly Starter (10%) · 3 seats",
+      "Yearly Growth (7.5%) · 5 seats · iOS",
+      "Monthly Starter (0%) · 3 seats"
     ],
     "rows": [
       [
@@ -119,7 +119,7 @@
     ],
     [
       "I am starting with only a few children. Which plan then?",
-      "Below about ₹2.4 lakh of yearly fees, yearly Starter at ₹6,999 a year plus 10% per sale costs less. It has one login and no iOS app. You can upgrade any time, with the unused value of your plan credited."
+      "Below about ₹2.4 lakh of yearly fees, yearly Starter at ₹6,999 a year plus 10% per sale costs less. It has 3 logins and no iOS app. You can upgrade any time, with the unused value of your plan credited."
     ]
   ],
   "variants": [
@@ -155,5 +155,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

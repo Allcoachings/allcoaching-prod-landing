@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/yearly-vs-monthly-lms-plan-for-coaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 25 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 25 min read
 
 **On this page**
 
@@ -25,7 +25,7 @@ This guide gives you the method, not just our answer: how the two models charge 
 - **No iOS app needed:** Starter yearly under about ₹20,000 a month, Growth yearly from about ₹20,000 to ₹39,000, Starter monthly above about ₹39,000.
 - **Own iOS app needed:** Growth yearly under about ₹40,000 a month, Pro yearly from about ₹40,000 to ₹78,000, Growth monthly above about ₹78,000.
 - **GST does not move the line:** 18% is added to the plan price on both billings and to the yearly platform fee, so both sides rise together. Gateway charges apply on every plan.
-- **Plans differ beyond price:** monthly plans have more built-in live-room hours (20, 50, 90 against 5, 10, 15) and more team seats (5, 10, 20 against 1, 3, 5). Check needs first, then cost.
+- **Plans differ beyond price:** monthly plans have more built-in live-room hours (20, 50, 90 against 5, 10, 15); team seats are the same on both (3, 5, 7). Check needs first, then cost.
 - **Cash flow can overrule the total:** yearly is one payment up front; monthly is a larger total in twelve debits that you can stop any month. Every plan starts with a 7-day free trial, no card needed.
 
 ## Yearly with a fee or monthly at 0%: the answer at ₹30,000 a month
@@ -156,21 +156,21 @@ Exam educators rarely sell evenly. If you sell ₹1.2 lakh in each of two admiss
 
 ## What else differs between yearly and monthly plans?
 
-Yearly and monthly are not the same plan with a different bill: monthly plans include more built-in live-room hours and more team seats, Pro yearly has more storage than Pro monthly, and iOS and 4K depend on the tier. Check these before the price, because a plan that is ₹7,989 lower but one team seat short is not the lower-cost plan for you.
+Yearly and monthly are not the same plan with a different bill: monthly plans include more built-in live-room hours, Pro yearly has more storage than Pro monthly, and team seats, iOS and 4K depend on the tier, not the billing. Check these before the price, because a plan that is ₹7,989 lower but one team seat short is not the lower-cost plan for you.
 
 Bold cells differ between yearly and monthly of the same tier.
 
 | Plan | Price | Fee | Video hosting | Live room h/mo | Seats | iOS |
 | --- | --- | --- | --- | --- | --- | --- |
-| Starter yearly | ₹6,999/yr | 10% | 512 GB | 5 | 1 | No |
-| Starter monthly | ₹3,999/mo | 0% | 512 GB | 20 | 5 | No |
-| Growth yearly | ₹12,999/yr | 7.5% | 1 TB | 10 | 3 | Yes |
-| Growth monthly | ₹5,999/mo | 0% | 1 TB | 50 | 10 | Yes |
-| Pro yearly | ₹24,999/yr | 5% | 3 TB | 15 | 5 | Yes |
-| Pro monthly | ₹7,999/mo | 0% | 2 TB | 90 | 20 | Yes |
+| Starter yearly | ₹6,999/yr | 10% | 512 GB | 5 | 3 | No |
+| Starter monthly | ₹3,999/mo | 0% | 512 GB | 20 | 3 | No |
+| Growth yearly | ₹12,999/yr | 7.5% | 1 TB | 10 | 5 | Yes |
+| Growth monthly | ₹5,999/mo | 0% | 1 TB | 50 | 5 | Yes |
+| Pro yearly | ₹24,999/yr | 5% | 3 TB | 15 | 7 | Yes |
+| Pro monthly | ₹7,999/mo | 0% | 2 TB | 90 | 7 | Yes |
 
 - **Built-in live room.** 5, 10 or 15 hours a month on yearly; 20, 50 or 90 on monthly. If you teach on YouTube Live or Zoom, this does not limit you: those are unlimited on every plan. It matters only if you teach daily inside the [built-in live room](https://allcoaching.in/features/live-classes).
-- **Team seats.** Starter yearly has 1 seat, so it suits a solo educator. An institute with four teachers and an admin needs 5 seats: Starter monthly or Pro yearly. See [team logins](https://allcoaching.in/features/team).
+- **Team seats.** 3 on Starter, 5 on Growth and 7 on Pro, the same on yearly and monthly, you included. An institute with four teachers and an admin needs 5 seats: Growth, on either billing. Above 7, ask AllCoaching first. See [team logins](https://allcoaching.in/features/team).
 - **Storage.** 512 GB, 1 TB and 3 TB on yearly; 512 GB, 1 TB and 2 TB on monthly. This is private video hosting; videos added from YouTube are unlimited on every plan, and storage can be extended on any plan.
 - **iOS and 4K.** Your own iOS app comes with Growth and Pro on either billing, after 30 days. 4K video is on Pro only.
 
@@ -331,7 +331,7 @@ Multiply the monthly price by 12, subtract the yearly price, and divide by the f
 
 **I am just starting my online coaching and sell less than ₹20,000 a month. Which LMS plan should I choose?**
 
-Starter yearly: ₹6,999 a year + 10% per sale. With low or uncertain sales, a small fixed price matters more than the percentage. It includes your own website and Android app, 512 GB of private video hosting and 1 team seat. Move to Growth yearly when your sales pass about ₹20,000 a month.
+Starter yearly: ₹6,999 a year + 10% per sale. With low or uncertain sales, a small fixed price matters more than the percentage. It includes your own website and Android app, 512 GB of private video hosting and 3 team seats. Move to Growth yearly when your sales pass about ₹20,000 a month.
 
 **Meri coaching ki sale ₹50,000 mahina hai aur mujhe iOS app nahi chahiye. Yearly plan lun ya monthly?**
 
@@ -355,7 +355,7 @@ Plan ka hisaab har renewal se pehle dobara lagaiye, apni studio ki asli sale ke 
 
 **Apart from the price, what is different between the yearly and monthly plans of an LMS like AllCoaching?**
 
-Monthly plans include more built-in live-room hours (20, 50 and 90 a month against 5, 10 and 15 on yearly) and more team seats (5, 10 and 20 against 1, 3 and 5). Pro yearly has 3 TB of private video hosting against 2 TB on Pro monthly. The iOS app (Growth and Pro, after 30 days) and 4K video (Pro) are the same on both billings.
+Monthly plans include more built-in live-room hours (20, 50 and 90 a month against 5, 10 and 15 on yearly). Team seats are the same on both: 3 on Starter, 5 on Growth and 7 on Pro. Pro yearly has 3 TB of private video hosting against 2 TB on Pro monthly. The iOS app (Growth and Pro, after 30 days) and 4K video (Pro) are the same on both billings.
 
 **When do I get my money on a yearly plan, and is the fee taken before the payout?**
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/is-an-lms-worth-it-with-30-to-50-students · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 22 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 22 min read
 
 **On this page**
 
@@ -186,7 +186,7 @@ AllCoaching is not the right fit if you need a permanently free plan, expect the
 
 ## What do you get on Starter yearly, and what do you not get?
 
-Starter yearly gives a small educator an academy website on their own domain, their own Android app, courses, PDF notes and test series, 512 GB of video storage, 5 hours a month in the built-in live classroom and one team seat, for ₹6,999 a year + 10% per sale, + 18% GST. It does not include an iOS app.
+Starter yearly gives a small educator an academy website on their own domain, their own Android app, courses, PDF notes and test series, 512 GB of video storage, 5 hours a month in the built-in live classroom and 3 team seats, for ₹6,999 a year + 10% per sale, + 18% GST. It does not include an iOS app.
 
 The Starter card from the studio's plan picker, set to Yearly, with what else holds on Starter beside it. Studio preview · sample data
 
@@ -195,7 +195,7 @@ We built this plan for exactly this size: one educator, one login, a small fixed
 - **Live classes** on YouTube Live or Zoom are unlimited on every plan; the 5 built-in classroom hours are separate.
 - **Video** from YouTube plays in your branded player without using storage; uploaded video counts against the 512 GB. Storage can be extended on any plan.
 - **The Android app** is published on your own Google Play Console account. Google requires new personal developer accounts to run a closed test with at least 12 testers for 14 days before going live, so start the account early.4 In a batch of 30 to 50 you already have your testers.
-- **One team seat** means one login. If a second teacher needs their own login, Growth yearly has three seats.
+- **3 team seats** means three logins, you included, so a second teacher or a helper can have their own login on Starter. If you need more than three, Growth yearly has five.
 - **No iOS app** on Starter. It comes on Growth and Pro, after 30 days on the plan, on your own App Store Connect account.
 
 Build your own academy. Try it free for 7 days.

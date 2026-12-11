@@ -8,7 +8,7 @@ Short answer
 
 Take AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**. It gives you and your assistant your own logins, your own Android app and, after 30 days, your own iOS app. Sell each attempt's lectures as a course with access that expires when you set, played in a DRM player with the student's name as a watermark. At ₹4 lakh of yearly online sales (illustrative) the platform costs ₹42,999 before GST.
 
-Pick **Yearly Growth** ₹12,999 a year + 7.5% · iOS · 3 seats
+Pick **Yearly Growth** ₹12,999 a year + 7.5% · iOS · 5 seats
 
 Cost at ₹4 lakh of sales **₹42,999 a year** Illustrative, before GST
 
@@ -29,7 +29,7 @@ Every lecture in one list, uploaded as a protected video and linked to its cours
 
 1. **One course per attempt** CA exams are conducted by ICAI (the Institute of Chartered Accountants of India) in attempts. Make each attempt its own course, with access that expires after it and automatic reminders, so last attempt's buyers do not carry over into the new batch.
 2. **Lectures stay protected** Lectures play in a DRM player with the student's name as a watermark, and PDFs carry the student's name on every page, with copy and print blocked in the app.
-3. **Two logins, one spare** Yearly Growth has 3 seats: you as Owner, your assistant as Editor uploading lectures and managing students, and one spare for a second faculty.
+3. **Two logins, three spare** Yearly Growth has 5 seats: you as Owner, your assistant as Editor uploading lectures and managing students, and three spare for more faculty.
 4. **iPhone and Android** Your Android app goes on your own Google Play Console (US$25 once). Your own iOS app follows after 30 days on Growth, on your own App Store Connect (US$99 a year to Apple).
 
 ## The maths at your size
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

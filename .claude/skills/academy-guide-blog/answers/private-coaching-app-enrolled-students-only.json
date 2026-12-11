@@ -18,22 +18,22 @@
     "Owner + 2 teachers need logins",
     "Fees collected at the centre"
   ],
-  "short_answer": "Take AllCoaching on the <b>yearly Growth plan: ₹12,999 a year</b>, which gives you and two teachers a login each. Bulk-import your enrolled students from Excel or a Google Sheet, add them to their batch courses, and use the access lock and crawl settings in Preferences to keep the academy closed to the public; check in the 7-day free trial exactly what a visitor who is not your student sees. With fees still paid at the centre there is no per-sale fee; if you teach alone, yearly Starter at ₹6,999 is enough.",
+  "short_answer": "Take AllCoaching on the <b>yearly Starter plan: ₹6,999 a year</b>, whose 3 seats give you and two teachers a login each. Bulk-import your enrolled students from Excel or a Google Sheet, add them to their batch courses, and use the access lock and crawl settings in Preferences to keep the academy closed to the public; check in the 7-day free trial exactly what a visitor who is not your student sees. With fees still paid at the centre there is no per-sale fee; if four or five people need a login, or students want an iPhone app, yearly Growth at ₹12,999 has 5 seats and your own iOS app after 30 days.",
   "pick": [
     [
       "Pick for 3 people",
-      "Yearly Growth",
-      "₹12,999 a year · 3 seats"
+      "Yearly Starter",
+      "₹6,999 a year · 3 seats"
     ],
     [
       "Cost with fees paid at the centre",
-      "₹12,999 a year",
+      "₹6,999 a year",
       "Before GST; no per-sale fee"
     ],
     [
       "Team size decides",
-      "Alone: Starter · 5: Pro",
-      "₹6,999 or ₹24,999 a year"
+      "4–5: Growth · 6–7: Pro",
+      "₹12,999 or ₹24,999 a year"
     ]
   ],
   "not_fit": [
@@ -62,55 +62,50 @@
     ],
     [
       "Batches, tests and notes in one app",
-      "Your own Android app on your own Play Console, with batches and attendance, tests with rank and percentile, notes and recordings in a DRM player with watermarks, and push notifications. Yearly Growth adds your own iOS app after 30 days."
+      "Your own Android app on your own Play Console, with batches and attendance, tests with rank and percentile, notes and recordings in a DRM player with watermarks, and push notifications. Starter has the Android app; yearly Growth adds your own iOS app after 30 days."
     ]
   ],
   "maths": {
     "h2": "Logins first, then cost",
     "head": [
       "People who need a login",
-      "Yearly Starter · 1 seat",
-      "Yearly Growth · 3 seats",
-      "Yearly Pro · 5 seats",
-      "Monthly Growth · 10 seats"
+      "Yearly Starter · 3 seats",
+      "Yearly Growth · 5 seats",
+      "Yearly Pro · 7 seats"
     ],
     "rows": [
       [
         "Just you",
         "₹6,999",
         "₹12,999",
-        "₹24,999",
-        "₹71,988"
+        "₹24,999"
       ],
       [
         "You + 2 teachers (you today)",
+        "₹6,999",
+        "₹12,999",
+        "₹24,999"
+      ],
+      [
+        "4 or 5 people",
         "Too few seats",
         "₹12,999",
-        "₹24,999",
-        "₹71,988"
+        "₹24,999"
       ],
       [
-        "You + 4 teachers",
+        "6 or 7 people",
         "Too few seats",
         "Too few seats",
-        "₹24,999",
-        "₹71,988"
-      ],
-      [
-        "6 to 10 people",
-        "Too few seats",
-        "Too few seats",
-        "Too few seats",
-        "₹71,988"
+        "₹24,999"
       ]
     ],
     "best": [
       1,
+      1,
       2,
-      3,
-      4
+      3
     ],
-    "caption": "Platform cost for a year when fees are paid at the centre (no sales through the academy checkout), before 18% GST. Monthly Starter also has 5 seats but costs ₹47,988 a year. If you start collecting fees through the app, the yearly per-sale fee applies. Lowest cost in blue."
+    "caption": "Platform cost for a year when fees are paid at the centre (no sales through the academy checkout), before 18% GST. Seats include the Owner and are the same on monthly plans, which cost more here (₹47,988, ₹71,988 or ₹95,988 a year); students never use a seat. Pro has 7 seats; if more people need their own login, ask AllCoaching before you choose. If you start collecting fees through the app, the yearly per-sale fee applies. Lowest cost in blue."
   },
   "followups": [
     [
@@ -127,11 +122,11 @@
     ],
     [
       "What if I collect fees through the app later?",
-      "Then the 7.5% per-sale fee applies on yearly Growth. Automatic fee reminders and access expiry come with it. Above about ₹4.7 lakh of fees a year through the app, monthly Starter at 0% (5 seats, no iOS app) costs less."
+      "Then the 10% per-sale fee applies on yearly Starter. Automatic fee reminders and access expiry come with it. Above about ₹2.4 lakh of fees a year through the app, yearly Growth (7.5%) costs less, and above about ₹4.7 lakh, monthly Starter at 0% (3 seats, no iOS app) does."
     ],
     [
-      "We have more than 5 teachers. Which plan then?",
-      "Monthly Growth at ₹5,999 a month has 10 seats and monthly Pro at ₹7,999 a month has 20, both with 0% commission and your own iOS app after 30 days."
+      "We have more than two teachers. Which plan then?",
+      "Seats include the owner and are the same on yearly and monthly plans: Starter has 3, Growth 5 and Pro 7. With fees paid at the centre, yearly Growth (₹12,999) or yearly Pro (₹24,999) costs least. If more than 7 people need their own login, ask AllCoaching at contact@allcoaching.in before you choose."
     ]
   ],
   "variants": [
@@ -167,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

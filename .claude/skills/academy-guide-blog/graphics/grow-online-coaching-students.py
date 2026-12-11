@@ -156,8 +156,8 @@ save('unit-economics', svg(W, H, b, 'Unit economics for online coaching ads: ad 
 W, H = 1220, 920
 b = headline(60, 100, ['A plan for *each stage*'], 54)
 b += lines(62, 150, ['Choose by needs first, then by cost'], 22)
-plans = [('50 → 150', '₹1.5–4.5 lakh a year', 'Yearly Starter', '₹6,999/yr + 10% per sale', ['3 team seats', '512 GB storage', 'Own Android + iOS app'], NAVY_TILE),
-         ('150 → 400', '₹4.5–12 lakh a year', 'Monthly Growth', '₹5,999/mo · 0% commission', ['5 team seats', '1 TB · 50 h live', 'Own Android app'], NAVY_TILE),
+plans = [('50 → 150', '₹1.5–4.5 lakh a year', 'Yearly Starter', '₹6,999/yr + 10% per sale', ['3 team seats', '512 GB storage', 'Own Android app'], NAVY_TILE),
+         ('150 → 400', '₹4.5–12 lakh a year', 'Monthly Growth', '₹5,999/mo · 0% commission', ['5 team seats', '1 TB · 50 h live', 'Own Android + iOS app'], NAVY_TILE),
          ('400 → 1,000', '₹12–30 lakh a year', 'Monthly Pro', '₹7,999/mo · 0% commission', ['7 team seats', '2 TB · 4K · 90 h live', 'Own Android + iOS app'], BLUE)]
 for i, (rng, sales, plan, price, feats, col) in enumerate(plans):
     y = 200 + i * 200

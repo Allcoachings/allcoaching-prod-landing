@@ -30,7 +30,7 @@ Contract first, academy second: build on the side only if your agreement allows 
 1. **Four clauses to find** Look for a non-compete (where and how long you may not teach), exclusivity (whether you may teach elsewhere now), content ownership (who owns lectures, notes and tests you made for them) and the notice period. If one is unclear, ask in writing. This is not legal advice.
 2. **Fresh material, your name** Your own academy should hold only content you made for it. Your teaching style and subject knowledge are yours; recordings made for a company may not be.
 3. **Start small on the side** Yearly Starter has the lowest fixed price: ₹6,999 a year plus 10% per sale, with your own domain, your own Android app on your own Play Console, test series and Razorpay checkout.
-4. **Grow into a bigger plan** Above about ₹2.4 lakh of yearly sales yearly Growth costs less and adds 3 seats and your own iOS app after 30 days. Above about ₹4.1 lakh, monthly Starter at 0% costs less than yearly Starter.
+4. **Grow into a bigger plan** Above about ₹2.4 lakh of yearly sales yearly Growth costs less and adds your own iOS app after 30 days and 5 seats instead of 3. Above about ₹4.1 lakh, monthly Starter at 0% costs less than yearly Starter.
 
 ## The maths once you start selling
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

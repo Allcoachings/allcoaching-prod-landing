@@ -18,12 +18,12 @@
     "Owner plus 2 teachers",
     "Students on low-cost Android phones"
   ],
-  "short_answer": "Use AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>, with 3 logins for you and your two teachers. You get your own Android app on your own Play Console and a website on your own domain, both in your coaching's name, and students short of phone space can study on the website in their browser. At 500 students paying ₹500 (₹2.5 lakh, illustrative) it costs ₹31,749 a year.",
+  "short_answer": "Use AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>, with 5 logins: one each for you and your two teachers, and two spare. You get your own Android app on your own Play Console and a website on your own domain, both in your coaching's name, and students short of phone space can study on the website in their browser. At 500 students paying ₹500 (₹2.5 lakh, illustrative) it costs ₹31,749 a year; under about ₹2.4 lakh, yearly Starter (3 logins, no iOS app) costs less.",
   "pick": [
     [
       "Pick",
       "Yearly Growth",
-      "₹12,999 a year + 7.5% · 3 logins"
+      "₹12,999 a year + 7.5% · 5 logins"
     ],
     [
       "Cost at ₹2.5 lakh of sales",
@@ -69,43 +69,43 @@
     "h2": "Plans with logins for three",
     "head": [
       "Your yearly sales",
-      "Yearly Growth (3 seats)",
-      "Yearly Pro (5 seats)",
-      "Monthly Starter (5 seats)"
+      "Yearly Starter (3 seats)",
+      "Yearly Growth (5 seats)",
+      "Monthly Starter (3 seats)"
     ],
     "rows": [
       [
         "₹1.5 lakh",
+        "₹21,999",
         "₹24,249",
-        "₹32,499",
         "₹47,988"
       ],
       [
         "₹2.5 lakh (illustrative)",
+        "₹31,999",
         "₹31,749",
-        "₹37,499",
         "₹47,988"
       ],
       [
         "₹4 lakh",
+        "₹46,999",
         "₹42,999",
-        "₹44,999",
         "₹47,988"
       ],
       [
         "₹6 lakh",
+        "₹66,999",
         "₹57,999",
-        "₹54,999",
         "₹47,988"
       ]
     ],
     "best": [
       1,
-      1,
-      1,
+      2,
+      2,
       3
     ],
-    "caption": "Total platform cost for a year, before 18% GST and payment-gateway charges. Sales figures are illustrative. Seats include the Owner; yearly Starter (1 seat) is left out because three people need a login. Lowest cost in blue."
+    "caption": "Total platform cost for a year, before 18% GST and payment-gateway charges. Sales figures are illustrative. Seats include the Owner and are the same on yearly and monthly billing, so every plan here seats three. Starter plans have no iOS app. Lowest cost in blue."
   },
   "followups": [
     [
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

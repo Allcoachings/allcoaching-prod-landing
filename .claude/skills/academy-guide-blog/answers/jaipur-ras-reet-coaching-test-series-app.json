@@ -23,7 +23,7 @@
     [
       "Pick",
       "Monthly Starter",
-      "₹3,999 a month · 0% · 5 seats"
+      "₹3,999 a month · 0% · 3 seats"
     ],
     [
       "Cost at ₹8 lakh of sales",
@@ -33,7 +33,7 @@
     [
       "Sales under ~₹4.7 lakh",
       "Yearly Growth",
-      "₹12,999 a year + 7.5% · 3 seats"
+      "₹12,999 a year + 7.5% · 5 seats"
     ]
   ],
   "not_fit": [
@@ -69,9 +69,9 @@
     "h2": "The maths at your size",
     "head": [
       "Your yearly sales",
-      "Yearly Growth (7.5%) · 3 seats",
-      "Yearly Pro (5%) · 5 seats",
-      "Monthly Starter (0%) · 5 seats"
+      "Yearly Growth (7.5%) · 5 seats",
+      "Yearly Pro (5%) · 7 seats",
+      "Monthly Starter (0%) · 3 seats"
     ],
     "rows": [
       [
@@ -105,7 +105,7 @@
       3,
       3
     ],
-    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example about 1,000 buyers × ₹799 ≈ ₹8 lakh). Yearly Starter has 1 seat, so two partners cannot both log in. Lowest cost in blue."
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example about 1,000 buyers × ₹799 ≈ ₹8 lakh). Every plan seats both partners: Starter has 3 seats, Growth 5 and Pro 7, on yearly and monthly billing alike. Under about ₹2.4 lakh, yearly Starter (₹6,999 + 10%) costs least. Lowest cost in blue."
   },
   "followups": [
     [
@@ -126,7 +126,7 @@
     ],
     [
       "Should we take a yearly plan to save in slow months?",
-      "Decide from your real yearly sales: under about ₹4.7 lakh, yearly Growth costs less; above it, monthly Starter. To move from monthly to yearly, stop autopay first, then choose yearly."
+      "Decide from your real yearly sales: under about ₹2.4 lakh, yearly Starter costs least; from there to about ₹4.7 lakh, yearly Growth; above it, monthly Starter. To move from monthly to yearly, stop autopay first, then choose yearly."
     ]
   ],
   "variants": [
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

@@ -18,29 +18,29 @@
     "About 500 paying students",
     "Mock tests and recorded classes"
   ],
-  "short_answer": "Take AllCoaching's <b>monthly Starter plan: ₹3,999 a month, 0% commission, 5 team seats</b>. You and your 3 teachers each get a login, and mock tests come with a timer, negative marking, rank and percentile, solutions and a leaderboard next to your recorded classes. At 500 students paying ₹1,200 (₹6 lakh a year, illustrative) the platform costs ₹47,988 a year; yearly Growth has only 3 seats, so it does not fit four people.",
+  "short_answer": "Take AllCoaching's <b>yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, with 7 team seats</b>. You and your 3 teachers each get a login, and mock tests come with a timer, negative marking, rank and percentile, solutions and a leaderboard next to your recorded classes. At 500 students paying ₹1,200 (₹6 lakh a year, illustrative) the platform costs ₹54,999 a year before GST; Starter has 3 seats, so it does not fit four people.",
   "pick": [
     [
       "Pick",
-      "Monthly Starter",
-      "₹3,999 a month · 0% commission"
-    ],
-    [
-      "Cost for a year",
-      "₹47,988",
-      "Before GST, at any sales level"
-    ],
-    [
-      "Under ~₹4.6 lakh of sales",
       "Yearly Pro",
-      "₹24,999 a year + 5% · 5 seats"
+      "₹24,999 a year + 5% · 7 seats"
+    ],
+    [
+      "Cost at ₹6 lakh of sales",
+      "₹54,999 a year",
+      "Illustrative, before GST"
+    ],
+    [
+      "Under ~₹4.8 lakh of sales",
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% · 5 seats"
     ]
   ],
   "not_fit": [
     "<b>You want ready-made SSC and bank question banks.</b> AllCoaching gives you the test engine; your teachers write their own questions or import them from Word or CSV. It does not sell question banks or generate questions with AI.",
-    "<b>Many of your students want an iPhone app.</b> Monthly Starter has no iOS app. Monthly Growth (₹5,999 a month) or yearly Pro add it after 30 days on the plan.",
+    "<b>Your sales pass about ₹9.4 lakh a year.</b> Then monthly Growth, ₹5,999 a month at 0% commission with 5 seats, costs less than yearly Pro.",
     "<b>You expect a marketplace to fill your batches.</b> Your students come from your own YouTube, Telegram and classroom; the marketplace listing is only an extra channel.",
-    "<b>Your sales stay under about ₹4.6 lakh a year.</b> Then yearly Pro, ₹24,999 plus 5% per sale, costs less and also has 5 seats."
+    "<b>Your sales stay under about ₹4.8 lakh a year.</b> Then yearly Growth, ₹12,999 plus 7.5% per sale, costs less and still has 5 seats for the four of you."
   ],
   "figure": {
     "src": "/assets/blog/_library/student-tests.webp",
@@ -50,7 +50,7 @@
   "why": [
     [
       "Four people, four logins",
-      "Give each teacher an Editor login and keep the Owner login yourself. Monthly Starter has 5 seats, so one is spare for an Analyst who checks sales."
+      "Give each teacher an Editor login and keep the Owner login yourself. Yearly Pro has 7 seats, so three are spare, for example for an Analyst who checks sales."
     ],
     [
       "Mock tests the way aspirants practise",
@@ -58,44 +58,44 @@
     ],
     [
       "Recorded classes in the same academy",
-      "Upload lectures within 512 GB of storage (extendable) or add YouTube videos in your branded player, with each student's name as a watermark."
+      "Upload lectures within 3 TB of video storage (extendable) or add YouTube videos in your branded player, with each student's name as a watermark."
     ],
     [
-      "A flat bill as enrolments grow",
-      "SSC and bank courses sell at low prices in volume. At 0% commission the bill stays ₹3,999 a month whether you sell 300 enrolments or 3,000."
+      "A low fee as enrolments grow",
+      "SSC and bank courses sell at low prices in volume. Yearly Pro takes 5% per sale, the lowest fee on a yearly plan, and includes your own iOS app after 30 days. If sales pass about ₹9.4 lakh a year, monthly Growth at 0% keeps the bill at ₹5,999 a month."
     ]
   ],
   "maths": {
     "h2": "Plans with enough seats for four",
     "head": [
       "Your yearly sales",
-      "Yearly Pro (5 seats)",
-      "Monthly Starter (5 seats)",
-      "Monthly Growth (10 seats)"
+      "Yearly Growth (5 seats)",
+      "Yearly Pro (7 seats)",
+      "Monthly Growth (5 seats)"
     ],
     "rows": [
       [
         "₹3 lakh",
+        "₹35,499",
         "₹39,999",
-        "₹47,988",
         "₹71,988"
       ],
       [
         "₹4 lakh",
+        "₹42,999",
         "₹44,999",
-        "₹47,988",
         "₹71,988"
       ],
       [
         "₹6 lakh (illustrative)",
+        "₹57,999",
         "₹54,999",
-        "₹47,988",
         "₹71,988"
       ],
       [
         "₹10 lakh",
+        "₹87,999",
         "₹74,999",
-        "₹47,988",
         "₹71,988"
       ]
     ],
@@ -103,9 +103,9 @@
       1,
       1,
       2,
-      2
+      3
     ],
-    "caption": "Total platform cost for a year: plan price plus any per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Seats include the Owner; yearly Starter (1 seat) and yearly Growth (3 seats) are left out because four people need a login. Lowest cost in blue."
+    "caption": "Total platform cost for a year: plan price plus any per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Seats include the Owner and are the same on yearly and monthly plans; students never use a seat. Yearly and monthly Starter (3 seats) are left out because four people need a login. Lowest cost in blue."
   },
   "followups": [
     [
@@ -126,7 +126,7 @@
     ],
     [
       "Can we change plans later?",
-      "Yes. You can upgrade any time and the unused paid value is credited. To move from monthly to yearly, stop autopay first, then choose a yearly plan."
+      "Yes. You can upgrade any time and the unused paid value is credited. To move from a yearly plan to a monthly one, talk to support at renewal."
     ]
   ],
   "variants": [
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

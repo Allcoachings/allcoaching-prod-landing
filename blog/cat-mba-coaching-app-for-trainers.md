@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/cat-mba-coaching-app-for-trainers · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -53,7 +53,7 @@ Question Often Asked
 
 ### I'm one trainer — how do I cover VARC, DILR and QA all at premium depth?
 
-You almost certainly should not, and the cap is your permission slip. The honest premium play for a solo trainer is to **anchor the cohort in your strongest section and structure the rest** — your DILR mastery live and personal, with the other sections carried by the mock series, recorded content and disciplined analysis frameworks. Aspirants buying mentorship are buying your judgement about their preparation as a whole, not three parallel subject lectures; a mock-analysis session naturally spans all sections because an attempt does. Alternatively, two trainers with complementary strengths can run one branded cohort together — team seats come on every plan (1, 3 or 5 on yearly, 5, 10 or 20 on monthly), and the split between colleagues stays your own arrangement. **What kills premium positioning is pretending to mass-produce depth everywhere; what sustains it is visible honesty about where yours lies.**
+You almost certainly should not, and the cap is your permission slip. The honest premium play for a solo trainer is to **anchor the cohort in your strongest section and structure the rest** — your DILR mastery live and personal, with the other sections carried by the mock series, recorded content and disciplined analysis frameworks. Aspirants buying mentorship are buying your judgement about their preparation as a whole, not three parallel subject lectures; a mock-analysis session naturally spans all sections because an attempt does. Alternatively, two trainers with complementary strengths can run one branded cohort together — team seats come on every plan (3, 5 or 7 on Starter, Growth and Pro, yearly or monthly), and the split between colleagues stays your own arrangement. **What kills premium positioning is pretending to mass-produce depth everywhere; what sustains it is visible honesty about where yours lies.**
 
 ## Percentile feedback: the number that sells.
 
@@ -79,7 +79,7 @@ Question Often Asked
 
 ### What's the catch — what do I actually pay to run high-ticket cohorts?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). **What does not exist: a setup fee, a sales limit, or any claim on your cohort and its data.** The marketplace listing is an extra that may help some students find you; it is not a promise of students or sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). **What does not exist: a setup fee, a sales limit, or any claim on your cohort and its data.** The marketplace listing is an extra that may help some students find you; it is not a promise of students or sales.
 
 ## Launch your flagship cohort in a weekend.
 

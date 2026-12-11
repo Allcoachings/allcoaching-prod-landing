@@ -6,13 +6,13 @@ Source: https://allcoaching.in/answers/prayagraj-uppsc-hindi-medium-coaching-onl
 
 Short answer
 
-Take AllCoaching on the **yearly Pro plan: ₹24,999 a year plus a 5% fee per sale**, which seats the owner and four teachers. Sell Hindi-medium GS courses and a prelims test series from your own website and Android app, with mains notes as watermarked PDFs. At ₹4 lakh of yearly sales (illustrative) the platform costs ₹44,999 before GST. AllCoaching is software for your own academy; it does not run a coaching in Prayagraj or send you students.
+Take AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**, whose 5 seats cover the owner and four teachers. Sell Hindi-medium GS courses and a prelims test series from your own website and Android app, with mains notes as watermarked PDFs. At ₹4 lakh of yearly sales (illustrative) the platform costs ₹42,999 before GST. AllCoaching is software for your own academy; it does not run a coaching in Prayagraj or send you students.
 
-Pick **Yearly Pro** ₹24,999 a year + 5% · 5 seats
+Pick **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
-Cost at ₹4 lakh of sales **₹44,999 a year** Illustrative, before GST
+Cost at ₹4 lakh of sales **₹42,999 a year** Illustrative, before GST
 
-Sales above ~₹4.6 lakh **Monthly Starter** ₹3,999 a month · 0% · 5 seats
+Sales above ~₹4.8 lakh **Yearly Pro** ₹24,999 a year + 5% · 7 seats
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -29,17 +29,17 @@ Notes go out as PDFs with the student's name on every page, and copy and print c
 
 1. **Built for Hindi medium** Course pages, PDFs, video titles and test questions can be in Hindi (Devanagari). Type papers in Unicode Hindi; if they are in a legacy font such as Kruti Dev, convert them to Unicode before you import from Word.
 2. **Prelims and mains, each in its form** UPPSC (Uttar Pradesh Public Service Commission) has an objective prelims and a descriptive mains. Prelims mocks run with a timer, negative marking, rank and percentile; mains notes and model answers go out as protected PDFs.
-3. **Five people, five logins** Yearly Pro has 5 seats: the owner and four teachers, each uploading their own subject, with roles that keep reports and settings with the owner.
-4. **Lowest cost at your size** Under about ₹4.6 lakh of yearly sales, yearly Pro costs less than any monthly plan that seats five, and still includes your own iOS app after 30 days and 3 TB of video storage.
+3. **Five people, five logins** Yearly Growth has 5 seats: the owner and four teachers, each uploading their own subject, with roles that keep reports and settings with the owner. If a sixth teacher joins, yearly Pro has 7 seats.
+4. **Lowest cost at your size** Under about ₹4.8 lakh of yearly sales, yearly Growth costs less than yearly Pro or any monthly plan that seats five, and still includes your own iOS app after 30 days and 1 TB of video storage.
 
 ## The maths at your size
 
-| Your yearly sales | Yearly Pro (5%) · 5 seats | Monthly Starter (0%) · 5 seats | Monthly Growth (0%) · 10 seats |
+| Your yearly sales | Yearly Growth (7.5%) · 5 seats | Yearly Pro (5%) · 7 seats | Monthly Growth (0%) · 5 seats |
 | --- | --- | --- | --- |
-| ₹2 lakh | ₹34,999 | ₹47,988 | ₹71,988 |
-| ₹4 lakh (illustrative) | ₹44,999 | ₹47,988 | ₹71,988 |
-| ₹6 lakh | ₹54,999 | ₹47,988 | ₹71,988 |
-| ₹10 lakh | ₹74,999 | ₹47,988 | ₹71,988 |
+| ₹2 lakh | ₹27,999 | ₹34,999 | ₹71,988 |
+| ₹4 lakh (illustrative) | ₹42,999 | ₹44,999 | ₹71,988 |
+| ₹6 lakh | ₹57,999 | ₹54,999 | ₹71,988 |
+| ₹10 lakh | ₹87,999 | ₹74,999 | ₹71,988 |
 
 ## Follow-up questions
 
@@ -57,11 +57,11 @@ Yes. Courses and tests are unlimited on every plan, so other state exams can sit
 
 **Do students get an app in our name?**
 
-Yes. Your Android app goes on your own Google Play Console (US$25 once to Google). On Pro, your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
+Yes. Your Android app goes on your own Google Play Console (US$25 once to Google). On Growth, your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
 
-**What if sales pass ₹4.6 lakh?**
+**What if sales pass ₹4.8 lakh?**
 
-Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
+Yearly Pro (₹24,999 a year + 5%, 7 seats) then costs less, and above about ₹9.4 lakh monthly Growth (₹5,999 a month, 0%, 5 seats) does. You can upgrade any time and the unused value is credited; to move to a monthly plan, talk to support at renewal.
 
 ## Asked in other ways
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

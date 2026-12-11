@@ -18,29 +18,29 @@
     "About ₹9 lakh of yearly sales",
     "One shared password today"
   ],
-  "short_answer": "Take the <b>monthly Growth plan: ₹5,999 a month at 0% commission</b>, with 10 team seats. One partner holds the Owner login with billing and payouts; the other partner and the four teachers get Editor or Analyst logins, and nobody shares a password again. It costs ₹71,988 a year before GST at any sales level, and Growth includes your own iOS app after 30 days.",
+  "short_answer": "Take the <b>yearly Pro plan: ₹24,999 a year plus a 5% fee per sale</b>, with 7 team seats. One partner holds the Owner login with billing and payouts; the other partner and the four teachers get Editor or Analyst logins, with one seat to spare, and nobody shares a password again. At ₹9 lakh of yearly sales (illustrative) it costs ₹69,999 a year before GST, and Pro includes your own iOS app after 30 days.",
   "pick": [
     [
       "Pick",
-      "Monthly Growth",
-      "₹5,999 a month · 10 seats"
+      "Yearly Pro",
+      "₹24,999 a year + 5% · 7 seats"
     ],
     [
-      "Cost for a year",
-      "₹71,988",
-      "Before GST, at any sales level"
+      "Cost at ₹9 lakh of sales",
+      "₹69,999 a year",
+      "Illustrative, before GST"
     ],
     [
-      "Past 10 people",
-      "Monthly Pro",
-      "₹7,999 a month · 20 seats"
+      "More than 7 people",
+      "Ask before you choose",
+      "Pro has 7 seats, owner included"
     ]
   ],
   "not_fit": [
     "<b>Both partners need equal control of billing and payouts.</b> The studio has one Owner, and only the Owner sees billing and payouts and adds people. Agree in writing who holds it.",
     "<b>Each teacher must see only their own batch.</b> Editor and Analyst work across the academy; check in the free trial whether that is enough separation for you.",
     "<b>You want each teacher's share of sales paid out automatically.</b> Payouts go to the academy's bank account; splitting income between partners and teachers stays your own arrangement.",
-    "<b>Only five of you will ever log in.</b> Then monthly Starter (₹3,999 a month) or yearly Pro, both with 5 seats, costs less."
+    "<b>Only five of you will ever log in and sales stay under about ₹4.8 lakh.</b> Then yearly Growth, ₹12,999 a year plus 7.5% with 5 seats, costs less."
   ],
   "figure": {
     "src": "/assets/blog/separate-teacher-logins-for-coaching-institute/add-teacher.webp",
@@ -62,55 +62,47 @@
     ],
     [
       "Seats with room to grow",
-      "Monthly Growth has 10 seats for your six people, 1 TB of video storage, 50 hours a month of built-in live classroom and 0% commission on every sale."
+      "Yearly Pro has 7 seats for your six people, 3 TB of video storage, 15 hours a month of built-in live classroom and a 5% fee per sale, the lowest on a yearly plan. If more than seven people need their own login, ask AllCoaching at contact@allcoaching.in before you choose."
     ]
   ],
   "maths": {
     "h2": "Seats decide the plan",
     "head": [
       "People who need a login",
-      "Yearly Pro · 5 seats",
-      "Monthly Starter · 5 seats",
-      "Monthly Growth · 10 seats",
-      "Monthly Pro · 20 seats"
+      "Yearly Growth · 5 seats",
+      "Yearly Pro · 7 seats",
+      "Monthly Growth · 5 seats",
+      "Monthly Pro · 7 seats"
     ],
     "rows": [
       [
         "5 people",
+        "₹80,499",
         "₹69,999",
-        "₹47,988",
         "₹71,988",
         "₹95,988"
       ],
       [
         "6 people (you)",
         "Too few seats",
+        "₹69,999",
         "Too few seats",
-        "₹71,988",
         "₹95,988"
       ],
       [
-        "10 people",
+        "7 people",
         "Too few seats",
-        "Too few seats",
-        "₹71,988",
-        "₹95,988"
-      ],
-      [
-        "15 people",
-        "Too few seats",
-        "Too few seats",
+        "₹69,999",
         "Too few seats",
         "₹95,988"
       ]
     ],
     "best": [
       2,
-      3,
-      3,
-      4
+      2,
+      2
     ],
-    "caption": "Platform cost for a year at ₹9 lakh of yearly sales (illustrative), before 18% GST and payment-gateway charges. Yearly Starter (1 seat) and yearly Growth (3 seats) are too small for this team. Lowest cost with enough seats in blue."
+    "caption": "Platform cost for a year at ₹9 lakh of yearly sales (illustrative), before 18% GST and payment-gateway charges. Seats include the Owner and are the same on yearly and monthly plans; students never use a seat. Starter (3 seats) is too small for this team, and Pro has the most, 7; if more people need their own login, ask AllCoaching before you choose. Above about ₹14.2 lakh a year, monthly Pro at 0% costs less than yearly Pro. Lowest cost with enough seats in blue."
   },
   "followups": [
     [
@@ -127,7 +119,7 @@
     ],
     [
       "Does each teacher need a separate plan?",
-      "No. Seats are part of your plan: 10 on monthly Growth. Each teacher signs in with the phone number or email you add."
+      "No. Seats are part of your plan: 7 on Pro, owner included. Each teacher signs in with the phone number or email you add."
     ],
     [
       "How do we split income between partners?",
@@ -167,5 +159,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

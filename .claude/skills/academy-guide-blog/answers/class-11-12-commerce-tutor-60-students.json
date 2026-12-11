@@ -40,7 +40,7 @@
     "<b>You want written answers checked online.</b> Tests are objective and auto-graded. Journal entries, ledgers, balance sheets and long answers are still checked on paper or in class.",
     "<b>All your students are offline and pay in cash.</b> A register and UPI may be enough. Fee reminders and access expiry work when students pay through your academy.",
     "<b>You need a whole-school ERP.</b> Report cards, transport and timetables for every class in a school belong in school software. AllCoaching runs your coaching batches, courses and tests.",
-    "<b>Your fees through the academy stay under about ₹2.4 lakh a year.</b> Then yearly Starter, ₹6,999 a year plus 10%, costs less, if you do not need the iOS app or a second teacher login."
+    "<b>Your fees through the academy stay under about ₹2.4 lakh a year.</b> Then yearly Starter, ₹6,999 a year plus 10%, costs less, if you do not need the iOS app or more than 3 logins."
   ],
   "figure": {
     "src": "/assets/blog/_library/timetable.webp",
@@ -62,7 +62,7 @@
     ],
     [
       "Room for a second teacher",
-      "Yearly Growth has 3 team seats, so an economics teacher gets an Editor login. You also get your own Android app, your own iOS app after 30 days, and 10 built-in live classroom hours a month; Zoom or YouTube Live are unlimited."
+      "Yearly Growth has 5 team seats, owner included, so an economics teacher and others get Editor logins. You also get your own Android app, your own iOS app after 30 days, and 10 built-in live classroom hours a month; Zoom or YouTube Live are unlimited."
     ]
   ],
   "maths": {
@@ -110,7 +110,7 @@
       4,
       4
     ],
-    "caption": "Total platform cost for a year: plan price plus any per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (60 students × ₹6,000 = ₹3.6 lakh). Lowest cost in blue. Starter has no iOS app and one login on yearly billing."
+    "caption": "Total platform cost for a year: plan price plus any per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (60 students × ₹6,000 = ₹3.6 lakh). Lowest cost in blue. Starter has no iOS app and 3 logins, owner included."
   },
   "followups": [
     [
@@ -131,7 +131,7 @@
     ],
     [
       "What if I add a third subject teacher?",
-      "Yearly Growth has 3 seats, owner included. For more, yearly Pro has 5, and monthly plans have 5, 10 or 20."
+      "Yearly Growth has 5 seats, owner included, so you can add up to four teachers. Pro has 7, and seats are the same on yearly and monthly billing."
     ]
   ],
   "variants": [
@@ -167,5 +167,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

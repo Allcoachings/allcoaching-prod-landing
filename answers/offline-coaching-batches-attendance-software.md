@@ -6,13 +6,13 @@ Source: https://allcoaching.in/answers/offline-coaching-batches-attendance-softw
 
 Short answer
 
-Take AllCoaching on the **yearly Pro plan: ₹24,999 a year plus a 5% fee per sale**. It has 5 logins, so you and your three teachers each get your own, and you run batch timetables and attendance while students get your own Android app for notes, tests and class updates. With no online sales the platform costs ₹24,999 a year before GST; the 5% fee applies only once you start selling online.
+Take AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**. It has 5 logins, so you and your three teachers each get your own with one to spare, and you run batch timetables and attendance while students get your own Android app for notes, tests and class updates. With no online sales the platform costs ₹12,999 a year before GST; the 7.5% fee applies only once you start selling online.
 
-Pick **Yearly Pro** ₹24,999 a year + 5% per sale
+Pick **Yearly Growth** ₹12,999 a year + 7.5% per sale
 
-Cost with no online sales **₹24,999 a year** Before GST
+Cost with no online sales **₹12,999 a year** Before GST
 
-Move when **Online sales pass ~₹4.6 lakh** Then monthly Starter (0%) costs less
+Move up when **Online sales pass ~₹4.8 lakh** Then yearly Pro (5%) costs less
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -20,7 +20,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 
 - **You need a full school ERP.** Hostel, transport, salaries and board report cards are not what the studio does; it runs batches, attendance, tests, content and online fees.
 - **Attendance must come from a biometric or RFID machine.** In the studio, attendance is marked by hand or from time in the live class.
-- **Only you will ever log in.** Then yearly Starter, ₹6,999 a year with one login, is enough; Pro is for a team.
+- **No more than three people will ever log in.** Then yearly Starter, ₹6,999 a year with 3 seats, is enough; Growth is for a team of four or five.
 - **The centre will stay offline for good.** A plain attendance app may be all you need. AllCoaching pays off when recorded lectures, tests or online fees follow.
 
 Batches with attendance: present, late or absent, marked by hand for a classroom batch or from time in the live class.
@@ -30,22 +30,22 @@ Batches with attendance: present, late or absent, marked by hand for a classroom
 1. **A timetable per batch** Create each batch with subject, days, time and teacher, and attach live classes to it when you start teaching online too.
 2. **Attendance in a minute** Mark present, late or absent for each class, then export attendance as CSV for parent meetings.
 3. **An app with your name on it** Your own Android app on your own Play Console: students see notes, recordings, tests and push notifications from your centre, not from a platform.
-4. **Enough logins for the team** Yearly Pro has 5 seats: you as Owner and three teachers as Editors, with one to spare. Teachers never see billing or payouts. Like Growth, Pro includes your own iOS app after 30 days.
+4. **Enough logins for the team** Yearly Growth has 5 seats: you as Owner and three teachers as Editors, with one to spare. Teachers never see billing or payouts, and students never use a seat. Growth also includes your own iOS app after 30 days.
 
 ## Seats first, then cost
 
-| Online sales a year | Yearly Pro · 5 seats | Monthly Starter · 5 seats | Monthly Growth · 10 seats |
+| Online sales a year | Yearly Growth · 5 seats | Yearly Pro · 7 seats | Monthly Growth · 5 seats |
 | --- | --- | --- | --- |
-| None yet (you today) | ₹24,999 | ₹47,988 | ₹71,988 |
-| ₹1 lakh | ₹29,999 | ₹47,988 | ₹71,988 |
-| ₹3 lakh | ₹39,999 | ₹47,988 | ₹71,988 |
-| ₹6 lakh | ₹54,999 | ₹47,988 | ₹71,988 |
+| None yet (you today) | ₹12,999 | ₹24,999 | ₹71,988 |
+| ₹1 lakh | ₹20,499 | ₹29,999 | ₹71,988 |
+| ₹3 lakh | ₹35,499 | ₹39,999 | ₹71,988 |
+| ₹6 lakh | ₹57,999 | ₹54,999 | ₹71,988 |
 
 ## Follow-up questions
 
 **Can I use it without selling courses online?**
 
-Yes. Bulk-import students from Excel or a Google Sheet, put them in batches and use attendance, tests, notes and the app. The 5% fee applies only to online sales.
+Yes. Bulk-import students from Excel or a Google Sheet, put them in batches and use attendance, tests, notes and the app. The 7.5% fee applies only to online sales.
 
 **What can my teachers do with their logins?**
 
@@ -57,11 +57,11 @@ The studio builds your Android app; you publish it on your own Google Play Conso
 
 **Can absent students catch up online?**
 
-Yes. Add a live class on YouTube Live, Zoom or the built-in classroom (15 hours a month on yearly Pro) to the batch, and upload the recording to the course afterwards.
+Yes. Add a live class on YouTube Live, Zoom or the built-in classroom (10 hours a month on yearly Growth) to the batch, and upload the recording to the course afterwards.
 
 **What if I start selling recorded courses later?**
 
-Sell them on the same academy. On yearly Pro each online sale has a 5% fee; once online sales pass about ₹4.6 lakh a year, monthly Starter at 0% costs less, though it has no iOS app.
+Sell them on the same academy. On yearly Growth each online sale has a 7.5% fee; once online sales pass about ₹4.8 lakh a year, yearly Pro at 5% costs less, and past about ₹9.4 lakh, monthly Growth at 0% does.
 
 ## Asked in other ways
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

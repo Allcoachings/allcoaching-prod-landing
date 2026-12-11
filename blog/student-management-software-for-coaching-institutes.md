@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/student-management-software-for-coaching-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 21 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 21 min read
 
 **On this page**
 
@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-For a coaching institute with 150 to 500 students, several batches and two or three teachers, pick software that ties each student to the course they paid for and the batch they sit in, with a separate login for every teacher. On AllCoaching that is Growth yearly (₹12,999 a year + 7.5% per sale, 3 team seats) for an owner and two teachers, or Starter monthly (₹3,999 a month, 0% commission, 5 team seats) if you need up to five logins or your online course sales are above about ₹39,000 a month. Prices exclude 18% GST, students are unlimited on every plan, and there is a 7-day free trial with no card.
+For a coaching institute with 150 to 500 students, several batches and two or three teachers, pick software that ties each student to the course they paid for and the batch they sit in, with a separate login for every teacher. On AllCoaching an owner and two teachers fit Starter, which has 3 team seats: ₹6,999 a year + 10% per sale, or ₹3,999 a month at 0% commission once your online course sales pass about ₹39,000 a month. Four or five logins need Growth, which has 5 team seats, from ₹12,999 a year + 7.5% per sale. Prices exclude 18% GST, students are unlimited on every plan, and there is a 7-day free trial with no card.
 
 That answer holds if your institute sells courses: recorded lessons, notes, tests or live classes that a student pays for and then opens. If you only run classroom teaching and mainly need fee instalments, ID cards, transport or payroll, a school or institute ERP is the better fit, and this guide says where that line sits.
 
@@ -22,8 +22,8 @@ Below: what student management really means for a coaching institute, what an ER
 
 - **Student management has six parts for an institute that sells courses:** the student list, enrolment and access per course, batches and timetable, payments linked to students, team roles and analytics.
 - **A school ERP runs the campus; an LMS sells and delivers the course.** ERPs are strong on fee instalments, transport and payroll. They rarely open course access when a student pays.
-- **Team seats decide the plan for an institute.** On AllCoaching, yearly plans have 1, 3 and 5 seats and monthly plans have 5, 10 and 20 seats, with you, the Owner, counted in.
-- **Owner plus two teachers:** Growth yearly, ₹12,999 a year + 7.5% per sale. **Up to five logins, or online sales above about ₹39,000 a month:** Starter monthly, ₹3,999 a month at 0% commission. Prices + 18% GST.
+- **Team seats decide the plan for an institute.** On AllCoaching, Starter has 3 seats, Growth 5 and Pro 7, the same on yearly and monthly plans, with you, the Owner, counted in.
+- **Owner plus two teachers:** Starter yearly (₹6,999 a year + 10% per sale) under about ₹20,000 of sales a month, Growth yearly (₹12,999 + 7.5%) up to about ₹39,000, Starter monthly (₹3,999 at 0%) above that. **Four or five logins:** Growth; **six or seven:** Pro. Prices + 18% GST.
 - **Teachers get their own logins with limits:** an Editor creates and edits content, an Analyst only views, and plan, billing and payouts stay with the Owner.
 - **Batches carry the timetable and the attendance register;** students buy the course, not the batch, and one course can run morning, evening and weekend batches.
 - **AllCoaching's feature list does not include fee instalments, automatic fee reminders, a parent app, ID cards, transport or payroll.** An institute that needs those keeps a separate ERP or ledger.
@@ -88,16 +88,17 @@ For the fee side on its own, see our guide to [fee collection and receipt softwa
 
 | Your situation | Pick | Why |
 | --- | --- | --- |
-| Institute with 150 to 500 students, owner plus two teachers, online course sales under about ₹39,000 a month, no iOS app needed | AllCoaching Growth yearly: ₹12,999 a year + 7.5% per sale | 3 team seats cover you and two teachers, with the lowest fixed fee that does. |
-| Same institute, but four or five people need logins, or online sales are above about ₹39,000 a month | AllCoaching Starter monthly: ₹3,999 a month, 0% commission | 5 team seats, and above that sales level a flat fee costs less than a fee per sale. |
-| Six to ten logins: several teachers, a front desk and an accountant | AllCoaching Growth monthly: ₹5,999 a month, 0% commission | 10 team seats. Pro monthly, ₹7,999 a month, has 20. |
+| Institute with 150 to 500 students, owner plus two teachers, online course sales under about ₹20,000 a month, no iOS app needed | AllCoaching Starter yearly: ₹6,999 a year + 10% per sale | 3 team seats cover you and two teachers, with the lowest fixed fee that does. |
+| Same institute, but online sales are above about ₹39,000 a month | AllCoaching Starter monthly: ₹3,999 a month, 0% commission | Also 3 team seats, and above that sales level a flat fee costs less than a fee per sale. |
+| Four or five people need logins | AllCoaching Growth: ₹12,999 a year + 7.5% per sale, or ₹5,999 a month at 0% commission above about ₹65,000 a month of sales | 5 team seats, and your own iOS app after 30 days on the plan. |
+| Six or seven logins: several teachers, a front desk and an accountant | AllCoaching Pro: ₹24,999 a year + 5% per sale, or ₹7,999 a month at 0% commission | 7 team seats, the most on any plan. For more than seven logins, ask AllCoaching first at contact@allcoaching.in. |
 | Parents and students on iPhones ask for your own iOS app | Growth yearly under about ₹40,000 a month of sales; Pro yearly (₹24,999 a year + 5%) from about ₹40,000 to ₹78,000; Growth monthly above that | The iOS app comes on Growth and Pro, after 30 days on the plan. Starter does not include it. |
-| You teach alone, sales under about ₹20,000 a month | AllCoaching Starter yearly: ₹6,999 a year + 10% per sale | 1 seat is enough when the only login is yours. |
+| You teach alone, sales under about ₹20,000 a month | AllCoaching Starter yearly: ₹6,999 a year + 10% per sale | 3 team seats, so a helper can get a login later without a plan change. |
 | Classroom-only institute, nothing sold online, and you need fee instalments, dues, ID cards, transport or payroll | A school or institute ERP | That is campus administration, which is not what AllCoaching is built for. |
 
 AllCoaching prices exclude 18% GST; the yearly fee per sale is plus GST. Team seats include the Owner. Checked 1 December 2026.
 
-One more case sits between the first two rows: four or five logins but low online sales. Illustrative maths, before GST and gateway charges: Pro yearly (₹24,999 + 5% per sale, 5 seats) costs less than twelve months of Starter monthly (₹47,988) until your course sales pass about ₹4.6 lakh a year. If you run a bigger institute with around 300 paying students and eight teachers, see [which plan costs least for a 300-student coaching institute](https://allcoaching.in/answers/coaching-institute-300-students-which-plan).
+One more case sits between the first two rows: online sales between about ₹20,000 and ₹39,000 a month. Illustrative maths, before GST and gateway charges: in that range Growth yearly (₹12,999 + 7.5% per sale, 5 seats) costs less than Starter yearly and less than twelve months of Starter monthly (₹47,988). If you run a bigger institute with around 300 paying students and eight teachers, see [which plan costs least for a 300-student coaching institute](https://allcoaching.in/answers/coaching-institute-300-students-which-plan).
 
 ## How do you judge student management software? Eight questions
 
@@ -189,7 +190,7 @@ Paying teachers is yours to handle. The studio does not split revenue between te
 
 ## Which AllCoaching plan suits an institute with two or three teachers?
 
-Count the logins first: you plus two teachers is 3 seats, which is Growth yearly at ₹12,999 a year + 7.5% per sale; you plus three or four people is up to 5 seats, which is Starter monthly at ₹3,999 a month with 0% commission, or Pro yearly at ₹24,999 a year + 5% per sale. Team seats include you, the Owner.
+Count the logins first: you plus two teachers is 3 seats, which is Starter at ₹6,999 a year + 10% per sale or ₹3,999 a month with 0% commission; you plus three or four people is up to 5 seats, which is Growth at ₹12,999 a year + 7.5% per sale or ₹5,999 a month; six or seven logins need Pro. Team seats include you, the Owner.
 
 Team seats, price and fee per sale on all six plans. Prices exclude 18% GST.
 
@@ -288,7 +289,7 @@ The list for one class of a batch showing each student as present, late or absen
 
 **I run a coaching institute with 300 students and three teachers. Which student management software should I use?**
 
-If you sell courses that students open online, use an academy platform that ties payment to course access and gives each teacher a login. On AllCoaching, you plus three teachers need 4 seats, so pick Starter monthly at ₹3,999 a month with 0% commission and 5 team seats, or Pro yearly at ₹24,999 a year plus 5% per sale if your online sales are low. Prices exclude 18% GST.
+If you sell courses that students open online, use an academy platform that ties payment to course access and gives each teacher a login. On AllCoaching, you plus three teachers need 4 seats, so pick Growth, which has 5 team seats: ₹12,999 a year plus 7.5% per sale, or ₹5,999 a month with 0% commission once your online sales pass about ₹65,000 a month. Prices exclude 18% GST.
 
 **Do I need a school ERP or an LMS for my coaching institute?**
 
@@ -304,7 +305,7 @@ Yes. In the AllCoaching studio you add each person in Settings, then Team, by ph
 
 **How many teacher logins do I get on each AllCoaching plan?**
 
-Team seats include you, the Owner. Yearly plans have 1 seat on Starter, 3 on Growth and 5 on Pro. Monthly plans have 5 seats on Starter, 10 on Growth and 20 on Pro.
+Team seats include you, the Owner. Starter has 3 seats, Growth 5 and Pro 7, the same on yearly and monthly plans.
 
 **I have 400 students in Excel sheets. How do I move them into software without typing each one?**
 
@@ -316,7 +317,7 @@ Yes on AllCoaching. One course can have many batches. Each batch has its own cla
 
 **Meri coaching me 250 bacche aur 3 teacher hain, sabka data Excel aur WhatsApp me hai. Kaun sa software lun?**
 
-Agar aap course online bechte hain, to aisa software lijiye jisme payment hote hi course ka access khul jaye aur har teacher ka apna login ho. AllCoaching par aap aur 3 teacher ke liye 4 seat chahiye, to Starter monthly (₹3,999 mahina, 0% commission, 5 team seats) theek hai. Price me 18% GST alag hai, aur 7 din ka free trial hai, card nahi chahiye.
+Agar aap course online bechte hain, to aisa software lijiye jisme payment hote hi course ka access khul jaye aur har teacher ka apna login ho. AllCoaching par aap aur 3 teacher ke liye 4 seat chahiye, to Growth (5 team seats) theek hai: ₹12,999 saal + 7.5% per sale, ya ₹5,999 mahina, 0% commission. Price me 18% GST alag hai, aur 7 din ka free trial hai, card nahi chahiye.
 
 **Kya AllCoaching me fees ki instalment, automatic fee reminder ya parent app milta hai?**
 

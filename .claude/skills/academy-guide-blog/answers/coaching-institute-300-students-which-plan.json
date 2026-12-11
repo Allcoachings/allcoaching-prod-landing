@@ -18,26 +18,27 @@
     "8 teachers plus the owner",
     "About ₹20 lakh a year online"
   ],
-  "short_answer": "Choose AllCoaching's <b>monthly Growth plan: ₹5,999 a month at 0% commission, with 10 team seats and your own iOS app after 30 days</b>. At ₹20 lakh of yearly sales (illustrative) it costs ₹71,988 a year, against ₹1,24,999 on yearly Pro. Move to monthly Pro for 4K video, 2 TB of storage, 90 hours of built-in live class and 20 seats.",
+  "short_answer": "Choose AllCoaching's <b>monthly Pro plan: ₹7,999 a month at 0% commission, with 7 team seats and your own iOS app after 30 days</b>. At ₹20 lakh of yearly sales (illustrative) it costs ₹95,988 a year, against ₹1,24,999 on yearly Pro with the same seats. Pro has 7 seats with the owner included, so you and six teachers get a login; if all eight teachers need their own, ask AllCoaching at contact@allcoaching.in before you choose.",
   "pick": [
     [
       "Pick",
-      "Monthly Growth",
-      "₹5,999 a month · 0% commission"
+      "Monthly Pro",
+      "₹7,999 a month · 0% · 7 seats"
     ],
     [
       "Cost for a year",
-      "₹71,988",
+      "₹95,988",
       "Before GST, any sales level"
     ],
     [
-      "Move up when",
-      "You need 4K or 20 seats",
-      "Monthly Pro, ₹7,999 a month"
+      "Only 4 teachers need a login",
+      "Monthly Growth",
+      "₹5,999 a month · 5 seats · ₹71,988 a year"
     ]
   ],
   "not_fit": [
     "<b>You need an ERP for the whole institute.</b> Payroll, transport, hostel and offline fee receipts belong in school ERP software; AllCoaching runs your online academy.",
+    "<b>All nine of you need your own login.</b> Pro has 7 seats with the owner included, the most on any plan. Ask AllCoaching at contact@allcoaching.in before you choose.",
     "<b>Your sales are under about ₹4 lakh a year.</b> Then a yearly plan with a small fee per sale usually costs less than any monthly plan.",
     "<b>You want a vendor to run the academy for you.</b> Your team sets it up and runs it in the studio."
   ],
@@ -49,19 +50,19 @@
   "why": [
     [
       "At ₹20 lakh, 0% commission wins",
-      "Every yearly plan charges a fee per sale, so at ₹20 lakh even yearly Pro costs ₹1,24,999. Monthly Growth costs ₹71,988 at any sales level."
+      "Every yearly plan charges a fee per sale, so at ₹20 lakh yearly Pro costs ₹1,24,999. Monthly Pro, with the same 7 seats, costs ₹95,988 at any sales level."
     ],
     [
-      "Nine people, ten seats",
-      "8 teachers plus you is 9 people. Monthly Growth has 10 seats; monthly Starter has only 5."
+      "Nine people, seven seats",
+      "8 teachers plus you is 9 people. Monthly Pro has 7 seats, the most on any plan, so six teachers get an Editor or Analyst login; ask AllCoaching before choosing if all eight need one. Students never use a seat."
     ],
     [
       "iOS for the students who need it",
-      "Monthly Growth includes your own iOS app after 30 days, published on your own App Store account."
+      "Monthly Pro includes your own iOS app after 30 days, published on your own App Store account."
     ],
     [
       "Room for a bigger library",
-      "1 TB of video storage and streaming a month, 1080p, and 50 hours a month of built-in live classroom. Storage can be extended on any plan."
+      "2 TB of video storage and streaming a month, 4K video, and 90 hours a month of built-in live classroom. Storage can be extended on any plan."
     ]
   ],
   "maths": {
@@ -75,25 +76,25 @@
     "rows": [
       [
         "Yearly Pro",
-        "5",
+        "7",
         "₹1,24,999",
         "After 30 days"
       ],
       [
         "Monthly Starter",
-        "5",
+        "3",
         "₹47,988",
         "No"
       ],
       [
         "Monthly Growth",
-        "10",
+        "5",
         "₹71,988",
         "After 30 days"
       ],
       [
         "Monthly Pro",
-        "20",
+        "7",
         "₹95,988",
         "After 30 days"
       ]
@@ -101,15 +102,15 @@
     "best": [
       null,
       null,
-      2,
-      null
+      null,
+      2
     ],
-    "caption": "Total platform cost for a year at ₹20 lakh of sales (illustrative), before 18% GST and payment-gateway charges. Seats include the Owner. Monthly Starter costs least but has 5 seats and no iOS app, so monthly Growth is the pick."
+    "caption": "Total platform cost for a year at ₹20 lakh of sales (illustrative), before 18% GST and payment-gateway charges. Seats include the Owner and are the same on yearly and monthly billing. Monthly Pro gives the most seats for the least at this size; monthly Growth costs less if only four teachers need a login."
   },
   "followups": [
     [
-      "Is there a student limit on monthly Growth?",
-      "No. Every plan has unlimited students, courses and tests, and no sales limit."
+      "Is there a student limit on monthly Pro?",
+      "No. Every plan has unlimited students, courses and tests, and no sales limit. Students never use a team seat."
     ],
     [
       "Can each teacher see only their own work?",
@@ -161,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-04",
-  "date_modified": "2026-12-04"
+  "date_modified": "2026-12-11"
 }

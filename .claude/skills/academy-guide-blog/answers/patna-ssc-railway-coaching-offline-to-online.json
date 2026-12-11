@@ -18,12 +18,12 @@
     "Offline batches, mostly Hindi medium",
     "Students who pay a monthly fee"
   ],
-  "short_answer": "Use AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>, which gives the owner and two teachers their own logins. Run each offline batch as an online batch with live classes on YouTube Live or Zoom, recordings, attendance and computer-based mocks like the real SSC and RRB exams. At ₹3 lakh of online sales in the first year (illustrative) the platform costs ₹35,499 before GST. Fees you collect in cash at the centre stay outside the platform.",
+  "short_answer": "Use AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>, with 5 seats: the owner and two teachers each get their own login, with two to spare. Run each offline batch as an online batch with live classes on YouTube Live or Zoom, recordings, attendance and computer-based mocks like the real SSC and RRB exams. At ₹3 lakh of online sales in the first year (illustrative) the platform costs ₹35,499 before GST; under about ₹2.4 lakh, yearly Starter (3 seats, no iOS app) costs less. Fees you collect in cash at the centre stay outside the platform.",
   "pick": [
     [
       "Pick",
       "Yearly Growth",
-      "₹12,999 a year + 7.5% · 3 seats"
+      "₹12,999 a year + 7.5% · 5 seats"
     ],
     [
       "Cost at ₹3 lakh online",
@@ -33,7 +33,7 @@
     [
       "Move up when",
       "Online sales pass ~₹4.7 lakh",
-      "Monthly Starter (0%, 5 seats) then costs less"
+      "Monthly Starter (0%, 3 seats) then costs less"
     ]
   ],
   "not_fit": [
@@ -61,39 +61,44 @@
       "Batches with a timetable and attendance, automatic fee reminders and access expiry, and CSV exports of attendance and transactions for your accounts."
     ],
     [
-      "Three logins on one plan",
-      "Yearly Growth has 3 team seats: the owner as Owner and two teachers as Editors, each uploading their own classes, notes and tests."
+      "Logins for the whole team",
+      "Yearly Growth has 5 team seats: the owner as Owner and two teachers as Editors, each uploading their own classes, notes and tests, with two seats spare for a new teacher or an office helper."
     ]
   ],
   "maths": {
     "h2": "The maths at your size",
     "head": [
       "Your yearly sales",
-      "Yearly Growth · 3 seats",
-      "Yearly Pro · 5 seats",
-      "Monthly Starter (0%) · 5 seats"
+      "Yearly Starter · 3 seats",
+      "Yearly Growth · 5 seats",
+      "Yearly Pro · 7 seats",
+      "Monthly Starter (0%) · 3 seats"
     ],
     "rows": [
       [
         "₹1.5 lakh",
+        "₹21,999",
         "₹24,249",
         "₹32,499",
         "₹47,988"
       ],
       [
         "₹3 lakh (illustrative)",
+        "₹36,999",
         "₹35,499",
         "₹39,999",
         "₹47,988"
       ],
       [
         "₹6 lakh",
+        "₹66,999",
         "₹57,999",
         "₹54,999",
         "₹47,988"
       ],
       [
         "₹10 lakh",
+        "₹1,06,999",
         "₹87,999",
         "₹74,999",
         "₹47,988"
@@ -101,11 +106,11 @@
     ],
     "best": [
       1,
-      1,
-      3,
-      3
+      2,
+      4,
+      4
     ],
-    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 50 online students × ₹500 a month × 12 = ₹3 lakh). Yearly Starter has 1 seat, so it cannot give three people their own logins. Lowest cost in blue."
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 50 online students × ₹500 a month × 12 = ₹3 lakh). Seats include the Owner and are the same on yearly and monthly plans. Neither Starter plan includes an iOS app. Lowest cost in blue."
   },
   "followups": [
     [
@@ -162,5 +167,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

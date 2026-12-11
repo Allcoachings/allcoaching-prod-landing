@@ -2,7 +2,7 @@
   "slug": "hyderabad-tgpsc-appsc-telugu-medium-coaching",
   "order": 52,
   "title": "Hyderabad TGPSC and APPSC Telugu Coaching: Which Plan",
-  "description": "Six of us teach TGPSC and APPSC Group exams in Telugu medium in Hyderabad. The plan that seats six, the cost at ₹10 lakh of sales, and when yearly Pro fits instead.",
+  "description": "Six of us teach TGPSC and APPSC Group exams in Telugu medium in Hyderabad. The plan that seats six, the cost at ₹10 lakh of sales, and when monthly Pro fits instead.",
   "keywords": [
     "hyderabad tgpsc coaching online",
     "telugu medium appsc coaching app",
@@ -18,22 +18,22 @@
     "Telugu medium",
     "Telangana and Andhra batches"
   ],
-  "short_answer": "Take AllCoaching on the <b>monthly Growth plan: ₹5,999 a month at 0% commission</b>. Its 10 logins seat all six of you, and you keep 100% of each sale before gateway charges. Run TGPSC and APPSC batches as separate courses on your own website and Android app, with Telugu lessons, notes and Group mocks, and add your own iOS app after 30 days. At ₹10 lakh of yearly sales (illustrative) it costs ₹71,988 before GST. If only five people need logins and sales stay under about ₹9.4 lakh, yearly Pro costs less.",
+  "short_answer": "Take AllCoaching on the <b>yearly Pro plan: ₹24,999 a year plus a 5% fee per sale</b>. Its 7 logins seat all six of you, with one to spare. Run TGPSC and APPSC batches as separate courses on your own website and Android app, with Telugu lessons, notes and Group mocks, and add your own iOS app after 30 days. At ₹10 lakh of yearly sales (illustrative) it costs ₹74,999 before GST. Above about ₹14.2 lakh, monthly Pro at 0% costs less; if only five of you need logins, monthly Growth (₹71,988 a year) costs less from about ₹9.4 lakh.",
   "pick": [
     [
       "Pick",
-      "Monthly Growth",
-      "₹5,999 a month · 0% · 10 seats"
+      "Yearly Pro",
+      "₹24,999 a year + 5% · 7 seats"
     ],
     [
       "Cost at ₹10 lakh of sales",
-      "₹71,988 a year",
+      "₹74,999 a year",
       "Illustrative, before GST"
     ],
     [
-      "Five logins, sales under ~₹9.4 lakh",
-      "Yearly Pro",
-      "₹24,999 a year + 5% · 5 seats"
+      "Sales above ~₹14.2 lakh",
+      "Monthly Pro",
+      "₹7,999 a month · 0% · 7 seats"
     ]
   ],
   "not_fit": [
@@ -58,20 +58,20 @@
     ],
     [
       "Six people, six logins",
-      "Monthly Growth has 10 seats: the owner as Owner and five teachers as Editors, each uploading their own subject, with room for four more. Billing and payouts stay with the owner."
+      "Yearly Pro has 7 seats: the owner as Owner and five teachers as Editors, each uploading their own subject, with one to spare. Growth plans have 5 seats, one short. Billing and payouts stay with the owner."
     ],
     [
-      "0% at your size",
-      "With six logins, a fixed ₹5,999 a month is the lowest plan that fits, at any sales level. It adds 1 TB of video storage, 50 hours a month in the built-in live classroom and your own iOS app after 30 days, with no sales limit."
+      "Lowest cost for six logins",
+      "Only Pro seats six. Up to about ₹14.2 lakh of yearly sales, yearly Pro costs less than monthly Pro; above that, a fixed ₹7,999 a month at 0% does. Both add 4K video and your own iOS app after 30 days, with no sales limit."
     ]
   ],
   "maths": {
     "h2": "The maths at your size",
     "head": [
       "Your yearly sales",
-      "Yearly Pro (5%) · 5 seats · iOS",
-      "Monthly Growth (0%) · 10 seats · iOS",
-      "Monthly Pro (0%) · 20 seats · iOS"
+      "Yearly Pro (5%) · 7 seats · iOS",
+      "Monthly Growth (0%) · 5 seats · iOS",
+      "Monthly Pro (0%) · 7 seats · iOS"
     ],
     "rows": [
       [
@@ -100,12 +100,12 @@
       ]
     ],
     "best": [
-      2,
-      2,
-      2,
-      2
+      1,
+      1,
+      3,
+      3
     ],
-    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 1,000 students × ₹999 ≈ ₹10 lakh). Lowest cost for six logins in blue. Yearly Pro has 5 seats, so it fits only if five or fewer people need logins; then it costs less up to about ₹9.4 lakh. Monthly Starter (5 seats) also cannot seat six."
+    "caption": "Total platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative (for example 1,000 students × ₹999 ≈ ₹10 lakh). Lowest cost for six logins in blue. Monthly Growth has 5 seats, so it fits only if five or fewer people need logins; then it costs less than yearly Pro above about ₹9.4 lakh. Starter plans (3 seats) cannot seat six."
   },
   "followups": [
     [
@@ -122,7 +122,7 @@
     ],
     [
       "Do students get an app in our name?",
-      "Yes. Your Android app goes on your own Google Play Console (US$25 once to Google), and on monthly Growth your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple)."
+      "Yes. Your Android app goes on your own Google Play Console (US$25 once to Google), and on yearly Pro your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple)."
     ],
     [
       "Can we see each teacher's work?",
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

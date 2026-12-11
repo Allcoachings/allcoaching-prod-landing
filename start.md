@@ -123,7 +123,7 @@ DRM protected Extendable storage
 - Unlimited videos & live classes via YouTube and Zoom
 - 512 GB private video hosting
 - 5 hours a month in the built-in live room
-- 1 team seat
+- 3 team seats
 
 ### Growth
 
@@ -146,7 +146,7 @@ DRM protected Extendable storage
 - Lower fee: 7.5% + GST, keep 92.5%
 - 1 TB private video hosting
 - 10 live-room hours a month
-- 3 team seats
+- 5 team seats
 - Any 12 ready-made landing pages
 
 ### Pro
@@ -170,7 +170,7 @@ DRM protected Extendable storage
 - 3 TB private video hosting
 - 4K video quality
 - 15 live-room hours a month
-- 5 team seats
+- 7 team seats
 - Every ready-made landing page
 
 ### Starter
@@ -192,7 +192,7 @@ DRM protected Extendable storage
 - Unlimited videos & live classes via YouTube and Zoom
 - 512 GB private video hosting
 - 20 hours a month in the built-in live room
-- 5 team seats
+- 3 team seats
 
 ### Growth
 
@@ -214,7 +214,7 @@ DRM protected Extendable storage
 - Your own iOS app, after 30 days
 - 1 TB private video hosting
 - 50 live-room hours a month
-- 10 team seats
+- 5 team seats
 - Any 12 ready-made landing pages
 
 ### Pro
@@ -237,12 +237,10 @@ DRM protected Extendable storage
 - 2 TB private video hosting
 - 4K video quality
 - 90 live-room hours a month
-- 20 team seats
+- 7 team seats
 - Every ready-made landing page
 
 Yearly plans: one payment a year, plus a platform fee of 10%, 7.5% or 5% + GST only when a student pays you. Monthly plans: 0% commission, paid by autopay, stop any month. Prices exclude GST. Payment-gateway charges are separate. No sales limit and no setup fee on any plan. The Classic theme is free on every plan; premium themes are ₹10,000 each, one-time. Every plan starts with a 7-day free trial, no card needed.
-
-[Download the AllCoaching brochure (PDF, 3 MB)](https://allcoaching.in/brochure.pdf): every feature, plan and price in one file you can keep or share.
 
 [Compare every detail](https://allcoaching.in/pricing#compare) · [Find the plan for your sales](https://allcoaching.in/pricing#finder)
 

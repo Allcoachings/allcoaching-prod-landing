@@ -30,7 +30,7 @@ An online batch timetable: subject, days, time and teacher, with its live classe
 1. **Batches with a timetable** Create each online batch, such as NDA (I) 2027 or CDS, with subjects, days, times and faculty, and attach live classes on YouTube Live, Zoom or the built-in classroom (15 hours a month on yearly Pro).
 2. **Mocks in the exam pattern** Maths and GAT papers with timer, negative marking, rank, percentile, leaderboard and solutions, plus random question order and an anti-cheat screen lock in your app.
 3. **Android and iPhone** Your Android app on your own Play Console and, as on Growth, your iOS app after 30 days on your own App Store Connect account (Apple charges US$99 a year).
-4. **Room for a bigger batch** Yearly Pro has 3 TB of video storage for recorded lectures, 4K video, and 5 seats for the owner and faculty.
+4. **Room for a bigger batch** Yearly Pro has 3 TB of video storage for recorded lectures, 4K video, and 7 seats for the owner and faculty.
 
 ## The maths at your size
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

@@ -2,6 +2,10 @@
 
 Newest first. A newer line always overrides an older one. Add a dated line whenever the owner confirms or changes something, then update `SKILL.md`, the matching reference file and `CLAUDE.md`.
 
+## 2026-12-11
+- **Team seats are 3 / 5 / 7 on every billing (owner):** Starter 3, Growth 5, Pro 7, owner included, the same on yearly and monthly, matching the backend (`allcoachingAdmin/institute/plans.py`). Replaces yearly 1 / 3 / 5 and monthly 5 / 10 / 20 (22 Nov terms, the 2026-12-04 sweep). Seats no longer decide yearly vs monthly; above 7 logins, ask the owner and never promise extra seats. `x_plans.py`, `facts_check.py`, pricing, FAQ, educator agreement, answers, blogs, llms.txt and the brochure swept; the studio plan picker (`allcoaching-educator-preact` `Onboarding/v3/helpers.ts` SEAT_TABLE) still shows the old numbers until it is changed.
+- **Brochure v3 Complete edition live at /brochure.pdf (owner):** 17 pages; adds 12-layer protection, a StillWatch spotlight and an On demand page (watch-time limits, hardware-level DRM, SCORM, simulators, WhatsApp automation, brochure lead forms, B2B sales). Built by `video-studio/brochure/build_v3.py`.
+
 ## 2026-11-25
 - **Font (owner):** Inter everywhere, like Shopify (their site uses its own build of Inter). Inter Tight retired; Instrument Serif only for the wordmark. Script: `.claude/scripts/x_font_inter.py`.
 - **Plan facts re-synced from the studio (studio = final):** team seats yearly 1 / 3 / 5, monthly 5 / 10 / 20 (owner terms 22 Nov). No plan includes a premium theme: Classic is free on every plan, premium themes ₹10,000 each, one-time. `02-pricing.md` rows for seats and themes are superseded by this line.

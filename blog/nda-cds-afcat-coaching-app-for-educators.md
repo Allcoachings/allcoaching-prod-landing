@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/nda-cds-afcat-coaching-app-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 17 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 17 min read
 
 **On this page**
 
@@ -57,7 +57,7 @@ Question Often Asked
 
 ### I'm strong at written-exam coaching but I've never run SSB mock interviews — can I still build a full defence-exam practice?
 
-Yes, structured honestly, and this is a common starting point. Build and sell the written test series first — it is the more standardised, more scalable half, and it establishes your name in the aspirant community. For the SSB layer, you have two realistic paths: bring in a colleague with genuine SSB or defence-service background to run the live mock-interview and GD sessions under the same brand (**every plan except yearly Starter includes several team seats**, so one branded practice can hold both logins), or start the SSB layer with the structured psych-test practice module alone, which requires less specialised live facilitation, and add live mock interviews once you have a qualified collaborator. What a serious aspirant will not forgive is a coach who claims full SSB expertise without it — better to be honest about which half you carry.
+Yes, structured honestly, and this is a common starting point. Build and sell the written test series first — it is the more standardised, more scalable half, and it establishes your name in the aspirant community. For the SSB layer, you have two realistic paths: bring in a colleague with genuine SSB or defence-service background to run the live mock-interview and GD sessions under the same brand (**every plan includes team seats, 3 on Starter, 5 on Growth and 7 on Pro**, so one branded practice can hold both logins), or start the SSB layer with the structured psych-test practice module alone, which requires less specialised live facilitation, and add live mock interviews once you have a qualified collaborator. What a serious aspirant will not forgive is a coach who claims full SSB expertise without it — better to be honest about which half you carry.
 
 ## Illustrative economics.
 
@@ -77,7 +77,7 @@ Question Often Asked
 
 ### What's the catch — what do I actually pay to run a niche exam like this?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). **What does not exist: a setup fee, a sales limit, or any claim on your question bank and students.** The marketplace listing is an extra that can add students; it is not a promise of sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). **What does not exist: a setup fee, a sales limit, or any claim on your question bank and students.** The marketplace listing is an extra that can add students; it is not a promise of sales.
 
 ## Launch your practice in a weekend.
 

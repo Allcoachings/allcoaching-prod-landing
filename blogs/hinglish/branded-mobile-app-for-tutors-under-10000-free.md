@@ -78,7 +78,7 @@ Har AllCoaching plan 7 din ke free trial se shuru hota hai (card nahi chahiye). 
 Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
 - **Branded academy** — apna logo, colors, website; free.allcoaching.in address aur apna domain connect karna (domain aap registrar se khareedte hain).
-- **Apna Android aur iOS app** — aapke apne Google Play Console aur App Store account par.
+- **Apna Android app** — aapke apne Google Play Console account par. iOS app Starter par nahi hai; Growth aur Pro par 30 din baad milta hai.
 - **Video** — 512 GB storage aur 512 GB streaming mahina, 1080p; YouTube video unlimited (branded player).
 - **Live classes** — YouTube Live ya Zoom par unlimited; built-in live classroom 5 ghante mahina.
 - **Courses, tests aur notes** — unlimited courses, tests aur students; DRM aur watermarking.

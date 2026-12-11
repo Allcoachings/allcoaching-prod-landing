@@ -8,7 +8,7 @@ Short answer
 
 Start on AllCoaching's **yearly Starter plan: ₹6,999 a year plus a 10% fee per sale**. You set up an academy in your own name with your own domain and Android app, upload recorded lectures and NEET-pattern tests, and take live doubt classes on YouTube Live or Zoom. At ₹2 lakh of first-year sales (illustrative) the platform costs ₹26,999 a year before GST. AllCoaching is software for your own academy: it is not a Kota coaching and it does not send you students.
 
-Pick **Yearly Starter** ₹6,999 a year + 10% per sale · 1 seat
+Pick **Yearly Starter** ₹6,999 a year + 10% per sale · 3 seats
 
 Cost at ₹2 lakh of sales **₹26,999 a year** Illustrative, before GST
 
@@ -34,7 +34,7 @@ Your first course: title, description, banner and teaching language. The course 
 
 ## The maths at your size
 
-| Your yearly sales | Yearly Starter · 1 seat | Yearly Growth · iOS | Yearly Pro · iOS | Monthly Starter (0%) |
+| Your yearly sales | Yearly Starter · 3 seats | Yearly Growth · iOS | Yearly Pro · iOS | Monthly Starter (0%) |
 | --- | --- | --- | --- | --- |
 | ₹1 lakh | ₹16,999 | ₹20,499 | ₹29,999 | ₹47,988 |
 | ₹2 lakh (illustrative) | ₹26,999 | ₹27,999 | ₹34,999 | ₹47,988 |
@@ -49,7 +49,7 @@ That depends on your agreement with the institute, not on the software. Read you
 
 **Do I need a team to run it?**
 
-No. Yearly Starter has one seat, for you. When you add an assistant or a second teacher, yearly Growth has 3 seats.
+No. Yearly Starter has 3 seats with yours included, so an assistant or a second teacher can get their own login later on the same plan. Students never use a seat.
 
 **Can students outside Kota join?**
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

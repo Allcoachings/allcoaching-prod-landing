@@ -23,7 +23,7 @@
     [
       "Pick",
       "Yearly Growth",
-      "₹12,999 a year + 7.5% · 3 seats"
+      "₹12,999 a year + 7.5% · 5 seats"
     ],
     [
       "Cost at ₹3 lakh of fees",
@@ -33,7 +33,7 @@
     [
       "Fees under ~₹2.4 lakh",
       "Yearly Starter",
-      "₹6,999 a year + 10% · 1 seat · no iOS"
+      "₹6,999 a year + 10% · 3 seats · no iOS"
     ]
   ],
   "not_fit": [
@@ -62,16 +62,16 @@
     ],
     [
       "Lowest cost at your size",
-      "Between about ₹2.4 lakh and ₹4.7 lakh of yearly fees, yearly Growth costs less than yearly or monthly Starter, and adds 3 logins and your own iOS app after 30 days for parents on iPhones."
+      "Between about ₹2.4 lakh and ₹4.7 lakh of yearly fees, yearly Growth costs less than yearly or monthly Starter, and adds two more logins (5 in all) and your own iOS app after 30 days for parents on iPhones."
     ]
   ],
   "maths": {
     "h2": "The maths at your size",
     "head": [
       "Your yearly fees",
-      "Yearly Starter (10%) · 1 seat",
-      "Yearly Growth (7.5%) · 3 seats · iOS",
-      "Monthly Starter (0%) · 5 seats"
+      "Yearly Starter (10%) · 3 seats",
+      "Yearly Growth (7.5%) · 5 seats · iOS",
+      "Monthly Starter (0%) · 3 seats"
     ],
     "rows": [
       [
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

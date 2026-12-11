@@ -18,22 +18,22 @@
     "Selling a mock test series",
     "Students on phone and laptop"
   ],
-  "short_answer": "Use AllCoaching on the <b>monthly Growth plan: ₹5,999 a month, 0% commission, 10 team seats</b>. Each teacher gets an Editor login, and tests come with rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard under your institute's name. If only 4 teachers need a login, yearly Pro (5 seats, ₹24,999 a year + 5% per sale) also fits.",
+  "short_answer": "Use AllCoaching on the <b>yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, with 7 team seats</b>. Each teacher gets an Editor login, and tests come with rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard under your institute's name. At ₹5 lakh of yearly sales (illustrative) it costs ₹49,999 before GST; above about ₹14.2 lakh, monthly Pro at 0% commission costs less with the same 7 seats.",
   "pick": [
     [
       "Pick",
-      "Monthly Growth",
-      "₹5,999 a month · 0% commission"
+      "Yearly Pro",
+      "₹24,999 a year + 5% · 7 seats"
     ],
     [
-      "Cost for a year",
-      "₹71,988",
-      "Before GST, any sales level"
+      "Cost at ₹5 lakh of sales",
+      "₹49,999 a year",
+      "Illustrative, before GST"
     ],
     [
       "Seats",
-      "10 logins",
-      "You plus up to 9 teachers"
+      "7 logins",
+      "You plus up to 6 teachers"
     ]
   ],
   "not_fit": [
@@ -49,15 +49,15 @@
   "why": [
     [
       "Six people need six logins",
-      "Team seats include you, the Owner. 5 teachers plus you is 6 people, so monthly Growth with 10 seats fits with room to grow. Teachers get Editor or Analyst roles, never your billing or payouts."
+      "Team seats include you, the Owner. 5 teachers plus you is 6 people, so Pro with 7 seats fits with one to spare; Growth has 5. Teachers get Editor or Analyst roles, never your billing or payouts. Students never use a seat."
     ],
     [
       "The test engine JEE students expect",
       "Rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard. In the app, an anti-cheat screen lock keeps students inside the test."
     ],
     [
-      "0% commission on every sale",
-      "On monthly plans you keep 100% of each sale, before payment-gateway charges. A test series that sells well does not raise your platform bill."
+      "0% once sales grow",
+      "Yearly Pro adds a 5% fee per sale to ₹24,999 a year. Above about ₹14.2 lakh of yearly sales, monthly Pro at ₹7,999 a month and 0% commission costs less, with the same 7 seats and no sales limit."
     ],
     [
       "Sold under your own name",
@@ -75,25 +75,31 @@
     "rows": [
       [
         "Monthly Starter",
-        "5",
+        "3",
         "₹47,988",
         "No"
       ],
       [
-        "Yearly Pro",
+        "Yearly Growth",
         "5",
-        "₹49,999",
+        "₹50,499",
         "After 30 days"
       ],
       [
         "Monthly Growth",
-        "10",
+        "5",
         "₹71,988",
         "After 30 days"
       ],
       [
+        "Yearly Pro",
+        "7",
+        "₹49,999",
+        "After 30 days"
+      ],
+      [
         "Monthly Pro",
-        "20",
+        "7",
         "₹95,988",
         "After 30 days"
       ]
@@ -101,10 +107,11 @@
     "best": [
       null,
       null,
+      null,
       0,
       null
     ],
-    "caption": "Total platform cost for a year at ₹5 lakh of sales (illustrative), before 18% GST and payment-gateway charges. Seats include the Owner. Monthly Growth is the pick for 6 people; the 5-seat plans fit only if 4 teachers need a login."
+    "caption": "Total platform cost for a year at ₹5 lakh of sales (illustrative), before 18% GST and payment-gateway charges. Seats include the Owner and are the same on yearly and monthly billing. Yearly Pro is the pick for 6 people; the 5-seat Growth plans fit only if 4 teachers need a login, and monthly Starter (3 seats) only if 2 do."
   },
   "followups": [
     [
@@ -161,5 +168,5 @@
     ]
   ],
   "date_published": "2026-12-04",
-  "date_modified": "2026-12-04"
+  "date_modified": "2026-12-11"
 }

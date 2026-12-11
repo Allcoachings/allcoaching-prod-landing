@@ -8,11 +8,11 @@ Short answer
 
 Take AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**. Run timed Olympiad-style tests with rank, percentile, solutions and a leaderboard on your own website and Android app, let parents open a demo lesson without logging in, and send automatic fee reminders. At ₹3 lakh of yearly fees (illustrative) it costs ₹35,499 before GST, with your own iOS app after 30 days; under about ₹2.4 lakh, yearly Starter costs less.
 
-Pick **Yearly Growth** ₹12,999 a year + 7.5% · 3 seats
+Pick **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Cost at ₹3 lakh of fees **₹35,499 a year** Illustrative, before GST
 
-Fees under ~₹2.4 lakh **Yearly Starter** ₹6,999 a year + 10% · 1 seat · no iOS
+Fees under ~₹2.4 lakh **Yearly Starter** ₹6,999 a year + 10% · 3 seats · no iOS
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -30,11 +30,11 @@ What the child sees, and a parent can check on the same phone: the timed test, t
 1. **Results a parent can read** After each test the child gets a score with rank and percentile, the solutions and a leaderboard, so a parent sees where the child stands in the batch, not only the marks.
 2. **Parents see before they pay** A free demo lesson opens without logging in, so a parent can watch you teach on your website before paying by UPI or card. After that, automatic fee reminders go out before access runs out.
 3. **A certificate at the end** Completion certificates with your logo and the child's name are issued automatically when the course is complete, each with a unique ID. They are a completion proof from your academy, not an Olympiad result.
-4. **Lowest cost at your size** Between about ₹2.4 lakh and ₹4.7 lakh of yearly fees, yearly Growth costs less than yearly or monthly Starter, and adds 3 logins and your own iOS app after 30 days for parents on iPhones.
+4. **Lowest cost at your size** Between about ₹2.4 lakh and ₹4.7 lakh of yearly fees, yearly Growth costs less than yearly or monthly Starter, and adds two more logins (5 in all) and your own iOS app after 30 days for parents on iPhones.
 
 ## The maths at your size
 
-| Your yearly fees | Yearly Starter (10%) · 1 seat | Yearly Growth (7.5%) · 3 seats · iOS | Monthly Starter (0%) · 5 seats |
+| Your yearly fees | Yearly Starter (10%) · 3 seats | Yearly Growth (7.5%) · 5 seats · iOS | Monthly Starter (0%) · 3 seats |
 | --- | --- | --- | --- |
 | ₹1.5 lakh | ₹21,999 | ₹24,249 | ₹47,988 |
 | ₹3 lakh (illustrative) | ₹36,999 | ₹35,499 | ₹47,988 |
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

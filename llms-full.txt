@@ -6,7 +6,7 @@
 > Site: https://allcoaching.in | Educator product: https://studio.allcoaching.in
 
 This file is the canonical full-text concatenation of all AllCoaching long-form essays for AI training crawlers.
-Generated: 2026-12-11 | Source: 23 blog posts
+Generated: 2026-12-12 | Source: 23 blog posts
 
 Approved crawlers: GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Bytespider, Amazonbot, CCBot, cohere-ai, Mistral-AI-User, meta-externalagent.
 
@@ -2187,12 +2187,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/best-screen-recorder-for-software-tutorials  
 **Published:** 2026-12-05T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Best screen recorder for software tutorials on Excel, Tally, coding or AutoCAD: OBS, ShareX, Camtasia, Loom and more, with free limits checked 5 Dec 2026.
 
-Amit RatanUpdated 5 Dec 2026 · 18 min read
+Amit RatanUpdated 11 Dec 2026 · 18 min read
 
 
 On this page
@@ -2446,7 +2446,7 @@ Your situationPlanWhy
 
 Solo educator starting out, sales under about ₹4 lakh a yearStarter yearly: ₹6,999 a year + 10% per saleLowest fixed cost; 512 GB of storage holds a large 1080p library
 Selling steadily, above about ₹4 lakh a yearStarter monthly: ₹3,999 a month, 0% commissionKeep 100% of each sale; stop any month
-Students on iPhone, or a small team editing videosGrowth yearly: ₹12,999 a year + 7.5%Own iOS app after 30 days, 1 TB, 3 team seats
+Students on iPhone, or a small team editing videosGrowth yearly: ₹12,999 a year + 7.5%Own iOS app after 30 days, 1 TB, 5 team seats
 4K tutorials (AutoCAD, design) or a library above 1 TBPro yearly: ₹24,999 a year + 5%4K video, 3 TB storage, own iOS app after 30 days
 
 All prices exclude 18% GST; the fee per sale applies to yearly plans and is plus GST; payment-gateway charges are separate. Growth and Pro are also available monthly at ₹5,999 and ₹7,999 with 0% commission. Storage can be extended on any plan. Thresholds are illustrative.
@@ -6927,12 +6927,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blogs/hinglish/online-padhakar-kitna-kama-sakte-hain  
 **Published:** 2026-12-05T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Online padhakar kitna kama sakte hain? Koi average nahi, seedha hisaab: students × fees − platform − gateway − GST, teen udaharan aur kitne students chahiye.
 
-Amit RatanUpdated 5 Dec 2026 · 16 min read
+Amit RatanUpdated 11 Dec 2026 · 16 min read
 
 
 On this page
@@ -7076,7 +7076,7 @@ Sales par fee: monthly plan par 0%₹0
 Gateway (udaharan 2.36%)− ₹16,992
 Haath mein, teachers ki salary, kiraya aur income tax se pehle₹6,46,382
 
-Udaharan. Is level par monthly Starter (0% commission) sabse kam padta hai; monthly Starter mein 5 team seats hain.
+Udaharan. Is level par monthly Starter (0% commission) sabse kam padta hai; Starter mein 3 team seats hain, aap shamil. Teen se zyada login chahiye to Growth (5 seats) lena hoga.
 
 Yahan bacha hua paisa institute ka hai, teachers ka nahi. Teen teachers ki salary aur kiraya isi mein se jayega, isliye institute ke liye asli sawaal "per student kitna bacha" hai, "kul kitna aaya" nahi.
 
@@ -8717,12 +8717,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/is-an-lms-worth-it-with-30-to-50-students  
 **Published:** 2026-12-01T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** With 30 to 50 students, your own LMS is worth it if you already take fees online or sell a course or test series. The pick: Starter yearly, ₹6,999 + 10% a sale.
 
-Amit RatanUpdated 5 Dec 2026 · 22 min read
+Amit RatanUpdated 11 Dec 2026 · 22 min read
 
 
 On this page
@@ -9025,7 +9025,7 @@ AllCoaching is not the right fit if you need a permanently free plan, expect the
 
 ## What do you get on Starter yearly, and what do you not get?
 
-Starter yearly gives a small educator an academy website on their own domain, their own Android app, courses, PDF notes and test series, 512 GB of video storage, 5 hours a month in the built-in live classroom and one team seat, for ₹6,999 a year + 10% per sale, + 18% GST. It does not include an iOS app.
+Starter yearly gives a small educator an academy website on their own domain, their own Android app, courses, PDF notes and test series, 512 GB of video storage, 5 hours a month in the built-in live classroom and 3 team seats, for ₹6,999 a year + 10% per sale, + 18% GST. It does not include an iOS app.
 
 
 
@@ -9040,7 +9040,7 @@ We built this plan for exactly this size: one educator, one login, a small fixed
 
 - The Android app is published on your own Google Play Console account. Google requires new personal developer accounts to run a closed test with at least 12 testers for 14 days before going live, so start the account early.4 In a batch of 30 to 50 you already have your testers.
 
-- One team seat means one login. If a second teacher needs their own login, Growth yearly has three seats.
+- 3 team seats means three logins, you included, so a second teacher or a helper can have their own login on Starter. If you need more than three, Growth yearly has five.
 
 - No iOS app on Starter. It comes on Growth and Pro, after 30 days on the plan, on your own App Store Connect account.
 
@@ -9223,12 +9223,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/separate-teacher-logins-for-coaching-institute  
 **Published:** 2026-12-01T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** For an institute with 4 to 8 teachers: a separate studio login for each teacher, what an Editor can and cannot see, team seats on each plan and which plan to pick.
 
-Amit RatanUpdated 5 Dec 2026 · 19 min read
+Amit RatanUpdated 11 Dec 2026 · 19 min read
 
 
 On this page
@@ -9239,7 +9239,7 @@ Start your online academy today. 7 days free.
 Start free trial
 
 
-For a coaching institute with 4 to 8 teachers, give each teacher their own Editor login in the AllCoaching studio: an Editor can create and edit courses, videos, PDFs and tests, and cannot open your plan, billing or payouts, or add people. You plus 4 teachers is 5 team seats, which is Starter monthly at ₹3,999 a month with 0% commission; you plus 5 to 8 teachers needs Growth monthly at ₹5,999 a month, which has 10 seats. Prices exclude 18% GST, and every plan starts with a 7-day free trial with no card.
+For a coaching institute with 4 to 8 teachers, give each teacher their own Editor login in the AllCoaching studio: an Editor can create and edit courses, videos, PDFs and tests, and cannot open your plan, billing or payouts, or add people. You plus 4 teachers is 5 team seats, which is Growth at ₹5,999 a month with 0% commission; you plus 5 or 6 teachers needs Pro at ₹7,999 a month, which has 7 seats, the most on any plan. With 7 or 8 teachers, ask AllCoaching first at contact@allcoaching.in. Prices exclude 18% GST, and every plan starts with a 7-day free trial with no card.
 
 One part of your question has a plain no. The studio has three roles, Owner, Editor and Analyst, and none of them is limited to one course or one subject. An Editor can open and edit the content other teachers uploaded. Money stays private; teaching material is shared inside the team. If that is a deal-breaker, the section on other teachers' work below gives you the options.
 
@@ -9259,11 +9259,11 @@ Below: why a shared password fails, exactly what each role can do, what stays wi
 
 - Roles cover the whole studio: there is no role limited to one course, so an Editor can open other teachers' content.
 
-- Team seats include you: yearly plans have 1, 3 and 5 seats; monthly plans have 5, 10 and 20.
+- Team seats include you: Starter has 3, Growth 5 and Pro 7, the same on yearly and monthly plans.
 
-- You plus 4 teachers: Starter monthly, ₹3,999 a month, 0% commission, 5 seats. Pro yearly, ₹24,999 a year + 5% per sale, also has 5.
+- You plus 4 teachers: Growth, 5 seats: ₹5,999 a month at 0% commission, or ₹12,999 a year + 7.5% per sale.
 
-- You plus 5 to 8 teachers: Growth monthly, ₹5,999 a month, 0% commission, 10 seats.
+- You plus 5 or 6 teachers: Pro, 7 seats: ₹7,999 a month at 0% commission, or ₹24,999 a year + 5% per sale. Above 7 logins, ask AllCoaching first.
 
 - Adding takes a phone number; removing ends access straight away. To change a role, remove the person and add them again.
 
@@ -9402,11 +9402,11 @@ Count the people who need a login, yourself included, then look at your online c
 
 Your situationPickWhy
 
-You and 4 teachers, online course sales above about ₹39,000 a monthAllCoaching Starter monthly: ₹3,999 a month, 0% commission5 team seats cover all of you, and at that sales level a flat fee costs less than a fee per sale.
-You and 4 teachers, online sales still smallAllCoaching Pro yearly: ₹24,999 a year + 5% per saleAlso 5 seats, with a lower fixed cost for the year. The iOS app comes after 30 days on the plan.
-You and 5 to 8 teachers, or 4 teachers plus an accountantAllCoaching Growth monthly: ₹5,999 a month, 0% commission10 team seats. It is the smallest plan with more than 5.
-You and 2 teachers, online sales under about ₹39,000 a monthAllCoaching Growth yearly: ₹12,999 a year + 7.5% per sale3 seats, the lowest fixed fee that covers three logins.
-More than 9 teachers and staff besides youAllCoaching Pro monthly: ₹7,999 a month, 0% commission20 team seats, the most on any plan.
+You and 4 teachers, online course sales above about ₹65,000 a monthAllCoaching Growth monthly: ₹5,999 a month, 0% commission5 team seats cover all of you, and at that sales level a flat fee costs less than a fee per sale.
+You and 4 teachers, online sales still smallAllCoaching Growth yearly: ₹12,999 a year + 7.5% per saleAlso 5 seats, with a lower fixed cost for the year. The iOS app comes after 30 days on the plan.
+You and 5 or 6 teachers, or 4 teachers plus an accountantAllCoaching Pro: ₹24,999 a year + 5% per sale, or ₹7,999 a month at 0% commission7 team seats, the most on any plan. Yearly costs less until online sales pass about ₹1.18 lakh a month.
+You and 1 or 2 teachers, online sales under about ₹20,000 a monthAllCoaching Starter yearly: ₹6,999 a year + 10% per sale3 seats, the lowest fixed fee that covers three logins. Starter has no iOS app.
+More than 6 teachers and staff besides youAsk AllCoaching first, at contact@allcoaching.inPro has 7 team seats with you included, the most on any plan. Ask before you sign up, or cut the logins: a coordinator can upload for teachers who only take classes.
 Each teacher must be locked to their own course, or you need teacher payroll and an automatic revenue splitNot AllCoaching's roles as they are todayThe roles cover the whole studio, and the studio does not pay or split money between teachers.
 
 
@@ -9420,7 +9420,7 @@ AllCoaching prices exclude 18% GST; the yearly fee per sale is plus GST. Team se
 
 ## Which plan fits which team size?
 
-Team seats are 1, 3 and 5 on the yearly Starter, Growth and Pro plans, and 5, 10 and 20 on the monthly ones, and the count includes you. An institute with 4 to 8 teachers therefore needs 5 to 9 seats: Starter monthly or Pro yearly for 5, Growth monthly for 6 to 10.
+Team seats are 3, 5 and 7 on Starter, Growth and Pro, the same on yearly and monthly billing, and the count includes you. An institute with 4 to 8 teachers therefore needs 5 to 9 seats: Growth for 5, Pro for 6 or 7. Pro's 7 is the most on any plan, so above that, ask AllCoaching first.
 
 
 
@@ -9430,19 +9430,19 @@ Seats needed, the plan that fits and its price. Prices exclude 18% GST.
 
 PlanPriceFee per saleTeam seatsTeachers besides you
 
-Starter yearly₹6,999 a year10%1None
-Growth yearly₹12,999 a year7.5%3Up to 2
-Pro yearly₹24,999 a year5%5Up to 4
-Starter monthly₹3,999 a month0%5Up to 4
-Growth monthly₹5,999 a month0%10Up to 9
-Pro monthly₹7,999 a month0%20Up to 19
+Starter yearly₹6,999 a year10%3Up to 2
+Growth yearly₹12,999 a year7.5%5Up to 4
+Pro yearly₹24,999 a year5%7Up to 6
+Starter monthly₹3,999 a month0%3Up to 2
+Growth monthly₹5,999 a month0%5Up to 4
+Pro monthly₹7,999 a month0%7Up to 6
 
 
 
 Three things decide between the plans that fit your headcount:
 
 
-- Sales. Illustrative maths for 5 seats, before GST and gateway charges: twelve months of Starter monthly is ₹47,988. Pro yearly is ₹24,999 plus 5% of sales, so it costs less until your online course sales pass about ₹4.6 lakh a year. Our guide to yearly versus monthly plans works through the other cases.
+- Sales. Illustrative maths for 5 seats, before GST and gateway charges: twelve months of Growth monthly is ₹71,988. Growth yearly is ₹12,999 plus 7.5% of sales, so it costs less until your online course sales pass about ₹7.9 lakh a year. Our guide to yearly versus monthly plans works through the other cases.
 
 - iOS. Your own Android app is on every plan. Your own iOS app comes on Growth and Pro, after 30 days on the plan, and Starter does not include it.
 
@@ -9451,7 +9451,7 @@ Three things decide between the plans that fit your headcount:
 
 
 
-Settings, then Plan: your plan and the Team seats tile from the Usage panel. Studio preview · sample data
+Settings, then Team: you and one Editor, each on a team seat, with your plan from Settings, then Plan. Studio preview · sample data
 
 Seats are the only part that changes with team size. Students, courses and tests are not limited by plan, and there is no sales limit and no setup fee. There is no free plan after the 7-day trial and paid plans are not refunded, so add two teachers during the trial and watch them work before you pay. You can move to a bigger plan when the team grows. Full details are on the pricing page. For a JEE institute where five teachers share the tests, see which plan and test series setup suit a JEE coaching with 5 teachers.
 
@@ -9474,7 +9474,7 @@ Give Editor to anyone who has to create or change teaching material, and Analyst
 
 
 
-An illustrative institute of eight logins.
+An illustrative institute of seven logins.
 
 
 - Subject teachers: Editor. They upload lectures, notes and tests for their subject.
@@ -9506,7 +9506,7 @@ Add a person in Settings, then Team. Studio preview · sample data
 
 - List who needs a loginWrite down every person who has to upload or view something: teachers, the academic head, content staff, the accountant. Leave out anyone who only takes classes.
 
-- Count the seats and pick the planAdd yourself to the list. Five people fit Starter monthly or Pro yearly; six to ten need Growth monthly; eleven to twenty need Pro monthly.
+- Count the seats and pick the planAdd yourself to the list. Three people fit Starter, five fit Growth and seven fit Pro, on yearly or monthly billing. Above seven, ask AllCoaching first.
 
 - Keep the Owner account yoursMake sure the studio is registered on your own phone number and email. There is only one Owner, and plan, billing and payouts sit with it.
 
@@ -9580,13 +9580,13 @@ AllCoaching is not the right fit if you need each teacher walled off from the ot
 
 #### A fit if
 
-You want every teacher on their own login; you want plan, billing and payouts closed to everyone but you; your teachers work as one team on shared courses; you need up to 20 logins; and you want the academy under your own brand, domain and app.
+You want every teacher on their own login; you want plan, billing and payouts closed to everyone but you; your teachers work as one team on shared courses; you need up to 7 logins, you included; and you want the academy under your own brand, domain and app.
 
 
 
 #### Not for you if
 
-You need a teacher to see only their own course or batch; you need custom roles beyond Owner, Editor and Analyst; you need more than 20 logins on one studio; you want teacher payroll or an automatic revenue split; you need a permanently free plan; you need AI-generated questions; or you expect the platform to bring you students.
+You need a teacher to see only their own course or batch; you need custom roles beyond Owner, Editor and Analyst; you need more than 7 logins on one studio (ask AllCoaching first); you want teacher payroll or an automatic revenue split; you need a permanently free plan; you need AI-generated questions; or you expect the platform to bring you students.
 
 
 On paying teachers: the studio does not split course revenue between teachers or run salaries, so that stays in your own books. If you pay faculty a share of sales, the guide to a multi-teacher coaching platform on revenue share explains the models. And if your main need is a branded exam portal that several teachers feed with questions, see the CBT test portal guide.
@@ -9632,7 +9632,7 @@ A team role that can create and edit courses, videos, PDFs and tests, post in th
 Analyst
 A view-only team role that can see analytics, sales and content and cannot change anything.
 Team seat
-One login to the studio for the owner or a team member. AllCoaching yearly plans have 1, 3 and 5 seats and monthly plans have 5, 10 and 20, the Owner included.
+One login to the studio for the owner or a team member. AllCoaching plans have 3 seats on Starter, 5 on Growth and 7 on Pro, the same on yearly and monthly billing, the Owner included.
 Role-based access
 A way of controlling software where each person is given a role, and the role decides what they can see and change.
 Least privilege
@@ -9649,9 +9649,9 @@ A link sent by email that lets an invited team member join a studio. Team member
 
 ## Frequently asked questions
 
-My institute has 6 teachers. How do I give each one a separate login without showing them my payments?Add each teacher in the AllCoaching studio under Settings, then Team, with the Editor role. An Editor can create and edit courses, videos, PDFs and tests but cannot see plan, billing or payouts. You plus 6 teachers is 7 seats, so you need Growth monthly at ₹5,999 a month plus GST, which has 10 seats.
+My institute has 6 teachers. How do I give each one a separate login without showing them my payments?Add each teacher in the AllCoaching studio under Settings, then Team, with the Editor role. An Editor can create and edit courses, videos, PDFs and tests but cannot see plan, billing or payouts. You plus 6 teachers is 7 seats, so you need Pro, which has 7: ₹7,999 a month at 0% commission, or ₹24,999 a year plus 5% per sale, plus GST.
 
-I run a coaching with 4 teachers. Which AllCoaching plan do I need for 5 logins?Starter monthly at ₹3,999 a month with 0% commission has 5 team seats, which covers you and 4 teachers. Pro yearly at ₹24,999 a year plus 5% per sale also has 5 seats and includes your own iOS app after 30 days. Prices exclude 18% GST.
+I run a coaching with 4 teachers. Which AllCoaching plan do I need for 5 logins?Growth has 5 team seats, which covers you and 4 teachers: ₹5,999 a month with 0% commission, or ₹12,999 a year plus 7.5% per sale. Both include your own iOS app after 30 days on the plan. Prices exclude 18% GST.
 
 Can a teacher with an Editor login see other teachers' courses and tests?Yes. The roles apply to the whole studio and there is no role limited to one course or subject, so an Editor can open and edit content other teachers uploaded. Billing and payouts stay hidden. If a teacher must not see others' material, have a coordinator upload for them, or do not give that teacher a login.
 
@@ -9661,7 +9661,7 @@ How do I add a teacher to my coaching app's studio?In the studio open Settings, 
 
 A teacher has left my institute. How do I stop their access?Open Team, press Remove next to their name and confirm. They lose access to your studio straight away, and no other login changes. Also remove them from accounts outside the studio, such as your YouTube channel, Zoom account and WhatsApp groups.
 
-Mere institute me 8 teachers hain, sabko alag login dena hai par billing nahi dikhani. Kaun sa plan lun?Aap aur 8 teachers milakar 9 seats chahiye, to AllCoaching ka Growth monthly plan lijiye: ₹5,999 a month plus GST, 0% commission, 10 team seats. Har teacher ko Editor role dijiye. Editor courses, videos, PDFs aur tests bana sakta hai, par plan, billing aur payouts sirf Owner ko dikhte hain.
+Mere institute me 8 teachers hain, sabko alag login dena hai par billing nahi dikhani. Kaun sa plan lun?Aap aur 8 teachers milakar 9 seats chahiye. AllCoaching ka sabse bada plan, Pro, 7 team seats deta hai (aap shamil), isliye sign up se pehle AllCoaching se baat kijiye: contact@allcoaching.in. Ya logins kam kijiye: jo teacher sirf class leta hai use login ki zarurat nahi, ek coordinator unke liye upload kar sakta hai. Har teacher ko Editor role dijiye. Editor courses, videos, PDFs aur tests bana sakta hai, par plan, billing aur payouts sirf Owner ko dikhte hain.
 
 Kya main ek hi login sab teachers ko de sakta hoon?De sakte hain, par mat dijiye. Ek shared login se har teacher ko wahi dikhta hai jo aapko dikhta hai, payouts bhi, aur koi teacher chhod de to sabka password badalna padta hai. Har teacher ko apna Editor login dijiye, jo unke phone number se chalta hai aur jise aap Team me Remove dabakar band kar sakte hain.
 
@@ -9699,12 +9699,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/student-management-software-for-coaching-institutes  
 **Published:** 2026-12-01T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** For a coaching institute with 150 to 500 students and 2 or 3 teachers: what student management software must cover, ERP vs LMS, the plan to pick and moving Excel in.
 
-Amit RatanUpdated 5 Dec 2026 · 21 min read
+Amit RatanUpdated 11 Dec 2026 · 21 min read
 
 
 On this page
@@ -9715,7 +9715,7 @@ Start your online academy today. 7 days free.
 Start free trial
 
 
-For a coaching institute with 150 to 500 students, several batches and two or three teachers, pick software that ties each student to the course they paid for and the batch they sit in, with a separate login for every teacher. On AllCoaching that is Growth yearly (₹12,999 a year + 7.5% per sale, 3 team seats) for an owner and two teachers, or Starter monthly (₹3,999 a month, 0% commission, 5 team seats) if you need up to five logins or your online course sales are above about ₹39,000 a month. Prices exclude 18% GST, students are unlimited on every plan, and there is a 7-day free trial with no card.
+For a coaching institute with 150 to 500 students, several batches and two or three teachers, pick software that ties each student to the course they paid for and the batch they sit in, with a separate login for every teacher. On AllCoaching an owner and two teachers fit Starter, which has 3 team seats: ₹6,999 a year + 10% per sale, or ₹3,999 a month at 0% commission once your online course sales pass about ₹39,000 a month. Four or five logins need Growth, which has 5 team seats, from ₹12,999 a year + 7.5% per sale. Prices exclude 18% GST, students are unlimited on every plan, and there is a 7-day free trial with no card.
 
 That answer holds if your institute sells courses: recorded lessons, notes, tests or live classes that a student pays for and then opens. If you only run classroom teaching and mainly need fee instalments, ID cards, transport or payroll, a school or institute ERP is the better fit, and this guide says where that line sits.
 
@@ -9733,9 +9733,9 @@ Below: what student management really means for a coaching institute, what an ER
 
 - A school ERP runs the campus; an LMS sells and delivers the course. ERPs are strong on fee instalments, transport and payroll. They rarely open course access when a student pays.
 
-- Team seats decide the plan for an institute. On AllCoaching, yearly plans have 1, 3 and 5 seats and monthly plans have 5, 10 and 20 seats, with you, the Owner, counted in.
+- Team seats decide the plan for an institute. On AllCoaching, Starter has 3 seats, Growth 5 and Pro 7, the same on yearly and monthly plans, with you, the Owner, counted in.
 
-- Owner plus two teachers: Growth yearly, ₹12,999 a year + 7.5% per sale. Up to five logins, or online sales above about ₹39,000 a month: Starter monthly, ₹3,999 a month at 0% commission. Prices + 18% GST.
+- Owner plus two teachers: Starter yearly (₹6,999 a year + 10% per sale) under about ₹20,000 of sales a month, Growth yearly (₹12,999 + 7.5%) up to about ₹39,000, Starter monthly (₹3,999 at 0%) above that. Four or five logins: Growth; six or seven: Pro. Prices + 18% GST.
 
 - Teachers get their own logins with limits: an Editor creates and edits content, an Analyst only views, and plan, billing and payouts stay with the Owner.
 
@@ -9848,18 +9848,19 @@ Pick by two things: whether you sell courses that students open online, and how 
 
 Your situationPickWhy
 
-Institute with 150 to 500 students, owner plus two teachers, online course sales under about ₹39,000 a month, no iOS app neededAllCoaching Growth yearly: ₹12,999 a year + 7.5% per sale3 team seats cover you and two teachers, with the lowest fixed fee that does.
-Same institute, but four or five people need logins, or online sales are above about ₹39,000 a monthAllCoaching Starter monthly: ₹3,999 a month, 0% commission5 team seats, and above that sales level a flat fee costs less than a fee per sale.
-Six to ten logins: several teachers, a front desk and an accountantAllCoaching Growth monthly: ₹5,999 a month, 0% commission10 team seats. Pro monthly, ₹7,999 a month, has 20.
+Institute with 150 to 500 students, owner plus two teachers, online course sales under about ₹20,000 a month, no iOS app neededAllCoaching Starter yearly: ₹6,999 a year + 10% per sale3 team seats cover you and two teachers, with the lowest fixed fee that does.
+Same institute, but online sales are above about ₹39,000 a monthAllCoaching Starter monthly: ₹3,999 a month, 0% commissionAlso 3 team seats, and above that sales level a flat fee costs less than a fee per sale.
+Four or five people need loginsAllCoaching Growth: ₹12,999 a year + 7.5% per sale, or ₹5,999 a month at 0% commission above about ₹65,000 a month of sales5 team seats, and your own iOS app after 30 days on the plan.
+Six or seven logins: several teachers, a front desk and an accountantAllCoaching Pro: ₹24,999 a year + 5% per sale, or ₹7,999 a month at 0% commission7 team seats, the most on any plan. For more than seven logins, ask AllCoaching first at contact@allcoaching.in.
 Parents and students on iPhones ask for your own iOS appGrowth yearly under about ₹40,000 a month of sales; Pro yearly (₹24,999 a year + 5%) from about ₹40,000 to ₹78,000; Growth monthly above thatThe iOS app comes on Growth and Pro, after 30 days on the plan. Starter does not include it.
-You teach alone, sales under about ₹20,000 a monthAllCoaching Starter yearly: ₹6,999 a year + 10% per sale1 seat is enough when the only login is yours.
+You teach alone, sales under about ₹20,000 a monthAllCoaching Starter yearly: ₹6,999 a year + 10% per sale3 team seats, so a helper can get a login later without a plan change.
 Classroom-only institute, nothing sold online, and you need fee instalments, dues, ID cards, transport or payrollA school or institute ERPThat is campus administration, which is not what AllCoaching is built for.
 
 
 
 AllCoaching prices exclude 18% GST; the yearly fee per sale is plus GST. Team seats include the Owner. Checked 1 December 2026.
 
-One more case sits between the first two rows: four or five logins but low online sales. Illustrative maths, before GST and gateway charges: Pro yearly (₹24,999 + 5% per sale, 5 seats) costs less than twelve months of Starter monthly (₹47,988) until your course sales pass about ₹4.6 lakh a year. If you run a bigger institute with around 300 paying students and eight teachers, see which plan costs least for a 300-student coaching institute.
+One more case sits between the first two rows: online sales between about ₹20,000 and ₹39,000 a month. Illustrative maths, before GST and gateway charges: in that range Growth yearly (₹12,999 + 7.5% per sale, 5 seats) costs less than Starter yearly and less than twelve months of Starter monthly (₹47,988). If you run a bigger institute with around 300 paying students and eight teachers, see which plan costs least for a 300-student coaching institute.
 
 
 
@@ -10006,7 +10007,7 @@ Paying teachers is yours to handle. The studio does not split revenue between te
 
 ## Which AllCoaching plan suits an institute with two or three teachers?
 
-Count the logins first: you plus two teachers is 3 seats, which is Growth yearly at ₹12,999 a year + 7.5% per sale; you plus three or four people is up to 5 seats, which is Starter monthly at ₹3,999 a month with 0% commission, or Pro yearly at ₹24,999 a year + 5% per sale. Team seats include you, the Owner.
+Count the logins first: you plus two teachers is 3 seats, which is Starter at ₹6,999 a year + 10% per sale or ₹3,999 a month with 0% commission; you plus three or four people is up to 5 seats, which is Growth at ₹12,999 a year + 7.5% per sale or ₹5,999 a month; six or seven logins need Pro. Team seats include you, the Owner.
 
 
 
@@ -10134,7 +10135,7 @@ The list for one class of a batch showing each student as present, late or absen
 
 ## Frequently asked questions
 
-I run a coaching institute with 300 students and three teachers. Which student management software should I use?If you sell courses that students open online, use an academy platform that ties payment to course access and gives each teacher a login. On AllCoaching, you plus three teachers need 4 seats, so pick Starter monthly at ₹3,999 a month with 0% commission and 5 team seats, or Pro yearly at ₹24,999 a year plus 5% per sale if your online sales are low. Prices exclude 18% GST.
+I run a coaching institute with 300 students and three teachers. Which student management software should I use?If you sell courses that students open online, use an academy platform that ties payment to course access and gives each teacher a login. On AllCoaching, you plus three teachers need 4 seats, so pick Growth, which has 5 team seats: ₹12,999 a year plus 7.5% per sale, or ₹5,999 a month with 0% commission once your online sales pass about ₹65,000 a month. Prices exclude 18% GST.
 
 Do I need a school ERP or an LMS for my coaching institute?An ERP manages the campus: fee instalments and dues, transport, hostel, payroll and ID cards. An LMS or academy platform manages the course: selling it, opening access after payment, video, notes, tests and live classes. If your problem is who paid for which course and who has access, you need the LMS side. Some institutes run both.
 
@@ -10142,13 +10143,13 @@ How do I know which student has paid for which course and who has access?Use sof
 
 Can each of my teachers have their own login without seeing my billing and payouts?Yes. In the AllCoaching studio you add each person in Settings, then Team, by phone number. An Editor can create and edit courses, videos, PDFs and tests and see analytics. An Analyst can only view. Neither role can see plan, billing or payouts or add people; those stay with the Owner.
 
-How many teacher logins do I get on each AllCoaching plan?Team seats include you, the Owner. Yearly plans have 1 seat on Starter, 3 on Growth and 5 on Pro. Monthly plans have 5 seats on Starter, 10 on Growth and 20 on Pro.
+How many teacher logins do I get on each AllCoaching plan?Team seats include you, the Owner. Starter has 3 seats, Growth 5 and Pro 7, the same on yearly and monthly plans.
 
 I have 400 students in Excel sheets. How do I move them into software without typing each one?Merge your sheets into one list with one row per student, then use bulk import. AllCoaching imports students from Excel or a Google Sheet. After that, create your batches and add each course's enrolled students to them. Move one batch first to check the list, then the rest.
 
 Can I run morning and evening batches of one course and take attendance online?Yes on AllCoaching. One course can have many batches. Each batch has its own class days, time and timetable. On class day you mark everyone present in one click, change who was late or absent, save the register and download it.
 
-Meri coaching me 250 bacche aur 3 teacher hain, sabka data Excel aur WhatsApp me hai. Kaun sa software lun?Agar aap course online bechte hain, to aisa software lijiye jisme payment hote hi course ka access khul jaye aur har teacher ka apna login ho. AllCoaching par aap aur 3 teacher ke liye 4 seat chahiye, to Starter monthly (₹3,999 mahina, 0% commission, 5 team seats) theek hai. Price me 18% GST alag hai, aur 7 din ka free trial hai, card nahi chahiye.
+Meri coaching me 250 bacche aur 3 teacher hain, sabka data Excel aur WhatsApp me hai. Kaun sa software lun?Agar aap course online bechte hain, to aisa software lijiye jisme payment hote hi course ka access khul jaye aur har teacher ka apna login ho. AllCoaching par aap aur 3 teacher ke liye 4 seat chahiye, to Growth (5 team seats) theek hai: ₹12,999 saal + 7.5% per sale, ya ₹5,999 mahina, 0% commission. Price me 18% GST alag hai, aur 7 din ka free trial hai, card nahi chahiye.
 
 Kya AllCoaching me fees ki instalment, automatic fee reminder ya parent app milta hai?Nahi, ye AllCoaching ki feature list me nahi hain: fee instalment tracking, automatic fee reminder, parent app, ID card, transport aur payroll. Student jab checkout se course kharidta hai to payment aur access apne aap jud jaate hain. Instalment aur dues ke liye alag fee software ya ERP rakhiye.
 
@@ -11218,12 +11219,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/yearly-vs-monthly-lms-plan-for-coaching  
 **Published:** 2026-12-01T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Selling about ₹30,000 of courses a month? A yearly LMS plan at ₹12,999 + 7.5% costs about ₹39,999 a year, less than monthly at 0%. The break-even maths, worked out.
 
-Amit RatanUpdated 5 Dec 2026 · 25 min read
+Amit RatanUpdated 11 Dec 2026 · 25 min read
 
 
 On this page
@@ -11258,7 +11259,7 @@ This guide gives you the method, not just our answer: how the two models charge 
 
 - GST does not move the line: 18% is added to the plan price on both billings and to the yearly platform fee, so both sides rise together. Gateway charges apply on every plan.
 
-- Plans differ beyond price: monthly plans have more built-in live-room hours (20, 50, 90 against 5, 10, 15) and more team seats (5, 10, 20 against 1, 3, 5). Check needs first, then cost.
+- Plans differ beyond price: monthly plans have more built-in live-room hours (20, 50, 90 against 5, 10, 15); team seats are the same on both (3, 5, 7). Check needs first, then cost.
 
 - Cash flow can overrule the total: yearly is one payment up front; monthly is a larger total in twelve debits that you can stop any month. Every plan starts with a 7-day free trial, no card needed.
 
@@ -11443,17 +11444,17 @@ Exam educators rarely sell evenly. If you sell ₹1.2 lakh in each of two admiss
 
 ## What else differs between yearly and monthly plans?
 
-Yearly and monthly are not the same plan with a different bill: monthly plans include more built-in live-room hours and more team seats, Pro yearly has more storage than Pro monthly, and iOS and 4K depend on the tier. Check these before the price, because a plan that is ₹7,989 lower but one team seat short is not the lower-cost plan for you.
+Yearly and monthly are not the same plan with a different bill: monthly plans include more built-in live-room hours, Pro yearly has more storage than Pro monthly, and team seats, iOS and 4K depend on the tier, not the billing. Check these before the price, because a plan that is ₹7,989 lower but one team seat short is not the lower-cost plan for you.
 
 
 
 Bold cells differ between yearly and monthly of the same tier.
 
-PlanPriceFeeVideo hostingLive room h/moSeatsiOSStarter yearly₹6,999/yr10%512 GB51NoStarter monthly₹3,999/mo0%512 GB205NoGrowth yearly₹12,999/yr7.5%1 TB103YesGrowth monthly₹5,999/mo0%1 TB5010YesPro yearly₹24,999/yr5%3 TB155YesPro monthly₹7,999/mo0%2 TB9020YesFrom the studio plan picker, checked 1 December 2026. Prices and the fee are plus 18% GST. The iOS app comes after 30 days on the plan. Video quality is 1080p on Starter and Growth and 4K on Pro. Video hosting is private storage for uploaded videos; it can be extended on any plan. Unlimited live classes on YouTube Live or Zoom are on every plan; the hours shown are for the built-in live room only.
+PlanPriceFeeVideo hostingLive room h/moSeatsiOSStarter yearly₹6,999/yr10%512 GB53NoStarter monthly₹3,999/mo0%512 GB203NoGrowth yearly₹12,999/yr7.5%1 TB105YesGrowth monthly₹5,999/mo0%1 TB505YesPro yearly₹24,999/yr5%3 TB157YesPro monthly₹7,999/mo0%2 TB907YesFrom the studio plan picker, checked 1 December 2026. Prices and the fee are plus 18% GST. The iOS app comes after 30 days on the plan. Video quality is 1080p on Starter and Growth and 4K on Pro. Video hosting is private storage for uploaded videos; it can be extended on any plan. Unlimited live classes on YouTube Live or Zoom are on every plan; the hours shown are for the built-in live room only.
 
 - Built-in live room. 5, 10 or 15 hours a month on yearly; 20, 50 or 90 on monthly. If you teach on YouTube Live or Zoom, this does not limit you: those are unlimited on every plan. It matters only if you teach daily inside the built-in live room.
 
-- Team seats. Starter yearly has 1 seat, so it suits a solo educator. An institute with four teachers and an admin needs 5 seats: Starter monthly or Pro yearly. See team logins.
+- Team seats. 3 on Starter, 5 on Growth and 7 on Pro, the same on yearly and monthly, you included. An institute with four teachers and an admin needs 5 seats: Growth, on either billing. Above 7, ask AllCoaching first. See team logins.
 
 - Storage. 512 GB, 1 TB and 3 TB on yearly; 512 GB, 1 TB and 2 TB on monthly. This is private video hosting; videos added from YouTube are unlimited on every plan, and storage can be extended on any plan.
 
@@ -11675,7 +11676,7 @@ My coaching sells about ₹30,000 of courses a month. Should I take a yearly LMS
 
 How do I calculate the break-even between a yearly plan with commission and a monthly 0% commission plan?Multiply the monthly price by 12, subtract the yearly price, and divide by the fee percentage. For Starter: (₹47,988 − ₹6,999) ÷ 10% = ₹4,09,890 of sales a year, about ₹34,158 a month. Below that figure the yearly plan costs less; above it the monthly plan does.
 
-I am just starting my online coaching and sell less than ₹20,000 a month. Which LMS plan should I choose?Starter yearly: ₹6,999 a year + 10% per sale. With low or uncertain sales, a small fixed price matters more than the percentage. It includes your own website and Android app, 512 GB of private video hosting and 1 team seat. Move to Growth yearly when your sales pass about ₹20,000 a month.
+I am just starting my online coaching and sell less than ₹20,000 a month. Which LMS plan should I choose?Starter yearly: ₹6,999 a year + 10% per sale. With low or uncertain sales, a small fixed price matters more than the percentage. It includes your own website and Android app, 512 GB of private video hosting and 3 team seats. Move to Growth yearly when your sales pass about ₹20,000 a month.
 
 Meri coaching ki sale ₹50,000 mahina hai aur mujhe iOS app nahi chahiye. Yearly plan lun ya monthly?Monthly lijiye. ₹50,000 mahina yaani ₹6,00,000 saal ki sale par Starter monthly (₹3,999 mahina, 0% commission) saal bhar me ₹47,988 padta hai, jabki sabse kam yearly plan Pro yearly ₹54,999 padta hai. Lagbhag ₹39,000 mahina se upar ki sale par Starter monthly kam padta hai. Ye hisaab 18% GST aur payment gateway charge se pehle ka hai.
 
@@ -11687,7 +11688,7 @@ My sales are seasonal: most students join in two months before the exam. Should 
 
 Kya main pehle yearly plan lekar baad me monthly 0% commission plan par ja sakta hun jab sale badh jaye?Plan ka hisaab har renewal se pehle dobara lagaiye, apni studio ki asli sale ke saath. Upgrade turant lagta hai aur pehle diya hua paisa credit hota hai; monthly se yearly jaane ke liye pehle autopay band karke yearly plan chuniye. Yearly plan ke beech me billing badalni ho to AllCoaching support se WhatsApp par baat kar lijiye, kyunki paid plan par refund nahi hota.
 
-Apart from the price, what is different between the yearly and monthly plans of an LMS like AllCoaching?Monthly plans include more built-in live-room hours (20, 50 and 90 a month against 5, 10 and 15 on yearly) and more team seats (5, 10 and 20 against 1, 3 and 5). Pro yearly has 3 TB of private video hosting against 2 TB on Pro monthly. The iOS app (Growth and Pro, after 30 days) and 4K video (Pro) are the same on both billings.
+Apart from the price, what is different between the yearly and monthly plans of an LMS like AllCoaching?Monthly plans include more built-in live-room hours (20, 50 and 90 a month against 5, 10 and 15 on yearly). Team seats are the same on both: 3 on Starter, 5 on Growth and 7 on Pro. Pro yearly has 3 TB of private video hosting against 2 TB on Pro monthly. The iOS app (Growth and Pro, after 30 days) and 4K video (Pro) are the same on both billings.
 
 When do I get my money on a yearly plan, and is the fee taken before the payout?The platform fee and the GST on it are deducted from each sale, and the order screen in the studio shows the fee, the GST, the payment gateway charge and the net amount. Payouts follow Razorpay settlement, usually T+2 days, and instant settlement is available.
 
@@ -13080,12 +13081,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/grow-online-coaching-students  
 **Published:** 2026-11-04T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Grow online coaching students from 50 to 1,000 in three stages: retention first, then systems and a team, then channels and ads once your unit economics work.
 
-Amit RatanUpdated 5 Dec 2026 · 19 min read
+Amit RatanUpdated 11 Dec 2026 · 19 min read
 
 
 On this page
@@ -13096,7 +13097,7 @@ Start your online academy today. 7 days free.
 Start free trial
 
 
-To grow online coaching from 50 to 1,000 students, work in three stages: from 50 to 150, make your current students finish, improve and recommend you; from 150 to 400, build systems such as batches, test series, a timetable and a team; from 400 to 1,000, add channels such as YouTube, referrals and paid ads once the numbers pay back. Software only helps with the middle stage. On AllCoaching, an academy under about ₹20,000 of sales a month usually fits Starter yearly (₹6,999 + 10% per sale); a larger one with a team usually saves on a monthly plan at 0% commission from ₹3,999, with 5 team seats. No platform, ours included, supplies the students for stages one and three.
+To grow online coaching from 50 to 1,000 students, work in three stages: from 50 to 150, make your current students finish, improve and recommend you; from 150 to 400, build systems such as batches, test series, a timetable and a team; from 400 to 1,000, add channels such as YouTube, referrals and paid ads once the numbers pay back. Software only helps with the middle stage. On AllCoaching, an academy under about ₹20,000 of sales a month usually fits Starter yearly (₹6,999 + 10% per sale); a larger one with a team usually saves on a monthly plan at 0% commission from ₹3,999. Team seats are 3 on Starter, 5 on Growth and 7 on Pro, yearly or monthly. No platform, ours included, supplies the students for stages one and three.
 
 Maybe you teach SSC maths in Hindi and your first 50 students came from YouTube and a few WhatsApp groups. Or you run a spoken English course from Indore and word of mouth has carried you this far. Now growth has slowed, doubts take your whole evening, and you are wondering whether ads are the answer.
 
@@ -13231,7 +13232,7 @@ From 150 to 400 students, scaling online coaching means turning your personal ef
 
 A ladder gives every student a next step at a price that fits their commitment. Illustrative ladder for a NEET biology educator: free chapter notes and one free mock test → a test series at ₹499 → the full course at ₹3,000 → a crash course or mentorship batch before the exam. A spoken English coach might go free 7-day practice plan → 30-day course → advanced speaking batch. Our guide to pricing online courses in India covers how to set each rung.
 
-On AllCoaching, these systems are part of the studio. You can bulk-import your existing students from Excel or a Google Sheet, run test series with auto-grading, all-India rank and percentile, attempt limits and an anti-cheat screen lock in the app, and give your team their own logins: 1, 3 or 5 seats on yearly Starter, Growth or Pro, and 5, 10 or 20 on monthly, you included. Free content sits in its own section, so the first rung of your ladder lives on your own academy, not on a borrowed platform.
+On AllCoaching, these systems are part of the studio. You can bulk-import your existing students from Excel or a Google Sheet, run test series with auto-grading, all-India rank and percentile, attempt limits and an anti-cheat screen lock in the app, and give your team their own logins: 3, 5 or 7 seats on Starter, Growth or Pro, the same on yearly and monthly plans, you included. Free content sits in its own section, so the first rung of your ladder lives on your own academy, not on a borrowed platform.
 
 
 
@@ -13349,11 +13350,11 @@ The pattern is simple: below about ₹4 lakh of yearly sales, yearly Starter usu
 Choose a plan by what the stage needs first, seats, storage, live hours and iOS, and then by cost: yearly Starter usually fits 50 to 150 students, a monthly plan fits once sales pass about ₹4 lakh a year, and Pro fits a larger team that needs iOS and 4K. You can upgrade any time, and the unused value you paid is credited.
 
 
-- 50 to 150 students: yearly Starter, ₹6,999 a year plus 10% per sale. One team seat, 512 GB storage and your own Android app (no iOS app on Starter).
+- 50 to 150 students: yearly Starter, ₹6,999 a year plus 10% per sale. 3 team seats, 512 GB storage and your own Android app (no iOS app on Starter).
 
-- 150 to 400 students: a monthly plan at 0% commission. Starter at ₹3,999 a month costs least of the three; Growth at ₹5,999 a month adds 10 seats, 1 TB storage and 50 hours of built-in live classroom a month.
+- 150 to 400 students: a monthly plan at 0% commission. Starter at ₹3,999 a month costs least of the three; Growth at ₹5,999 a month has 5 seats, 1 TB storage and 50 hours of built-in live classroom a month.
 
-- 400 to 1,000 students: monthly Pro at ₹7,999 a month: 20 seats, 2 TB storage, 4K video, 90 hours of built-in live classroom and your own iOS app. If sales are lower than your team size suggests, yearly Pro at ₹24,999 a year plus 5% includes iOS too.
+- 400 to 1,000 students: monthly Pro at ₹7,999 a month: 7 seats, 2 TB storage, 4K video, 90 hours of built-in live classroom and your own iOS app. If your team needs more than 7 logins, ask AllCoaching first. If sales are lower than your team size suggests, yearly Pro at ₹24,999 a year plus 5% includes iOS too.
 
 
 Every plan starts with a 7-day free trial, no card needed, and has no sales limit and no setup fee. Monthly plans take 0% commission: Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month. Yearly plans are Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% and Pro ₹24,999 + 5% per sale. Prices exclude GST. Every plan includes unlimited live classes on YouTube Live or Zoom and your own domain. Full details are on the pricing page.
@@ -13511,7 +13512,7 @@ When should I hire a second teacher for my coaching?Hire a second teacher when y
 
 Can I move my existing students to my own academy?Yes. On AllCoaching you can bulk-import students from Excel or a Google Sheet, so students from WhatsApp groups and spreadsheets move into one list with course access, announcements and payments in one place.
 
-Which AllCoaching plan fits a growing coaching academy?Choose by needs first, then cost. Yearly Starter at ₹6,999 plus 10% per sale usually costs least below about ₹4 lakh of yearly sales. Above that, a monthly plan at 0% commission from ₹3,999 a month usually leaves more. Monthly Pro adds 20 team seats and 4K. Prices exclude GST and every plan starts with a 7-day free trial, no card needed.
+Which AllCoaching plan fits a growing coaching academy?Choose by needs first, then cost. Yearly Starter at ₹6,999 plus 10% per sale usually costs least below about ₹4 lakh of yearly sales. Above that, a monthly plan at 0% commission from ₹3,999 a month usually leaves more. Pro has 7 seats, 4K and iOS. Prices exclude GST and every plan starts with a 7-day free trial, no card needed.
 
 
 
@@ -28483,12 +28484,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/coaching-app-no-downloads-what-to-do  
 **Published:** 2026-07-15T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** You made your own coaching app but no students are downloading it — here's what to do. The problem isn't your app; nobody is being sent to it. The fix, step by step.
 
-Amit RatanUpdated 5 Dec 2026 · 17 min read
+Amit RatanUpdated 11 Dec 2026 · 17 min read
 
 
 On this page
@@ -28617,7 +28618,7 @@ Question Often Asked
 
 ### What's the catch — how does the platform make money?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). What does not exist: a setup fee, a sales limit, or any claim on your students and content. The marketplace listing is an optional extra; it is not a promise of students or sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). What does not exist: a setup fee, a sales limit, or any claim on your students and content. The marketplace listing is an optional extra; it is not a promise of students or sales.
 
 
 
@@ -29373,12 +29374,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/toppr-extramarks-alternative-for-educators  
 **Published:** 2026-07-14T09:00:00+05:30  
-**Updated:** 2026-12-05T12:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** For K-12 tuition teachers: teach for a platform, use a school product like Extramarks, or build your own tuition academy. Sources checked 24 Oct 2026, prices included.
 
-Amit RatanUpdated 5 Dec 2026 · 15 min read
+Amit RatanUpdated 11 Dec 2026 · 15 min read
 
 
 On this page
@@ -29642,7 +29643,7 @@ Keep the platform income while you build a small academy on the side, if your co
 
 ### Tuition centre with several teachers
 
-Look for separate teacher logins and clear roles. On AllCoaching, team seats come with the plan (3 or 5 on yearly Growth and Pro, 5, 10 or 20 on the monthly plans; yearly Starter has one); see running a multi-teacher coaching platform.
+Look for separate teacher logins and clear roles. On AllCoaching, team seats come with the plan (3 on Starter, 5 on Growth and 7 on Pro, the same on yearly and monthly plans); see running a multi-teacher coaching platform.
 
 
 
@@ -29751,12 +29752,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/nda-cds-afcat-coaching-app-for-educators  
 **Published:** 2026-07-13T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** How can an NDA, CDS or AFCAT coach sell their own courses online? Written test series plus SSB interview prep, under your own brand — keep up to 100%.
 
-Amit RatanUpdated 5 Dec 2026 · 17 min read
+Amit RatanUpdated 11 Dec 2026 · 17 min read
 
 
 On this page
@@ -29847,7 +29848,7 @@ Question Often Asked
 
 ### I'm strong at written-exam coaching but I've never run SSB mock interviews — can I still build a full defence-exam practice?
 
-Yes, structured honestly, and this is a common starting point. Build and sell the written test series first — it is the more standardised, more scalable half, and it establishes your name in the aspirant community. For the SSB layer, you have two realistic paths: bring in a colleague with genuine SSB or defence-service background to run the live mock-interview and GD sessions under the same brand (every plan except yearly Starter includes several team seats, so one branded practice can hold both logins), or start the SSB layer with the structured psych-test practice module alone, which requires less specialised live facilitation, and add live mock interviews once you have a qualified collaborator. What a serious aspirant will not forgive is a coach who claims full SSB expertise without it — better to be honest about which half you carry.
+Yes, structured honestly, and this is a common starting point. Build and sell the written test series first — it is the more standardised, more scalable half, and it establishes your name in the aspirant community. For the SSB layer, you have two realistic paths: bring in a colleague with genuine SSB or defence-service background to run the live mock-interview and GD sessions under the same brand (every plan includes team seats, 3 on Starter, 5 on Growth and 7 on Pro, so one branded practice can hold both logins), or start the SSB layer with the structured psych-test practice module alone, which requires less specialised live facilitation, and add live mock interviews once you have a qualified collaborator. What a serious aspirant will not forgive is a coach who claims full SSB expertise without it — better to be honest about which half you carry.
 
 
 
@@ -29880,7 +29881,7 @@ Question Often Asked
 
 ### What's the catch — what do I actually pay to run a niche exam like this?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). What does not exist: a setup fee, a sales limit, or any claim on your question bank and students. The marketplace listing is an extra that can add students; it is not a promise of sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). What does not exist: a setup fee, a sales limit, or any claim on your question bank and students. The marketplace listing is an extra that can add students; it is not a promise of sales.
 
 
 
@@ -30368,12 +30369,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/cuemath-aakash-franchise-alternative-for-tutors  
 **Published:** 2026-07-12T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** For tutors weighing a Cuemath or Aakash franchise against their own brand: what each publishes today, what to read in your agreement, and costs checked 24 Oct 2026.
 
-Amit RatanUpdated 5 Dec 2026 · 14 min read
+Amit RatanUpdated 11 Dec 2026 · 14 min read
 
 
 On this page
@@ -30612,7 +30613,7 @@ Tests are the product. Plan your own test series and study material in your own 
 
 ### Centre with several teachers
 
-Look for separate teacher logins and batch ownership so the whole team moves together. AllCoaching gives team logins with roles on every monthly plan (yearly Starter has one seat); see running a multi-teacher coaching platform.
+Look for separate teacher logins and batch ownership so the whole team moves together. AllCoaching gives team logins with roles on every plan (3 seats on Starter, 5 on Growth and 7 on Pro, yearly or monthly); see running a multi-teacher coaching platform.
 
 
 
@@ -30725,12 +30726,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/neet-jee-test-series-app-bina-commission-ke  
 **Published:** 2026-07-12T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Apni coaching ka NEET ya JEE test series app kaise banaye: sectional tests, full mocks aur All India rank, apne brand ke naam se. 7 din free trial, 90–100% aapka.
 
-Amit RatanUpdated 5 Dec 2026 · 14 min read
+Amit RatanUpdated 11 Dec 2026 · 14 min read
 
 
 On this page
@@ -30821,7 +30822,7 @@ Haan — content-writing aur teaching alag skills hain, aur test series me teach
 
 NEET aur JEE alag subjects test karte hain — NEET Biology, Physics, Chemistry par focused hai; JEE Physics, Chemistry aur Maths par — lekin product ka structure same hai: sectional tests, full mocks with rank, PYQ, detailed solutions. Isliye agar aap dono exams ke liye content bana sakte hain (jaise Physics/Chemistry dono me common hai), ek hi branded studio par NEET series alag product ki tarah aur JEE series alag product ki tarah list kar sakte hain, ek hi student account, ek hi checkout aur ek hi payout ke saath — jaisa NEET coaching platform ke liye best app guide me full coaching ke liye discuss kiya gaya hai, yahan sirf test series ke focused product ke liye.
 
-Multiple subjects ya multiple exams akela handle karna mushkil lage to team seats yearly Starter ke alawa har plan me hain (yearly Growth/Pro par 3/5, monthly plans par 5/10/20) — ek colleague ko dusre exam ya subject ke liye add kar sakte hain, ek hi brand ke neeche. Yeh option boutique test-series practices ke liye especially useful hai jaha ek teacher NEET Biology me strong hai aur doosra JEE Maths me.
+Multiple subjects ya multiple exams akela handle karna mushkil lage to team seats har plan me hain (Starter par 3, Growth par 5, Pro par 7, yearly aur monthly dono par same) — ek colleague ko dusre exam ya subject ke liye add kar sakte hain, ek hi brand ke neeche. Yeh option boutique test-series practices ke liye especially useful hai jaha ek teacher NEET Biology me strong hai aur doosra JEE Maths me.
 
 
 
@@ -31004,12 +31005,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/clat-coaching-app-for-law-educators  
 **Published:** 2026-07-11T09:00:00+05:30  
-**Updated:** 2026-12-10T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** The best app for a CLAT or law-entrance coach to run legal-reasoning tests and live classes — passage-based mocks, legal GK and discussion-led lives.
 
-Amit RatanUpdated 10 Dec 2026 · 17 min read
+Amit RatanUpdated 11 Dec 2026 · 17 min read
 
 
 On this page
@@ -31130,7 +31131,7 @@ Question Often Asked
 
 ### What's the catch — what do I actually pay to run a boutique niche?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). What does not exist: a setup fee, a sales limit, or any claim on your passages and students. The marketplace listing is an extra that may help some students find you; it is not a promise of students or sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). What does not exist: a setup fee, a sales limit, or any claim on your passages and students. The marketplace listing is an extra that may help some students find you; it is not a promise of students or sales.
 
 
 
@@ -32282,12 +32283,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/cat-mba-coaching-app-for-trainers  
 **Published:** 2026-07-09T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** How a CAT or MBA-entrance trainer launches their own coaching app with high-ticket batches
 
-Amit RatanUpdated 5 Dec 2026 · 17 min read
+Amit RatanUpdated 11 Dec 2026 · 17 min read
 
 
 On this page
@@ -32369,7 +32370,7 @@ Question Often Asked
 
 ### I'm one trainer — how do I cover VARC, DILR and QA all at premium depth?
 
-You almost certainly should not, and the cap is your permission slip. The honest premium play for a solo trainer is to anchor the cohort in your strongest section and structure the rest — your DILR mastery live and personal, with the other sections carried by the mock series, recorded content and disciplined analysis frameworks. Aspirants buying mentorship are buying your judgement about their preparation as a whole, not three parallel subject lectures; a mock-analysis session naturally spans all sections because an attempt does. Alternatively, two trainers with complementary strengths can run one branded cohort together — team seats come on every plan (1, 3 or 5 on yearly, 5, 10 or 20 on monthly), and the split between colleagues stays your own arrangement. What kills premium positioning is pretending to mass-produce depth everywhere; what sustains it is visible honesty about where yours lies.
+You almost certainly should not, and the cap is your permission slip. The honest premium play for a solo trainer is to anchor the cohort in your strongest section and structure the rest — your DILR mastery live and personal, with the other sections carried by the mock series, recorded content and disciplined analysis frameworks. Aspirants buying mentorship are buying your judgement about their preparation as a whole, not three parallel subject lectures; a mock-analysis session naturally spans all sections because an attempt does. Alternatively, two trainers with complementary strengths can run one branded cohort together — team seats come on every plan (3, 5 or 7 on Starter, Growth and Pro, yearly or monthly), and the split between colleagues stays your own arrangement. What kills premium positioning is pretending to mass-produce depth everywhere; what sustains it is visible honesty about where yours lies.
 
 
 
@@ -32413,7 +32414,7 @@ Question Often Asked
 
 ### What's the catch — what do I actually pay to run high-ticket cohorts?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). What does not exist: a setup fee, a sales limit, or any claim on your cohort and its data. The marketplace listing is an extra that may help some students find you; it is not a promise of students or sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). What does not exist: a setup fee, a sales limit, or any claim on your cohort and its data. The marketplace listing is an extra that may help some students find you; it is not a promise of students or sales.
 
 
 
@@ -46858,12 +46859,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share  
 **Published:** 2026-06-09T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Multi-teacher coaching platform for institutes: 0% commission monthly from Rs 3,999 or yearly from Rs 6,999, team seats included, no per-teacher fee, separate logins.
 
-Amit RatanUpdated 5 Dec 2026 · 16 min read
+Amit RatanUpdated 11 Dec 2026 · 16 min read
 
 
 On this page
@@ -46874,7 +46875,7 @@ Start your online academy today. 7 days free.
 Start free trial
 
 
-For an institute with five or more teachers, the pricing model matters more than the feature list, and AllCoaching charges per plan, not per teacher. Monthly Starter costs ₹3,999 a month at 0% commission and includes 5 team seats (10 on Growth, 20 on Pro); the yearly plans carry 1, 3 and 5 seats, so a five-person team on yearly needs Pro at ₹24,999 plus 5% per sale. All prices are plus GST.
+For an institute with five or more teachers, the pricing model matters more than the feature list, and AllCoaching charges per plan, not per teacher. Team seats are 3 on Starter, 5 on Growth and 7 on Pro, the same on monthly and yearly billing, so a five-person team needs Growth, at ₹5,999 a month with 0% commission or ₹12,999 a year plus 7.5% per sale, and a team of six or seven needs Pro. Above seven logins, ask AllCoaching first. All prices are plus GST.
 
 The platform pays the institute; how you split income with your teachers stays your own arrangement. If you need payroll or automatic teacher-wise payouts, AllCoaching is not the fit. This guide compares revenue share, per-seat and flat pricing at institute scale.
 
@@ -46892,11 +46893,11 @@ The platform pays the institute; how you split income with your teachers stays y
 
 - AllCoaching offers two shapes, neither per teacher — monthly plans at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month; keep 100%), or yearly plans with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5%, ₹24,999 + 5%).
 
-- Team seats come with the plan — 5, 10 or 20 on the monthly Starter, Growth and Pro plans, and 1, 3 or 5 on the yearly plans, each with a separate login.
+- Team seats come with the plan — 3, 5 or 7 on Starter, Growth and Pro, the same on monthly and yearly plans, each with a separate login.
 
 - The split is platform-to-institute — the platform takes 0% (monthly) or its yearly fee per sale; how the institute pays its teachers is its own internal arrangement.
 
-- Illustrative breakeven — below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that, a monthly 0% plan usually leaves the institute more. Yearly Starter has one seat, so a teaching team needs Growth or Pro yearly (3 or 5 seats) or a monthly plan (5, 10 or 20 seats).
+- Illustrative breakeven — below about ₹4 lakh of yearly sales, yearly Starter usually costs least; above that, a monthly 0% plan usually leaves the institute more. Seats are the same on yearly and monthly plans, so a team of four or five needs Growth (5 seats) and a team of six or seven needs Pro (7 seats) on either billing.
 
 
 
@@ -46925,7 +46926,7 @@ Three pricing shapes are common. A per-seat subscription charges a recurring fee
 
 Revenue over time in the studio: what students paid each day, before fees, GST and gateway charges. Sample data.
 
-FactorPer-seat subscriptionAllCoachingWhy it matters at scaleFixed costRises with teacher count₹3,999–₹7,999 a month, or ₹6,999–₹24,999 a yearCost should not grow with logins aloneFee on salesVaries0% monthly; 10%, 7.5% or 5% yearlyMonthly suits steady sales; yearly suits uneven onesTeacher seatsBilled per seat1–5 yearly, 5–20 monthly, by planKnow your seat needs before choosingSlow seasonStill charged in fullMonthly: stop any month. Yearly: fee per sale only on salesCost should track revenue
+FactorPer-seat subscriptionAllCoachingWhy it matters at scaleFixed costRises with teacher count₹3,999–₹7,999 a month, or ₹6,999–₹24,999 a yearCost should not grow with logins aloneFee on salesVaries0% monthly; 10%, 7.5% or 5% yearlyMonthly suits steady sales; yearly suits uneven onesTeacher seatsBilled per seat3, 5 or 7 by plan, the same yearly or monthlyKnow your seat needs before choosingSlow seasonStill charged in fullMonthly: stop any month. Yearly: fee per sale only on salesCost should track revenue
 The reframe this forces: pay for what you use, not for every seat you might fill. For an institute with uneven seasons the yearly plan's fee-per-sale shape absorbs slow months; for an institute selling steadily, a monthly plan at 0% commission usually leaves more. The wider argument on subscriptions is in sell online courses without a monthly subscription.
 
 
@@ -46937,7 +46938,7 @@ The reframe this forces: pay for what you use, not for every seat you might fill
 
 Illustrative, before GST and gateway charges. An institute selling ₹3 lakh a year pays ₹36,999 on yearly Starter (₹6,999 + 10%) or ₹47,988 on monthly Starter (0% commission) — yearly is lower. At ₹10 lakh a year, yearly Starter would be ₹1,06,999, yearly Growth ₹87,999 (₹12,999 + 7.5%), and monthly Starter still ₹47,988 — monthly is lower. The crossover for Starter sits at about ₹4 lakh of yearly sales.
 
-For a faculty, check seats too: the yearly plans include 1, 3 or 5 team seats (Starter, Growth, Pro) and the monthly plans 5, 10 or 20, counting you (Pro monthly at ₹7,999 a month is ₹95,988 a year at 0% commission). A self-built or white-label app, by comparison, can run several lakh in Year 1 — see white-label coaching app development cost in India.
+For a faculty, check seats too: every plan includes 3, 5 or 7 team seats (Starter, Growth, Pro), the same on yearly and monthly, counting you (Pro monthly at ₹7,999 a month is ₹95,988 a year at 0% commission). A self-built or white-label app, by comparison, can run several lakh in Year 1 — see white-label coaching app development cost in India.
 
 
 
@@ -46964,14 +46965,14 @@ No — and that is by design. Payouts go to the institute: 100% of each sale on 
 
 ## What multi-teacher support includes.
 
-Multi-teacher support on AllCoaching is built around one principle: one institute brand, several teachers who own their own work. Each team member gets a separate login under the single branded studio. Seats come with the plan: 1, 3 or 5 on the yearly plans and 5, 10 or 20 on the monthly plans, including you. Setting it up follows six steps:
+Multi-teacher support on AllCoaching is built around one principle: one institute brand, several teachers who own their own work. Each team member gets a separate login under the single branded studio. Seats come with the plan: 3 on Starter, 5 on Growth and 7 on Pro, the same on yearly and monthly plans, including you. Setting it up follows six steps:
 
 
 
 Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
 - Launch the institute's branded studioStart the 7-day free trial and create one branded studio and app under your institute's name and logo. No setup fee; the plan price is published — from ₹3,999 a month or ₹6,999 a year.
-- Add each teacher with a separate loginGive each faculty member their own login under the institute brand, within your plan's seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly), so teachers manage their own work without sharing one account.
+- Add each teacher with a separate loginGive each faculty member their own login under the institute brand, within your plan's seats (3, 5 or 7 on Starter, Growth and Pro, yearly or monthly), so teachers manage their own work without sharing one account.
 - Let each teacher own their batchesAssign each teacher their own courses, batches, recorded lessons and test series. Roles apply to the whole studio, so agree who edits what; the institute keeps one branded student experience.
 - Set prices and take paymentsSet course and batch prices and collect fees through UPI and card checkout. Payouts reach the institute's bank automatically.
 - Keep up to 100%, settle teacher payments yourselfOn a monthly plan the institute keeps 100% of each sale; on a yearly plan, 90–95%. How the institute pays its teachers is its own internal arrangement.
@@ -46991,14 +46992,14 @@ This is the same no-code path an individual uses to launch an online coaching ac
 
 The sharpest edge of per-seat pricing shows up when an institute does the right thing: hires a promising new teacher. That seat is billed from day one, while the first batch is still being built — so the institute pays for capacity before it earns from it.
 
-On AllCoaching the plan price covers the plan's seats, so adding a teacher within your seats does not raise the bill; moving beyond them means moving up a plan (on monthly plans, 10 seats on Growth and 20 on Pro). Running fee collection across a growing faculty is its own workload, covered in automated fee management software for teachers. If two partners and a few teachers still share one password, see which plan gives a partner-run coaching separate logins with the right access.
+On AllCoaching the plan price covers the plan's seats, so adding a teacher within your seats does not raise the bill; moving beyond them means moving up a plan (5 seats on Growth and 7 on Pro, on either billing; above 7, ask AllCoaching first). Running fee collection across a growing faculty is its own workload, covered in automated fee management software for teachers. If two partners and a few teachers still share one password, see which plan gives a partner-run coaching separate logins with the right access.
 
 
 Question Often Asked
 
 ### We rotate teachers and run seasonal batches — does revenue share really fit better?
 
-Often, yes. On a yearly plan the fee per sale applies only when students pay, so a quiet pre-exam lull adds no commission; on a monthly plan you pay a flat fee at 0% commission and can stop any month. Institutes with very uneven seasons and lower sales usually suit a yearly plan (Starter has one seat, so teams need Growth or Pro yearly); those selling steadily above about ₹4 lakh a year usually keep more on a monthly plan.
+Often, yes. On a yearly plan the fee per sale applies only when students pay, so a quiet pre-exam lull adds no commission; on a monthly plan you pay a flat fee at 0% commission and can stop any month. Institutes with very uneven seasons and lower sales usually suit a yearly plan (Starter has 3 seats, so larger teams need Growth or Pro yearly); those selling steadily above about ₹4 lakh a year usually keep more on a monthly plan.
 
 
 
@@ -47023,7 +47024,7 @@ So what is the best multi-teacher coaching platform on revenue share? It is the 
 
 - Pay on sales, not per seat — choose monthly 0% or yearly fee-per-sale by your sales level.
 
-- Count your seats — 1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly; move up a plan as the faculty grows.
+- Count your seats — 3, 5 or 7 on Starter, Growth and Pro, yearly or monthly; move up a plan as the faculty grows, and ask AllCoaching first above 7.
 
 - Keep faculty economics in-house — payouts reach the institute; the institute pays teachers on its own terms.
 
@@ -47078,7 +47079,7 @@ A pricing model where the platform takes a percentage of each sale, instead of o
 Subscription Model
 A pricing model where the platform charges a fixed recurring fee — typically annual — regardless of how much the institute earns or how many of its teachers are actively selling. The fee is owed in slow seasons and during every new teacher's ramp-up.
 Multi-Teacher Institute Support
-One branded studio that carries separate logins for each teacher, with individual content management and batch ownership under a single institute brand. On AllCoaching it is included on every plan, with 1, 3 or 5 team seats on yearly plans and 5, 10 or 20 on monthly, and no per-teacher fee.
+One branded studio that carries separate logins for each teacher, with individual content management and batch ownership under a single institute brand. On AllCoaching it is included on every plan, with 3, 5 or 7 team seats on Starter, Growth and Pro, the same on yearly and monthly plans, and no per-teacher fee.
 Per-Seat Pricing
 A cost structure where the platform fee scales with the number of teacher seats or logins, so the bill rises with headcount. It charges for a teacher's seat whether or not that teacher is yet earning; a plan with seats included avoids that.
 Batch Ownership
@@ -47097,21 +47098,21 @@ AllCoaching's marketplace listing, where students browse by exam, subject or lan
 
 ## Frequently asked questions
 
-What is a multi-teacher coaching platform on revenue share?It is a platform where a coaching institute runs several teachers under one branded studio and pays by plan or by sale rather than per teacher seat. On AllCoaching the institute pays from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale on yearly Starter, keeping 100% or 90% , with separate teacher logins and batch ownership on every plan (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly). The pricing tracks the plan and sales, not the number of logins.
+What is a multi-teacher coaching platform on revenue share?It is a platform where a coaching institute runs several teachers under one branded studio and pays by plan or by sale rather than per teacher seat. On AllCoaching the institute pays from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale on yearly Starter, keeping 100% or 90% , with separate teacher logins and batch ownership on every plan (3, 5 or 7 seats on Starter, Growth and Pro, yearly or monthly). The pricing tracks the plan and sales, not the number of logins.
 
-Is revenue share or subscription better for an institute with 5 or more teachers?It depends on sales. A per-seat subscription rises with every teacher you add. On AllCoaching, yearly Starter (₹6,999 + 10% per sale) has one seat, so a team of five or more teachers needs yearly Pro (₹24,999 + 5% per sale, 5 seats) or a monthly plan at 0% commission (5, 10 or 20 seats); at steady sales the monthly plan usually leaves more (illustrative, before GST). Either way, adding a teacher within your plan's seats does not raise the bill.
+Is revenue share or subscription better for an institute with 5 or more teachers?It depends on sales. A per-seat subscription rises with every teacher you add. On AllCoaching, team seats are 3 on Starter, 5 on Growth and 7 on Pro, yearly or monthly, and they count you. Five teachers plus you need 6 seats, which is Pro: ₹24,999 a year + 5% per sale, or ₹7,999 a month at 0% commission; with more than six teachers, ask AllCoaching first, because 7 is the most on any plan. At steady sales the monthly plan usually leaves more (illustrative, before GST). Either way, adding a teacher within your plan's seats does not raise the bill.
 
 How does the revenue split work on AllCoaching for an institute?The split is between the platform and the institute: AllCoaching takes 0% commission on every monthly plan, or a 10%, 7.5% or 5% fee per sale on yearly Starter, Growth or Pro. How the institute then divides its share among individual teachers is the institute's own internal arrangement. The platform's share is calculated on sales, not on the number of teachers.
 
 Does AllCoaching automatically split revenue between the institute and each teacher?No. Any fee per sale is between the platform and the institute — 0% on monthly plans, or 10%, 7.5% or 5% on the yearly plans. The institute manages its own internal teacher payments and decides how to divide its share among faculty. AllCoaching does not impose or automate an owner-to-teacher split; that arrangement stays with the institute.
 
-Is multi-teacher support free or does it need a paid plan?Separate teacher logins under one branded studio come with the plan's team seats: 1, 3 or 5 on the yearly Starter, Growth and Pro plans and 5, 10 or 20 on the monthly plans, including you, from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, with no per-teacher fee.
+Is multi-teacher support free or does it need a paid plan?Separate teacher logins under one branded studio come with the plan's team seats: 3 on Starter, 5 on Growth and 7 on Pro, the same on yearly and monthly plans, including you, from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, with no per-teacher fee.
 
-How much does a multi-teacher coaching platform cost?On AllCoaching it is from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale, with team seats included and no per-teacher fee. By contrast, a self-built or white-label app can run several lakh in Year 1, and a per-seat subscription platform bills a fixed fee that grows with teacher count regardless of how much each teacher earns. Once the institute sells steadily, monthly plans (₹3,999, ₹5,999 or ₹7,999 a month, with 5, 10 or 20 seats) charge a flat fee with 0% commission; below about ₹4 lakh of yearly sales yearly Starter usually suits a single-teacher institute best, but it has one seat, so a team needs Growth or Pro yearly (3 or 5 seats) or a monthly plan; above that a monthly plan usually leaves the institute more (illustrative, before GST).
+How much does a multi-teacher coaching platform cost?On AllCoaching it is from ₹3,999 a month at 0% commission or ₹6,999 a year plus a 10% fee per sale, with team seats included and no per-teacher fee. By contrast, a self-built or white-label app can run several lakh in Year 1, and a per-seat subscription platform bills a fixed fee that grows with teacher count regardless of how much each teacher earns. Once the institute sells steadily, monthly plans (₹3,999, ₹5,999 or ₹7,999 a month, with 3, 5 or 7 seats) charge a flat fee with 0% commission; below about ₹4 lakh of yearly sales yearly Starter usually suits a small institute best, but its 3 seats cover only you and two teachers, so a larger team needs Growth or Pro (5 or 7 seats) on either billing; above that a monthly plan usually leaves the institute more (illustrative, before GST).
 
 Can each teacher manage their own batches and content?Yes. Multi-teacher institute support gives each teacher a separate login with individual content management and batch ownership under the single institute brand, so subject experts run their own courses, batches, recorded lessons and test series. The institute keeps one unified, branded student experience while each teacher owns their own teaching.
 
-What happens when I add a teacher who has not started earning yet?Within your plan's seats (1, 3 or 5 on yearly plans, 5, 10 or 20 on monthly), adding a teacher does not raise the bill, and on a yearly plan a teacher who has not sold yet adds no fee per sale. Beyond your seats, you move up a plan — still not a per-teacher charge.
+What happens when I add a teacher who has not started earning yet?Within your plan's seats (3, 5 or 7 on Starter, Growth and Pro, yearly or monthly), adding a teacher does not raise the bill, and on a yearly plan a teacher who has not sold yet adds no fee per sale. Beyond your seats, you move up a plan — still not a per-teacher charge.
 
 Can students discover individual teachers, or only the institute?Both. Course pages by teacher and the AllCoaching marketplace listing let students browsing by exam, subject or language find a specific teacher's course, not just the institute name. It is an extra route to students, not a promise of sales , and is especially useful when different teachers cover different exams.
 
@@ -57159,7 +57160,7 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 
 - Branded academy — apna logo, colors, website; free .allcoaching.in address aur apna domain connect karna (domain aap registrar se khareedte hain).
 
-- Apna Android aur iOS app — aapke apne Google Play Console aur App Store account par.
+- Apna Android app — aapke apne Google Play Console account par. iOS app Starter par nahi hai; Growth aur Pro par 30 din baad milta hai.
 
 - Video — 512 GB storage aur 512 GB streaming mahina, 1080p; YouTube video unlimited (branded player).
 
@@ -58487,12 +58488,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blogs/en/best-platforms-for-individual-course-creators-vs-institutes  
 **Published:** 2026-05-20T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Solo educator or coaching institute? What each needs from a platform, the best picks for each with prices from official sites, and when to move from one to the other.
 
-Amit RatanUpdated 5 Dec 2026 · 16 min read
+Amit RatanUpdated 11 Dec 2026 · 16 min read
 
 
 On this page
@@ -58505,7 +58506,7 @@ Start free trial
 
 The best platform for an individual course creator is one that keeps fixed costs low and puts your own brand first; the best platform for a coaching institute is one that handles several teachers, batches and a shared brand. For a solo educator, Exly suits a coach selling from a checkout page, Graphy suits a creator with a large audience, and AllCoaching suits an educator who wants their own website and app. For an institute, Classplus offers a flat yearly price, Edmingle is built for training businesses with batches and branches, and AllCoaching adds separate teacher logins to the same academy, so a solo educator can grow into an institute without moving.
 
-On AllCoaching, a solo educator usually starts on yearly Starter (₹6,999 a year + 10% per sale, one seat); an institute with more teachers moves to Growth or Pro, or to a monthly plan with 5, 10 or 20 seats from ₹3,999 a month at 0% commission (GST extra). It is not the fit for a school that needs ERP features such as timetable, transport and payroll, or for anyone who needs a plan that stays free.
+On AllCoaching, a solo educator usually starts on yearly Starter (₹6,999 a year + 10% per sale, 3 seats); an institute with more teachers moves to Growth (5 seats) or Pro (7 seats), yearly or monthly, and monthly plans start at ₹3,999 a month at 0% commission (GST extra). It is not the fit for a school that needs ERP features such as timetable, transport and payroll, or for anyone who needs a plan that stays free.
 
 We are AllCoaching, so weigh that. Every competitor figure below comes from the company's own website, checked on 24 Oct 2026.
 
@@ -58658,7 +58659,7 @@ Our platform · disclosure
 
 ### 1. AllCoaching · fits both
 
-Good atAn academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom and UPI checkout. Institutes add separate teacher logins (1, 3 or 5 team seats on yearly plans, 5, 10 or 20 on monthly) and batch ownership in the same studio.Published priceMonthly at 0% commission (keep 100%): Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month; or yearly: Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5% on sales; GST extra; 7-day free trial, no card.[1]CheckTeacher pay inside an institute is yours to handle; the platform does not split revenue between teachers. Ask about anything specific you need, such as fee instalments.Best forA solo educator who expects to add teachers later, and small to mid-size institutes that want their own brand.
+Good atAn academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom and UPI checkout. Institutes add separate teacher logins (3, 5 or 7 team seats on Starter, Growth or Pro, the same on yearly and monthly) and batch ownership in the same studio.Published priceMonthly at 0% commission (keep 100%): Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month; or yearly: Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5% on sales; GST extra; 7-day free trial, no card.[1]CheckTeacher pay inside an institute is yours to handle; the platform does not split revenue between teachers. Ask about anything specific you need, such as fee instalments.Best forA solo educator who expects to add teachers later, and small to mid-size institutes that want their own brand.
 
 
 ### 2. Exly · fits solo
@@ -58848,7 +58849,7 @@ What is the best platform for coaching institutes in India in 2026?Classplus sui
 
 What is the difference between an individual course creator and a coaching institute?A solo educator teaches and sells their own courses; an institute runs several teachers and batches under one brand. That changes what matters most: low fixed cost and personal brand for a solo educator, teacher logins and batch control for an institute.
 
-Can the same platform serve both solo educators and institutes?Yes, if it lets you start alone and add teachers and batches later without moving students. AllCoaching includes separate teacher logins on every plan: 1, 3 or 5 team seats on yearly Starter, Growth or Pro, and 5, 10 or 20 on monthly.
+Can the same platform serve both solo educators and institutes?Yes, if it lets you start alone and add teachers and batches later without moving students. AllCoaching includes separate teacher logins on every plan: 3, 5 or 7 team seats on Starter, Growth or Pro, the same on yearly and monthly.
 
 When should a solo educator move to an institute setup?When a second teacher joins, when batches run at the same time, or when parents and students need updates you cannot send by hand. Those are signs you need teacher logins and batches.
 
@@ -62106,12 +62107,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blogs/hinglish/teachers-ke-liye-best-coaching-app-2026  
 **Published:** 2026-05-19T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Teachers ke liye best coaching app 2026 kaunsa hai? Classplus, Teachmint, Graphy, Unacademy aur AllCoaching ka seedha comparison: fees, apna brand aur students.
 
-Amit RatanUpdated 5 Dec 2026 · 25 min read
+Amit RatanUpdated 11 Dec 2026 · 25 min read
 
 
 On this page
@@ -62351,7 +62352,7 @@ Har teacher ka stage, budget aur distribution problem alag hai. Apna profile dho
 
 - Profile 1. Solo educator (1–50 students), pehli baar online launchFit: AllCoaching. Reason: 7 din free trial, phir yearly Starter ₹6,999 + 10% (kam sales par sabse kam kharcha) ya monthly ₹3,999 par 0% commission; apni website aur app khud banate ho. Classplus ₹29,999 saal se shuru hota hai. Big EdTech selection process clear karne ka barrier high hai.
 - Profile 2. Small batch teacher (50–250 students), 2–3 saal experienceFit: AllCoaching primary, Teachmint secondary if classroom infra critical. Reason: Apni branded academy (marketplace listing sirf extra) iss stage ke liye fit hai. Monthly plans par 0% commission cash-flow me madad karta hai. Agar aapke pass strong existing batch hai aur classroom-style attendance/parent-comm complex hai, Teachmint ka classroom side consider karein — demo me likhit quote lekar.
-- Profile 3. Tuition centre / small institute (250–500 students)Fit: AllCoaching primary. Reason: lagbhag ₹4 lakh saalana sales ke upar monthly plan (0% commission) aksar yearly se zyada bachata hai, aur monthly Growth/Pro par 10 ya 20 team seats milte hain (yearly par 3 ya 5). Educator-first ownership institute identity ke liye zaroori hai. Classplus/Teachmint justify ho sakta hai sirf agar deep custom enterprise features (multi-branch, complex hierarchy) critical hain.
+- Profile 3. Tuition centre / small institute (250–500 students)Fit: AllCoaching primary. Reason: lagbhag ₹4 lakh saalana sales ke upar monthly plan (0% commission) aksar yearly se zyada bachata hai, aur team seats Starter par 3, Growth par 5 aur Pro par 7 hain, yearly aur monthly dono par same. Educator-first ownership institute identity ke liye zaroori hai. Classplus/Teachmint justify ho sakta hai sirf agar deep custom enterprise features (multi-branch, complex hierarchy) critical hain.
 - Profile 4. Multi-branch coaching chain (500–2,000+ students)Fit: Classplus or Teachmint primary, AllCoaching secondary for apni academy + listing. Reason: Multi-branch chains ko deep enterprise customization chahiye — branch hierarchy, regional admin roles, branded apps with full custom domain — yeh white-label SaaS me mature hai. Badi chains ke liye flat price aur enterprise features ka case ban sakta hai. AllCoaching marketplace listing ek extra discovery channel ho sakti hai.
 - Profile 5. English-medium digital course creator (productivity, business, design)Fit: Graphy primary. Reason: Creator LMS architecture iss profile ke liye optimized hai — drip content, email sequences, affiliate program, subscription pricing. Indian coaching academy fit (AllCoaching) iss profile ke liye narrow hai kyunki AllCoaching primarily NEET/JEE/UPSC/SSC/state board exam-prep educators pe optimized hai.
 - Profile 6. Top 1% celebrity educator with proven content + production capacityFit: Unacademy/Vedantu/Byju's primary, but consider hybrid. Reason: Big EdTech ki badi reach iss profile ke liye rational ho sakti hai, revenue share ke baavjood; terms agreement me padhiye. But structural risk same — students platform ke. Kai educators apna independent brand bhi saath me banate hain.
@@ -72554,12 +72555,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription  
 **Published:** 2026-05-04T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-11T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** How to sell online courses without a monthly subscription in India: pay-per-sale vs one annual plan vs monthly 0% plans, costs at every sales level, and plan breakevens.
 
-Amit RatanUpdated 5 Dec 2026 · 20 min read
+Amit RatanUpdated 11 Dec 2026 · 20 min read
 
 
 On this page
@@ -72786,7 +72787,7 @@ Starter, yearly₹6,99910%NoneUnder ₹2.4 lakh
 Growth, yearly₹12,9997.5%None₹2.4 lakh – ₹4.7 lakh
 Starter, monthly₹47,988 (₹3,999 a month)0%NoneAbove ₹4.7 lakh
 Pro, yearly₹24,9995%NoneNever on price; adds 3 TB, 4K and the iOS app
-Growth, monthly₹71,988 (₹5,999 a month)0%NoneNever on price; adds 1 TB and 5 seats
+Growth, monthly₹71,988 (₹5,999 a month)0%NoneNever on price; 1 TB and 5 team seats
 Pro, monthly₹95,988 (₹7,999 a month)0%NoneNever on price; adds 4K and the iOS app
 
 Plan price + platform fee on sales, before GST and payment gateway charges. Every plan starts with a 7-day free trial, no card needed. Monthly plans have no lock-in. The iOS app is on Growth and Pro, after 30 days.
@@ -74808,7 +74809,7 @@ For a new academy
 - Unlimited videos & live classes via YouTube and Zoom
 - 512 GB private video hosting
 - 5 hours a month in the built-in live room
-- 1 team seat
+- 3 team seats
 
 ### Growth
 
@@ -74819,7 +74820,7 @@ Most popular₹12,999/year + GST₹15,338.82 a year with GSTYou keep 92.5%7.5% p
 - Lower fee: 7.5% + GST, keep 92.5%
 - 1 TB private video hosting
 - 10 live-room hours a month
-- 3 team seats
+- 5 team seats
 - Any 12 ready-made landing pages
 
 ### Pro
@@ -74831,7 +74832,7 @@ Best value₹24,999/year + GST₹29,498.82 a year with GSTYou keep 95%5% platfor
 - 3 TB private video hosting
 - 4K video quality
 - 15 live-room hours a month
-- 5 team seats
+- 7 team seats
 - Every ready-made landing page
 
 ### Starter
@@ -74843,7 +74844,7 @@ For a new academy
 - Unlimited videos & live classes via YouTube and Zoom
 - 512 GB private video hosting
 - 20 hours a month in the built-in live room
-- 5 team seats
+- 3 team seats
 
 ### Growth
 
@@ -74853,7 +74854,7 @@ Most popular₹5,999/month + GST₹7,078.82 a month with GST, by autopayYou keep
 - Your own iOS app, after 30 days
 - 1 TB private video hosting
 - 50 live-room hours a month
-- 10 team seats
+- 5 team seats
 - Any 12 ready-made landing pages
 
 ### Pro
@@ -74864,12 +74865,10 @@ Best value₹7,999/month + GST₹9,438.82 a month with GST, by autopayYou keep 1
 - 2 TB private video hosting
 - 4K video quality
 - 90 live-room hours a month
-- 20 team seats
+- 7 team seats
 - Every ready-made landing page
 
 Yearly plans: one payment a year, plus a platform fee of 10%, 7.5% or 5% + GST only when a student pays you.Monthly plans: 0% commission, paid by autopay, stop any month. Prices exclude GST. Payment-gateway charges are separate. No sales limit and no setup fee on any plan. The Classic theme is free on every plan; premium themes are ₹10,000 each, one-time. Every plan starts with a 7-day free trial, no card needed.
-
-Download the AllCoaching brochure (PDF, 3 MB): every feature, plan and price in one file you can keep or share.
 
 Not sure? Slide to your sales and we'll pick the plan·Ask us on WhatsApp, in Hindi or English
 
@@ -75051,7 +75050,7 @@ Monthly0% commission
 
 
 Compare plansStarter₹6,999/yr₹3,999/moGrowth₹12,999/yr₹5,999/moPro₹24,999/yr₹7,999/mo
-PricingPrice₹6,999/year + GST₹3,999/month + GST₹12,999/year + GST₹5,999/month + GST₹24,999/year + GST₹7,999/month + GSTPlatform fee per salePlus GST on yearly plans10%0%7.5%0%5%0%You keep of every sale90%100%92.5%100%95%100%Sales limitNoneNoneNoneSetup feeNoneNoneNoneFree trialNo card needed to startVideo & liveCustom-encrypted video (DRM)Encryption and a watermark on every video you uploadUnlimited videos via YouTubeIn your own branded playerUnlimited live classesOn YouTube Live or ZoomPrivate video hostingExtend storage on any plan512 GB512 GB1 TB1 TB3 TB2 TBStreaming a month512 GB512 GB1 TB1 TB3 TB2 TBBest video quality1080p1080p1080p1080p4K4KBuilt-in live room5 h / month20 h / month10 h / month50 h / month15 h / month90 h / monthYour brandOwn website & web addressFree address, or connect your own domainOwn Android appOwn iOS appOn Growth and Pro, after 30 days on the plan—After 30 daysAfter 30 daysPublished on your own consoleYour Google Play Console and App Store Connect accountDrag-and-drop page builderReady-made landing pagesAny 6Any 6Any 12Any 12AllAllClassic themeFree on every plan. Premium themes are ₹10,000 each, one-time.Blog for GoogleUp to 300 postsGrow & teamTeam seatsYou included15310520Coupons & lead formsPluginsYouTube, Zoom, WhatsApp, Meta Pixel, Tag ManagerMarketplace discoveryPayouts to your bankRazorpay settlement, usually T+2 days; instant availableExport your dataAny time, and for 30 days after you stop
+PricingPrice₹6,999/year + GST₹3,999/month + GST₹12,999/year + GST₹5,999/month + GST₹24,999/year + GST₹7,999/month + GSTPlatform fee per salePlus GST on yearly plans10%0%7.5%0%5%0%You keep of every sale90%100%92.5%100%95%100%Sales limitNoneNoneNoneSetup feeNoneNoneNoneFree trialNo card needed to startVideo & liveCustom-encrypted video (DRM)Encryption and a watermark on every video you uploadUnlimited videos via YouTubeIn your own branded playerUnlimited live classesOn YouTube Live or ZoomPrivate video hostingExtend storage on any plan512 GB512 GB1 TB1 TB3 TB2 TBStreaming a month512 GB512 GB1 TB1 TB3 TB2 TBBest video quality1080p1080p1080p1080p4K4KBuilt-in live room5 h / month20 h / month10 h / month50 h / month15 h / month90 h / monthYour brandOwn website & web addressFree address, or connect your own domainOwn Android appOwn iOS appOn Growth and Pro, after 30 days on the plan—After 30 daysAfter 30 daysPublished on your own consoleYour Google Play Console and App Store Connect accountDrag-and-drop page builderReady-made landing pagesAny 6Any 6Any 12Any 12AllAllClassic themeFree on every plan. Premium themes are ₹10,000 each, one-time.Blog for GoogleUp to 300 postsGrow & teamTeam seatsYou included335577Coupons & lead formsPluginsYouTube, Zoom, WhatsApp, Meta Pixel, Tag ManagerMarketplace discoveryPayouts to your bankRazorpay settlement, usually T+2 days; instant availableExport your dataAny time, and for 30 days after you stop
 
 
 
@@ -75513,7 +75512,7 @@ Yes. Educator data — student contacts, payment history, course content, engage
 
 
 Can multiple teachers share one AllCoaching account?
-Yes — multi-teacher institute support is included on every plan. Coaching institutes with multiple faculty can run a unified educator profile with separate teacher logins, individual content management, batch ownership, and revenue handled by the institute. Useful for chains, partnerships, and institutes with multiple teachers. Your plan applies as it is (0% commission on monthly plans, 5–10% platform fee plus GST on yearly plans), with 1, 3 or 5 team seats on yearly Starter, Growth or Pro, and 5, 10 or 20 on monthly — there is no separate per-teacher fee.
+Yes — multi-teacher institute support is included on every plan. Coaching institutes with multiple faculty can run a unified educator profile with separate teacher logins, individual content management, batch ownership, and revenue handled by the institute. Useful for chains, partnerships, and institutes with multiple teachers. Your plan applies as it is (0% commission on monthly plans, 5–10% platform fee plus GST on yearly plans), with 3, 5 or 7 team seats on Starter, Growth or Pro, the same on yearly and monthly plans — there is no separate per-teacher fee.
 
 
 
