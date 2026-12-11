@@ -7,7 +7,7 @@ src/pages/Settings/sections/PlanPicker.tsx + Onboarding/v3/helpers.ts):
 - monthly Starter ₹3,999 · Growth ₹5,999 · Pro ₹7,999, 0% commission
 - storage 512 GB / 1 TB / 3 TB yearly, 512 GB / 1 TB / 2 TB monthly; video 1080p / 1080p / 4K
 - built-in live room 5 / 10 / 15 h yearly, 20 / 50 / 90 h monthly
-- team seats 1 / 3 / 5 yearly, 5 / 10 / 20 monthly (owner, 22-Nov-2026)
+- team seats 3 / 5 / 7 on yearly and monthly, owner included (owner, 11-Dec-2026; matches allcoachingAdmin plans.py)
 - landing pages any 6 / any 12 / all; iOS on Growth and Pro after 30 days
 - themes: Classic free on every plan; premium themes ₹10,000 each, one-time (no plan includes one)
 Yearly is shown first (owner, 2026-11-25).
@@ -42,14 +42,14 @@ def inr(n):
 
 PLANS = {
     'yearly': [
-        dict(key='starter', name='Starter', blurb='For a new academy', price=6999, fee=10, storage='512 GB', stream='512 GB', video='1080p', live=5, seats=1, pages='Any 6', ios=False),
-        dict(key='growth', name='Growth', blurb='For a growing academy', price=12999, fee=7.5, storage='1 TB', stream='1 TB', video='1080p', live=10, seats=3, pages='Any 12', ios=True),
-        dict(key='pro', name='Pro', blurb='For an established academy', price=24999, fee=5, storage='3 TB', stream='3 TB', video='4K', live=15, seats=5, pages='All', ios=True),
+        dict(key='starter', name='Starter', blurb='For a new academy', price=6999, fee=10, storage='512 GB', stream='512 GB', video='1080p', live=5, seats=3, pages='Any 6', ios=False),
+        dict(key='growth', name='Growth', blurb='For a growing academy', price=12999, fee=7.5, storage='1 TB', stream='1 TB', video='1080p', live=10, seats=5, pages='Any 12', ios=True),
+        dict(key='pro', name='Pro', blurb='For an established academy', price=24999, fee=5, storage='3 TB', stream='3 TB', video='4K', live=15, seats=7, pages='All', ios=True),
     ],
     'monthly': [
-        dict(key='starter', name='Starter', blurb='For a new academy', price=3999, fee=0, storage='512 GB', stream='512 GB', video='1080p', live=20, seats=5, pages='Any 6', ios=False),
-        dict(key='growth', name='Growth', blurb='For a growing academy', price=5999, fee=0, storage='1 TB', stream='1 TB', video='1080p', live=50, seats=10, pages='Any 12', ios=True),
-        dict(key='pro', name='Pro', blurb='For an established academy', price=7999, fee=0, storage='2 TB', stream='2 TB', video='4K', live=90, seats=20, pages='All', ios=True),
+        dict(key='starter', name='Starter', blurb='For a new academy', price=3999, fee=0, storage='512 GB', stream='512 GB', video='1080p', live=20, seats=3, pages='Any 6', ios=False),
+        dict(key='growth', name='Growth', blurb='For a growing academy', price=5999, fee=0, storage='1 TB', stream='1 TB', video='1080p', live=50, seats=5, pages='Any 12', ios=True),
+        dict(key='pro', name='Pro', blurb='For an established academy', price=7999, fee=0, storage='2 TB', stream='2 TB', video='4K', live=90, seats=7, pages='All', ios=True),
     ],
 }
 

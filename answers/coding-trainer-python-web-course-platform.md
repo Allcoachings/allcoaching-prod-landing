@@ -8,11 +8,11 @@ Short answer
 
 Take AllCoaching on the **yearly Starter plan: ₹6,999 a year plus a 10% fee per sale**. Sell the recorded course on your own website and Android app, with project briefs as PDFs, a weekly live doubt class on Zoom or YouTube Live, and completion certificates issued automatically. At ₹2 lakh of yearly sales (illustrative) it costs ₹26,999 before GST. Above about ₹2.4 lakh yearly Growth costs less, and it adds your own iOS app. If you want a marketplace's ready buyers, a Udemy-style site fits better; with no audience yet, start free on YouTube and GitHub.
 
-Pick **Yearly Starter** ₹6,999 a year + 10% · 1 seat · no iOS
+Pick **Yearly Starter** ₹6,999 a year + 10% · 3 seats · no iOS
 
 Cost at ₹2 lakh of sales **₹26,999 a year** Illustrative, before GST
 
-Sales above ~₹2.4 lakh, or iOS **Yearly Growth** ₹12,999 a year + 7.5% · 3 seats
+Sales above ~₹2.4 lakh, or iOS **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -34,7 +34,7 @@ One course holds modules of video lessons, PDFs and tests, so each project can s
 
 ## The maths at your size
 
-| Your yearly sales | Yearly Starter (10%) · 1 seat | Yearly Growth (7.5%) · 3 seats · iOS | Monthly Starter (0%) · 5 seats |
+| Your yearly sales | Yearly Starter (10%) · 3 seats | Yearly Growth (7.5%) · 5 seats · iOS | Monthly Starter (0%) · 3 seats |
 | --- | --- | --- | --- |
 | ₹1 lakh | ₹16,999 | ₹20,499 | ₹47,988 |
 | ₹2 lakh (illustrative) | ₹26,999 | ₹27,999 | ₹47,988 |
@@ -53,7 +53,7 @@ Certificates follow the completion criteria you set for the course. Put a final 
 
 **Can a teaching assistant answer doubts?**
 
-Yearly Starter has 1 seat. Yearly Growth has 3, so an assistant can log in as an Editor; monthly plans have 5 to 20.
+Yes. Yearly Starter has 3 seats, owner included, so an assistant can log in as an Editor. Growth has 5 and Pro 7, on yearly and monthly billing alike.
 
 **Can I sell Python and web development separately?**
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

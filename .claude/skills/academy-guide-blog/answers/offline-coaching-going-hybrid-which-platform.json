@@ -32,8 +32,8 @@
     ],
     [
       "Team",
-      "3 logins",
-      "You plus 2 teachers"
+      "5 logins",
+      "You plus up to 4 teachers"
     ]
   ],
   "not_fit": [
@@ -60,8 +60,8 @@
       "Mark students present, late or absent, or let the studio mark them from time spent in the live class. Download the register as CSV."
     ],
     [
-      "Three teachers, three logins",
-      "Yearly Growth has 3 team seats, including yours. Need more? Monthly Starter has 5 and monthly Growth has 10."
+      "A login for every teacher",
+      "Yearly Growth has 5 team seats, including yours, so you and up to four teachers each get your own login. Students never use a seat."
     ]
   ],
   "maths": {
@@ -154,5 +154,5 @@
     ]
   ],
   "date_published": "2026-12-04",
-  "date_modified": "2026-12-04"
+  "date_modified": "2026-12-11"
 }

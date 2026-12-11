@@ -18,7 +18,7 @@
     "Batches of 8 to 12 learners",
     "About 180 learners a year"
   ],
-  "short_answer": "Use AllCoaching on the <b>monthly Starter plan: ₹3,999 a month, 0% commission, 5 team seats</b>. Run speaking batches on your own Zoom account from the academy, keep recorded practice lessons and quizzes in the same course, and give a completion certificate at the end. At 180 learners paying ₹3,000 (₹5.4 lakh a year, illustrative) the platform costs ₹47,988 a year.",
+  "short_answer": "Use AllCoaching on the <b>monthly Starter plan: ₹3,999 a month, 0% commission, 3 team seats</b>. Run speaking batches on your own Zoom account from the academy, keep recorded practice lessons and quizzes in the same course, and give a completion certificate at the end. At 180 learners paying ₹3,000 (₹5.4 lakh a year, illustrative) the platform costs ₹47,988 a year.",
   "pick": [
     [
       "Pick",
@@ -33,7 +33,7 @@
     [
       "Under ~₹4.6 lakh of sales",
       "Yearly Growth",
-      "₹12,999 a year + 7.5% · 3 seats"
+      "₹12,999 a year + 7.5% · 5 seats"
     ]
   ],
   "not_fit": [
@@ -77,25 +77,25 @@
       [
         "Yearly Growth",
         "10 h a month",
-        "3",
+        "5",
         "₹53,499"
       ],
       [
         "Yearly Pro",
         "15 h a month",
-        "5",
+        "7",
         "₹51,999"
       ],
       [
         "Monthly Starter",
         "20 h a month",
-        "5",
+        "3",
         "₹47,988"
       ],
       [
         "Monthly Growth",
         "50 h a month",
-        "10",
+        "5",
         "₹71,988"
       ]
     ],
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

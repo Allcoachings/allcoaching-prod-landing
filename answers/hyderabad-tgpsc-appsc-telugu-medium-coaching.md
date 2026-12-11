@@ -1,18 +1,18 @@
 # Hyderabad TGPSC and APPSC Telugu Coaching: Which Plan
 
-> Six of us teach TGPSC and APPSC Group exams in Telugu medium in Hyderabad. The plan that seats six, the cost at ₹10 lakh of sales, and when yearly Pro fits instead.
+> Six of us teach TGPSC and APPSC Group exams in Telugu medium in Hyderabad. The plan that seats six, the cost at ₹10 lakh of sales, and when monthly Pro fits instead.
 
 Source: https://allcoaching.in/answers/hyderabad-tgpsc-appsc-telugu-medium-coaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
 Short answer
 
-Take AllCoaching on the **monthly Growth plan: ₹5,999 a month at 0% commission**. Its 10 logins seat all six of you, and you keep 100% of each sale before gateway charges. Run TGPSC and APPSC batches as separate courses on your own website and Android app, with Telugu lessons, notes and Group mocks, and add your own iOS app after 30 days. At ₹10 lakh of yearly sales (illustrative) it costs ₹71,988 before GST. If only five people need logins and sales stay under about ₹9.4 lakh, yearly Pro costs less.
+Take AllCoaching on the **yearly Pro plan: ₹24,999 a year plus a 5% fee per sale**. Its 7 logins seat all six of you, with one to spare. Run TGPSC and APPSC batches as separate courses on your own website and Android app, with Telugu lessons, notes and Group mocks, and add your own iOS app after 30 days. At ₹10 lakh of yearly sales (illustrative) it costs ₹74,999 before GST. Above about ₹14.2 lakh, monthly Pro at 0% costs less; if only five of you need logins, monthly Growth (₹71,988 a year) costs less from about ₹9.4 lakh.
 
-Pick **Monthly Growth** ₹5,999 a month · 0% · 10 seats
+Pick **Yearly Pro** ₹24,999 a year + 5% · 7 seats
 
-Cost at ₹10 lakh of sales **₹71,988 a year** Illustrative, before GST
+Cost at ₹10 lakh of sales **₹74,999 a year** Illustrative, before GST
 
-Five logins, sales under ~₹9.4 lakh **Yearly Pro** ₹24,999 a year + 5% · 5 seats
+Sales above ~₹14.2 lakh **Monthly Pro** ₹7,999 a month · 0% · 7 seats
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -29,12 +29,12 @@ What a student in Telangana or Andhra Pradesh sees: your academy's name, your co
 
 1. **Your content in Telugu** Course pages, video titles, PDFs, questions, options and solutions can be in Telugu script. Type papers in Unicode Telugu; papers in an older non-Unicode Telugu font show wrong characters, so convert them before you import from Word.
 2. **Two commissions, separate series** Keep TGPSC (Telangana Public Service Commission, websitenew.tgpsc.gov.in) and APPSC (psc.ap.gov.in) batches as separate courses and test series, each with its own price. Set questions, marks and negative marking to each commission's current notification, and check it again before every new series.
-3. **Six people, six logins** Monthly Growth has 10 seats: the owner as Owner and five teachers as Editors, each uploading their own subject, with room for four more. Billing and payouts stay with the owner.
-4. **0% at your size** With six logins, a fixed ₹5,999 a month is the lowest plan that fits, at any sales level. It adds 1 TB of video storage, 50 hours a month in the built-in live classroom and your own iOS app after 30 days, with no sales limit.
+3. **Six people, six logins** Yearly Pro has 7 seats: the owner as Owner and five teachers as Editors, each uploading their own subject, with one to spare. Growth plans have 5 seats, one short. Billing and payouts stay with the owner.
+4. **Lowest cost for six logins** Only Pro seats six. Up to about ₹14.2 lakh of yearly sales, yearly Pro costs less than monthly Pro; above that, a fixed ₹7,999 a month at 0% does. Both add 4K video and your own iOS app after 30 days, with no sales limit.
 
 ## The maths at your size
 
-| Your yearly sales | Yearly Pro (5%) · 5 seats · iOS | Monthly Growth (0%) · 10 seats · iOS | Monthly Pro (0%) · 20 seats · iOS |
+| Your yearly sales | Yearly Pro (5%) · 7 seats · iOS | Monthly Growth (0%) · 5 seats · iOS | Monthly Pro (0%) · 7 seats · iOS |
 | --- | --- | --- | --- |
 | ₹6 lakh | ₹54,999 | ₹71,988 | ₹95,988 |
 | ₹10 lakh (illustrative) | ₹74,999 | ₹71,988 | ₹95,988 |
@@ -57,7 +57,7 @@ Yes. The academy is online, so a student anywhere can buy on your website or And
 
 **Do students get an app in our name?**
 
-Yes. Your Android app goes on your own Google Play Console (US$25 once to Google), and on monthly Growth your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
+Yes. Your Android app goes on your own Google Play Console (US$25 once to Google), and on yearly Pro your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
 
 **Can we see each teacher's work?**
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

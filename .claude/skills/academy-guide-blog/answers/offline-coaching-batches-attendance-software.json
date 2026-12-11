@@ -18,28 +18,28 @@
     "Owner + 3 teachers need logins",
     "Online sales: none yet"
   ],
-  "short_answer": "Take AllCoaching on the <b>yearly Pro plan: ₹24,999 a year plus a 5% fee per sale</b>. It has 5 logins, so you and your three teachers each get your own, and you run batch timetables and attendance while students get your own Android app for notes, tests and class updates. With no online sales the platform costs ₹24,999 a year before GST; the 5% fee applies only once you start selling online.",
+  "short_answer": "Take AllCoaching on the <b>yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale</b>. It has 5 logins, so you and your three teachers each get your own with one to spare, and you run batch timetables and attendance while students get your own Android app for notes, tests and class updates. With no online sales the platform costs ₹12,999 a year before GST; the 7.5% fee applies only once you start selling online.",
   "pick": [
     [
       "Pick",
-      "Yearly Pro",
-      "₹24,999 a year + 5% per sale"
+      "Yearly Growth",
+      "₹12,999 a year + 7.5% per sale"
     ],
     [
       "Cost with no online sales",
-      "₹24,999 a year",
+      "₹12,999 a year",
       "Before GST"
     ],
     [
-      "Move when",
-      "Online sales pass ~₹4.6 lakh",
-      "Then monthly Starter (0%) costs less"
+      "Move up when",
+      "Online sales pass ~₹4.8 lakh",
+      "Then yearly Pro (5%) costs less"
     ]
   ],
   "not_fit": [
     "<b>You need a full school ERP.</b> Hostel, transport, salaries and board report cards are not what the studio does; it runs batches, attendance, tests, content and online fees.",
     "<b>Attendance must come from a biometric or RFID machine.</b> In the studio, attendance is marked by hand or from time in the live class.",
-    "<b>Only you will ever log in.</b> Then yearly Starter, ₹6,999 a year with one login, is enough; Pro is for a team.",
+    "<b>No more than three people will ever log in.</b> Then yearly Starter, ₹6,999 a year with 3 seats, is enough; Growth is for a team of four or five.",
     "<b>The centre will stay offline for good.</b> A plain attendance app may be all you need. AllCoaching pays off when recorded lectures, tests or online fees follow."
   ],
   "figure": {
@@ -62,40 +62,40 @@
     ],
     [
       "Enough logins for the team",
-      "Yearly Pro has 5 seats: you as Owner and three teachers as Editors, with one to spare. Teachers never see billing or payouts. Like Growth, Pro includes your own iOS app after 30 days."
+      "Yearly Growth has 5 seats: you as Owner and three teachers as Editors, with one to spare. Teachers never see billing or payouts, and students never use a seat. Growth also includes your own iOS app after 30 days."
     ]
   ],
   "maths": {
     "h2": "Seats first, then cost",
     "head": [
       "Online sales a year",
-      "Yearly Pro · 5 seats",
-      "Monthly Starter · 5 seats",
-      "Monthly Growth · 10 seats"
+      "Yearly Growth · 5 seats",
+      "Yearly Pro · 7 seats",
+      "Monthly Growth · 5 seats"
     ],
     "rows": [
       [
         "None yet (you today)",
+        "₹12,999",
         "₹24,999",
-        "₹47,988",
         "₹71,988"
       ],
       [
         "₹1 lakh",
+        "₹20,499",
         "₹29,999",
-        "₹47,988",
         "₹71,988"
       ],
       [
         "₹3 lakh",
+        "₹35,499",
         "₹39,999",
-        "₹47,988",
         "₹71,988"
       ],
       [
         "₹6 lakh",
+        "₹57,999",
         "₹54,999",
-        "₹47,988",
         "₹71,988"
       ]
     ],
@@ -105,12 +105,12 @@
       1,
       2
     ],
-    "caption": "Total platform cost for a year, before 18% GST and payment-gateway charges. Sales figures are illustrative. Yearly Starter (1 seat) and yearly Growth (3 seats) have too few logins for four people. Lowest cost in blue."
+    "caption": "Total platform cost for a year, before 18% GST and payment-gateway charges. Sales figures are illustrative. Seats include the Owner and are the same on yearly and monthly plans; yearly and monthly Starter (3 seats) have too few logins for four people. Lowest cost in blue."
   },
   "followups": [
     [
       "Can I use it without selling courses online?",
-      "Yes. Bulk-import students from Excel or a Google Sheet, put them in batches and use attendance, tests, notes and the app. The 5% fee applies only to online sales."
+      "Yes. Bulk-import students from Excel or a Google Sheet, put them in batches and use attendance, tests, notes and the app. The 7.5% fee applies only to online sales."
     ],
     [
       "What can my teachers do with their logins?",
@@ -122,11 +122,11 @@
     ],
     [
       "Can absent students catch up online?",
-      "Yes. Add a live class on YouTube Live, Zoom or the built-in classroom (15 hours a month on yearly Pro) to the batch, and upload the recording to the course afterwards."
+      "Yes. Add a live class on YouTube Live, Zoom or the built-in classroom (10 hours a month on yearly Growth) to the batch, and upload the recording to the course afterwards."
     ],
     [
       "What if I start selling recorded courses later?",
-      "Sell them on the same academy. On yearly Pro each online sale has a 5% fee; once online sales pass about ₹4.6 lakh a year, monthly Starter at 0% costs less, though it has no iOS app."
+      "Sell them on the same academy. On yearly Growth each online sale has a 7.5% fee; once online sales pass about ₹4.8 lakh a year, yearly Pro at 5% costs less, and past about ₹9.4 lakh, monthly Growth at 0% does."
     ]
   ],
   "variants": [
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

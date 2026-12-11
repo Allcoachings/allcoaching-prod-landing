@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/toppr-extramarks-alternative-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -260,7 +260,7 @@ Keep the platform income while you build a small academy on the side, if your co
 
 ### Tuition centre with several teachers
 
-Look for separate teacher logins and clear roles. On AllCoaching, team seats come with the plan (3 or 5 on yearly Growth and Pro, 5, 10 or 20 on the monthly plans; yearly Starter has one); see [running a multi-teacher coaching platform](https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share).
+Look for separate teacher logins and clear roles. On AllCoaching, team seats come with the plan (3 on Starter, 5 on Growth and 7 on Pro, the same on yearly and monthly plans); see [running a multi-teacher coaching platform](https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share).
 
 ## How to launch your own K-12 tuition academy
 

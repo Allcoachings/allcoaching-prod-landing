@@ -38,8 +38,11 @@ NEG = r"(\bno\b|\bnot\b|\bnahi\b|\bnahin\b|\bkoi\b[^.]{0,20}\bnahi|n't|never|nei
 # and not about a competitor; 'ours_pos' = 'ours' and the sentence is not negated.
 RULES = [
     # --- plan facts (references/02-pricing.md) ---
-    ('seats-357', 'ERROR', r'\b3, 5 (or|and) 7\b(?=[^.]{0,30}(seat|by plan|teacher))|\bseats?[^.]{0,30}\b3, 5 (or|and) 7\b', 'any'),
-    ('seats-7', 'ERROR', r'(?<!is )(?<!= )(?<!need )(?<!needs )\b7 (team )?seats\b', 'any'),
+    # seats are 3 / 5 / 7 on yearly and monthly, owner included (owner, 2026-12-11)
+    ('seats-old-135', 'ERROR', r'\b1, 3 (or|and) 5\b(?=[^.]{0,30}seat)|\bseats?[^.]{0,30}\b1, 3 (or|and) 5\b', 'any'),
+    ('seats-old-51020', 'ERROR', r'\b5, 10 (or|and) 20\b|\b5 / 10 / 20\b', 'any'),
+    ('seats-old-1', 'ERROR', r'\b1 (team )?seat\b|\b(starter|growth|pro)\b[^.]{0,40}\bone (team )?seat\b(?! to spare)', 'any'),
+    ('seats-old-10-20', 'ERROR', r'(?<!need )(?<!needs )\b(10|20|ten|twenty) (team )?seats\b', 'any'),
     ('price-growth-7999', 'ERROR', r'growth\W{0,12}(monthly\W{0,5})?(at |is |costs |for )?₹ ?7,999', 'any'),
     ('price-pro-14999', 'ERROR', r'\bpro\W{0,12}(monthly\W{0,5})?(at |is |costs |for )?₹ ?14,999', 'any'),
     ('price-old-yearly', 'ERROR', r'₹ ?79,990|₹ ?1,49,990|\bscale\W{0,10}₹ ?99,999', 'any'),

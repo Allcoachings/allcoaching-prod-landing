@@ -23,7 +23,7 @@
     [
       "Pick",
       "Yearly Starter",
-      "₹6,999 a year + 10% · 1 seat · no iOS"
+      "₹6,999 a year + 10% · 3 seats · no iOS"
     ],
     [
       "Cost at ₹2 lakh of sales",
@@ -33,7 +33,7 @@
     [
       "Sales above ~₹2.4 lakh, or iOS",
       "Yearly Growth",
-      "₹12,999 a year + 7.5% · 3 seats"
+      "₹12,999 a year + 7.5% · 5 seats"
     ]
   ],
   "not_fit": [
@@ -69,9 +69,9 @@
     "h2": "The maths at your size",
     "head": [
       "Your yearly sales",
-      "Yearly Starter (10%) · 1 seat",
-      "Yearly Growth (7.5%) · 3 seats · iOS",
-      "Monthly Starter (0%) · 5 seats"
+      "Yearly Starter (10%) · 3 seats",
+      "Yearly Growth (7.5%) · 5 seats · iOS",
+      "Monthly Starter (0%) · 3 seats"
     ],
     "rows": [
       [
@@ -118,7 +118,7 @@
     ],
     [
       "Can a teaching assistant answer doubts?",
-      "Yearly Starter has 1 seat. Yearly Growth has 3, so an assistant can log in as an Editor; monthly plans have 5 to 20."
+      "Yes. Yearly Starter has 3 seats, owner included, so an assistant can log in as an Editor. Growth has 5 and Pro 7, on yearly and monthly billing alike."
     ],
     [
       "Can I sell Python and web development separately?",
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

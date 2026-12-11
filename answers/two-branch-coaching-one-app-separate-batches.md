@@ -1,23 +1,24 @@
 # Two-Branch Coaching: One App, Separate Batches and Fees
 
-> Two branches, eight staff, one app: each branch's batches and fees as separate courses, the plan that seats eight, and what is not built for branches.
+> Two branches, eight staff, one app: each branch's batches and fees as separate courses, which plan for an eight-person team, and what is not built for branches.
 
 Source: https://allcoaching.in/answers/two-branch-coaching-one-app-separate-batches · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
 Short answer
 
-Yes, as one academy: one website and one Android app in your name, with each branch's batches set up as separate courses, each with its own price, students and attendance. Take the **monthly Growth plan: ₹5,999 a month at 0% commission**, whose 10 seats cover the owner, two branch heads and five teachers; it costs ₹71,988 a year before GST at any sales level. There is no branch setting as such: one Owner, one bank account for payouts, and team logins that see the whole academy.
+Yes, as one academy: one website and one Android app in your name, with each branch's batches set up as separate courses, each with its own price, students and attendance. Take the **yearly Pro plan: ₹24,999 a year plus a 5% fee per sale**, which costs ₹84,999 a year before GST at ₹12 lakh of online fees (illustrative); its 7 seats, owner included, are the most on any plan, so if all eight of you need a login, ask AllCoaching before you choose. There is no branch setting as such: one Owner, one bank account for payouts, and team logins that see the whole academy.
 
-Pick **Monthly Growth** ₹5,999 a month · 0% · 10 seats
+Pick **Yearly Pro** ₹24,999 a year + 5% · 7 seats
 
-Cost for a year **₹71,988** Any sales level, before GST
+Cost at ₹12 lakh of fees **₹84,999 a year** Illustrative, before GST
 
-Five logins or fewer **Yearly Pro or monthly Starter** 5 seats · see the maths
+Eight logins **Ask before you choose** Pro has 7 seats, owner included
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
 ## When AllCoaching is not the fit
 
+- **All eight of you need your own login.** Pro, the largest plan, has 7 seats with the owner included, on yearly or monthly billing. Ask AllCoaching at contact@allcoaching.in before you choose.
 - **Each branch needs its own payouts.** Online fees from every course settle to the academy's one bank account. Splitting money between branches stays your own accounting.
 - **A branch head must see only their own branch.** There are no per-course permissions; Editor and Analyst logins work across the whole academy. Check in the free trial whether that is enough separation for you.
 - **You need branch-wise accounts, salaries or a school ERP.** The studio runs courses, batches, attendance, tests and online fees, not branch profit and loss or payroll.
@@ -29,17 +30,17 @@ Name each course after its branch and batch, and its students, revenue and price
 
 1. **The branch in the course name** Create a course per batch, such as “North branch · Class 10 Maths · Morning”, each with its own price, access period and students. A student at either branch finds the right batch in the same app.
 2. **Attendance per batch** Each batch has its own timetable and attendance, marked present, late or absent, and exported as CSV for parent meetings at either branch.
-3. **Logins for both teams** Monthly Growth has 10 seats: the owner as Owner, and two branch heads and five teachers as Editors or Analysts. Billing, payouts and adding people stay with the Owner.
+3. **Logins for both teams** Pro has 7 seats, owner included: the owner as Owner, and branch heads and teachers as Editors or Analysts. With eight people, decide who truly needs a login (a teacher who only teaches in class may not), or ask AllCoaching at contact@allcoaching.in before you choose. Students never use a seat. Billing, payouts and adding people stay with the Owner.
 4. **Branch totals from your exports** Transactions, ranks, attendance and the student list export as CSV with the course name on each row. Filter by branch name in a spreadsheet to total each branch; the studio has no branch report of its own.
 
 ## The maths for your team
 
-| Your team and yearly sales | Yearly Pro (5%) · 5 seats | Monthly Starter (0%) · 5 seats | Monthly Growth (0%) · 10 seats |
-| --- | --- | --- | --- |
-| 5 logins · ₹4 lakh | ₹44,999 | ₹47,988 | ₹71,988 |
-| 5 logins · ₹12 lakh | ₹84,999 | ₹47,988 | ₹71,988 |
-| 8 logins · ₹4 lakh | — | — | ₹71,988 |
-| 8 logins · ₹12 lakh (illustrative) | — | — | ₹71,988 |
+| Your team and yearly sales | Yearly Growth (7.5%) · 5 seats | Yearly Pro (5%) · 7 seats | Monthly Growth (0%) · 5 seats | Monthly Pro (0%) · 7 seats |
+| --- | --- | --- | --- | --- |
+| 5 logins · ₹4 lakh | ₹42,999 | ₹44,999 | ₹71,988 | ₹95,988 |
+| 5 logins · ₹12 lakh | ₹1,02,999 | ₹84,999 | ₹71,988 | ₹95,988 |
+| 7 logins · ₹4 lakh | — | ₹44,999 | — | ₹95,988 |
+| 7 logins · ₹12 lakh (illustrative) | — | ₹84,999 | — | ₹95,988 |
 
 ## Follow-up questions
 
@@ -61,7 +62,7 @@ Yes. Automatic fee reminders go out before a course's access runs out, and acces
 
 **What if we open a third branch?**
 
-Add its batches as more courses; courses and students are unlimited on every plan. Monthly Growth has 10 seats; monthly Pro has 20 if the team grows past that.
+Add its batches as more courses; courses and students are unlimited on every plan. Seats are the limit: Pro has 7, owner included, so if more people need their own login, ask AllCoaching at contact@allcoaching.in first.
 
 ## Asked in other ways
 
@@ -88,4 +89,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

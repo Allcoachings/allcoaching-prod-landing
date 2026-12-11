@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/best-screen-recorder-for-software-tutorials · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -173,7 +173,7 @@ What students see in your app: your academy home, the lesson player and their li
 | --- | --- | --- |
 | Solo educator starting out, sales under about ₹4 lakh a year | Starter yearly: ₹6,999 a year + 10% per sale | Lowest fixed cost; 512 GB of storage holds a large 1080p library |
 | Selling steadily, above about ₹4 lakh a year | Starter monthly: ₹3,999 a month, 0% commission | Keep 100% of each sale; stop any month |
-| Students on iPhone, or a small team editing videos | Growth yearly: ₹12,999 a year + 7.5% | Own iOS app after 30 days, 1 TB, 3 team seats |
+| Students on iPhone, or a small team editing videos | Growth yearly: ₹12,999 a year + 7.5% | Own iOS app after 30 days, 1 TB, 5 team seats |
 | 4K tutorials (AutoCAD, design) or a library above 1 TB | Pro yearly: ₹24,999 a year + 5% | 4K video, 3 TB storage, own iOS app after 30 days |
 
 Build your own academy. Try it free for 7 days.

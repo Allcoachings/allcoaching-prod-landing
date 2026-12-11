@@ -8,11 +8,11 @@ Short answer
 
 Take AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**, which gives you and your teacher separate logins. Run each WBCS batch as a course on your own website and Android app, with Bengali video lessons, notes as watermarked PDFs and a prelims test series, and add your own iOS app after 30 days. At ₹3.5 lakh of yearly sales (illustrative) the platform costs ₹39,249 before GST; above about ₹4.7 lakh, monthly Starter costs less.
 
-Pick **Yearly Growth** ₹12,999 a year + 7.5% · 3 seats
+Pick **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Cost at ₹3.5 lakh of sales **₹39,249 a year** Illustrative, before GST
 
-Sales above ~₹4.7 lakh **Monthly Starter** ₹3,999 a month · 0% · 5 seats
+Sales above ~₹4.7 lakh **Monthly Starter** ₹3,999 a month · 0% · 3 seats
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -29,17 +29,17 @@ Bengali notes go up as PDFs with each student's name watermarked on every page a
 
 1. **Your content in Bengali** Course pages, video titles, PDFs, questions, options and solutions can be in Bengali script. Type them in Unicode Bengali; papers in an older non-Unicode Bengali font show wrong characters, so convert them before you import from Word.
 2. **Mocks set to the current notice** Build prelims mocks with a timer, negative marking, rank, percentile and solutions. Set questions, marks and negative marking to the current notification of WBPSC (West Bengal Public Service Commission) on wbpsc.gov.in, and check it again before each new series.
-3. **Two people, two logins** Yearly Growth has 3 seats: you as Owner and your teacher as Editor, with one to spare. Billing and payouts stay with you.
-4. **Lowest cost at your size** Under about ₹4.7 lakh of yearly sales, yearly Growth costs less than yearly Pro or monthly Starter, and it includes 1 TB of video storage and your own iOS app after 30 days.
+3. **Two people, two logins** Yearly Growth has 5 seats: you as Owner and your teacher as Editor, with three to spare. Billing and payouts stay with you.
+4. **Lowest cost at your size** From about ₹2.4 lakh to ₹4.7 lakh of yearly sales, yearly Growth costs less than any other plan, and it includes 1 TB of video storage and your own iOS app after 30 days.
 
 ## The maths at your size
 
-| Your yearly sales | Yearly Growth (7.5%) · 3 seats | Yearly Pro (5%) · 5 seats | Monthly Starter (0%) · 5 seats |
+| Your yearly sales | Yearly Starter (10%) · 3 seats | Yearly Growth (7.5%) · 5 seats | Monthly Starter (0%) · 3 seats |
 | --- | --- | --- | --- |
-| ₹1.5 lakh | ₹24,249 | ₹32,499 | ₹47,988 |
-| ₹3.5 lakh (illustrative) | ₹39,249 | ₹42,499 | ₹47,988 |
-| ₹5 lakh | ₹50,499 | ₹49,999 | ₹47,988 |
-| ₹8 lakh | ₹72,999 | ₹64,999 | ₹47,988 |
+| ₹1.5 lakh | ₹21,999 | ₹24,249 | ₹47,988 |
+| ₹3.5 lakh (illustrative) | ₹41,999 | ₹39,249 | ₹47,988 |
+| ₹5 lakh | ₹56,999 | ₹50,499 | ₹47,988 |
+| ₹8 lakh | ₹86,999 | ₹72,999 | ₹47,988 |
 
 ## Follow-up questions
 
@@ -61,7 +61,7 @@ Yes. Live classes on YouTube Live or Zoom are unlimited on every plan, and yearl
 
 **What if sales pass ₹4.7 lakh?**
 
-Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
+Monthly Starter (₹3,999 a month, 0%, 3 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
 
 ## Asked in other ways
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

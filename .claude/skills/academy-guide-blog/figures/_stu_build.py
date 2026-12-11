@@ -147,13 +147,14 @@ F.append({"name": "analytics-growth", "h": 400, "glows": [[55, 45, 0.2, 520]], "
 L = []
 for i, cx in enumerate([462, 806, 1150]):
     L.append({"type": "window", "src": "studio/team-roles", "crop": [cx, 446, 318, 236], "chrome": False, "x": 24 + i * 190, "y": 28, "w": 178})
-seats = [("1", "Starter", "yearly"), ("3", "Growth", "yearly"), ("5", "Pro", "yearly"), ("5", "Starter", "monthly"), ("10", "Growth", "monthly"), ("20", "Pro", "monthly")]
+# team seats are the same on yearly and monthly billing (owner, 11 Dec 2026): Starter 3, Growth 5, Pro 7
+seats = [("3", "Starter", "yearly or monthly"), ("5", "Growth", "yearly or monthly"), ("7", "Pro", "yearly or monthly")]
 cells = ''.join(f'<div style="text-align:center;padding:4px 0;{"border-left:1px solid #F0F1F4" if i else ""}">'
-                f'<div style="font:700 26px/1 Inter;letter-spacing:-.03em;color:{"#2B44FF" if i < 3 else "#151515"}">{n}</div>'
+                f'<div style="font:700 26px/1 Inter;letter-spacing:-.03em;color:#2B44FF">{n}</div>'
                 f'<div style="font:600 10.5px/1.2 Inter;margin-top:8px">{p}</div><div style="font:400 10px/1.2 Inter;color:#8A8F9E">{b}</div></div>'
                 for i, (n, p, b) in enumerate(seats))
 L.append({"type": "card", "x": 24, "y": 190, "w": 558, "pad": 18, "html": ey('Team seats by plan · you included')
-          + f'<div style="display:grid;grid-template-columns:repeat(6,1fr)">{cells}</div>'})
+          + f'<div style="display:grid;grid-template-columns:repeat(3,1fr)">{cells}</div>'})
 F.append({"name": "team-roles", "h": 326, "glows": [[50, 40, 0.18, 520]], "layers": L})
 
 # add a teacher
@@ -163,9 +164,9 @@ F.append({"name": "add-teacher", "h": 440, "glows": [[50, 50, 0.22, 460]], "laye
     {"type": "pill", "text": "Billing and payouts stay with you", "x": 366, "y": 312, "tone": "blue", "icon": "check", "z": 3}]})
 
 # plans by team size
-plans = [("Starter · yearly", "₹6,999 / year", "10%", "1", "No"), ("Growth · yearly", "₹12,999 / year", "7.5%", "3", "After 30 days"),
-         ("Pro · yearly", "₹24,999 / year", "5%", "5", "After 30 days"), ("Starter · monthly", "₹3,999 / month", "0%", "5", "No"),
-         ("Growth · monthly", "₹5,999 / month", "0%", "10", "After 30 days"), ("Pro · monthly", "₹7,999 / month", "0%", "20", "After 30 days")]
+plans = [("Starter · yearly", "₹6,999 / year", "10%", "3", "No"), ("Growth · yearly", "₹12,999 / year", "7.5%", "5", "After 30 days"),
+         ("Pro · yearly", "₹24,999 / year", "5%", "7", "After 30 days"), ("Starter · monthly", "₹3,999 / month", "0%", "3", "No"),
+         ("Growth · monthly", "₹5,999 / month", "0%", "5", "After 30 days"), ("Pro · monthly", "₹7,999 / month", "0%", "7", "After 30 days")]
 G = 'display:grid;grid-template-columns:1.2fr 1.15fr .85fr .85fr 1fr;align-items:center'
 h = (f'<div style="{G};font:500 8.5px/1 JetBrains Mono,monospace;letter-spacing:.06em;color:#8A8F9E;text-transform:uppercase;padding:0 4px 12px;border-bottom:1px solid #ECEDF1">'
      '<span>Plan</span><span>Price</span><span>Fee per sale</span><span>Team seats</span><span>Own iOS app</span></div>')
@@ -178,7 +179,7 @@ for i, (a, b, c, d, e) in enumerate(plans):
           f'<span style="font:600 12px/1 Inter">{b}</span><span style="font:500 12px/1 Inter;color:#6B7080">{c}</span>'
           f'<span><span style="display:inline-grid;place-items:center;min-width:30px;height:24px;padding:0 8px;border-radius:12px;font:700 12px/1 Inter;background:#2B44FF;color:#fff">{d}</span></span>'
           f'<span style="font:500 11.5px/1 Inter;color:{"#151515" if e != "No" else "#A0A4B0"}">{e}</span></div>')
-h += ('<div style="padding:14px 4px 0;font:400 10.5px/1.5 Inter;color:#6B7080">Team seats include you, the Owner. Prices exclude 18% GST; the yearly fee per sale is plus GST. '
+h += ('<div style="padding:14px 4px 0;font:400 10.5px/1.5 Inter;color:#6B7080">Team seats include you, the Owner, and are the same on yearly and monthly. Prices exclude 18% GST; the yearly fee per sale is plus GST. '
       'Payment-gateway charges are separate. Unlimited students on every plan. 7-day free trial, no card needed.</div>')
 F.append({"name": "plans-by-team-size", "h": 462, "glows": [[50, 50, 0.16, 520]], "layers": [{"type": "card", "x": 28, "y": 28, "w": 554, "pad": 20, "html": h}]})
 

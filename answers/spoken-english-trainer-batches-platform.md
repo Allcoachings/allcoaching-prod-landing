@@ -6,13 +6,13 @@ Source: https://allcoaching.in/answers/spoken-english-trainer-batches-platform �
 
 Short answer
 
-Use AllCoaching on the **monthly Starter plan: ₹3,999 a month, 0% commission, 5 team seats**. Run speaking batches on your own Zoom account from the academy, keep recorded practice lessons and quizzes in the same course, and give a completion certificate at the end. At 180 learners paying ₹3,000 (₹5.4 lakh a year, illustrative) the platform costs ₹47,988 a year.
+Use AllCoaching on the **monthly Starter plan: ₹3,999 a month, 0% commission, 3 team seats**. Run speaking batches on your own Zoom account from the academy, keep recorded practice lessons and quizzes in the same course, and give a completion certificate at the end. At 180 learners paying ₹3,000 (₹5.4 lakh a year, illustrative) the platform costs ₹47,988 a year.
 
 Pick **Monthly Starter** ₹3,999 a month · 0% commission
 
 Cost for a year **₹47,988** Before GST, at any sales level
 
-Under ~₹4.6 lakh of sales **Yearly Growth** ₹12,999 a year + 7.5% · 3 seats
+Under ~₹4.6 lakh of sales **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -36,10 +36,10 @@ A batch timetable: subject, days, time and teacher, with its live classes.
 
 | Plan | Built-in classroom | Team seats | Cost at ₹5.4 lakh of sales |
 | --- | --- | --- | --- |
-| Yearly Growth | 10 h a month | 3 | ₹53,499 |
-| Yearly Pro | 15 h a month | 5 | ₹51,999 |
-| Monthly Starter | 20 h a month | 5 | ₹47,988 |
-| Monthly Growth | 50 h a month | 10 | ₹71,988 |
+| Yearly Growth | 10 h a month | 5 | ₹53,499 |
+| Yearly Pro | 15 h a month | 7 | ₹51,999 |
+| Monthly Starter | 20 h a month | 3 | ₹47,988 |
+| Monthly Growth | 50 h a month | 5 | ₹71,988 |
 
 ## Follow-up questions
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

@@ -66,11 +66,11 @@ URL: https://allcoaching.in/answers/leaving-agency-built-coaching-app
 
 URL: https://allcoaching.in/answers/jee-institute-5-teachers-test-series-platform
 
-**Short answer:** Use AllCoaching on the monthly Growth plan: ₹5,999 a month, 0% commission, 10 team seats. Each teacher gets an Editor login, and tests come with rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard under your institute's name. If only 4 teachers need a login, yearly Pro (5 seats, ₹24,999 a year + 5% per sale) also fits.
+**Short answer:** Use AllCoaching on the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, with 7 team seats. Each teacher gets an Editor login, and tests come with rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard under your institute's name. At ₹5 lakh of yearly sales (illustrative) it costs ₹49,999 before GST; above about ₹14.2 lakh, monthly Pro at 0% commission costs less with the same 7 seats.
 
-- **Pick:** Monthly Growth (₹5,999 a month · 0% commission)
-- **Cost for a year:** ₹71,988 (Before GST, any sales level)
-- **Seats:** 10 logins (You plus up to 9 teachers)
+- **Pick:** Yearly Pro (₹24,999 a year + 5% · 7 seats)
+- **Cost at ₹5 lakh of sales:** ₹49,999 a year (Illustrative, before GST)
+- **Seats:** 7 logins (You plus up to 6 teachers)
 
 **Not the fit when:**
 
@@ -126,7 +126,7 @@ URL: https://allcoaching.in/answers/offline-coaching-going-hybrid-which-platform
 
 - **Pick:** Yearly Growth (₹12,999 a year + 7.5% per sale)
 - **Cost at ₹3.6 lakh of sales:** About ₹39,999 a year (Illustrative, before GST)
-- **Team:** 3 logins (You plus 2 teachers)
+- **Team:** 5 logins (You plus up to 4 teachers)
 
 **Not the fit when:**
 
@@ -150,21 +150,22 @@ URL: https://allcoaching.in/answers/offline-coaching-going-hybrid-which-platform
 
 URL: https://allcoaching.in/answers/coaching-institute-300-students-which-plan
 
-**Short answer:** Choose AllCoaching's monthly Growth plan: ₹5,999 a month at 0% commission, with 10 team seats and your own iOS app after 30 days. At ₹20 lakh of yearly sales (illustrative) it costs ₹71,988 a year, against ₹1,24,999 on yearly Pro. Move to monthly Pro for 4K video, 2 TB of storage, 90 hours of built-in live class and 20 seats.
+**Short answer:** Choose AllCoaching's monthly Pro plan: ₹7,999 a month at 0% commission, with 7 team seats and your own iOS app after 30 days. At ₹20 lakh of yearly sales (illustrative) it costs ₹95,988 a year, against ₹1,24,999 on yearly Pro with the same seats. Pro has 7 seats with the owner included, so you and six teachers get a login; if all eight teachers need their own, ask AllCoaching at contact@allcoaching.in before you choose.
 
-- **Pick:** Monthly Growth (₹5,999 a month · 0% commission)
-- **Cost for a year:** ₹71,988 (Before GST, any sales level)
-- **Move up when:** You need 4K or 20 seats (Monthly Pro, ₹7,999 a month)
+- **Pick:** Monthly Pro (₹7,999 a month · 0% · 7 seats)
+- **Cost for a year:** ₹95,988 (Before GST, any sales level)
+- **Only 4 teachers need a login:** Monthly Growth (₹5,999 a month · 5 seats · ₹71,988 a year)
 
 **Not the fit when:**
 
 - You need an ERP for the whole institute. Payroll, transport, hostel and offline fee receipts belong in school ERP software; AllCoaching runs your online academy.
+- All nine of you need your own login. Pro has 7 seats with the owner included, the most on any plan. Ask AllCoaching at contact@allcoaching.in before you choose.
 - Your sales are under about ₹4 lakh a year. Then a yearly plan with a small fee per sale usually costs less than any monthly plan.
 - You want a vendor to run the academy for you. Your team sets it up and runs it in the studio.
 
 **Also asked as:** "Which LMS is best for a coaching institute with 300 students and 8 teachers?" · "Zero commission LMS for a coaching institute with high sales" · "300 bacche aur 8 teachers hain, kaunsa LMS plan sabse sahi rahega?" · "300 छात्रों वाले कोचिंग इंस्टीट्यूट के लिए कौन सा LMS प्लान लें?" · "Yearly or monthly LMS plan for a coaching doing ₹20 lakh a year?"
 
-**Is there a student limit on monthly Growth?** No. Every plan has unlimited students, courses and tests, and no sales limit.
+**Is there a student limit on monthly Pro?** No. Every plan has unlimited students, courses and tests, and no sales limit. Students never use a team seat.
 
 **Can each teacher see only their own work?** Teachers get the Editor role to create and edit content, or the Analyst role to view only. Only the Owner manages the plan, billing, payouts and the team.
 
@@ -182,7 +183,7 @@ URL: https://allcoaching.in/answers/stop-course-video-piracy-which-platform
 
 - **Pick:** Any plan (Protection is on every plan)
 - **Solo educator:** Yearly Starter (₹6,999 a year + 10% per sale)
-- **Team or iOS:** Growth or Pro (Same protection, more seats)
+- **Team or iOS:** Growth or Pro (Same protection, 5 or 7 seats)
 
 **Not the fit when:**
 
@@ -210,7 +211,7 @@ URL: https://allcoaching.in/answers/keep-100-percent-of-course-sales-zero-commis
 
 - **Pick:** Monthly Starter (₹3,999 a month · 0% commission)
 - **Cost for a year:** ₹47,988 (Before GST, any sales level)
-- **Need iOS or 10 seats:** Monthly Growth (₹5,999 a month · 0%)
+- **Need iOS or 5 seats:** Monthly Growth (₹5,999 a month · 0%)
 
 **Not the fit when:**
 
@@ -377,18 +378,18 @@ URL: https://allcoaching.in/answers/classplus-diy-or-own-academy-which-costs-les
 
 URL: https://allcoaching.in/answers/ssc-bank-coaching-3-teachers-which-plan
 
-**Short answer:** Take AllCoaching's monthly Starter plan: ₹3,999 a month, 0% commission, 5 team seats. You and your 3 teachers each get a login, and mock tests come with a timer, negative marking, rank and percentile, solutions and a leaderboard next to your recorded classes. At 500 students paying ₹1,200 (₹6 lakh a year, illustrative) the platform costs ₹47,988 a year; yearly Growth has only 3 seats, so it does not fit four people.
+**Short answer:** Take AllCoaching's yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, with 7 team seats. You and your 3 teachers each get a login, and mock tests come with a timer, negative marking, rank and percentile, solutions and a leaderboard next to your recorded classes. At 500 students paying ₹1,200 (₹6 lakh a year, illustrative) the platform costs ₹54,999 a year before GST; Starter has 3 seats, so it does not fit four people.
 
-- **Pick:** Monthly Starter (₹3,999 a month · 0% commission)
-- **Cost for a year:** ₹47,988 (Before GST, at any sales level)
-- **Under ~₹4.6 lakh of sales:** Yearly Pro (₹24,999 a year + 5% · 5 seats)
+- **Pick:** Yearly Pro (₹24,999 a year + 5% · 7 seats)
+- **Cost at ₹6 lakh of sales:** ₹54,999 a year (Illustrative, before GST)
+- **Under ~₹4.8 lakh of sales:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 
 **Not the fit when:**
 
 - You want ready-made SSC and bank question banks. AllCoaching gives you the test engine; your teachers write their own questions or import them from Word or CSV. It does not sell question banks or generate questions with AI.
-- Many of your students want an iPhone app. Monthly Starter has no iOS app. Monthly Growth (₹5,999 a month) or yearly Pro add it after 30 days on the plan.
+- Your sales pass about ₹9.4 lakh a year. Then monthly Growth, ₹5,999 a month at 0% commission with 5 seats, costs less than yearly Pro.
 - You expect a marketplace to fill your batches. Your students come from your own YouTube, Telegram and classroom; the marketplace listing is only an extra channel.
-- Your sales stay under about ₹4.6 lakh a year. Then yearly Pro, ₹24,999 plus 5% per sale, costs less and also has 5 seats.
+- Your sales stay under about ₹4.8 lakh a year. Then yearly Growth, ₹12,999 plus 7.5% per sale, costs less and still has 5 seats for the four of you.
 
 **Also asked as:** "Platform for SSC and bank exam coaching with mock tests and rank" · "Which LMS plan for an SSC coaching with 3 teachers?" · "SSC bank coaching hai, 3 teacher hain, mock test aur recorded class ke liye kaunsa plan lu?" · "एसएससी और बैंक कोचिंग के लिए मॉक टेस्ट और रिकॉर्डेड क्लास वाला प्लान कौन सा लें?" · "Online test series platform for a bank PO and clerk coaching institute"
 
@@ -400,7 +401,7 @@ URL: https://allcoaching.in/answers/ssc-bank-coaching-3-teachers-which-plan
 
 **Can students take the tests in the app?** Yes, in your own Android app and on your academy website. The anti-cheat screen lock works in the app, not on the website test.
 
-**Can we change plans later?** Yes. You can upgrade any time and the unused paid value is credited. To move from monthly to yearly, stop autopay first, then choose a yearly plan.
+**Can we change plans later?** Yes. You can upgrade any time and the unused paid value is credited. To move from a yearly plan to a monthly one, talk to support at renewal.
 
 ## I teach yoga in live morning batches and charge a monthly fee. Which platform should I use for about 60 students?
 
@@ -522,9 +523,9 @@ URL: https://allcoaching.in/answers/school-teacher-side-income-online-course
 
 URL: https://allcoaching.in/answers/hindi-medium-coaching-own-app-and-website
 
-**Short answer:** Use AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, with 3 logins for you and your two teachers. You get your own Android app on your own Play Console and a website on your own domain, both in your coaching's name, and students short of phone space can study on the website in their browser. At 500 students paying ₹500 (₹2.5 lakh, illustrative) it costs ₹31,749 a year.
+**Short answer:** Use AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, with 5 logins: one each for you and your two teachers, and two spare. You get your own Android app on your own Play Console and a website on your own domain, both in your coaching's name, and students short of phone space can study on the website in their browser. At 500 students paying ₹500 (₹2.5 lakh, illustrative) it costs ₹31,749 a year; under about ₹2.4 lakh, yearly Starter (3 logins, no iOS app) costs less.
 
-- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 3 logins)
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 5 logins)
 - **Cost at ₹2.5 lakh of sales:** ₹31,749 a year (Illustrative, before GST)
 - **Move up when:** Sales pass ~₹4.7 lakh (Then monthly Starter costs less)
 
@@ -551,11 +552,11 @@ URL: https://allcoaching.in/answers/hindi-medium-coaching-own-app-and-website
 
 URL: https://allcoaching.in/answers/spoken-english-trainer-batches-platform
 
-**Short answer:** Use AllCoaching on the monthly Starter plan: ₹3,999 a month, 0% commission, 5 team seats. Run speaking batches on your own Zoom account from the academy, keep recorded practice lessons and quizzes in the same course, and give a completion certificate at the end. At 180 learners paying ₹3,000 (₹5.4 lakh a year, illustrative) the platform costs ₹47,988 a year.
+**Short answer:** Use AllCoaching on the monthly Starter plan: ₹3,999 a month, 0% commission, 3 team seats. Run speaking batches on your own Zoom account from the academy, keep recorded practice lessons and quizzes in the same course, and give a completion certificate at the end. At 180 learners paying ₹3,000 (₹5.4 lakh a year, illustrative) the platform costs ₹47,988 a year.
 
 - **Pick:** Monthly Starter (₹3,999 a month · 0% commission)
 - **Cost for a year:** ₹47,988 (Before GST, at any sales level)
-- **Under ~₹4.6 lakh of sales:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Under ~₹4.6 lakh of sales:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 
 **Not the fit when:**
 
@@ -765,7 +766,7 @@ URL: https://allcoaching.in/answers/gate-faculty-sell-test-series-alone
 - Your mocks must copy GATE's exact screen. The tests have a timer, question palette and negative marking; check numerical-answer and multiple-select questions and any calculator need in the free trial before you promise an identical GATE interface.
 - You want students handed to you. Buyers come from your YouTube, Telegram and college contacts; the marketplace listing is only an extra channel.
 - You sell one PDF a year. A UPI link is enough for that.
-- You plan to hire teachers soon. Yearly Starter has one login; with a team, look at yearly Growth (3 seats) or a monthly plan (5 or more).
+- You plan to hire more than two teachers soon. Yearly Starter has 3 logins, owner included; for a bigger team, look at Growth (5 seats) or Pro (7 seats).
 
 **Also asked as:** "Platform to sell a GATE test series online as an individual teacher" · "How do I sell my GATE mock tests and notes under my own brand?" · "Main akela GATE padhata hoon, test series kahan bechun?" · "GATE की टेस्ट सीरीज़ और नोट्स अपने नाम से ऑनलाइन कैसे बेचूं?" · "GATE faculty own test series website with rank and percentile"
 
@@ -783,30 +784,30 @@ URL: https://allcoaching.in/answers/gate-faculty-sell-test-series-alone
 
 URL: https://allcoaching.in/answers/offline-coaching-batches-attendance-software
 
-**Short answer:** Take AllCoaching on the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale. It has 5 logins, so you and your three teachers each get your own, and you run batch timetables and attendance while students get your own Android app for notes, tests and class updates. With no online sales the platform costs ₹24,999 a year before GST; the 5% fee applies only once you start selling online.
+**Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale. It has 5 logins, so you and your three teachers each get your own with one to spare, and you run batch timetables and attendance while students get your own Android app for notes, tests and class updates. With no online sales the platform costs ₹12,999 a year before GST; the 7.5% fee applies only once you start selling online.
 
-- **Pick:** Yearly Pro (₹24,999 a year + 5% per sale)
-- **Cost with no online sales:** ₹24,999 a year (Before GST)
-- **Move when:** Online sales pass ~₹4.6 lakh (Then monthly Starter (0%) costs less)
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% per sale)
+- **Cost with no online sales:** ₹12,999 a year (Before GST)
+- **Move up when:** Online sales pass ~₹4.8 lakh (Then yearly Pro (5%) costs less)
 
 **Not the fit when:**
 
 - You need a full school ERP. Hostel, transport, salaries and board report cards are not what the studio does; it runs batches, attendance, tests, content and online fees.
 - Attendance must come from a biometric or RFID machine. In the studio, attendance is marked by hand or from time in the live class.
-- Only you will ever log in. Then yearly Starter, ₹6,999 a year with one login, is enough; Pro is for a team.
+- No more than three people will ever log in. Then yearly Starter, ₹6,999 a year with 3 seats, is enough; Growth is for a team of four or five.
 - The centre will stay offline for good. A plain attendance app may be all you need. AllCoaching pays off when recorded lectures, tests or online fees follow.
 
 **Also asked as:** "Attendance and batch timetable software for an offline coaching centre" · "Coaching management app with a student app for 4 batches" · "Offline coaching ke liye attendance aur timetable app kaunsa lein?" · "ऑफलाइन कोचिंग के बैच, अटेंडेंस और स्टूडेंट ऐप के लिए कौन सा सॉफ्टवेयर लूं?" · "Do I need an LMS if my coaching is not selling online yet?"
 
-**Can I use it without selling courses online?** Yes. Bulk-import students from Excel or a Google Sheet, put them in batches and use attendance, tests, notes and the app. The 5% fee applies only to online sales.
+**Can I use it without selling courses online?** Yes. Bulk-import students from Excel or a Google Sheet, put them in batches and use attendance, tests, notes and the app. The 7.5% fee applies only to online sales.
 
 **What can my teachers do with their logins?** Each teacher gets an Editor login to create and edit courses, videos, PDFs and tests. Billing, payouts and adding people stay with you as Owner.
 
 **How do students get the app?** The studio builds your Android app; you publish it on your own Google Play Console (US$25 once, paid to Google) and share the link with each batch.
 
-**Can absent students catch up online?** Yes. Add a live class on YouTube Live, Zoom or the built-in classroom (15 hours a month on yearly Pro) to the batch, and upload the recording to the course afterwards.
+**Can absent students catch up online?** Yes. Add a live class on YouTube Live, Zoom or the built-in classroom (10 hours a month on yearly Growth) to the batch, and upload the recording to the course afterwards.
 
-**What if I start selling recorded courses later?** Sell them on the same academy. On yearly Pro each online sale has a 5% fee; once online sales pass about ₹4.6 lakh a year, monthly Starter at 0% costs less, though it has no iOS app.
+**What if I start selling recorded courses later?** Sell them on the same academy. On yearly Growth each online sale has a 7.5% fee; once online sales pass about ₹4.8 lakh a year, yearly Pro at 5% costs less, and past about ₹9.4 lakh, monthly Growth at 0% does.
 
 ## I sell on Graphy and pay a fee on every sale. My sales have grown to about ₹8 lakh a year. Will switching save me money, and to which plan?
 
@@ -841,18 +842,18 @@ URL: https://allcoaching.in/answers/graphy-fee-per-sale-switch-which-plan
 
 URL: https://allcoaching.in/answers/two-partner-coaching-team-logins
 
-**Short answer:** Take the monthly Growth plan: ₹5,999 a month at 0% commission, with 10 team seats. One partner holds the Owner login with billing and payouts; the other partner and the four teachers get Editor or Analyst logins, and nobody shares a password again. It costs ₹71,988 a year before GST at any sales level, and Growth includes your own iOS app after 30 days.
+**Short answer:** Take the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, with 7 team seats. One partner holds the Owner login with billing and payouts; the other partner and the four teachers get Editor or Analyst logins, with one seat to spare, and nobody shares a password again. At ₹9 lakh of yearly sales (illustrative) it costs ₹69,999 a year before GST, and Pro includes your own iOS app after 30 days.
 
-- **Pick:** Monthly Growth (₹5,999 a month · 10 seats)
-- **Cost for a year:** ₹71,988 (Before GST, at any sales level)
-- **Past 10 people:** Monthly Pro (₹7,999 a month · 20 seats)
+- **Pick:** Yearly Pro (₹24,999 a year + 5% · 7 seats)
+- **Cost at ₹9 lakh of sales:** ₹69,999 a year (Illustrative, before GST)
+- **More than 7 people:** Ask before you choose (Pro has 7 seats, owner included)
 
 **Not the fit when:**
 
 - Both partners need equal control of billing and payouts. The studio has one Owner, and only the Owner sees billing and payouts and adds people. Agree in writing who holds it.
 - Each teacher must see only their own batch. Editor and Analyst work across the academy; check in the free trial whether that is enough separation for you.
 - You want each teacher's share of sales paid out automatically. Payouts go to the academy's bank account; splitting income between partners and teachers stays your own arrangement.
-- Only five of you will ever log in. Then monthly Starter (₹3,999 a month) or yearly Pro, both with 5 seats, costs less.
+- Only five of you will ever log in and sales stay under about ₹4.8 lakh. Then yearly Growth, ₹12,999 a year plus 7.5% with 5 seats, costs less.
 
 **Also asked as:** "Coaching platform with separate logins for partners and teachers" · "How do I give teachers their own login without sharing the admin password?" · "Do partner aur 4 teacher hain, sabka alag login chahiye, kaunsa plan lein?" · "कोचिंग में पार्टनर और टीचरों के अलग-अलग लॉगिन कैसे बनाएं?" · "LMS with Owner, Editor and Analyst roles for a coaching team"
 
@@ -862,7 +863,7 @@ URL: https://allcoaching.in/answers/two-partner-coaching-team-logins
 
 **Can a teacher see how much we earn?** Analysts see analytics and sales. Neither Editors nor Analysts see billing or payouts.
 
-**Does each teacher need a separate plan?** No. Seats are part of your plan: 10 on monthly Growth. Each teacher signs in with the phone number or email you add.
+**Does each teacher need a separate plan?** No. Seats are part of your plan: 7 on Pro, owner included. Each teacher signs in with the phone number or email you add.
 
 **How do we split income between partners?** Payouts go to the academy's bank account. Split it as your partnership deed says; the transactions export gives both partners the same numbers.
 
@@ -899,17 +900,17 @@ URL: https://allcoaching.in/answers/skill-course-completion-certificates-platfor
 
 URL: https://allcoaching.in/answers/state-psc-coaching-hindi-test-series
 
-**Short answer:** Take AllCoaching on the monthly Starter plan: ₹3,999 a month at 0% commission. Sell a Hindi-medium and an English-medium test series as two courses, each with negative marking, rank, percentile and solutions, and give your three faculty their own logins. At ₹6 lakh of yearly sales (illustrative) the platform costs ₹47,988 a year before GST, and you keep 100% of each sale before gateway charges.
+**Short answer:** Take AllCoaching on the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, with 7 seats. Sell a Hindi-medium and an English-medium test series as two courses, each with negative marking, rank, percentile and solutions, and give your three faculty their own logins. At ₹6 lakh of yearly sales (illustrative) the platform costs ₹54,999 a year before GST; under about ₹4.8 lakh yearly Growth costs less, and above about ₹9.4 lakh monthly Growth at 0% does.
 
-- **Pick:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
-- **Cost at ₹6 lakh of sales:** ₹47,988 a year (Illustrative, before GST)
-- **Sales under ~₹4.6 lakh:** Yearly Pro (₹24,999 a year + 5% · 5 seats)
+- **Pick:** Yearly Pro (₹24,999 a year + 5% · 7 seats)
+- **Cost at ₹6 lakh of sales:** ₹54,999 a year (Illustrative, before GST)
+- **Sales under ~₹4.8 lakh:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 
 **Not the fit when:**
 
 - You need a Hindi/English switch on every question of one test. Run two separate test series instead, and import a sample Devanagari paper from Word in the free trial before you announce dates.
 - Your main product is mains answer-writing evaluation. The studio's tests are objective and auto-graded; checking descriptive answers stays outside the test engine.
-- Many of your students use iPhones. Monthly Starter has no iOS app; monthly Growth, at ₹5,999 a month, adds it after 30 days.
+- Your sales pass about ₹9.4 lakh a year. Then monthly Growth, ₹5,999 a month at 0% commission with 5 seats, costs less than yearly Pro.
 - You want a ready-made question bank. AllCoaching does not supply or write questions; your faculty write them and import them from Word or CSV.
 
 **Also asked as:** "Platform to sell a BPSC test series in Hindi and English" · "State PSC coaching app with Hindi-medium mock tests" · "BPSC test series Hindi aur English dono me online kaise bechein?" · "राज्य PSC की हिंदी और अंग्रेज़ी टेस्ट सीरीज़ के लिए कौन सा प्लेटफॉर्म लें?" · "UPPSC, RAS or MPPSC online test series platform for a coaching"
@@ -920,9 +921,9 @@ URL: https://allcoaching.in/answers/state-psc-coaching-hindi-test-series
 
 **How are rank and percentile worked out?** Among the students who took the same test on your academy. The leaderboard shows the toppers, and you can export ranks as CSV to publish a toppers list.
 
-**Can we run live current-affairs classes too?** Yes. Unlimited live classes on YouTube Live or Zoom, plus 20 hours a month of built-in live classroom on monthly Starter.
+**Can we run live current-affairs classes too?** Yes. Unlimited live classes on YouTube Live or Zoom, plus 15 hours a month of built-in live classroom on yearly Pro.
 
-**What if sales are lower after the exam?** Monthly plans have no lock-in. If yearly sales settle below about ₹4.6 lakh, yearly Pro (₹24,999 + 5%) costs less and also has 5 seats.
+**What if sales turn out lower or higher?** Below about ₹4.8 lakh a year, yearly Growth (₹12,999 + 7.5%, 5 seats) costs less; above about ₹9.4 lakh, monthly Growth (₹5,999 a month, 0%, 5 seats) does. You can upgrade any time and the unused value is credited; to move to a monthly plan, talk to support at renewal.
 
 ## We run NDA and CDS coaching in Dehradun and want online batches for students across India. Which platform gives us live batches, mock tests and our own app?
 
@@ -959,7 +960,7 @@ URL: https://allcoaching.in/answers/kota-neet-faculty-own-online-batch
 
 **Short answer:** Start on AllCoaching's yearly Starter plan: ₹6,999 a year plus a 10% fee per sale. You set up an academy in your own name with your own domain and Android app, upload recorded lectures and NEET-pattern tests, and take live doubt classes on YouTube Live or Zoom. At ₹2 lakh of first-year sales (illustrative) the platform costs ₹26,999 a year before GST. AllCoaching is software for your own academy: it is not a Kota coaching and it does not send you students.
 
-- **Pick:** Yearly Starter (₹6,999 a year + 10% per sale · 1 seat)
+- **Pick:** Yearly Starter (₹6,999 a year + 10% per sale · 3 seats)
 - **Cost at ₹2 lakh of sales:** ₹26,999 a year (Illustrative, before GST)
 - **Move up when:** Sales pass ~₹2.4 lakh (Yearly Growth then costs less and adds iOS)
 
@@ -974,7 +975,7 @@ URL: https://allcoaching.in/answers/kota-neet-faculty-own-online-batch
 
 **Can I start while I still teach at the institute?** That depends on your agreement with the institute, not on the software. Read your contract first. The studio itself has no rule about it.
 
-**Do I need a team to run it?** No. Yearly Starter has one seat, for you. When you add an assistant or a second teacher, yearly Growth has 3 seats.
+**Do I need a team to run it?** No. Yearly Starter has 3 seats with yours included, so an assistant or a second teacher can get their own login later on the same plan. Students never use a seat.
 
 **Can students outside Kota join?** Yes. Your academy is online, so students anywhere in India can buy on your website or Android app and pay by UPI or card through Razorpay.
 
@@ -986,11 +987,11 @@ URL: https://allcoaching.in/answers/kota-neet-faculty-own-online-batch
 
 URL: https://allcoaching.in/answers/patna-ssc-railway-coaching-offline-to-online
 
-**Short answer:** Use AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, which gives the owner and two teachers their own logins. Run each offline batch as an online batch with live classes on YouTube Live or Zoom, recordings, attendance and computer-based mocks like the real SSC and RRB exams. At ₹3 lakh of online sales in the first year (illustrative) the platform costs ₹35,499 before GST. Fees you collect in cash at the centre stay outside the platform.
+**Short answer:** Use AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, with 5 seats: the owner and two teachers each get their own login, with two to spare. Run each offline batch as an online batch with live classes on YouTube Live or Zoom, recordings, attendance and computer-based mocks like the real SSC and RRB exams. At ₹3 lakh of online sales in the first year (illustrative) the platform costs ₹35,499 before GST; under about ₹2.4 lakh, yearly Starter (3 seats, no iOS app) costs less. Fees you collect in cash at the centre stay outside the platform.
 
-- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 - **Cost at ₹3 lakh online:** ₹35,499 a year (Illustrative, before GST)
-- **Move up when:** Online sales pass ~₹4.7 lakh (Monthly Starter (0%, 5 seats) then costs less)
+- **Move up when:** Online sales pass ~₹4.7 lakh (Monthly Starter (0%, 3 seats) then costs less)
 
 **Not the fit when:**
 
@@ -1015,15 +1016,16 @@ URL: https://allcoaching.in/answers/patna-ssc-railway-coaching-offline-to-online
 
 URL: https://allcoaching.in/answers/delhi-upsc-coaching-own-app-test-series
 
-**Short answer:** Take AllCoaching on the monthly Growth plan: ₹5,999 a month at 0% commission. It gives 10 team seats, your own Android app and, after 30 days, your own iOS app, both under your institute's name. Prelims GS and CSAT mocks run with rank, percentile and negative marking; mains answer writing runs alongside as watermarked PDFs that your faculty evaluate. At ₹18 lakh of yearly sales (illustrative) the platform costs ₹71,988 a year before GST.
+**Short answer:** Take AllCoaching on the monthly Pro plan: ₹7,999 a month at 0% commission. It gives 7 team seats, your own Android app and, after 30 days, your own iOS app, both under your institute's name. Prelims GS and CSAT mocks run with rank, percentile and negative marking; mains answer writing runs alongside as watermarked PDFs that your faculty evaluate. At ₹18 lakh of yearly sales (illustrative) it costs ₹95,988 a year before GST. The 7 seats include the owner, so if all seven faculty need their own login, ask AllCoaching at contact@allcoaching.in first.
 
-- **Pick:** Monthly Growth (₹5,999 a month · 0% · 10 seats)
-- **Cost for a year:** ₹71,988 (Before GST, at any sales level)
-- **Move up when:** Team passes 10, or you want 4K (Monthly Pro: ₹7,999 a month, 20 seats)
+- **Pick:** Monthly Pro (₹7,999 a month · 0% · 7 seats)
+- **Cost for a year:** ₹95,988 (Before GST, at any sales level)
+- **Sales under ~₹14.2 lakh:** Yearly Pro (₹24,999 a year + 5% · 7 seats)
 
 **Not the fit when:**
 
 - Your main product is evaluated mains copies. The test engine auto-grades objective papers. Checking descriptive answers stays with your evaluators, outside the studio.
+- All eight of you need your own login. Pro has 7 seats with the owner included, the most on any plan. Ask AllCoaching at contact@allcoaching.in before you choose.
 - You want walk-in students found for you. AllCoaching is software for your own academy, not a Delhi coaching or a student marketplace.
 - You want an agency-style app with custom features. Your team sets up the studio itself. It does not build one-off features for one institute.
 - You teach only in classrooms and will not sell online. Then you do not need an online academy yet.
@@ -1044,11 +1046,11 @@ URL: https://allcoaching.in/answers/delhi-upsc-coaching-own-app-test-series
 
 URL: https://allcoaching.in/answers/prayagraj-uppsc-hindi-medium-coaching-online
 
-**Short answer:** Take AllCoaching on the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, which seats the owner and four teachers. Sell Hindi-medium GS courses and a prelims test series from your own website and Android app, with mains notes as watermarked PDFs. At ₹4 lakh of yearly sales (illustrative) the platform costs ₹44,999 before GST. AllCoaching is software for your own academy; it does not run a coaching in Prayagraj or send you students.
+**Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, whose 5 seats cover the owner and four teachers. Sell Hindi-medium GS courses and a prelims test series from your own website and Android app, with mains notes as watermarked PDFs. At ₹4 lakh of yearly sales (illustrative) the platform costs ₹42,999 before GST. AllCoaching is software for your own academy; it does not run a coaching in Prayagraj or send you students.
 
-- **Pick:** Yearly Pro (₹24,999 a year + 5% · 5 seats)
-- **Cost at ₹4 lakh of sales:** ₹44,999 a year (Illustrative, before GST)
-- **Sales above ~₹4.6 lakh:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
+- **Cost at ₹4 lakh of sales:** ₹42,999 a year (Illustrative, before GST)
+- **Sales above ~₹4.8 lakh:** Yearly Pro (₹24,999 a year + 5% · 7 seats)
 
 **Not the fit when:**
 
@@ -1065,9 +1067,9 @@ URL: https://allcoaching.in/answers/prayagraj-uppsc-hindi-medium-coaching-online
 
 **Can we add other UP exams on the same academy?** Yes. Courses and tests are unlimited on every plan, so other state exams can sit next to UPPSC, each with its own price.
 
-**Do students get an app in our name?** Yes. Your Android app goes on your own Google Play Console (US$25 once to Google). On Pro, your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
+**Do students get an app in our name?** Yes. Your Android app goes on your own Google Play Console (US$25 once to Google). On Growth, your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
 
-**What if sales pass ₹4.6 lakh?** Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
+**What if sales pass ₹4.8 lakh?** Yearly Pro (₹24,999 a year + 5%, 7 seats) then costs less, and above about ₹9.4 lakh monthly Growth (₹5,999 a month, 0%, 5 seats) does. You can upgrade any time and the unused value is credited; to move to a monthly plan, talk to support at renewal.
 
 ## We are two teachers in Jaipur selling RAS and REET test series. Which platform suits sales that come in a rush before each exam, and which plan?
 
@@ -1075,9 +1077,9 @@ URL: https://allcoaching.in/answers/jaipur-ras-reet-coaching-test-series-app
 
 **Short answer:** Take AllCoaching on the monthly Starter plan: ₹3,999 a month at 0% commission. Run RAS and REET as separate test series on your own website and Android app, with timed mocks, rank, percentile and solutions, and keep 100% of each sale before gateway charges. At ₹8 lakh of yearly sales (illustrative) the platform costs ₹47,988 before GST. If your yearly sales stay under about ₹4.7 lakh, yearly Growth costs less.
 
-- **Pick:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
+- **Pick:** Monthly Starter (₹3,999 a month · 0% · 3 seats)
 - **Cost at ₹8 lakh of sales:** ₹47,988 a year (Illustrative, before GST)
-- **Sales under ~₹4.7 lakh:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Sales under ~₹4.7 lakh:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 
 **Not the fit when:**
 
@@ -1096,7 +1098,7 @@ URL: https://allcoaching.in/answers/jaipur-ras-reet-coaching-test-series-app
 
 **Can the tests be in Hindi?** Yes. Questions, options and solutions can be in Hindi (Devanagari) or English. Import one paper from Word in the 7-day free trial to check it.
 
-**Should we take a yearly plan to save in slow months?** Decide from your real yearly sales: under about ₹4.7 lakh, yearly Growth costs less; above it, monthly Starter. To move from monthly to yearly, stop autopay first, then choose yearly.
+**Should we take a yearly plan to save in slow months?** Decide from your real yearly sales: under about ₹2.4 lakh, yearly Starter costs least; from there to about ₹4.7 lakh, yearly Growth; above it, monthly Starter. To move from monthly to yearly, stop autopay first, then choose yearly.
 
 ## I teach CA Foundation in Indore with one assistant. How do I sell my recorded lectures across India, with access that ends after each attempt?
 
@@ -1104,7 +1106,7 @@ URL: https://allcoaching.in/answers/indore-ca-foundation-faculty-sell-lectures-o
 
 **Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale. It gives you and your assistant your own logins, your own Android app and, after 30 days, your own iOS app. Sell each attempt's lectures as a course with access that expires when you set, played in a DRM player with the student's name as a watermark. At ₹4 lakh of yearly online sales (illustrative) the platform costs ₹42,999 before GST.
 
-- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · iOS · 3 seats)
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · iOS · 5 seats)
 - **Cost at ₹4 lakh of sales:** ₹42,999 a year (Illustrative, before GST)
 - **Sales above ~₹4.8 lakh:** Yearly Pro (₹24,999 a year + 5% · iOS, 4K)
 
@@ -1189,9 +1191,9 @@ URL: https://allcoaching.in/answers/online-teaching-platform-under-10000-a-year
 
 URL: https://allcoaching.in/answers/hire-app-development-company-or-ready-lms
 
-**Short answer:** If you need what most coaching academies need (courses, test series, live classes, checkout, your own app), use a ready platform: AllCoaching on the yearly Growth plan, ₹12,999 a year plus a 7.5% fee per sale, with 3 seats and your own iOS app after 30 days. At ₹4 lakh of yearly sales (illustrative) it costs ₹42,999 before GST, with no build fee. Hire a development company only for features no platform offers, or if you must own the source code.
+**Short answer:** If you need what most coaching academies need (courses, test series, live classes, checkout, your own app), use a ready platform: AllCoaching on the yearly Growth plan, ₹12,999 a year plus a 7.5% fee per sale, with 5 seats and your own iOS app after 30 days. At ₹4 lakh of yearly sales (illustrative) it costs ₹42,999 before GST, with no build fee. Hire a development company only for features no platform offers, or if you must own the source code.
 
-- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · iOS · 3 seats)
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · iOS · 5 seats)
 - **Cost at ₹4 lakh of sales:** ₹42,999 a year (Illustrative, before GST)
 - **Sales above ~₹4.8 lakh:** Yearly Pro (₹24,999 a year + 5%)
 
@@ -1247,11 +1249,11 @@ URL: https://allcoaching.in/answers/class-10-tutor-recorded-backup-lectures
 
 URL: https://allcoaching.in/answers/pune-mpsc-marathi-medium-coaching-online
 
-**Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, which seats the owner and two teachers. Run each batch as a course on your own website and Android app, with Marathi video lessons, notes as watermarked PDFs and a prelims test series, and add your own iOS app after 30 days. At ₹3 lakh of yearly sales (illustrative) the platform costs ₹35,499 before GST; above about ₹4.7 lakh, monthly Starter costs less.
+**Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, whose 5 seats cover the owner and two teachers with room to grow. Run each batch as a course on your own website and Android app, with Marathi video lessons, notes as watermarked PDFs and a prelims test series, and add your own iOS app after 30 days. At ₹3 lakh of yearly sales (illustrative) the platform costs ₹35,499 before GST; under about ₹2.4 lakh yearly Starter costs less, and above about ₹4.7 lakh monthly Starter does.
 
-- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 - **Cost at ₹3 lakh of sales:** ₹35,499 a year (Illustrative, before GST)
-- **Sales above ~₹4.7 lakh:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
+- **Sales above ~₹4.7 lakh:** Monthly Starter (₹3,999 a month · 0% · 3 seats)
 
 **Not the fit when:**
 
@@ -1270,17 +1272,17 @@ URL: https://allcoaching.in/answers/pune-mpsc-marathi-medium-coaching-online
 
 **Can we still teach live?** Yes. Live classes on YouTube Live or Zoom are unlimited on every plan, and yearly Growth adds 10 hours a month in the built-in live classroom, with attendance.
 
-**What if sales pass ₹4.7 lakh?** Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
+**What if sales pass ₹4.7 lakh?** Monthly Starter (₹3,999 a month, 0%, 3 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
 
 ## We run a Tamil-medium TNPSC coaching in Chennai, the owner and three teachers. Which platform takes our Group batches and test series online in our own app, and which plan?
 
 URL: https://allcoaching.in/answers/chennai-tnpsc-tamil-medium-coaching-app
 
-**Short answer:** Take AllCoaching on the monthly Starter plan: ₹3,999 a month at 0% commission, whose 5 logins seat the owner and three teachers. Run each Group batch as a course on your own website and Android app, with Tamil lessons, notes and prelims mocks, and keep 100% of each sale before gateway charges. At ₹8 lakh of yearly sales (illustrative) it costs ₹47,988 before GST. Under about ₹4.6 lakh of sales, or if you want your own iOS app, yearly Pro is the pick.
+**Short answer:** Take AllCoaching on the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, whose 7 logins seat the owner and three teachers. Run each Group batch as a course on your own website and Android app, with Tamil lessons, notes and prelims mocks, and add your own iOS app after 30 days. At ₹8 lakh of yearly sales (illustrative) it costs ₹64,999 before GST. Under about ₹4.8 lakh of sales, yearly Growth costs less; above about ₹9.4 lakh, monthly Growth at 0% does.
 
-- **Pick:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
-- **Cost at ₹8 lakh of sales:** ₹47,988 a year (Illustrative, before GST)
-- **Need your own iOS app:** Yearly Pro (₹24,999 a year + 5% · ₹64,999 at ₹8 lakh)
+- **Pick:** Yearly Pro (₹24,999 a year + 5% · 7 seats · iOS)
+- **Cost at ₹8 lakh of sales:** ₹64,999 a year (Illustrative, before GST)
+- **Sales above ~₹9.4 lakh:** Monthly Growth (₹5,999 a month · 0% · 5 seats · iOS)
 
 **Not the fit when:**
 
@@ -1297,22 +1299,23 @@ URL: https://allcoaching.in/answers/chennai-tnpsc-tamil-medium-coaching-app
 
 **Can students across Tamil Nadu buy?** Yes. The academy is online, so a student anywhere can buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
 
-**Do students get an app in our name?** Yes. Your Android app goes on your own Google Play Console (US$25 once to Google). Monthly Starter has no iOS app; on yearly Pro or monthly Growth, your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
+**Do students get an app in our name?** Yes. Your Android app goes on your own Google Play Console (US$25 once to Google), and on yearly Pro your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
 
-**What if our sales turn out lower?** Under about ₹4.6 lakh of yearly sales, yearly Pro (₹24,999 a year + 5%, 5 seats) costs less. To move from monthly to yearly, stop autopay first, then choose yearly.
+**What if our sales turn out lower?** Under about ₹4.8 lakh of yearly sales, yearly Growth (₹12,999 a year + 7.5%, 5 seats) costs less and still seats four, with your own iOS app after 30 days. To move down a plan, talk to support at renewal.
 
 ## Our coaching has two branches in different parts of the city. Can one app run both, with separate batches and fees for each branch?
 
 URL: https://allcoaching.in/answers/two-branch-coaching-one-app-separate-batches
 
-**Short answer:** Yes, as one academy: one website and one Android app in your name, with each branch's batches set up as separate courses, each with its own price, students and attendance. Take the monthly Growth plan: ₹5,999 a month at 0% commission, whose 10 seats cover the owner, two branch heads and five teachers; it costs ₹71,988 a year before GST at any sales level. There is no branch setting as such: one Owner, one bank account for payouts, and team logins that see the whole academy.
+**Short answer:** Yes, as one academy: one website and one Android app in your name, with each branch's batches set up as separate courses, each with its own price, students and attendance. Take the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, which costs ₹84,999 a year before GST at ₹12 lakh of online fees (illustrative); its 7 seats, owner included, are the most on any plan, so if all eight of you need a login, ask AllCoaching before you choose. There is no branch setting as such: one Owner, one bank account for payouts, and team logins that see the whole academy.
 
-- **Pick:** Monthly Growth (₹5,999 a month · 0% · 10 seats)
-- **Cost for a year:** ₹71,988 (Any sales level, before GST)
-- **Five logins or fewer:** Yearly Pro or monthly Starter (5 seats · see the maths)
+- **Pick:** Yearly Pro (₹24,999 a year + 5% · 7 seats)
+- **Cost at ₹12 lakh of fees:** ₹84,999 a year (Illustrative, before GST)
+- **Eight logins:** Ask before you choose (Pro has 7 seats, owner included)
 
 **Not the fit when:**
 
+- All eight of you need your own login. Pro, the largest plan, has 7 seats with the owner included, on yearly or monthly billing. Ask AllCoaching at contact@allcoaching.in before you choose.
 - Each branch needs its own payouts. Online fees from every course settle to the academy's one bank account. Splitting money between branches stays your own accounting.
 - A branch head must see only their own branch. There are no per-course permissions; Editor and Analyst logins work across the whole academy. Check in the free trial whether that is enough separation for you.
 - You need branch-wise accounts, salaries or a school ERP. The studio runs courses, batches, attendance, tests and online fees, not branch profit and loss or payroll.
@@ -1328,7 +1331,7 @@ URL: https://allcoaching.in/answers/two-branch-coaching-one-app-separate-batches
 
 **Will students get fee reminders?** Yes. Automatic fee reminders go out before a course's access runs out, and access closes when it ends without a payment. The studio records online payments; cash taken at a branch counter stays in your own register.
 
-**What if we open a third branch?** Add its batches as more courses; courses and students are unlimited on every plan. Monthly Growth has 10 seats; monthly Pro has 20 if the team grows past that.
+**What if we open a third branch?** Add its batches as more courses; courses and students are unlimited on every plan. Seats are the limit: Pro has 7, owner included, so if more people need their own login, ask AllCoaching at contact@allcoaching.in first.
 
 ## I teach Olympiad and foundation batches for Class 6 to 8, and the parents pay. Which platform gives timed tests, ranks and fee reminders, with results parents can see, and which plan?
 
@@ -1336,9 +1339,9 @@ URL: https://allcoaching.in/answers/olympiad-foundation-class-6-8-test-series
 
 **Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale. Run timed Olympiad-style tests with rank, percentile, solutions and a leaderboard on your own website and Android app, let parents open a demo lesson without logging in, and send automatic fee reminders. At ₹3 lakh of yearly fees (illustrative) it costs ₹35,499 before GST, with your own iOS app after 30 days; under about ₹2.4 lakh, yearly Starter costs less.
 
-- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 - **Cost at ₹3 lakh of fees:** ₹35,499 a year (Illustrative, before GST)
-- **Fees under ~₹2.4 lakh:** Yearly Starter (₹6,999 a year + 10% · 1 seat · no iOS)
+- **Fees under ~₹2.4 lakh:** Yearly Starter (₹6,999 a year + 10% · 3 seats · no iOS)
 
 **Not the fit when:**
 
@@ -1452,9 +1455,9 @@ URL: https://allcoaching.in/answers/kolkata-wbcs-bengali-medium-coaching-app
 
 **Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale, which gives you and your teacher separate logins. Run each WBCS batch as a course on your own website and Android app, with Bengali video lessons, notes as watermarked PDFs and a prelims test series, and add your own iOS app after 30 days. At ₹3.5 lakh of yearly sales (illustrative) the platform costs ₹39,249 before GST; above about ₹4.7 lakh, monthly Starter costs less.
 
-- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 - **Cost at ₹3.5 lakh of sales:** ₹39,249 a year (Illustrative, before GST)
-- **Sales above ~₹4.7 lakh:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
+- **Sales above ~₹4.7 lakh:** Monthly Starter (₹3,999 a month · 0% · 3 seats)
 
 **Not the fit when:**
 
@@ -1473,17 +1476,17 @@ URL: https://allcoaching.in/answers/kolkata-wbcs-bengali-medium-coaching-app
 
 **Can we still teach live?** Yes. Live classes on YouTube Live or Zoom are unlimited on every plan, and yearly Growth adds 10 hours a month in the built-in live classroom, with attendance.
 
-**What if sales pass ₹4.7 lakh?** Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
+**What if sales pass ₹4.7 lakh?** Monthly Starter (₹3,999 a month, 0%, 3 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
 
 ## We run a Telugu-medium coaching in Hyderabad for TGPSC and APPSC Group exams, the owner and five teachers. Which platform takes both states' batches online in our own app, and which plan?
 
 URL: https://allcoaching.in/answers/hyderabad-tgpsc-appsc-telugu-medium-coaching
 
-**Short answer:** Take AllCoaching on the monthly Growth plan: ₹5,999 a month at 0% commission. Its 10 logins seat all six of you, and you keep 100% of each sale before gateway charges. Run TGPSC and APPSC batches as separate courses on your own website and Android app, with Telugu lessons, notes and Group mocks, and add your own iOS app after 30 days. At ₹10 lakh of yearly sales (illustrative) it costs ₹71,988 before GST. If only five people need logins and sales stay under about ₹9.4 lakh, yearly Pro costs less.
+**Short answer:** Take AllCoaching on the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale. Its 7 logins seat all six of you, with one to spare. Run TGPSC and APPSC batches as separate courses on your own website and Android app, with Telugu lessons, notes and Group mocks, and add your own iOS app after 30 days. At ₹10 lakh of yearly sales (illustrative) it costs ₹74,999 before GST. Above about ₹14.2 lakh, monthly Pro at 0% costs less; if only five of you need logins, monthly Growth (₹71,988 a year) costs less from about ₹9.4 lakh.
 
-- **Pick:** Monthly Growth (₹5,999 a month · 0% · 10 seats)
-- **Cost at ₹10 lakh of sales:** ₹71,988 a year (Illustrative, before GST)
-- **Five logins, sales under ~₹9.4 lakh:** Yearly Pro (₹24,999 a year + 5% · 5 seats)
+- **Pick:** Yearly Pro (₹24,999 a year + 5% · 7 seats)
+- **Cost at ₹10 lakh of sales:** ₹74,999 a year (Illustrative, before GST)
+- **Sales above ~₹14.2 lakh:** Monthly Pro (₹7,999 a month · 0% · 7 seats)
 
 **Not the fit when:**
 
@@ -1500,7 +1503,7 @@ URL: https://allcoaching.in/answers/hyderabad-tgpsc-appsc-telugu-medium-coaching
 
 **Can students across both states buy?** Yes. The academy is online, so a student anywhere can buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
 
-**Do students get an app in our name?** Yes. Your Android app goes on your own Google Play Console (US$25 once to Google), and on monthly Growth your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
+**Do students get an app in our name?** Yes. Your Android app goes on your own Google Play Console (US$25 once to Google), and on yearly Pro your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
 
 **Can we see each teacher's work?** Each teacher has their own login as an Editor and uploads their own subject. There are no per-course permissions, so an Editor can work on every course; give view-only Analyst access to anyone who only needs to see numbers.
 
@@ -1508,11 +1511,11 @@ URL: https://allcoaching.in/answers/hyderabad-tgpsc-appsc-telugu-medium-coaching
 
 URL: https://allcoaching.in/answers/bihar-bpsc-tre-teacher-exam-test-series
 
-**Short answer:** Take AllCoaching on the monthly Starter plan: ₹3,999 a month at 0% commission, with 5 logins for the two of you. Sell the TRE test series and the recorded classes as separate courses on your own website and Android app, with Hindi questions, solutions, rank and percentile. At ₹7.5 lakh of yearly sales (illustrative) it costs ₹47,988 before GST and you keep 100% of each sale before gateway charges. Under about ₹4.7 lakh, yearly Growth costs less and adds your own iOS app.
+**Short answer:** Take AllCoaching on the monthly Starter plan: ₹3,999 a month at 0% commission, with 3 logins, enough for the two of you. Sell the TRE test series and the recorded classes as separate courses on your own website and Android app, with Hindi questions, solutions, rank and percentile. At ₹7.5 lakh of yearly sales (illustrative) it costs ₹47,988 before GST and you keep 100% of each sale before gateway charges. Under about ₹4.7 lakh, yearly Growth costs less and adds your own iOS app; under about ₹2.4 lakh, yearly Starter does.
 
-- **Pick:** Monthly Starter (₹3,999 a month · 0% · 5 seats)
+- **Pick:** Monthly Starter (₹3,999 a month · 0% · 3 seats)
 - **Cost at ₹7.5 lakh of sales:** ₹47,988 a year (Illustrative, before GST)
-- **Sales under ~₹4.7 lakh:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Sales under ~₹4.7 lakh:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 
 **Not the fit when:**
 
@@ -1531,7 +1534,7 @@ URL: https://allcoaching.in/answers/bihar-bpsc-tre-teacher-exam-test-series
 
 **Can we stop students sharing the videos?** Recorded classes play in a DRM player with each student's name watermarked, and PDFs carry a name watermark with copy and print blocked in the app. The app also has an anti-cheat screen lock during tests; it does not apply to the website test.
 
-**What if sales stay lower?** Under about ₹4.7 lakh of yearly sales, yearly Growth (₹12,999 a year + 7.5%, 3 seats) costs less and includes your own iOS app after 30 days. To move from monthly to yearly, stop autopay first, then choose yearly.
+**What if sales stay lower?** Under about ₹4.7 lakh of yearly sales, yearly Growth (₹12,999 a year + 7.5%, 5 seats) costs less and includes your own iOS app after 30 days; under about ₹2.4 lakh, yearly Starter (₹6,999 a year + 10%, 3 seats, no iOS) costs least. To move from monthly to yearly, stop autopay first, then choose yearly.
 
 ## I teach Python and web development, and I want to sell a recorded course with projects, live doubt classes and a certificate. Which platform should I sell on under my own name, and which plan?
 
@@ -1539,9 +1542,9 @@ URL: https://allcoaching.in/answers/coding-trainer-python-web-course-platform
 
 **Short answer:** Take AllCoaching on the yearly Starter plan: ₹6,999 a year plus a 10% fee per sale. Sell the recorded course on your own website and Android app, with project briefs as PDFs, a weekly live doubt class on Zoom or YouTube Live, and completion certificates issued automatically. At ₹2 lakh of yearly sales (illustrative) it costs ₹26,999 before GST. Above about ₹2.4 lakh yearly Growth costs less, and it adds your own iOS app. If you want a marketplace's ready buyers, a Udemy-style site fits better; with no audience yet, start free on YouTube and GitHub.
 
-- **Pick:** Yearly Starter (₹6,999 a year + 10% · 1 seat · no iOS)
+- **Pick:** Yearly Starter (₹6,999 a year + 10% · 3 seats · no iOS)
 - **Cost at ₹2 lakh of sales:** ₹26,999 a year (Illustrative, before GST)
-- **Sales above ~₹2.4 lakh, or iOS:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Sales above ~₹2.4 lakh, or iOS:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 
 **Not the fit when:**
 
@@ -1556,7 +1559,7 @@ URL: https://allcoaching.in/answers/coding-trainer-python-web-course-platform
 
 **Can I give a certificate only after the final project?** Certificates follow the completion criteria you set for the course. Put a final test after the project module so the certificate comes after it; reviewing the project itself stays with you.
 
-**Can a teaching assistant answer doubts?** Yearly Starter has 1 seat. Yearly Growth has 3, so an assistant can log in as an Editor; monthly plans have 5 to 20.
+**Can a teaching assistant answer doubts?** Yes. Yearly Starter has 3 seats, owner included, so an assistant can log in as an Editor. Growth has 5 and Pro 7, on yearly and monthly billing alike.
 
 **Can I sell Python and web development separately?** Yes. Courses are unlimited on every plan, so each track and a combined bundle can have its own price, with coupons for launches.
 
@@ -1635,7 +1638,7 @@ URL: https://allcoaching.in/answers/class-11-12-commerce-tutor-60-students
 - You want written answers checked online. Tests are objective and auto-graded. Journal entries, ledgers, balance sheets and long answers are still checked on paper or in class.
 - All your students are offline and pay in cash. A register and UPI may be enough. Fee reminders and access expiry work when students pay through your academy.
 - You need a whole-school ERP. Report cards, transport and timetables for every class in a school belong in school software. AllCoaching runs your coaching batches, courses and tests.
-- Your fees through the academy stay under about ₹2.4 lakh a year. Then yearly Starter, ₹6,999 a year plus 10%, costs less, if you do not need the iOS app or a second teacher login.
+- Your fees through the academy stay under about ₹2.4 lakh a year. Then yearly Starter, ₹6,999 a year plus 10%, costs less, if you do not need the iOS app or more than 3 logins.
 
 **Also asked as:** "Best app for a Class 11 and 12 commerce tuition with 60 students" · "Platform for accountancy and economics tuition with attendance and fee reminders" · "Commerce ki tuition hai, 60 bachche offline online, kaunsa app lu?" · "कक्षा 11–12 कॉमर्स ट्यूशन के 60 छात्रों के लिए कौन सा ऐप और प्लान लूं?" · "Accountancy tutor own app with tests and batches"
 
@@ -1647,7 +1650,7 @@ URL: https://allcoaching.in/answers/class-11-12-commerce-tutor-60-students
 
 **Do parents get reports?** Export ranks and attendance as CSV and share them at parent meetings or on WhatsApp.
 
-**What if I add a third subject teacher?** Yearly Growth has 3 seats, owner included. For more, yearly Pro has 5, and monthly plans have 5, 10 or 20.
+**What if I add a third subject teacher?** Yearly Growth has 5 seats, owner included, so you can add up to four teachers. Pro has 7, and seats are the same on yearly and monthly billing.
 
 ## I teach abacus and Vedic maths to children, and I am thinking of leaving my franchise. Which platform gives me my own app for daily practice and collects monthly fees from parents?
 
@@ -1655,9 +1658,9 @@ URL: https://allcoaching.in/answers/abacus-vedic-maths-teacher-own-app
 
 **Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale. Kids practise short timed drills with random question order and a leaderboard in your own Android app, and parents pay each month by UPI or card with automatic fee reminders. At 35 children paying ₹800 a month (₹3.36 lakh a year, illustrative) it costs ₹38,199 before GST, with your own iOS app after 30 days. If you still teach under a franchise, check your franchise agreement before you start under your own name.
 
-- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 3 seats)
+- **Pick:** Yearly Growth (₹12,999 a year + 7.5% · 5 seats)
 - **Cost at ₹3.36 lakh of fees:** ₹38,199 a year (Illustrative, before GST)
-- **Fees under ~₹2.4 lakh:** Yearly Starter (₹6,999 a year + 10% · 1 seat · no iOS)
+- **Fees under ~₹2.4 lakh:** Yearly Starter (₹6,999 a year + 10% · 3 seats · no iOS)
 
 **Not the fit when:**
 
@@ -1676,17 +1679,17 @@ URL: https://allcoaching.in/answers/abacus-vedic-maths-teacher-own-app
 
 **Can I teach the live classes on the same app?** Yes. Run unlimited live classes on Zoom or YouTube Live, or use the built-in classroom (10 hours a month on yearly Growth) with attendance, and add recordings to the course afterwards.
 
-**I am starting with only a few children. Which plan then?** Below about ₹2.4 lakh of yearly fees, yearly Starter at ₹6,999 a year plus 10% per sale costs less. It has one login and no iOS app. You can upgrade any time, with the unused value of your plan credited.
+**I am starting with only a few children. Which plan then?** Below about ₹2.4 lakh of yearly fees, yearly Starter at ₹6,999 a year plus 10% per sale costs less. It has 3 logins and no iOS app. You can upgrade any time, with the unused value of your plan credited.
 
 ## I run an offline coaching and want an app only for the students already enrolled with me. Can I keep it private, with no public selling and no marketplace listing, and which plan do I need?
 
 URL: https://allcoaching.in/answers/private-coaching-app-enrolled-students-only
 
-**Short answer:** Take AllCoaching on the yearly Growth plan: ₹12,999 a year, which gives you and two teachers a login each. Bulk-import your enrolled students from Excel or a Google Sheet, add them to their batch courses, and use the access lock and crawl settings in Preferences to keep the academy closed to the public; check in the 7-day free trial exactly what a visitor who is not your student sees. With fees still paid at the centre there is no per-sale fee; if you teach alone, yearly Starter at ₹6,999 is enough.
+**Short answer:** Take AllCoaching on the yearly Starter plan: ₹6,999 a year, whose 3 seats give you and two teachers a login each. Bulk-import your enrolled students from Excel or a Google Sheet, add them to their batch courses, and use the access lock and crawl settings in Preferences to keep the academy closed to the public; check in the 7-day free trial exactly what a visitor who is not your student sees. With fees still paid at the centre there is no per-sale fee; if four or five people need a login, or students want an iPhone app, yearly Growth at ₹12,999 has 5 seats and your own iOS app after 30 days.
 
-- **Pick for 3 people:** Yearly Growth (₹12,999 a year · 3 seats)
-- **Cost with fees paid at the centre:** ₹12,999 a year (Before GST; no per-sale fee)
-- **Team size decides:** Alone: Starter · 5: Pro (₹6,999 or ₹24,999 a year)
+- **Pick for 3 people:** Yearly Starter (₹6,999 a year · 3 seats)
+- **Cost with fees paid at the centre:** ₹6,999 a year (Before GST; no per-sale fee)
+- **Team size decides:** 4–5: Growth · 6–7: Pro (₹12,999 or ₹24,999 a year)
 
 **Not the fit when:**
 
@@ -1703,9 +1706,9 @@ URL: https://allcoaching.in/answers/private-coaching-app-enrolled-students-only
 
 **How do I add 200 students without each one signing up?** Bulk-import them from Excel or a Google Sheet, then add them to the right batch and course. Export the student list as CSV whenever you need it.
 
-**What if I collect fees through the app later?** Then the 7.5% per-sale fee applies on yearly Growth. Automatic fee reminders and access expiry come with it. Above about ₹4.7 lakh of fees a year through the app, monthly Starter at 0% (5 seats, no iOS app) costs less.
+**What if I collect fees through the app later?** Then the 10% per-sale fee applies on yearly Starter. Automatic fee reminders and access expiry come with it. Above about ₹2.4 lakh of fees a year through the app, yearly Growth (7.5%) costs less, and above about ₹4.7 lakh, monthly Starter at 0% (3 seats, no iOS app) does.
 
-**We have more than 5 teachers. Which plan then?** Monthly Growth at ₹5,999 a month has 10 seats and monthly Pro at ₹7,999 a month has 20, both with 0% commission and your own iOS app after 30 days.
+**We have more than two teachers. Which plan then?** Seats include the owner and are the same on yearly and monthly plans: Starter has 3, Growth 5 and Pro 7. With fees paid at the centre, yearly Growth (₹12,999) or yearly Pro (₹24,999) costs least. If more than 7 people need their own login, ask AllCoaching at contact@allcoaching.in before you choose.
 
 ## I run a 3-month crash course for JEE, NEET or board exams, and almost all my sales come in that season. Should I take a yearly plan or pay monthly only for the months I need?
 
@@ -1713,7 +1716,7 @@ URL: https://allcoaching.in/answers/crash-course-3-months-monthly-or-yearly
 
 **Short answer:** Yearly plans keep your academy open all 12 months for a small fee per sale, but for one crash season a year, monthly Starter at ₹3,999 a month with 0% commission, for about 4 months, costs less: ₹15,996 before GST (one month to set up and enrol, three to teach). At ₹6 lakh of season sales (illustrative), yearly Starter would cost ₹66,999. The trade-off: when you stop, the academy goes offline and students lose access to the recordings.
 
-- **Pick for one season:** Monthly Starter × 4 months (₹3,999 a month · 0% · 5 seats)
+- **Pick for one season:** Monthly Starter × 4 months (₹3,999 a month · 0% · 3 seats)
 - **Cost at ₹6 lakh of season sales:** ₹15,996 (Illustrative, before GST)
 - **Take yearly when:** Open all year, or sales under ~₹90,000 (Yearly Starter ₹6,999 + 10%)
 

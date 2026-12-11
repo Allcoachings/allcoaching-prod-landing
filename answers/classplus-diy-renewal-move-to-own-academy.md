@@ -28,7 +28,7 @@ Who holds the Play Store listing decides what moves with you. Classplus says its
 ## Why this pick
 
 1. **Ownership, not just a logo** Your domain stays with a registrar in your name, the Android app is published on your own Play Console (US$25 once, paid to Google), and the listing and its reviews stay in your account if you ever move again.
-2. **Growth beats Starter at your size** Above about ₹2.4 lakh of yearly sales, yearly Growth (7.5% per sale) costs less than yearly Starter (10%), and it adds 3 team seats, 1 TB of video storage and your own iOS app after 30 days.
+2. **Growth beats Starter at your size** Above about ₹2.4 lakh of yearly sales, yearly Growth (7.5% per sale) costs less than yearly Starter (10%), and it adds 5 team seats instead of 3, 1 TB of video storage and your own iOS app after 30 days.
 3. **No double bill** Start the 7-day free trial, no card needed, while your Classplus term still runs. Build the academy and import students, then let the Classplus plan end instead of renewing it.
 4. **A known exit** If you stop AllCoaching later, your academy goes offline at the end of the paid period and you get 30 days to export content and data or come back.
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

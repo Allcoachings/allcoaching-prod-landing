@@ -294,7 +294,7 @@ Udemy and Coursera are course marketplaces for **global, English-language, everg
 
 **Can multiple teachers share one AllCoaching account?**
 
-Yes — **multi-teacher institute support is included on every plan**. Coaching institutes with multiple faculty can run a unified educator profile with separate teacher logins, individual content management, batch ownership, and revenue handled by the institute. Useful for chains, partnerships, and institutes with multiple teachers. Your plan applies as it is (0% commission on monthly plans, 5–10% platform fee plus GST on yearly plans), with 1, 3 or 5 team seats on yearly Starter, Growth or Pro, and 5, 10 or 20 on monthly — there is no separate per-teacher fee.
+Yes — **multi-teacher institute support is included on every plan**. Coaching institutes with multiple faculty can run a unified educator profile with separate teacher logins, individual content management, batch ownership, and revenue handled by the institute. Useful for chains, partnerships, and institutes with multiple teachers. Your plan applies as it is (0% commission on monthly plans, 5–10% platform fee plus GST on yearly plans), with 3, 5 or 7 team seats on Starter, Growth or Pro, the same on yearly and monthly plans — there is no separate per-teacher fee.
 
 Didn't find your answer?
 

@@ -2,7 +2,8 @@
 Run from this folder: python3 _teamlogins_build.py, then
 python3 ../scripts/premium_figures.py separate-teacher-logins-for-coaching-institute.json
 Words and numbers come from the claim-checked SVG figures and the article.
-Team seats: yearly 1/3/5, monthly 5/10/20 (Starter/Growth/Pro). Roles: Owner, Editor, Analyst."""
+Team seats: Starter 3, Growth 5, Pro 7, the same on yearly and monthly, owner included (owner, 11 Dec 2026).
+Roles: Owner, Editor, Analyst."""
 import json
 
 SLUG = 'separate-teacher-logins-for-coaching-institute'
@@ -88,9 +89,9 @@ F['owner-keeps'] = {"name": "owner-keeps", "h": 360, "glows": [[40, 50, 0.2, 480
     {"type": "pill", "text": "Editors and Analysts cannot open these", "x": 300, "y": 312, "tone": "blue", "icon": "check", "z": 3}]}
 
 # 5 seats by team size
-rows = [("You alone", "1", "Starter yearly", "₹6,999 / yr + 10%", 0), ("You + 2 teachers", "3", "Growth yearly", "₹12,999 / yr + 7.5%", 0),
-        ("You + 4 teachers", "5", "Starter monthly", "₹3,999 / mo, 0%", 1), ("You + 4, low online sales", "5", "Pro yearly", "₹24,999 / yr + 5%", 0),
-        ("You + 5 to 9 people", "6 to 10", "Growth monthly", "₹5,999 / mo, 0%", 1), ("You + 10 to 19 people", "11 to 20", "Pro monthly", "₹7,999 / mo, 0%", 0)]
+rows = [("You + 1 or 2 teachers", "2 to 3", "Starter yearly", "₹6,999 / yr + 10%", 0), ("You + 4 teachers", "5", "Growth monthly", "₹5,999 / mo, 0%", 1),
+        ("You + 4, low sales", "5", "Growth yearly", "₹12,999 / yr + 7.5%", 0), ("You + 5 or 6 people", "6 to 7", "Pro monthly", "₹7,999 / mo, 0%", 1),
+        ("You + 5–6, low sales", "6 to 7", "Pro yearly", "₹24,999 / yr + 5%", 0), ("You + 7 or more", "8+", "Ask AllCoaching first", "contact@allcoaching.in", 0)]
 GG = 'display:grid;grid-template-columns:1fr 74px 132px 128px;gap:8px;align-items:center'
 h = (f'<div style="{GG};font:500 9px/1 JetBrains Mono;letter-spacing:.12em;color:#8A8F9E;text-transform:uppercase;padding:0 8px 12px;border-bottom:1px solid #ECEDF1">'
      '<span>Who needs a login</span><span>Seats</span><span>Plan that fits</span><span style="text-align:right">Price</span></div>')
@@ -101,16 +102,18 @@ for i, (a, s, p, pr, hl) in enumerate(rows):
           f'<span><span style="display:inline-block;font:600 11px/1 Inter;padding:6px 10px;border-radius:12px;'
           f'{"background:#2B44FF;color:#fff" if hl else "background:#F1F2F6;color:#151515"}">{p}</span></span>'
           f'<span style="text-align:right;font:500 11.5px/1.3 Inter;color:#3A3D46">{pr}</span></div>')
-h += ('<div style="padding:14px 8px 0;font:400 10.5px/1.45 Inter;color:#6B7080">Seats include you, the Owner. Yearly 1, 3, 5 · monthly 5, 10, 20. '
-      'Blue = an institute with 4 to 8 teachers. Prices exclude 18% GST; the yearly fee per sale is plus GST.</div>')
+h += ('<div style="padding:14px 8px 0;font:400 10.5px/1.45 Inter;color:#6B7080">Seats include you, the Owner: Starter 3, Growth 5, Pro 7, yearly or monthly. '
+      'Blue = an institute with 4 to 6 teachers. Prices exclude 18% GST; the yearly fee per sale is plus GST.</div>')
 F['seats-by-team-size'] = {"name": "seats-by-team-size", "h": 460, "glows": [[50, 50, 0.16, 520]], "layers": [
     {"type": "card", "x": 28, "y": 26, "w": 554, "pad": 20, "html": h}]}
 
 # 6 seats in use
 F['seats-in-use'] = {"name": "seats-in-use", "h": 390, "glows": [[65, 55, 0.22, 480]], "layers": [
-    {"type": "window", "src": "studio/plan-usage", "crop": [438, 140, 580, 320], "x": 22, "y": 30, "w": 400},
-    {"type": "window", "src": "studio/plan-usage", "crop": [712, 540, 248, 106], "chrome": False, "x": 340, "y": 258, "w": 248, "z": 2},
-    {"type": "pill", "text": "2 of 3 team seats in use", "x": 412, "y": 214, "tone": "blue", "icon": "check", "z": 3}]}
+    # Team screen, People list (Owner + one Editor). Cropped at x 1367 (crop [440, 128, 927, 250]) so the screenshot's old "2 of 3 seats used"
+    # counter (a 3-seat Growth limit, before seats changed on 11 Dec 2026) is not shown.
+    {"type": "window", "src": "studio/team-roles", "crop": [440, 128, 927, 250], "x": 22, "y": 30, "w": 460},
+    {"type": "window", "src": "studio/plan-usage", "crop": [455, 172, 540, 270], "chrome": False, "x": 270, "y": 186, "w": 318, "z": 2},
+    {"type": "pill", "text": "Each teacher uses one team seat", "x": 30, "y": 214, "tone": "blue", "icon": "check", "z": 3}]}
 
 # 7 who gets which role
 people = [("Institute owner", "Owner", "Everything, only one"), ("Subject teachers", "Editor", "Courses, videos, PDFs, tests"),
@@ -125,7 +128,7 @@ for i, (a, r, w) in enumerate(people):
           f'<span style="font:600 12.5px/1.3 Inter">{a}</span>'
           f'<span><span style="display:inline-block;font:600 11px/1 Inter;padding:6px 10px;border-radius:12px;{ST[r]}">{r}</span></span>'
           f'<span style="font:400 11.5px/1.3 Inter;color:#3A3D46">{w}</span></div>')
-h += ('<div style="padding:14px 4px 0;font:400 10.5px/1.45 Inter;color:#6B7080">Illustrative: owner, six teachers, one accountant = 8 seats. '
+h += ('<div style="padding:14px 4px 0;font:400 10.5px/1.45 Inter;color:#6B7080">Illustrative: owner, five teachers, one accountant = 7 seats, the most on any plan (Pro). '
       'Every Editor and Analyst uses one team seat.</div>')
 F['who-gets-which-role'] = {"name": "who-gets-which-role", "h": 440, "glows": [[50, 50, 0.16, 520]], "layers": [
     {"type": "card", "x": 28, "y": 26, "w": 554, "pad": 20, "html": h}]}

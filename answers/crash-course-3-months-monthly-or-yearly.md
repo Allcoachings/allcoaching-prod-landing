@@ -8,7 +8,7 @@ Short answer
 
 Yearly plans keep your academy open all 12 months for a small fee per sale, but for one crash season a year, **monthly Starter at ₹3,999 a month with 0% commission, for about 4 months**, costs less: ₹15,996 before GST (one month to set up and enrol, three to teach). At ₹6 lakh of season sales (illustrative), yearly Starter would cost ₹66,999. The trade-off: when you stop, the academy goes offline and students lose access to the recordings.
 
-Pick for one season **Monthly Starter × 4 months** ₹3,999 a month · 0% · 5 seats
+Pick for one season **Monthly Starter × 4 months** ₹3,999 a month · 0% · 3 seats
 
 Cost at ₹6 lakh of season sales **₹15,996** Illustrative, before GST
 
@@ -29,7 +29,7 @@ Before a monthly plan ends, export your orders, student list and ranks as CSV so
 
 1. **Monthly stops when the season ends** Monthly plans have no lock-in: stop any month and the plan runs to the end of the paid month. At 0% commission every rupee of every sale is yours, before GST and gateway charges.
 2. **Yearly charges all year, plus a fee** A yearly plan is paid for 12 months and adds a fee on every sale. At ₹6 lakh of season sales, yearly Starter costs ₹66,999 and yearly Growth ₹57,999, against ₹15,996 for four monthly months: ₹51,003 more than monthly Starter.
-3. **Close the batch on a date** Set the course's access to end after the exam; access expiry is automatic. Daily mock tests get rank, percentile, negative marking, a timer and solutions, and monthly Starter gives 5 logins for your teachers.
+3. **Close the batch on a date** Set the course's access to end after the exam; access expiry is automatic. Daily mock tests get rank, percentile, negative marking, a timer and solutions, and monthly Starter gives 3 logins, enough for you and two teachers.
 4. **Take your data before you stop** Export the student list, transactions and ranks as CSV. After the paid period you get 30 days to export or come back; after that, uploaded videos are deleted. Lectures kept on YouTube stay on your own channel for next season.
 
 ## The maths for one season a year
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

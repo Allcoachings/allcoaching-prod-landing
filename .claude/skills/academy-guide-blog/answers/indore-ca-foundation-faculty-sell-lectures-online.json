@@ -23,7 +23,7 @@
     [
       "Pick",
       "Yearly Growth",
-      "₹12,999 a year + 7.5% · iOS · 3 seats"
+      "₹12,999 a year + 7.5% · iOS · 5 seats"
     ],
     [
       "Cost at ₹4 lakh of sales",
@@ -57,8 +57,8 @@
       "Lectures play in a DRM player with the student's name as a watermark, and PDFs carry the student's name on every page, with copy and print blocked in the app."
     ],
     [
-      "Two logins, one spare",
-      "Yearly Growth has 3 seats: you as Owner, your assistant as Editor uploading lectures and managing students, and one spare for a second faculty."
+      "Two logins, three spare",
+      "Yearly Growth has 5 seats: you as Owner, your assistant as Editor uploading lectures and managing students, and three spare for more faculty."
     ],
     [
       "iPhone and Android",
@@ -162,5 +162,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-11"
 }

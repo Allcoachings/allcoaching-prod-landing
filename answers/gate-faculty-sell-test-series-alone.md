@@ -21,7 +21,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 - **Your mocks must copy GATE's exact screen.** The tests have a timer, question palette and negative marking; check numerical-answer and multiple-select questions and any calculator need in the free trial before you promise an identical GATE interface.
 - **You want students handed to you.** Buyers come from your YouTube, Telegram and college contacts; the marketplace listing is only an extra channel.
 - **You sell one PDF a year.** A UPI link is enough for that.
-- **You plan to hire teachers soon.** Yearly Starter has one login; with a team, look at yearly Growth (3 seats) or a monthly plan (5 or more).
+- **You plan to hire more than two teachers soon.** Yearly Starter has 3 logins, owner included; for a bigger team, look at Growth (5 seats) or Pro (7 seats).
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
@@ -30,7 +30,7 @@ In the student app: the timed test, the result with rank and percentile, and the
 1. **Mocks that feel like the exam** Timer with auto-submit, negative marking, attempt limits, random question order, rank, percentile, leaderboard and solutions. Questions import from Word or CSV, so your paper bank moves in.
 2. **Notes that are harder to share** PDF notes carry your logo and each student's name as a watermark, and you choose whether they can be downloaded.
 3. **Analysis students pay for** Each attempt gets section-wise and topic-wise analysis, and you can export ranks as CSV for a toppers list.
-4. **One login is enough alone** Yearly Starter has one seat, 512 GB of video storage and 5 hours a month of built-in live classroom for doubt sessions. Your own Android app is included; publish it on your own Play Console when you are ready.
+4. **Room to add a helper** Yearly Starter has 3 seats, owner included, 512 GB of video storage and 5 hours a month of built-in live classroom for doubt sessions. Your own Android app is included; publish it on your own Play Console when you are ready.
 
 ## The maths at your size
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

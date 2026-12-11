@@ -6,9 +6,9 @@ Source: https://allcoaching.in/answers/hire-app-development-company-or-ready-lms
 
 Short answer
 
-If you need what most coaching academies need (courses, test series, live classes, checkout, your own app), use a ready platform: AllCoaching on the **yearly Growth plan, ₹12,999 a year plus a 7.5% fee per sale**, with 3 seats and your own iOS app after 30 days. At ₹4 lakh of yearly sales (illustrative) it costs ₹42,999 before GST, with no build fee. Hire a development company only for features no platform offers, or if you must own the source code.
+If you need what most coaching academies need (courses, test series, live classes, checkout, your own app), use a ready platform: AllCoaching on the **yearly Growth plan, ₹12,999 a year plus a 7.5% fee per sale**, with 5 seats and your own iOS app after 30 days. At ₹4 lakh of yearly sales (illustrative) it costs ₹42,999 before GST, with no build fee. Hire a development company only for features no platform offers, or if you must own the source code.
 
-Pick **Yearly Growth** ₹12,999 a year + 7.5% · iOS · 3 seats
+Pick **Yearly Growth** ₹12,999 a year + 7.5% · iOS · 5 seats
 
 Cost at ₹4 lakh of sales **₹42,999 a year** Illustrative, before GST
 
@@ -90,4 +90,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

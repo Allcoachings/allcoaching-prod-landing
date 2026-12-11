@@ -206,7 +206,7 @@ data = [("Plan price", ["₹6,999", "₹3,999", "₹12,999", "₹5,999", "₹24,
         ("Private video hosting", ["512 GB", "512 GB", "1 TB", "1 TB", "3 TB", "2 TB"]),
         ("Video quality", ["1080p", "1080p", "1080p", "1080p", "4K", "4K"]),
         ("Built-in live room", ["5 h", "20 h", "10 h", "50 h", "15 h", "90 h"]),
-        ("Team seats", ["1", "5", "3", "10", "5", "20"]),
+        ("Team seats", ["3", "3", "5", "5", "7", "7"]),
         ("Own iOS app", ["No", "No", "After 30 days", "After 30 days", "After 30 days", "After 30 days"])]
 G = 'display:grid;grid-template-columns:118px repeat(6,1fr);align-items:stretch'
 h = (f'<div style="{G};padding-bottom:8px"><span></span>'
@@ -233,7 +233,13 @@ F.append({"name": "plan-usage", "h": 372, "glows": [[55, 45, 0.2, 520]], "layers
     {"type": "window", "src": "studio/plan-usage", "crop": [455, 172, 560, 284], "x": 22, "y": 26, "w": 400},
     {"type": "window", "src": "studio/plan-usage", "crop": [1300, 232, 170, 170], "chrome": False, "x": 446, "y": 70, "w": 130,
      "z": 2},
-    {"type": "window", "src": "studio/plan-usage", "crop": [455, 540, 1022, 106], "chrome": False, "x": 50, "y": 272, "w": 538,
+    # Usage tiles without the Team seats tile: the screenshot shows "2 / 3" seats on Growth, the limit before seats
+    # changed to 3 / 5 / 7 on 11 Dec 2026, so only the Storage, Live hours and Bandwidth tiles are shown, one crop each.
+    {"type": "window", "src": "studio/plan-usage", "crop": [455, 540, 247, 106], "chrome": False, "x": 124, "y": 272, "w": 148,
+     "z": 2},
+    {"type": "window", "src": "studio/plan-usage", "crop": [971, 540, 247, 106], "chrome": False, "x": 282, "y": 272, "w": 148,
+     "z": 2},
+    {"type": "window", "src": "studio/plan-usage", "crop": [1229, 540, 247, 106], "chrome": False, "x": 440, "y": 272, "w": 148,
      "z": 2},
 ]})
 

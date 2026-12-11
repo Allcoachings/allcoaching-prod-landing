@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 20 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 20 min read
 
 **On this page**
 
@@ -143,7 +143,7 @@ Here is where the numbers come from. Growth costs ₹6,000 more than Starter and
 | Growth, yearly | ₹12,999 | 7.5% | None | ₹2.4 lakh – ₹4.7 lakh |
 | Starter, monthly | ₹47,988 (₹3,999 a month) | 0% | None | Above ₹4.7 lakh |
 | Pro, yearly | ₹24,999 | 5% | None | Never on price; adds 3 TB, 4K and the iOS app |
-| Growth, monthly | ₹71,988 (₹5,999 a month) | 0% | None | Never on price; adds 1 TB and 5 seats |
+| Growth, monthly | ₹71,988 (₹5,999 a month) | 0% | None | Never on price; 1 TB and 5 team seats |
 | Pro, monthly | ₹95,988 (₹7,999 a month) | 0% | None | Never on price; adds 4K and the iOS app |
 
 We set the plans up this way so that you can avoid a monthly bill while sales are small, and keep 100% of each sale once they are steady. Upgrades on the yearly plans take effect on payment, with the unused value of your current plan credited.

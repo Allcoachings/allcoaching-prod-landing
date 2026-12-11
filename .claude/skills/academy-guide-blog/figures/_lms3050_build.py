@@ -165,10 +165,11 @@ F['which-fits'] = {"name": "which-fits", "h": 480, "glows": [[50, 50, 0.16, 520]
     {"type": "card", "x": 28, "y": 26, "w": 554, "pad": 20, "html": h}]}
 
 # 10 starter yearly
-also = ["Courses, PDF notes and test series", "Android app on your own Play Console",
+also = ["3 team seats, you included", "Courses, PDF notes and test series", "Android app on your own Play Console",
         "YouTube Live and Zoom classes: unlimited", "Storage can be extended"]
 F['starter-yearly'] = {"name": "starter-yearly", "h": 530, "glows": [[35, 50, 0.22, 480]], "layers": [
-    {"type": "window", "src": "studio/plan-picker-yearly", "crop": [456, 212, 330, 618], "x": 30, "y": 28, "w": 252},
+    # crop ends above the card's "1 team seat" line: the screenshot predates 11 Dec 2026, when Starter went to 3 seats
+    {"type": "window", "src": "studio/plan-picker-yearly", "crop": [456, 212, 330, 570], "x": 30, "y": 28, "w": 252},
     {"type": "card", "x": 304, "y": 116, "w": 278, "pad": 20, "html":
         ey('Also true on Starter')
         + ''.join(row(CK, t, '#151515', 12, 12) for t in also)

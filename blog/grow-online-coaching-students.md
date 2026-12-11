@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/grow-online-coaching-students · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-To grow online coaching from 50 to 1,000 students, work in three stages: from 50 to 150, make your current students finish, improve and recommend you; from 150 to 400, build systems such as batches, test series, a timetable and a team; from 400 to 1,000, add channels such as YouTube, referrals and paid ads once the numbers pay back. Software only helps with the middle stage. On AllCoaching, an academy under about ₹20,000 of sales a month usually fits Starter yearly (₹6,999 + 10% per sale); a larger one with a team usually saves on a monthly plan at 0% commission from ₹3,999, with 5 team seats. No platform, ours included, supplies the students for stages one and three.
+To grow online coaching from 50 to 1,000 students, work in three stages: from 50 to 150, make your current students finish, improve and recommend you; from 150 to 400, build systems such as batches, test series, a timetable and a team; from 400 to 1,000, add channels such as YouTube, referrals and paid ads once the numbers pay back. Software only helps with the middle stage. On AllCoaching, an academy under about ₹20,000 of sales a month usually fits Starter yearly (₹6,999 + 10% per sale); a larger one with a team usually saves on a monthly plan at 0% commission from ₹3,999. Team seats are 3 on Starter, 5 on Growth and 7 on Pro, yearly or monthly. No platform, ours included, supplies the students for stages one and three.
 
 Maybe you teach SSC maths in Hindi and your first 50 students came from YouTube and a few WhatsApp groups. Or you run a spoken English course from Indore and word of mouth has carried you this far. Now growth has slowed, doubts take your whole evening, and you are wondering whether ads are the answer.
 
@@ -87,7 +87,7 @@ From 150 to 400 students, scaling online coaching means turning your personal ef
 
 A ladder gives every student a next step at a price that fits their commitment. Illustrative ladder for a NEET biology educator: free chapter notes and one free mock test → a test series at ₹499 → the full course at ₹3,000 → a crash course or mentorship batch before the exam. A spoken English coach might go free 7-day practice plan → 30-day course → advanced speaking batch. Our guide to [pricing online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india) covers how to set each rung.
 
-On AllCoaching, these systems are part of the studio. You can bulk-import your existing students from Excel or a Google Sheet, run test series with auto-grading, all-India rank and percentile, attempt limits and an anti-cheat screen lock in the app, and give your team their own logins: 1, 3 or 5 seats on yearly Starter, Growth or Pro, and 5, 10 or 20 on monthly, you included. Free content sits in its own section, so the first rung of your ladder lives on your own academy, not on a borrowed platform.
+On AllCoaching, these systems are part of the studio. You can bulk-import your existing students from Excel or a Google Sheet, run test series with auto-grading, all-India rank and percentile, attempt limits and an anti-cheat screen lock in the app, and give your team their own logins: 3, 5 or 7 seats on Starter, Growth or Pro, the same on yearly and monthly plans, you included. Free content sits in its own section, so the first rung of your ladder lives on your own academy, not on a borrowed platform.
 
 ## Stage 3, 400 to 1,000 students: add channels at scale
 
@@ -158,9 +158,9 @@ The pattern is simple: below about ₹4 lakh of yearly sales, yearly Starter usu
 
 Choose a plan by what the stage needs first, seats, storage, live hours and iOS, and then by cost: yearly Starter usually fits 50 to 150 students, a monthly plan fits once sales pass about ₹4 lakh a year, and Pro fits a larger team that needs iOS and 4K. You can upgrade any time, and the unused value you paid is credited.
 
-- **50 to 150 students:** yearly Starter, ₹6,999 a year plus 10% per sale. One team seat, 512 GB storage and your own Android app (no iOS app on Starter).
-- **150 to 400 students:** a monthly plan at 0% commission. Starter at ₹3,999 a month costs least of the three; Growth at ₹5,999 a month adds 10 seats, 1 TB storage and 50 hours of built-in live classroom a month.
-- **400 to 1,000 students:** monthly Pro at ₹7,999 a month: 20 seats, 2 TB storage, 4K video, 90 hours of built-in live classroom and your own iOS app. If sales are lower than your team size suggests, yearly Pro at ₹24,999 a year plus 5% includes iOS too.
+- **50 to 150 students:** yearly Starter, ₹6,999 a year plus 10% per sale. 3 team seats, 512 GB storage and your own Android app (no iOS app on Starter).
+- **150 to 400 students:** a monthly plan at 0% commission. Starter at ₹3,999 a month costs least of the three; Growth at ₹5,999 a month has 5 seats, 1 TB storage and 50 hours of built-in live classroom a month.
+- **400 to 1,000 students:** monthly Pro at ₹7,999 a month: 7 seats, 2 TB storage, 4K video, 90 hours of built-in live classroom and your own iOS app. If your team needs more than 7 logins, ask AllCoaching first. If sales are lower than your team size suggests, yearly Pro at ₹24,999 a year plus 5% includes iOS too.
 
 Every plan starts with a 7-day free trial, no card needed, and has no sales limit and no setup fee. Monthly plans take 0% commission: Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month. Yearly plans are Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% and Pro ₹24,999 + 5% per sale. Prices exclude GST. Every plan includes unlimited live classes on YouTube Live or Zoom and your own domain. Full details are on the [pricing page](https://allcoaching.in/pricing).
 
@@ -303,7 +303,7 @@ Yes. On AllCoaching you can bulk-import students from Excel or a Google Sheet, s
 
 **Which AllCoaching plan fits a growing coaching academy?**
 
-Choose by needs first, then cost. Yearly Starter at ₹6,999 plus 10% per sale usually costs least below about ₹4 lakh of yearly sales. Above that, a monthly plan at 0% commission from ₹3,999 a month usually leaves more. Monthly Pro adds 20 team seats and 4K. Prices exclude GST and every plan starts with a 7-day free trial, no card needed.
+Choose by needs first, then cost. Yearly Starter at ₹6,999 plus 10% per sale usually costs least below about ₹4 lakh of yearly sales. Above that, a monthly plan at 0% commission from ₹3,999 a month usually leaves more. Pro has 7 seats, 4K and iOS. Prices exclude GST and every plan starts with a 7-day free trial, no card needed.
 
 ## Sources
 

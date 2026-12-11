@@ -6,13 +6,13 @@ Source: https://allcoaching.in/answers/two-partner-coaching-team-logins · AllCo
 
 Short answer
 
-Take the **monthly Growth plan: ₹5,999 a month at 0% commission**, with 10 team seats. One partner holds the Owner login with billing and payouts; the other partner and the four teachers get Editor or Analyst logins, and nobody shares a password again. It costs ₹71,988 a year before GST at any sales level, and Growth includes your own iOS app after 30 days.
+Take the **yearly Pro plan: ₹24,999 a year plus a 5% fee per sale**, with 7 team seats. One partner holds the Owner login with billing and payouts; the other partner and the four teachers get Editor or Analyst logins, with one seat to spare, and nobody shares a password again. At ₹9 lakh of yearly sales (illustrative) it costs ₹69,999 a year before GST, and Pro includes your own iOS app after 30 days.
 
-Pick **Monthly Growth** ₹5,999 a month · 10 seats
+Pick **Yearly Pro** ₹24,999 a year + 5% · 7 seats
 
-Cost for a year **₹71,988** Before GST, at any sales level
+Cost at ₹9 lakh of sales **₹69,999 a year** Illustrative, before GST
 
-Past 10 people **Monthly Pro** ₹7,999 a month · 20 seats
+More than 7 people **Ask before you choose** Pro has 7 seats, owner included
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -21,7 +21,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 - **Both partners need equal control of billing and payouts.** The studio has one Owner, and only the Owner sees billing and payouts and adds people. Agree in writing who holds it.
 - **Each teacher must see only their own batch.** Editor and Analyst work across the academy; check in the free trial whether that is enough separation for you.
 - **You want each teacher's share of sales paid out automatically.** Payouts go to the academy's bank account; splitting income between partners and teachers stays your own arrangement.
-- **Only five of you will ever log in.** Then monthly Starter (₹3,999 a month) or yearly Pro, both with 5 seats, costs less.
+- **Only five of you will ever log in and sales stay under about ₹4.8 lakh.** Then yearly Growth, ₹12,999 a year plus 7.5% with 5 seats, costs less.
 
 Adding a person: phone number or email, then Editor or Analyst. Neither role sees billing or payouts or adds people; only the Owner does.
 
@@ -30,16 +30,15 @@ Adding a person: phone number or email, then Editor or Analyst. Neither role see
 1. **One login per person** Each person signs in with their own phone number or email. When a teacher leaves, you remove that one login; nobody changes a shared password.
 2. **Roles that match the work** Editors create and edit courses, videos, PDFs and tests and post in the community. Analysts see analytics, sales and content but change nothing.
 3. **Money stays with the Owner** Billing, payouts and adding people are Owner-only, so the plan and the bank account stay with one agreed person.
-4. **Seats with room to grow** Monthly Growth has 10 seats for your six people, 1 TB of video storage, 50 hours a month of built-in live classroom and 0% commission on every sale.
+4. **Seats with room to grow** Yearly Pro has 7 seats for your six people, 3 TB of video storage, 15 hours a month of built-in live classroom and a 5% fee per sale, the lowest on a yearly plan. If more than seven people need their own login, ask AllCoaching at contact@allcoaching.in before you choose.
 
 ## Seats decide the plan
 
-| People who need a login | Yearly Pro · 5 seats | Monthly Starter · 5 seats | Monthly Growth · 10 seats | Monthly Pro · 20 seats |
+| People who need a login | Yearly Growth · 5 seats | Yearly Pro · 7 seats | Monthly Growth · 5 seats | Monthly Pro · 7 seats |
 | --- | --- | --- | --- | --- |
-| 5 people | ₹69,999 | ₹47,988 | ₹71,988 | ₹95,988 |
-| 6 people (you) | Too few seats | Too few seats | ₹71,988 | ₹95,988 |
-| 10 people | Too few seats | Too few seats | ₹71,988 | ₹95,988 |
-| 15 people | Too few seats | Too few seats | Too few seats | ₹95,988 |
+| 5 people | ₹80,499 | ₹69,999 | ₹71,988 | ₹95,988 |
+| 6 people (you) | Too few seats | ₹69,999 | Too few seats | ₹95,988 |
+| 7 people | Too few seats | ₹69,999 | Too few seats | ₹95,988 |
 
 ## Follow-up questions
 
@@ -57,7 +56,7 @@ Analysts see analytics and sales. Neither Editors nor Analysts see billing or pa
 
 **Does each teacher need a separate plan?**
 
-No. Seats are part of your plan: 10 on monthly Growth. Each teacher signs in with the phone number or email you add.
+No. Seats are part of your plan: 7 on Pro, owner included. Each teacher signs in with the phone number or email you add.
 
 **How do we split income between partners?**
 
@@ -88,4 +87,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

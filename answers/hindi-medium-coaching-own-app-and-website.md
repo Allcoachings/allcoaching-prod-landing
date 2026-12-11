@@ -6,9 +6,9 @@ Source: https://allcoaching.in/answers/hindi-medium-coaching-own-app-and-website
 
 Short answer
 
-Use AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**, with 3 logins for you and your two teachers. You get your own Android app on your own Play Console and a website on your own domain, both in your coaching's name, and students short of phone space can study on the website in their browser. At 500 students paying ₹500 (₹2.5 lakh, illustrative) it costs ₹31,749 a year.
+Use AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**, with 5 logins: one each for you and your two teachers, and two spare. You get your own Android app on your own Play Console and a website on your own domain, both in your coaching's name, and students short of phone space can study on the website in their browser. At 500 students paying ₹500 (₹2.5 lakh, illustrative) it costs ₹31,749 a year; under about ₹2.4 lakh, yearly Starter (3 logins, no iOS app) costs less.
 
-Pick **Yearly Growth** ₹12,999 a year + 7.5% · 3 logins
+Pick **Yearly Growth** ₹12,999 a year + 7.5% · 5 logins
 
 Cost at ₹2.5 lakh of sales **₹31,749 a year** Illustrative, before GST
 
@@ -34,12 +34,12 @@ What students see in your app: your academy home, the lesson player and their li
 
 ## Plans with logins for three
 
-| Your yearly sales | Yearly Growth (3 seats) | Yearly Pro (5 seats) | Monthly Starter (5 seats) |
+| Your yearly sales | Yearly Starter (3 seats) | Yearly Growth (5 seats) | Monthly Starter (3 seats) |
 | --- | --- | --- | --- |
-| ₹1.5 lakh | ₹24,249 | ₹32,499 | ₹47,988 |
-| ₹2.5 lakh (illustrative) | ₹31,749 | ₹37,499 | ₹47,988 |
-| ₹4 lakh | ₹42,999 | ₹44,999 | ₹47,988 |
-| ₹6 lakh | ₹57,999 | ₹54,999 | ₹47,988 |
+| ₹1.5 lakh | ₹21,999 | ₹24,249 | ₹47,988 |
+| ₹2.5 lakh (illustrative) | ₹31,999 | ₹31,749 | ₹47,988 |
+| ₹4 lakh | ₹46,999 | ₹42,999 | ₹47,988 |
+| ₹6 lakh | ₹66,999 | ₹57,999 | ₹47,988 |
 
 ## Follow-up questions
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

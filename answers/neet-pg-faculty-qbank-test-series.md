@@ -30,7 +30,7 @@ Setting up a test: time, marks, the wrong-answer penalty, attempt limits, explan
 1. **Grand tests that behave like a mock** Timer with auto-submit, negative marking you set, attempt limits, random question order, rank, percentile, leaderboard and solutions. Questions import from Word or CSV. Set marks to the current pattern on the official NBEMS and AIIMS websites before each session, as patterns can change.
 2. **Lectures that are harder to share** Recorded lectures play on the DRM player with each student's name as a watermark, and PDF notes carry your logo and the student's name. Pro streams in 4K with 3 TB of video storage.
 3. **Analysis students pay for** Each attempt gets section-wise and topic-wise analysis, and you can export ranks as CSV for a toppers list or your own review.
-4. **Pro fits a QBank at this size** 5 team seats with roles (Owner, Editor, Analyst) so co-authors can add questions, 15 hours a month of built-in live classroom, your own Android app and your own iOS app after 30 days on the plan.
+4. **Pro fits a QBank at this size** 7 team seats with roles (Owner, Editor, Analyst) so co-authors can add questions, 15 hours a month of built-in live classroom, your own Android app and your own iOS app after 30 days on the plan.
 
 ## The maths at your size
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

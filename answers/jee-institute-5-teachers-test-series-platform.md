@@ -6,13 +6,13 @@ Source: https://allcoaching.in/answers/jee-institute-5-teachers-test-series-plat
 
 Short answer
 
-Use AllCoaching on the **monthly Growth plan: ₹5,999 a month, 0% commission, 10 team seats**. Each teacher gets an Editor login, and tests come with rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard under your institute's name. If only 4 teachers need a login, yearly Pro (5 seats, ₹24,999 a year + 5% per sale) also fits.
+Use AllCoaching on the **yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, with 7 team seats**. Each teacher gets an Editor login, and tests come with rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard under your institute's name. At ₹5 lakh of yearly sales (illustrative) it costs ₹49,999 before GST; above about ₹14.2 lakh, monthly Pro at 0% commission costs less with the same 7 seats.
 
-Pick **Monthly Growth** ₹5,999 a month · 0% commission
+Pick **Yearly Pro** ₹24,999 a year + 5% · 7 seats
 
-Cost for a year **₹71,988** Before GST, any sales level
+Cost at ₹5 lakh of sales **₹49,999 a year** Illustrative, before GST
 
-Seats **10 logins** You plus up to 9 teachers
+Seats **7 logins** You plus up to 6 teachers
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -26,19 +26,20 @@ Results in the studio: rank, score, accuracy, time and percentile for every stud
 
 ## Why this pick
 
-1. **Six people need six logins** Team seats include you, the Owner. 5 teachers plus you is 6 people, so monthly Growth with 10 seats fits with room to grow. Teachers get Editor or Analyst roles, never your billing or payouts.
+1. **Six people need six logins** Team seats include you, the Owner. 5 teachers plus you is 6 people, so Pro with 7 seats fits with one to spare; Growth has 5. Teachers get Editor or Analyst roles, never your billing or payouts. Students never use a seat.
 2. **The test engine JEE students expect** Rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard. In the app, an anti-cheat screen lock keeps students inside the test.
-3. **0% commission on every sale** On monthly plans you keep 100% of each sale, before payment-gateway charges. A test series that sells well does not raise your platform bill.
+3. **0% once sales grow** Yearly Pro adds a 5% fee per sale to ₹24,999 a year. Above about ₹14.2 lakh of yearly sales, monthly Pro at ₹7,999 a month and 0% commission costs less, with the same 7 seats and no sales limit.
 4. **Sold under your own name** The test series sells on your own website and Android app, with Razorpay checkout and payouts to your bank, usually T+2 days.
 
 ## Seats and cost side by side
 
 | Plan | Team seats | Cost at ₹5 lakh of sales | Own iOS app |
 | --- | --- | --- | --- |
-| Monthly Starter | 5 | ₹47,988 | No |
-| Yearly Pro | 5 | ₹49,999 | After 30 days |
-| Monthly Growth | 10 | ₹71,988 | After 30 days |
-| Monthly Pro | 20 | ₹95,988 | After 30 days |
+| Monthly Starter | 3 | ₹47,988 | No |
+| Yearly Growth | 5 | ₹50,499 | After 30 days |
+| Monthly Growth | 5 | ₹71,988 | After 30 days |
+| Yearly Pro | 7 | ₹49,999 | After 30 days |
+| Monthly Pro | 7 | ₹95,988 | After 30 days |
 
 ## Follow-up questions
 
@@ -87,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 4 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

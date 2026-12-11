@@ -1,18 +1,18 @@
 # Pune MPSC Marathi-Medium Coaching: Own App and Plan
 
-> Three of us teach MPSC in Marathi medium in Pune. The plan that seats three, the cost at ₹3 lakh of sales, and the Unicode Marathi check before you import tests.
+> Three of us teach MPSC in Marathi medium in Pune. The plan for three logins, the cost at ₹3 lakh of sales, and the Unicode Marathi check before you import tests.
 
 Source: https://allcoaching.in/answers/pune-mpsc-marathi-medium-coaching-online · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
 Short answer
 
-Take AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**, which seats the owner and two teachers. Run each batch as a course on your own website and Android app, with Marathi video lessons, notes as watermarked PDFs and a prelims test series, and add your own iOS app after 30 days. At ₹3 lakh of yearly sales (illustrative) the platform costs ₹35,499 before GST; above about ₹4.7 lakh, monthly Starter costs less.
+Take AllCoaching on the **yearly Growth plan: ₹12,999 a year plus a 7.5% fee per sale**, whose 5 seats cover the owner and two teachers with room to grow. Run each batch as a course on your own website and Android app, with Marathi video lessons, notes as watermarked PDFs and a prelims test series, and add your own iOS app after 30 days. At ₹3 lakh of yearly sales (illustrative) the platform costs ₹35,499 before GST; under about ₹2.4 lakh yearly Starter costs less, and above about ₹4.7 lakh monthly Starter does.
 
-Pick **Yearly Growth** ₹12,999 a year + 7.5% · 3 seats
+Pick **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Cost at ₹3 lakh of sales **₹35,499 a year** Illustrative, before GST
 
-Sales above ~₹4.7 lakh **Monthly Starter** ₹3,999 a month · 0% · 5 seats
+Sales above ~₹4.7 lakh **Monthly Starter** ₹3,999 a month · 0% · 3 seats
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -29,17 +29,17 @@ Each batch is a course with its own title, language, access period and price, so
 
 1. **Your content in Marathi** Course pages, video titles, PDFs, questions, options and solutions can be in Marathi (Devanagari). Type them in Unicode; papers in an older non-Unicode font show wrong characters, so convert them before you import from Word.
 2. **Mocks set to the current notice** Build prelims mocks with a timer, negative marking, rank, percentile and solutions. Set questions, marks and negative marking to the current notification of MPSC (Maharashtra Public Service Commission) on mpsc.gov.in, and check it again before each new series.
-3. **Three people, three logins** Yearly Growth has 3 seats: the owner and two teachers, each uploading their own subject as an Editor. Billing and payouts stay with the owner.
-4. **Lowest cost at your size** Under about ₹4.7 lakh of yearly sales, yearly Growth costs less than yearly Pro or monthly Starter, and it includes 1 TB of video storage and your own iOS app after 30 days.
+3. **A login for each teacher** Yearly Growth has 5 seats: the owner and two teachers, each uploading their own subject as an Editor, with two to spare. Billing and payouts stay with the owner.
+4. **Lowest cost at your size** Between about ₹2.4 lakh and ₹4.7 lakh of yearly sales, yearly Growth costs less than yearly Starter, yearly Pro or monthly Starter, and it includes 1 TB of video storage and your own iOS app after 30 days.
 
 ## The maths at your size
 
-| Your yearly sales | Yearly Growth (7.5%) · 3 seats | Yearly Pro (5%) · 5 seats | Monthly Starter (0%) · 5 seats |
-| --- | --- | --- | --- |
-| ₹1.5 lakh | ₹24,249 | ₹32,499 | ₹47,988 |
-| ₹3 lakh (illustrative) | ₹35,499 | ₹39,999 | ₹47,988 |
-| ₹4.5 lakh | ₹46,749 | ₹47,499 | ₹47,988 |
-| ₹7 lakh | ₹65,499 | ₹59,999 | ₹47,988 |
+| Your yearly sales | Yearly Starter (10%) · 3 seats | Yearly Growth (7.5%) · 5 seats | Yearly Pro (5%) · 7 seats | Monthly Starter (0%) · 3 seats |
+| --- | --- | --- | --- | --- |
+| ₹1.5 lakh | ₹21,999 | ₹24,249 | ₹32,499 | ₹47,988 |
+| ₹3 lakh (illustrative) | ₹36,999 | ₹35,499 | ₹39,999 | ₹47,988 |
+| ₹4.5 lakh | ₹51,999 | ₹46,749 | ₹47,499 | ₹47,988 |
+| ₹7 lakh | ₹76,999 | ₹65,499 | ₹59,999 | ₹47,988 |
 
 ## Follow-up questions
 
@@ -61,7 +61,7 @@ Yes. Live classes on YouTube Live or Zoom are unlimited on every plan, and yearl
 
 **What if sales pass ₹4.7 lakh?**
 
-Monthly Starter (₹3,999 a month, 0%, 5 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
+Monthly Starter (₹3,999 a month, 0%, 3 seats) then costs less, though it has no iOS app. Talk to support at renewal to switch; on a monthly plan you keep 100% of each sale before gateway charges.
 
 ## Asked in other ways
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

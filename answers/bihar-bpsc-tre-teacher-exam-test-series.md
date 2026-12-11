@@ -6,13 +6,13 @@ Source: https://allcoaching.in/answers/bihar-bpsc-tre-teacher-exam-test-series �
 
 Short answer
 
-Take AllCoaching on the **monthly Starter plan: ₹3,999 a month at 0% commission**, with 5 logins for the two of you. Sell the TRE test series and the recorded classes as separate courses on your own website and Android app, with Hindi questions, solutions, rank and percentile. At ₹7.5 lakh of yearly sales (illustrative) it costs ₹47,988 before GST and you keep 100% of each sale before gateway charges. Under about ₹4.7 lakh, yearly Growth costs less and adds your own iOS app.
+Take AllCoaching on the **monthly Starter plan: ₹3,999 a month at 0% commission**, with 3 logins, enough for the two of you. Sell the TRE test series and the recorded classes as separate courses on your own website and Android app, with Hindi questions, solutions, rank and percentile. At ₹7.5 lakh of yearly sales (illustrative) it costs ₹47,988 before GST and you keep 100% of each sale before gateway charges. Under about ₹4.7 lakh, yearly Growth costs less and adds your own iOS app; under about ₹2.4 lakh, yearly Starter does.
 
-Pick **Monthly Starter** ₹3,999 a month · 0% · 5 seats
+Pick **Monthly Starter** ₹3,999 a month · 0% · 3 seats
 
 Cost at ₹7.5 lakh of sales **₹47,988 a year** Illustrative, before GST
 
-Sales under ~₹4.7 lakh **Yearly Growth** ₹12,999 a year + 7.5% · 3 seats
+Sales under ~₹4.7 lakh **Yearly Growth** ₹12,999 a year + 7.5% · 5 seats
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -30,16 +30,16 @@ What the aspirant sees in a mock: the timer, the question palette and marks per 
 1. **Hindi mocks with rank** Each TRE mock gets a timer with auto-submit, negative marking, attempt limits, random question order, rank, percentile, solutions and a leaderboard. Type questions in Unicode Hindi and import them from Word or CSV.
 2. **Practise BPSC's answer rule** BPSC's notice on its MCQ-based examinations (bpsc.bihar.gov.in, checked 5 Dec 2026) adds a fifth option, E, meaning "Not Attempted", and deducts 1/3 mark for a question with no option marked. Check the current TRE notification for its marks and questions before each new series.
 3. **Classes and tests sold apart** Courses and tests are unlimited, so the recorded classes, the test series and a combined pack can each have their own price. Recorded videos play in a DRM player with each student's name watermarked.
-4. **0% at your size** Above about ₹4.7 lakh of yearly sales, a fixed ₹3,999 a month costs less than any yearly plan that seats two, with no sales limit and 512 GB of video storage, which can be extended.
+4. **0% at your size** Above about ₹4.7 lakh of yearly sales, a fixed ₹3,999 a month costs less than any yearly plan, with no sales limit and 512 GB of video storage, which can be extended.
 
 ## The maths at your size
 
-| Your yearly sales | Yearly Growth (7.5%) · 3 seats · iOS | Yearly Pro (5%) · 5 seats · iOS | Monthly Starter (0%) · 5 seats |
+| Your yearly sales | Yearly Starter (10%) · 3 seats | Yearly Growth (7.5%) · 5 seats · iOS | Monthly Starter (0%) · 3 seats |
 | --- | --- | --- | --- |
-| ₹2 lakh | ₹27,999 | ₹34,999 | ₹47,988 |
-| ₹4 lakh | ₹42,999 | ₹44,999 | ₹47,988 |
-| ₹7.5 lakh (illustrative) | ₹69,249 | ₹62,499 | ₹47,988 |
-| ₹12 lakh | ₹1,02,999 | ₹84,999 | ₹47,988 |
+| ₹2 lakh | ₹26,999 | ₹27,999 | ₹47,988 |
+| ₹4 lakh | ₹46,999 | ₹42,999 | ₹47,988 |
+| ₹7.5 lakh (illustrative) | ₹81,999 | ₹69,249 | ₹47,988 |
+| ₹12 lakh | ₹1,26,999 | ₹1,02,999 | ₹47,988 |
 
 ## Follow-up questions
 
@@ -61,7 +61,7 @@ Recorded classes play in a DRM player with each student's name watermarked, and 
 
 **What if sales stay lower?**
 
-Under about ₹4.7 lakh of yearly sales, yearly Growth (₹12,999 a year + 7.5%, 3 seats) costs less and includes your own iOS app after 30 days. To move from monthly to yearly, stop autopay first, then choose yearly.
+Under about ₹4.7 lakh of yearly sales, yearly Growth (₹12,999 a year + 7.5%, 5 seats) costs less and includes your own iOS app after 30 days; under about ₹2.4 lakh, yearly Starter (₹6,999 a year + 10%, 3 seats, no iOS) costs least. To move from monthly to yearly, stop autopay first, then choose yearly.
 
 ## Asked in other ways
 
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

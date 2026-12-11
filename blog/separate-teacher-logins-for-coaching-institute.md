@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/separate-teacher-logins-for-coaching-institute · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-For a coaching institute with 4 to 8 teachers, give each teacher their own Editor login in the AllCoaching studio: an Editor can create and edit courses, videos, PDFs and tests, and cannot open your plan, billing or payouts, or add people. You plus 4 teachers is 5 team seats, which is Starter monthly at ₹3,999 a month with 0% commission; you plus 5 to 8 teachers needs Growth monthly at ₹5,999 a month, which has 10 seats. Prices exclude 18% GST, and every plan starts with a 7-day free trial with no card.
+For a coaching institute with 4 to 8 teachers, give each teacher their own Editor login in the AllCoaching studio: an Editor can create and edit courses, videos, PDFs and tests, and cannot open your plan, billing or payouts, or add people. You plus 4 teachers is 5 team seats, which is Growth at ₹5,999 a month with 0% commission; you plus 5 or 6 teachers needs Pro at ₹7,999 a month, which has 7 seats, the most on any plan. With 7 or 8 teachers, ask AllCoaching first at contact@allcoaching.in. Prices exclude 18% GST, and every plan starts with a 7-day free trial with no card.
 
 One part of your question has a plain no. The studio has three roles, Owner, Editor and Analyst, and none of them is limited to one course or one subject. An Editor can open and edit the content other teachers uploaded. Money stays private; teaching material is shared inside the team. If that is a deal-breaker, the section on other teachers' work below gives you the options.
 
@@ -23,9 +23,9 @@ Below: why a shared password fails, exactly what each role can do, what stays wi
 - **Three roles, one owner:** the Owner can do everything, an Editor can create and edit courses, videos, PDFs and tests, and an Analyst can only view.
 - **Money stays with the Owner:** neither an Editor nor an Analyst can see plan, billing or payouts, and only the Owner can add or remove people.
 - **Roles cover the whole studio:** there is no role limited to one course, so an Editor can open other teachers' content.
-- **Team seats include you:** yearly plans have 1, 3 and 5 seats; monthly plans have 5, 10 and 20.
-- **You plus 4 teachers:** Starter monthly, ₹3,999 a month, 0% commission, 5 seats. Pro yearly, ₹24,999 a year + 5% per sale, also has 5.
-- **You plus 5 to 8 teachers:** Growth monthly, ₹5,999 a month, 0% commission, 10 seats.
+- **Team seats include you:** Starter has 3, Growth 5 and Pro 7, the same on yearly and monthly plans.
+- **You plus 4 teachers:** Growth, 5 seats: ₹5,999 a month at 0% commission, or ₹12,999 a year + 7.5% per sale.
+- **You plus 5 or 6 teachers:** Pro, 7 seats: ₹7,999 a month at 0% commission, or ₹24,999 a year + 5% per sale. Above 7 logins, ask AllCoaching first.
 - **Adding takes a phone number; removing ends access straight away.** To change a role, remove the person and add them again.
 
 ## Why should each teacher have their own login instead of one shared password?
@@ -105,37 +105,37 @@ The Team screen offers Owner, Editor and Analyst. It does not show a way to buil
 
 | Your situation | Pick | Why |
 | --- | --- | --- |
-| You and 4 teachers, online course sales above about ₹39,000 a month | AllCoaching Starter monthly: ₹3,999 a month, 0% commission | 5 team seats cover all of you, and at that sales level a flat fee costs less than a fee per sale. |
-| You and 4 teachers, online sales still small | AllCoaching Pro yearly: ₹24,999 a year + 5% per sale | Also 5 seats, with a lower fixed cost for the year. The iOS app comes after 30 days on the plan. |
-| You and 5 to 8 teachers, or 4 teachers plus an accountant | AllCoaching Growth monthly: ₹5,999 a month, 0% commission | 10 team seats. It is the smallest plan with more than 5. |
-| You and 2 teachers, online sales under about ₹39,000 a month | AllCoaching Growth yearly: ₹12,999 a year + 7.5% per sale | 3 seats, the lowest fixed fee that covers three logins. |
-| More than 9 teachers and staff besides you | AllCoaching Pro monthly: ₹7,999 a month, 0% commission | 20 team seats, the most on any plan. |
+| You and 4 teachers, online course sales above about ₹65,000 a month | AllCoaching Growth monthly: ₹5,999 a month, 0% commission | 5 team seats cover all of you, and at that sales level a flat fee costs less than a fee per sale. |
+| You and 4 teachers, online sales still small | AllCoaching Growth yearly: ₹12,999 a year + 7.5% per sale | Also 5 seats, with a lower fixed cost for the year. The iOS app comes after 30 days on the plan. |
+| You and 5 or 6 teachers, or 4 teachers plus an accountant | AllCoaching Pro: ₹24,999 a year + 5% per sale, or ₹7,999 a month at 0% commission | 7 team seats, the most on any plan. Yearly costs less until online sales pass about ₹1.18 lakh a month. |
+| You and 1 or 2 teachers, online sales under about ₹20,000 a month | AllCoaching Starter yearly: ₹6,999 a year + 10% per sale | 3 seats, the lowest fixed fee that covers three logins. Starter has no iOS app. |
+| More than 6 teachers and staff besides you | Ask AllCoaching first, at contact@allcoaching.in | Pro has 7 team seats with you included, the most on any plan. Ask before you sign up, or cut the logins: a coordinator can upload for teachers who only take classes. |
 | Each teacher must be locked to their own course, or you need teacher payroll and an automatic revenue split | Not AllCoaching's roles as they are today | The roles cover the whole studio, and the studio does not pay or split money between teachers. |
 
 AllCoaching prices exclude 18% GST; the yearly fee per sale is plus GST. Team seats include the Owner. Checked 1 December 2026.
 
 ## Which plan fits which team size?
 
-Team seats are 1, 3 and 5 on the yearly Starter, Growth and Pro plans, and 5, 10 and 20 on the monthly ones, and the count includes you. An institute with 4 to 8 teachers therefore needs 5 to 9 seats: Starter monthly or Pro yearly for 5, Growth monthly for 6 to 10.
+Team seats are 3, 5 and 7 on Starter, Growth and Pro, the same on yearly and monthly billing, and the count includes you. An institute with 4 to 8 teachers therefore needs 5 to 9 seats: Growth for 5, Pro for 6 or 7. Pro's 7 is the most on any plan, so above that, ask AllCoaching first.
 
 Seats needed, the plan that fits and its price. Prices exclude 18% GST.
 
 | Plan | Price | Fee per sale | Team seats | Teachers besides you |
 | --- | --- | --- | --- | --- |
-| Starter yearly | ₹6,999 a year | 10% | 1 | None |
-| Growth yearly | ₹12,999 a year | 7.5% | 3 | Up to 2 |
-| Pro yearly | ₹24,999 a year | 5% | 5 | Up to 4 |
-| Starter monthly | ₹3,999 a month | 0% | 5 | Up to 4 |
-| Growth monthly | ₹5,999 a month | 0% | 10 | Up to 9 |
-| Pro monthly | ₹7,999 a month | 0% | 20 | Up to 19 |
+| Starter yearly | ₹6,999 a year | 10% | 3 | Up to 2 |
+| Growth yearly | ₹12,999 a year | 7.5% | 5 | Up to 4 |
+| Pro yearly | ₹24,999 a year | 5% | 7 | Up to 6 |
+| Starter monthly | ₹3,999 a month | 0% | 3 | Up to 2 |
+| Growth monthly | ₹5,999 a month | 0% | 5 | Up to 4 |
+| Pro monthly | ₹7,999 a month | 0% | 7 | Up to 6 |
 
 Three things decide between the plans that fit your headcount:
 
-- **Sales.** Illustrative maths for 5 seats, before GST and gateway charges: twelve months of Starter monthly is ₹47,988. Pro yearly is ₹24,999 plus 5% of sales, so it costs less until your online course sales pass about ₹4.6 lakh a year. Our guide to [yearly versus monthly plans](https://allcoaching.in/blog/yearly-vs-monthly-lms-plan-for-coaching) works through the other cases.
+- **Sales.** Illustrative maths for 5 seats, before GST and gateway charges: twelve months of Growth monthly is ₹71,988. Growth yearly is ₹12,999 plus 7.5% of sales, so it costs less until your online course sales pass about ₹7.9 lakh a year. Our guide to [yearly versus monthly plans](https://allcoaching.in/blog/yearly-vs-monthly-lms-plan-for-coaching) works through the other cases.
 - **iOS.** Your own Android app is on every plan. Your own iOS app comes on Growth and Pro, after 30 days on the plan, and Starter does not include it.
 - **Who else needs a seat.** An accountant or a partner with an Analyst login uses a seat just like a teacher. The Team screen shows how many of your plan's seats are in use, and so does the Usage panel under Settings, then Plan.
 
-Settings, then Plan: your plan and the Team seats tile from the Usage panel. Studio preview · sample data
+Settings, then Team: you and one Editor, each on a team seat, with your plan from Settings, then Plan. Studio preview · sample data
 
 Seats are the only part that changes with team size. Students, courses and tests are not limited by plan, and there is no sales limit and no setup fee. There is no free plan after the 7-day trial and paid plans are not refunded, so add two teachers during the trial and watch them work before you pay. You can move to a bigger plan when the team grows. Full details are on the [pricing page](https://allcoaching.in/pricing). For a JEE institute where five teachers share the tests, see [which plan and test series setup suit a JEE coaching with 5 teachers](https://allcoaching.in/answers/jee-institute-5-teachers-test-series-platform).
 
@@ -151,7 +151,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 **Give Editor to anyone who has to create or change teaching material, and Analyst to anyone who only needs to look at numbers or content. Keep Owner for yourself.** Decide by what the person does in a normal week, not by seniority.
 
-An illustrative institute of eight logins.
+An illustrative institute of seven logins.
 
 - **Subject teachers:** Editor. They upload lectures, notes and tests for their subject.
 - **Academic head or coordinator:** Editor. They review and correct what the teachers upload.
@@ -168,7 +168,7 @@ A teacher who only takes classes and never uploads may not need a login at all. 
 Add a person in Settings, then Team. Studio preview · sample data
 
 1. **List who needs a login** Write down every person who has to upload or view something: teachers, the academic head, content staff, the accountant. Leave out anyone who only takes classes.
-2. **Count the seats and pick the plan** Add yourself to the list. Five people fit Starter monthly or Pro yearly; six to ten need Growth monthly; eleven to twenty need Pro monthly.
+2. **Count the seats and pick the plan** Add yourself to the list. Three people fit Starter, five fit Growth and seven fit Pro, on yearly or monthly billing. Above seven, ask AllCoaching first.
 3. **Keep the Owner account yours** Make sure the studio is registered on your own phone number and email. There is only one Owner, and plan, billing and payouts sit with it.
 4. **Open Team and press Add a person** In the studio go to Settings, then Team. Enter the teacher's phone number, or choose Email to send a join link.
 5. **Pick the role** Choose Can create and edit (Editor) for a teacher, or Can only view (Analyst) for an accountant or partner, then add them.
@@ -213,11 +213,11 @@ If an agency set up your current app and holds these accounts, sort that out fir
 
 #### A fit if
 
-You want every teacher on their own login; you want plan, billing and payouts closed to everyone but you; your teachers work as one team on shared courses; you need up to 20 logins; and you want the academy under your own brand, domain and app.
+You want every teacher on their own login; you want plan, billing and payouts closed to everyone but you; your teachers work as one team on shared courses; you need up to 7 logins, you included; and you want the academy under your own brand, domain and app.
 
 #### Not for you if
 
-You need a teacher to see only their own course or batch; you need custom roles beyond Owner, Editor and Analyst; you need more than 20 logins on one studio; you want teacher payroll or an automatic revenue split; you need a permanently free plan; you need AI-generated questions; or you expect the platform to bring you students.
+You need a teacher to see only their own course or batch; you need custom roles beyond Owner, Editor and Analyst; you need more than 7 logins on one studio (ask AllCoaching first); you want teacher payroll or an automatic revenue split; you need a permanently free plan; you need AI-generated questions; or you expect the platform to bring you students.
 
 On paying teachers: the studio does not split course revenue between teachers or run salaries, so that stays in your own books. If you pay faculty a share of sales, the guide to a [multi-teacher coaching platform on revenue share](https://allcoaching.in/blog/multi-teacher-coaching-platform-rev-share) explains the models. And if your main need is a branded exam portal that several teachers feed with questions, see the [CBT test portal guide](https://allcoaching.in/blog/cbt-test-portal-for-coaching-institutes).
 
@@ -252,7 +252,7 @@ A view-only team role that can see analytics, sales and content and cannot chang
 
 Team seat
 
-One login to the studio for the owner or a team member. AllCoaching yearly plans have 1, 3 and 5 seats and monthly plans have 5, 10 and 20, the Owner included.
+One login to the studio for the owner or a team member. AllCoaching plans have 3 seats on Starter, 5 on Growth and 7 on Pro, the same on yearly and monthly billing, the Owner included.
 
 Role-based access
 
@@ -274,11 +274,11 @@ A link sent by email that lets an invited team member join a studio. Team member
 
 **My institute has 6 teachers. How do I give each one a separate login without showing them my payments?**
 
-Add each teacher in the AllCoaching studio under Settings, then Team, with the Editor role. An Editor can create and edit courses, videos, PDFs and tests but cannot see plan, billing or payouts. You plus 6 teachers is 7 seats, so you need Growth monthly at ₹5,999 a month plus GST, which has 10 seats.
+Add each teacher in the AllCoaching studio under Settings, then Team, with the Editor role. An Editor can create and edit courses, videos, PDFs and tests but cannot see plan, billing or payouts. You plus 6 teachers is 7 seats, so you need Pro, which has 7: ₹7,999 a month at 0% commission, or ₹24,999 a year plus 5% per sale, plus GST.
 
 **I run a coaching with 4 teachers. Which AllCoaching plan do I need for 5 logins?**
 
-Starter monthly at ₹3,999 a month with 0% commission has 5 team seats, which covers you and 4 teachers. Pro yearly at ₹24,999 a year plus 5% per sale also has 5 seats and includes your own iOS app after 30 days. Prices exclude 18% GST.
+Growth has 5 team seats, which covers you and 4 teachers: ₹5,999 a month with 0% commission, or ₹12,999 a year plus 7.5% per sale. Both include your own iOS app after 30 days on the plan. Prices exclude 18% GST.
 
 **Can a teacher with an Editor login see other teachers' courses and tests?**
 
@@ -298,7 +298,7 @@ Open Team, press Remove next to their name and confirm. They lose access to your
 
 **Mere institute me 8 teachers hain, sabko alag login dena hai par billing nahi dikhani. Kaun sa plan lun?**
 
-Aap aur 8 teachers milakar 9 seats chahiye, to AllCoaching ka Growth monthly plan lijiye: ₹5,999 a month plus GST, 0% commission, 10 team seats. Har teacher ko Editor role dijiye. Editor courses, videos, PDFs aur tests bana sakta hai, par plan, billing aur payouts sirf Owner ko dikhte hain.
+Aap aur 8 teachers milakar 9 seats chahiye. AllCoaching ka sabse bada plan, Pro, 7 team seats deta hai (aap shamil), isliye sign up se pehle AllCoaching se baat kijiye: contact@allcoaching.in. Ya logins kam kijiye: jo teacher sirf class leta hai use login ki zarurat nahi, ek coordinator unke liye upload kar sakta hai. Har teacher ko Editor role dijiye. Editor courses, videos, PDFs aur tests bana sakta hai, par plan, billing aur payouts sirf Owner ko dikhte hain.
 
 **Kya main ek hi login sab teachers ko de sakta hoon?**
 

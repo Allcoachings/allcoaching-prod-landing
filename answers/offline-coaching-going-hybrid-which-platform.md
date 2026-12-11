@@ -12,7 +12,7 @@ Pick **Yearly Growth** ₹12,999 a year + 7.5% per sale
 
 Cost at ₹3.6 lakh of sales **About ₹39,999 a year** Illustrative, before GST
 
-Team **3 logins** You plus 2 teachers
+Team **5 logins** You plus up to 4 teachers
 
 Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway charges are separate. Sales figures marked illustrative are examples, not a promise.
 
@@ -29,7 +29,7 @@ Batches with attendance: marked from time in the live class, or by hand, with a 
 1. **Your students are already a list** Bulk-import them from Excel or a Google Sheet, put them in batches, and give each batch its timetable, live classes and recorded lectures.
 2. **Live classes three ways** The built-in classroom (10 hours a month on yearly Growth), plus unlimited live classes on YouTube Live or Zoom on every plan. Recordings become lessons in the course.
 3. **Attendance you can trust** Mark students present, late or absent, or let the studio mark them from time spent in the live class. Download the register as CSV.
-4. **Three teachers, three logins** Yearly Growth has 3 team seats, including yours. Need more? Monthly Starter has 5 and monthly Growth has 10.
+4. **A login for every teacher** Yearly Growth has 5 team seats, including yours, so you and up to four teachers each get your own login. Students never use a seat.
 
 ## The maths for an online batch
 
@@ -86,4 +86,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 4 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
