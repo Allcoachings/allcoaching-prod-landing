@@ -249,7 +249,7 @@ body.xpage{background:var(--x-bg)}
 .xsafe p{margin-top:6px}
 
 /* light sheet that carries the existing pricing + FAQ */
-.xlight{position:relative;z-index:3;margin-top:-48px;border-radius:48px 48px 0 0;background:#fff;color:var(--ink,#14161F);overflow:hidden}
+.xlight{position:relative;z-index:3;margin-top:-48px;border-radius:48px 48px 0 0;background:#fff;color:var(--ink,#14161F);overflow:hidden;overflow:clip}
 .xlight .promise{padding-top:110px}
 
 /* final: video + 01/02/03 */
@@ -588,7 +588,10 @@ footer.xft,.xft{background:#111!important;background-image:none!important;margin
 .sp-list svg{flex:none;width:16px;height:16px;margin-top:1px;border-radius:50%;background:var(--sp-acc);fill:none;stroke:#fff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;padding:2px}
 .sp-fine{margin:0;max-width:86ch;text-align:center;font-size:13px;line-height:1.6;color:var(--sp-ink3)}
 .sp-cmp{align-items:stretch}.sp-cmp .sp-switch{align-self:center}
-.sp-table{background:#fff;border:1px solid var(--sp-line);border-radius:20px;overflow:hidden}
+.sp-table{background:#fff;border:1px solid var(--sp-line);border-radius:20px;overflow:hidden;overflow:clip}
+/* overflow:hidden on .sp-table or .xlight makes it the sticky container, which pushed the header 72px down
+   inside the table, over the Price row (fixed 2026-12-11). clip keeps the rounded corners without that. */
+@supports not (overflow:clip){.sp-thead{position:static}}
 .sp-thead,.sp-tr{display:grid;grid-template-columns:minmax(200px,1.4fr) repeat(3,minmax(0,1fr));align-items:center}
 .sp-thead{position:sticky;top:72px;z-index:4;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--sp-line);padding:16px 22px}
 .sp-th{text-align:center}.sp-th b{display:block;font-size:17px;font-weight:700}.sp-th span{font-size:13px;color:var(--sp-ink3)}
