@@ -242,7 +242,7 @@ DRM protected Extendable storage
 
 Yearly plans: one payment a year, plus a platform fee of 10%, 7.5% or 5% + GST only when a student pays you. Monthly plans: 0% commission, paid by autopay, stop any month. Prices exclude GST. Payment-gateway charges are separate. No sales limit and no setup fee on any plan. The Classic theme is free on every plan; premium themes are ₹10,000 each, one-time. Every plan starts with a 7-day free trial, no card needed.
 
-[Download the AllCoaching brochure (PDF, 2 MB)](https://allcoaching.in/brochure.pdf): every feature, plan and price in one file you can keep or share.
+[Download the AllCoaching brochure (PDF, 3 MB)](https://allcoaching.in/brochure.pdf): every feature, plan and price in one file you can keep or share.
 
 [Compare every detail](https://allcoaching.in/pricing#compare) · [Find the plan for your sales](https://allcoaching.in/pricing#finder)
 
