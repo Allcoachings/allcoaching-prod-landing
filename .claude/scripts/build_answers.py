@@ -80,7 +80,7 @@ def head(title, desc, url, kw, img, img_alt, schema, ogtype='article', extra='')
   <link rel="stylesheet" href="/blog-v3.css?v=20261204" />
   <link rel="stylesheet" href="/answers.css?v={CSSV}" />
 {schema}
-<script src="/assets/attribution.js?v=4" defer></script>
+<script src="/assets/attribution.js?v=5" defer></script>
 </head>
 '''
 

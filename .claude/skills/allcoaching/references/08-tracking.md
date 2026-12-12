@@ -39,7 +39,7 @@ Values: send ex-GST `value` and a separate `tax`. Dedup Meta browser/CAPI on `ev
 - **P8:** GA4 scroll at 50/90 only; limit the click tag.
 - **Re-checked 5 Dec 2026 (read-only, ads plan):** P1 still open — the educator dataset still receives events from learn.allcoaching.in, educator academy subdomains/own domains and 680 from localhost; all 10 site-attributed Purchases in 28 days came from student sites, so Purchase cannot be used to optimise or exclude until P1 + the allow-list are done. Lead (182) and StartTrial (79) come only from studio.allcoaching.in and are clean. The "Website visitors" custom audience matches every URL on every host (rebuild it limited to `https://allcoaching.in/`); the "Purchasers" audiences hold students. No Meta campaign is running (last 10 archived); account 1207377554478712 is disabled.
 - **track.js is not loaded on any page** (5 Dec 2026), so `view_pricing`, `cta_signup_click` and `contact_click` never fire; `/` and `/pricing` carry `data-track="join"` with no sender (only `/start` sends). Developer decision.
-- **attribution.js on every page (5 Dec 2026, owner):** the v3 blog builder and the answers builder now add `/assets/attribution.js?v=4` to every page they build; the 163 blog and /answers/ pages that lacked it were swept.
+- **attribution.js on every page (5 Dec 2026, owner):** the v3 blog builder and the answers builder now add `/assets/attribution.js?v=5` to every page they build; the 163 blog and /answers/ pages that lacked it were swept.
 - **10 Dec 2026 (owner: "Karo tum step by step fix"):**
   - Dataset read, Dec 2–9 (pixel + CAPI with 100% dedup, so halve the raw counts): about 20 unique Lead and 7 StartTrial a week, all from studio.allcoaching.in; 0 educator Purchases. Every Purchase since 13 Nov came from student sites (skeducationpoint.allcoaching.in, learn.allcoaching.in). PageViews also came from academy hosts and localhost (24 on 9 Dec, from local previews of this repo, whose GTM loader has no localhost guard).
   - GTM-T3KFKD3G **version 51** (published 10 Dec 2026): new trigger "Block - not AllCoaching host (localhost, academies)" (Custom Event `.*`, Page Hostname does not match RegEx, ignore case, `^(www\.|studio\.)?allcoaching\.in$`) added as an exception on all 9 Meta tags, the 4 Google Ads conversion tags and the 5 X tags (Page View, Purchase, Sign Up, Checkout start, base setup). Capture X twclid left alone: it only writes a cookie on .allcoaching.in. Checked live: gtm.js serves v51 with the regex, and the Meta pixel still initialises on allcoaching.in/pricing. Any new ad tag must get the same exception.
@@ -53,6 +53,6 @@ PageView 17,164 · InitiateCheckout 532 · ViewContent 121 · CTAClick 35 · Com
 ## Checklist for any new page, landing page or funnel step
 1. GTM-T3KFKD3G present (via the delayed loader) and no hard-coded pixels.
 2. CTAs carry `data-checkout` / tracked attributes; events match the contract names exactly.
-3. UTMs preserved into checkout (`ac_attribution`); `/assets/attribution.js?v=4` loaded in the head.
+3. UTMs preserved into checkout (`ac_attribution`); `/assets/attribution.js?v=5` loaded in the head.
 4. Test in GTM Preview + Meta Test Events with a test code; nothing to production.
 5. Document new events in the developer brief.
