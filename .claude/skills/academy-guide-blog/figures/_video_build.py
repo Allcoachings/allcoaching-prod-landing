@@ -97,10 +97,11 @@ F['storage-maths'] = {"name": "storage-maths", "h": 484, "glows": [[50, 50, 0.16
 
 # storage usage
 F['storage-usage'] = {"name": "storage-usage", "h": 340, "glows": [[55, 50, 0.2, 500]], "layers": [
-    {"type": "window", "src": "studio/plan-usage", "crop": [440, 478, 530, 178], "x": 24, "y": 40, "w": 430},
-    {"type": "window", "src": "studio/plan-usage", "crop": [1220, 532, 262, 120], "chrome": False, "x": 330, "y": 176, "w": 256, "z": 2},
-    {"type": "pill", "text": "Extend storage on any plan", "x": 40, "y": 262, "tone": "blue", "icon": "check", "z": 3},
-    {"type": "pill", "text": "Streaming, counted monthly", "x": 360, "y": 138, "icon": "check", "z": 3}]}
+    # crop stops after the Storage tile: the next tile (Team seats, sample 2 / 3) is left out
+    {"type": "window", "src": "studio/plan-usage", "crop": [440, 478, 272, 178], "x": 30, "y": 34, "w": 300},
+    {"type": "window", "src": "studio/plan-usage", "crop": [1220, 532, 262, 120], "chrome": False, "x": 296, "y": 150, "w": 290, "z": 2},
+    {"type": "pill", "text": "Extend storage on any plan", "x": 44, "y": 282, "tone": "blue", "icon": "check", "z": 3},
+    {"type": "pill", "text": "Streaming, counted monthly", "x": 356, "y": 108, "icon": "check", "z": 3}]}
 
 # plan pick
 rows = [("Under 500 GB, sales under about ₹20,000 a month", "Starter yearly", "512 GB · ₹6,999 a year + 10%"),
