@@ -14,6 +14,10 @@
      sign-up.
    - v3: WhatsApp buttons pre-fill "… (Ref: AC-<ID>)", so a WhatsApp lead is
      joined to the pages it read.
+   - v4 (12-Dec-26): Microsoft Clarity (loaded by GTM) is told the visitor id,
+     and the page's Clarity project / user / session ids go to the CRM as a
+     second beacon (`kind: "replay"`), so each page view on a lead opens its
+     screen recording. Only those ids are sent.
    - Sets `_fbc` (Meta click ID format) when an fbclid arrives, so the studio
      and the Conversions API can send it even before the pixel loads.
    - Appends the last-touch params to every studio.allcoaching.in link.
@@ -92,6 +96,24 @@
     var body = JSON.stringify(view);
     if (navigator.sendBeacon) navigator.sendBeacon(VISIT_URL, new Blob([body], { type: 'text/plain' }));
     else fetch(VISIT_URL, { method: 'POST', body: body, mode: 'no-cors', keepalive: true });
+  } catch (e) {}
+
+  // Microsoft Clarity. The stub queues calls until GTM loads Clarity (the same
+  // stub Clarity's own snippet uses, so neither replaces the other).
+  try {
+    var clarity = window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    clarity('identify', store.vid, undefined, undefined, 'AC-' + store.vid.toUpperCase());
+    clarity('set', 'ac_vid', store.vid);
+    var pageUrl = location.href.slice(0, 500);
+    clarity('metadata', function (m) {
+      try {
+        if (!m || !m.projectId || !m.userId || !m.sessionId) return;
+        var rb = JSON.stringify({ kind: 'replay', vid: store.vid, url: pageUrl,
+          clarity: [m.projectId, m.userId, m.sessionId].join('/') });
+        if (navigator.sendBeacon) navigator.sendBeacon(VISIT_URL, new Blob([rb], { type: 'text/plain' }));
+        else fetch(VISIT_URL, { method: 'POST', body: rb, mode: 'no-cors', keepalive: true });
+      } catch (e) {}
+    }, false);
   } catch (e) {}
 
   var last = store.last || {};
