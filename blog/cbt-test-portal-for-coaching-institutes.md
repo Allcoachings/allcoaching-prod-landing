@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/cbt-test-portal-for-coaching-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 10 Dec 2026 · 26 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 23 Dec 2026 · 26 min read
 
 **On this page**
 
@@ -153,7 +153,7 @@ Teaching nursing aspirants? See [how to build a NORCET test series on your own a
 
 In the AllCoaching studio you open Content, then Test series, upload your question paper as a Word or CSV file, set the time, marks and negative marking, and publish the test inside a course; every attempt is then scored automatically and each student gets a rank and percentile on the leaderboard. The screens below are the real ones, with sample data.
 
-The whole flow, from a new test to a published one, is in this short video:
+For the short version with plan prices, see our [online exam software for coaching institutes](https://allcoaching.in/features/test-series) page. The whole flow, from a new test to a published one, is in this short video:
 
 Creating a test series in the AllCoaching studio (Hindi, with an English audio track).
 

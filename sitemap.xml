@@ -156,7 +156,7 @@
   </url>
   <url>
     <loc>https://allcoaching.in/features/test-series</loc>
-    <lastmod>2026-11-25T12:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T16:30:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -501,7 +501,7 @@
   </url>
   <url>
     <loc>https://allcoaching.in/blog/youtube-live-vs-zoom-for-teachers</loc>
-    <lastmod>2026-12-05T09:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T16:30:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://allcoaching.in/blog/youtube-live-vs-zoom-for-teachers" />
@@ -545,7 +545,7 @@
   </url>
   <url>
     <loc>https://allcoaching.in/blog/cbt-test-portal-for-coaching-institutes</loc>
-    <lastmod>2026-12-05T09:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T16:30:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://allcoaching.in/blog/cbt-test-portal-for-coaching-institutes" />
@@ -745,13 +745,24 @@
   </url>
   <url>
     <loc>https://allcoaching.in/blog/german-language-classes-online-own-app</loc>
-    <lastmod>2026-10-24T09:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T16:30:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://allcoaching.in/blog/german-language-classes-online-own-app" />
     <image:image>
       <image:loc>https://allcoaching.in/assets/blog/german-language-classes-online-own-app/cover.webp</image:loc>
       <image:title>Teach German Online: Goethe A1 to B1 Batches on Your Own App</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://allcoaching.in/blog/chess-coach-online-classes-own-app</loc>
+    <lastmod>2026-12-23T16:30:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://allcoaching.in/blog/chess-coach-online-classes-own-app" />
+    <image:image>
+      <image:loc>https://allcoaching.in/assets/blog/chess-coach-online-classes-own-app/cover.webp</image:loc>
+      <image:title>Online Chess Classes: Run Kids&#x27; Batches on Your Own App</image:title>
     </image:image>
   </url>
   <url>
@@ -2180,7 +2191,7 @@
   </url>
   <url>
     <loc>https://allcoaching.in/blogs/hinglish/online-tuition-class-kaise-shuru-kare-aur-paise-kamaye</loc>
-    <lastmod>2026-12-05T09:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T16:30:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="hi-Latn" href="https://allcoaching.in/blogs/hinglish/online-tuition-class-kaise-shuru-kare-aur-paise-kamaye" />
@@ -2220,7 +2231,7 @@
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://allcoaching.in/blog/classplus-alternative-for-coaching-institutes" />
     <image:image>
       <image:loc>https://allcoaching.in/assets/blog/classplus-ka-best-alternative-kaunsa-hai/cover.webp?v=20261204</image:loc>
-      <image:title>Classplus Ka Best Alternative Kaunsa Hai? 6 Options (2026)</image:title>
+      <image:title>Online Tuition Kaise Padhaye (ऑनलाइन ट्यूशन): 7 Steps, Fees</image:title>
     </image:image>
   </url>
   <url>

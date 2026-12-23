@@ -14,6 +14,16 @@ Newest first
 
 Sell courses · 2026
 
+### Online Chess Classes: Run Kids' Batches on Your Own App
+
+Chess coach with kids' batches on Zoom and fees on WhatsApp? How to run levels, puzzles, attendance and parent payments on your own app, and which plan fits.
+
+By Amit Ratan 13 min read
+
+Read guide
+
+Sell courses · 2026
+
 ### Teach German Online: Goethe A1 to B1 Batches on Your Own App
 
 Teach German to students and nurses headed for Germany and want your own app? The official Goethe A1 and B1 exam format, how to run batches and practice, and which plan fits.

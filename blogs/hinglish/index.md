@@ -270,9 +270,9 @@ Read guide
 
 Beginner Roadmap · 2026
 
-### Online Tuition Kaise Padhaye | ऑनलाइन ट्यूशन कैसे पढ़ाएं
+### Online Tuition Kaise Padhaye (ऑनलाइन ट्यूशन): 7 Steps, Fees
 
-Online tuition kaise padhaye aur ghar se kaise start kare? ऑनलाइन ट्यूशन का 2026 roadmap: setup, fees, pehle 10 paying students aur pehli kamai.
+Ghar baithe online tuition kaise padhaye: ek subject chuniye, phone se Zoom ya YouTube par live class lijiye, free demo dijiye, fees UPI se. 7 steps aur fees ki range.
 
 By Amit Ratan 18 min read
 

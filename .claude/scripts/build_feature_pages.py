@@ -69,7 +69,7 @@ def check(d):
     if d['group'] not in dict(GROUPS): errs.append('bad group')
     for ep in d['eps']:
         if ep not in EPS: errs.append('bad ep ' + ep)
-    if len(d['sections']) != 3: errs.append('%d sections' % len(d['sections']))
+    if not 3 <= len(d['sections']) <= 5: errs.append('%d sections' % len(d['sections']))
     for s in d['sections']:
         if not os.path.exists(s['img'].lstrip('/')): errs.append('missing img ' + s['img'])
         if s.get('phone') and not os.path.exists(s['phone'].lstrip('/')): errs.append('missing phone ' + s['phone'])
@@ -159,6 +159,29 @@ def sections(p):
     return '\n'.join(out)
 
 
+BLOCK_CSS = """<style>
+.xf-block{max-width:920px;margin:0 auto}
+.xf-block h2{margin-top:14px}
+.xf-block p{margin-top:18px;font-size:18px;line-height:1.65;color:#4A5063}
+.xf-block a:not(.xbtn){color:#1A2FD9;text-decoration:underline;text-underline-offset:3px}
+.xf-block b,.xf-block strong{color:#14161F;font-weight:600}
+.xf-tw{margin-top:32px;overflow-x:auto;border:1px solid #E6E8F0;border-radius:18px}
+.xf-tw table{width:100%;min-width:600px;border-collapse:collapse;font-size:16px;line-height:1.5;color:#2A2E3D}
+.xf-tw th,.xf-tw td{padding:15px 18px;text-align:left;vertical-align:top;border-bottom:1px solid #E6E8F0}
+.xf-tw thead th{background:#F6F8FC;font-weight:600;color:#14161F}
+.xf-tw tbody th{font-weight:600;color:#14161F}
+.xf-tw tbody tr:last-child th,.xf-tw tbody tr:last-child td{border-bottom:0}
+.xf-tw.two table{min-width:0}.xf-tw.two th{width:50%}
+.xf-block .xf-cap{font-size:14px;color:#6B7180}
+</style>"""
+
+
+def blocks(p, place):
+    """Optional long-form blocks: [{place: lead|after, id, eyebrow, h2, html}]. html is trusted, hand-written."""
+    return '\n'.join('<section class="xf-sec" id="%s">\n  <div class="xw"><div class="xf-block">\n    <div class="xf-eye">%s</div>\n    <h2>%s</h2>\n    %s\n  </div></div>\n</section>' % (
+        e(b['id']), e(b['eyebrow']), h2(b['h2']), b['html']) for b in p.get('blocks', []) if b['place'] == place)
+
+
 def steps(p):
     lis = ''.join('<li><b>%s</b><span>%s</span></li>' % (e(s['t']), e(s['d'])) for s in p['steps'])
     return f'''<section class="xf-sec" id="how">
@@ -212,7 +235,7 @@ def ld_for(p):
     url = '%s/features/%s' % (SITE, p['slug'])
     objs = [
         {'@context': 'https://schema.org', '@type': 'WebPage', '@id': url + '#page', 'name': p['title'], 'description': p['description'], 'url': url,
-         'inLanguage': 'en-IN', 'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website'}, 'dateModified': TODAY,
+         'inLanguage': 'en-IN', 'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website'}, 'dateModified': p.get('modified', TODAY),
          'about': {'@type': 'SoftwareApplication', '@id': SITE + '/#studio'},
          'primaryImageOfPage': SITE + '/assets/x/tut/%s.webp' % p['eps'][0]},
         {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
@@ -232,7 +255,7 @@ def ld_for(p):
     return objs
 
 
-def shell_page(title, desc, keywords, url, image, image_alt, ld, main):
+def shell_page(title, desc, keywords, url, image, image_alt, ld, main, modified=TODAY):
     s = open('vs/index.html', encoding='utf-8').read()
     head, body = s[:s.index('</head>')], s[s.index('</head>'):]
     sub = lambda pat, rep, txt: re.sub(pat, lambda m: rep, txt, count=1)
@@ -241,7 +264,7 @@ def shell_page(title, desc, keywords, url, image, image_alt, ld, main):
     head = sub(r'<meta name="keywords" content="[^"]*"\s*/>', '<meta name="keywords" content="%s" />' % e(keywords), head)
     head = sub(r'<link rel="canonical" href="[^"]*"\s*/>', '<link rel="canonical" href="%s" />' % url, head)
     for k, v in [('og:title', title), ('og:description', desc), ('og:url', url), ('og:image', image), ('og:image:alt', image_alt),
-                 ('og:updated_time', TODAY + 'T12:00:00+05:30'), ('article:modified_time', TODAY)]:
+                 ('og:updated_time', modified + 'T12:00:00+05:30'), ('article:modified_time', modified)]:
         head = sub(r'<meta property="%s" content="[^"]*"\s*/>' % re.escape(k), '<meta property="%s" content="%s" />' % (k, e(v)), head)
     for k, v in [('twitter:title', title), ('twitter:description', desc), ('twitter:image', image), ('twitter:image:alt', image_alt)]:
         head = sub(r'<meta name="%s" content="[^"]*"\s*/>' % re.escape(k), '<meta name="%s" content="%s" />' % (k, e(v)), head)
@@ -255,11 +278,14 @@ def shell_page(title, desc, keywords, url, image, image_alt, ld, main):
 
 
 def build_page(p, pages):
-    main = '\n'.join([hero(p), '<div class="xlight xf">', sections(p), steps(p), faq(p), related(p, pages), '</div>',
+    parts = [hero(p), '<div class="xlight xf">', blocks(p, 'lead'), sections(p), steps(p), blocks(p, 'after'), faq(p), related(p, pages), '</div>']
+    if p.get('blocks'):
+        parts.insert(0, BLOCK_CSS)
+    main = '\n'.join([x for x in parts if x] + [
                       final('%s, <b>free for 7 days.</b>' % e(p['nav']), 'Set it up in your own studio, under your own brand. No card, no developer, no sales call.')])
     url = '%s/features/%s' % (SITE, p['slug'])
     return shell_page(p['title'], p['description'], p.get('keywords', ''), url, SITE + '/assets/x/tut/%s.webp' % p['eps'][0],
-                      'AllCoaching studio tutorial: ' + EPS[p['eps'][0]][1], jsonld(ld_for(p)), main)
+                      'AllCoaching studio tutorial: ' + EPS[p['eps'][0]][1], jsonld(ld_for(p)), main, p.get('modified', TODAY))
 
 
 def everything_html():
@@ -346,6 +372,11 @@ if __name__ == '__main__':
     if '--check' in sys.argv or bad:
         print('checked', len(pages), 'pages', 'with errors' if bad else 'ok')
         sys.exit(1 if bad else 0)
+    if '--only' in sys.argv:  # one page: python build_feature_pages.py --only test-series
+        slug = sys.argv[sys.argv.index('--only') + 1]
+        out = build_page(pages[slug], pages).replace('href="/vs/index.md"', 'href="/features/%s.md"' % slug)
+        open('features/%s.html' % slug, 'w', encoding='utf-8', newline='').write(out)
+        print('built', slug); sys.exit(0)
     if '--hub' in sys.argv:  # only the hub: leaves the 14 feature pages untouched
         open('features/index.html', 'w', encoding='utf-8', newline='').write(build_hub(pages))
         print('built hub'); sys.exit(0)

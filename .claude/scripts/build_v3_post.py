@@ -216,7 +216,7 @@ def build(cpath):
                 "offers": {"@type": "AggregateOffer", "priceCurrency": "INR", "lowPrice": "3999", "highPrice": "24999", "offerCount": "6",
                            "description": "7-day free trial with no card needed. Monthly plans at 0% commission: Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month. Yearly plans: Starter ₹6,999 (10% per sale), Growth ₹12,999 (7.5%), Pro ₹24,999 (5%). Prices excl. GST; no sales limit."},
                 "featureList": ["Academy website on your own connected domain", "Own white-label Android app (iOS app on Growth and Pro, after 30 days)", "0% commission on every monthly plan, from ₹3,999 a month", "Unlimited live classes via YouTube Live or Zoom, plus built-in live classroom hours",
-                                "Unlimited videos via YouTube", "Courses, PDF notes and test series", "UPI and card checkout with automatic Razorpay payouts",
+                                "Unlimited videos via YouTube", "Courses, PDF notes and test series", "UPI and card checkout, payments straight into your own Razorpay",
                                 "Meta Pixel and Google Tag Manager", "Free customizable themes and templates", "Student data export"],
                 "provider": {"@id": "https://allcoaching.in/#organization"}, "countriesSupported": "IN"}
 
