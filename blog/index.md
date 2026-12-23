@@ -380,6 +380,16 @@ By Amit Ratan 21 min read
 
 Read guide
 
+Sell courses · 2026
+
+### Online Chess Classes: Run Kids' Batches on Your Own App
+
+Chess coach with kids' batches on Zoom and fees on WhatsApp? How to run levels, puzzles, attendance and parent payments on your own app, and which plan fits.
+
+By Amit Ratan 13 min read
+
+Read guide
+
 Marketing · 2026
 
 ### Online Academy SEO: The Beginner's Guide for Educators

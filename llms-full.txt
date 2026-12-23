@@ -14,6 +14,386 @@ See also: https://allcoaching.in/llms.txt (summary index) and https://allcoachin
 
 ---
 
+# Online Chess Classes: Run Kids' Batches on Your Own App
+
+**Source:** https://allcoaching.in/blog/chess-coach-online-classes-own-app  
+**Published:** 2026-12-23T09:00:00+05:30  
+**Updated:** 2026-12-23T09:00:00+05:30  
+**Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
+
+**Summary:** Chess coach with kids' batches on Zoom and fees on WhatsApp? How to run levels, puzzles, attendance and parent payments on your own app, and which plan fits.
+
+Amit RatanUpdated 23 Dec 2026 · 13 min read
+
+
+On this page
+
+
+Start your online academy today. 7 days free.
+
+Start free trial
+
+
+For a chess coach with one to five online batches of children who wants the classes, recordings, puzzles, attendance and fees under their own name, AllCoaching fits: your own website and Android app, live classes on Zoom or the built-in room, and automatic fee reminders to parents. Yearly Starter is ₹6,999 a year + 10% per sale, and monthly Starter is ₹3,999 a month with 0% commission, both + 18% GST. The 7-day free trial needs no card.
+
+One thing to know first: AllCoaching has no interactive chessboard. You keep using the board software you teach on and share that screen in class, and you add puzzles as diagram images. If you want students to move pieces inside the same app, keep a chess site for play and use AllCoaching for everything around the lesson.
+
+
+
+
+
+
+## Key takeaways
+
+
+- The setup: one batch per level, live on Zoom or the built-in room, with the recording, notes and a puzzle test after each class.
+
+- The board stays separate: share your usual chess software on screen. AllCoaching does not have a playable board or game analysis.
+
+- Puzzles as tests: multiple-choice questions with the position as an image, a timer and your explanation.
+
+- Parents pay, children learn: fees by UPI or card, automatic fee reminders, and access that ends when a fee is not paid.
+
+- First FIDE rating: at least 5 games against rated opponents, and a rating of at least 1400.
+
+- Plan by monthly fees: under about ₹20,000, yearly Starter; about ₹20,000 to ₹39,000, yearly Growth; above that, monthly Starter with 0% commission.
+
+- Not for you if you want a platform that finds students for you or a board inside the app.
+
+
+
+
+
+
+
+## What does a chess coach need to run online classes?
+
+
+You need two things: a board to teach on, and a place to run the academy. The board is the chess software you already know. The academy is the timetable, the class links, the recordings, the puzzles, the attendance and the fees.
+
+JobWhere it happens
+
+Showing moves and positionsYour chess software, shared on screen in the live class
+Students playing each otherA chess playing site, or over the board
+Live class and its recordingAllCoaching: Zoom, YouTube Live or the built-in room
+Batch timetable and attendanceAllCoaching
+Homework puzzles and notesAllCoaching: tests with diagram images, and PDF worksheets
+Fees, reminders and accessAllCoaching: UPI or card, into your own Razorpay
+
+AllCoaching does not have a playable chessboard, game analysis or pairing for tournaments.
+
+For children, choose a two-way class. Zoom or the built-in room lets a child answer aloud; YouTube Live suits an open lecture for many viewers. Our comparison of YouTube Live and Zoom for teachers covers the difference.
+
+
+
+
+
+
+## How should I divide chess batches by level?
+
+
+Divide by what a child can already do, not by age. A seven-year-old who plays tournaments and a twelve-year-old who learned the moves last week cannot share a class.
+
+BatchThe child canWhat you teachBatch size
+
+BeginnerKnows little or nothing yetPiece moves, check and checkmate, simple mates6 to 8
+IntermediatePlays a full game without helpForks, pins, opening principles, basic endgames8 to 10
+TournamentPlays rated or school eventsCalculation, opening files, reviewing their own games4 to 6
+
+Illustrative levels and batch sizes. Adjust them to your own students.
+
+
+Give each level its own batch with fixed days and times. Studio preview · sample data.
+
+Take attendance in every class. When a parent asks why progress is slow, three missed Saturdays is a clearer answer than an opinion.
+
+
+Attendance for each class, by student. Studio preview · sample data.
+
+
+
+
+
+
+
+## How do I give chess puzzles as homework?
+
+
+Save the position as an image, put it in a multiple-choice question, and offer four candidate moves. The student picks one, the test marks it, and your explanation shows why the other moves fail.
+
+- Set up the position in your chess software and take a clean screenshot of the board.
+
+- Write the question, for example "White to move. Which move wins a piece?"
+
+- Give one right move and three moves a child is likely to consider.
+
+- Add the full line in the explanation, so the child sees the idea.
+
+- Set a time limit. Ten puzzles in fifteen minutes is a fair start for an intermediate batch (illustrative).
+
+
+Set the time, marks and number of attempts for a puzzle test. Studio preview · sample data.
+
+Be clear about the limit. A multiple-choice puzzle shows the child four moves, which is easier than finding the move alone. Use it to check a theme you taught this week. For open-ended calculation, ask students to write the line in a notebook and discuss it in class.
+
+
+
+
+
+
+## Should I sell a recorded chess course as well?
+
+
+Yes, once you have taught the same beginner lessons a few times. The rules, basic mates and opening principles do not change between batches, so record them once and use live time for games and questions.
+
+- For your batches: a child who misses a class watches the lesson before the next one.
+
+- As its own course: parents who are not ready for live classes can begin with a lower-priced recorded course.
+
+- As a free lesson: open one lesson as a demo that parents can watch without logging in.
+
+
+One course per level: videos, worksheets, puzzle tests and live classes in order. Studio preview · sample data.
+
+Videos play in a protected player with the student's name as a watermark. That discourages sharing; it cannot stop someone filming a screen with another phone.
+
+
+
+
+
+
+## How do I handle parents, fees and progress?
+
+
+Treat the parent as the customer and the child as the student. The parent wants to know three things: did my child attend, is my child improving, and when is the fee due.
+
+- Sign up with the parent's mobile number. The login code reaches the parent, and the child uses the app on that phone or on a laptop. A new sign-in ends the previous one, so agree on one main device.
+
+- Set the fee as access for a period. Reminders go out on their own and access ends when the fee is not paid, so you do not have to send the awkward message yourself.
+
+- Share progress in facts. Attendance, puzzle-test scores and one line on what to practise next.
+
+- Give a certificate when a child completes a level. It is a completion certificate from your academy, not a chess title or rating.
+
+
+Progress, classes attended and fees for each student in one list. Studio preview · sample data.
+
+If fees are the part that takes your evenings, read how automatic fee management works for teachers.
+
+
+
+
+
+
+## What should I tell parents about ratings and tournaments?
+
+
+Tell them a rating comes from rated games, not from classes. Under the FIDE rules in force since 1 March 2024, a new player's rating is published once it is based on at least 5 games against rated opponents, and those games can come from more than one tournament. The rating must be at least 1400.1
+
+For national age-group events, the paperwork matters as much as the preparation. The All India Chess Federation (AICF) circular for the National Under-11 Championship 2026 shows what parents should expect:2
+
+PointNational Under-11, 2026
+
+Age limitBorn on or after 1 January 2015
+Age proofA birth certificate registered within one year of birth; school certificates are not accepted
+RegistrationThe player must be registered with AICF for 2026-27
+EntryThrough the state association: ₹1,250 ordinary entry, ₹6,250 special entry
+Time control90 minutes, with 30 seconds added per move from move one
+
+Source: AICF circular, 39th National Under-11 Open and Girls Chess Championships 2026, read 23 Dec 2026. Each event has its own circular.
+
+Put this in a one-page PDF for your tournament batch. It answers the question before ten parents ask it, and it reminds families to check the birth certificate early.
+
+
+
+
+
+
+## How to move your chess classes to your own app: seven steps
+
+
+Start with one batch you already teach, move it fully, then bring the others.
+
+- Pick one batch to move firstChoose the batch with the most regular parents, and tell them the date you will move.
+
+- Set up your academyStart the 7-day free trial, add your academy name, logo and colours, and connect your domain.
+
+- Create the batch and timetableAdd the level, class days and times, and connect Zoom or choose the built-in room.
+
+- Add the first month of materialUpload two or three recorded lessons, a PDF worksheet and one puzzle test with diagram images.
+
+- Set the fee and connect RazorpaySet the price and access period, and connect your own Razorpay so parents can pay by UPI or card.
+
+- Bring the parents inAdd the current students by bulk import or by hand, send parents the link, and run one class on the new setup before you stop the old one.
+
+- Publish your app and open the next batchPublish the Android app on your own Play Console account, share a free demo lesson, and move the remaining batches.
+
+
+
+
+
+
+
+
+## What does it cost at my batch size?
+
+
+A small coach usually pays least on yearly Starter; a full schedule usually pays least on monthly Starter with 0% commission. Two worked examples:
+
+Your batchesFees in a yearYearly Starter costsMonthly Starter costs
+
+1 batch of 8 children at ₹1,500 a month₹1,44,000₹6,999 + ₹14,400 = ₹21,399₹3,999 × 12 = ₹47,988
+3 batches of 10 children at ₹2,000 a month₹7,20,000₹6,999 + ₹72,000 = ₹78,999₹3,999 × 12 = ₹47,988
+
+Illustrative fees and batch sizes, if every student pays for all 12 months. Before 18% GST and payment-gateway charges.
+
+To set the fee itself, use our guide to pricing an online course in India.
+
+
+
+
+
+
+## Which option fits you: platform and plan for chess coaches
+
+
+Find your situation. The plan depends on your monthly fees, your team and whether you need an iOS app.
+
+Your situationWhat fitsWhy
+
+Two or three private studentsZoom, a chess site and UPIA platform adds cost before it saves you time
+Solo coach, one or two batches, fees under about ₹20,000 a monthAllCoaching yearly Starter, ₹6,999 a year + 10% per saleLowest fixed cost while fees are small
+Several batches, fees about ₹20,000 to ₹39,000 a monthAllCoaching yearly Growth, ₹12,999 a year + 7.5% per saleLower fee per sale and more team seats
+Full schedule, fees above about ₹39,000 a month, Android is enoughAllCoaching monthly Starter, ₹3,999 a month, 0% commissionNo fee per sale
+Many parents use iPhonesAllCoaching Growth or ProiOS app on Growth and Pro, after 30 days on the plan
+You want pieces to move inside the lesson appA dedicated chess teaching tool, with or without your own academy beside itAllCoaching has no interactive board
+You want the platform to bring studentsA tutoring marketplaceAllCoaching does not promise students
+
+Approximate, before 18% GST and payment-gateway charges. Illustrative thresholds from AllCoaching's published plan comparison.
+
+
+
+
+
+
+## Where AllCoaching fits for a chess academy
+
+
+AllCoaching gives you your own chess academy: a website on your domain, your own Android app, batches with a timetable and attendance, live classes, recorded lessons, PDF worksheets, puzzle tests, certificates and fee collection. You set it up yourself, without a developer.
+
+The app is published on your own Play Console account, so the app, the domain and the student list stay yours. Other coaches can have their own logins as Owner, Editor or Analyst. Payments go straight into your own Razorpay, with instant settlement available.
+
+
+Your own Android app, published on your own Play Console account. Studio preview · sample data.
+
+What it does not do: it has no playable board, no game analysis and no tournament pairing, it does not write puzzles for you, and it does not bring you students.
+
+- Yearly plans (fixed fee, small fee per sale): Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
+
+- Monthly plans (0% commission): Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.
+
+- All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. iOS app on Growth and Pro, after 30 days.
+
+Build your own academy. Try it free for 7 days.
+
+Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).
+
+Start free trialSee plans
+No card needed · Cancel anytime in the trial · Export your data any time
+
+
+
+
+
+Why educators choose AllCoaching
+
+
+
+## Build it yourself. Own it fully.
+
+Many platforms keep the domain, the app account or the student list in their own name. With AllCoaching, you build your academy yourself and everything stays in yours.
+
+
+- No developer, no agencyYou set up your academy yourself in the studio. There is no build to wait for and no one to pay for each change.
+
+- Drag and dropArrange your website pages with a drag-and-drop page builder. Website, app and LMS run from one studio.
+
+- Ready fastSign up, choose a plan, upload your course and connect your domain. You can go live the same day.
+
+- Built like the big platformsYour own website, your own app, test series with rank, live classes and checkout, under your brand.
+
+- ProtectedA DRM-protected video player, each student's name as a watermark, and payments through Razorpay checkout.
+
+- 100% yoursYour brand, your domain, your own Play Console and App Store Connect accounts, your students and your data.
+
+
+Free to leave: export your data any time. If you stop, you get 30 days to export or come back. What happens if you leave
+
+
+
+
+
+## Glossary
+
+
+Batch
+A group of students at one level who learn together on a fixed timetable.
+FIDE
+The International Chess Federation, which publishes the international rating list.
+AICF
+The All India Chess Federation, under which the national championships in India are held.
+Chess rating
+A number that estimates playing strength from results against rated opponents.
+Increment
+Time added to a player's clock with each move, such as 30 seconds per move.
+Puzzle test
+A timed set of positions where the student chooses the best move from the options given.
+
+
+
+
+
+
+## Frequently asked questions
+
+I am a chess coach teaching kids on Zoom. Which app should I use for batches and fees?If you want your own website and Android app with batches, attendance, recordings, puzzle tests and fee reminders, AllCoaching fits. Start on yearly Starter at ₹6,999 a year + 10% per sale while fees are under about ₹20,000 a month. Above about ₹39,000 a month, monthly Starter at ₹3,999 with 0% commission usually costs less. Prices exclude 18% GST.
+
+Does AllCoaching have a chessboard for online classes?No. There is no interactive board, game analysis or tournament pairing. Share your usual chess software on screen in the live class, and add positions as images in puzzle tests and worksheets.
+
+How do I start online chess coaching in India?Start with one level you teach well and one small batch. Fix two class times a week, teach on Zoom with your chess software on screen, give a short puzzle test after each class and take fees by UPI. Move to your own app when links, recordings and fee reminders begin to take your evenings.
+
+How many children should be in one online chess batch?As a working range, 6 to 8 beginners, 8 to 10 intermediate players or 4 to 6 tournament players. These are illustrative sizes; keep a batch small enough that every child answers in every class.
+
+How does a child get a first FIDE rating?By playing rated events. Under the FIDE rules in force since 1 March 2024, a first rating needs at least 5 games against rated opponents, which can be spread over more than one tournament, and the rating must be at least 1400.
+
+Chess classes ki fees parents se time par kaise lun?Fee ko ek period ke access ke roop mein set kijiye. AllCoaching par reminder apne aap jaata hai aur fee na aane par access band ho jaata hai. Parent UPI ya card se pay karte hain aur payment seedha aapke apne Razorpay mein aata hai.
+
+Can I sell a recorded chess course to parents outside my city?Yes. Put the recorded lessons, worksheets and puzzle tests in a course on your own website and app, open one lesson as a free demo, and share the link. Parents anywhere in India can pay by UPI, card or netbanking.
+
+
+
+
+
+
+## Sources
+
+
+- FIDE Handbook, "FIDE Rating Regulations effective from 1 March 2024", articles 7.1.2 and 7.1.4 on the first published rating, handbook.fide.com, checked 23 Dec 2026.
+
+- All India Chess Federation, circular for the 39th National Under-11 Open and Girls Chess Championships 2026: age limit, age proof, entry fee, time control and player registration, aicf.in (PDF), checked 23 Dec 2026.
+
+
+
+
+
+
+
+Amit Ratan
+Founder & CEO, AllCoaching
+Amit builds AllCoaching, the academy platform Indian educators set up themselves: their own website on their own domain, their own app, and the tools to grow it. Tournament facts are from the All India Chess Federation circular for the National Under-11 Championship 2026 and the FIDE Rating Regulations in force from 1 March 2024, both read on 23 Dec 2026. Rules, fees and dates change every season: check aicf.in and fide.com before you tell parents.
+
+---
+
 # Teach German Online: Goethe A1 to B1 Batches on Your Own App
 
 **Source:** https://allcoaching.in/blog/german-language-classes-online-own-app  
@@ -156,7 +536,7 @@ An A1 course: units with grammar videos, worksheets, tests and live classes. Stu
 
 - A free demo lesson: students can watch it without logging in before they join a batch.
 
-The same setup works for Japanese (JLPT), French (DELF) and other languages; take the exam format from the official exam body for each.
+The same setup works for Japanese (JLPT), French (DELF) and other languages; take the exam format from the official exam body for each. Teaching children a skill instead? See running online chess classes on your own app.
 
 
 
@@ -8229,12 +8609,12 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 **Source:** https://allcoaching.in/blog/cbt-test-portal-for-coaching-institutes  
 **Published:** 2026-12-01T09:00:00+05:30  
-**Updated:** 2026-12-10T09:00:00+05:30  
+**Updated:** 2026-12-23T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
 **Summary:** Run a coaching institute with 100 to 300 students? What a CBT test portal must have, how to judge the options, what it costs and which plan fits your situation.
 
-Amit RatanUpdated 10 Dec 2026 · 26 min read
+Amit RatanUpdated 23 Dec 2026 · 26 min read
 
 
 On this page
@@ -8463,7 +8843,7 @@ Teaching nursing aspirants? See how to build a NORCET test series on your own ap
 
 In the AllCoaching studio you open Content, then Test series, upload your question paper as a Word or CSV file, set the time, marks and negative marking, and publish the test inside a course; every attempt is then scored automatically and each student gets a rank and percentile on the leaderboard. The screens below are the real ones, with sample data.
 
-The whole flow, from a new test to a published one, is in this short video:
+For the short version with plan prices, see our online exam software for coaching institutes page. The whole flow, from a new test to a published one, is in this short video:
 
 Creating a test series in the AllCoaching studio (Hindi, with an English audio track).
 
@@ -13609,7 +13989,7 @@ The question we hear most from educators setting up their academy is "YouTube or
 
 ## Audience size: how many students can join each one?
 
-YouTube Live is a broadcast built for large audiences, which is why it suits free public classes and webinars; Zoom's free Basic plan allows 100 participants per meeting, and so does its Pro plan.5 Zoom's pricing page lists 300 participants on its Business plan and mentions a Large Meeting add-on for bigger groups. A guitar or keyboard teacher has its own needs here: see selling music lessons and live classes online.
+YouTube Live is a broadcast built for large audiences, which is why it suits free public classes and webinars; Zoom's free Basic plan allows 100 participants per meeting, and so does its Pro plan.5 Zoom's pricing page lists 300 participants on its Business plan and mentions a Large Meeting add-on for bigger groups. A guitar or keyboard teacher has its own needs here: see selling music lessons and live classes online. A chess coach with children's batches can read running online chess classes on your own app.
 
 Audience also means discovery. A public YouTube live can appear on your channel, in search and in recommendations, so a strong free class can bring students who have never heard of you. A Zoom meeting is invisible to anyone without the link; you bring every participant yourself, usually from a WhatsApp group or Instagram.
 
@@ -52533,16 +52913,16 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 
 ---
 
-# Online Tuition Kaise Padhaye | ऑनलाइन ट्यूशन कैसे पढ़ाएं
+# Online Tuition Kaise Padhaye (ऑनलाइन ट्यूशन): 7 Steps, Fees
 
 **Source:** https://allcoaching.in/blogs/hinglish/online-tuition-class-kaise-shuru-kare-aur-paise-kamaye  
 **Published:** 2026-06-03T09:00:00+05:30  
-**Updated:** 2026-12-05T09:00:00+05:30  
+**Updated:** 2026-12-23T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Online tuition kaise padhaye aur ghar se kaise start kare? ऑनलाइन ट्यूशन का 2026 roadmap: setup, fees, pehle 10 paying students aur pehli kamai.
+**Summary:** Ghar baithe online tuition kaise padhaye: ek subject chuniye, phone se Zoom ya YouTube par live class lijiye, free demo dijiye, fees UPI se. 7 steps aur fees ki range.
 
-Amit RatanUpdated 5 Dec 2026 · 18 min read
+Amit RatanUpdated 23 Dec 2026 · 18 min read
 
 
 On this page
@@ -52553,7 +52933,9 @@ Start your online academy today. 7 days free.
 Start free trial
 
 
-Online tuition shuru karne ke liye ek subject aur class chuniye, phone ya laptop aur internet se live batch chalaiye, pehle 3-5 students apne circle se laaiye, free demo dijiye aur fees UPI se lijiye. Agar aap abhi offline home tuition padhate hain, to apne existing students ko pehla online batch banaiye, aur board classes ke liye live batch ke saath chapter tests aur doubt-solving rakhiye. Paise paanch tarikon se aate hain: monthly batch fee, recorded course, test series, notes PDF aur 1-on-1 mentorship. Jab aap apne naam ka app aur website chahte hain, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru kar sakte hain (GST alag).
+Online tuition padhane ke liye ek subject aur class chuniye, phone ya laptop se Zoom ya YouTube par live class lijiye, pehle 3-5 students apne jaan-pehchaan walon se laaiye, ek free demo class dijiye aur fees UPI se lijiye. Shuru me sirf phone, internet aur ek saaf awaaz wala mic kaafi hai. Beginner ki monthly batch fee aam taur par Rs 300 se 1,500 rehti hai (illustrative), subject aur class ke hisaab se.
+
+Agar aap abhi ghar par home tuition padhate hain, to apne existing students ko hi pehla online batch banaiye, aur live class ke saath chapter tests aur doubt-solving rakhiye. Class lene ka tarika step by step chahiye to mobile se online class kaise le padhiye. Jab apne naam ka app aur website chahiye, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru hota hai (GST alag).
 
 Agar abhi sirf 2-4 bachche padhate hain, to WhatsApp aur UPI kaafi hai, platform ki zaroorat nahi. Aur koi bhi platform students laakar nahi deta; pehle students aapki mehnat se aayenge.
 
@@ -52573,7 +52955,7 @@ Agar abhi sirf 2-4 bachche padhate hain, to WhatsApp aur UPI kaafi hai, platform
 
 - Sabse bada bottleneck students hain, content nahi. Pehle 3-5 students apne circle se, phir free demo, YouTube aur referrals se; AllCoaching marketplace listing ek extra hai, guarantee nahi.
 
-- Educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai. Student ne pay kiya, paisa Razorpay settlement se (aam taur par T+2) aapke bank account me.
+- Educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai. Student ka payment seedha aapke apne Razorpay account me aata hai.
 
 - Home tuition online le jaane par teaching style wahi rehta hai. Badalte hain reach (mohalle se aage), structure (live batch, tests, notes ek jagah) aur fees (pay karte hi access, chasing nahi). Board classes me parents live batch ke saath tests aur doubt-solving ke liye pay karte hain.
 
@@ -52671,7 +53053,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 - Branded studio launch karein (60 sec)studio.allcoaching.in par mobile OTP se apna branded online tuition studio live karein, logo, naam, subject ke saath. No coding, plans ₹3,999/mahina (0% commission) ya ₹6,999/saal + 10% fee per sale se, plus GST.
 - Pehla course ya live batch banayeinEk chhota structured course ya weekly live batch design karein, syllabus, schedule, aur 2-3 sample lessons ke saath, taaki student ko clear pata ho woh kya seekhega.
 - Beginner-friendly pricing set kareinShuru me monthly batch fee (Rs 300-1,500) ya full-course price (Rs 999-4,999) rakhein. Pehle batch ka launch discount initial reviews aur momentum deta hai.
-- Payment aur enrolment on kareinStudio me UPI ya card payment enable karein. Student turant join karta hai; platform fee (agar yearly plan hai) ke baad paisa Razorpay settlement se aapke bank account me aata hai, usually T+2 din me.
+- Payment aur enrolment on kareinStudio me UPI ya card payment enable karein. Student turant join karta hai; platform fee (agar yearly plan hai) ke baad paisa seedha aapke apne Razorpay account me aata hai.
 - Pehle students laayeinApna WhatsApp, family, aur local circle se pehle 3-5 students laayein, aur AllCoaching marketplace listing ko ek extra ki tarah on karein, guarantee nahi.
 - Feedback se improve aur scale kareinPehle batch ke feedback se content sudhaarein, results aur testimonials collect karein, phir test series aur notes add karke per-student earning badhaayein.
 
@@ -52708,7 +53090,7 @@ Haan, agar aap structure aur results dikhayein. Class 10 aur 12 ke parents resul
 Online tuition se paise kamaane ke paanch models hain, aur smart tutor inhe ek ke baad ek stack karta hai. Neeche ki fees sirf illustrative examples hain, research data nahi:
 
 ModelTypical fee (beginner)EffortBest forMonthly live batchRs 300-1,500 / monthHigh (recurring)School subjects, doubt-solvingRecorded courseRs 999-4,999 one-timeLow (build once)Scalable, exam prepTest seriesRs 199-1,499MediumCompetitive examsNotes / PDFsRs 49-499LowQuick add-on income1-on-1 mentorshipRs 500-2,000 / hourHighPremium, serious students
-Sabse scalable model recorded course hai, ek baar banao, baar baar becho. Sabse strong relationship live batch banata hai. Beginner ke liye best combination: ek live batch trust ke liye, plus ek recorded course ya notes scalable income ke liye. AllCoaching par educator monthly plans par 100% aur yearly Starter par 90% revenue rakhta hai, aur payouts Razorpay settlement se usually T+2 din me aate hain.
+Sabse scalable model recorded course hai, ek baar banao, baar baar becho. Sabse strong relationship live batch banata hai. Beginner ke liye best combination: ek live batch trust ke liye, plus ek recorded course ya notes scalable income ke liye. AllCoaching par educator monthly plans par 100% aur yearly Starter par 90% revenue rakhta hai, aur payment seedha aapke apne Razorpay account me aata hai.
 
 
 
@@ -52890,7 +53272,7 @@ Class 10 aur 12 board students ke liye online tuition theek hai?Haan, board clas
 
 Kya WhatsApp ya Zoom kaafi nahi online tuition ke liye?Do-chaar bachchon tak chal jaate hain, par woh business system nahi dete. WhatsApp par fees manual hai aur access control nahi, aur Zoom sirf ek call hai, usme structured batch, recorded lessons, tests ya payment-to-access nahi hota. Apne app par live batch, recorded content, tests aur automatic fees ek jagah rehte hain, isliye students badhne par bhi aap organized rehte hain.
 
-Online tuition se paisa kab tak aana shuru hota hai?Jaise hi pehla student paid batch ya course join karta hai, payment Razorpay settlement se (aam taur par T+2) aapke bank account me aata hai: monthly plans par 100%, yearly Starter par 10% platform fee ke baad 90%. Pehli earning pehle mahine me bhi aa sakti hai. Consistent income usually 2-3 batches ke baad build hoti hai jab reviews aur word-of-mouth chalna shuru karta hai.
+Online tuition se paisa kab tak aana shuru hota hai?Jaise hi pehla student paid batch ya course join karta hai, payment seedha aapke apne Razorpay account me aata hai (instant settlement available): monthly plans par 100%, yearly Starter par 10% platform fee ke baad 90%. Pehli earning pehle mahine me bhi aa sakti hai. Consistent income usually 2-3 batches ke baad build hoti hai jab reviews aur word-of-mouth chalna shuru karta hai.
 
 
 

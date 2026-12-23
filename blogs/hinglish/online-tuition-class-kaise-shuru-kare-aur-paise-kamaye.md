@@ -1,10 +1,10 @@
-# Online Tuition Kaise Padhaye | ऑनलाइन ट्यूशन कैसे पढ़ाएं
+# Online Tuition Kaise Padhaye (ऑनलाइन ट्यूशन): 7 Steps, Fees
 
-> Online tuition kaise padhaye aur ghar se kaise start kare? ऑनलाइन ट्यूशन का 2026 roadmap: setup, fees, pehle 10 paying students aur pehli kamai.
+> Ghar baithe online tuition kaise padhaye: ek subject chuniye, phone se Zoom ya YouTube par live class lijiye, free demo dijiye, fees UPI se. 7 steps aur fees ki range.
 
 Source: https://allcoaching.in/blogs/hinglish/online-tuition-class-kaise-shuru-kare-aur-paise-kamaye · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 23 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -12,7 +12,9 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Online tuition shuru karne ke liye ek subject aur class chuniye, phone ya laptop aur internet se live batch chalaiye, pehle 3-5 students apne circle se laaiye, free demo dijiye aur fees UPI se lijiye. Agar aap abhi offline home tuition padhate hain, to apne existing students ko pehla online batch banaiye, aur board classes ke liye live batch ke saath chapter tests aur doubt-solving rakhiye. Paise paanch tarikon se aate hain: monthly batch fee, recorded course, test series, notes PDF aur 1-on-1 mentorship. Jab aap apne naam ka app aur website chahte hain, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru kar sakte hain (GST alag).
+Online tuition padhane ke liye ek subject aur class chuniye, phone ya laptop se Zoom ya YouTube par live class lijiye, pehle 3-5 students apne jaan-pehchaan walon se laaiye, ek free demo class dijiye aur fees UPI se lijiye. Shuru me sirf phone, internet aur ek saaf awaaz wala mic kaafi hai. Beginner ki monthly batch fee aam taur par Rs 300 se 1,500 rehti hai (illustrative), subject aur class ke hisaab se.
+
+Agar aap abhi ghar par home tuition padhate hain, to apne existing students ko hi pehla online batch banaiye, aur live class ke saath chapter tests aur doubt-solving rakhiye. Class lene ka tarika step by step chahiye to [mobile se online class kaise le](https://allcoaching.in/blogs/hinglish/online-class-kaise-le-mobile-se) padhiye. Jab apne naam ka app aur website chahiye, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru hota hai (GST alag).
 
 Agar abhi sirf 2-4 bachche padhate hain, to WhatsApp aur UPI kaafi hai, platform ki zaroorat nahi. Aur koi bhi platform students laakar nahi deta; pehle students aapki mehnat se aayenge.
 
@@ -22,7 +24,7 @@ Agar abhi sirf 2-4 bachche padhate hain, to WhatsApp aur UPI kaafi hai, platform
 - **Paise kamaane ke 5 models hain:** monthly live batch fee, ek baar wala recorded course, test series, notes PDF, aur premium 1-on-1 mentorship. Beginner ek model se shuru karke baaki add karta hai.
 - **Beginner fees ranges (illustrative):** monthly batch usually Rs 300-1,500, full course Rs 999-4,999, subject aur level par depend. School subjects ki fees competitive exams se kam hoti hai.
 - **Sabse bada bottleneck students hain, content nahi.** Pehle 3-5 students apne circle se, phir free demo, YouTube aur referrals se; AllCoaching marketplace listing ek extra hai, guarantee nahi.
-- **Educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai.** Student ne pay kiya, paisa Razorpay settlement se (aam taur par T+2) aapke bank account me.
+- **Educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai.** Student ka payment seedha aapke apne Razorpay account me aata hai.
 - **Home tuition online le jaane par teaching style wahi rehta hai.** Badalte hain reach (mohalle se aage), structure (live batch, tests, notes ek jagah) aur fees (pay karte hi access, chasing nahi). Board classes me parents live batch ke saath tests aur doubt-solving ke liye pay karte hain.
 - **Consistent income 2-3 batches ke baad build hoti hai** jab reviews aur word-of-mouth chalte hain. Retention (students ka bane rehna) long-term earning ki asli chaabi hai.
 
@@ -84,7 +86,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 2. **Branded studio launch karein (60 sec)** studio.allcoaching.in par mobile OTP se apna branded online tuition studio live karein, logo, naam, subject ke saath. No coding, plans ₹3,999/mahina (0% commission) ya ₹6,999/saal + 10% fee per sale se, plus GST.
 3. **Pehla course ya live batch banayein** Ek chhota structured course ya weekly live batch design karein, syllabus, schedule, aur 2-3 sample lessons ke saath, taaki student ko clear pata ho woh kya seekhega.
 4. **Beginner-friendly pricing set karein** Shuru me monthly batch fee (Rs 300-1,500) ya full-course price (Rs 999-4,999) rakhein. Pehle batch ka launch discount initial reviews aur momentum deta hai.
-5. **Payment aur enrolment on karein** Studio me UPI ya card payment enable karein. Student turant join karta hai; platform fee (agar yearly plan hai) ke baad paisa Razorpay settlement se aapke bank account me aata hai, usually T+2 din me.
+5. **Payment aur enrolment on karein** Studio me UPI ya card payment enable karein. Student turant join karta hai; platform fee (agar yearly plan hai) ke baad paisa seedha aapke apne Razorpay account me aata hai.
 6. **Pehle students laayein** Apna WhatsApp, family, aur local circle se pehle 3-5 students laayein, aur AllCoaching marketplace listing ko ek extra ki tarah on karein, guarantee nahi.
 7. **Feedback se improve aur scale karein** Pehle batch ke feedback se content sudhaarein, results aur testimonials collect karein, phir test series aur notes add karke per-student earning badhaayein.
 
@@ -122,7 +124,7 @@ Online tuition se paise kamaane ke paanch models hain, aur smart tutor inhe ek k
 | Notes / PDFs | Rs 49-499 | Low | Quick add-on income |
 | 1-on-1 mentorship | Rs 500-2,000 / hour | High | Premium, serious students |
 
-Sabse scalable model **recorded course** hai, ek baar banao, baar baar becho. Sabse strong relationship **live batch** banata hai. Beginner ke liye best combination: **ek live batch trust ke liye, plus ek recorded course ya notes scalable income ke liye**. AllCoaching par educator monthly plans par 100% aur yearly Starter par 90% revenue rakhta hai, aur payouts Razorpay settlement se usually T+2 din me aate hain.
+Sabse scalable model **recorded course** hai, ek baar banao, baar baar becho. Sabse strong relationship **live batch** banata hai. Beginner ke liye best combination: **ek live batch trust ke liye, plus ek recorded course ya notes scalable income ke liye**. AllCoaching par educator monthly plans par 100% aur yearly Starter par 90% revenue rakhta hai, aur payment seedha aapke apne Razorpay account me aata hai.
 
 ## Fees kitni rakhe, beginner pricing.
 
@@ -301,7 +303,7 @@ Do-chaar bachchon tak chal jaate hain, par woh business system nahi dete. WhatsA
 
 **Online tuition se paisa kab tak aana shuru hota hai?**
 
-Jaise hi pehla student paid batch ya course join karta hai, payment Razorpay settlement se (aam taur par T+2) aapke bank account me aata hai: monthly plans par 100%, yearly Starter par 10% platform fee ke baad 90%. Pehli earning pehle mahine me bhi aa sakti hai. Consistent income usually 2-3 batches ke baad build hoti hai jab reviews aur word-of-mouth chalna shuru karta hai.
+Jaise hi pehla student paid batch ya course join karta hai, payment seedha aapke apne Razorpay account me aata hai (instant settlement available): monthly plans par 100%, yearly Starter par 10% platform fee ke baad 90%. Pehli earning pehle mahine me bhi aa sakti hai. Consistent income usually 2-3 batches ke baad build hoti hai jab reviews aur word-of-mouth chalna shuru karta hai.
 
 ## Sources
 

@@ -79,7 +79,7 @@ An A1 course: units with grammar videos, worksheets, tests and live classes. Stu
 - **Certificates:** a course completion certificate in your academy's name when a student finishes a level.
 - **A free demo lesson:** students can watch it without logging in before they join a batch.
 
-The same setup works for Japanese (JLPT), French (DELF) and other languages; take the exam format from the official exam body for each.
+The same setup works for Japanese (JLPT), French (DELF) and other languages; take the exam format from the official exam body for each. Teaching children a skill instead? See [running online chess classes on your own app](https://allcoaching.in/blog/chess-coach-online-classes-own-app).
 
 ## How to launch your German classes online: seven steps
 

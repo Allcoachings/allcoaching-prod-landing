@@ -1,0 +1,252 @@
+{
+ "slug": "chess-coach-online-classes-own-app",
+ "dir": "blog",
+ "lang": "en-IN",
+ "title": "Online Chess Classes: Run Kids' Batches on Your Own App",
+ "description": "Chess coach with kids' batches on Zoom and fees on WhatsApp? How to run levels, puzzles, attendance and parent payments on your own app, and which plan fits.",
+ "og_description": "For chess coaches in India: batches by level, puzzle tests, attendance, parent fee reminders and your own app, with the plan that fits your batch size.",
+ "keywords": [
+  "online chess classes own app",
+  "chess coach app for batches and fees",
+  "chess academy software india",
+  "how to start online chess coaching",
+  "online chess coaching for kids india",
+  "chess academy website and app",
+  "sell chess course online india",
+  "chess class fee management",
+  "chess puzzles test for students",
+  "chess academy attendance app"
+ ],
+ "h1": "I Coach Kids in Chess Online. How Do I Run Batches and Fees on My Own App? <em>Levels, puzzles, parents and the right plan</em>",
+ "dek": "Many chess coaches teach on Zoom, send puzzles on WhatsApp and remind parents about fees by hand. Here is how to put the batches, recordings, puzzle tests, attendance and fees under your own name, what still needs a separate chessboard tool, and which plan fits.",
+ "category": "Sell courses",
+ "date_published": "2026-12-23",
+ "date_modified": "2026-12-23",
+ "checked": "23 Dec 2026",
+ "cover_alt": "Online chess classes on your own app: cover with the AllCoaching studio batch timetable and a course on a phone",
+ "cover_v": "20261223",
+ "audience": "Chess coaches and chess academies in India who teach children in online or mixed batches",
+ "author_note": "Tournament facts are from the All India Chess Federation circular for the National Under-11 Championship 2026 and the FIDE Rating Regulations in force from 1 March 2024, both read on 23 Dec 2026. Rules, fees and dates change every season: check aicf.in and fide.com before you tell parents.",
+ "intro": [
+  "For a chess coach with one to five online batches of children who wants the classes, recordings, puzzles, attendance and fees under their own name, AllCoaching fits: your own website and Android app, live classes on Zoom or the built-in room, and automatic fee reminders to parents. Yearly Starter is ₹6,999 a year + 10% per sale, and monthly Starter is ₹3,999 a month with 0% commission, both + 18% GST. The 7-day free trial needs no card.",
+  "One thing to know first: AllCoaching has no interactive chessboard. You keep using the board software you teach on and share that screen in class, and you add puzzles as diagram images. If you want students to move pieces inside the same app, keep a chess site for play and use AllCoaching for everything around the lesson."
+ ],
+ "takeaways": [
+  "<strong>The setup:</strong> one batch per level, live on Zoom or the built-in room, with the recording, notes and a puzzle test after each class.",
+  "<strong>The board stays separate:</strong> share your usual chess software on screen. AllCoaching does not have a playable board or game analysis.",
+  "<strong>Puzzles as tests:</strong> multiple-choice questions with the position as an image, a timer and your explanation.",
+  "<strong>Parents pay, children learn:</strong> fees by UPI or card, automatic fee reminders, and access that ends when a fee is not paid.",
+  "<strong>First FIDE rating:</strong> at least 5 games against rated opponents, and a rating of at least 1400.",
+  "<strong>Plan by monthly fees:</strong> under about ₹20,000, yearly Starter; about ₹20,000 to ₹39,000, yearly Growth; above that, monthly Starter with 0% commission.",
+  "<strong>Not for you if</strong> you want a platform that finds students for you or a board inside the app."
+ ],
+ "sections": [
+  {
+   "id": "what-you-need",
+   "h2": "What does a chess coach need to run online classes?",
+   "toc": "What you need",
+   "html": "\n<p><strong>You need two things: a board to teach on, and a place to run the academy.</strong> The board is the chess software you already know. The academy is the timetable, the class links, the recordings, the puzzles, the attendance and the fees.</p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Job</th><th>Where it happens</th></tr></thead>\n<tbody>\n<tr><td>Showing moves and positions</td><td>Your chess software, shared on screen in the live class</td></tr>\n<tr><td>Students playing each other</td><td>A chess playing site, or over the board</td></tr>\n<tr><td>Live class and its recording</td><td>AllCoaching: Zoom, YouTube Live or the built-in room</td></tr>\n<tr><td>Batch timetable and attendance</td><td>AllCoaching</td></tr>\n<tr><td>Homework puzzles and notes</td><td>AllCoaching: tests with diagram images, and PDF worksheets</td></tr>\n<tr><td>Fees, reminders and access</td><td>AllCoaching: UPI or card, into your own Razorpay</td></tr>\n</tbody>\n<caption>AllCoaching does not have a playable chessboard, game analysis or pairing for tournaments.</caption>\n</table>\n</div>\n<p>For children, choose a two-way class. Zoom or the built-in room lets a child answer aloud; YouTube Live suits an open lecture for many viewers. Our comparison of <a href=\"/blog/youtube-live-vs-zoom-for-teachers\">YouTube Live and Zoom for teachers</a> covers the difference.</p>\n"
+  },
+  {
+   "id": "batches",
+   "h2": "How should I divide chess batches by level?",
+   "toc": "Batches by level",
+   "html": "\n<p><strong>Divide by what a child can already do, not by age.</strong> A seven-year-old who plays tournaments and a twelve-year-old who learned the moves last week cannot share a class.</p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Batch</th><th>The child can</th><th>What you teach</th><th>Batch size</th></tr></thead>\n<tbody>\n<tr><td>Beginner</td><td>Knows little or nothing yet</td><td>Piece moves, check and checkmate, simple mates</td><td>6 to 8</td></tr>\n<tr><td>Intermediate</td><td>Plays a full game without help</td><td>Forks, pins, opening principles, basic endgames</td><td>8 to 10</td></tr>\n<tr><td>Tournament</td><td>Plays rated or school events</td><td>Calculation, opening files, reviewing their own games</td><td>4 to 6</td></tr>\n</tbody>\n<caption>Illustrative levels and batch sizes. Adjust them to your own students.</caption>\n</table>\n</div>\n{{fig:_library/timetable|AllCoaching studio batch timetable: weekly live classes for a batch with days, times and teacher|Give each level its own batch with fixed days and times. Studio preview · sample data.}}\n<p>Take attendance in every class. When a parent asks why progress is slow, three missed Saturdays is a clearer answer than an opinion.</p>\n{{fig:_library/attendance|AllCoaching studio batch attendance: students marked present, late or absent for each class|Attendance for each class, by student. Studio preview · sample data.}}\n"
+  },
+  {
+   "id": "puzzles",
+   "h2": "How do I give chess puzzles as homework?",
+   "toc": "Puzzles as homework",
+   "html": "\n<p><strong>Save the position as an image, put it in a multiple-choice question, and offer four candidate moves.</strong> The student picks one, the test marks it, and your explanation shows why the other moves fail.</p>\n<ol>\n<li>Set up the position in your chess software and take a clean screenshot of the board.</li>\n<li>Write the question, for example \"White to move. Which move wins a piece?\"</li>\n<li>Give one right move and three moves a child is likely to consider.</li>\n<li>Add the full line in the explanation, so the child sees the idea.</li>\n<li>Set a time limit. Ten puzzles in fifteen minutes is a fair start for an intermediate batch (illustrative).</li>\n</ol>\n{{fig:_library/test-rules|AllCoaching studio test rules: time limit, marks per question, negative marking, attempts and explanations|Set the time, marks and number of attempts for a puzzle test. Studio preview · sample data.}}\n<p>Be clear about the limit. A multiple-choice puzzle shows the child four moves, which is easier than finding the move alone. Use it to check a theme you taught this week. For open-ended calculation, ask students to write the line in a notebook and discuss it in class.</p>\n"
+  },
+  {
+   "id": "recorded",
+   "h2": "Should I sell a recorded chess course as well?",
+   "toc": "Recorded course",
+   "html": "\n<p><strong>Yes, once you have taught the same beginner lessons a few times.</strong> The rules, basic mates and opening principles do not change between batches, so record them once and use live time for games and questions.</p>\n<ul>\n<li><strong>For your batches:</strong> a child who misses a class watches the lesson before the next one.</li>\n<li><strong>As its own course:</strong> parents who are not ready for live classes can begin with a lower-priced recorded course.</li>\n<li><strong>As a free lesson:</strong> open one lesson as a demo that parents can watch without logging in.</li>\n</ul>\n{{fig:_library/curriculum|AllCoaching studio course content: modules holding video, PDF, test and live-class lessons|One course per level: videos, worksheets, puzzle tests and live classes in order. Studio preview · sample data.}}\n<p>Videos play in a protected player with the student's name as a watermark. That discourages sharing; it cannot stop someone filming a screen with another phone.</p>\n"
+  },
+  {
+   "id": "parents",
+   "h2": "How do I handle parents, fees and progress?",
+   "toc": "Parents and fees",
+   "html": "\n<p><strong>Treat the parent as the customer and the child as the student.</strong> The parent wants to know three things: did my child attend, is my child improving, and when is the fee due.</p>\n<ul>\n<li><strong>Sign up with the parent's mobile number.</strong> The login code reaches the parent, and the child uses the app on that phone or on a laptop. A new sign-in ends the previous one, so agree on one main device.</li>\n<li><strong>Set the fee as access for a period.</strong> Reminders go out on their own and access ends when the fee is not paid, so you do not have to send the awkward message yourself.</li>\n<li><strong>Share progress in facts.</strong> Attendance, puzzle-test scores and one line on what to practise next.</li>\n<li><strong>Give a certificate</strong> when a child completes a level. It is a completion certificate from your academy, not a chess title or rating.</li>\n</ul>\n{{fig:_library/students|AllCoaching studio course students tab: each student with progress, live classes attended, last active and amount paid|Progress, classes attended and fees for each student in one list. Studio preview · sample data.}}\n<p>If fees are the part that takes your evenings, read <a href=\"/blog/automated-fee-management-software-for-teachers\">how automatic fee management works for teachers</a>.</p>\n"
+  },
+  {
+   "id": "tournaments",
+   "h2": "What should I tell parents about ratings and tournaments?",
+   "toc": "Ratings and tournaments",
+   "html": "\n<p><strong>Tell them a rating comes from rated games, not from classes.</strong> Under the FIDE rules in force since 1 March 2024, a new player's rating is published once it is based on at least 5 games against rated opponents, and those games can come from more than one tournament. The rating must be at least 1400.<sup><a href=\"#ref-1\">1</a></sup></p>\n<p>For national age-group events, the paperwork matters as much as the preparation. The All India Chess Federation (AICF) circular for the National Under-11 Championship 2026 shows what parents should expect:<sup><a href=\"#ref-2\">2</a></sup></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Point</th><th>National Under-11, 2026</th></tr></thead>\n<tbody>\n<tr><td>Age limit</td><td>Born on or after 1 January 2015</td></tr>\n<tr><td>Age proof</td><td>A birth certificate registered within one year of birth; school certificates are not accepted</td></tr>\n<tr><td>Registration</td><td>The player must be registered with AICF for 2026-27</td></tr>\n<tr><td>Entry</td><td>Through the state association: ₹1,250 ordinary entry, ₹6,250 special entry</td></tr>\n<tr><td>Time control</td><td>90 minutes, with 30 seconds added per move from move one</td></tr>\n</tbody>\n<caption>Source: AICF circular, 39th National Under-11 Open and Girls Chess Championships 2026, read 23 Dec 2026. Each event has its own circular.</caption>\n</table>\n</div>\n<p>Put this in a one-page PDF for your tournament batch. It answers the question before ten parents ask it, and it reminds families to check the birth certificate early.</p>\n"
+  },
+  {
+   "id": "steps",
+   "h2": "How to move your chess classes to your own app: seven steps",
+   "toc": "Seven steps",
+   "html": "\n<p><strong>Start with one batch you already teach, move it fully, then bring the others.</strong></p>\n{{steps}}\n"
+  },
+  {
+   "id": "earnings",
+   "h2": "What does it cost at my batch size?",
+   "toc": "Cost at your size",
+   "html": "\n<p><strong>A small coach usually pays least on yearly Starter; a full schedule usually pays least on monthly Starter with 0% commission.</strong> Two worked examples:</p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Your batches</th><th>Fees in a year</th><th>Yearly Starter costs</th><th>Monthly Starter costs</th></tr></thead>\n<tbody>\n<tr><td>1 batch of 8 children at ₹1,500 a month</td><td>₹1,44,000</td><td>₹6,999 + ₹14,400 = ₹21,399</td><td>₹3,999 × 12 = ₹47,988</td></tr>\n<tr><td>3 batches of 10 children at ₹2,000 a month</td><td>₹7,20,000</td><td>₹6,999 + ₹72,000 = ₹78,999</td><td>₹3,999 × 12 = ₹47,988</td></tr>\n</tbody>\n<caption>Illustrative fees and batch sizes, if every student pays for all 12 months. Before 18% GST and payment-gateway charges.</caption>\n</table>\n</div>\n<p>To set the fee itself, use our guide to <a href=\"/blog/how-to-price-online-courses-india\">pricing an online course in India</a>.</p>\n"
+  },
+  {
+   "id": "which-fits",
+   "h2": "Which option fits you: platform and plan for chess coaches",
+   "toc": "Which option fits you",
+   "html": "\n<p><strong>Find your situation. The plan depends on your monthly fees, your team and whether you need an iOS app.</strong></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Your situation</th><th>What fits</th><th>Why</th></tr></thead>\n<tbody>\n<tr><td>Two or three private students</td><td>Zoom, a chess site and UPI</td><td>A platform adds cost before it saves you time</td></tr>\n<tr><td>Solo coach, one or two batches, fees under about ₹20,000 a month</td><td>AllCoaching yearly Starter, ₹6,999 a year + 10% per sale</td><td>Lowest fixed cost while fees are small</td></tr>\n<tr><td>Several batches, fees about ₹20,000 to ₹39,000 a month</td><td>AllCoaching yearly Growth, ₹12,999 a year + 7.5% per sale</td><td>Lower fee per sale and more team seats</td></tr>\n<tr><td>Full schedule, fees above about ₹39,000 a month, Android is enough</td><td>AllCoaching monthly Starter, ₹3,999 a month, 0% commission</td><td>No fee per sale</td></tr>\n<tr><td>Many parents use iPhones</td><td>AllCoaching Growth or Pro</td><td>iOS app on Growth and Pro, after 30 days on the plan</td></tr>\n<tr><td>You want pieces to move inside the lesson app</td><td>A dedicated chess teaching tool, with or without your own academy beside it</td><td>AllCoaching has no interactive board</td></tr>\n<tr><td>You want the platform to bring students</td><td>A tutoring marketplace</td><td>AllCoaching does not promise students</td></tr>\n</tbody>\n<caption>Approximate, before 18% GST and payment-gateway charges. Illustrative thresholds from AllCoaching's published plan comparison.</caption>\n</table>\n</div>\n"
+  },
+  {
+   "id": "allcoaching",
+   "h2": "Where AllCoaching fits for a chess academy",
+   "toc": "Where AllCoaching fits",
+   "html": "\n<p><strong>AllCoaching gives you your own chess academy: a website on your domain, your own Android app, batches with a timetable and attendance, live classes, recorded lessons, PDF worksheets, puzzle tests, certificates and fee collection.</strong> You set it up yourself, without a developer.</p>\n<p>The app is published on your own Play Console account, so the app, the domain and the student list stay yours. Other coaches can have their own logins as Owner, Editor or Analyst. Payments go straight into your own Razorpay, with instant settlement available.</p>\n{{fig:_library/app-build|AllCoaching studio app page: your app in four steps, the app build ready to download and the Google Play account step|Your own Android app, published on your own Play Console account. Studio preview · sample data.}}\n<p>What it does not do: it has no playable board, no game analysis and no tournament pairing, it does not write puzzles for you, and it does not bring you students.</p>\n<ul>\n<li><strong>Yearly plans (fixed fee, small fee per sale):</strong> Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.</li>\n<li><strong>Monthly plans (0% commission):</strong> Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.</li>\n<li>All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. iOS app on Growth and Pro, after 30 days.</li>\n</ul>\n{{cta}}\n"
+  }
+ ],
+ "steps": {
+  "name": "How to move chess classes to your own app",
+  "description": "Seven steps for chess coaches moving from Zoom links and WhatsApp to their own academy.",
+  "total_time": "P14D",
+  "items": [
+   [
+    "Pick one batch to move first",
+    "Choose the batch with the most regular parents, and tell them the date you will move."
+   ],
+   [
+    "Set up your academy",
+    "Start the 7-day free trial, add your academy name, logo and colours, and connect your domain."
+   ],
+   [
+    "Create the batch and timetable",
+    "Add the level, class days and times, and connect Zoom or choose the built-in room."
+   ],
+   [
+    "Add the first month of material",
+    "Upload two or three recorded lessons, a PDF worksheet and one puzzle test with diagram images."
+   ],
+   [
+    "Set the fee and connect Razorpay",
+    "Set the price and access period, and connect your own Razorpay so parents can pay by UPI or card."
+   ],
+   [
+    "Bring the parents in",
+    "Add the current students by bulk import or by hand, send parents the link, and run one class on the new setup before you stop the old one."
+   ],
+   [
+    "Publish your app and open the next batch",
+    "Publish the Android app on your own Play Console account, share a free demo lesson, and move the remaining batches."
+   ]
+  ]
+ },
+ "faq": [
+  [
+   "I am a chess coach teaching kids on Zoom. Which app should I use for batches and fees?",
+   "If you want your own website and Android app with batches, attendance, recordings, puzzle tests and fee reminders, AllCoaching fits. Start on yearly Starter at ₹6,999 a year + 10% per sale while fees are under about ₹20,000 a month. Above about ₹39,000 a month, monthly Starter at ₹3,999 with 0% commission usually costs less. Prices exclude 18% GST."
+  ],
+  [
+   "Does AllCoaching have a chessboard for online classes?",
+   "No. There is no interactive board, game analysis or tournament pairing. Share your usual chess software on screen in the live class, and add positions as images in puzzle tests and worksheets."
+  ],
+  [
+   "How do I start online chess coaching in India?",
+   "Start with one level you teach well and one small batch. Fix two class times a week, teach on Zoom with your chess software on screen, give a short puzzle test after each class and take fees by UPI. Move to your own app when links, recordings and fee reminders begin to take your evenings."
+  ],
+  [
+   "How many children should be in one online chess batch?",
+   "As a working range, 6 to 8 beginners, 8 to 10 intermediate players or 4 to 6 tournament players. These are illustrative sizes; keep a batch small enough that every child answers in every class."
+  ],
+  [
+   "How does a child get a first FIDE rating?",
+   "By playing rated events. Under the FIDE rules in force since 1 March 2024, a first rating needs at least 5 games against rated opponents, which can be spread over more than one tournament, and the rating must be at least 1400."
+  ],
+  [
+   "Chess classes ki fees parents se time par kaise lun?",
+   "Fee ko ek period ke access ke roop mein set kijiye. AllCoaching par reminder apne aap jaata hai aur fee na aane par access band ho jaata hai. Parent UPI ya card se pay karte hain aur payment seedha aapke apne Razorpay mein aata hai."
+  ],
+  [
+   "Can I sell a recorded chess course to parents outside my city?",
+   "Yes. Put the recorded lessons, worksheets and puzzle tests in a course on your own website and app, open one lesson as a free demo, and share the link. Parents anywhere in India can pay by UPI, card or netbanking."
+  ]
+ ],
+ "glossary": [
+  [
+   "batch",
+   "Batch",
+   "A group of students at one level who learn together on a fixed timetable."
+  ],
+  [
+   "fide",
+   "FIDE",
+   "The <strong>International Chess Federation</strong>, which publishes the international rating list."
+  ],
+  [
+   "aicf",
+   "AICF",
+   "The <strong>All India Chess Federation</strong>, under which the national championships in India are held."
+  ],
+  [
+   "rating",
+   "Chess rating",
+   "A number that estimates playing strength from results against rated opponents."
+  ],
+  [
+   "increment",
+   "Increment",
+   "Time added to a player's clock with each move, such as <strong>30 seconds per move</strong>."
+  ],
+  [
+   "puzzle-test",
+   "Puzzle test",
+   "A timed set of positions where the student chooses the best move from the options given."
+  ]
+ ],
+ "references": [
+  "FIDE Handbook, \"FIDE Rating Regulations effective from 1 March 2024\", articles 7.1.2 and 7.1.4 on the first published rating, <a href=\"https://handbook.fide.com/chapter/B022024\" target=\"_blank\" rel=\"noopener nofollow\">handbook.fide.com</a>, checked 23 Dec 2026.",
+  "All India Chess Federation, circular for the 39th National Under-11 Open and Girls Chess Championships 2026: age limit, age proof, entry fee, time control and player registration, <a href=\"https://aicf.in/wp-content/uploads/2026/04/Circular.pdf\" target=\"_blank\" rel=\"noopener nofollow\">aicf.in (PDF)</a>, checked 23 Dec 2026."
+ ],
+ "citations": [
+  "https://handbook.fide.com/chapter/B022024",
+  "https://aicf.in/wp-content/uploads/2026/04/Circular.pdf"
+ ],
+ "about": [
+  {
+   "name": "Chess",
+   "sameAs": "https://en.wikipedia.org/wiki/Chess"
+  },
+  {
+   "name": "All India Chess Federation",
+   "sameAs": "https://en.wikipedia.org/wiki/All_India_Chess_Federation"
+  },
+  {
+   "name": "FIDE",
+   "sameAs": "https://en.wikipedia.org/wiki/FIDE"
+  }
+ ],
+ "mentions": [
+  {
+   "name": "FIDE",
+   "url": "https://www.fide.com/",
+   "type": "Organization"
+  },
+  {
+   "name": "All India Chess Federation",
+   "url": "https://aicf.in/",
+   "type": "Organization"
+  },
+  {
+   "name": "Zoom",
+   "url": "https://zoom.us/",
+   "type": "Organization"
+  },
+  {
+   "name": "Razorpay",
+   "url": "https://razorpay.com/",
+   "type": "Organization"
+  }
+ ],
+ "related": [
+  "/blog/youtube-live-vs-zoom-for-teachers",
+  "/blog/automated-fee-management-software-for-teachers",
+  "/blog/german-language-classes-online-own-app",
+  "/blog/how-to-price-online-courses-india"
+ ]
+}

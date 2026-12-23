@@ -14,6 +14,16 @@ Newest first
 
 Sell courses · 2026
 
+### Online Chess Classes: Run Kids' Batches on Your Own App
+
+Chess coach with kids' batches on Zoom and fees on WhatsApp? How to run levels, puzzles, attendance and parent payments on your own app, and which plan fits.
+
+By Amit Ratan 13 min read
+
+Read guide
+
+Sell courses · 2026
+
 ### Teach German Online: Goethe A1 to B1 Batches on Your Own App
 
 Teach German to students and nurses headed for Germany and want your own app? The official Goethe A1 and B1 exam format, how to run batches and practice, and which plan fits.
@@ -1404,9 +1414,9 @@ Read guide
 
 Beginner Roadmap · 2026
 
-### Online Tuition Kaise Padhaye | ऑनलाइन ट्यूशन कैसे पढ़ाएं
+### Online Tuition Kaise Padhaye (ऑनलाइन ट्यूशन): 7 Steps, Fees
 
-Online tuition kaise padhaye aur ghar se kaise start kare? ऑनलाइन ट्यूशन का 2026 roadmap: setup, fees, pehle 10 paying students aur pehli kamai.
+Ghar baithe online tuition kaise padhaye: ek subject chuniye, phone se Zoom ya YouTube par live class lijiye, free demo dijiye, fees UPI se. 7 steps aur fees ki range.
 
 By Amit Ratan 18 min read
 
