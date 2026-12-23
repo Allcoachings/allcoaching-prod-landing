@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-If you sell courses, batches or test series online, the simplest automated fee system is a checkout: the student pays by UPI or card and access opens only after payment, so there is no fee to chase. If most of your fees are cash, cheques or instalments collected offline, you need a fee ledger or school ERP instead. AllCoaching covers the first case: checkout is built into your own website and Android app, on monthly plans from ₹3,999 a month at 0% commission or yearly Starter at ₹6,999 a year plus 10% per sale (plus GST), with payouts on Razorpay settlement, usually T+2.
+If you sell courses, batches or test series online, the simplest automated fee system is a checkout: the student pays by UPI or card and access opens only after payment, so there is no fee to chase. If most of your fees are cash, cheques or instalments collected offline, you need a fee ledger or school ERP instead. AllCoaching covers the first case: checkout is built into your own website and Android app, on monthly plans from ₹3,999 a month at 0% commission or yearly Starter at ₹6,999 a year plus 10% per sale (plus GST), with payments straight into your own Razorpay.
 
 It is not the fit for offline cash and instalment records, it does not send automatic fee reminders, and it does not file your GST. This guide covers what fee software must do, what it costs, how GST and Income Tax apply, and a 7-day rollout; in our worked example, manual tracking costs an institute collecting ₹50 lakh a year about ₹1.8–5.3 lakh.
 
@@ -22,7 +22,7 @@ It is not the fit for offline cash and instalment records, it does not send auto
 - **Standalone fee management software adds a separate Year-1 bill** across SaaS subscription, setup, SMS/WhatsApp credits, and training — concentrated in monthly fees that scale with student count.
 - **The 12 mandatory capabilities** any credible fee management system must support in 2026 are automated multi-channel reminders, installment tracking, UPI + card + EMI collection, GST-compliant invoicing, defaulter workflows, refunds, discounts, reconciliation, decision-grade reports, bulk operations, and audit history.
 - **GST applies at 18% under SAC 999293** for competitive-exam coaching when institute turnover exceeds ₹20 lakh annually (₹10 lakh in special-category North-Eastern states); school and recognised-degree teaching is GST-exempt.
-- **AllCoaching collects fees at checkout** for what you sell online — UPI and card payment, automatic course access, payouts on Razorpay settlement (usually T+2) — inside the plan price (0% commission on every monthly plan from ₹3,999, or yearly from ₹6,999 plus a fee per sale), with no setup fee. It is not a ledger for offline cash or instalments.
+- **AllCoaching collects fees at checkout** for what you sell online — UPI and card payment, automatic course access, payments straight into your own Razorpay — inside the plan price (0% commission on every monthly plan from ₹3,999, or yearly from ₹6,999 plus a fee per sale), with no setup fee. It is not a ledger for offline cash or instalments.
 - **The 7-day rollout** from spreadsheet-based fee tracking to fully automated collection runs Day 1 inventory → Day 7 cutover, with a one-week parallel run on Day 6 to catch edge cases before retiring the manual workflow.
 
 ## What Automated Fee Management Actually Means in 2026
@@ -195,13 +195,13 @@ Strategic Reframe
 
 ### Standalone Fees vs Checkout-Integrated Fees
 
-A standalone fee product records and chases payments. On a selling platform the payment is the gate: **the student pays first, access opens after, and course, test-series and live-batch payments all flow through one checkout with automatic payouts to your bank**. That removes the chasing for online sales; offline fees still need their own record. If you lose the first week of every month chasing fees from a couple of hundred students, see [how to collect coaching fees online with reminders and stop access when fees lapse](https://allcoaching.in/answers/collect-coaching-fees-online-with-reminders).
+A standalone fee product records and chases payments. On a selling platform the payment is the gate: **the student pays first, access opens after, and course, test-series and live-batch payments all flow through one checkout with payments going straight into your own Razorpay**. That removes the chasing for online sales; offline fees still need their own record. If you lose the first week of every month chasing fees from a couple of hundred students, see [how to collect coaching fees online with reminders and stop access when fees lapse](https://allcoaching.in/answers/collect-coaching-fees-online-with-reminders).
 
 Collection Stack
 
 ### UPI and Card Checkout, Built In
 
-Checkout runs through Razorpay on every plan, so there is no separate gateway integration to build. The payment gateway's own charges apply to student payments. On a monthly plan AllCoaching takes 0% commission; on a yearly plan it takes 10%, 7.5% or 5% per sale. Payouts reach your bank automatically.
+Checkout runs through Razorpay on every plan, so there is no separate gateway integration to build. The payment gateway's own charges apply to student payments. On a monthly plan AllCoaching takes 0% commission; on a yearly plan it takes 10%, 7.5% or 5% per sale. Payments go straight into your own Razorpay, with instant settlement available.
 
 GST & Invoicing
 
@@ -240,7 +240,7 @@ Moving from spreadsheet fee tracking to automated collection is simpler than mos
 1. **Day 1: Document Every Batch, Course, and Fee Plan** Pull together every paid offering — full courses, test series, monthly tuition, weekend masterclasses, exam-prep packages. For each, record current fee, payment frequency, discount rules, and scholarship policy. **This inventory becomes the source-of-truth fee plan list** the rest of the rollout configures against. Two to four hours of work; do it on paper or in a single document, not across multiple files.
 2. **Day 2: Create Educator Account & Configure Fee Plans** Sign up at [studio.allcoaching.in](https://studio.allcoaching.in/). Create one course, batch or test series per paid offering from the Day 1 inventory and set its price. **Agree GST treatment with your CA** — 18% for competitive coaching when registered, exempt for school-recognised content, no GST for unregistered institutes below the ₹20 lakh threshold.
 3. **Day 3: Bring Existing Students In via CSV** Export the current student list from Excel, Google Sheets, or paper records into a CSV with these columns: name, parent name, phone, email, batch, fee plan, paid-till-date, balance due. Keep it as your outstanding list for offline balances. **New online payments will then come through checkout, so this list only shrinks.**
-4. **Day 4: Test the End-to-End Payment Flow** UPI and card checkout is part of every plan. Run one small test payment from a personal phone. Confirm course access opens, confirm the payment appears in your studio's transactions, and confirm the payout reaches your bank. **If anything fails this test, fix it before proceeding** — never roll out a payment system that has not been end-to-end tested.
+4. **Day 4: Test the End-to-End Payment Flow** UPI and card checkout is part of every plan. Run one small test payment from a personal phone. Confirm course access opens, confirm the payment appears in your studio's transactions, and confirm the money reaches your Razorpay account. **If anything fails this test, fix it before proceeding** — never roll out a payment system that has not been end-to-end tested.
 5. **Day 5: Configure Reminder Schedules & Message Templates** Decide a reminder routine for offline balances (for example, three days before the due date, on the day, and a week after) and send it from the studio's notifications or WhatsApp. Write short templates with the student's name, amount, due date and a payment link; personal messages work better than generic ones.
 6. **Day 6: Run Old + New for One Week** For one week, accept payments via both the old workflow (cash, bank transfer, manual receipts) and the new automated flow. Reconcile both at end of week. **This is the step that catches edge cases** — scholarship students, refunds in progress, partial payments mid-installment, batch transfers mid-cycle. Do not skip it; the cost of skipping is operational chaos in the first week of cutover.
 7. **Day 7: Retire Manual Workflow, Announce Cutover** After parallel-run validation, retire Excel, Google Sheets, and manual receipt books. Send one bulk WhatsApp broadcast to all parents with the new payment link and a brief note. The old system stays archived for tax records but stops accepting new entries. **The first month post-cutover is when you see how much of your revenue had been arriving late under the manual workflow.**
@@ -345,7 +345,7 @@ Fee management embedded within a selling platform such as AllCoaching, where fee
 
 **What is automated fee management software for teachers in India?**
 
-Automated fee management software for teachers is a software-driven workflow that tracks, collects, reconciles, and reports student fees with minimal manual intervention. For Indian coaching institutes and independent teachers in 2026, a credible system must support UPI and card collection, recurring and installment payments, GST-compliant invoicing, automated reminders across SMS and WhatsApp, defaulter tracking, refund handling, and unified reporting. AllCoaching covers the collection side for what you sell online — UPI and card checkout, automatic course access after payment and payouts on Razorpay settlement (usually T+2) — inside its plan price (0% commission on every monthly plan from ₹3,999, or yearly from ₹6,999 plus a 10% fee per sale), with no separate fee-management subscription.
+Automated fee management software for teachers is a software-driven workflow that tracks, collects, reconciles, and reports student fees with minimal manual intervention. For Indian coaching institutes and independent teachers in 2026, a credible system must support UPI and card collection, recurring and installment payments, GST-compliant invoicing, automated reminders across SMS and WhatsApp, defaulter tracking, refund handling, and unified reporting. AllCoaching covers the collection side for what you sell online — UPI and card checkout, automatic course access after payment and payments straight into your own Razorpay — inside its plan price (0% commission on every monthly plan from ₹3,999, or yearly from ₹6,999 plus a 10% fee per sale), with no separate fee-management subscription.
 
 **How much does fee management software cost for an Indian coaching institute in 2026?**
 
@@ -365,7 +365,7 @@ Technically yes for a small batch. Practically no once the batch grows. Excel an
 
 **How does AllCoaching's automated fee management work for teachers and coaching institutes?**
 
-On AllCoaching, fee collection is built into selling: you set a price on each course, batch or test series, the student pays by UPI or card on your own website or app, access opens automatically once the payment clears, and payouts reach your bank automatically. The transactions are listed in your studio and can be exported. The same login includes content hosting, live classes and a marketplace listing. It is not a standalone ledger for offline cash, cheque or instalment fees — keep those in your own records.
+On AllCoaching, fee collection is built into selling: you set a price on each course, batch or test series, the student pays by UPI or card on your own website or app, access opens automatically once the payment clears, and payments go straight into your own Razorpay, with instant settlement available. The transactions are listed in your studio and can be exported. The same login includes content hosting, live classes and a marketplace listing. It is not a standalone ledger for offline cash, cheque or instalment fees — keep those in your own records.
 
 **What features should automated fee management software for teachers include in 2026?**
 

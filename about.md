@@ -57,7 +57,7 @@ If you can use WhatsApp, you can set up your academy. Here is what an evening wi
 1. Minute 1 **Sign up** Your mobile number and a one-time code. The 7-day trial starts at once.
 2. First hour **Build** Drag in videos, PDFs, tests and live classes. Set a price for each course.
 3. Next hour **Brand** Your logo, your colours, your domain. Students see your name everywhere.
-4. Same evening **Sell** Share your academy link. Students pay by UPI or card; your share is paid out to your bank automatically.
+4. Same evening **Sell** Share your academy link. Students pay by UPI or card; the payment goes straight into your own Razorpay, with instant settlement available.
 
 How long it takes depends on how much content you have ready. Stuck on any step? Message us on WhatsApp and we will walk you through it.
 
@@ -121,7 +121,7 @@ Grievance Officer Amit Ratan — every grievance is acknowledged within 48 hours
 
 Your rights, in writing [Privacy Policy](https://allcoaching.in/privacy) · [Terms of Service](https://allcoaching.in/terms) · [Educator Agreement](https://allcoaching.in/educator-agreement)
 
-Payments Through Razorpay, an RBI-authorised payment partner · payouts are automatic
+Payments Through Razorpay, an RBI-authorised payment partner · students pay into your own Razorpay
 
 A note from the founder
 

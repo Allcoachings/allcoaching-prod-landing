@@ -248,7 +248,7 @@ Starter plan me included
 - Payment gateway + UPI/card
 - Student CRM (attendance, fees, progress)
 - AllCoaching marketplace listing
-- Automatic payouts via Razorpay
+- Payments straight into your own Razorpay via Razorpay
 - 7 din free trial, no card
 
 Growth / Pro me extra
@@ -430,7 +430,7 @@ AllCoaching ki single Student App Play Store par live hai (org.student.allcoachi
 
 Haan — har plan par educator studio fully white-labeled hai. Aap apna logo upload kar sakte hain, brand colors set kar sakte hain, apna naam aur tagline rakh sakte hain. Student-facing experience me aapka brand prominent dikhta hai. Apna domain har plan me connect kar sakte hain.
 
-**Kya AllCoaching pe automatic payouts hote hain ya monthly?**
+**Kya AllCoaching pe payments straight into your own Razorpay hote hain ya monthly?**
 
 AllCoaching pe payouts automatic hote hain — student ne payment ki, educator ke registered bank account me yearly Starter par 90% (10% fee per sale) aur monthly plans par 100% (0% commission) credit ho jaata hai. Payment-gateway charges alag hote hain, aur settlement gateway ke schedule par hota hai.
 

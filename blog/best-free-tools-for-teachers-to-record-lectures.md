@@ -259,7 +259,7 @@ Payments
 
 ### Payment-Linked Course Unlock
 
-Students pay through UPI or cards; the moment payment clears, the relevant lectures, PDFs, test series, and live classes open for that student automatically. **No manual access provisioning, no shared drive links, no chasing payments.** Payouts reach your bank automatically.
+Students pay through UPI or cards; the moment payment clears, the relevant lectures, PDFs, test series, and live classes open for that student automatically. **No manual access provisioning, no shared drive links, no chasing payments.** Payments go straight into your own Razorpay, with instant settlement available.
 
 Catalog
 
@@ -386,7 +386,7 @@ Free editors are more than enough for 99% of teaching content. DaVinci Resolve i
 
 **Where should I host my recorded lectures so students can pay for them?**
 
-Free recording tools solve production. They do not solve hosting, payments, access control, or student discovery — which is where most teachers get stuck. YouTube is free but offers no payment mechanism, no access control, and no student discovery for paid courses. Google Drive can host files but cannot collect payments or manage enrollments. WhatsApp groups leak content and create access chaos. AllCoaching is built specifically for this — secure lecture hosting, payment-linked enrollment, multi-format catalog (recorded videos + PDFs + test series + live classes), an optional marketplace listing, and automatic payouts, all from one educator login.
+Free recording tools solve production. They do not solve hosting, payments, access control, or student discovery — which is where most teachers get stuck. YouTube is free but offers no payment mechanism, no access control, and no student discovery for paid courses. Google Drive can host files but cannot collect payments or manage enrollments. WhatsApp groups leak content and create access chaos. AllCoaching is built specifically for this — secure lecture hosting, payment-linked enrollment, multi-format catalog (recorded videos + PDFs + test series + live classes), an optional marketplace listing, and payments straight into your own Razorpay, all from one educator login.
 
 **Can I sell my recorded lectures on AllCoaching?**
 

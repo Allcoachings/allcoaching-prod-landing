@@ -61,7 +61,7 @@ Start the 7-day free trial, no card needed, upload your videos and PDFs, and a c
 
 **How do I get paid?**
 
-Students pay by UPI, card or netbanking through Razorpay. Payouts go to your bank on Razorpay's settlement cycle, usually T+2 days, with instant settlement available.
+Students pay by UPI, card or netbanking through Razorpay. Payments go straight into your own Razorpay, with instant settlement available.
 
 ## Asked in other ways
 

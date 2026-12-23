@@ -88,7 +88,7 @@ In the student app: the timed test, the result with rank and percentile, and the
 3. **Full-length mocks with All India rank banayein** Exam-pattern ke full mocks with negative marking aur rank, taaki har attempt real exam jaisa lage.
 4. **PYQ bank add karein** Pichle saalon ke actual questions ko organize karein — students isse sabse zyada value dete hain.
 5. **Detailed solutions likhein** Har question ka step-by-step solution — yahi aapki teaching ka asli proof hai.
-6. **UPI on karein, apne channels se students laayein** Payment on karke automatic payouts set karein, aur YouTube, Telegram aur WhatsApp par free test share karke students tak pahunchein.
+6. **UPI on karein, apne channels se students laayein** Payment on karke payments straight into your own Razorpay set karein, aur YouTube, Telegram aur WhatsApp par free test share karke students tak pahunchein.
 
 Studio me test series kaise banti hai, yeh is video me dekhein:
 

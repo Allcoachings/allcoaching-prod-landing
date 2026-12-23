@@ -1,6 +1,6 @@
 # AllCoaching FAQ 2026 — 0% Commission Plans, 39 Answers
 
-> AllCoaching FAQ: yearly plans from ₹6,999 or monthly with 0% commission from ₹3,999, a 7-day free trial, plus platform, GST/DPDP, marketplace, payouts and data.
+> AllCoaching FAQ: yearly plans from ₹6,999 or monthly with 0% commission from ₹3,999, a 7-day free trial, plus platform, GST/DPDP, marketplace, payments and data.
 
 Source: https://allcoaching.in/faq · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
@@ -8,7 +8,7 @@ Updated 23 December 2026
 
 # Frequently asked questions.
 
-The questions educators ask before they start, answered by founder [Amit Ratan](https://allcoaching.in/author/amit-ratan): prices, GST, payouts, security and your data. Search below, or pick a topic.
+The questions educators ask before they start, answered by founder [Amit Ratan](https://allcoaching.in/author/amit-ratan): prices, GST, payments, security and your data. Search below, or pick a topic.
 
 Browse the questions [Ask on WhatsApp](https://api.whatsapp.com/send/?phone=919889977262)
 
@@ -54,7 +54,7 @@ Marketplace
 
 06
 
-Payouts & Money
+Payments and refunds
 
 4 questions
 
@@ -88,13 +88,13 @@ Full details · [Pricing page](https://allcoaching.in/pricing)
 
 **How much does AllCoaching cost for an Indian educator in 2026?**
 
-AllCoaching has three plans (Starter, Growth, Pro), and you can pay for them two ways. **Paid monthly, they cost ₹3,999, ₹5,999 and ₹7,999 a month with 0% commission, so you keep 100% of every sale.** Paid yearly, they cost ₹6,999, ₹12,999 and ₹24,999 a year with a small fee only on what you sell (10%, 7.5% or 5%). Every plan starts with a 7-day free trial, no card needed. There is no sales limit and no setup fee on any plan. Payouts reach your bank automatically. Prices exclude GST.
+AllCoaching has three plans (Starter, Growth, Pro), and you can pay for them two ways. **Paid monthly, they cost ₹3,999, ₹5,999 and ₹7,999 a month with 0% commission, so you keep 100% of every sale.** Paid yearly, they cost ₹6,999, ₹12,999 and ₹24,999 a year with a small fee only on what you sell (10%, 7.5% or 5%). Every plan starts with a 7-day free trial, no card needed. There is no sales limit and no setup fee on any plan. Payments go straight into your own Razorpay, with instant settlement available. Prices exclude GST.
 
 Full details · [Pricing page](https://allcoaching.in/pricing)
 
 **What does the platform fee include?**
 
-**Monthly plans take 0% commission; only the yearly plans have a platform fee per sale (10% on Starter, 7.5% on Growth, 5% on Pro, plus GST).** Every plan covers the UPI and card checkout, secure video streaming with watermarking, DRM and piracy protection, refund processing, data storage, payout settlement, your marketplace listing and ongoing platform engineering. Payment-gateway charges on student payments are separate, at the gateway's rate; AllCoaching adds no markup on top.
+**Monthly plans take 0% commission; only the yearly plans have a platform fee per sale (10% on Starter, 7.5% on Growth, 5% on Pro, plus GST).** Every plan covers the UPI and card checkout, secure video streaming with watermarking, DRM and piracy protection, refund processing, data storage, your marketplace listing and ongoing platform engineering. Payment-gateway charges on student payments are separate, at the gateway's rate; AllCoaching adds no markup on top.
 
 **Is there a setup fee or onboarding cost?**
 
@@ -110,7 +110,7 @@ Full details · [Pricing page](https://allcoaching.in/pricing)
 
 **What is AllCoaching's refund policy?**
 
-On a yearly plan, when a student is refunded, AllCoaching **reverses its platform fee (10%, 7.5% or 5%) proportionally** — a full refund reverses the full fee, a partial one reverses in proportion. Monthly plans take 0% commission, so there is no fee to reverse. Refunds follow the Consumer Protection (E-Commerce) Rules 2020, within 30 days. Your earned payouts on completed sales settle automatically and are not affected by an unrelated refund.
+On a yearly plan, when a student is refunded, AllCoaching **reverses its platform fee (10%, 7.5% or 5%) proportionally** — a full refund reverses the full fee, a partial one reverses in proportion. Monthly plans take 0% commission, so there is no fee to reverse. Refunds follow the Consumer Protection (E-Commerce) Rules 2020, within 30 days. Your student payments are not affected by it.
 
 02
 
@@ -218,19 +218,19 @@ Deep dive · [First 500 students playbook](https://allcoaching.in/blog/how-to-ge
 
 06
 
-## Payouts & Money
+## Payments and refunds
 
-**When do educator payouts happen?**
+**When do I receive student payments?**
 
-**Automatically, on Razorpay's settlement cycle.** Net educator earnings are settled to the registered bank account through Razorpay, our payment partner, usually T+2 days, and instant settlement is also available. No minimum payout threshold and no manual withdrawal request. Payment-gateway charges are separate.
+**As soon as a student pays.** Students pay straight into your own Razorpay account, and instant settlement is available on it. Payment-gateway charges are separate.
 
-**What is the minimum payout amount?**
+**Is there a minimum amount before I get my money?**
 
-**No minimum threshold.** AllCoaching settles whatever the educator has earned — even if it is ₹50. Settlement follows Razorpay's cycle, usually T+2 days, so cash flow stays predictable.
+**AllCoaching sets no minimum.** Each sale goes straight into your own Razorpay account, and instant settlement is available on it.
 
-**What happens if a student requests a refund? Does it affect my payout?**
+**What happens if a student asks for a refund?**
 
-Refund handling follows Consumer Protection E-Commerce Rules 2020. If approved within the published refund window, the corresponding educator earning is **reversed in the next settlement**. Educators can set their own refund window within legal limits (typically 7–30 days).
+You publish your own refund policy, and students see it before they buy. An approved refund goes back to the student from the sale, and **AllCoaching's platform fee on that sale is returned to you**.
 
 **Can I change my pricing after I've enrolled students?**
 

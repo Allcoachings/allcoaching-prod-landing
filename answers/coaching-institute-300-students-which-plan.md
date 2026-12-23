@@ -61,7 +61,7 @@ Yes. Export transactions, test ranks and attendance as CSV files from the studio
 
 **How do payouts work at this volume?**
 
-Students pay through Razorpay checkout and payouts go to your bank automatically on Razorpay's settlement cycle, usually T+2 days, with instant settlement available. Gateway charges are separate.
+Students pay through Razorpay checkout and payments go straight into your own Razorpay, with instant settlement available. Gateway charges are separate.
 
 ## Asked in other ways
 

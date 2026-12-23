@@ -252,7 +252,7 @@ L1 **Build** A drag-and-drop LMS: courses, recorded lessons, PDF notes, test ser
 
 L2 **Brand** Your logo, colours and own domain. Your own Android app on every plan; iOS app on Growth and Pro, after 30 days.
 
-L3 **Sell** UPI and card checkout. Access granted automatically. Payouts through Razorpay.
+L3 **Sell** UPI and card checkout. Access granted automatically. Payments into your own Razorpay.
 
 L4 **Reach** Marketplace listing on the AllCoaching app, plus Meta Pixel and Google Tag Manager for your own campaigns.
 
@@ -270,7 +270,7 @@ Students see your name, not ours. Your logo and colours across the academy, a we
 
 ### Sell
 
-Students pay by UPI or card and get access on their own, without you checking screenshots or adding anyone by hand. Payouts are handled automatically through Razorpay. With 0% commission on a monthly plan you keep 100% of every sale; on a yearly plan you keep 90–95%.
+Students pay by UPI or card and get access on their own, without you checking screenshots or adding anyone by hand. The money goes straight into your own Razorpay. With 0% commission on a monthly plan you keep 100% of every sale; on a yearly plan you keep 90–95%.
 
 ### Reach
 

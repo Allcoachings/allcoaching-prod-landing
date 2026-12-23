@@ -61,7 +61,7 @@ Yes. Free videos bring students to you, and every plan plays unlimited YouTube v
 
 **Can students pay by UPI?**
 
-Yes, by UPI or card through Razorpay. Payouts follow Razorpay's settlement cycle, usually T+2 days, with instant settlement available.
+Yes, by UPI or card through Razorpay. Payments go straight into your own Razorpay, with instant settlement available.
 
 ## Asked in other ways
 

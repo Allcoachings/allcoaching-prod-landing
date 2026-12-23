@@ -91,7 +91,7 @@ One task belongs on day 1 even though you will use it in week 3: if you plan to 
 4. **Day 13: payments and domain.** Connect UPI and card checkout, and connect your own domain so every link you share carries your name. Our guide to [accepting UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses) covers the setup.
 5. **Day 14: test everything.** Buy the course yourself with a coupon or a small real payment, on a budget Android phone, on mobile data. Check the receipt, the login and that the lessons open.
 
-On AllCoaching, most of week 2 happens in one place. You sign up, choose a plan, upload your course and connect your domain; each course gets its own page with checkout on your academy, and you write its title and description. Students pay by UPI or card, get access to the course automatically after payment, and payouts go to your bank. You can start with a 7-day free trial, no card needed. After that, choose a monthly plan at 0% commission from ₹3,999 a month, or a yearly plan from ₹6,999 a year plus a fee per sale; prices exclude 18% GST.
+On AllCoaching, most of week 2 happens in one place. You sign up, choose a plan, upload your course and connect your domain; each course gets its own page with checkout on your academy, and you write its title and description. Students pay by UPI or card, get access to the course automatically after payment, and payments go straight into your own Razorpay, with instant settlement available. You can start with a 7-day free trial, no card needed. After that, choose a monthly plan at 0% commission from ₹3,999 a month, or a yearly plan from ₹6,999 a year plus a fee per sale; prices exclude 18% GST.
 
 Build your own academy. Try it free for 7 days.
 

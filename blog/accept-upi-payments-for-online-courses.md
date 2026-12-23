@@ -25,13 +25,13 @@ This guide is the how-to. To compare gateways and their charges side by side, re
 - **An individual educator can complete Razorpay KYC with a personal PAN and a bank account with IFSC**, verified through CKYC or DigiLocker, with video KYC as the fallback.
 - **UPI has transaction limits.** RBI described the general cap as ₹1 lakh per transaction and proposed ₹5 lakh for payments to hospitals and educational institutions in December 2023; very high fees may need instalments or cards.
 - **Test every checkout from a budget Android phone on mobile data** before you announce a batch, because that is how many of your students will pay.
-- **On AllCoaching, UPI and card checkout is part of every plan**, payouts follow Razorpay settlement (usually T+2), and you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan.
+- **On AllCoaching, UPI and card checkout is part of every plan**, payments go straight into your own Razorpay, with instant settlement available, and you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan.
 
 ## What does accepting UPI payments for online courses mean?
 
 Accepting UPI payment for online courses means a student pays your course fee from any UPI app, such as Google Pay, PhonePe or Paytm, and the money reaches your bank account with a record that links the payment to that student and that course. UPI moves the money; a payment gateway or platform verifies it and settles it to you.
 
-Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
+Payments: what came in and where every rupee went. Instant settlement available. Sample data.
 
 Three parties are involved, and it helps to keep them apart:
 
@@ -178,11 +178,11 @@ One more: do not leave payment records only inside a chat app. When a parent ask
 
 ## How UPI payments work on AllCoaching
 
-On AllCoaching, UPI and card checkout is part of every plan, and payouts reach your bank account automatically through Razorpay. You build your academy, set a price on each course, and students pay on your own academy website or Android app (iOS app on Growth and Pro, after 30 days). You still verify your identity and bank account during setup, because that is how regulated payments work in India.
+On AllCoaching, UPI and card checkout is part of every plan, and payments go straight into your own Razorpay, with instant settlement available. You build your academy, set a price on each course, and students pay on your own academy website or Android app (iOS app on Growth and Pro, after 30 days). You still verify your identity and bank account during setup, because that is how regulated payments work in India.
 
 Here is that setup in the AllCoaching studio, from start to finish:
 
-Setting up payments in the AllCoaching studio so course sales reach you (Hindi, with an English audio track)
+Connecting your own Razorpay, YouTube and Zoom in the AllCoaching studio (Hindi, with an English audio track)
 
 The path is the one this guide describes: sign up, choose a plan, upload your course, connect your domain and start selling. Every plan starts with a 7-day free trial with no card needed, and you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan. For the full picture of selling online, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india) and our guide to an [LMS with your own domain](https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india).
 
@@ -246,7 +246,7 @@ It works for a few students, but screenshots can be edited, each student is adde
 
 **How do students pay by UPI on AllCoaching?**
 
-Students pay with UPI or a card on your own academy website or app, course access opens after payment, and payouts reach your bank automatically through Razorpay. UPI checkout is part of every plan: the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, and Starter (₹6,999 a year) carries a 10% platform fee.
+Students pay with UPI or a card on your own academy website or app, course access opens after payment, and payments go straight into your own Razorpay, with instant settlement available. UPI checkout is part of every plan: the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, and Starter (₹6,999 a year) carries a 10% platform fee.
 
 **Which UPI payment gateway is best for online courses?**
 

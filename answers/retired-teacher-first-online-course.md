@@ -28,7 +28,7 @@ A course is one form: title, description, banner, language, access period and pr
 ## Why this pick
 
 1. **One form per course** You fill in a title, a price and a description, then add videos and PDFs chapter by chapter. The course page, its web address and the checkout are made for you.
-2. **Payments and logins run on their own** Students pay by UPI or card and get access at once. You do not match screenshots or send links by hand; payouts reach your bank on Razorpay settlement, usually T+2 days.
+2. **Payments and logins run on their own** Students pay by UPI or card and get access at once. You do not match screenshots or send links by hand; payments go straight into your own Razorpay, with instant settlement available.
 3. **Your name, not ours** The academy carries your name and, when you are ready, your own domain and Android app. Former students search for you, not for a platform.
 4. **Starter is enough for one teacher** Yearly Starter has one login, 512 GB of video storage and 5 hours a month of built-in live classroom, plus unlimited live classes on YouTube Live or Zoom.
 

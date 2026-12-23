@@ -75,7 +75,7 @@
       "id": "payments",
       "h2": "How do students pay on a coaching website?",
       "toc": "Payments",
-      "html": "<p><strong>Students pay through a checkout on your course page: they choose UPI or card, the payment gateway confirms it, course access opens, and the money is paid out to your bank.</strong> No payment screenshots, no manual adding to groups.</p>\n      <p>On WordPress this means a payment plugin, a gateway account, and testing that the two keep working after every update. On AllCoaching, UPI and card checkout through Razorpay is built in, and payouts go to your bank automatically. The gateway still verifies you once with PAN and bank details, and its charges on student payments are separate from your plan. Coupons and lead forms are included for launch offers and enquiries.</p>\n      <p>Before you share the site, buy one of your own courses with UPI on your phone. It is the fastest way to catch a confusing step. Our guide to <a href=\"/blog/accept-upi-payments-for-online-courses\">accepting UPI payments for online courses</a> lists the documents and charges.</p>"
+      "html": "<p><strong>Students pay through a checkout on your course page: they choose UPI or card, the payment gateway confirms it, course access opens, and the money is paid out to your bank.</strong> No payment screenshots, no manual adding to groups.</p>\n      <p>On WordPress this means a payment plugin, a gateway account, and testing that the two keep working after every update. On AllCoaching, UPI and card checkout through Razorpay is built in, and payments go straight into your own Razorpay, with instant settlement available. The gateway still verifies you once with PAN and bank details, and its charges on student payments are separate from your plan. Coupons and lead forms are included for launch offers and enquiries.</p>\n      <p>Before you share the site, buy one of your own courses with UPI on your phone. It is the fastest way to catch a confusing step. Our guide to <a href=\"/blog/accept-upi-payments-for-online-courses\">accepting UPI payments for online courses</a> lists the documents and charges.</p>"
     },
     {
       "id": "mobile",
@@ -166,7 +166,7 @@
     ],
     [
       "Can students pay fees by UPI on my coaching website?",
-      "Yes. Students pay on the course page by UPI or card, access opens automatically and the payout goes to your bank. On AllCoaching the checkout runs through Razorpay and is built in, and gateway charges on student payments are separate from the plan."
+      "Yes. Students pay on the course page by UPI or card, access opens automatically and the money goes straight into your own Razorpay. On AllCoaching the checkout runs through Razorpay and is built in, and gateway charges on student payments are separate from the plan."
     ],
     [
       "Will my coaching website show up on Google?",

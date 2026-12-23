@@ -143,7 +143,7 @@ Advantage 03
 
 ### Everything in One Studio
 
-Courses, PDF notes, test series, live classes, UPI and card checkout, automatic payouts and analytics — no separate tools to stitch together.
+Courses, PDF notes, test series, live classes, UPI and card checkout, payments straight into your own Razorpay and analytics — no separate tools to stitch together.
 
 Advantage 04
 

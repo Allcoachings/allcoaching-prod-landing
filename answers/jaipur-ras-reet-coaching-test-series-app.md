@@ -53,7 +53,7 @@ Yes. Level 1 and Level 2 are separate courses; a student can buy either or both,
 
 **Is there a limit on sales in a busy week?**
 
-No. No plan has a sales limit. Payments settle to your bank on Razorpay's cycle, usually T+2 days, with instant settlement available.
+No. No plan has a sales limit. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Can the tests be in Hindi?**
 

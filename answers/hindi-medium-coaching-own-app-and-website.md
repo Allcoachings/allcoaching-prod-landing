@@ -49,7 +49,7 @@ Google charges US$25 once for a Play Console account in your name. The studio bu
 
 **Can students pay ₹500 by UPI?**
 
-Yes. Students pay by UPI or card on your course page or in your Android app, and payouts reach your bank through Razorpay, usually T+2 days.
+Yes. Students pay by UPI or card on your course page or in your Android app, and payments go straight into your own Razorpay, with instant settlement available.
 
 **Which domain should we buy?**
 

@@ -128,7 +128,7 @@ The browser is already installed on every phone, it does not ask for storage, an
 
 ### How AllCoaching handles it
 
-AllCoaching works like Shopify, for coaching: you sign up, choose a plan, upload your course, connect your domain and start selling. Payments, student access, apps and hosting run on their own. Your academy website runs on your own domain on every plan, students pay by UPI or card with automatic Razorpay payouts, and live classes are unlimited through YouTube Live or Zoom, plus built-in live classroom hours. Our walkthrough on [creating an online academy without a developer](https://allcoaching.in/blog/online-coaching-academy-without-coding) shows the build in one evening, and [accepting UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses) covers the checkout side.
+AllCoaching works like Shopify, for coaching: you sign up, choose a plan, upload your course, connect your domain and start selling. Payments, student access, apps and hosting run on their own. Your academy website runs on your own domain on every plan, students pay by UPI or card with payments straight into your own Razorpay, and live classes are unlimited through YouTube Live or Zoom, plus built-in live classroom hours. Our walkthrough on [creating an online academy without a developer](https://allcoaching.in/blog/online-coaching-academy-without-coding) shows the build in one evening, and [accepting UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses) covers the checkout side.
 
 Build your own academy. Try it free for 7 days.
 

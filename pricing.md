@@ -238,7 +238,7 @@ How to buy
 
 ## From sign-up to your plan, in four steps.
 
-AllCoaching Technology runs a SaaS LMS platform. Educators pay a monthly or yearly subscription to use the studio. When students buy an educator's course, payment is collected through our gateway and settled to the educator after the platform fee (0% on monthly plans; 10%, 7.5% or 5% on yearly plans). You can also connect your own Razorpay, so students pay straight into your account.
+AllCoaching Technology runs a SaaS LMS platform. Educators pay a monthly or yearly subscription to use the studio. When students buy your course, they pay straight into your own Razorpay account, with instant settlement available, and the platform fee applies (0% on monthly plans; 10%, 7.5% or 5% on yearly plans).
 
 **1. Sign up**
 
@@ -266,7 +266,7 @@ Try your academy free for 7 days on any plan. Pick a plan when you are ready to 
 
 **GST and charges**
 
-Prices exclude GST, which is added at checkout, and the yearly platform fee is plus GST. Payment-gateway charges on student payments are separate and always shown. Payouts follow Razorpay settlement, usually T+2 days, and instant settlement is available.
+Prices exclude GST, which is added at checkout, and the yearly platform fee is plus GST. Payment-gateway charges on student payments are separate and always shown. Payments go straight into your own Razorpay, and instant settlement is available on it.
 
 **Monthly plans**
 
@@ -488,7 +488,7 @@ Plugins YouTube, Zoom, WhatsApp, Meta Pixel, Tag Manager
 
 Marketplace discovery
 
-Payouts to your bank Razorpay settlement, usually T+2 days; instant available
+Student payments Your own Razorpay, instant settlement available
 
 Export your data Any time, and for 30 days after you stop
 
@@ -547,7 +547,7 @@ Your own white-label Android app comes with every plan, in your name, logo and c
 
 **Which plugins and marketing tools are included?**
 
-Every plan includes plugins for Zoom, Razorpay and YouTube, with more being added, plus Meta Pixel and Google Tag Manager so you can track sign-ups and run ads to your academy. You switch them on from the studio.
+Every plan includes plugins for Zoom, Razorpay and YouTube, plus Meta Pixel and Google Tag Manager so you can track sign-ups and run ads to your academy. You switch them on from the studio.
 
 **Is there a free trial?**
 
@@ -591,7 +591,7 @@ Yes. Your student list, course content, payment history and analytics are export
 
 **When does the money from a sale reach my bank?**
 
-Student payments are collected through Razorpay and settled to your bank on Razorpay's cycle, usually T+2 days. Instant settlement is also available. Payment-gateway charges are separate.
+Students pay straight into your own Razorpay account. Instant settlement is available on it. Payment-gateway charges are separate.
 
 **Are there any other charges?**
 

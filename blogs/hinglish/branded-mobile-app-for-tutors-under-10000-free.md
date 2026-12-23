@@ -82,7 +82,7 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 - **Video** — 512 GB storage aur 512 GB streaming mahina, 1080p; YouTube video unlimited (branded player).
 - **Live classes** — YouTube Live ya Zoom par unlimited; built-in live classroom 5 ghante mahina.
 - **Courses, tests aur notes** — unlimited courses, tests aur students; DRM aur watermarking.
-- **Payments** — UPI aur card checkout, automatic payouts aapke bank me (90% yearly Starter par; gateway charges alag).
+- **Payments** — UPI aur card checkout, payments straight into your own Razorpay aapke bank me (90% yearly Starter par; gateway charges alag).
 - **Team** — 3 team seats; 6 ready landing pages; page builder aur blog.
 - **Marketplace listing** — AllCoaching marketplace app par listing, ek extra channel.
 

@@ -135,7 +135,7 @@ Branded Studio
 
 An educator's own app and space under her own name where her courses, students and payments live. **On AllCoaching it starts at ₹3,999 a month or ₹6,999 a year, set up in a few clicks** and becomes the home of her teaching business.
 
-UPI Payout
+UPI payments
 
 Payment received directly to the educator's own bank account via UPI when a student buys. **It means the money comes to her without cash, middlemen or strangers**, and on AllCoaching it.
 

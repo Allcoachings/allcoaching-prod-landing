@@ -97,7 +97,7 @@ Course content: modules hold videos, PDFs, tests and live classes, in the order 
 | Payment collection | ✗ | ✓ | Automated checkout, no screenshot |
 | Access on lapse | ✗ | ✓ | Auto-expiry, no manual remove |
 | Content leak protection | ✗ | ✓ | Login-gated, account-bound access |
-| Student data aur automatic payouts | ✗ | ✓ | Owned CRM, Monthly plans par 0% commission |
+| Student data aur payment seedha apne Razorpay me | ✗ | ✓ | Owned CRM, Monthly plans par 0% commission |
 
 Question Often Asked
 
@@ -187,9 +187,9 @@ Payment Gateway
 
 Woh checkout layer (UPI, card, net-banking, EMI) jo payment ko seedha access provisioning se jodta hai. App par yeh Razorpay-powered hota hai, isliye **successful payment turant entitlement bana deta hai**, manual confirmation ke bina.
 
-Automatic payouts
+Payments straight into your own Razorpay
 
-Settlement model jaha student ka payment automatic payout se educator ke bank account me aata hai (monthly plans par 100%, yearly Starter par 90%). Manual UPI ke ulta, jisme educator khud track karta hai ki kisne diya, yaha cash-flow automatic aur educator ke saath rehta hai.
+Settlement model jaha student ka payment seedha educator ke apne Razorpay me aata hai (monthly plans par 100%, yearly Starter par 90%). Manual UPI ke ulta, jisme educator khud track karta hai ki kisne diya, yaha cash-flow automatic aur educator ke saath rehta hai.
 
 Marketplace Discovery
 
@@ -229,9 +229,9 @@ AllCoaching par branded paid app Rs 3,999/mahina (0% commission) ya Rs 6,999/yea
 
 Teen levers se: har Telegram post, pinned message aur announcement me ek single clear CTA; existing paying members ke liye ek launch offer (early-bird ya bonus) taaki woh aasaani se shift ho jaayein; aur app par woh structure aur value jo Telegram de hi nahi sakta, jaise organized course, live classes, test series with ranks. Plus AllCoaching ka marketplace listing un students tak pahunchne ka ek extra raasta hai jo aapke Telegram member nahi the (guarantee nahi).
 
-**Kya AllCoaching par automatic payouts aur apni branding milti hai?**
+**Kya AllCoaching par payments straight into your own Razorpay aur apni branding milti hai?**
 
-Haan, dono. Student ne payment ki, to automatic payout se paisa educator ke bank account me aata hai: monthly plans par 100% (0% commission), yearly Starter par 90%; gateway charges alag. Aur studio shuru se hi white-labeled hai: aapka logo, colors aur naam student-facing experience me dikhte hain. Custom domain har plan me included hai.
+Haan, dono. Student ne payment ki, to paisa seedha educator ke apne Razorpay me aata hai: monthly plans par 100% (0% commission), yearly Starter par 90%; gateway charges alag. Aur studio shuru se hi white-labeled hai: aapka logo, colors aur naam student-facing experience me dikhte hain. Custom domain har plan me included hai.
 
 **Telegram channel se app par shift karne me kitna time lagta hai?**
 

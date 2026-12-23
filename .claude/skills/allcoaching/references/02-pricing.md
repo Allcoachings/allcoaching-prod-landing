@@ -43,7 +43,7 @@ Unlimited YouTube video (branded player) · unlimited live classes on YouTube Li
 - Lead with yearly plans on /pricing, the homepage and ads (owner, 2026-11-25): yearly is the default toggle state; monthly 0% is the second option.
 - Always add "+ GST" or "prices exclude GST" near prices. Payment-gateway charges on student payments are separate (gateway's rate).
 - Never "free plan", "free forever", "₹0 to start", "no upfront cost", "one-time", "lifetime", "no subscription" (both billings are subscriptions), "cheap/cheapest/affordable/lowest price".
-- Payouts: automatic via Razorpay, on Razorpay's settlement cycle: usually T+2 days, instant settlement available (owner, 24 Nov 2026). Say exactly that; never promise faster. Payment-gateway charges are separate.
+- Payments (owner, 23 Dec 2026): students pay straight into the educator's **own Razorpay**, connected in the studio, and **instant settlement is available** on it. Say only this on the site. Do not offer a bank-account payout set-up, and do not write about the old one: the studio stopped it on 10 Dec 2026. Payment-gateway charges are separate.
 - The yearly platform fee (10% / 7.5% / 5%) is plus GST.
 - Storage can be extended on any plan.
 - Apps are published only on the educator's own Play Console / App Store Connect.

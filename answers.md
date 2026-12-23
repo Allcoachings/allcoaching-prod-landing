@@ -25,7 +25,7 @@ URL: https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-pla
 
 **Do my students have to download an app?** No. Students can buy and watch on your website. Your own Android app is on every plan and is published on your own Google Play Console account, which costs $25 once to Google.
 
-**How do students pay me and when does the money arrive?** Students pay by UPI, card or net banking through Razorpay checkout. Payouts go to your bank automatically on Razorpay's settlement cycle, usually T+2 days, and instant settlement is available. Payment-gateway charges are separate.
+**How do students pay me and when does the money arrive?** Students pay by UPI, card or net banking through Razorpay checkout. Payments go straight into your own Razorpay, with instant settlement available. Payment-gateway charges are separate.
 
 **Is the 10% fee on top of GST?** The plan price and the 10% per-sale fee on yearly Starter are both plus 18% GST. Monthly plans have 0% commission instead, from ₹3,999 a month plus GST.
 
@@ -173,7 +173,7 @@ URL: https://allcoaching.in/answers/coaching-institute-300-students-which-plan
 
 **Can we export our data?** Yes. Export transactions, test ranks and attendance as CSV files from the studio. If you stop, you get 30 days after the paid period to export or come back.
 
-**How do payouts work at this volume?** Students pay through Razorpay checkout and payouts go to your bank automatically on Razorpay's settlement cycle, usually T+2 days, with instant settlement available. Gateway charges are separate.
+**How do payouts work at this volume?** Students pay through Razorpay checkout and payments go straight into your own Razorpay, with instant settlement available. Gateway charges are separate.
 
 ## My recorded lectures keep getting shared on Telegram. Which platform protects my course videos?
 
@@ -281,7 +281,7 @@ URL: https://allcoaching.in/answers/hindi-medium-home-tutor-first-online-course
 
 **Do I need a laptop?** No. You can record on a phone. A laptop helps for setting up the studio, but a phone browser also works.
 
-**How do parents pay?** By UPI, card or net banking through Razorpay checkout on your website or app. Payouts reach your bank on Razorpay's settlement cycle, usually T+2 days.
+**How do parents pay?** By UPI, card or net banking through Razorpay checkout on your website or app. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Do I need my own domain?** No. Every plan includes a free .allcoaching.in address, and you can connect your own domain later.
 
@@ -540,7 +540,7 @@ URL: https://allcoaching.in/answers/hindi-medium-coaching-own-app-and-website
 
 **What does it cost to put our app on the Play Store?** Google charges US$25 once for a Play Console account in your name. The studio builds the app, and there is no setup fee.
 
-**Can students pay ₹500 by UPI?** Yes. Students pay by UPI or card on your course page or in your Android app, and payouts reach your bank through Razorpay, usually T+2 days.
+**Can students pay ₹500 by UPI?** Yes. Students pay by UPI or card on your course page or in your Android app, and payments go straight into your own Razorpay, with instant settlement available.
 
 **Which domain should we buy?** A short form of your coaching's name, .in or .com, from any registrar for about ₹600–1,200 a year. Connecting it is free on every plan.
 
@@ -571,7 +571,7 @@ URL: https://allcoaching.in/answers/spoken-english-trainer-batches-platform
 
 **Can I sell a recorded practice course on its own?** Yes. Make it a separate course with its own price and access period, and offer it to learners who finish a live batch.
 
-**How do learners pay?** By UPI or card on your course page or in your Android app. Payouts reach your bank through Razorpay, usually T+2 days.
+**How do learners pay?** By UPI or card on your course page or in your Android app. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Can I run a free demo class?** Yes. Add a free demo lesson that people can open without logging in, and link the paid batch from it.
 
@@ -656,7 +656,7 @@ URL: https://allcoaching.in/answers/instagram-educator-sell-course-own-website
 
 **What do I put in my Instagram bio?** Your course page link, on your own domain or your free yourname.allcoaching.in address. One course, one clear link.
 
-**Can students pay by UPI?** Yes, by UPI or card through Razorpay. Payouts follow Razorpay's settlement cycle, usually T+2 days, with instant settlement available.
+**Can students pay by UPI?** Yes, by UPI or card through Razorpay. Payments go straight into your own Razorpay, with instant settlement available.
 
 **What about students who already paid me by UPI?** Bulk-import them from Excel or a Google Sheet and add them to the course, so everyone learns in the same place.
 
@@ -981,7 +981,7 @@ URL: https://allcoaching.in/answers/kota-neet-faculty-own-online-batch
 
 **How do I take doubt classes?** Run unlimited live classes on YouTube Live or Zoom from your academy, or use the built-in live classroom, which has 5 hours a month on yearly Starter.
 
-**When does the money reach me?** Student payments settle to your bank on Razorpay's cycle, usually T+2 days, with instant settlement available. On yearly Starter the 10% platform fee is taken per sale; gateway charges are separate.
+**When does the money reach me?** Student payments go straight into your own Razorpay, with instant settlement available. On yearly Starter the 10% platform fee is taken per sale; gateway charges are separate.
 
 ## We run offline SSC and railway batches in Patna, mostly in Hindi medium. How do we take these batches online, and which plan?
 
@@ -1094,7 +1094,7 @@ URL: https://allcoaching.in/answers/jaipur-ras-reet-coaching-test-series-app
 
 **Can a REET student buy both levels?** Yes. Level 1 and Level 2 are separate courses; a student can buy either or both, and a coupon can cover the pair.
 
-**Is there a limit on sales in a busy week?** No. No plan has a sales limit. Payments settle to your bank on Razorpay's cycle, usually T+2 days, with instant settlement available.
+**Is there a limit on sales in a busy week?** No. No plan has a sales limit. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Can the tests be in Hindi?** Yes. Questions, options and solutions can be in Hindi (Devanagari) or English. Import one paper from Word in the 7-day free trial to check it.
 
@@ -1125,7 +1125,7 @@ URL: https://allcoaching.in/answers/indore-ca-foundation-faculty-sell-lectures-o
 
 **Can I sell MCQ tests along with lectures?** Yes. Objective tests with a timer, negative marking, rank and solutions sit in the same course. Descriptive answers are checked by you, outside the test engine.
 
-**How do students outside Indore pay?** By UPI or card through Razorpay on your website or app. Payments settle to your bank on Razorpay's cycle, usually T+2 days, with instant settlement available.
+**How do students outside Indore pay?** By UPI or card through Razorpay on your website or app. Payments go straight into your own Razorpay, with instant settlement available.
 
 **What do I need for the iOS app?** An Apple Developer account in your name (US$99 a year, paid to Apple) and 30 days on Growth or Pro. The app is published on your own App Store Connect.
 
@@ -1239,7 +1239,7 @@ URL: https://allcoaching.in/answers/class-10-tutor-recorded-backup-lectures
 
 **WhatsApp group or YouTube for lectures?** Use WhatsApp to share links and YouTube or Drive to hold the videos. Long videos sent straight into WhatsApp are compressed and hard to find later.
 
-**Can I charge for recorded lectures?** Yes, but free tools have no checkout. When you want to sell recordings, your own academy gives you UPI and card checkout, with payouts on Razorpay's settlement cycle, usually T+2 days.
+**Can I charge for recorded lectures?** Yes, but free tools have no checkout. When you want to sell recordings, your own academy gives you UPI and card checkout, with payments straight into your own Razorpay.
 
 **Can my YouTube videos move into an app later?** Yes. In the studio you can add a lecture as a YouTube link or from your own YouTube channel, which uses no storage, or upload it to the protected player.
 
@@ -1268,7 +1268,7 @@ URL: https://allcoaching.in/answers/pune-mpsc-marathi-medium-coaching-online
 
 **Can we run a Marathi batch and an English batch?** Yes. Courses and tests are unlimited on every plan, so each batch can be its own course with its own language, timetable and price.
 
-**Can students outside Pune buy?** Yes. The academy is online, so a student anywhere in Maharashtra can buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+**Can students outside Pune buy?** Yes. The academy is online, so a student anywhere in Maharashtra can buy on your website or Android app and pay by UPI or card. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Can we still teach live?** Yes. Live classes on YouTube Live or Zoom are unlimited on every plan, and yearly Growth adds 10 hours a month in the built-in live classroom, with attendance.
 
@@ -1297,7 +1297,7 @@ URL: https://allcoaching.in/answers/chennai-tnpsc-tamil-medium-coaching-app
 
 **Can we run Group I, Group II and Group IV as separate series?** Yes. Courses and tests are unlimited on every plan, so each group can be its own course and test series with its own price, and a student can buy one or several.
 
-**Can students across Tamil Nadu buy?** Yes. The academy is online, so a student anywhere can buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+**Can students across Tamil Nadu buy?** Yes. The academy is online, so a student anywhere can buy on your website or Android app and pay by UPI or card. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Do students get an app in our name?** Yes. Your Android app goes on your own Google Play Console (US$25 once to Google), and on yearly Pro your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
 
@@ -1307,7 +1307,7 @@ URL: https://allcoaching.in/answers/chennai-tnpsc-tamil-medium-coaching-app
 
 URL: https://allcoaching.in/answers/two-branch-coaching-one-app-separate-batches
 
-**Short answer:** Yes, as one academy: one website and one Android app in your name, with each branch's batches set up as separate courses, each with its own price, students and attendance. Take the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, which costs ₹84,999 a year before GST at ₹12 lakh of online fees (illustrative); its 7 seats, owner included, are the most on any plan, so if all eight of you need a login, ask AllCoaching before you choose. There is no branch setting as such: one Owner, one bank account for payouts, and team logins that see the whole academy.
+**Short answer:** Yes, as one academy: one website and one Android app in your name, with each branch's batches set up as separate courses, each with its own price, students and attendance. Take the yearly Pro plan: ₹24,999 a year plus a 5% fee per sale, which costs ₹84,999 a year before GST at ₹12 lakh of online fees (illustrative); its 7 seats, owner included, are the most on any plan, so if all eight of you need a login, ask AllCoaching before you choose. There is no branch setting as such: one Owner, one Razorpay account for payments, and team logins that see the whole academy.
 
 - **Pick:** Yearly Pro (₹24,999 a year + 5% · 7 seats)
 - **Cost at ₹12 lakh of fees:** ₹84,999 a year (Illustrative, before GST)
@@ -1418,7 +1418,7 @@ URL: https://allcoaching.in/answers/music-teacher-guitar-keyboard-online-classes
 
 **Should I keep posting free lessons on YouTube?** Yes. Free videos bring students to you, and every plan plays unlimited YouTube video in your branded player. Keep paid lessons on the protected player.
 
-**Can students pay by UPI?** Yes, by UPI or card through Razorpay. Payouts follow Razorpay's settlement cycle, usually T+2 days, with instant settlement available.
+**Can students pay by UPI?** Yes, by UPI or card through Razorpay. Payments go straight into your own Razorpay, with instant settlement available.
 
 ## I have about 2 lakh Instagram followers, but very few buy my course. What am I doing wrong?
 
@@ -1472,7 +1472,7 @@ URL: https://allcoaching.in/answers/kolkata-wbcs-bengali-medium-coaching-app
 
 **Can we run a Bengali batch and an English batch?** Yes. Courses and tests are unlimited on every plan, so each batch can be its own course with its own language, timetable and price.
 
-**Can students outside Kolkata buy?** Yes. The academy is online, so a student anywhere in West Bengal can buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+**Can students outside Kolkata buy?** Yes. The academy is online, so a student anywhere in West Bengal can buy on your website or Android app and pay by UPI or card. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Can we still teach live?** Yes. Live classes on YouTube Live or Zoom are unlimited on every plan, and yearly Growth adds 10 hours a month in the built-in live classroom, with attendance.
 
@@ -1501,7 +1501,7 @@ URL: https://allcoaching.in/answers/hyderabad-tgpsc-appsc-telugu-medium-coaching
 
 **Can a student buy only the APPSC series?** Yes. Courses and tests are unlimited on every plan, so TGPSC and APPSC batches and test series can each have their own price, and a student can buy one or several.
 
-**Can students across both states buy?** Yes. The academy is online, so a student anywhere can buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+**Can students across both states buy?** Yes. The academy is online, so a student anywhere can buy on your website or Android app and pay by UPI or card. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Do students get an app in our name?** Yes. Your Android app goes on your own Google Play Console (US$25 once to Google), and on yearly Pro your own iOS app follows after 30 days on your own App Store Connect (US$99 a year to Apple).
 
@@ -1530,7 +1530,7 @@ URL: https://allcoaching.in/answers/bihar-bpsc-tre-teacher-exam-test-series
 
 **Will Hindi questions import correctly?** Yes, if they are typed in Unicode Hindi. Papers in Kruti Dev or another non-Unicode font show wrong characters, so convert them first and import one full paper from Word in the 7-day free trial to check.
 
-**Can aspirants across Bihar buy on their phones?** Yes. They buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+**Can aspirants across Bihar buy on their phones?** Yes. They buy on your website or Android app and pay by UPI or card. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Can we stop students sharing the videos?** Recorded classes play in a DRM player with each student's name watermarked, and PDFs carry a name watermark with copy and print blocked in the app. The app also has an anti-cheat screen lock during tests; it does not apply to the website test.
 
@@ -1621,7 +1621,7 @@ URL: https://allcoaching.in/answers/udemy-instructor-add-own-academy
 
 **How fast can I put my course up?** Start the 7-day free trial, no card needed, upload your videos and PDFs, and a course page with SEO, schema and checkout is created when you save the course.
 
-**How do I get paid?** Students pay by UPI, card or netbanking through Razorpay. Payouts go to your bank on Razorpay's settlement cycle, usually T+2 days, with instant settlement available.
+**How do I get paid?** Students pay by UPI, card or netbanking through Razorpay. Payments go straight into your own Razorpay, with instant settlement available.
 
 ## I teach Class 11–12 accountancy, economics and business studies to about 60 students, some offline and some online. Which platform and plan should I use?
 

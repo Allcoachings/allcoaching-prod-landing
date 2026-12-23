@@ -92,7 +92,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. For a study group that means unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), tests, PDF notes and recorded lessons under your own website and Android app (iOS app on Growth and Pro, after 30 days), with UPI or card checkout and payouts on Razorpay settlement, usually T+2.
+An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. For a study group that means unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), tests, PDF notes and recorded lessons under your own website and Android app (iOS app on Growth and Pro, after 30 days), with UPI or card checkout and payments straight into your own Razorpay.
 
 Published price
 

@@ -92,7 +92,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, notes, unlimited live classes on YouTube Live or Zoom (plus built-in live classroom hours) and UPI or card checkout with automatic Razorpay payouts.
+An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, notes, unlimited live classes on YouTube Live or Zoom (plus built-in live classroom hours) and UPI or card checkout with payments straight into your own Razorpay.
 
 Published price
 
@@ -315,7 +315,7 @@ Not in the sense of costing nothing. Exly Starter and TagMango Basic charge no y
 
 **Is there a Kajabi alternative with UPI payments?**
 
-Yes. Every AllCoaching plan includes UPI and card checkout with automatic Razorpay payouts, and TagMango's pricing mentions an Indian payment gateway. Kajabi's pricing page does not list payment methods, so ask Kajabi whether your Indian students can pay by UPI.
+Yes. Every AllCoaching plan includes UPI and card checkout with payments straight into your own Razorpay, and TagMango's pricing mentions an Indian payment gateway. Kajabi's pricing page does not list payment methods, so ask Kajabi whether your Indian students can pay by UPI.
 
 **Can I get my own Android and iOS app without Kajabi Pro?**
 

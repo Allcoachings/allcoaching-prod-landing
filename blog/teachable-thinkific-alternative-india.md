@@ -23,7 +23,7 @@ Both US platforms publish their prices in US dollars. Teachable starts at US$39 
 - **Teachable lists Starter at US$39 a month (US$29 billed annually) with a 7.5% transaction fee,** Builder at US$89 and Growth at US$189 a month with 0% transaction fees, and a 7-day free trial (checked 24 Oct 2026).
 - **Thinkific lists Start at US$109, Grow at US$219 and Expand at US$499 a month** (US$82, US$164 and US$374 billed annually), a 30-day free trial, and a branded mobile app as a US$199 a month add-on.
 - **Both price in US dollars;** Indian GST and foreign-currency card charges may apply, and neither pricing page lists UPI, so ask before you rely on it.
-- **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission**; **yearly plans start at ₹6,999 + 10% on sales (Starter)**; GST extra, 7-day free trial with no card, UPI and card checkout, with payouts following Razorpay settlement, usually T+2.
+- **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission**; **yearly plans start at ₹6,999 + 10% on sales (Starter)**; GST extra, 7-day free trial with no card, UPI and card checkout, with payments straight into your own Razorpay.
 - **On published rupee prices before taxes, AllCoaching's lowest-cost plan costs less than Learnyst and Edmingle Core at every sales level;** above about ₹4.7 lakh a year that plan is Starter monthly at 0% commission, ₹47,988 a year (₹3,999 a month).
 - **Your own Android app (iOS app on Growth and Pro, after 30 days) and your own domain are included on every AllCoaching plan.**
 - **If you also sell abroad, run both:** keep the US platform for dollar buyers and an Indian academy for rupee and UPI buyers.
@@ -96,7 +96,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom) and UPI or card checkout with payouts on Razorpay settlement, usually T+2.
+An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom) and UPI or card checkout with payments straight into your own Razorpay.
 
 Published price
 
@@ -307,7 +307,7 @@ Keeping the old and new platforms active at the same time during a switch, so cu
 
 **Is there an Indian alternative to Teachable and Thinkific that supports UPI?**
 
-Yes. AllCoaching includes UPI and card checkout on every plan, with payouts following Razorpay settlement, usually T+2, with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales, with a 7-day free trial and no card needed. Learnyst and Edmingle also price in rupees; ask them which payment methods your students can use.
+Yes. AllCoaching includes UPI and card checkout on every plan, with payments straight into your own Razorpay, with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales, with a 7-day free trial and no card needed. Learnyst and Edmingle also price in rupees; ask them which payment methods your students can use.
 
 **How much do Teachable and Thinkific cost in India?**
 

@@ -49,7 +49,7 @@ Your course page link, on your own domain or your free yourname.allcoaching.in a
 
 **Can students pay by UPI?**
 
-Yes, by UPI or card through Razorpay. Payouts follow Razorpay's settlement cycle, usually T+2 days, with instant settlement available.
+Yes, by UPI or card through Razorpay. Payments go straight into your own Razorpay, with instant settlement available.
 
 **What about students who already paid me by UPI?**
 

@@ -123,7 +123,7 @@ What a student sees: the course page with the buy button, a live class and works
 
 AllCoaching gives you your own language academy: batches with a timetable and attendance, live classes, recorded lessons in a DRM player with student-name watermarks, watermarked PDF worksheets, timed tests with explanations, completion certificates, automatic fee reminders and UPI checkout. You set it up yourself, on your own domain and your own Android app.
 
-The app is published on your own Play Console account, so the app, the domain and the student list stay yours, and team roles (Owner, Editor and Analyst) let other teachers help. Payouts follow Razorpay settlement, usually T+2 days.
+The app is published on your own Play Console account, so the app, the domain and the student list stay yours, and team roles (Owner, Editor and Analyst) let other teachers help. Payments go straight into your own Razorpay, with instant settlement available.
 
 Your own Android app, published on your own Play Console account. Studio preview · sample data.
 

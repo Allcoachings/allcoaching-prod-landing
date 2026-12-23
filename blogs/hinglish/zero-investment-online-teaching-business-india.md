@@ -190,7 +190,7 @@ First Paid Student
 
 Pehla student jo aapka course ya class kharidta hai. Yeh aapki niche aur audience par depend karta hai — kisi ko din lagte hain, kisi ko hafte ya mahine.
 
-Automatic Payouts
+Payments straight into your own Razorpay
 
 Student ka payment automatic aapke bank account me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag aur settlement gateway ke schedule par.
 

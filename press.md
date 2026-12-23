@@ -33,7 +33,7 @@ Key facts
 - **Category:** LMS for educators — a self-serve, white-label academy (own domain, own Android app, with iOS on Growth and Pro, after 30 days) with an optional marketplace listing as an extra. Every plan starts with a 7-day free trial.
 - **Current platform launched:** 2026, after five years of product development through hundreds of failed prototypes.
 - **Revenue model:** A 7-day free trial on every plan, with no card to sign up, then three plans (Starter, Growth, Pro) paid monthly at ₹3,999, ₹5,999 or ₹7,999 with **0% commission**, so educators keep 100% of every sale, or yearly at ₹6,999, ₹12,999 or ₹24,999 with a 10%, 7.5% or 5% platform fee on paid sales. No setup fee and no sales limit.
-- **Payout cadence:** automatic settlement. No minimum payout threshold.
+- **Payments:** students pay into the educator's own Razorpay account, with instant settlement available.
 - **Headquarters:** Prayagraj, Uttar Pradesh, India.
 - **Languages:** English and Hindi. Courses can be taught in any language.
 - **Compliance:** Aligned with DPDP Act 2023, IT Rules 2021, Consumer Protection E-Commerce Rules 2020, GST under SAC 999293.

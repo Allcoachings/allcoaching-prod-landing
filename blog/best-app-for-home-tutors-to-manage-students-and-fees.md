@@ -165,7 +165,7 @@ What a home tutor gets from ₹3,999 a month or ₹6,999 a year
 - **Student records** with contact, batch and the payments they made through your academy.
 - **Batches and slots** covering offline home students and online students together.
 - **Fee collection** by UPI and card, tied to the student record (payment-gateway charges apply).
-- **Automatic payouts** to your bank account.
+- **Payments straight into your own Razorpay** to your bank account.
 - **A branded studio** carrying your own name, on web and app.
 - **Sell alongside teaching** — recorded courses, notes and test series, keeping 100% on a monthly plan or 90–95% on a yearly plan.
 

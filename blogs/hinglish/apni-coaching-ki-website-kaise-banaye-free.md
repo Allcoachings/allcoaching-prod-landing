@@ -166,7 +166,7 @@ Aapke apne naam wala web address, jaise aapkacoaching.in. AllCoaching par apna d
 
 Payment Gateway
 
-Woh system jisse students website se direct UPI, card ya net-banking se fees bharte hain. **AllCoaching par yeh built-in hai aur educator ko yearly Starter par 90% aur monthly plans par 100% revenue automatic payouts par deta hai**.
+Woh system jisse students website se direct UPI, card ya net-banking se fees bharte hain. **AllCoaching par yeh built-in hai aur educator ko yearly Starter par 90% aur monthly plans par 100% revenue payments straight into your own Razorpay par deta hai**.
 
 Marketplace Discovery
 

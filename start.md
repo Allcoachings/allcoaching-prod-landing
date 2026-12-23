@@ -74,7 +74,7 @@ Why educators trust AllCoaching
 
 **Money goes to your bank**
 
-Students pay on your own Razorpay checkout. Payouts follow Razorpay settlement, usually T+2 days, with instant settlement available.
+Students pay on your own Razorpay checkout. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Your brand, not ours**
 
@@ -262,9 +262,9 @@ A few videos, PDF notes or a test, and the price you want. You can add more late
 
 Day 1
 
-**Your bank account, or your own Razorpay**
+**Your own Razorpay account**
 
-So student payments reach you. No Razorpay yet? Add your bank account and Razorpay verifies it. Keep your PAN and bank details ready.
+Students pay straight into it, with instant settlement available. No Razorpay yet? Create one on razorpay.com. Keep your PAN and bank details ready.
 
 Before your first sale
 
@@ -290,7 +290,7 @@ You won't do this alone
 
 ## Stuck on a step? Help is one tap away.
 
-[**Set up your profile** Studio tutorial · 2 min](https://allcoaching.in/features/academy-website) [**Create and sell a course** Studio tutorial · 3 min](https://allcoaching.in/features/courses) [**Get paid for your courses** Studio tutorial · 3 min](https://allcoaching.in/features/payments)
+[**Set up your profile** Studio tutorial · 2 min](https://allcoaching.in/features/academy-website) [**Create and sell a course** Studio tutorial · 3 min](https://allcoaching.in/features/courses) [**Connect your own Razorpay** Studio tutorial · 2 min](https://allcoaching.in/features/payments)
 
 [**WhatsApp the team** Hindi or English, Monday to Saturday](https://api.whatsapp.com/send/?phone=919889977262) [**Every feature, with a tutorial** 15 short studio videos](https://allcoaching.in/features/) [**Help and FAQ** Answers to common questions](https://allcoaching.in/faq)
 

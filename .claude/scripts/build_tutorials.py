@@ -71,7 +71,7 @@ def build(pages):
             live = ' data-live="1"' if is_public(vid) else ''
             items.append(f'''<li class="tu-ep" data-up="{up}"{live}>
           <button type="button" class="tu-play" data-ytpick="{vid}" data-thumb="/assets/x/tut/{ep}.webp" data-title="{e(title)}" data-ep="{ep}" aria-label="Play EP {ep}: {e(title)}">
-            <span class="tu-th"><img src="/assets/x/tut/{ep}.webp" alt="" loading="lazy" width="1280" height="720"/><span class="tu-dur">{mins(dur)}</span><span class="tu-soon">Releases {e(when(up))}</span></span>
+            <span class="tu-th"><img src="/assets/x/tut/{ep}.webp" alt="" loading="lazy" width="1280" height="720"/><span class="tu-dur">{mins(dur)}</span></span>
             <span class="tu-meta"><em>EP {ep}</em><b>{e(title)}</b></span>
           </button>
           {guide}

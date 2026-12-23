@@ -83,7 +83,7 @@ Every platform is a destination you fill with your own reach. On AllCoaching you
 
 2. Published terms
 
-From ₹3,999 a month at 0% commission or ₹6,999 a year, after a 7-day free trial with no card. You keep 100% of every sale on monthly plans or 90% on yearly Starter (a 10% fee charged only on what you actually sell), and payouts land in your own bank automatically.
+From ₹3,999 a month at 0% commission or ₹6,999 a year, after a 7-day free trial with no card. You keep 100% of every sale on monthly plans or 90% on yearly Starter (a 10% fee charged only on what you actually sell), and payments go straight into your own Razorpay, with instant settlement available.
 
 3. You own what you build
 

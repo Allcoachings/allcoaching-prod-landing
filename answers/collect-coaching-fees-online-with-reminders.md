@@ -29,7 +29,7 @@ The same fee, two ways: six manual steps per student, or two at checkout. Illust
 
 1. **Reminders go out on their own** Students get automatic fee reminders before their access runs out, so nobody has to call or message each family.
 2. **Access follows payment** When the access period ends without a payment, the course closes for that student and opens again once they pay. No defaulter list to check by hand.
-3. **One register for every fee** Every payment lands in transactions with student, course, method and amount; export it as CSV for your accountant. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+3. **One register for every fee** Every payment lands in transactions with student, course, method and amount; export it as CSV for your accountant. Payments go straight into your own Razorpay, with instant settlement available.
 4. **0% at your size** At about ₹19 lakh of fees a year, a fixed ₹3,999 a month costs far less than any per-sale fee, and monthly Starter's 5 logins cover you, your accountant and your teacher.
 
 ## The maths at your fee total

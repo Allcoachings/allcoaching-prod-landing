@@ -74,7 +74,7 @@ The Payout screen in Settings, which only the Owner can open; amounts are sample
 
 - **Plan:** which plan the institute is on, and changing it.
 - **Billing:** what you pay AllCoaching and the invoices for it.
-- **Payouts:** the Razorpay account or bank account that student payments go to, described on the [payments page](https://allcoaching.in/features/payments).
+- **Payouts:** your own Razorpay account, where student payments go, described on the [payments page](https://allcoaching.in/features/payments).
 - **People:** who has a login and with which role.
 
 So keep the Owner account on a phone number and email that belong to you personally, not to the office or to a senior teacher. The Owner login is the one login you never hand over.
@@ -203,7 +203,7 @@ No. A teacher's studio login is enough to upload classes and tests. Your Google 
 
 On AllCoaching your app is published on your own Play Console account, so that account is yours to guard. Google's own guidance is to give team members limited access: "Controlling access levels ensures that team members see only the data and controls necessary for their roles while protecting sensitive settings like payment profiles and app publishing capabilities."2 If a developer or designer helps with the listing, add them there as a user with limited permissions. Do not share the account owner's password.
 
-The same applies if you connect your own Razorpay account for payouts. Razorpay's Dashboard has its own team roles, Owner, Admin, Manager, Operations, Finance and Support, and only the Owner can manage the team.3 Your accountant can get a role there without ever holding your login.
+The same applies if you connect your own Razorpay account. Razorpay's Dashboard has its own team roles, Owner, Admin, Manager, Operations, Finance and Support, and only the Owner can manage the team.3 Your accountant can get a role there without ever holding your login.
 
 If an agency set up your current app and holds these accounts, sort that out first. Our guide on [who owns an agency-built coaching app](https://allcoaching.in/blog/agency-built-coaching-app-who-owns-it) explains what to ask for.
 

@@ -151,7 +151,7 @@ This is attendance for the batches of a course you sell. The feature page does n
 
 When a student pays for a course through your academy's checkout, access to that course opens automatically, and the order appears in Transactions with the student, the course, how they paid and whether access was given. The payment and the access are one record, so there is nothing to match by hand.
 
-Checkout runs on Razorpay with UPI, card and net banking, as described on the [payments page](https://allcoaching.in/features/payments). In Transactions you can filter orders by Paid, Pending, Failed or Refunded, open one to see what the student paid and what reached you, and export the list. Payouts follow Razorpay's settlement cycle, usually T+2 days, and Razorpay itself notes that the cycle "is subject to bank approval and can vary based on your business vertical, risk factors and so on".2 Payment-gateway charges are separate from the plan price.
+Checkout runs on Razorpay with UPI, card and net banking, as described on the [payments page](https://allcoaching.in/features/payments). In Transactions you can filter orders by Paid, Pending, Failed or Refunded, open one to see what the student paid and what reached you, and export the list. Payments go straight into your own Razorpay, with instant settlement available. Razorpay itself notes that its settlement cycle "is subject to bank approval and can vary based on your business vertical, risk factors and so on".2 Payment-gateway charges are separate from the plan price.
 
 Transactions: payment status and access sit side by side on every order. Studio preview · sample data
 

@@ -75,7 +75,7 @@ For example, a recorded course at ₹999 sold to 50 students over time, keeping 
 
 The whole path, as six unhurried steps you can start whenever you wish:
 
-Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
+Payments: what came in and where every rupee went. Instant settlement available. Sample data.
 
 1. **Choose the subject you taught best** Pick the one topic, class or exam students always came to you for. Your depth there is the asset — you do not need to teach everything, only the thing you know deepest.
 2. **Set up your own branded studio** Create a studio and app under your own name — no website to build, no developer, no tech background. This becomes the home of your courses, students and payments.
@@ -142,7 +142,7 @@ Branded Studio
 
 A retired teacher's own app and space under their own name where their courses, students and payments live. **On AllCoaching it starts at ₹3,999 a month or ₹6,999 a year and needs no technical background.**
 
-UPI Payout
+UPI payments
 
 Payment received directly to the teacher's own bank account via UPI when a student buys. **On AllCoaching it**, with no cash, agents or middlemen.
 

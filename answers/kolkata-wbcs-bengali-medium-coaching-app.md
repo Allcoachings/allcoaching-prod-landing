@@ -53,7 +53,7 @@ Yes. Courses and tests are unlimited on every plan, so each batch can be its own
 
 **Can students outside Kolkata buy?**
 
-Yes. The academy is online, so a student anywhere in West Bengal can buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+Yes. The academy is online, so a student anywhere in West Bengal can buy on your website or Android app and pay by UPI or card. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Can we still teach live?**
 

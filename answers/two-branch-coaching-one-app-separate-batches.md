@@ -6,7 +6,7 @@ Source: https://allcoaching.in/answers/two-branch-coaching-one-app-separate-batc
 
 Short answer
 
-Yes, as one academy: one website and one Android app in your name, with each branch's batches set up as separate courses, each with its own price, students and attendance. Take the **yearly Pro plan: ₹24,999 a year plus a 5% fee per sale**, which costs ₹84,999 a year before GST at ₹12 lakh of online fees (illustrative); its 7 seats, owner included, are the most on any plan, so if all eight of you need a login, ask AllCoaching before you choose. There is no branch setting as such: one Owner, one bank account for payouts, and team logins that see the whole academy.
+Yes, as one academy: one website and one Android app in your name, with each branch's batches set up as separate courses, each with its own price, students and attendance. Take the **yearly Pro plan: ₹24,999 a year plus a 5% fee per sale**, which costs ₹84,999 a year before GST at ₹12 lakh of online fees (illustrative); its 7 seats, owner included, are the most on any plan, so if all eight of you need a login, ask AllCoaching before you choose. There is no branch setting as such: one Owner, one Razorpay account for payments, and team logins that see the whole academy.
 
 Pick **Yearly Pro** ₹24,999 a year + 5% · 7 seats
 

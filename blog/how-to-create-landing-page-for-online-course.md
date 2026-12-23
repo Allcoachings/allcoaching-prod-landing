@@ -131,7 +131,7 @@ Capability 04 · Pricing & Checkout
 
 ### UPI/card integrated, not redirected
 
-Price in ₹, with UPI and card checkout through Razorpay built in, so there is no separate gateway to connect. Payouts follow Razorpay settlement, usually T+2.
+Price in ₹, with UPI and card checkout through Razorpay built in, so there is no separate gateway to connect. Payments go straight into your own Razorpay, with instant settlement available.
 
 Capability 05 · Social Proof
 

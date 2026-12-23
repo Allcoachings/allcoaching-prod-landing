@@ -258,7 +258,7 @@ Earlier in the journey? Start with the course, not the app. See our guides to [c
 
 Every plan starts with a 7-day free trial with no card needed. After it, the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take **0% commission**, so you keep 100% of each sale, with no lock-in. The yearly plans (₹6,999, ₹12,999 or ₹24,999) take a 10%, 7.5% or 5% platform fee. On monthly or yearly, Growth and Pro add the iOS app after 30 days (it is not on Starter), and Pro adds 4K video. No plan has a sales limit or a setup fee. Prices exclude GST; see the [pricing page](https://allcoaching.in/pricing).
 
-Every plan also includes unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), unlimited video via YouTube, UPI and card checkout with automatic Razorpay payouts, Meta Pixel, Google Tag Manager and free themes.
+Every plan also includes unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), unlimited video via YouTube, UPI and card checkout with payments straight into your own Razorpay, Meta Pixel, Google Tag Manager and free themes.
 
 For the full journey to a first sale, read [how to sell courses online in India](https://allcoaching.in/blog/how-to-sell-courses-online-in-india).
 

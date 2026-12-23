@@ -28,7 +28,7 @@ A practice drill in the studio: set the time, marks, attempts and whether studen
 ## Why this pick
 
 1. **Daily practice as short drills** Make each drill a short test with a timer and auto-submit, unlimited attempts and random question order, so a child can repeat it and get the sums in a new order. Rank, percentile and a leaderboard show where the child stands in the batch.
-2. **Monthly fees without chasing** Set each course's access to one month. Automatic fee reminders go out before it ends, access closes until the fee is paid, and parents pay by UPI or card. Payouts follow Razorpay settlement, usually T+2 days.
+2. **Monthly fees without chasing** Set each course's access to one month. Automatic fee reminders go out before it ends, access closes until the fee is paid, and parents pay by UPI or card. Payments go straight into your own Razorpay, with instant settlement available.
 3. **Levels as courses, with certificates** Make each level its own course. When a child completes it, a completion certificate with your logo and the child's name is issued automatically, with a unique ID. It is your academy's completion proof, not a franchise level certificate or an accredited qualification.
 4. **Your name on the app, iPhone too** Yearly Growth gives your own Android app on your own Play Console, your own iOS app after 30 days for parents on iPhones, and 5 logins for you and up to four helpers. Teach live on Zoom or YouTube Live, unlimited, or in the built-in classroom (10 hours a month).
 

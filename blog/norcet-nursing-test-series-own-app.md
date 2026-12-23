@@ -132,7 +132,7 @@ What a student sees: the course page with the buy button, a live class and notes
 
 AllCoaching gives you your own academy for NORCET: timed tests with 1/3 negative marking, explanations, rank, percentile and a leaderboard; recorded classes in a DRM player with student-name watermarks; PDF notes; live classes; and UPI checkout. You set it up yourself, on your own domain and your own Android app.
 
-The app is published on your own Play Console account, so the app, the domain and the student list stay yours, and you can export ranks and your student list. Payouts follow Razorpay settlement, usually T+2 days.
+The app is published on your own Play Console account, so the app, the domain and the student list stay yours, and you can export ranks and your student list. Payments go straight into your own Razorpay, with instant settlement available.
 
 Your own Android app, published on your own Play Console account. Studio preview · sample data.
 

@@ -98,7 +98,7 @@ Course content: modules hold videos, PDFs, tests and live classes, in the order 
 | Access on lapse | ✗ | ✓ | Auto-expiry, no manual remove |
 | Members beyond 1024 | ✗ | ✓ | No group cap, unlimited batches |
 | Content leak protection | ✗ | ✓ | Login-gated, account-bound access |
-| Student data aur automatic payouts | ✗ | ✓ | Owned CRM, Monthly plans par 0% commission |
+| Student data aur payment seedha apne Razorpay me | ✗ | ✓ | Owned CRM, Monthly plans par 0% commission |
 
 Question Often Asked
 
@@ -173,9 +173,9 @@ Payment Gateway
 
 Woh checkout layer (UPI, card, net-banking, EMI) jo payment ko seedha access provisioning se jodta hai. App par yeh Razorpay-powered hota hai, isliye **successful payment turant entitlement bana deta hai**, manual confirmation ke bina.
 
-Automatic payouts
+Payments straight into your own Razorpay
 
-Settlement model jaha student ka payment automatic payout se educator ke bank account me aata hai (monthly plans par 100%, yearly Starter par 90%). Manual UPI ke ulta, jisme educator khud track karta hai ki kisne diya, yaha cash-flow automatic aur educator ke saath rehta hai.
+Settlement model jaha student ka payment seedha educator ke apne Razorpay me aata hai (monthly plans par 100%, yearly Starter par 90%). Manual UPI ke ulta, jisme educator khud track karta hai ki kisne diya, yaha cash-flow automatic aur educator ke saath rehta hai.
 
 Marketplace Discovery
 

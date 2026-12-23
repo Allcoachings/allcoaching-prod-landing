@@ -220,7 +220,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro), courses, tests, unlimited live classes and UPI checkout with automatic Razorpay payouts.
+An academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro), courses, tests, unlimited live classes and UPI checkout with payments straight into your own Razorpay.
 
 Published 0% plan
 

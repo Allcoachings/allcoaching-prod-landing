@@ -12,16 +12,16 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-For most Indian course sellers, the real choice is not which UPI gateway but what sits around it. Razorpay and Cashfree are the usual standalone picks; UPI itself carries **zero MDR by NPCI mandate** for bank-to-bank P2M payments, but gateways still charge a platform fee on standard plans, and a gateway alone does not open course access or reconcile refunds for you. If you want checkout and course access in one place, AllCoaching runs UPI and card payments inside your own academy website and Android app, from ₹6,999 a year plus 10% per sale or ₹3,999 a month at 0% commission (plus GST; gateway charges separate), with payouts on Razorpay settlement, usually T+2. If you sell through a payment link a few times a month, a gateway on its own costs less.
+For most Indian course sellers, the real choice is not which UPI gateway but what sits around it. Razorpay and Cashfree are the usual standalone picks; UPI itself carries **zero MDR by NPCI mandate** for bank-to-bank P2M payments, but gateways still charge a platform fee on standard plans, and a gateway alone does not open course access or reconcile refunds for you. If you want checkout and course access in one place, AllCoaching runs UPI and card payments inside your own academy website and Android app, from ₹6,999 a year plus 10% per sale or ₹3,999 a month at 0% commission (plus GST; gateway charges separate), with payments straight into your own Razorpay. If you sell through a payment link a few times a month, a gateway on its own costs less.
 
 ## Key takeaways
 
 - **UPI is zero-MDR by NPCI mandate** since January 2020 for P2M bank-to-bank transactions — but gateways still charge 0–2% platform fees on their standard plans.
 - **Razorpay, Cashfree, PhonePe Business, Paytm Business, Instamojo, and Stripe India** are the six realistic UPI gateway choices for Indian course sellers in 2026 — each with different fee structures and settlement defaults.
 - **Illustrative: in our ₹10 lakh educator model, the "free UPI" stack costs ₹73,000–₹1,88,000 a year** all-in when GST invoicing, refund management, reconciliation, and accountant overhead are honestly accounted — 7.3–18.8% of revenue.
-- **T+1 settlement is standard on premium plans**, T+2 on standard plans; on AllCoaching, payouts follow Razorpay settlement, usually T+2.
+- **T+1 settlement is standard on premium plans**, T+2 on standard plans; on AllCoaching, payments go straight into your own Razorpay, with instant settlement available.
 - **UPI Autopay supports recurring payments** for up to ₹15,000 per transaction without OTP since 2023 — check each gateway's charge for creating a mandate.
-- **AllCoaching puts checkout inside your academy** — UPI and card through a gateway, access on payment, payouts on Razorpay settlement — at 0% commission on every monthly plan or a fee per sale on yearly plans; gateway charges and GST filing stay separate.
+- **AllCoaching puts checkout inside your academy** — UPI and card through a gateway, access on payment, payments straight into your own Razorpay — at 0% commission on every monthly plan or a fee per sale on yearly plans; gateway charges and GST filing stay separate.
 
 ## Why UPI dominates Indian course payments.
 
@@ -154,9 +154,9 @@ When a payment clears, the student gets access to what they bought — no manual
 
 Included · Payouts and records
 
-### Automatic payouts and a transactions list
+### Payments straight into your own Razorpay and a transactions list
 
-Payouts reach your bank automatically, and every payment is listed in the studio and can be exported for your CA, which makes reconciliation simpler.
+Payments go straight into your own Razorpay, with instant settlement available, and every payment is listed in the studio and can be exported for your CA, which makes reconciliation simpler.
 
 Not included · Tax
 
@@ -182,7 +182,7 @@ Question Often Asked
 
 ### Which payment gateway has the lowest UPI MDR in India for course sales?
 
-Chasing the lowest MDR is the wrong comparison — **the real cost hides in platform fees, convenience charges, GST on those fees, and settlement delays**, which is where gateways differ for education merchants. A "0% MDR" gateway that charges a platform fee plus GST on every course sale is not cheaper than its ads suggest. The honest comparison is the all-in cost per ₹1,000 collected, including settlement speed. On AllCoaching, checkout runs through Razorpay, payouts reach your bank automatically, and the platform's own fee is 0% commission on every monthly plan or 10%, 7.5% or 5% per sale on yearly plans, on top of the gateway's charges.
+Chasing the lowest MDR is the wrong comparison — **the real cost hides in platform fees, convenience charges, GST on those fees, and settlement delays**, which is where gateways differ for education merchants. A "0% MDR" gateway that charges a platform fee plus GST on every course sale is not cheaper than its ads suggest. The honest comparison is the all-in cost per ₹1,000 collected, including settlement speed. On AllCoaching, checkout runs through Razorpay, payments go straight into your own Razorpay, with instant settlement available, and the platform's own fee is 0% commission on every monthly plan or 10%, 7.5% or 5% per sale on yearly plans, on top of the gateway's charges.
 
 Question Often Asked
 
@@ -208,9 +208,9 @@ If you are on a standalone gateway plus separate tools and want to move to [AllC
 6. **Day 6: Test a payment and a refund** Run one small test payment and one refund, and confirm both appear correctly in your studio's transactions and your bank.
 7. **Day 7: Retire the tools you no longer need** Stop sending old payment links, and keep your accounting tool for GST invoicing if you are registered. Fewer vendors, fewer reconciliations.
 
-Here is the payout setup from day 2 in the AllCoaching studio:
+Here is the Razorpay setup from day 2 in the AllCoaching studio:
 
-Setting up payments in the AllCoaching studio so course sales reach you (Hindi, with an English audio track)
+Connecting your own Razorpay, YouTube and Zoom in the AllCoaching studio (Hindi, with an English audio track)
 
 ## The strategic conclusion — buy the stack, not the gateway.
 
@@ -218,7 +218,7 @@ The "best UPI payment gateway for online courses" question is too narrow for mos
 
 On the standalone path: Razorpay, Cashfree, PhonePe Business, Paytm, Instamojo and Stripe India all process UPI at similar standard-plan rates, with differences in settlement timing, API maturity and brand recall. None of them deliver your course or run your academy.
 
-On the integrated path: AllCoaching gives you checkout through a gateway, course access on payment, automatic payouts, your own website and app and a marketplace listing, for a published plan — 0% commission on every monthly plan from ₹3,999, or a yearly plan from ₹6,999 plus a fee per sale. GST invoicing and filing stay with your CA either way.
+On the integrated path: AllCoaching gives you checkout through a gateway, course access on payment, payments straight into your own Razorpay, your own website and app and a marketplace listing, for a published plan — 0% commission on every monthly plan from ₹3,999, or a yearly plan from ₹6,999 plus a fee per sale. GST invoicing and filing stay with your CA either way.
 
 Use a standalone gateway if you only sell through payment links and run course delivery elsewhere. If you want the whole academy in one place under your own brand, an integrated platform is usually simpler.
 
@@ -307,7 +307,7 @@ Razorpay's standard merchant plan charges 2% per transaction for domestic UPI pl
 
 **Which UPI gateway has the fastest settlement for course sellers?**
 
-Most major UPI gateways offer T+2 settlement on standard plans and T+1 on premium plans. Cashfree was historically the fastest with T+1 default for many merchants. Razorpay offers Instant Settlement (within minutes) as a paid add-on at approximately 0.15% of settlement amount. On AllCoaching, payouts reach the educator's bank automatically with no add-on fee; timing follows the gateway's settlement cycle.
+Most major UPI gateways offer T+2 settlement on standard plans and T+1 on premium plans. Cashfree was historically the fastest with T+1 default for many merchants. Razorpay offers Instant Settlement (within minutes) as a paid add-on at approximately 0.15% of settlement amount. On AllCoaching, payments go straight into your own Razorpay, with instant settlement available.
 
 **Do I need a separate GST invoicing tool with my UPI gateway?**
 
@@ -327,7 +327,7 @@ For a ₹10 lakh annual revenue educator on a standalone UPI gateway stack: gate
 
 **How does AllCoaching's integrated UPI compare with a standalone gateway?**
 
-They solve different jobs. A standalone gateway collects payments; you still need course delivery, access control and a website or app around it. AllCoaching runs checkout through a gateway inside your own academy — access on payment, automatic payouts, your own website and app — for 0% commission on every monthly plan (from ₹3,999 a month) or a 10%, 7.5% or 5% fee per sale on yearly plans. The gateway's own charges still apply, and GST invoicing stays with your CA. If a payment link is all you need, a standalone gateway is cheaper; if you want the whole academy under your brand, the integrated route is usually simpler.
+They solve different jobs. A standalone gateway collects payments; you still need course delivery, access control and a website or app around it. AllCoaching runs checkout through a gateway inside your own academy — access on payment, payments straight into your own Razorpay, your own website and app — for 0% commission on every monthly plan (from ₹3,999 a month) or a 10%, 7.5% or 5% fee per sale on yearly plans. The gateway's own charges still apply, and GST invoicing stays with your CA. If a payment link is all you need, a standalone gateway is cheaper; if you want the whole academy under your brand, the integrated route is usually simpler.
 
 **Which UPI payment tools are best suited for collecting fees from students online in India?**
 

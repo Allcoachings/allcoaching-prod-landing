@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://allcoaching.in/faq</loc>
-    <lastmod>2026-12-11T09:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T12:00:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://allcoaching.in/privacy</loc>
-    <lastmod>2026-10-30T12:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T12:00:00+05:30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -81,13 +81,13 @@
   </url>
   <url>
     <loc>https://allcoaching.in/terms</loc>
-    <lastmod>2026-11-07T09:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T12:00:00+05:30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://allcoaching.in/educator-agreement</loc>
-    <lastmod>2026-12-11T09:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T12:00:00+05:30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -120,7 +120,7 @@
   <!-- features:start -->
   <url>
     <loc>https://allcoaching.in/features/</loc>
-    <lastmod>2026-11-25T12:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T12:00:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -168,7 +168,7 @@
   </url>
   <url>
     <loc>https://allcoaching.in/features/payments</loc>
-    <lastmod>2026-11-25T12:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T12:00:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2381,13 +2381,13 @@
   </url>
   <url>
     <loc>https://allcoaching.in/refund-policy</loc>
-    <lastmod>2026-11-07T09:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T12:00:00+05:30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://allcoaching.in/delivery-policy</loc>
-    <lastmod>2026-11-07T09:00:00+05:30</lastmod>
+    <lastmod>2026-12-23T12:00:00+05:30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

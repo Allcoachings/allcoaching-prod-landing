@@ -186,7 +186,7 @@ What AllCoaching does not do: it does not check your lessons for SEBI compliance
 
 - **Yearly plans (fixed fee, small fee per sale):** Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
 - **Monthly plans (0% commission):** Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.
-- All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. iOS app on Growth and Pro, after 30 days. Payouts follow Razorpay settlement, usually T+2 days.
+- All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. iOS app on Growth and Pro, after 30 days. Payments go straight into your own Razorpay, with instant settlement available.
 
 Build your own academy. Try it free for 7 days.
 

@@ -62,7 +62,7 @@ Each batch needs its own page: who it is for, the syllabus, the teacher, the sch
 
 Studio preview · sample data. Own domain, Meta Pixel and Google Tag Manager are on every plan.
 
-This is the part AllCoaching automates. It works like Shopify, for coaching: you sign up, choose a plan, upload your course, connect your domain and start selling. Every plan includes the website on your own domain, your own white-label Android app (the iOS app is on Growth and Pro, after 30 days), Meta Pixel and Google Tag Manager, and UPI or card checkout with automatic Razorpay payouts. The monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, so you keep 100% of every sale, and Starter is ₹6,999 a year plus 10% of sales, all plus GST, after a 7-day free trial with no card needed.
+This is the part AllCoaching automates. It works like Shopify, for coaching: you sign up, choose a plan, upload your course, connect your domain and start selling. Every plan includes the website on your own domain, your own white-label Android app (the iOS app is on Growth and Pro, after 30 days), Meta Pixel and Google Tag Manager, and UPI or card checkout with payments straight into your own Razorpay. The monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, so you keep 100% of every sale, and Starter is ₹6,999 a year plus 10% of sales, all plus GST, after a 7-day free trial with no card needed.
 
 Build your own academy. Try it free for 7 days.
 
@@ -180,7 +180,7 @@ Parents of NEET and JEE students, and adults buying a costly course, often want 
 
 ### UPI checkout
 
-Payment should take seconds: UPI or card on the course page, with access to the course given automatically. Bank transfers and payment screenshots lose students and create manual work. Our guide on [accepting UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses) explains the options; on AllCoaching, UPI and card checkout with automatic Razorpay payouts is built into every plan.
+Payment should take seconds: UPI or card on the course page, with access to the course given automatically. Bank transfers and payment screenshots lose students and create manual work. Our guide on [accepting UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses) explains the options; on AllCoaching, UPI and card checkout with payments straight into your own Razorpay is built into every plan.
 
 ## Retention and word of mouth: the channel most institutes forget
 
@@ -382,7 +382,7 @@ Cost per enrolment is the money spent on a channel in a period divided by the pa
 
 **How does AllCoaching help with coaching institute marketing?**
 
-AllCoaching gives you the foundation every channel needs: an academy website on your own domain, your own Android app (iOS on Growth and Pro, after 30 days), course pages, UPI and card checkout with automatic Razorpay payouts, and Meta Pixel and Google Tag Manager on every plan. The monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, and Starter is ₹6,999 a year plus 10% of sales, all plus GST, after a 7-day free trial with no card needed.
+AllCoaching gives you the foundation every channel needs: an academy website on your own domain, your own Android app (iOS on Growth and Pro, after 30 days), course pages, UPI and card checkout with payments straight into your own Razorpay, and Meta Pixel and Google Tag Manager on every plan. The monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, and Starter is ₹6,999 a year plus 10% of sales, all plus GST, after a 7-day free trial with no card needed.
 
 ## Sources
 

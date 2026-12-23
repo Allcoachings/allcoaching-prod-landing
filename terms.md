@@ -8,7 +8,7 @@ Legal
 
 # Terms of Service
 
-Last updated: 28 October 2026
+Last updated: 23 December 2026
 
 These Terms of Service (the **"Terms"**) govern your access to and use of the websites (including allcoaching.in and studio.allcoaching.in), mobile applications, marketplace, and related services (collectively, the **"Services"**) operated by **ALLCOACHING TECHNOLOGY**, based in Prayagraj, Uttar Pradesh, India (**"AllCoaching"**, **"we"**, **"us"**, **"our"**). By creating an account or using the Services, you agree to these Terms and to our [Privacy Policy](https://allcoaching.in/privacy). If you register as an educator, the [Educator Agreement](https://allcoaching.in/educator-agreement) additionally applies to you and prevails over these Terms in case of conflict.
 
@@ -48,7 +48,7 @@ Educators sell on the Services under the [Educator Agreement](https://allcoachin
 
 Prices are set by educators and displayed inclusive of the components stated at checkout. Payments are collected and processed through **RBI-authorised payment aggregators**; AllCoaching does not store your full card details. The total price, inclusions, access period, and refund terms applicable to a purchase are those displayed at the time of purchase. Plan prices and platform fees for educators are published on our [pricing page](https://allcoaching.in/pricing) and summarised in Clause 5A.
 
-## 5A. Plans, free trial and payouts (for educators)
+## 5A. Plans, free trial and student payments (for educators)
 
 **(a) Free trial.** Every plan starts with a 7-day free trial. No card is needed to start it, and nothing is charged automatically when it ends — you decide whether to continue on a paid plan.
 
@@ -56,7 +56,7 @@ Prices are set by educators and displayed inclusive of the components stated at 
 
 **(c) Upgrades and downgrades.** An upgrade takes effect as soon as the payment clears, and the unused value of your current plan is credited towards it. Downgrades are handled through support and take effect at your next billing date. Educators already on an earlier plan keep it until their renewal date.
 
-**(d) Payouts.** Your share of each successful sale is settled to your verified bank account automatically through our payment partner, Razorpay (authorised by the Reserve Bank of India), on its standard settlement cycle, subject to KYC and Razorpay's rules.
+**(d) Student payments.** You connect your own Razorpay account (Razorpay is authorised by the Reserve Bank of India) in the studio. Once it is connected and active, students pay straight into it, with instant settlement available, subject to KYC and Razorpay's rules. The platform fee on yearly plans, plus GST, is taken from each sale.
 
 **(e) If you stop or do not renew.** At the end of your paid period your academy goes offline to students. You then have 30 days to export your content and data, or to renew, which brings the academy back online. After those 30 days, the videos you uploaded are deleted.
 
