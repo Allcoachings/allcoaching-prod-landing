@@ -64,7 +64,7 @@ One sample order on a yearly plan with a 7.5% fee: the platform fee, the GST on 
 
 The same lines add up for all your sales in Settings, under Payout, in a list headed "Where your money went".
 
-Payouts follow Razorpay settlement, usually T+2 days, and instant settlement is available. Studio preview · sample data.
+Payments go straight into your own Razorpay, and instant settlement is available on it. Studio preview · sample data.
 
 If you want the wider market view first, our guides to [LMS software prices in India](https://allcoaching.in/blog/affordable-lms-for-independent-educators) and [zero-commission teaching platforms](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india) compare what different platforms charge. This guide stays with one question: given your sales, which of the two billing models leaves you paying less.
 
@@ -218,7 +218,7 @@ No: 18% GST is added to the plan price on both billings and to the platform fee 
 
 If you are registered for GST, ask your chartered accountant how the GST you pay on the plan and on the fee is treated in your returns; that is outside this guide.
 
-The gateway charge is Razorpay's, at Razorpay's rate, and it is the same question on a yearly or a monthly plan. Razorpay's documentation gives its standard settlement cycle as "T+2 working days, T being the date of transaction capture".3 On AllCoaching, payouts follow Razorpay settlement, usually T+2 days, and instant settlement is available. The checkout itself is identical on every plan: under Get paid you add your bank account once, Razorpay verifies it with a ₹1 test deposit, and each sale is then sent to that account.
+The gateway charge is Razorpay's, at Razorpay's rate, and it is the same question on a yearly or a monthly plan. Razorpay's documentation gives its standard settlement cycle as "T+2 working days, T being the date of transaction capture".3 On AllCoaching, payments go straight into your own Razorpay, and instant settlement is available. The checkout itself is identical on every plan: under Get paid you connect your own Razorpay once, and students pay straight into it.
 
 Get paid is the same on yearly and monthly plans. Shown before set-up. Studio preview · sample data.
 
@@ -359,7 +359,7 @@ Monthly plans include more built-in live-room hours (20, 50 and 90 a month again
 
 **When do I get my money on a yearly plan, and is the fee taken before the payout?**
 
-The platform fee and the GST on it are deducted from each sale, and the order screen in the studio shows the fee, the GST, the payment gateway charge and the net amount. Payouts follow Razorpay settlement, usually T+2 days, and instant settlement is available.
+The platform fee and the GST on it are deducted from each sale, and the order screen in the studio shows the fee, the GST, the payment gateway charge and the net amount. Payments go straight into your own Razorpay, and instant settlement is available on it.
 
 ## Sources
 

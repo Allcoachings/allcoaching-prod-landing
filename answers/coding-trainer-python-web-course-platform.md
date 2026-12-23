@@ -27,7 +27,7 @@ One course holds modules of video lessons, PDFs and tests, so each project can s
 
 ## Why this pick
 
-1. **Your course, your name** The course sells on your own website and Android app under your brand, with a course page, SEO and checkout created when you save it. Students pay by UPI or card and payouts reach your bank on Razorpay settlement, usually T+2 days.
+1. **Your course, your name** The course sells on your own website and Android app under your brand, with a course page, SEO and checkout created when you save it. Students pay by UPI or card and payments go straight into your own Razorpay, with instant settlement available.
 2. **Projects and live doubts** Put project briefs as PDFs at the end of each module, with links to your starter code on GitHub, and hold a live doubt class on Zoom or YouTube Live, unlimited on every plan. Yearly Starter also has 5 hours a month in the built-in live classroom, with recordings and attendance.
 3. **Certificates on completion** Completion certificates with your logo and the student's name are issued automatically when the student meets the criteria you set, each with a unique ID the student can download and share.
 4. **Lowest cost at your size** Under about ₹2.4 lakh of yearly sales, yearly Starter costs least. Screen recordings play at up to 1080p on Starter, enough for code if you record with a large editor font.

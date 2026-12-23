@@ -24,7 +24,7 @@ This guide walks through the five steps with the sub-steps inside each: what to 
 - **Plan one course first.** One exam or skill, one language, one group of students, and one free demo lesson beat ten half-built courses.
 - **A course is modules of video lessons, PDF notes and tests,** with live doubt classes on top. YouTube videos can stay unlisted so only enrolled students see them.
 - **Your own domain takes two DNS records** at your registrar. Register it in your own name so the address stays yours.
-- **Selling means a checkout, not WhatsApp screenshots:** students pay by UPI or card, access opens automatically, and the payout reaches your bank.
+- **Selling means a checkout, not WhatsApp screenshots:** students pay by UPI or card, access opens automatically, and the money goes straight into your own Razorpay.
 - **On AllCoaching the path is automated:** a 7-day free trial with no card, then a monthly plan (₹3,999, ₹5,999 or ₹7,999 a month) at 0% commission, or Starter at ₹6,999 a year with a 10% fee per sale, plus GST, with your own Android app on every plan and iOS on Growth and Pro, after 30 days.
 
 ## How to start an online academy: the 5 steps at a glance
@@ -175,7 +175,7 @@ Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager
 
 Four things happen on every sale, none of which need you. Logos belong to their owners.
 
-Indian students pay by UPI first. NPCI data reported in October 2026 showed 24.07 billion UPI transactions worth ₹29.37 lakh crore in September 2026 alone.3 If your checkout takes UPI, almost every student can pay in a few taps. On AllCoaching, UPI and card checkout are built in, and payouts follow Razorpay settlement, usually T+2.
+Indian students pay by UPI first. NPCI data reported in October 2026 showed 24.07 billion UPI transactions worth ₹29.37 lakh crore in September 2026 alone.3 If your checkout takes UPI, almost every student can pay in a few taps. On AllCoaching, UPI and card checkout are built in, and payments go straight into your own Razorpay, with instant settlement available.
 
 Gateways charge per transaction. Razorpay's standard plan, for example, lists a 2% platform fee per successful domestic transaction, with GST on that fee (checked October 2026).4 Count this alongside your academy plan when you work out what each sale earns you. The full setup is in our guide to [accepting UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses).
 

@@ -249,7 +249,7 @@ A price set in the first month and never revisited, with fees and live hours nev
 
 ## Pricing your courses on AllCoaching
 
-On AllCoaching you set the price of each course yourself, and students pay by UPI or card on your own academy website or Android app (iOS app on Growth and Pro, after 30 days), with payouts reaching your bank automatically through Razorpay. The path is the same automated one for every educator: sign up, choose a plan, upload your course, connect your domain and start selling.
+On AllCoaching you set the price of each course yourself, and students pay by UPI or card on your own academy website or Android app (iOS app on Growth and Pro, after 30 days), with payments going straight into your own Razorpay. The path is the same automated one for every educator: sign up, choose a plan, upload your course, connect your domain and start selling.
 
 The plan you choose sets the platform-fee line in the calculator. The monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, with no lock-in, so you keep 100% of each sale; Starter is ₹6,999 a year with a 10% platform fee. The [pricing page](https://allcoaching.in/pricing) lists what each plan includes. All prices exclude GST, and every plan starts with a 7-day free trial with no card needed, so you can build the course page and test your price before you pay.
 

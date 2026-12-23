@@ -27,7 +27,7 @@ One app for the student: buy the course, join the live class and read the notes.
 
 ## Why this pick
 
-1. **A real checkout, not screenshots** Students pay by UPI or card on the course page, access opens on its own, and payouts reach your bank through Razorpay, usually T+2 days.
+1. **A real checkout, not screenshots** Students pay by UPI or card on the course page, access opens on its own, and payments go straight into your own Razorpay, with instant settlement available.
 2. **Paid lessons behind a login** Videos play in a DRM player and PDFs carry each student's name, so a shared copy shows who it came from.
 3. **Telegram stays your free funnel** Post free lessons and a demo lesson people can open without logging in, then link the paid course from the channel.
 4. **Cost that follows your launch** At ₹6,999 a year plus 10%, a slow launch costs little. Past about ₹2.4 lakh of sales move to yearly Growth; past about ₹4.7 lakh, a monthly plan at 0%.

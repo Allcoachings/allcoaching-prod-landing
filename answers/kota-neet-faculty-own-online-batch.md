@@ -61,7 +61,7 @@ Run unlimited live classes on YouTube Live or Zoom from your academy, or use the
 
 **When does the money reach me?**
 
-Student payments settle to your bank on Razorpay's cycle, usually T+2 days, with instant settlement available. On yearly Starter the 10% platform fee is taken per sale; gateway charges are separate.
+Student payments go straight into your own Razorpay, with instant settlement available. On yearly Starter the 10% platform fee is taken per sale; gateway charges are separate.
 
 ## Asked in other ways
 

@@ -27,7 +27,7 @@ What your students see: your academy's name on the home screen, the course page 
 
 ## Why this pick
 
-1. **Your students already know you** You do not need discovery; you need checkout and delivery. Students pay on your own website by UPI or card through Razorpay checkout, and payouts reach your bank on Razorpay's settlement cycle, usually T+2 days, with instant settlement available.
+1. **Your students already know you** You do not need discovery; you need checkout and delivery. Students pay on your own website by UPI or card through Razorpay checkout, and payments go straight into your own Razorpay, with instant settlement available.
 2. **Your YouTube videos keep working** Every plan plays unlimited YouTube video inside your branded player. Paid lessons go on the DRM-protected player with each student's name as a watermark, so a shared link is not a free copy.
 3. **Room for a helper later** Yearly Starter has 3 team seats (yours included), 512 GB of video storage, 1080p and 5 hours a month of built-in live classroom. Unlimited live classes on YouTube Live or Zoom are on every plan.
 4. **A small fixed cost while you are small** Below about ₹2.4 lakh of yearly sales, yearly Starter costs least. Above that, yearly Growth does; above about ₹4.7 lakh, monthly Starter at 0% commission costs least.
@@ -53,7 +53,7 @@ No. Students can buy and watch on your website. Your own Android app is on every
 
 **How do students pay me and when does the money arrive?**
 
-Students pay by UPI, card or net banking through Razorpay checkout. Payouts go to your bank automatically on Razorpay's settlement cycle, usually T+2 days, and instant settlement is available. Payment-gateway charges are separate.
+Students pay by UPI, card or net banking through Razorpay checkout. Payments go straight into your own Razorpay, with instant settlement available. Payment-gateway charges are separate.
 
 **Is the 10% fee on top of GST?**
 

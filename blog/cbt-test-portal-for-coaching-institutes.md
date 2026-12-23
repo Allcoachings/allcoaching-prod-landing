@@ -205,7 +205,7 @@ You sell a test series by putting the tests in a course, giving the course a pri
 
 Price, MRP and access period of a new course in the studio, and the course as a student sees it on a phone. Studio preview and student view · sample data.
 
-On the New course screen you set your price, an optional MRP shown struck through, and an access period, for example 12 months for a full exam cycle. Students see the course on your academy website, on your own domain, and in your own Android app; on a phone, Tests sits in the bottom bar next to Courses and Library. Payments go through Razorpay checkout and are paid out to your bank on Razorpay's settlement cycle, usually T+2 days, with instant settlement available. See [payments](https://allcoaching.in/features/payments) and [your own app](https://allcoaching.in/features/mobile-app) for how each works.
+On the New course screen you set your price, an optional MRP shown struck through, and an access period, for example 12 months for a full exam cycle. Students see the course on your academy website, on your own domain, and in your own Android app; on a phone, Tests sits in the bottom bar next to Courses and Library. Payments go straight into your own Razorpay, with instant settlement available. See [payments](https://allcoaching.in/features/payments) and [your own app](https://allcoaching.in/features/mobile-app) for how each works.
 
 Your courses can also be discovered on the AllCoaching student app. Treat that as an extra; it does not replace your own marketing. A test series sells when your existing students tell their friends that the rank list was worth it, and when a free sample test brings a new student to your page.
 

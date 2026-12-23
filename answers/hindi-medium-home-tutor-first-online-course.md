@@ -43,7 +43,7 @@ No. You can record on a phone. A laptop helps for setting up the studio, but a p
 
 **How do parents pay?**
 
-By UPI, card or net banking through Razorpay checkout on your website or app. Payouts reach your bank on Razorpay's settlement cycle, usually T+2 days.
+By UPI, card or net banking through Razorpay checkout on your website or app. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Do I need my own domain?**
 

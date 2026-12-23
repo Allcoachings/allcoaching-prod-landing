@@ -44,7 +44,7 @@ Used in ads, social, WhatsApp and `blogs/hinglish/`. Roman script, natural mix (
 | Student export | "Export your student list" (owner, 5 Dec 2026) |
 | Import | "Bulk-import your students from Excel or Google Sheet" (owner, 4 Dec 2026) |
 | Course pages | "A course page with SEO, schema and checkout is created when you save a course" |
-| Payments | "UPI and card checkout; payouts go to your bank automatically" |
+| Payments | "UPI and card checkout, straight into your own Razorpay; instant settlement available" (owner, 23 Dec 2026) |
 | Tracking | "Add your own Meta Pixel and Google Tag Manager" |
 | Monthly flexibility | "Stop any month" / "no lock-in on monthly plans" |
 | Exit | "If you stop, you get 30 days to export your content and data" |

@@ -224,7 +224,7 @@ Payments
 
 ### Instant Payment-Linked Enrollment
 
-UPI and card checkout through Razorpay. When the payment clears, the student gets access to everything included in what they bought — PDF notes, recorded videos, live class links and test series. Payouts reach your bank automatically.
+UPI and card checkout through Razorpay. When the payment clears, the student gets access to everything included in what they bought — PDF notes, recorded videos, live class links and test series. Payments go straight into your own Razorpay, with instant settlement available.
 
 Access
 

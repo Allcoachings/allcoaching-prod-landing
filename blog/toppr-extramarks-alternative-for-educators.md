@@ -238,7 +238,7 @@ A weekly live doubt class, on YouTube Live, Zoom or the built-in live room, is w
 
 ### Fees parents can pay in a minute
 
-Monthly, term-wise or full-year fees with UPI or card checkout, and access that starts the moment the fee is paid. In AllCoaching this runs on its own, with automatic payouts through Razorpay.
+Monthly, term-wise or full-year fees with UPI or card checkout, and access that starts the moment the fee is paid. In AllCoaching this runs on its own, with payments straight into your own Razorpay.
 
 ## Which path fits you
 

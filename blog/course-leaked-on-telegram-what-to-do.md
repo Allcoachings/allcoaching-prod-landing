@@ -197,7 +197,7 @@ Your student list in the studio: match a watermarked name to an account and cut 
 
 AllCoaching works before the leak, not after it. Every plan streams your videos inside your own academy with a DRM player, puts each student's name as a watermark, and adds your logo to videos and PDFs. Takedown requests still go from you, as the copyright owner. And no platform, ours included, can stop a student filming the screen with a second phone.
 
-What else is in the studio that helps here: a course access period, so a course can expire after the exam; an export of your student list, so a watermarked name can be matched to an account; and your own website on your own domain and your own Android app on your own Play Console account, so your course is not sitting in someone else's channel. Payouts follow Razorpay settlement, usually T+2 days.
+What else is in the studio that helps here: a course access period, so a course can expire after the exam; an export of your student list, so a watermarked name can be matched to an account; and your own website on your own domain and your own Android app on your own Play Console account, so your course is not sitting in someone else's channel. Payments go straight into your own Razorpay, with instant settlement available.
 
 - **Yearly plans (lower fixed fee, small fee per sale):** Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
 - **Monthly plans (0% commission):** Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.

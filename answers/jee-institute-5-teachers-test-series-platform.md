@@ -29,7 +29,7 @@ Results in the studio: rank, score, accuracy, time and percentile for every stud
 1. **Six people need six logins** Team seats include you, the Owner. 5 teachers plus you is 6 people, so Pro with 7 seats fits with one to spare; Growth has 5. Teachers get Editor or Analyst roles, never your billing or payouts. Students never use a seat.
 2. **The test engine JEE students expect** Rank and percentile, negative marking, a timer, attempt limits, solutions and a leaderboard. In the app, an anti-cheat screen lock keeps students inside the test.
 3. **0% once sales grow** Yearly Pro adds a 5% fee per sale to ₹24,999 a year. Above about ₹14.2 lakh of yearly sales, monthly Pro at ₹7,999 a month and 0% commission costs less, with the same 7 seats and no sales limit.
-4. **Sold under your own name** The test series sells on your own website and Android app, with Razorpay checkout and payouts to your bank, usually T+2 days.
+4. **Sold under your own name** The test series sells on your own website and Android app, with Razorpay checkout and payments going straight into your own Razorpay.
 
 ## Seats and cost side by side
 

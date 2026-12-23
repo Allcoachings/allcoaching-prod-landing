@@ -99,7 +99,7 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 
 - Apni website (free.allcoaching.in address ya apna domain) aur apna Android app; iOS app Growth aur Pro par, 30 din ke baad — aapke apne developer accounts par.
 - Courses, tests, PDF notes, YouTube Live ya Zoom par unlimited live classes, plus built-in live classroom ke monthly hours.
-- UPI aur card checkout, automatic payouts, DRM aur watermarking.
+- UPI aur card checkout, payments straight into your own Razorpay, DRM aur watermarking.
 - AllCoaching marketplace app par listing — ek extra channel, guarantee nahi.
 
 ## Join karne ka asli kharcha — honest economics.

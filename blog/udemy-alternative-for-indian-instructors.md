@@ -91,7 +91,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), and UPI or card checkout, with payouts on Razorpay settlement, usually T+2 days.
+An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), and UPI or card checkout, with payments straight into your own Razorpay.
 
 Published price
 

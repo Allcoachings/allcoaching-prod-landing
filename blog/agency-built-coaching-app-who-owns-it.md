@@ -165,9 +165,9 @@ The academy's site on a phone: home, a course page and My library. Your academy'
 
 ### 3. Payments in your own Razorpay
 
-In Settings, Get paid offers two set-ups. Connect your own Razorpay and students pay straight into your Razorpay account; you approve the connection on Razorpay's own page. Or add your bank account, and AllCoaching collects for you and sends each sale to your bank. Payouts follow Razorpay settlement, usually T+2 days, with instant settlement available. Details are on the [payments page](https://allcoaching.in/features/payments).
+In Settings, open Get paid. Connect your own Razorpay and students pay straight into your Razorpay account; you approve the connection on Razorpay's own page. Instant settlement is available on it. Details are on the [payments page](https://allcoaching.in/features/payments).
 
-Top: Settings, Get paid, shown before set-up with the bank account steps. Below: the Integrations header. Logos belong to their owners. Studio preview · sample data
+Settings, Get paid: connect your own Razorpay account. Studio preview
 
 Your records stay exportable. The Sales register report lists every order with the student's name and email, the course and the amount, and its Export button downloads that table as a file; transactions, test ranks and batch attendance export as CSV too.
 

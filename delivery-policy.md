@@ -8,13 +8,13 @@ Legal
 
 # Delivery Policy
 
-Last updated: 7 November 2026
+Last updated: 23 December 2026
 
 This policy explains how **AllCoaching Technology** delivers what you buy from us.
 
 ## 1. What we deliver
 
-**AllCoaching Technology** runs a SaaS LMS platform for educators. We earn in two ways: (1) educators and coaching institutes pay us a monthly or yearly subscription to use the AllCoaching studio (studio.allcoaching.in) to build their own academy website and app, upload courses, and run tests and live classes; (2) when students buy an educator's courses on that academy, the payment is collected through our payment gateway and settled to the educator after our platform fee (0% on monthly plans; 10%, 7.5% or 5% on yearly plans).
+**AllCoaching Technology** runs a SaaS LMS platform for educators. We earn in two ways: (1) educators and coaching institutes pay us a monthly or yearly subscription to use the AllCoaching studio (studio.allcoaching.in) to build their own academy website and app, upload courses, and run tests and live classes; (2) when students buy an educator's courses on that academy, they pay into the educator's own Razorpay account, and we receive a platform fee on each sale on yearly plans (10%, 7.5% or 5%, plus GST; 0% on monthly plans).
 
 We sell **online software access only**. No physical goods are shipped, and there are no shipping charges.
 

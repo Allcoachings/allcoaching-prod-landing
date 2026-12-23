@@ -12,6 +12,8 @@ Usage: python .claude/scripts/build_feature_pages.py            (build all)
 """
 import html, json, os, re, sys, glob
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from x_everything import TOTAL
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.chdir(ROOT)
 SITE = 'https://allcoaching.in'
@@ -260,6 +262,39 @@ def build_page(p, pages):
                       'AllCoaching studio tutorial: ' + EPS[p['eps'][0]][1], jsonld(ld_for(p)), main)
 
 
+def everything_html():
+    """All 65 live features, protection, institutes, worldwide and custom builds (x_everything.py)."""
+    import x_everything as X
+    tick = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>'
+    lists = ''.join('<div class="xev-c"><h3><a href="%s">%s</a></h3><ul>%s</ul></div>' % (
+        u, e(n), ''.join('<li>%s%s</li>' % (tick, e(i)) for i in items)) for n, u, items in X.EVERYTHING)
+    cards = lambda rows: ''.join('<div class="xev-k"><b>%s</b><p>%s</p></div>' % (e(t), e(d)) for t, d in rows)
+    return f'''<section class="xf-sec xev" id="everything"><div class="xw">
+  <div class="xf-eye">Everything in the studio</div><h2>{X.TOTAL} features. <b>One login.</b></h2>
+  <p class="xev-p">On every plan. The iOS app comes with Growth and Pro. Plans differ in price, fee per sale, storage, live-room hours and team seats.</p>
+  <div class="xev-g">{lists}</div>
+  <p class="xev-b"><a href="/pricing">See the plans</a><a href="/brochure.pdf" target="_blank" rel="noopener">Download the brochure (PDF)</a></p>
+</div></section>
+<section class="xf-sec xev" id="leads" style="padding-top:0"><div class="xw">
+  <div class="xf-eye">Leads management</div><h2>Every enquiry, called. <b>None forgotten.</b></h2>
+  <div class="xev-g3">{cards(X.LEADS)}</div>
+</div></section>
+<section class="xev-d" id="protect"><div class="xw">
+  <div class="xh-eye">Protect your content</div><h2 class="xd xh2">Your lessons are your business. <b>Built to guard them.</b></h2>
+  <div class="xev-g3">{cards(X.PROTECT)}</div>
+</div></section>
+<section class="xf-sec xev" id="institutes"><div class="xw">
+  <div class="xf-eye">For institutes</div><h2>Many teachers, many batches. <b>The same studio runs it.</b></h2>
+  <div class="xev-g3">{cards(X.INSTITUTE)}</div>
+  <div class="xf-eye" id="worldwide" style="margin-top:72px;scroll-margin-top:100px">Beyond your city</div><h2>Your classroom <b>has no borders.</b></h2>
+  <div class="xev-g3">{cards(X.WORLD)}</div>
+  <div class="xf-eye" id="on-demand" style="margin-top:72px;scroll-margin-top:100px">On demand</div><h2>Need more? <b>We build it into your academy.</b></h2>
+  <p class="xev-p">For institutes, training companies and enterprises. Built for your academy on demand, with the scope and date agreed with you first. Need one? Message us before you choose a plan.</p>
+  <div class="xev-g3 four">{cards(X.ON_DEMAND)}</div>
+  <p class="xev-b"><a href="https://api.whatsapp.com/send/?phone=919889977262" target="_blank" rel="noopener">Tell us what you need on WhatsApp</a></p>
+</div></section>'''
+
+
 def build_hub(pages):
     groups = ''
     for g, label in GROUPS:
@@ -275,19 +310,20 @@ def build_hub(pages):
     <div class="xf-crumb"><a href="/">Home</a><span>/</span>Features</div>
     <div class="xh-eye">Features · with a studio tutorial for each</div>
     <h1>Everything your academy needs. <span class="bd">In one studio.</span></h1>
-    <p class="sub">Your website and app, courses, tests, live classes, payments and your team, all from one AllCoaching login. Every feature below has a short studio tutorial, so you can see exactly how it works before you start.</p>
-    <div class="xcta"><a href="https://studio.allcoaching.in/" class="xbtn xbtn-w">Start free trial</a><a href="{PLAYLIST}" class="xbtn xbtn-o" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>All tutorials on YouTube</a></div>
-    <div class="xnote"><span>7 days free, no card needed</span><span>{len(pages)} features</span><span>Hindi, with English audio</span></div>
+    <p class="sub">Your website and app, courses, tests, live classes, payments and your team, all from one AllCoaching login. Watch the studio tutorials, then see the full list of {TOTAL} features.</p>
+    <div class="xcta"><a href="https://studio.allcoaching.in/" class="xbtn xbtn-w">Start free trial</a><a href="#everything" class="xbtn xbtn-o">See all {TOTAL} features</a></div>
+    <div class="xnote"><span>7 days free, no card needed</span><span>{TOTAL} features</span><span>Tutorials in Hindi, with English audio</span></div>
   </div></div>
 </section>
-<div class="xlight xf"><section class="xf-sec"><div class="xw">{groups}</div></section></div>
+<div class="xlight xf"><section class="xf-sec"><div class="xw">{groups}</div></section>
+{everything_html()}</div>
 {final('Build your academy <b>on AllCoaching.</b>', 'Sign up, upload your course, connect your domain and start selling. Free for 7 days.')}'''
     url = SITE + '/features/'
     title = 'AllCoaching Features: Website, App, Courses, Tests, Payments'
-    desc = 'Every AllCoaching feature in one place: your website and app, courses, test series, live classes, payments and team, each with a short studio tutorial.'
+    desc = f'All {TOTAL} AllCoaching features: website, your own app, courses, tests, live classes, leads, payments, content protection and team, with tutorials.'
     ld = [
         {'@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url + '#page', 'name': title, 'description': desc, 'url': url,
-         'inLanguage': 'en-IN', 'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website'}, 'dateModified': TODAY, 'mainEntity': {'@id': url + '#list'}},
+         'inLanguage': 'en-IN', 'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website'}, 'dateModified': '2026-12-23', 'mainEntity': {'@id': url + '#list'}},
         {'@context': 'https://schema.org', '@type': 'ItemList', '@id': url + '#list', 'name': 'AllCoaching features', 'numberOfItems': len(pages),
          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': pages[x]['nav'], 'url': SITE + '/features/' + x}
                              for i, x in enumerate([x for x in ORDER if x in pages])]},
@@ -310,6 +346,9 @@ if __name__ == '__main__':
     if '--check' in sys.argv or bad:
         print('checked', len(pages), 'pages', 'with errors' if bad else 'ok')
         sys.exit(1 if bad else 0)
+    if '--hub' in sys.argv:  # only the hub: leaves the 14 feature pages untouched
+        open('features/index.html', 'w', encoding='utf-8', newline='').write(build_hub(pages))
+        print('built hub'); sys.exit(0)
     os.makedirs('features', exist_ok=True)
     for slug, p in pages.items():
         open('features/%s.html' % slug, 'w', encoding='utf-8', newline='').write(build_page(p, pages))

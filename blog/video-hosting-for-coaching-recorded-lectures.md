@@ -208,7 +208,7 @@ The price and the access period are set once, when you create the course. In the
 
 Price and MRP, access period, and what is made for you, from the New course screen. Studio preview · sample data.
 
-- **Payment:** students pay by UPI or card at checkout, and payouts follow Razorpay settlement, usually T+2 days.
+- **Payment:** students pay by UPI or card at checkout, and payments go straight into your own Razorpay, with instant settlement available.
 - **Android app:** on every plan, published on your own Google Play Console account.
 - **iOS app:** on Growth and Pro, after 30 days on the plan, published on your own App Store Connect account. It is not part of Starter.
 

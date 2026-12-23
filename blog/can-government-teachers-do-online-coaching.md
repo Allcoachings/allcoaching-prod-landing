@@ -169,7 +169,7 @@ If the answer is no, the answer is no. Keep the reply, and come back to your pla
 
 **AllCoaching is not the fit while your service rules bar private teaching.** We do not check your service rules, we cannot give you permission, and a platform does not change what your rules say. Our answer to a government teacher who asks us about starting is the same as this page: get the written permission first, or wait until you are free.
 
-When you are free to teach privately, after retirement or resignation, as a private-school teacher whose contract allows it, or with written permission that covers a paid academy, AllCoaching gives you your own academy in your own name: a website on your own domain, your own Android app published on your own Play Console account, recorded courses, live classes on YouTube Live, Zoom or the built-in classroom, test series with rank and percentile, and UPI checkout with payouts to your bank on Razorpay's settlement cycle, usually T+2 days.
+When you are free to teach privately, after retirement or resignation, as a private-school teacher whose contract allows it, or with written permission that covers a paid academy, AllCoaching gives you your own academy in your own name: a website on your own domain, your own Android app published on your own Play Console account, recorded courses, live classes on YouTube Live, Zoom or the built-in classroom, test series with rank and percentile, and UPI checkout with payments going straight into your own Razorpay.
 
 - **Yearly plans (lower fixed fee, small fee per sale):** Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
 - **Monthly plans (0% commission):** Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.

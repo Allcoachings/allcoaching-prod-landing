@@ -29,7 +29,7 @@ If you have sold almost nothing in those months, a cheaper platform will not fix
 
 If you are paying a monthly fee for your coaching app but not earning it back, and this has been true for three months or more, cancel at the next renewal — a subscription that bills you before you earn makes every slow month a pure loss, and hoping next month breaks the pattern is not a strategy. Most educators keep paying because of a false binary: they believe the only alternative to paying is quitting online teaching. That binary is wrong.
 
-Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
+Payments: what came in and where every rupee went. Instant settlement available. Sample data.
 
 The real question underneath "should I cancel" is the direction of money. A subscription is fee-before-income: you pay first, on a fixed date, and then try to earn it back, so you carry the platform's risk. A revenue share is fee-after-income: the platform earns when you do. The fee is rarely huge, but it is certain while the income is not, and that mismatch is what bleeds you.
 

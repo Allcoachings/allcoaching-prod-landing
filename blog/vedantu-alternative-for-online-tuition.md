@@ -312,7 +312,7 @@ Vedantu's become-a-teacher page describes teaching for earnings and does not men
 
 **How do I collect tuition fees online?**
 
-Set a fee for each batch and let students or parents pay by UPI or card at checkout on your academy. Payouts reach you automatically through Razorpay, and you keep a record of every payment.
+Set a fee for each batch and let students or parents pay by UPI or card at checkout on your academy. Payments go straight into your own Razorpay, and you keep a record of every payment.
 
 **How will parents find my tuition without a big brand?**
 

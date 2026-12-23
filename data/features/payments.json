@@ -3,7 +3,7 @@
  "nav": "Checkout and payments",
  "group": "sell",
  "eps": [
-  "08"
+  "12"
  ],
  "title": "Online Course Payments by UPI and Card | AllCoaching",
  "description": "Students pay by UPI or card on a Razorpay checkout and the course opens on its own. See the fee, GST, gateway charge and net to you on every order.",
@@ -16,26 +16,26 @@
  "lede": "Every course you sell gets a Razorpay checkout. Students pay by UPI, card, net banking or wallet, and course access opens on its own. In your studio, each order shows what the student paid, what came off and what is yours.",
  "notes": [
   "0% commission on monthly plans",
-  "Your own Razorpay or your bank account",
-  "Razorpay settlement, usually T+2 days"
+  "Straight into your own Razorpay",
+  "Instant settlement available"
  ],
  "card": "Razorpay checkout by UPI or card, automatic access, and a clear line for every rupee.",
  "sections": [
   {
    "eyebrow": "Get paid",
    "h2": [
-    "Two ways to get paid.",
+    "Your own Razorpay.",
     "Set it up once."
    ],
-   "body": "In Settings, Get paid shows two set-ups. Connect your own Razorpay and students pay straight into your Razorpay account, with no payout to wait for. No Razorpay of your own? Add your bank account: AllCoaching collects for you and sends each sale to your bank.",
+   "body": "In Settings, open Get paid and connect your own Razorpay. Students pay straight into your Razorpay account, and instant settlement is available on it.",
    "bullets": [
-    "Your own Razorpay: you approve the connection on Razorpay’s own page, and AllCoaching never sees your password",
-    "Until Razorpay has activated your account, AllCoaching collects and pays you out",
-    "Bank account: add the account number, IFSC and the name on the account",
-    "Razorpay checks the account with a ₹1 test deposit, then payouts start"
+    "You approve the connection on Razorpay’s own page, and AllCoaching never sees your password",
+    "No Razorpay account yet? Create one on razorpay.com, then connect it",
+    "Course payments go straight into your own account",
+    "Instant settlement available on your Razorpay"
    ],
-   "img": "/assets/x/f/payments-1.webp",
-   "alt": "Get paid screen in the AllCoaching studio with two set-ups: your own Razorpay, or a bank account where AllCoaching collects and pays out",
+   "img": "/assets/x/f/payments-1b.webp",
+   "alt": "Get paid screen in the AllCoaching studio: connect your own Razorpay account in two steps",
    "phone": ""
   },
   {
@@ -58,13 +58,13 @@
   {
    "eyebrow": "Payouts",
    "h2": [
-    "What is on the way,",
-    "and what has arrived."
+    "What came in,",
+    "and what is yours."
    ],
-   "body": "Payouts shows your balance and three steps: what students paid, what is on the way to your bank, and what has reached it. Payouts follow Razorpay settlement, usually T+2 days, and instant settlement is available. Withdraw your balance to your bank whenever you like.",
+   "body": "See what students paid, what came off and what is yours. Course payments sit in your own Razorpay, and instant settlement is available on it.",
    "bullets": [
     "Where your money went: sales, fee, GST on the fee and gateway charge",
-    "A list of every payout sent to you",
+    "Every sale, with its fee and net amount",
     "Tax details for your PAN and GSTIN",
     "Daily, weekly or monthly statements in one PDF for your CA"
    ],
@@ -76,11 +76,11 @@
  "steps": [
   {
    "t": "Open Get paid",
-   "d": "In Settings, choose Get paid and pick your own Razorpay or a bank account."
+   "d": "In Settings, choose Get paid and press Connect Razorpay."
   },
   {
-   "t": "Connect or verify",
-   "d": "Approve the connection on Razorpay’s own page, or add your bank details and let Razorpay verify them with a ₹1 test deposit."
+   "t": "Approve the connection",
+   "d": "Approve the connection on Razorpay’s own page, then switch on course payments."
   },
   {
    "t": "Students pay",
@@ -92,13 +92,13 @@
   },
   {
    "t": "Receive payouts",
-   "d": "Payouts follow Razorpay settlement, usually T+2 days, with instant settlement available."
+   "d": "Payments go straight into your own Razorpay, with instant settlement available."
   }
  ],
  "faq": [
   {
    "q": "How do I get paid for my online course?",
-   "a": "Students pay through Razorpay at your academy’s checkout. Connect your own Razorpay so payments go straight into your account, or add your bank account and AllCoaching collects for you and sends each sale to your bank."
+   "a": "Students pay through Razorpay at your academy’s checkout. Connect your own Razorpay and payments go straight into your account, with instant settlement available."
   },
   {
    "q": "How do I accept course payments with Razorpay?",
@@ -106,7 +106,7 @@
   },
   {
    "q": "When do payouts reach my bank?",
-   "a": "Payouts follow Razorpay settlement, usually T+2 days, and instant settlement is available."
+   "a": "Payments go straight into your own Razorpay, and instant settlement is available on it."
   },
   {
    "q": "How much does AllCoaching take from each sale?",
@@ -114,7 +114,7 @@
   },
   {
    "q": "Do I need my own Razorpay account?",
-   "a": "No. Without one, add your bank account in Get paid. Razorpay checks the account with a ₹1 test deposit, and each sale is then sent to that account."
+   "a": "Yes. Your own Razorpay is what student payments go into. If you do not have one, create it on razorpay.com and connect it in Get paid."
   }
  ]
 }

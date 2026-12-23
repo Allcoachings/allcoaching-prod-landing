@@ -8,7 +8,7 @@ Legal
 
 # Refund & Cancellation Policy
 
-Last updated: 7 November 2026
+Last updated: 23 December 2026
 
 This policy applies to payments made to **AllCoaching Technology** for AllCoaching subscription plans, bought on [studio.allcoaching.in](https://studio.allcoaching.in/).
 
@@ -23,7 +23,7 @@ The short version, before the detail.
 
 ## 1. What we sell
 
-**AllCoaching Technology** runs a SaaS LMS platform for educators. We earn in two ways: (1) educators and coaching institutes pay us a monthly or yearly subscription to use the AllCoaching studio (studio.allcoaching.in) to build their own academy website and app, upload courses, and run tests and live classes; (2) when students buy an educator's courses on that academy, the payment is collected through our payment gateway and settled to the educator after our platform fee (0% on monthly plans; 10%, 7.5% or 5% on yearly plans).
+**AllCoaching Technology** runs a SaaS LMS platform for educators. We earn in two ways: (1) educators and coaching institutes pay us a monthly or yearly subscription to use the AllCoaching studio (studio.allcoaching.in) to build their own academy website and app, upload courses, and run tests and live classes; (2) when students buy an educator's courses on that academy, they pay into the educator's own Razorpay account, and we receive a platform fee on each sale on yearly plans (10%, 7.5% or 5%, plus GST; 0% on monthly plans).
 
 Plans are Starter, Growth and Pro, paid monthly (₹3,999, ₹5,999 or ₹7,999 a month, 0% commission) or yearly (₹6,999, ₹12,999 or ₹24,999 a year, with a 10%, 7.5% or 5% fee per sale). Prices are exclusive of 18% GST. Current prices are on our [pricing page](https://allcoaching.in/pricing).
 

@@ -312,7 +312,7 @@ A white-label app is a pre-built app template rented to you with your branding o
 
 **How does AllCoaching help YouTube teaching channels monetize better than a personal app?**
 
-AllCoaching gives you the personal app without the build. First, your own branded app and website on every plan (iOS on Growth and Pro, after 30 days), ready within days. Second, multi-format content (PDFs, test series, recorded courses, live classes) in one academy with UPI checkout, and payouts that follow Razorpay settlement, usually T+2 days. Third, a marketplace listing in the AllCoaching student app as an extra route to students beyond your YouTube audience.
+AllCoaching gives you the personal app without the build. First, your own branded app and website on every plan (iOS on Growth and Pro, after 30 days), ready within days. Second, multi-format content (PDFs, test series, recorded courses, live classes) in one academy with UPI checkout, and payments straight into your own Razorpay. Third, a marketplace listing in the AllCoaching student app as an extra route to students beyond your YouTube audience.
 
 **Can I use YouTube as top-of-funnel and AllCoaching for paid conversion at the same time?**
 

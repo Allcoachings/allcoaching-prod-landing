@@ -163,7 +163,7 @@ Institute-Managed Revenue Split
 
 How a multi-teacher institute divides its share of sales among individual teachers — an arrangement the institute sets and settles itself. **On AllCoaching any fee per sale is between the platform and the institute; the institute handles its own internal teacher payments.**
 
-Automatic payouts
+Payments straight into your own Razorpay
 
 A settlement model where the institute's share of a student payment reaches its bank account automatically, rather than on a monthly cycle. **It keeps cash flow with the institute as fees are collected across all teachers.**
 

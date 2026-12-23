@@ -163,7 +163,7 @@ Course content: one module per chapter, holding videos, PDFs and tests. Studio p
 
 Shortcut sheets and notes as PDFs, with your logo and each student's name as a watermark. Studio preview · sample data.
 
-Free previews can stay on YouTube: every plan includes unlimited YouTube video in your branded player, and uploaded videos use your plan's storage. Students buy with UPI or card, and payouts go to your bank on Razorpay's settlement cycle, usually T+2 days.
+Free previews can stay on YouTube: every plan includes unlimited YouTube video in your branded player, and uploaded videos use your plan's storage. Students buy with UPI or card, and payments go straight into your own Razorpay, with instant settlement available.
 
 What students see in your app: your academy home, the lesson player and their library. Student view · sample data.
 

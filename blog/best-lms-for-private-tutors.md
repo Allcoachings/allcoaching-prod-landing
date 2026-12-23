@@ -59,7 +59,7 @@ Students on a course: progress, live classes attended, last active and amount pa
 | Recordings | Absent students and revision before exams | Recording saved inside the course, not on your laptop |
 | Notes and PDFs | Your notes are a product in themselves | Organised by chapter, visible only to enrolled students |
 | Tests with results | Parents judge progress by marks | Auto-grading, negative marking, rank, topic-wise results |
-| Fees by UPI | No more matching screenshots | Checkout with UPI and cards; access opens on payment; payouts to your bank |
+| Fees by UPI | No more matching screenshots | Checkout with UPI and cards; access opens on payment; payments going straight into your own Razorpay |
 | Parent visibility | The parent pays, the child studies | What a parent can see, and how you share it |
 | Own brand and app | Students should remember your name | Your logo and domain; an Android app in your name |
 | Attendance for each batch | Parents ask who attended, and you need to see who is slipping | Attendance marked per batch and class, exportable for your records |
@@ -160,7 +160,7 @@ If you already run a batch on WhatsApp, our step-by-step guide to moving a [What
 
 AllCoaching gives a private tutor their own academy: a website on your own domain and your own Android app on every plan, with courses that hold video, PDFs and tests, live classes and UPI checkout in one studio. It works like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling.
 
-For the tutor's nine needs: live classes run on YouTube Live or Zoom from inside the course, unlimited on every plan, plus built-in live classroom hours (20, 50 or 90 hours a month on monthly plans and 5, 10 or 15 on yearly plans). Test series have auto-grading, negative marking, rank and percentile, a leaderboard and an anti-cheat screen lock in the app. If you need completion certificates for a skill course, check during the trial what the studio offers today. You can bulk-import your students from Excel or a Google Sheet, and mark attendance for each batch, with a CSV export. Students pay by UPI or card, with payouts to your bank on Razorpay settlement, usually T+2. The iOS app comes on Growth and Pro, after 30 days. For parents, use the update routine above.
+For the tutor's nine needs: live classes run on YouTube Live or Zoom from inside the course, unlimited on every plan, plus built-in live classroom hours (20, 50 or 90 hours a month on monthly plans and 5, 10 or 15 on yearly plans). Test series have auto-grading, negative marking, rank and percentile, a leaderboard and an anti-cheat screen lock in the app. If you need completion certificates for a skill course, check during the trial what the studio offers today. You can bulk-import your students from Excel or a Google Sheet, and mark attendance for each batch, with a CSV export. Students pay by UPI or card, with payments going straight into your own Razorpay. The iOS app comes on Growth and Pro, after 30 days. For parents, use the update routine above.
 
 Pricing is published: a 7-day free trial with no card needed, then monthly plans at 0% commission (Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month) or yearly plans with a fee per sale (Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%), all + 18% GST. A tutor just starting usually fits yearly Starter; move to monthly when your sales pass about ₹4 lakh a year. The [pricing page](https://allcoaching.in/pricing) lists every plan.
 
@@ -268,7 +268,7 @@ Yes. Many LMSs connect to Zoom or YouTube Live, and some have a built-in live ro
 
 **Can I collect tuition fees by UPI through an LMS?**
 
-Yes. An LMS with a payment gateway lets students or parents pay by UPI or card at checkout, and access opens after payment. On AllCoaching, payments go through Razorpay and payouts go to your bank automatically; gateway charges on student payments are separate.
+Yes. An LMS with a payment gateway lets students or parents pay by UPI or card at checkout, and access opens after payment. On AllCoaching, payments go straight into your own Razorpay; gateway charges on student payments are separate.
 
 **How do I move my existing students onto an LMS?**
 

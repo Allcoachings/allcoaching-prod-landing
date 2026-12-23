@@ -161,7 +161,7 @@ Start with the fee students already pay you, for the same duration and the same 
 
 ### Test one real payment first
 
-Before you announce anything, ask a friend or family member to buy the course with UPI. Check that the payment goes through, that access opens and that the confirmation makes sense to a student. On AllCoaching, students pay through UPI or card checkout and payouts reach your bank automatically through Razorpay. For the details of gateways, KYC and fees, read [how to accept UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses).
+Before you announce anything, ask a friend or family member to buy the course with UPI. Check that the payment goes through, that access opens and that the confirmation makes sense to a student. On AllCoaching, students pay through UPI or card checkout and payments go straight into your own Razorpay, with instant settlement available. For the details of gateways, KYC and fees, read [how to accept UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses).
 
 ### Students who already paid
 
@@ -320,7 +320,7 @@ No. Your academy works as a website in the phone's browser, opened from a link y
 
 **How do I collect fees online for coaching instead of UPI screenshots?**
 
-Put a price on the course and let students pay through UPI or card checkout on your academy. Access opens after payment, so there is nothing to match by hand. On AllCoaching, payouts reach your bank automatically through Razorpay.
+Put a price on the course and let students pay through UPI or card checkout on your academy. Access opens after payment, so there is nothing to match by hand. On AllCoaching, payments go straight into your own Razorpay, with instant settlement available.
 
 **What should I do about students who already paid me on UPI?**
 

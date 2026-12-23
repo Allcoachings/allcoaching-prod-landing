@@ -53,7 +53,7 @@ Use WhatsApp to share links and YouTube or Drive to hold the videos. Long videos
 
 **Can I charge for recorded lectures?**
 
-Yes, but free tools have no checkout. When you want to sell recordings, your own academy gives you UPI and card checkout, with payouts on Razorpay's settlement cycle, usually T+2 days.
+Yes, but free tools have no checkout. When you want to sell recordings, your own academy gives you UPI and card checkout, with payments straight into your own Razorpay.
 
 **Can my YouTube videos move into an app later?**
 

@@ -57,7 +57,7 @@ Yes. Objective tests with a timer, negative marking, rank and solutions sit in t
 
 **How do students outside Indore pay?**
 
-By UPI or card through Razorpay on your website or app. Payments settle to your bank on Razorpay's cycle, usually T+2 days, with instant settlement available.
+By UPI or card through Razorpay on your website or app. Payments go straight into your own Razorpay, with instant settlement available.
 
 **What do I need for the iOS app?**
 

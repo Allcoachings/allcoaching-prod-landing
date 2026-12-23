@@ -152,9 +152,9 @@ So you have two honest ways to run a small batch:
 - **Keep tuition fees as they are, sell the extras online.** Your room fees stay in cash or direct UPI. Only the recorded course, notes pack or test series goes through the academy. Sales stay small, and Starter yearly fits.
 - **Move every fee online.** You get one record of who paid and automatic access for each student. Plan for Starter monthly, about ₹80 to ₹133 a student a month in the examples above, and decide whether that is worth the evenings it saves.
 
-Get paid, before setup: add your bank details, Razorpay verifies the account with a ₹1 test deposit, and each sale is sent to that account. Studio preview · sample data
+Get paid: connect your own Razorpay, and students pay straight into it, with instant settlement available. Studio preview · sample data
 
-Either way the money reaches your own account. Payouts follow Razorpay's settlement cycle, which Razorpay states as "T+2 working days, T being the date of transaction capture"; instant settlement is available.3
+Either way the money reaches your own account. Payments go straight into your own Razorpay, with instant settlement available. Razorpay states its standard cycle as "T+2 working days, T being the date of transaction capture".3
 
 ## Which option fits you?
 
@@ -218,7 +218,7 @@ One week, one question: would ten of your students pay?
 2. **Estimate monthly sales through the academy** Count only what would go through the checkout: students × price for the extras, plus tuition fees if you plan to move them online.
 3. **Match the figure to a plan** Under about ₹20,000 a month, Starter yearly. About ₹20,000 to ₹39,000, Growth yearly. Above about ₹39,000, Starter monthly at 0% commission.
 4. **Start the 7-day free trial** Sign up with your name and academy name. No card is needed, and you get a free address for your academy straight away.
-5. **Add one paid course or test and set up Get paid** Upload one course or one test with a price, then add your bank account under Get paid.
+5. **Add one paid course or test and set up Get paid** Upload one course or one test with a price, then connect your own Razorpay under Get paid.
 6. **Invite five students and run one class or test** Share the course link with five students you trust, run one class or one test, and watch what they open and where they get stuck.
 7. **Decide on day seven** Ask whether ten of your students would pay for what you made. If yes, pay for the plan you matched in step three. If no, wait and build the course or test first.
 

@@ -8,7 +8,7 @@ Legal
 
 # Privacy Policy
 
-Last updated: 16 October 2026
+Last updated: 23 December 2026
 
 This Privacy Policy explains how **ALLCOACHING TECHNOLOGY**, based in Prayagraj, Uttar Pradesh, India (**"AllCoaching"**, **"we"**, **"our"**, **"us"**), collects, uses, shares, and protects personal data when you use our websites (including allcoaching.in and studio.allcoaching.in), applications, marketplace, and related services (the **"Services"**). For the purposes of the **Digital Personal Data Protection Act, 2023 ("DPDP Act")** and the rules made under it, AllCoaching is the **Data Fiduciary** for the processing described in this Policy, and you are the **Data Principal**. This Policy forms part of our [Terms of Service](https://allcoaching.in/terms) and, for educators, the [Educator Agreement](https://allcoaching.in/educator-agreement).
 
@@ -28,7 +28,7 @@ This summary helps you read the policy; the full text below is what applies.
 ## 1. Personal data we collect
 
 - **Account & profile data:** name, email address, phone number, password, and the profile details you provide when you register as an educator, student, or parent/guardian (such as class, exam interest, language, city, or — for educators — qualifications and institute details you choose to display).
-- **KYC & payout data (educators):** PAN, bank account or UPI details, GSTIN where furnished, and identity/entity documents collected before payouts, as required by law and by our RBI-authorised payment partners.
+- **KYC & payment data (educators):** PAN, bank account or UPI details, GSTIN where furnished, and identity/entity documents collected as required by law and by our RBI-authorised payment partners, and, when you connect your own Razorpay account, its account ID and connection status.
 - **Transaction data:** purchases, enrolments, invoices, refunds, and settlement records. Payments are processed by regulated payment aggregators; **we never store your full card details.**
 - **Learning & content data:** courses and batches, classes attended, test attempts, scores and analytics, assignments, messages within the Services, and content uploaded by educators.
 - **Device, log & usage data:** IP address, device and browser type, pages viewed, session events, cookies and similar technologies (see Clause 8), and analytics events.

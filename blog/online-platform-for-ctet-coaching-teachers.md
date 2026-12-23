@@ -131,7 +131,7 @@ That is why the model matters as much as the features. On AllCoaching there is n
 
 So which online platform should a CTET coaching teacher choose? The one that treats recorded batches as a first-class product, pairs them with a PYQ test engine, and lets you bring CTET aspirants to them through your own channels — on one predictable, published plan. Judged that way, the winner is not the platform with the slickest live classroom; it is the one that turns your teaching of an evergreen, cyclical exam into a reusable, discoverable asset. For CTET specifically, recorded-first plus discovery is not a preference — it is the structure the exam itself rewards.
 
-You can start today. Take a phone, pick one CTET paper and language, and set up your own branded studio on studio.allcoaching.in — it is a single afternoon. Record your first evergreen batch, add a PYQ test series, and share it where aspirants gather, so that when the next CTET cycle brings a new wave of aspirants, your batch is already there to be bought, with payouts reaching your bank automatically.
+You can start today. Take a phone, pick one CTET paper and language, and set up your own branded studio on studio.allcoaching.in — it is a single afternoon. Record your first evergreen batch, add a PYQ test series, and share it where aspirants gather, so that when the next CTET cycle brings a new wave of aspirants, your batch is already there to be bought, with payments going straight into your own Razorpay.
 
 Build your own academy. Try it free for 7 days.
 

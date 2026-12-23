@@ -53,7 +53,7 @@ Yes, if they are typed in Unicode Hindi. Papers in Kruti Dev or another non-Unic
 
 **Can aspirants across Bihar buy on their phones?**
 
-Yes. They buy on your website or Android app and pay by UPI or card. Payouts reach your bank on Razorpay settlement, usually T+2 days.
+Yes. They buy on your website or Android app and pay by UPI or card. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Can we stop students sharing the videos?**
 

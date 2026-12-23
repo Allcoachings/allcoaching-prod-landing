@@ -172,7 +172,7 @@ The manual setup breaks by the third buyer: you check screenshots, add people by
 
 A proper checkout fixes all of that: the student pays by UPI or card, access opens on its own, and you get a record of every sale. Our guide on [how to accept UPI payments for online courses](https://allcoaching.in/blog/accept-upi-payments-for-online-courses) explains gateways, KYC and charges.
 
-On AllCoaching, UPI and card checkout is built into every plan, with automatic payouts through Razorpay. The student pays on your course page or in your app and starts learning straight away.
+On AllCoaching, UPI and card checkout is built into every plan, with payments straight into your own Razorpay. The student pays on your course page or in your app and starts learning straight away.
 
 One note on records: course income is taxable income, and GST rules depend on your turnover and situation. Keep clean records from the first sale and read [GST and income tax for online tutors in India](https://allcoaching.in/blog/online-tutor-gst-income-tax-india), or ask your accountant.
 
@@ -336,7 +336,7 @@ Before you pay for any platform, check four things: the total for a year at your
 
 ### Selling on your own academy with AllCoaching
 
-AllCoaching works like Shopify for educators. You sign up, choose a plan, upload your course, connect your domain and start selling; payments, student access, apps and hosting run on their own. Every plan includes your academy website on your own domain, your own white-label Android app, unlimited live classes (YouTube Live or Zoom, plus built-in live classroom hours), unlimited videos via YouTube, UPI and card checkout with automatic Razorpay payouts, and Meta Pixel and Google Tag Manager. The iOS app is included on Growth and Pro, after 30 days.
+AllCoaching works like Shopify for educators. You sign up, choose a plan, upload your course, connect your domain and start selling; payments, student access, apps and hosting run on their own. Every plan includes your academy website on your own domain, your own white-label Android app, unlimited live classes (YouTube Live or Zoom, plus built-in live classroom hours), unlimited videos via YouTube, UPI and card checkout with payments straight into your own Razorpay, and Meta Pixel and Google Tag Manager. The iOS app is included on Growth and Pro, after 30 days.
 
 Every plan starts with a 7-day free trial with no card needed. After that, the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission, so you keep 100% of every sale, with no lock-in; the yearly plans cost ₹6,999, ₹12,999 or ₹24,999 with a 10%, 7.5% or 5% platform fee, as listed on the [pricing page](https://allcoaching.in/pricing). Prices exclude GST.5
 

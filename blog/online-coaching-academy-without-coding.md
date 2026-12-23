@@ -88,7 +88,7 @@ This is where "Build your own LMS. In just a few clicks." becomes literal. You c
 
 ### 4. Payments
 
-Set the course price and complete the payment details the studio asks for. Students then pay by UPI or card at checkout, their access opens automatically, and payouts reach your bank automatically through Razorpay. You never write payment code or match screenshots on WhatsApp again.
+Set the course price and complete the payment details the studio asks for. Students then pay by UPI or card at checkout, their access opens automatically, and payments go straight into your own Razorpay, with instant settlement available. You never write payment code or match screenshots on WhatsApp again.
 
 ### 5. Your domain
 
@@ -272,7 +272,7 @@ Hire one when you need software no platform offers, such as a custom integration
 
 **Can I take payments by UPI without any coding?**
 
-Yes. On a no-code academy platform you set the price and complete your payment details; students then pay by UPI or card at checkout and their access opens automatically. On AllCoaching, payouts reach your bank automatically through Razorpay.
+Yes. On a no-code academy platform you set the price and complete your payment details; students then pay by UPI or card at checkout and their access opens automatically. On AllCoaching, payments go straight into your own Razorpay, with instant settlement available.
 
 ## Sources
 

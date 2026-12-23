@@ -292,7 +292,7 @@ Two more belong in every plan: a launch price that never changes (review it afte
 
 AllCoaching works like Shopify for coaching: you sign up, choose a plan, upload your course, connect your domain and start selling, while payments, student access, apps and hosting run on their own. The technology becomes one line on your cost sheet.
 
-Every plan includes your website on your own domain, your own white-label Android app, unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), unlimited YouTube video, courses, PDF notes and test series, UPI and card checkout with automatic Razorpay payouts, Meta Pixel and Google Tag Manager, and free themes. Pro adds 4K video and more storage; your own iOS app is on Growth and Pro, after 30 days.
+Every plan includes your website on your own domain, your own white-label Android app, unlimited live classes on YouTube Live or Zoom (plus monthly hours in the built-in live classroom), unlimited YouTube video, courses, PDF notes and test series, UPI and card checkout with payments straight into your own Razorpay, Meta Pixel and Google Tag Manager, and free themes. Pro adds 4K video and more storage; your own iOS app is on Growth and Pro, after 30 days.
 
 The plans map straight onto your cost sheet. **The monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission**, so the platform-fee line on your sheet becomes zero, with no lock-in. The yearly plans cost ₹6,999, ₹12,999 or ₹24,999 with a 10%, 7.5% or 5% fee on sales. The [pricing page](https://allcoaching.in/pricing) lists what each plan includes. Prices exclude GST, you keep 100% of each sale on a monthly plan, or 90% to 95% on a yearly plan, and every plan starts with a 7-day free trial, no card needed.
 

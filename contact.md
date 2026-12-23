@@ -84,7 +84,7 @@ AllCoaching Technology
 
 Business
 
-SaaS LMS platform for educators: subscriptions, plus payment collection for educators' course sales (platform fee on yearly plans)
+SaaS LMS platform for educators: subscriptions, plus a platform fee on educators' course sales on yearly plans
 
 Registered address
 

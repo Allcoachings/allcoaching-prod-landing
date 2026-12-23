@@ -173,7 +173,7 @@ Five things you do. Four that run on their own.
 
 When a student pays, the checkout collects the fee by UPI or card, access to the course opens, the student can log in on the website or your app, and the site stays online without you managing servers. This is the difference between an academy and a stitched-together setup of separate tools.
 
-On AllCoaching, this is the whole path: sign up, choose a plan, upload your course, connect your domain and start selling. Payments run through Razorpay with automatic payouts, and every plan includes your academy website on your own domain, your own white-label Android app, unlimited live classes (YouTube Live or Zoom, plus built-in live classroom hours) and unlimited videos via YouTube. The iOS app is included on Growth and Pro, after 30 days.
+On AllCoaching, this is the whole path: sign up, choose a plan, upload your course, connect your domain and start selling. Payments go straight into your own Razorpay, and every plan includes your academy website on your own domain, your own white-label Android app, unlimited live classes (YouTube Live or Zoom, plus built-in live classroom hours) and unlimited videos via YouTube. The iOS app is included on Growth and Pro, after 30 days.
 
 ### A day in a running academy
 

@@ -206,7 +206,7 @@ The table puts the published facts and the division of work next to each other. 
 | Software price | ₹6,999 a year + 10% (Starter); 0% on monthly plans from ₹3,999 a month | Free core; Pro from $199 a year | From $350 (1 site); period not stated | Open source |
 | Hosting | Included | You buy it | You buy it | You buy it |
 | Updates and security | Run by AllCoaching | You or your developer | You or your developer | You or your IT team |
-| UPI and card checkout | Built in, automatic Razorpay payouts | Connect a gateway yourself | Connect a gateway yourself | Set up yourself |
+| UPI and card checkout | Built in, payments straight into your own Razorpay | Connect a gateway yourself | Connect a gateway yourself | Set up yourself |
 | Own Android app (iOS app on Growth and Pro, after 30 days) | Yes, every plan | Separate project | Separate project | Separate setup |
 | Edit the code | No | Yes | Yes | Yes |
 | Taxes | 18% GST extra | Prices exclude VAT/taxes | Not stated | n/a |

@@ -39,7 +39,7 @@ Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager
 | --- | --- | --- | --- |
 | 1. Own website and domain | Mature | Your academy on your own domain, with a free subdomain to start. |  |
 | 2. Own Android and iOS app | Mature | Published on your own developer accounts, not the vendor’s. |  |
-| 3. UPI and card checkout with automatic access | Mature | Payment and course access in one step; payouts to your bank. |  |
+| 3. UPI and card checkout with automatic access | Mature | Payment and course access in one step; payments going straight into your own Razorpay. |  |
 | 4. Live classes | Mature | On YouTube Live or Zoom, or a built-in live classroom; check hours and recording. |  |
 | 5. Tests and test series | Mature | Exam patterns, negative marking, results students can see. |  |
 | 6. Content protection | Mature | DRM and watermarking for uploaded video; no forwardable links. |  |
@@ -59,7 +59,7 @@ AllCoaching is an LMS you build yourself, like Shopify for coaching. On every pl
 - Unlimited live classes on YouTube Live or Zoom, plus a built-in live classroom with monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly).
 - DRM and watermarking; coupons and lead forms; page builder and blog.
 - Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager, Play Console and App Store Connect.
-- UPI and card checkout with automatic payouts; a listing on the AllCoaching marketplace app.
+- UPI and card checkout with payments straight into your own Razorpay; a listing on the AllCoaching marketplace app.
 
 Pricing: 7-day free trial (no card), then monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale; GST extra. For anything not on this list — such as specific AI tools — ask us and test it in the trial before relying on it.
 
@@ -157,7 +157,7 @@ Your own website and app, UPI checkout with automatic access, live classes, test
 
 **What does AllCoaching offer today?**
 
-Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, UPI and card checkout with automatic payouts, and a listing on the AllCoaching marketplace app.
+Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, UPI and card checkout with payments straight into your own Razorpay, and a listing on the AllCoaching marketplace app.
 
 **How much does AllCoaching cost?**
 

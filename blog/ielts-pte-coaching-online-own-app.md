@@ -89,7 +89,7 @@ For PTE, be honest with students: the real test records their voice and scores i
 - **Batches:** a morning and an evening batch, each with its own timetable, live classes and students.
 - **Attendance:** marked per class, so you can see who is missing speaking slots before the test date.
 - **Access period:** course access that ends a set time after joining, so a 6-week batch does not stay open for years.
-- **Fees:** UPI and card checkout, automatic fee reminders and access expiry. Payouts follow Razorpay settlement, usually T+2 days.
+- **Fees:** UPI and card checkout, automatic fee reminders and access expiry. Payments go straight into your own Razorpay, with instant settlement available.
 - **Moving your offline students:** import your student list in bulk instead of typing names one by one.
 
 Batch attendance by class: present, late or absent. Studio preview · sample data.
@@ -235,7 +235,7 @@ AllCoaching par yearly Starter ₹6,999 saal + har sale par 10% hai, ya monthly 
 
 **How do I collect IELTS course fees online?**
 
-Sell the course or batch with UPI and card checkout, turn on automatic fee reminders, and set an access period so access ends after the batch. Payouts follow Razorpay settlement, usually T+2 days.
+Sell the course or batch with UPI and card checkout, turn on automatic fee reminders, and set an access period so access ends after the batch. Payments go straight into your own Razorpay, with instant settlement available.
 
 **Can I give certificates to my IELTS students?**
 

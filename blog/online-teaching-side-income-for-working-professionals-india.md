@@ -29,7 +29,7 @@ If you would rather not market the course yourself, a marketplace such as Udemy 
 
 A working professional in India can build a real side income teaching online in 2026 — around a full-time job, with little capital, and without trading away the evenings a second job would eat. The usual objection, "I don't have time for a side hustle", is right about second jobs and wrong about this. **A second job trades more of your hours for more money; a recorded course takes a block of hours once and can keep selling after that.**
 
-Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.
+Payments: what came in and where every rupee went. Instant settlement available. Sample data.
 
 The asset itself is something you already own and probably undervalue: the practical expertise your career gave you. Every professional is, in some area, an expert other people would pay to learn from — the skill a junior colleague keeps asking you to explain, the tool you use fluently that others struggle with, the exam you cleared to get where you are. **Job-tested knowledge is worth more to a learner than textbook theory, because you know how it works in practice, and working learners pay for skills that advance their careers.**
 
@@ -53,7 +53,7 @@ Setting up takes an evening. **You do not build a website, buy software or hire 
 
 Transactions: every order with its payment method, status and what reaches you. Sample data.
 
-The economics are built for exactly this low-commitment, side-income use: on AllCoaching there is no setup fee and a 7-day free trial, so you can build before you pay; after that, yearly Starter is ₹6,999 a year plus a 10% fee per sale, or a monthly plan from ₹3,999 at 0% commission that you can stop any month. When the course sells, you keep 90% on yearly Starter or 100% on monthly plans, with payouts arriving in your own bank automatically. The low-cost playbook for any first course is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
+The economics are built for exactly this low-commitment, side-income use: on AllCoaching there is no setup fee and a 7-day free trial, so you can build before you pay; after that, yearly Starter is ₹6,999 a year plus a 10% fee per sale, or a monthly plan from ₹3,999 at 0% commission that you can stop any month. When the course sells, you keep 90% on yearly Starter or 100% on monthly plans, with payments going straight into your own Razorpay. The low-cost playbook for any first course is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
 
 Question Often Asked
 

@@ -245,7 +245,7 @@ The first line is your outcome sentence. Then list what is inside: number of mod
 
 ### On AllCoaching
 
-In the AllCoaching studio, the Content section holds your videos, PDFs and test series, and a course bundles them in the order you choose. Videos come in through YouTube, so you upload once to YouTube and add the lesson to the course. Students buy through UPI or card checkout, access opens automatically, and payouts reach your bank through Razorpay. The course lives on your own academy website and your own Android app on every plan, with the iOS app on Growth and Pro, after 30 days. If you have not decided where your academy will live yet, our explainer on [what an online academy is](https://allcoaching.in/blog/what-is-an-online-academy) covers the options.
+In the AllCoaching studio, the Content section holds your videos, PDFs and test series, and a course bundles them in the order you choose. Videos come in through YouTube, so you upload once to YouTube and add the lesson to the course. Students buy through UPI or card checkout, access opens automatically, and payments go straight into your own Razorpay, with instant settlement available. The course lives on your own academy website and your own Android app on every plan, with the iOS app on Growth and Pro, after 30 days. If you have not decided where your academy will live yet, our explainer on [what an online academy is](https://allcoaching.in/blog/what-is-an-online-academy) covers the options.
 
 Creating a course in the AllCoaching studio and getting it ready to sell (Hindi, with an English audio track).
 

@@ -182,7 +182,7 @@ A good course page repeats the ad's promise above the fold, then shows a demo le
 
 Pricing matters as much as the page. If the course is priced too low, ads can never pay for themselves; if it is unclear, people leave. Our guide on [how to price an online course in India](https://allcoaching.in/blog/how-to-price-online-courses-india) helps you set a price with room for ad costs. For the checkout itself, compare options in [UPI payment gateways for course sellers](https://allcoaching.in/blog/best-upi-payment-gateway-for-online-courses).
 
-With AllCoaching you build that page yourself: sign up, choose a plan, upload your course, connect your domain and start selling, with UPI and card checkout running underneath and payouts on Razorpay settlement, usually T+2. Every plan includes your own white-label Android app as well, and the iOS app is on Growth and Pro, after 30 days. If you want to understand why the domain matters for trust and tracking, read [LMS with a custom domain for coaching](https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india).
+With AllCoaching you build that page yourself: sign up, choose a plan, upload your course, connect your domain and start selling, with UPI and card checkout running underneath and payments straight into your own Razorpay. Every plan includes your own white-label Android app as well, and the iOS app is on Growth and Pro, after 30 days. If you want to understand why the domain matters for trust and tracking, read [LMS with a custom domain for coaching](https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india).
 
 Build your own academy. Try it free for 7 days.
 

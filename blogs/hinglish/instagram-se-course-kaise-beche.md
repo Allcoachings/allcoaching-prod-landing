@@ -92,7 +92,7 @@ Course content: modules hold videos, PDFs, tests and live classes, in the order 
 | Access on lapse | ✗ | ✓ | Auto-expiry, no manual link |
 | Owned student data | ✗ | ✓ | Not a rented follower list |
 | Content leak protection | ✗ | ✓ | Login-gated, account-bound access |
-| Automatic payouts | ✗ | ✓ | Monthly plans par 0% commission |
+| Payments straight into your own Razorpay | ✗ | ✓ | Monthly plans par 0% commission |
 
 Question Often Asked
 

@@ -68,7 +68,7 @@ Your website, your app, courses, live classes, test series, payments, marketing 
 
 [**Sell on your own website** On your own domain, built from templates](https://allcoaching.in/features/academy-website) [**Record and sell courses** Record at home, sell anywhere](https://allcoaching.in/features/courses) [**Teach live** On YouTube Live or Zoom](https://allcoaching.in/features/live-classes) [**Give students your own app** Your name on their phone](https://allcoaching.in/features/mobile-app) [**Get paid by UPI** UPI and cards on your own Razorpay](https://allcoaching.in/features/payments) [**Run it with your team** Separate logins for every teacher](https://allcoaching.in/features/team) [**Run test series** All-India rank and percentile](https://allcoaching.in/features/test-series) [**Market and grow** Discount codes, Meta Pixel and free lessons](https://allcoaching.in/features/discount-codes)
 
-[See all features](https://allcoaching.in/features/)
+[See all 87 features](https://allcoaching.in/features/#everything)
 
 Who it is for
 
@@ -124,7 +124,7 @@ Get paid
 
 ## Your checkout. Your bank.
 
-Students pay by UPI or card on your own Razorpay checkout, and their access opens on its own. Payouts follow Razorpay settlement, usually T+2 days, with instant settlement available. Add discount codes whenever you run an offer.
+Students pay by UPI or card on your own Razorpay checkout, and their access opens on its own. Payments go straight into your own Razorpay, with instant settlement available. Add discount codes whenever you run an offer.
 
 UPI and cards Discount codes Keep 90 to 95% on yearly plans
 
@@ -358,11 +358,11 @@ No. Your website, courses, tests, live classes, payments and marketing tools all
 
 **How much do you take from each sale?**
 
-Nothing on monthly plans: they take 0% commission, so you keep 100% of every sale. Yearly plans take 10% on Starter, 7.5% on Growth and 5% on Pro, only when a student pays you. Payouts go to your bank automatically.
+Nothing on monthly plans: they take 0% commission, so you keep 100% of every sale. Yearly plans take 10% on Starter, 7.5% on Growth and 5% on Pro, only when a student pays you. Payments go straight into your own Razorpay.
 
 **How do I get paid?**
 
-Students pay by UPI or card on your academy's Razorpay checkout. Access opens for them automatically, and your share is paid out to your bank automatically.
+Students pay by UPI or card on your academy's Razorpay checkout. Access opens for them automatically, and the payment goes straight into your own Razorpay, with instant settlement available.
 
 **Who owns my students and content?**
 
