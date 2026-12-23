@@ -23,8 +23,12 @@
       inputSchema: { type: 'object', additionalProperties: false, properties: { billing: { type: 'string', enum: ['yearly', 'monthly', 'all'], description: 'Billing cycle. Default: all.' } } },
       annotations: { readOnlyHint: true }, execute: function (a) { return call('get_plans', a); } },
     { name: 'allcoaching_recommend_plan', title: 'Recommend an AllCoaching plan',
-      description: 'The AllCoaching plan with the lowest estimated yearly cost for an educator, from expected monthly course sales and whether they need an iOS app or 4K video.',
+      description: 'The AllCoaching plan with the lowest estimated yearly cost for an educator, for what they teach, their students, fees and team, with first steps and a shareable link.',
       inputSchema: { type: 'object', additionalProperties: false, properties: {
+        teaches: { type: 'string', enum: ['neet', 'jee', 'upsc', 'statepsc', 'ssc', 'teaching', 'gate', 'defence', 'ca', 'school', 'language', 'coding', 'music', 'yoga', 'other'] },
+        currently: { type: 'string', enum: ['new', 'offline', 'youtube', 'whatsapp', 'instagram', 'app', 'agency', 'market'] },
+        students: { type: 'integer', minimum: 0 }, fee_per_student_per_year_inr: { type: 'number', minimum: 0 }, team_logins: { type: 'integer', minimum: 1 },
+        answer_language: { type: 'string', enum: ['english', 'hinglish'] },
         expected_monthly_sales_inr: { type: 'number', minimum: 0, description: 'Expected course sales per month in rupees. 0 if unknown.' },
         needs_ios_app: { type: 'boolean', description: 'Needs their own iOS app (Growth and Pro, after 30 days).' },
         needs_4k_video: { type: 'boolean', description: 'Needs 4K video (Pro only).' } } },

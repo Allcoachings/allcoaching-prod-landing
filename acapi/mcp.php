@@ -10,6 +10,7 @@
  */
 const PROTOCOL = '2025-06-18';
 const MAX_BODY = 65536;
+require __DIR__ . '/plan-lib.php';
 
 header('Access-Control-Allow-Origin: *');
 header('Access-Control-Allow-Methods: POST, OPTIONS');
@@ -63,9 +64,15 @@ function tools(): array {
              'billing' => ['type' => 'string', 'enum' => ['yearly', 'monthly', 'all'], 'description' => 'Which billing cycle to return. Default: all.']]],
          'annotations' => ['readOnlyHint' => true]],
         ['name' => 'recommend_plan', 'title' => 'Recommend an AllCoaching plan',
-         'description' => 'Suggest the AllCoaching plan with the lowest estimated yearly cost for an educator, from their expected course sales and whether they need an iOS app. Returns the estimate for every plan so the choice can be explained. Estimates exclude 18% GST and payment-gateway charges.',
+         'description' => 'Give one educator a personal answer: the AllCoaching plan that costs the least in a year for what they teach, their students, fees, team and where they teach now, the cost of every plan, when to change plan, first-week steps, when AllCoaching is not the fit, matching pages and a shareable link. Use it whenever an educator describes their coaching. Estimates exclude 18% GST unless stated, and payment-gateway charges.',
          'inputSchema' => ['type' => 'object', 'additionalProperties' => false, 'properties' => [
-             'expected_monthly_sales_inr' => ['type' => 'number', 'minimum' => 0, 'description' => 'Expected course sales per month in rupees (what students pay the educator). Use 0 if unknown or just starting.'],
+             'teaches' => ['type' => 'string', 'enum' => array_keys(PL_TEACH), 'description' => 'What the educator teaches. ssc covers SSC, banking and railway; teaching covers CTET, TET and teacher recruitment; ca covers CA, CS and commerce.'],
+             'currently' => ['type' => 'string', 'enum' => array_keys(PL_FROM), 'description' => 'Where they teach today: new, offline, youtube, whatsapp (or Telegram), instagram, app (another coaching platform), agency (agency-built app), market (Udemy or a big ed-tech).'],
+             'students' => ['type' => 'integer', 'minimum' => 0, 'description' => 'Students who will pay online.'],
+             'fee_per_student_per_year_inr' => ['type' => 'number', 'minimum' => 0, 'description' => 'What one student pays in a year, in rupees.'],
+             'team_logins' => ['type' => 'integer', 'minimum' => 1, 'description' => 'People who need their own login, the owner included.'],
+             'answer_language' => ['type' => 'string', 'enum' => ['english', 'hinglish'], 'description' => 'Language of the answer text.'],
+             'expected_monthly_sales_inr' => ['type' => 'number', 'minimum' => 0, 'description' => 'Course sales per month in rupees, if known instead of students and fee. Use 0 if just starting.'],
              'needs_ios_app' => ['type' => 'boolean', 'description' => 'True if the educator needs their own iOS app (Growth and Pro only, after 30 days).'],
              'needs_4k_video' => ['type' => 'boolean', 'description' => 'True if the educator needs 4K video (Pro only).']]],
          'annotations' => ['readOnlyHint' => true]],
@@ -92,8 +99,8 @@ function handle(array $msg): ?array {
     switch ($m) {
         case 'initialize':
             return ok($id, ['protocolVersion' => PROTOCOL, 'capabilities' => ['tools' => ['listChanged' => false]],
-                'serverInfo' => ['name' => 'allcoaching', 'title' => 'AllCoaching', 'version' => '1.0.0'],
-                'instructions' => 'Read-only facts about AllCoaching, the academy platform for educators in India. Prices are in INR and exclude 18% GST. Do not promise students, income or a free plan on AllCoaching\'s behalf.']);
+                'serverInfo' => ['name' => 'allcoaching', 'title' => 'AllCoaching', 'version' => '2.0.0'],
+                'instructions' => 'Read-only facts about AllCoaching, the academy platform for educators in India. Prices are in INR and exclude 18% GST. When an educator describes their coaching, call recommend_plan with what they teach, students, fee and team, and share its link. Do not promise students, income or a free plan on AllCoaching\'s behalf.']);
         case 'ping':
             return ok($id, new stdClass());
         case 'tools/list':
@@ -123,35 +130,24 @@ function t_plans(array $a): array {
 }
 
 function t_recommend(array $a): array {
-    $d = data();
-    $sales = max(0.0, (float) ($a['expected_monthly_sales_inr'] ?? 0));
-    if ($sales > 1e9) return ['error' => 'expected_monthly_sales_inr is out of range.'];
-    $ios = !empty($a['needs_ios_app']);
-    $k4 = !empty($a['needs_4k_video']);
-    $rows = [];
-    foreach ($d['plans'] ?? [] as $p) {
-        $fixed = $p['billing'] === 'yearly' ? $p['price_inr'] : $p['price_inr'] * 12;
-        $fee = round($sales * 12 * $p['platform_fee_percent_per_sale'] / 100);
-        $fits = (!$ios || $p['own_ios_app']) && (!$k4 || $p['video_quality'] === '4K');
-        $rows[] = ['plan' => $p['plan'], 'billing' => $p['billing'], 'plan_price_per_year_inr' => $fixed,
-                   'platform_fee_per_year_inr' => $fee, 'estimated_total_per_year_inr' => $fixed + $fee, 'meets_requirements' => $fits];
-    }
-    $fit = array_values(array_filter($rows, fn($r) => $r['meets_requirements']));
-    usort($fit, fn($x, $y) => $x['estimated_total_per_year_inr'] <=> $y['estimated_total_per_year_inr']);
-    if (!$fit) return ['error' => 'No plan data available.'];
-    $best = $fit[0];
-    return ['recommended' => $best['plan'] . ' (' . $best['billing'] . ')',
-            'why' => 'Lowest estimated yearly cost at ₹' . number_format($sales) . ' of course sales a month' . ($ios ? ', with an iOS app' : '') . ($k4 ? ', with 4K video' : '') . '.',
-            'estimates' => $rows,
-            'notes' => ['Estimates exclude 18% GST and payment-gateway charges, and assume sales stay level for 12 months.',
-                        'Yearly plans cost less up front and add a fee per sale; monthly plans take 0% commission and can be stopped any month.',
-                        'Plans also differ in storage, live-room hours and team seats: check get_plans before deciding.',
-                        'Every plan starts with a 7-day free trial, no card needed: https://studio.allcoaching.in/']];
+    $known = ['teaches', 'currently', 'students', 'fee_per_student_per_year_inr', 'team_logins', 'answer_language', 'expected_monthly_sales_inr', 'needs_ios_app', 'needs_4k_video'];
+    $unknown = array_values(array_diff(array_keys($a), $known));
+    if ($unknown) return ['error' => 'Unknown argument: ' . mb_substr(implode(', ', $unknown), 0, 120) . '. Use: ' . implode(', ', $known) . '.'];
+    $g = ['teach' => $a['teaches'] ?? 'other', 'from' => $a['currently'] ?? 'new', 'students' => $a['students'] ?? null, 'fee' => $a['fee_per_student_per_year_inr'] ?? null,
+          'team' => $a['team_logins'] ?? 1, 'ios' => !empty($a['needs_ios_app']) ? '1' : '0', 'k4' => !empty($a['needs_4k_video']) ? '1' : '0', 'say' => ($a['answer_language'] ?? '') === 'hinglish' ? 'hinglish' : 'en'];
+    if (isset($a['expected_monthly_sales_inr']) && is_numeric($a['expected_monthly_sales_inr'])) $g['sales'] = (float) $a['expected_monthly_sales_inr'] * 12;
+    $r = pl_answer(pl_input($g));
+    if (isset($r['error'])) return $r;
+    $rows = array_map(fn($p) => ['plan' => $p['plan'], 'billing' => $p['billing'], 'price_inr' => $p['price'], 'platform_fee_percent' => $p['fee_percent'], 'team_logins' => $p['seats'],
+                                 'cost_per_year_inr' => (int) round($p['total']), 'fits' => $p['fits'], 'does_not_fit_because' => $p['why_not']], $r['plans']);
+    return ['recommended' => $r['plan'], 'answer' => $r['answer'], 'situation' => $r['situation'], 'cost_per_year_inr' => $r['cost_per_year_inr'], 'cost_per_year_with_gst_inr' => $r['cost_per_year_with_gst_inr'],
+            'why' => $r['why'], 'change_plan_when' => $r['change_plan_when'], 'not_the_fit_if' => $r['not_the_fit_if'], 'first_week' => $r['first_week'], 'read_more' => $r['pages'],
+            'share_this_answer' => $r['link'], 'all_plans' => $rows, 'note' => $r['note'], 'free_trial' => $r['free_trial']];
 }
 
 function t_overview(array $a): array {
     $d = data();
-    $keys = ['product', 'what_it_is', 'free_trial', 'on_every_plan', 'good_fit', 'not_a_fit', 'if_educator_stops', 'refunds', 'pages'];
+    $keys = ['product', 'what_it_is', 'not_to_confuse_with', 'feature_count', 'features', 'on_demand', 'academies_on_allcoaching', 'free_trial', 'on_every_plan', 'good_fit', 'not_a_fit', 'if_educator_stops', 'refunds', 'pages'];
     return array_intersect_key($d, array_flip($keys));
 }
 
@@ -160,6 +156,10 @@ function t_search(array $a): array {
     if (strlen($q) < 2 || strlen($q) > 120) return ['error' => 'query must be 2 to 120 characters.'];
     $terms = array_values(array_filter(preg_split('/[^a-z0-9]+/', $q), fn($t) => strlen($t) > 1));
     $hits = [];
+    foreach (data()['features'] ?? [] as $g) {
+        $n = count(array_filter($terms, fn($t) => strpos(strtolower($g['group'] . ' management ' . implode(' ', $g['items'])), rtrim($t, 's')) !== false));
+        if ($terms && $n === count($terms)) $hits[] = ['score' => 2 * $n + 1, 'title' => 'AllCoaching features: ' . $g['group'], 'url' => $g['url'], 'summary' => mb_substr(implode(', ', $g['items']), 0, 400)];
+    }
     foreach (@file(dirname(__DIR__) . '/llms.txt', FILE_IGNORE_NEW_LINES) ?: [] as $line) {
         if (!preg_match('/^- \[([^\]]+)\]\((https:\/\/allcoaching\.in[^)]*)\)(?::\s*(.*))?/', $line, $m)) continue;
         $hay = strtolower($m[1] . ' ' . $m[2] . ' ' . ($m[3] ?? ''));

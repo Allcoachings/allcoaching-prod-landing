@@ -57,6 +57,11 @@ for u in sorted(locs):
     if not any(os.path.exists(c) for c in (p + '.html', os.path.join(p, 'index.html'), p or 'index.html')):
         problems.append(f'sitemap.xml lists {u} but no page file exists')
 
+# feed dates: if a builder cannot read datePublished, every post falls back to one day (happened 2026-12-23)
+_d = re.findall(r'<pubDate>([^<]+)</pubDate>', open('feed.xml', encoding='utf-8').read())
+if _d and max(_d.count(x) for x in set(_d)) > len(_d) / 2:
+    problems.append('feed.xml: more than half the posts share one day, so datePublished was not read')
+
 llms = open('llms.txt', encoding='utf-8').read()
 idx = open('blog/index.html', encoding='utf-8').read()
 feed = open('feed.xml', encoding='utf-8').read()

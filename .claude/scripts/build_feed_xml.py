@@ -58,7 +58,7 @@ def main():
             seen.add(slug)
             with open(path, 'r', encoding='utf-8') as fp:
                 text = fp.read()
-            m = re.search(r'"datePublished":"([^"]+)"', text)
+            m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', text)
             pub_date = m.group(1) if m else '2026-01-01'
             m2 = re.search(r'"dateModified":"([^"]+)"', text)
             mod_date = m2.group(1) if m2 else pub_date

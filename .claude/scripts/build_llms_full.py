@@ -109,7 +109,7 @@ def main():
     def sort_key(path):
         with open(path, 'r', encoding='utf-8') as fp:
             text = fp.read()
-        m = re.search(r'"datePublished":"([^"]+)"', text)
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', text)
         return m.group(1) if m else '0000-00-00'
     blog_files.sort(key=sort_key, reverse=True)
 
