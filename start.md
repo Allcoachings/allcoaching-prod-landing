@@ -262,9 +262,9 @@ A few videos, PDF notes or a test, and the price you want. You can add more late
 
 Day 1
 
-**A Razorpay account in your name**
+**Your bank account, or your own Razorpay**
 
-To collect UPI and card payments to your own bank. Razorpay asks for your PAN and bank details.
+So student payments reach you. No Razorpay yet? Add your bank account and Razorpay verifies it. Keep your PAN and bank details ready.
 
 Before your first sale
 

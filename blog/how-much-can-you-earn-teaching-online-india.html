@@ -43,7 +43,7 @@
   <link rel="preload" as="image" href="/assets/blog/how-much-can-you-earn-teaching-online-india/cover.webp?v=20261204" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261027b" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261223" />
 
   <!-- Schema 1/6: Article -->
   <script type="application/ld+json">
@@ -74,7 +74,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","@id":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#glossary","name":"Glossary","hasDefinedTerm":[{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#dfn-gross-sales","name":"Gross sales","description":"The total students paid you in a period: number of paying students multiplied by price, before any fees or costs.","inDefinedTermSet":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#dfn-take-home","name":"Take-home","description":"What you keep from sales after the platform fee, plan price, ads and tools, before GST and income tax.","inDefinedTermSet":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#dfn-platform-fee","name":"Platform fee","description":"The percentage of each sale a course platform keeps. On AllCoaching it is 10%, 7.5% or 5% on the yearly plans and 0% on the monthly plans.","inDefinedTermSet":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#dfn-plan-price","name":"Plan price","description":"The fixed amount paid for a platform plan, yearly or monthly, regardless of sales. AllCoaching plan prices exclude GST.","inDefinedTermSet":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#dfn-breakeven","name":"Breakeven","description":"The sales level at which two plans cost the same in a year; above it the plan with the lower fee costs less in a year.","inDefinedTermSet":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#dfn-conversion-rate","name":"Conversion rate","description":"The share of interested students, such as demo-lesson viewers, who go on to buy a course.","inDefinedTermSet":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#dfn-gst-threshold","name":"GST registration threshold","description":"The yearly aggregate turnover above which GST registration is generally required: ₹20 lakh for most service providers, ₹10 lakh in special-category states.","inDefinedTermSet":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#dfn-test-series","name":"Test series","description":"A set of mock tests sold on its own or alongside a course, common for exam preparation.","inDefinedTermSet":"https://allcoaching.in/blog/how-much-can-you-earn-teaching-online-india#glossary"}]}
   </script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
 <script src="/assets/attribution.js?v=5" defer></script>
   <link rel="alternate" type="text/markdown" href="/blog/how-much-can-you-earn-teaching-online-india.md" title="Markdown version for AI agents" />
 </head>
@@ -663,6 +663,11 @@
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -683,7 +688,7 @@
   var links=[].slice.call(document.querySelectorAll('#toc-list a'));
   var mob=document.querySelector('.v3-toc-m ol');
   if(mob){ links.forEach(function(a){ var li=document.createElement('li'); var c=a.cloneNode(true); c.addEventListener('click',function(){ mob.parentNode.removeAttribute('open'); }); li.appendChild(c); mob.appendChild(li); }); }
-  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
   function onScroll(){
     var h=document.documentElement, st=h.scrollTop||document.body.scrollTop, max=h.scrollHeight-h.clientHeight;
     if(pr) pr.style.width=(max>0?(st/max*100):0)+'%';
@@ -701,6 +706,6 @@
 <div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>

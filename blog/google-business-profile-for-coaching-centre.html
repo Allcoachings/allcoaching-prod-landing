@@ -43,7 +43,7 @@
   <link rel="preload" as="image" href="/assets/blog/google-business-profile-for-coaching-centre/cover.webp?v=20261204" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261027b" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261223" />
 
   <!-- Schema 1/6: Article -->
   <script type="application/ld+json">
@@ -74,7 +74,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","@id":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#glossary","name":"Glossary","hasDefinedTerm":[{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#dfn-gbp","name":"Google Business Profile (GBP)","description":"A free listing that shows a business on Google Search and Google Maps with its name, address, phone, hours, photos, reviews and website. It was earlier called Google My Business.","inDefinedTermSet":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#dfn-local-pack","name":"Local pack","description":"The map and short list of nearby businesses that Google shows for local searches such as \"coaching near me\". The listings come from Business Profiles.","inDefinedTermSet":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#dfn-nap","name":"NAP","description":"Name, address and phone number. Keeping them identical on a profile, website and directories helps people and search engines match the listings to one business.","inDefinedTermSet":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#dfn-service-area-business","name":"Service-area business","description":"A business that serves customers at their locations, such as a home tutor. Its profile hides the address and shows the areas it serves.","inDefinedTermSet":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#dfn-verification","name":"Verification","description":"Google's check that you own or manage the business before your profile goes live, using a method Google offers, such as phone, text, email or video.","inDefinedTermSet":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#dfn-primary-category","name":"Primary category","description":"The one category that best describes a business's main activity on its profile. It strongly affects which searches the profile appears for.","inDefinedTermSet":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#dfn-review-gating","name":"Review gating","description":"Asking only satisfied customers for reviews, or discouraging negative ones. Google's review policy does not allow it.","inDefinedTermSet":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#dfn-utm","name":"UTM tags","description":"Short labels added to a link, such as utm_source, that let analytics tools show which channel a visitor came from.","inDefinedTermSet":"https://allcoaching.in/blog/google-business-profile-for-coaching-centre#glossary"}]}
   </script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
 <script src="/assets/attribution.js?v=5" defer></script>
   <link rel="alternate" type="text/markdown" href="/blog/google-business-profile-for-coaching-centre.md" title="Markdown version for AI agents" />
 </head>
@@ -636,6 +636,11 @@
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -656,7 +661,7 @@
   var links=[].slice.call(document.querySelectorAll('#toc-list a'));
   var mob=document.querySelector('.v3-toc-m ol');
   if(mob){ links.forEach(function(a){ var li=document.createElement('li'); var c=a.cloneNode(true); c.addEventListener('click',function(){ mob.parentNode.removeAttribute('open'); }); li.appendChild(c); mob.appendChild(li); }); }
-  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
   function onScroll(){
     var h=document.documentElement, st=h.scrollTop||document.body.scrollTop, max=h.scrollHeight-h.clientHeight;
     if(pr) pr.style.width=(max>0?(st/max*100):0)+'%';
@@ -674,6 +679,6 @@
 <div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>

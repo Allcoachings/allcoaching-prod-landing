@@ -38,6 +38,18 @@ youracademy.in
 
 **Paid by UPI · ₹4,999** Example sale · access opened **4** UPI payments
 
+Built on AllCoaching
+
+## Real academies. Run by the teachers who own them.
+
+**NextGen IAS Delhi**UPSC and state PSC · app.nextgeniasdelhi.com
+
+**CHEMPSI**Chemistry by Anupam Kumar · chempsi.com
+
+**Biology Lessons**Biology by Dr. Subhash Nair · biolessons.in
+
+Screens from their own academies. Their name and logo, not ours.
+
 How it works
 
 ## Three steps. Then you are selling.

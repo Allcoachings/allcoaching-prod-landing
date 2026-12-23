@@ -89,6 +89,18 @@ Talk to the team, in Hindi or English, when you need help.
 
 Your courses can also be listed in the AllCoaching student app, as an extra, not a guarantee.
 
+Built on AllCoaching
+
+## Real academies. Run by the teachers who own them.
+
+**NextGen IAS Delhi**UPSC and state PSC · app.nextgeniasdelhi.com
+
+**CHEMPSI**Chemistry by Anupam Kumar · chempsi.com
+
+**Biology Lessons**Biology by Dr. Subhash Nair · biolessons.in
+
+Screens from their own academies. Their name and logo, not ours.
+
 Who is behind AllCoaching
 
 ## A real team, a real place, real people you can reach.

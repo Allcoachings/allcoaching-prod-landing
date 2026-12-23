@@ -45,7 +45,7 @@
   <link rel="preload" as="image" href="/assets/blog/school-teacher-side-income-from-online-coaching/cover.webp?v=20261204" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261204" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261223" />
 
   <!-- Schema 1/6: Article -->
   <script type="application/ld+json">
@@ -76,7 +76,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","@id":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#glossary","name":"Glossary","hasDefinedTerm":[{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#dfn-side-income","name":"Side Income","description":"Earnings made in addition to a primary salary, usually part-time. For a school teacher, online coaching is the lowest-friction side income because it monetises a skill they already use daily, rather than learning a new trade.","inDefinedTermSet":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#dfn-online-coaching","name":"Online Coaching","description":"Teaching delivered over the internet through live classes or recorded courses, for a fee. It lets a teacher reach students beyond their school or city without leaving home, on their own schedule.","inDefinedTermSet":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#dfn-branded-studio","name":"Branded Studio","description":"An educator's own name-and-logo coaching space (web and mobile) where content, payments, and students are managed. On a white-label studio, students see the teacher's brand while AllCoaching runs as the underlying engine.","inDefinedTermSet":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#dfn-recorded-course","name":"Recorded Course","description":"A pre-recorded set of structured lessons students watch at their own pace. Built once and sold repeatedly, it is the most time-light, near-passive side-income model for a busy teacher.","inDefinedTermSet":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#dfn-test-series","name":"Test Series","description":"A paid set of practice tests and mock exams that checks student preparation and gives ranks. Sold alongside a course or batch, it raises per-student earnings, especially for competitive exams.","inDefinedTermSet":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#dfn-marketplace-discovery","name":"Marketplace Discovery","description":"AllCoaching's multi-educator marketplace where students can search by exam, subject, or language — an extra place to be found, not a guarantee of students.","inDefinedTermSet":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#dfn-revenue-share","name":"Revenue Share Model","description":"A monetisation model where the platform takes a percentage of each sale, instead of or alongside a fixed fee. On AllCoaching it is a 10% revenue-share on yearly Starter (0% on monthly plans) on paid earnings; the educator keeps 90% on yearly Starter or 100% on monthly plans.","inDefinedTermSet":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#dfn-passive-income","name":"Passive Income","description":"Income that continues with little ongoing effort once set up. For a teacher, a recorded course is the closest to passive — the lessons keep selling while the teacher is in their school classroom.","inDefinedTermSet":"https://allcoaching.in/blog/school-teacher-side-income-from-online-coaching#glossary"}]}
   </script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
   <link rel="alternate" type="text/markdown" href="/blog/school-teacher-side-income-from-online-coaching.md" title="Markdown version for AI agents" />
   <script src="/assets/attribution.js?v=5" defer></script>
 </head>
@@ -516,6 +516,11 @@
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -536,7 +541,7 @@
   var links=[].slice.call(document.querySelectorAll('#toc-list a'));
   var mob=document.querySelector('.v3-toc-m ol');
   if(mob){ links.forEach(function(a){ var li=document.createElement('li'); var c=a.cloneNode(true); c.addEventListener('click',function(){ mob.parentNode.removeAttribute('open'); }); li.appendChild(c); mob.appendChild(li); }); }
-  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
   function onScroll(){
     var h=document.documentElement, st=h.scrollTop||document.body.scrollTop, max=h.scrollHeight-h.clientHeight;
     if(pr) pr.style.width=(max>0?(st/max*100):0)+'%';
@@ -554,6 +559,6 @@
 <div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>

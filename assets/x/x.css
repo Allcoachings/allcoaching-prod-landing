@@ -743,3 +743,46 @@ footer.xft,.xft{background:#111!important;background-image:none!important;margin
   .xh3 .xnote{margin-top:6px}
   .xh3-vis{margin-top:24px}
 }
+
+/* 2026-12-23: mobile polish on every page (20px gutter, header fits 320px, one-row socials) */
+@media (max-width:760px){
+  .xh-in{padding:0 20px}
+  .xft-soc{flex-wrap:nowrap;gap:6px;width:100%}
+  .xft-soc a{flex:0 0 min(40px,calc((100% - 42px) / 8));width:auto;height:auto;aspect-ratio:1}
+  .xphero .vis:has(.xframe + .xphone){margin-top:64px}
+  .xfinal .xcta .xbtn{flex:1 1 100%;justify-content:center}
+  .xd,.xphero h1{text-wrap:balance}
+}
+@media (max-width:380px){
+  .xh-logo img{width:28px;height:28px}
+  .xh-logo span{font-size:21px}
+  .xh-cta{padding:8px 13px;font-size:14px}
+  .xh-r{gap:2px}
+}
+@media (max-width:345px){.xh-cta{display:none}}
+/* footer: who runs this, in one line */
+.xft-trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin:26px 0 28px;padding:0;list-style:none;font-size:14px;line-height:1.45;color:rgba(255,255,255,.72)}
+.xft-trust li{display:flex;gap:9px;align-items:flex-start}
+.xft-trust li:before{content:"";flex:none;width:7px;height:7px;margin-top:.48em;border-radius:50%;background:#16A34A}
+.xft-trust a{color:#fff;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.4)}
+@media (max-width:760px){.xft-trust{flex-direction:column}}
+/* proof: real academies (owner-approved list; names, logos and site screens only) */
+.xproof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.xproof-c{margin:0;border-radius:22px;overflow:hidden;background:#1f1f1f;box-shadow:0 0 0 1px var(--x-line,rgba(255,255,255,.1))}
+.xproof-c img{display:block;width:100%;height:auto;aspect-ratio:600/545;object-fit:cover;object-position:top}
+.xproof-c figcaption{padding:18px 20px 20px;font-size:15px;line-height:1.45;color:rgba(255,255,255,.66)}
+.xproof-c b{display:block;font-size:18px;font-weight:600;color:#fff}
+.xproof-n{margin:22px 0 0;font-size:15px;color:rgba(255,255,255,.6)}
+.xproof.lt .xproof-c{background:#fff;box-shadow:0 0 0 1px #E6E8F0}
+.xproof.lt .xproof-c b{color:#14161F}.xproof.lt .xproof-c figcaption,.xproof.lt .xproof-n{color:#4A5063}
+.xproof.lt{padding:72px 0;background:#F6F6F7}
+.xproof.lt h2{margin:12px 0 0;font-size:clamp(28px,4vw,46px);line-height:1.08;letter-spacing:-.03em;font-weight:300;color:#14161F}
+.xproof.lt h2 b{font-weight:700}
+@media (max-width:760px){
+  .xproof-grid{display:flex;gap:12px;margin:28px -20px 0;padding:0 20px 6px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none}
+  .xproof-grid::-webkit-scrollbar{display:none}
+  .xproof-c{flex:0 0 82%;scroll-snap-align:start}
+  .xproof.xsec{padding-top:56px}
+}
+.xproof.lt .xh-eye{color:#2B44FF} /* proof eyebrow */
+@media (max-width:760px){.xpage .wrap{padding-left:20px;padding-right:20px}.sp-help span{display:none}.sp-help a{text-align:center}}

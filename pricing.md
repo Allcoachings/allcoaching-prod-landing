@@ -14,7 +14,7 @@ See the plans [Start 7-day free trial](https://studio.allcoaching.in/)
 
 No card needed No setup fee No sales limit Export your data any time
 
-Today **Start free** Sign up with Google, no card
+Today **Start free** Your mobile number or Google, no card
 
 Days 1–7 **Build & brand** Add courses, connect your domain
 
@@ -172,6 +172,18 @@ Yearly plans: one payment a year, plus a platform fee of 10%, 7.5% or 5% + GST o
 
 Not sure? Slide to your sales and we'll pick the plan · [Ask us on WhatsApp, in Hindi or English](https://api.whatsapp.com/send/?phone=919889977262)
 
+Built on AllCoaching
+
+## Real academies. Run by the teachers who own them.
+
+**NextGen IAS Delhi**UPSC and state PSC · app.nextgeniasdelhi.com
+
+**CHEMPSI**Chemistry by Anupam Kumar · chempsi.com
+
+**Biology Lessons**Biology by Dr. Subhash Nair · biolessons.in
+
+Screens from their own academies. Their name and logo, not ours.
+
 Plan finder · 10 seconds
 
 ## Slide to your yearly sales. We'll pick the plan.
@@ -226,7 +238,7 @@ How to buy
 
 ## From sign-up to your plan, in four steps.
 
-AllCoaching Technology runs a SaaS LMS platform. Educators pay a monthly or yearly subscription to use the studio. When students buy an educator's course, payment is collected through our gateway and settled to the educator after the platform fee (0% on monthly plans; 10%, 7.5% or 5% on yearly plans).
+AllCoaching Technology runs a SaaS LMS platform. Educators pay a monthly or yearly subscription to use the studio. When students buy an educator's course, payment is collected through our gateway and settled to the educator after the platform fee (0% on monthly plans; 10%, 7.5% or 5% on yearly plans). You can also connect your own Razorpay, so students pay straight into your account.
 
 **1. Sign up**
 

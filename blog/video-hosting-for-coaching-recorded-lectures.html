@@ -43,7 +43,7 @@
   <link rel="preload" as="image" href="/assets/blog/video-hosting-for-coaching-recorded-lectures/cover.webp" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261204" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261223" />
 
   <!-- Schema 1/6: Article -->
   <script type="application/ld+json">
@@ -74,7 +74,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","@id":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#glossary","name":"Glossary","hasDefinedTerm":[{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#dfn-video-hosting","name":"Video hosting","description":"A service that stores video files, converts them into several qualities and streams them to viewers through a player.","inDefinedTermSet":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#dfn-private-hosting","name":"Private video hosting","description":"Video hosting where a lecture plays only for signed-in people who have been given access, not for anyone holding a link.","inDefinedTermSet":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#dfn-unlisted-video","name":"Unlisted video","description":"A YouTube privacy setting where the video is hidden from search and the channel page but can be watched and shared by anyone who has the link.","inDefinedTermSet":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#dfn-bitrate","name":"Bitrate","description":"The amount of data a video uses per second, in megabits per second (Mbps). Higher bitrate means a sharper picture and a larger file.","inDefinedTermSet":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#dfn-drm","name":"DRM","description":"Digital rights management: encryption and a licensed player that together control who can play a video.","inDefinedTermSet":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#dfn-watermark","name":"Watermark","description":"Text or a logo shown over a video. A viewer watermark shows the watching student's name, which discourages sharing a recording.","inDefinedTermSet":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#dfn-streaming-allowance","name":"Streaming allowance","description":"The amount of video data a plan lets your students watch in a month, counted separately from storage.","inDefinedTermSet":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#dfn-access-period","name":"Access period","description":"How long a student can open a course after enrolling, for example 12 months.","inDefinedTermSet":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures#glossary"}]}
   </script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
   <link rel="alternate" type="text/markdown" href="/blog/video-hosting-for-coaching-recorded-lectures.md" title="Markdown version for AI agents" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"AllCoaching studio tutorial: Upload course videos securely","description":"Courses with modules, protected video and completion certificates, built in one studio. A step-by-step AllCoaching studio tutorial in Hindi, with an English audio track.","thumbnailUrl":["https://allcoaching.in/assets/x/tut/03.webp"],"uploadDate":"2026-11-26T15:00:00+05:30","duration":"PT2M25S","embedUrl":"https://www.youtube-nocookie.com/embed/zlzCLha8XNE","url":"https://www.youtube.com/watch?v=zlzCLha8XNE","inLanguage":"hi","publisher":{"@id":"https://allcoaching.in/#organization"},"isPartOf":{"@type":"WebPage","@id":"https://allcoaching.in/blog/video-hosting-for-coaching-recorded-lectures"}}</script>
   <script src="/assets/attribution.js?v=5" defer></script>
@@ -705,6 +705,11 @@
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -725,7 +730,7 @@
   var links=[].slice.call(document.querySelectorAll('#toc-list a'));
   var mob=document.querySelector('.v3-toc-m ol');
   if(mob){ links.forEach(function(a){ var li=document.createElement('li'); var c=a.cloneNode(true); c.addEventListener('click',function(){ mob.parentNode.removeAttribute('open'); }); li.appendChild(c); mob.appendChild(li); }); }
-  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
   function onScroll(){
     var h=document.documentElement, st=h.scrollTop||document.body.scrollTop, max=h.scrollHeight-h.clientHeight;
     if(pr) pr.style.width=(max>0?(st/max*100):0)+'%';
@@ -743,6 +748,6 @@
 <div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>

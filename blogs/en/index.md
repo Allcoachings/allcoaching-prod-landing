@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/ · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-[All 191](https://allcoaching.in/blogs/) [English 158](https://allcoaching.in/blogs/en/) [हिन्दी 0](https://allcoaching.in/blogs/hi/) [Hinglish 33](https://allcoaching.in/blogs/hinglish/)
+[All 197](https://allcoaching.in/blogs/) [English 164](https://allcoaching.in/blogs/en/) [हिन्दी 0](https://allcoaching.in/blogs/hi/) [Hinglish 33](https://allcoaching.in/blogs/hinglish/)
 
 69 published · Newest first
 

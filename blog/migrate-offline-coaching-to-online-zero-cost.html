@@ -43,7 +43,7 @@
   <link rel="preload" as="image" href="/assets/blog/migrate-offline-coaching-to-online-zero-cost/cover.webp?v=20261204" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261204" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261223" />
 
   <!-- Schema 1/6: Article -->
   <script type="application/ld+json">
@@ -74,7 +74,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","@id":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#glossary","name":"Glossary","hasDefinedTerm":[{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#dfn-offline-online","name":"Offline-to-Online Migration","description":"The operational transition where an offline coaching teacher digitises their teaching, publishes online, and serves students beyond their physical classroom reach. In 2026 India, this transition no longer requires ₹3–15 lakh of capital because no-code academy platforms provide the infrastructure for a published plan price.","inDefinedTermSet":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#dfn-zero-capital","name":"Zero-Capital Transition","description":"An offline-to-online migration completed without building an app or committing a marketing budget — using a ready-made academy platform with a published plan price and a free trial. Removes the large upfront capital that previously kept most offline teachers from making the transition at all.","inDefinedTermSet":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#dfn-hybrid-model","name":"Hybrid Teaching Model","description":"A coaching delivery model where the educator runs both physical classroom sessions and online sessions simultaneously — typically with a lower-priced online tier. A common model for Indian Tier-2/Tier-3 coaching transitions because it preserves existing revenue while adding online reach.","inDefinedTermSet":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#dfn-content-digitisation","name":"Content Digitisation","description":"The process of converting existing offline teaching material (whiteboard explanations, handwritten notes, paper test series) into digital formats (video lessons, PDF notes, MCQ banks) for online consumption. Modern smartphones make this a few hours per lesson when the underlying teaching content already exists.","inDefinedTermSet":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#dfn-geographic-expansion","name":"Geographic Expansion (Coaching)","description":"The growth pattern where an offline teacher who served students within a 5–15 km radius extends reach to students across the state or country via online classes. The revenue impact varies widely by subject, language and consistency.","inDefinedTermSet":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#dfn-parent-communication","name":"Parent Communication Migration","description":"The operational shift where offline parent-teacher communication is replaced by structured digital communication (WhatsApp updates, app notifications, video progress reports). The most under-budgeted operational task in offline-to-online migration; parents are slower to adopt than students.","inDefinedTermSet":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#dfn-marketplace-discoverability","name":"Marketplace Discoverability","description":"Being findable by students who browse a marketplace (such as the AllCoaching student app) by subject and exam — an extra channel alongside the educator's own marketing, which a standalone personal app does not have.","inDefinedTermSet":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#dfn-fear-tax","name":"Fear Tax (Transition Cost)","description":"The opportunity cost an offline teacher incurs by delaying the online transition due to technology fear — students they could have reached but did not. A real but hard-to-measure cost of staying offline-only in 2026 India.","inDefinedTermSet":"https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost#glossary"}]}
   </script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
   <link rel="alternate" type="text/markdown" href="/blog/migrate-offline-coaching-to-online-zero-cost.md" title="Markdown version for AI agents" />
   <script src="/assets/attribution.js?v=5" defer></script>
 </head>
@@ -614,6 +614,11 @@
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -634,7 +639,7 @@
   var links=[].slice.call(document.querySelectorAll('#toc-list a'));
   var mob=document.querySelector('.v3-toc-m ol');
   if(mob){ links.forEach(function(a){ var li=document.createElement('li'); var c=a.cloneNode(true); c.addEventListener('click',function(){ mob.parentNode.removeAttribute('open'); }); li.appendChild(c); mob.appendChild(li); }); }
-  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
   function onScroll(){
     var h=document.documentElement, st=h.scrollTop||document.body.scrollTop, max=h.scrollHeight-h.clientHeight;
     if(pr) pr.style.width=(max>0?(st/max*100):0)+'%';
@@ -652,6 +657,6 @@
 <div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>

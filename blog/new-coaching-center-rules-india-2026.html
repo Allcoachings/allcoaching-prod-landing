@@ -43,7 +43,7 @@
   <link rel="preload" as="image" href="/assets/blog/new-coaching-center-rules-india-2026/cover.webp?v=20261204" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261204" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261223" />
 
   <!-- Schema 1/6: Article -->
   <script type="application/ld+json">
@@ -74,7 +74,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","@id":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#glossary","name":"Glossary","hasDefinedTerm":[{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#dfn-coaching-guidelines","name":"Coaching Centre Guidelines 2024","description":"The Ministry of Education's 2024 Guidelines for Regulation of Coaching Centres, setting norms including a minimum enrolment age of 16, qualified tutors, fee transparency and refunds. A framework whose precise implementation varies by state.","inDefinedTermSet":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#dfn-ccpa","name":"CCPA (Central Consumer Protection Authority)","description":"The statutory authority under the Consumer Protection Act, 2019 that regulates consumer rights and misleading advertisements, including in the coaching sector. It issued the 2024 guidelines barring deceptive coaching ads.","inDefinedTermSet":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#dfn-misleading-ad","name":"Misleading Advertisement (Coaching)","description":"An advertisement that deceives consumers through false claims about success rates, selections, rankings, faculty or guarantees. Under the CCPA's 2024 coaching guidelines such advertising is prohibited and enforceable under the Consumer Protection Act, 2019.","inDefinedTermSet":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#dfn-guaranteed-rank","name":"Guaranteed-Rank Claim","description":"A promise that a student will achieve a specific rank, selection, marks or job. The CCPA guidelines bar such guarantees in coaching advertising; honest, verifiable outcomes shown as evidence are the compliant alternative.","inDefinedTermSet":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#dfn-dpdp","name":"DPDP Act 2023","description":"The Digital Personal Data Protection Act, 2023, India's data-protection law. It requires lawful, purpose-limited handling of personal data and verifiable parental consent for processing the data of children, which applies to coaching providers handling student data.","inDefinedTermSet":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#dfn-parental-consent","name":"Verifiable Parental Consent","description":"Consent from a parent or guardian, obtained in a verifiable way, required under the DPDP Act before processing a child's personal data. A specific obligation for educators who collect data on minor students.","inDefinedTermSet":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#dfn-fee-transparency","name":"Fee Transparency","description":"Clearly disclosing fees, what they cover, and the refund policy upfront, rather than hidden or changing charges. Both a regulatory expectation under the coaching norms and a trust advantage for the honest educator.","inDefinedTermSet":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#dfn-dummy-school","name":"Dummy (Shadow) School","description":"A school a student enrols in only on paper to meet board-exam eligibility while attending coaching full time. Treated critically by courts and authorities, it is a target of the broader crackdown separating schooling from coaching.","inDefinedTermSet":"https://allcoaching.in/blog/new-coaching-center-rules-india-2026#glossary"}]}
   </script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
   <link rel="alternate" type="text/markdown" href="/blog/new-coaching-center-rules-india-2026.md" title="Markdown version for AI agents" />
   <script src="/assets/attribution.js?v=5" defer></script>
 </head>
@@ -511,6 +511,11 @@
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -531,7 +536,7 @@
   var links=[].slice.call(document.querySelectorAll('#toc-list a'));
   var mob=document.querySelector('.v3-toc-m ol');
   if(mob){ links.forEach(function(a){ var li=document.createElement('li'); var c=a.cloneNode(true); c.addEventListener('click',function(){ mob.parentNode.removeAttribute('open'); }); li.appendChild(c); mob.appendChild(li); }); }
-  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
   function onScroll(){
     var h=document.documentElement, st=h.scrollTop||document.body.scrollTop, max=h.scrollHeight-h.clientHeight;
     if(pr) pr.style.width=(max>0?(st/max*100):0)+'%';
@@ -549,6 +554,6 @@
 <div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>
