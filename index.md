@@ -130,7 +130,7 @@ UPI and cards Discount codes Keep 90 to 95% on yearly plans
 
 **Example:** a ₹10,000 course sold to 10 students is ₹1,00,000. On the Growth yearly plan the platform fee is 7.5% plus GST, so you keep ₹91,150. Illustrative. Payment-gateway charges are separate. Monthly plans take 0% commission.
 
-Pick a plan that fits
+[Find the plan for my coaching](https://allcoaching.in/my-plan)
 
 ## Test series that feel like the real exam
 

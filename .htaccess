@@ -47,7 +47,8 @@ ErrorDocument 500 /404.html
   RewriteRule ^blogs/hinglish/online-home-tuition-kaise-shuru-kare/?$ /blogs/hinglish/online-tuition-class-kaise-shuru-kare-aur-paise-kamaye [R=301,L,NE]
 
   # 301 — legacy WordPress-era URLs still earning Search impressions (were 404)
-  RewriteRule ^about-allcoaching/?$ /about [R=301,L,NE]
+  RewriteRule ^about-(?:allcoaching|us)/?$ /about [R=301,L,NE]
+  RewriteRule ^contact-us/?$ /contact [R=301,L,NE]
   RewriteRule ^privacy-policy(?:-allcoaching)?/?$ /privacy [R=301,L,NE]
   RewriteRule ^help/?$ /faq [R=301,L,NE]
   RewriteRule ^partners/?$ /about [R=301,L,NE]
@@ -74,6 +75,10 @@ ErrorDocument 500 /404.html
   # Hindi blog index (was empty) → /blogs/hi/ filter view (empty state)
   RewriteRule ^hi/blog/?$ /blogs/hi/ [R=301,L,NE]
   # END-AUTO-REDIRECTS
+
+  # /my-plan with answers in the URL: the personal answer is written on the server (acapi/plan.php).
+  RewriteCond %{QUERY_STRING} (?:^|&)(?:teach|from|students|sales)= [NC]
+  RewriteRule ^my-plan/?$ acapi/plan.php [L,QSA]
 
   # Markdown for AI agents: a request that sends "Accept: text/markdown" gets the page's .md copy
   # (built by .claude/scripts/build_markdown.py). Browsers never send it, so they always get HTML.

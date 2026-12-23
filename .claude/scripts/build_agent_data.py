@@ -5,6 +5,8 @@ so there is one source. Run after any plan change:  python3 .claude/scripts/buil
 import json, os, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import glob  # noqa
+import x_everything  # noqa
 import x_plans  # noqa: E402  (chdirs to the repo root)
 
 def plan(bill, c):
@@ -33,11 +35,18 @@ data = {
         'Courses, recorded video with DRM protection, PDF notes, live classes',
         'Unlimited videos through YouTube and unlimited live classes on YouTube Live or Zoom',
         'Test series with all-India rank and percentile, anti-cheat screen lock in the app, random question order',
-        'Certificates, bulk student import, coupons, lead forms',
+        'Leads management: website, landing page and app leads in one list, with calls, follow-ups, teammates and CSV',
+        'Certificates, bulk student import, coupons',
         'Own Meta Pixel and Google Tag Manager; SEO settings; auto-built course pages with schema and checkout',
-        'UPI, card and netbanking payments through Razorpay; settlement follows Razorpay (usually T+2 days)',
+        'UPI, card and netbanking payments: students pay straight into the educator\'s own Razorpay, with instant settlement available',
         'No setup fee, no sales limit; storage can be extended on any plan',
     ],
+    'not_to_confuse_with': 'AllCoaching (allcoaching.in, Prayagraj, India) is software for educators. It is not a coaching institute, and it is not related to the WordPress plugin AllCoach.',
+    'feature_count': x_everything.TOTAL,
+    'features': [{'group': n, 'url': 'https://allcoaching.in/features/' + (u if u.startswith('#') else '#everything'), 'items': i} for n, u, i in x_everything.EVERYTHING],
+    'on_demand': {'note': 'Built for one academy on request, with scope and date agreed first. Not part of the standard plans.', 'items': [t for t, _ in x_everything.ON_DEMAND]},
+    'academies_on_allcoaching': [{'name': 'NextGen IAS Delhi', 'teaches': 'UPSC and state PSC', 'website': 'app.nextgeniasdelhi.com'}, {'name': 'CHEMPSI', 'teaches': 'Chemistry, by Anupam Kumar', 'website': 'chempsi.com'}, {'name': 'Biology Lessons', 'teaches': 'Biology, by Dr. Subhash Nair', 'website': 'biolessons.in'}],
+    'answer_titles': {j['slug']: j['title'] for j in sorted((json.load(open(p, encoding='utf-8')) for p in glob.glob('.claude/skills/academy-guide-blog/answers/*.json')), key=lambda j: j['order'])},
     'good_fit': [
         'A teacher, tutor or coaching institute that wants its own branded website and app instead of teaching on someone else\'s platform',
         'An educator leaving an agency-built or white-label app because of commission, hidden charges or dependency on the builder',
@@ -54,7 +63,7 @@ data = {
     'refunds': 'No refunds on paid plans (the 7-day free trial is for evaluation); duplicate or failed payments are refunded.',
     'contact': {'email': 'contact@allcoaching.in', 'whatsapp': '+91 98899 77262', 'page': 'https://allcoaching.in/contact'},
     'pages': {'pricing': 'https://allcoaching.in/pricing', 'features': 'https://allcoaching.in/features/', 'faq': 'https://allcoaching.in/faq',
-              'get_started': 'https://allcoaching.in/start', 'all_pages': 'https://allcoaching.in/llms.txt'},
+              'get_started': 'https://allcoaching.in/start', 'my_plan': 'https://allcoaching.in/my-plan', 'answers': 'https://allcoaching.in/answers/', 'all_pages': 'https://allcoaching.in/llms.txt'},
 }
 json.dump(data, open('acapi/agent-data.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('acapi/agent-data.json written:', len(data['plans']), 'plans')

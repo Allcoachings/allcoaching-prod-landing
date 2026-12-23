@@ -193,7 +193,7 @@ def build(cpath):
                    "image": "https://allcoaching.in/assets/amit-ratan-2026.webp",
                    "sameAs": ["https://www.linkedin.com/in/allamitk/", "https://x.com/allamitk", "https://www.instagram.com/allamitk/",
                               "https://allcoaching.in/about", "https://allcoaching.in/manifesto", "https://allcoaching.in/author/amit-ratan"]},
-        "publisher": {"@type": "Organization", "@id": "https://allcoaching.in/#organization", "name": "AllCoaching", "url": "https://allcoaching.in",
+        "publisher": {"@type": "Organization", "@id": "https://allcoaching.in/#organization", "name": "AllCoaching", "url": "https://allcoaching.in/",
                       "logo": {"@type": "ImageObject", "url": "https://allcoaching.in/assets/logo/allcoaching-logo.webp?v=20260707", "width": 512, "height": 512},
                       "sameAs": ["https://x.com/allcoachings", "https://www.youtube.com/@Allcoaching", "https://www.instagram.com/allcoachings/",
                                  "https://www.facebook.com/allcoaching.in", "https://t.me/allcoaching", "https://play.google.com/store/apps/details?id=org.student.allcoaching"]},
@@ -209,7 +209,7 @@ def build(cpath):
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://allcoaching.in/"},
         {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://allcoaching.in/blog/"},
         {"@type": "ListItem", "position": 3, "name": c['title'], "item": url}]}
-    software = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "AllCoaching", "url": "https://allcoaching.in",
+    software = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "AllCoaching", "url": "https://allcoaching.in/",
                 "applicationCategory": "EducationalApplication", "applicationSubCategory": "Learning management system for educators",
                 "operatingSystem": "Web, Android, iOS",
                 "description": "AllCoaching works like Shopify for coaching: sign up, choose a plan, upload a course, connect your own domain and start selling, with payments, student access, apps and hosting handled automatically.",

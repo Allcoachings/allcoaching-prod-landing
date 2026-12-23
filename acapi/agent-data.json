@@ -121,11 +121,249 @@
   "Courses, recorded video with DRM protection, PDF notes, live classes",
   "Unlimited videos through YouTube and unlimited live classes on YouTube Live or Zoom",
   "Test series with all-India rank and percentile, anti-cheat screen lock in the app, random question order",
-  "Certificates, bulk student import, coupons, lead forms",
+  "Leads management: website, landing page and app leads in one list, with calls, follow-ups, teammates and CSV",
+  "Certificates, bulk student import, coupons",
   "Own Meta Pixel and Google Tag Manager; SEO settings; auto-built course pages with schema and checkout",
-  "UPI, card and netbanking payments through Razorpay; settlement follows Razorpay (usually T+2 days)",
+  "UPI, card and netbanking payments: students pay straight into the educator's own Razorpay, with instant settlement available",
   "No setup fee, no sales limit; storage can be extended on any plan"
  ],
+ "not_to_confuse_with": "AllCoaching (allcoaching.in, Prayagraj, India) is software for educators. It is not a coaching institute, and it is not related to the WordPress plugin AllCoach.",
+ "feature_count": 87,
+ "features": [
+  {
+   "group": "Website",
+   "url": "https://allcoaching.in/features/#everything",
+   "items": [
+    "Your own domain, connected free",
+    "HTTPS switched on for you",
+    "Themes and a theme editor",
+    "Drag-and-drop page builder",
+    "Blog and landing pages",
+    "Editable titles and descriptions",
+    "Sitemap, robots.txt, Open Graph",
+    "Search Console verification",
+    "Header and footer menu editor",
+    "Password lock for your website",
+    "Cookie banner",
+    "Country catalogue pages"
+   ]
+  },
+  {
+   "group": "App",
+   "url": "https://allcoaching.in/features/#everything",
+   "items": [
+    "Your own Android app on every plan",
+    "Your own iOS app on Growth and Pro, after 30 days",
+    "Published on your own store accounts",
+    "Install from a link meanwhile",
+    "Push notifications",
+    "Educator App with Go Live",
+    "In-app UPI payments"
+   ]
+  },
+  {
+   "group": "Teach",
+   "url": "https://allcoaching.in/features/#everything",
+   "items": [
+    "Unlimited courses and students",
+    "Video, PDF, test and live in one course",
+    "Unlimited YouTube video",
+    "Live on YouTube Live or Zoom",
+    "Built-in live classroom hours",
+    "Live recordings and captions",
+    "Live chat with pin, mute and slow mode",
+    "Word, Excel, PowerPoint or photos turned into PDF",
+    "Free demo lesson without login",
+    "Course completion certificates"
+   ]
+  },
+  {
+   "group": "Tests",
+   "url": "https://allcoaching.in/features/#everything",
+   "items": [
+    "Upload your paper in Word or CSV",
+    "Rank, percentile and leaderboard",
+    "Negative marking",
+    "Timer with auto-submit",
+    "Attempt limits: 1, 3 or unlimited",
+    "Random question order",
+    "Solutions after the test",
+    "Section and topic analysis",
+    "Anti-cheat screen lock in the app"
+   ]
+  },
+  {
+   "group": "Protect",
+   "url": "https://allcoaching.in/features/#protect",
+   "items": [
+    "Encrypted streaming with DRM",
+    "Signed links that expire",
+    "Moving watermark with student ID",
+    "Screen capture blocked in the Android app",
+    "One device at a time",
+    "OTP sign-in",
+    "PDF watermark and download control",
+    "Access periods and expiry"
+   ]
+  },
+  {
+   "group": "Sell",
+   "url": "https://allcoaching.in/features/#everything",
+   "items": [
+    "Course pages built for you",
+    "SEO and schema on course pages",
+    "UPI, cards and netbanking",
+    "Payments straight into your own Razorpay",
+    "Instant settlement available",
+    "Enrolment on payment, instantly",
+    "Receipt email with PDF",
+    "Coupons and discount codes",
+    "No sales limit, no setup fee",
+    "Marketplace listing"
+   ]
+  },
+  {
+   "group": "Leads",
+   "url": "https://allcoaching.in/features/#leads",
+   "items": [
+    "Website, landing page and app leads in one list",
+    "Call or WhatsApp in one tap",
+    "Call results and notes",
+    "Next-call dates, with due and overdue",
+    "Hot, warm and cold leads",
+    "Assign a lead to a teammate",
+    "Full history of every lead",
+    "Marked Joined when they buy",
+    "Add a lead by hand",
+    "Download leads as CSV"
+   ]
+  },
+  {
+   "group": "Grow",
+   "url": "https://allcoaching.in/features/#everything",
+   "items": [
+    "Google Tag Manager",
+    "Meta Pixel and Conversions API",
+    "Google Analytics 4",
+    "WhatsApp chat button",
+    "Community posts, shorts, polls and quizzes",
+    "Notifications to the students you choose",
+    "Free content to build trust",
+    "Scheduled content and notes"
+   ]
+  },
+  {
+   "group": "Run",
+   "url": "https://allcoaching.in/features/#everything",
+   "items": [
+    "Batches with timetables",
+    "Attendance per class",
+    "Batch reports and notices",
+    "Block, unblock or remove a student",
+    "29 ready reports on sales, students and learning",
+    "Live view of who is learning now",
+    "Course reviews in one place",
+    "Bulk import or add by hand",
+    "One file in many courses",
+    "Owner, Editor and Analyst roles",
+    "CSV: sales, ranks, attendance",
+    "Storage extendable on any plan",
+    "30 days to export if you stop"
+   ]
+  }
+ ],
+ "on_demand": {
+  "note": "Built for one academy on request, with scope and date agreed first. Not part of the standard plans.",
+  "items": [
+   "StillWatch",
+   "Watch-time limits",
+   "Hardware-level DRM",
+   "SCORM 1.2 and 2004",
+   "HTML simulators",
+   "WhatsApp automation",
+   "Lead forms with brochure",
+   "Institutional and B2B sales"
+  ]
+ },
+ "academies_on_allcoaching": [
+  {
+   "name": "NextGen IAS Delhi",
+   "teaches": "UPSC and state PSC",
+   "website": "app.nextgeniasdelhi.com"
+  },
+  {
+   "name": "CHEMPSI",
+   "teaches": "Chemistry, by Anupam Kumar",
+   "website": "chempsi.com"
+  },
+  {
+   "name": "Biology Lessons",
+   "teaches": "Biology, by Dr. Subhash Nair",
+   "website": "biolessons.in"
+  }
+ ],
+ "answer_titles": {
+  "youtube-teacher-40-paying-students-which-platform": "YouTube Teacher with 40 Paying Students: Which Platform?",
+  "leaving-agency-built-coaching-app": "Leaving an Agency-Built Coaching App: Where to Move?",
+  "jee-institute-5-teachers-test-series-platform": "JEE Coaching with 5 Teachers: Which Test Series Platform?",
+  "neet-tutor-own-ios-app-which-plan": "NEET Tutor Wants an iPhone App: Which Plan Includes iOS?",
+  "offline-coaching-going-hybrid-which-platform": "Offline Coaching Going Hybrid: Which Platform to Use?",
+  "coaching-institute-300-students-which-plan": "Coaching Institute with 300 Students: Which LMS Plan?",
+  "stop-course-video-piracy-which-platform": "Course Videos Leaked on Telegram: Which Platform Protects Them?",
+  "keep-100-percent-of-course-sales-zero-commission": "My Platform Takes a Cut of Every Sale: How Do I Keep 100%?",
+  "sell-recorded-courses-only-simplest-setup": "I Only Sell Recorded Courses: What Is the Simplest Setup?",
+  "hindi-medium-home-tutor-first-online-course": "Hindi-Medium Home Tutor: How to Start a First Online Course?",
+  "classplus-diy-renewal-move-to-own-academy": "Classplus DIY Renewal Due: Move to Your Own Academy?",
+  "move-students-from-classplus-app-to-own-app": "Move Students From a Classplus App to Your Own App",
+  "classplus-diy-or-own-academy-which-costs-less": "Classplus DIY ₹29,999 or Own Academy: Which Costs Less?",
+  "ssc-bank-coaching-3-teachers-which-plan": "SSC and Bank Coaching, 3 Teachers: Which Plan Fits?",
+  "yoga-trainer-online-batches-which-platform": "Yoga Trainer, Live Morning Batches: Which Platform?",
+  "ca-faculty-recorded-lectures-own-app": "CA Inter Faculty: Own App for Long Recorded Lectures",
+  "telegram-teacher-paid-course-platform": "Big Free Telegram Channel: How to Sell a Paid Course?",
+  "school-teacher-side-income-online-course": "School Teacher, Evenings Only: First Paid Online Course",
+  "hindi-medium-coaching-own-app-and-website": "Hindi-Medium Coaching: Own App and Website in Our Name",
+  "spoken-english-trainer-batches-platform": "Spoken English Trainer: Platform for Live Batches",
+  "upsc-educator-prelims-test-series-platform": "UPSC Prelims Test Series With Rank: Which Platform?",
+  "class-11-12-physics-tutor-100-students": "Class 11–12 Physics Tutor, 100 Students: Which Plan?",
+  "instagram-educator-sell-course-own-website": "Instagram Educator: Own Website Checkout, Not DMs",
+  "retired-teacher-first-online-course": "Retired Teacher, Not Tech-Savvy: How Do I Teach Online?",
+  "whatsapp-group-coaching-move-to-own-app": "Coaching Runs on WhatsApp Groups: How Do I Move to an App?",
+  "collect-coaching-fees-online-with-reminders": "Chasing Monthly Coaching Fees: How Do I Automate It?",
+  "gate-faculty-sell-test-series-alone": "GATE Faculty Selling a Test Series Alone: Which Platform?",
+  "offline-coaching-batches-attendance-software": "Offline Coaching, 4 Batches: Timetable, Attendance and App",
+  "graphy-fee-per-sale-switch-which-plan": "On Graphy With Growing Sales: Will Switching Save Money?",
+  "two-partner-coaching-team-logins": "Two Partners, Four Teachers: Separate Logins and Roles?",
+  "skill-course-completion-certificates-platform": "Music Trainer: Completion Certificates in My Own Name?",
+  "state-psc-coaching-hindi-test-series": "State PSC Coaching: Hindi and English Test Series Platform",
+  "nda-defence-coaching-online-batches": "NDA and CDS Coaching: Online Batches, Tests and an App",
+  "kota-neet-faculty-own-online-batch": "Kota NEET Faculty: Your Own Online Batch and App",
+  "patna-ssc-railway-coaching-offline-to-online": "Patna SSC and Railway Coaching: Taking Batches Online",
+  "delhi-upsc-coaching-own-app-test-series": "Delhi UPSC Coaching: Own App With a Test Series",
+  "prayagraj-uppsc-hindi-medium-coaching-online": "Prayagraj UPPSC Hindi-Medium Coaching: Going Online",
+  "jaipur-ras-reet-coaching-test-series-app": "Jaipur RAS and REET Coaching: Test Series App and Plan",
+  "indore-ca-foundation-faculty-sell-lectures-online": "Indore CA Foundation Faculty: Sell Lectures Across India",
+  "edtech-faculty-start-own-youtube-or-academy": "Ed-Tech Faculty: Can I Start My Own Channel or Academy?",
+  "online-teaching-platform-under-10000-a-year": "Online Teaching Platform Under ₹10,000 a Year?",
+  "hire-app-development-company-or-ready-lms": "Hire an App Development Company or Use a Ready LMS?",
+  "class-10-tutor-recorded-backup-lectures": "Class 10 Tutor: Recorded Backup Lectures for Parents",
+  "pune-mpsc-marathi-medium-coaching-online": "Pune MPSC Marathi-Medium Coaching: Own App and Plan",
+  "chennai-tnpsc-tamil-medium-coaching-app": "Chennai TNPSC Tamil-Medium Coaching: App and Plan",
+  "two-branch-coaching-one-app-separate-batches": "Two-Branch Coaching: One App, Separate Batches and Fees",
+  "olympiad-foundation-class-6-8-test-series": "Class 6–8 Olympiad and Foundation Batch: Which Plan",
+  "neet-pg-faculty-qbank-test-series": "NEET PG Faculty: Sell a QBank and Test Series Online",
+  "music-teacher-guitar-keyboard-online-classes": "Guitar or Keyboard Teacher: Sell Lessons and Live Classes",
+  "instagram-followers-low-course-sales": "2 Lakh Instagram Followers but Few Course Sales: Fix It",
+  "kolkata-wbcs-bengali-medium-coaching-app": "Kolkata WBCS Bengali-Medium Coaching: App and Plan",
+  "hyderabad-tgpsc-appsc-telugu-medium-coaching": "Hyderabad TGPSC and APPSC Telugu Coaching: Which Plan",
+  "bihar-bpsc-tre-teacher-exam-test-series": "Bihar BPSC TRE Coaching: Test Series and Classes Online",
+  "coding-trainer-python-web-course-platform": "Coding Trainer: Sell a Python and Web Course on My Own",
+  "tally-gst-trainer-course-with-certificates": "Tally and GST Trainer: Sell a Course With Certificates",
+  "udemy-instructor-add-own-academy": "Udemy Instructor: Add My Own Academy or Move Fully?",
+  "class-11-12-commerce-tutor-60-students": "Class 11–12 Commerce Tutor, 60 Students: Which Plan?",
+  "abacus-vedic-maths-teacher-own-app": "Abacus or Vedic Maths Teacher: Own App and Parent Fees",
+  "private-coaching-app-enrolled-students-only": "Private Coaching App Only for My Enrolled Students",
+  "crash-course-3-months-monthly-or-yearly": "3-Month Crash Course: Pay Monthly or Take a Yearly Plan?"
+ },
  "good_fit": [
   "A teacher, tutor or coaching institute that wants its own branded website and app instead of teaching on someone else's platform",
   "An educator leaving an agency-built or white-label app because of commission, hidden charges or dependency on the builder",
@@ -150,6 +388,8 @@
   "features": "https://allcoaching.in/features/",
   "faq": "https://allcoaching.in/faq",
   "get_started": "https://allcoaching.in/start",
+  "my_plan": "https://allcoaching.in/my-plan",
+  "answers": "https://allcoaching.in/answers/",
   "all_pages": "https://allcoaching.in/llms.txt"
  }
 }
