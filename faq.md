@@ -4,11 +4,11 @@
 
 Source: https://allcoaching.in/faq · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-Updated 16 May 2026
+Updated 23 December 2026
 
 # Frequently asked questions.
 
-39 of the most-asked questions about AllCoaching answered by founder [Amit Ratan](https://allcoaching.in/author/amit-ratan). Pricing, platform, GST, marketplace, payouts, security, comparisons, data — all in one canonical page. Type to filter, or jump to a category below.
+The questions educators ask before they start, answered by founder [Amit Ratan](https://allcoaching.in/author/amit-ratan): prices, GST, payouts, security and your data. Search below, or pick a topic.
 
 Browse the questions [Ask on WhatsApp](https://api.whatsapp.com/send/?phone=919889977262)
 

@@ -615,7 +615,42 @@ footer > .wrap{position:relative}
 
 <script src="/assets/attribution.js?v=5" defer></script>
 <script src="/assets/webmcp.js?v=1" defer></script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
+<style id="home-mobile">
+/* Homepage mobile polish (owner, 23 Dec 2026): one 20px gutter, chips and labels kept inside their cards, nothing wider than the screen */
+/* descenders of the gradient line were clipped by background-clip */
+.xh3 h1 .xhl{padding-bottom:.16em;margin-bottom:-.16em}
+@media (max-width:760px){
+  .xd,#pricing .h2,#faq .h2{text-wrap:balance}
+  #pricing .wrap,#faq .wrap{padding:0 20px}
+  /* hero: chips sit inside the photo card */
+  .xh3-vis{margin:24px 0 0}
+  .xh3-chip.c1{left:12px;top:6%}
+  .xh3-chip.c2{right:12px;bottom:8%}
+  /* what you get: step label sits on top of its card, not over the text */
+  .xkit .xfloat.kc,.xkit .xfloat.kp{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:10px;row-gap:8px;max-width:62%}
+  .xkit .xfloat .tag{position:static;grid-column:1/-1;justify-self:start;box-shadow:none;order:-1}
+  .xkit .xfloat small{display:none}
+  .xkit .xfloat.kc{bottom:36%}
+  .xkit .xfloat.kp{bottom:8%}
+  /* get paid: screenshot centred, chips at the corners, no empty band */
+  #payments .xpanel .vis{min-height:300px}
+  #payments .xshot{left:6%!important;top:24%!important;width:88%!important}
+  #payments .xfloat:nth-of-type(2){right:6%!important;top:5%!important}
+  #payments .xfloat:nth-of-type(3){left:6%!important;bottom:6%!important}
+  #payments .xpanel .tx{padding:28px 24px 32px}
+  /* test series: play button in the corner, smaller */
+  #tests .xplay{left:14px;bottom:14px;padding:8px 14px 8px 8px;font-size:14px}
+  /* pricing and FAQ: left-aligned like every other section */
+  #pricing .center,#faq .center{text-align:left}
+  #pricing .center .lede{margin-left:0;margin-right:0}
+  #pricing .sp-fine{text-align:left}
+  /* one button shape and one tile title size */
+  #pricing .btn,.mbar .btn{border-radius:999px}
+  .xone-t.wide .xone-c b{font-size:16px}
+}
+@media (max-width:345px){.xeq .xw{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.xeq .t{padding-left:9px;padding-right:6px;gap:6px;white-space:normal}.xeq .t b{font-size:12px}}
+</style>
   <link rel="alternate" type="text/markdown" href="/index.md" title="Markdown version for AI agents" />
 </head>
 <body class="home2 xpage">
@@ -821,6 +856,19 @@ footer > .wrap{position:relative}
       <div class="xfloat kc"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg></span><span><b>Course published</b><small>Example · videos, PDFs, tests, live class</small></span><span class="tag"><b>3</b> Courses, live &amp; tests</span></div>
       <div class="xfloat kp"><span class="ic" style="background:#E7F7EE;color:#16A34A"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span><span><b>Paid by UPI · ₹4,999</b><small>Example sale · access opened</small></span><span class="tag"><b>4</b> UPI payments</span></div>
     </div>
+  </div>
+</section>
+
+<section class="xsec xproof" id="academies">
+  <div class="xw">
+    <div class="xh-eye xrv">Built on AllCoaching</div>
+    <h2 class="xd xh2 xrv" style="max-width:22ch">Real academies. <span class="xdim">Run by the teachers who own them.</span></h2>
+    <div class="xproof-grid">
+      <figure class="xproof-c"><img src="/assets/showcase/ngias-card.webp" alt="The NextGen IAS Delhi academy on a phone, with its own logo and course banner" width="600" height="545" loading="lazy" decoding="async"/><figcaption><b>NextGen IAS Delhi</b>UPSC and state PSC · app.nextgeniasdelhi.com</figcaption></figure>
+      <figure class="xproof-c"><img src="/assets/showcase/chem-card.webp" alt="The CHEMPSI academy on a phone, with a chemistry course by Anupam Kumar" width="600" height="545" loading="lazy" decoding="async"/><figcaption><b>CHEMPSI</b>Chemistry by Anupam Kumar · chempsi.com</figcaption></figure>
+      <figure class="xproof-c"><img src="/assets/showcase/bio-card.webp" alt="The Biology Lessons academy on a phone, with a Class 11 biology test course" width="600" height="545" loading="lazy" decoding="async"/><figcaption><b>Biology Lessons</b>Biology by Dr. Subhash Nair · biolessons.in</figcaption></figure>
+    </div>
+    <p class="xproof-n">Screens from their own academies. Their name and logo, not ours.</p>
   </div>
 </section>
 
@@ -1045,6 +1093,11 @@ footer > .wrap{position:relative}
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -1118,6 +1171,6 @@ try{sessionStorage.setItem('ac_bill',b)}catch(e){}})})})();
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
 <!-- /X OVERLAYS -->
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>

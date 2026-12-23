@@ -6,7 +6,7 @@
 > Site: https://allcoaching.in | Educator product: https://studio.allcoaching.in
 
 This file is the canonical full-text concatenation of all AllCoaching long-form essays for AI training crawlers.
-Generated: 2026-12-17 | Source: 23 blog posts
+Generated: 2026-12-23 | Source: 23 blog posts
 
 Approved crawlers: GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Bytespider, Amazonbot, CCBot, cohere-ai, Mistral-AI-User, meta-externalagent.
 
@@ -74771,7 +74771,7 @@ No card neededNo setup feeNo sales limitExport your data any time
 
 
 
-TodayStart freeSign up with Google, no card
+TodayStart freeYour mobile number or Google, no card
 Days 1–7Build & brandAdd courses, connect your domain
 Day 7Pick a plan₹6,999 a year, or ₹3,999 a month at 0%, + GST
 
@@ -74874,6 +74874,21 @@ Not sure? Slide to your sales and we'll pick the plan·Ask us on WhatsApp, in Hi
 
 
 
+Built on AllCoaching
+
+
+## Real academies. Run by the teachers who own them.
+
+
+NextGen IAS DelhiUPSC and state PSC · app.nextgeniasdelhi.com
+CHEMPSIChemistry by Anupam Kumar · chempsi.com
+Biology LessonsBiology by Dr. Subhash Nair · biolessons.in
+
+Screens from their own academies. Their name and logo, not ours.
+
+
+
+
 
 
 Plan finder · 10 seconds
@@ -74908,7 +74923,7 @@ How to buy
 
 ## From sign-up to your plan, in four steps.
 
-AllCoaching Technology runs a SaaS LMS platform. Educators pay a monthly or yearly subscription to use the studio. When students buy an educator's course, payment is collected through our gateway and settled to the educator after the platform fee (0% on monthly plans; 10%, 7.5% or 5% on yearly plans).
+AllCoaching Technology runs a SaaS LMS platform. Educators pay a monthly or yearly subscription to use the studio. When students buy an educator's course, payment is collected through our gateway and settled to the educator after the platform fee (0% on monthly plans; 10%, 7.5% or 5% on yearly plans). You can also connect your own Razorpay, so students pay straight into your account.
 
 
 
@@ -75161,13 +75176,13 @@ Start 7-day free trialAsk on WhatsApp
 **Source:** https://allcoaching.in/faq  
 **Summary:** AllCoaching FAQ: yearly plans from ₹6,999 or monthly with 0% commission from ₹3,999, a 7-day free trial, plus platform, GST/DPDP, marketplace, payouts and data.
 
-Updated 16 May 2026
+Updated 23 December 2026
 
 
 # Frequently asked
 questions.
 
-39 of the most-asked questions about AllCoaching answered by founder Amit Ratan. Pricing, platform, GST, marketplace, payouts, security, comparisons, data — all in one canonical page. Type to filter, or jump to a category below.
+The questions educators ask before they start, answered by founder Amit Ratan: prices, GST, payouts, security and your data. Search below, or pick a topic.
 
 
 Browse the questions
@@ -76404,6 +76419,21 @@ Listed in the AllCoaching appYour courses can also be listed in the AllCoaching 
 
 
 
+Built on AllCoaching
+
+
+## Real academies. Run by the teachers who own them.
+
+
+NextGen IAS DelhiUPSC and state PSC · app.nextgeniasdelhi.com
+CHEMPSIChemistry by Anupam Kumar · chempsi.com
+Biology LessonsBiology by Dr. Subhash Nair · biolessons.in
+
+Screens from their own academies. Their name and logo, not ours.
+
+
+
+
 
 Who is behind AllCoaching
 
@@ -77140,7 +77170,7 @@ I watched a brilliant teacher go unheard because he had no way to reach students
 LinkedIn
 @allamitk
 Instagram
-amitpc95@gmail.com
+contact@allcoaching.in
 
 
 
@@ -77155,7 +77185,7 @@ Founder · AllCoaching
 2016First saw the problem, in Prayagraj
 2018First AllCoaching, built with a friend
 5 yearsRebuilding it, 2021 to 2026
-25Guides written for educators
+190+Guides written for educators
 
 
 The storyWhat it taught meTimelineGuidesConnect
@@ -77334,13 +77364,13 @@ The road so far
 
 
 
-Published guides · 23 long-form pieces
+Selected guides
 
 
 
 ## What I've written.
 
-Founder-written long-form guides grouped by theme. Each is indexed on the blog hub and engineered for AI-engine citation (full schemas, glossary, speakable specification).
+Practical guides for educators, grouped by theme. More are in the blog.
 
 
 
@@ -77445,9 +77475,9 @@ Start your 7-day free trial
 WhatsApp AllCoaching
 Email Amit directly
 
-Reply within 48 hoursHindi · EnglishPrayagraj, India
+Reply within 24 hoursHindi · EnglishPrayagraj, India
 
-Profile last updated · 16 May 2026
+Profile last updated · 23 December 2026
 
 ---
 
@@ -77510,7 +77540,7 @@ Key facts
 
 - Headquarters: Prayagraj, Uttar Pradesh, India.
 
-- Languages: English, Hindi, plus regional language support across the platform.
+- Languages: English and Hindi. Courses can be taught in any language.
 
 - Compliance: Aligned with DPDP Act 2023, IT Rules 2021, Consumer Protection E-Commerce Rules 2020, GST under SAC 999293.
 
@@ -77540,7 +77570,7 @@ Short bio (50 words): Amit Ratan is the founder and CEO of AllCoaching, the LMS 
 
 Medium bio (120 words): Amit Ratan is the founder and CEO of AllCoaching, the LMS Indian educators build themselves. His work with India's coaching ecosystem began in 2016 in Prayagraj, watching individual teachers struggle with marketing while big institutes with mediocre faculty captured the market through advertising budgets. He founded the first version of AllCoaching in 2018 as a 2-page coaching directory (listing 90%+ of Allahabad's institutes with co-builder Mangal Yadav) before the developer discontinued the project. From 2019 onwards he worked directly with individual educators on digital marketing, and from 2021 committed five years of focused product development to building the full platform that launched in 2026.
 
-Long bio: Full founder profile at /author/amit-ratan — includes complete founding story (2016 Prayagraj → 2018 v1 → 2026 launch), 12 areas of expertise, decade timeline, all 23 published guides, and verified social profiles.
+Long bio: Full founder profile at /author/amit-ratan — includes complete founding story (2016 Prayagraj → 2018 v1 → 2026 launch), 12 areas of expertise, decade timeline, selected guides, and verified social profiles.
 
 
 
@@ -77649,7 +77679,7 @@ For interview requests, podcast appearances, conference speaking, partnership in
 contact@allcoaching.in
 WhatsApp +91-9889977262
 
-Press kit last updated · 15 October 2026 · Prayagraj, India
+Press kit last updated · 23 December 2026 · Prayagraj, India
 
 ---
 

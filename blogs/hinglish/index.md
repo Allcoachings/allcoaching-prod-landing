@@ -4,9 +4,9 @@
 
 Source: https://allcoaching.in/blogs/hinglish/ · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-[All 191](https://allcoaching.in/blogs/)
+[All 197](https://allcoaching.in/blogs/)
 
-[English 158](https://allcoaching.in/blogs/en/)
+[English 164](https://allcoaching.in/blogs/en/)
 
 [हिन्दी 0](https://allcoaching.in/blogs/hi/)
 

@@ -43,7 +43,7 @@
   <link rel="preload" as="image" href="/assets/blog/how-college-students-can-earn-teaching-online-india/cover.webp?v=20261204" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261204" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261223" />
 
   <!-- Schema 1/6: Article -->
   <script type="application/ld+json">
@@ -74,7 +74,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","@id":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#glossary","name":"Glossary","hasDefinedTerm":[{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#dfn-peer-advantage","name":"Peer Advantage","description":"The edge a student teacher has from recently clearing the same exam or class — fresh memory of where learners struggle, relatable explanations, and closeness in age. It is a student's core teaching asset.","inDefinedTermSet":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#dfn-notes-selling","name":"Notes Selling","description":"Selling well-organised notes, solved papers or short PDF guides made for one's own study. It is the easiest, lowest-effort way for a student to start earning online.","inDefinedTermSet":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#dfn-recorded-first","name":"Recorded-First","description":"Building recorded courses and notes before live sessions, so income keeps arriving even during the student's own exam weeks. It is what makes online teaching fit around studies.","inDefinedTermSet":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#dfn-zero-investment","name":"Low-Equipment Start","description":"Starting with a phone instead of a studio, website or app build. On AllCoaching there is a 7-day free trial with no card needed, then a published plan price.","inDefinedTermSet":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#dfn-branded-studio","name":"Branded Studio","description":"A student's own app and space under their own name where their notes, courses, students and payments live. On AllCoaching you can set it up from a phone, from ₹3,999 a month or ₹6,999 a year.","inDefinedTermSet":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#dfn-upi-payout","name":"UPI Payout","description":"Payment received directly to the student's own bank account via UPI when a learner buys. On AllCoaching it, with no cash or informal transfers.","inDefinedTermSet":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#dfn-marketplace-discovery","name":"Marketplace Listing","description":"Having your notes or course listed on a platform where school and junior students browse by subject. It is an extra, not a guarantee, and does not replace your own sharing.","inDefinedTermSet":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#dfn-keep-rate","name":"Keep-Rate","description":"The share of each sale the student keeps after the platform fee. On AllCoaching the keep-rate is 90% on yearly Starter or 100% on monthly plans, with the 10% yearly-Starter platform fee charged only on paid sales.","inDefinedTermSet":"https://allcoaching.in/blog/how-college-students-can-earn-teaching-online-india#glossary"}]}
   </script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
   <link rel="alternate" type="text/markdown" href="/blog/how-college-students-can-earn-teaching-online-india.md" title="Markdown version for AI agents" />
   <script src="/assets/attribution.js?v=5" defer></script>
 </head>
@@ -504,6 +504,11 @@
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -524,7 +529,7 @@
   var links=[].slice.call(document.querySelectorAll('#toc-list a'));
   var mob=document.querySelector('.v3-toc-m ol');
   if(mob){ links.forEach(function(a){ var li=document.createElement('li'); var c=a.cloneNode(true); c.addEventListener('click',function(){ mob.parentNode.removeAttribute('open'); }); li.appendChild(c); mob.appendChild(li); }); }
-  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
   function onScroll(){
     var h=document.documentElement, st=h.scrollTop||document.body.scrollTop, max=h.scrollHeight-h.clientHeight;
     if(pr) pr.style.width=(max>0?(st/max*100):0)+'%';
@@ -542,6 +547,6 @@
 <div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>

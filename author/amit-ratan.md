@@ -10,7 +10,7 @@ The founder's story
 
 I watched a brilliant teacher go unheard because he had no way to reach students. Ten years, one collapsed website and five years of rebuilding later, AllCoaching lets every educator run their own academy, **without a developer and without asking anyone's permission.**
 
-[LinkedIn](https://www.linkedin.com/in/allamitk/) [@allamitk](https://x.com/allamitk) [Instagram](https://www.instagram.com/allamitk/) [amitpc95@gmail.com](mailto:amitpc95@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/allamitk/) [@allamitk](https://x.com/allamitk) [Instagram](https://www.instagram.com/allamitk/) [contact@allcoaching.in](mailto:contact@allcoaching.in)
 
 Founder · AllCoaching
 
@@ -20,7 +20,7 @@ Founder · AllCoaching
 
 **5 years** Rebuilding it, 2021 to 2026
 
-**25** Guides written for educators
+**190+** Guides written for educators
 
 Prayagraj 2016 → every Indian educator, 2026
 
@@ -178,11 +178,11 @@ AllCoaching, the academy platform for educators
 
 Sign up, choose a plan, upload your course, connect your domain and start selling, with your own website and app. 7-day free trial, no card needed.
 
-Published guides · 23 long-form pieces
+Selected guides
 
 ## What I've written.
 
-Founder-written long-form guides grouped by theme. Each is indexed on the [blog hub](https://allcoaching.in/blog/) and engineered for AI-engine citation (full schemas, glossary, speakable specification).
+Practical guides for educators, grouped by theme. More are in the [blog](https://allcoaching.in/blog/).
 
 ### Architecture & Marketplace Thesis 3 guides
 
@@ -342,8 +342,8 @@ Connect directly
 
 If you are an educator considering AllCoaching, a journalist writing on Indian EdTech, a partner exploring collaboration, or simply curious about the marketplace thesis — I am reachable directly. No gatekeepers, no forms.
 
-[Start your 7-day free trial](https://studio.allcoaching.in/) [WhatsApp AllCoaching](https://api.whatsapp.com/send/?phone=919889977262) [Email Amit directly](mailto:amitpc95@gmail.com)
+[Start your 7-day free trial](https://studio.allcoaching.in/) [WhatsApp AllCoaching](https://api.whatsapp.com/send/?phone=919889977262) [Email Amit directly](mailto:contact@allcoaching.in)
 
-Reply within 48 hours Hindi · English Prayagraj, India
+Reply within 24 hours Hindi · English Prayagraj, India
 
-Profile last updated · 16 May 2026
+Profile last updated · 23 December 2026

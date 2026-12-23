@@ -334,3 +334,23 @@ body.v3 .v3-logo img{width:34px;height:34px}
 blockquote.v3-quote{margin-left:0;margin-right:0}
 .v3-vid{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
 .v3-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* 2026-12-23: calmer, more readable posts; the article starts first on phones */
+body.v3{--v3-ink-2:#45464C;--v3-ink-3:#6B6D75}
+.v3-body{overflow-wrap:anywhere}
+.v3-body table{overflow-wrap:normal}
+@media (max-width:480px){.v3-calc-plan{flex-wrap:wrap;grid-template-columns:minmax(0,1fr) auto}}
+.v3-checked:before{flex:none}
+.v3-sidecta{border-radius:20px;background:#EEF1FF}
+@media (max-width:767px){
+  .v3-promo{display:none}
+  .v3-hero{padding:32px 20px 0;text-align:left}
+  .v3-grid{padding-left:20px;padding-right:20px}
+  .v3-hero h1{margin:16px 0 0;font-size:34px;letter-spacing:-.02em;text-wrap:balance}
+  .v3-dek{margin:16px 0 0;font-size:17px;line-height:1.5}
+  .v3-checked{border-radius:14px;padding:9px 14px;font-size:13px;line-height:1.35;text-align:left}
+  .v3-cover{margin:24px 0 0;border-radius:18px}
+  .v3-body{line-height:1.55}
+  .v3-keys,.v3-cta,.v3-faq,.v3-q{padding:24px 20px}
+  .v3-keys{border-radius:20px}
+}

@@ -64,9 +64,10 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://allcoaching.in/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://allcoaching.in/blogs/"},{"@type":"ListItem","position":3,"name":"English","item":"https://allcoaching.in/blogs/en/"}]}</script>
   
 <script src="/assets/attribution.js?v=5" defer></script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
 <style>/* blog hub: X hero */.bh-meta{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center}.xin .xlight>main{padding-top:96px}@media (max-width:760px){.xin .xlight>main{padding-top:64px}}</style>
   <link rel="alternate" type="text/markdown" href="/blogs/en/index.md" title="Markdown version for AI agents" />
+<style>.blog-card[hidden]{display:none!important}.bmore{display:block;margin:36px auto 0;padding:15px 28px;border-radius:999px;border:1px solid #14161F;background:#fff;color:#14161F;font:600 16px/1 Inter,system-ui,sans-serif;cursor:pointer}.bmore[hidden]{display:none}.bmore:hover{background:#14161F;color:#fff}@media (max-width:760px){.bmore{width:100%}.blog-card h3{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}}</style>
 </head>
 
 <body class="bg-mesh text-[#14161F] antialiased xpage xin">
@@ -232,8 +233,8 @@
     <div class="tx">
       <div class="xh-eye">Editorial Archive · English</div>
       <h1>The AllCoaching<br/><span class="bd">English Blog.</span></h1>
-      <p class="sub">Long-form, founder-written English guides on educator infrastructure, marketplace economics, AI workflows, EdTech compliance — for the senior educator who treats their teaching business like a serious operation.</p>
-      <p class="meta bh-meta"><span>By Amit Ratan · Founder &amp; CEO, AllCoaching</span><span>158 guides · By the founder</span></p>
+      <p class="sub">Practical guides for educators: start your academy, price and sell your courses, run test series and live classes, and bring in students.</p>
+      <p class="meta bh-meta"><span>By Amit Ratan · Founder &amp; CEO, AllCoaching</span><span>164 guides · By the founder</span></p>
     </div>
   </div>
 </section>
@@ -246,10 +247,10 @@
   <div class="flex items-center justify-between mb-10 flex-wrap gap-4">
     <div class="filter-bar">
       <a href="/blogs/" class="filter-chip ">
-        All <span class="filter-chip-count">191</span>
+        All <span class="filter-chip-count">197</span>
       </a>
       <a href="/blogs/en/" class="filter-chip is-active" hreflang="en-IN">
-        English <span class="filter-chip-count">158</span>
+        English <span class="filter-chip-count">164</span>
       </a>
       <a href="/blogs/hi/" class="filter-chip " hreflang="hi-IN">
         <span style="font-family:'Noto Sans Devanagari',system-ui;">हिन्दी</span> <span class="filter-chip-count">0</span>
@@ -2924,6 +2925,11 @@
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -2957,9 +2963,19 @@
   if(mn) mn.addEventListener('click',function(e){ if(e.target===mn||e.target.tagName==='A') mn.classList.remove('open'); });
 })();
 </script>
+<script>
+/* show 12 guides first, more on tap; every card stays in the HTML */
+(function(){
+  var c=[].slice.call(document.querySelectorAll('.blog-card')),n=12;if(c.length<=n)return;
+  var b=document.createElement('button');b.type='button';b.className='bmore';
+  function draw(){c.forEach(function(e,i){e.hidden=i>=n});var l=c.length-n;b.textContent='Show more guides';b.hidden=l<=0}
+  b.onclick=function(){var f=c[n];n+=12;draw();f&&f.focus({preventScroll:true})};
+  c[0].parentNode.insertAdjacentElement('afterend',b);draw();
+})();
+</script>
 <div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>

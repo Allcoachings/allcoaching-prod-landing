@@ -10,183 +10,113 @@ Newest first
 
 94 published · Newest first
 
-Start an academy · 2026
+Sell courses · 2026
 
-### What Is an Online Academy? Meaning, Types & How It Works
+### NORCET Test Series on Your Own App: Guide for Nursing Faculty
 
-What an online academy is, in plain words: its meaning, how it differs from a course, YouTube channel, marketplace or LMS, the six types, how it works and what it costs.
+Teach NORCET aspirants and want to sell your own test series? The official exam pattern, how to build mocks with 1/3 negative marking, and which plan fits.
 
-By Amit Ratan 17 min read
+By Amit Ratan 12 min read
 
 Read guide
 
 Sell courses · 2026
 
-### How to Accept UPI Payments for Online Courses in India
+### UP PCS-J Coaching Online: Your Own App and Mock Tests (2026)
 
-Accept UPI payments for online courses in 8 steps: pick a payment route, finish PAN and bank KYC, link checkout to course access and test it on a student's phone.
+Teach UP PCS-J aspirants and want your own app? The official 2026 Prelims and Mains pattern, how to build Law and GK mocks with 1/3 negative marking, and which plan fits.
 
-By Amit Ratan 15 min read
+By Amit Ratan 11 min read
 
 Read guide
 
-Marketing · 2026
+Sell courses · 2026
 
-### Meta Ads for Coaching Institutes in India (2026 Guide)
+### Kerala PSC Coaching in Malayalam on Your Own App (2026)
 
-Meta ads for a coaching institute, step by step: the right objective, audiences for exam and skill courses, Hindi reels, Pixel tracking and an illustrative budget test.
+Teach Kerala PSC aspirants in Malayalam and want your own app? The official OMR pattern, how to build bilingual mocks with 1/3 negative marking, and which plan fits.
+
+By Amit Ratan 11 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Teach German Online: Goethe A1 to B1 Batches on Your Own App
+
+Teach German to students and nurses headed for Germany and want your own app? The official Goethe A1 and B1 exam format, how to run batches and practice, and which plan fits.
+
+By Amit Ratan 11 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Sell a Stock Market Course in India: SEBI Rules (2026)
+
+Teach trading on YouTube and want to sell your own course? What SEBI allows without registration, the 30-day price data rule, and which academy plan fits you.
+
+By Amit Ratan 17 min read
+
+Read guide
+
+Start an academy · 2026
+
+### IELTS & PTE Coaching Online: Your Own App and Batches (2026)
+
+Run an IELTS or PTE centre and want online batches? How to set up live speaking practice, recorded lessons, mock tests and fees on your own app, and which plan fits.
+
+By Amit Ratan 13 min read
+
+Read guide
+
+Protect your content · 2026
+
+### Course Leaked on Telegram? What to Do Today (India 2026)
+
+Your paid course is on Telegram, YouTube or Google Drive. Save evidence, report through each official copyright form, use Indian law, and trace the leaker.
+
+By Amit Ratan 21 min read
+
+Read guide
+
+EdTech Tools · 2026
+
+### Best Screen Recorder for Software Tutorials (India, 2026)
+
+Best screen recorder for software tutorials on Excel, Tally, coding or AutoCAD: OBS, ShareX, Camtasia, Loom and more, with free limits checked 5 Dec 2026.
+
+By Amit Ratan 18 min read
+
+Read guide
+
+Compliance · 2026
+
+### Can a Government Teacher Do Online Coaching? Rules 2026
+
+Can a government teacher do paid online coaching or start a YouTube channel? What RTE Section 28 and CCS Conduct Rule 15 say, and how to ask for permission.
+
+By Amit Ratan 18 min read
+
+Read guide
+
+Tests & assessments · 2026
+
+### How to Stop Cheating in Online Tests for My Coaching (2026)
+
+Students copy in your weekly online tests from home? Eight methods that reduce it, what no tool can stop, and the test settings and plan that fit your coaching.
+
+By Amit Ratan 22 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Course Completion Certificate in My Academy Name: Which LMS?
+
+For skill educators: a course completion certificate is your academy's own proof, not a government or university award. What to print on it and which plan fits.
 
 By Amit Ratan 23 min read
-
-Read guide
-
-Create a course · 2026
-
-### How to Create an Online Course in India (2026 Guide)
-
-How to create an online course in India: pick one outcome, plan modules of 5–15 minute lessons, record on a phone budget, add PDF notes and tests, then pilot it.
-
-By Amit Ratan 21 min read
-
-Read guide
-
-Start an academy · 2026
-
-### How to Make a Coaching App Without Coding (India, 2026)
-
-How to make a coaching app without coding in India: compare agency, app builder and academy platform, see what the app needs, and launch your own branded app in 6 steps.
-
-By Amit Ratan 20 min read
-
-Read guide
-
-Start an academy · 2026
-
-### WhatsApp Group to Online Academy: Step-by-Step Guide (2026)
-
-Move a paid coaching batch from WhatsApp groups to your own online academy: audit your tools, upload old notes as a course, add UPI checkout, set a switch-over date.
-
-By Amit Ratan 21 min read
-
-Read guide
-
-Course creation · 2026
-
-### How to Write a Course Description That Sells (+ Examples)
-
-How to write a course description that sells: an outcome-first title, who it is for, what is inside, real proof, price and FAQ, with before-and-after examples.
-
-By Amit Ratan 17 min read
-
-Read guide
-
-Brand & website · 2026
-
-### Domain Name for Coaching Institute: Choose, Buy, Connect
-
-How to pick a domain name for your coaching institute:.in or.com, where to buy it, privacy and renewal, DNS records, and how to connect it to your online academy.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Brand & website · 2026
-
-### Coaching Institute Website Without WordPress (2026 Guide)
-
-Build a coaching institute website without WordPress or a developer: the 7 pages it needs, a step-by-step build, SEO, UPI payments, legal pages and real costs.
-
-By Amit Ratan 17 min read
-
-Read guide
-
-Brand & website · 2026
-
-### White Label LMS & App for Teachers in India (2026 Guide)
-
-A white label LMS is a ready-made academy platform that runs under your own brand, domain and app. What it must include, red flags and how to get one in India.
-
-By Amit Ratan 21 min read
-
-Read guide
-
-Brand & website · 2026
-
-### Coaching Name Ideas: 80 Coaching Centre Names List (2026)
-
-Coaching name ideas: a list of 80 coaching centre and institute names by exam and skill, Hindi and Sanskrit options, naming formulas, and domain and trade mark checks.
-
-By Amit Ratan 19 min read
-
-Read guide
-
-Payments & selling · 2026
-
-### Online Course Launch Plan: A 30-Day Checklist for Educators
-
-An online course launch plan for Indian educators: a 30-day, week-by-week checklist to check demand, build your course page, warm up students and launch honestly.
-
-By Amit Ratan 19 min read
-
-Read guide
-
-Marketing · 2026
-
-### Google Business Profile for Coaching Centre: Local SEO Guide
-
-A Google Business Profile puts your coaching centre on Google Maps. Who is eligible, how to set up and verify it, category and name rules, genuine reviews and tracking.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Growth & income · 2026
-
-### Grow Online Coaching from 50 to 1,000 Students (2026 Plan)
-
-Grow online coaching students from 50 to 1,000 in three stages: retention first, then systems and a team, then channels and ads once your unit economics work.
-
-By Amit Ratan 19 min read
-
-Read guide
-
-Growth & income · 2026
-
-### YouTube Live vs Zoom for Teachers: Which to Use (2026)
-
-YouTube Live vs Zoom for teachers, compared: audience size, chat and breakout rooms, paid-only access, recordings, free-tier limits, and which to use for each class.
-
-By Amit Ratan 17 min read
-
-Read guide
-
-Brand & website · 2026
-
-### LMS With Mobile App: What to Check Before You Pay (2026)
-
-An LMS with a mobile app can mean a shared app, your own app or a mobile site. What each means for students, Play Store ownership and iOS, plus a 12-point checklist.
-
-By Amit Ratan 20 min read
-
-Read guide
-
-Academy building · 2026
-
-### Best LMS for Private Tutors in India (2026): What to Pick
-
-The best LMS for private tutors runs live classes, recordings, notes, tests and UPI fees under your own name. Needs list, honest cost maths and options compared.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Payments & selling · 2026
-
-### Classplus DIY: Login, Price and Own-App Alternative (2026)
-
-Classplus DIY login is at classplusapp.com/diy/login (checked 5 Dec 2026). Listed price ₹29,999 a year, what is not stated, and an option from ₹3,999 a month at 0%.
-
-By Amit Ratan 18 min read
 
 Read guide
 
@@ -260,56 +190,6 @@ By Amit Ratan 19 min read
 
 Read guide
 
-Protect your content · 2026
-
-### Course Leaked on Telegram? What to Do Today (India 2026)
-
-Your paid course is on Telegram, YouTube or Google Drive. Save evidence, report through each official copyright form, use Indian law, and trace the leaker.
-
-By Amit Ratan 21 min read
-
-Read guide
-
-EdTech Tools · 2026
-
-### Best Screen Recorder for Software Tutorials (India, 2026)
-
-Best screen recorder for software tutorials on Excel, Tally, coding or AutoCAD: OBS, ShareX, Camtasia, Loom and more, with free limits checked 5 Dec 2026.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Compliance · 2026
-
-### Can a Government Teacher Do Online Coaching? Rules 2026
-
-Can a government teacher do paid online coaching or start a YouTube channel? What RTE Section 28 and CCS Conduct Rule 15 say, and how to ask for permission.
-
-By Amit Ratan 18 min read
-
-Read guide
-
-Tests & assessments · 2026
-
-### How to Stop Cheating in Online Tests for My Coaching (2026)
-
-Students copy in your weekly online tests from home? Eight methods that reduce it, what no tool can stop, and the test settings and plan that fit your coaching.
-
-By Amit Ratan 22 min read
-
-Read guide
-
-Sell courses · 2026
-
-### Course Completion Certificate in My Academy Name: Which LMS?
-
-For skill educators: a course completion certificate is your academy's own proof, not a government or university award. What to print on it and which plan fits.
-
-By Amit Ratan 23 min read
-
-Read guide
-
 Courses & content · 2026
 
 ### Which Video Hosting for My Coaching's Recorded Lectures?
@@ -320,11 +200,121 @@ By Amit Ratan 24 min read
 
 Read guide
 
-Sell courses · 2026
+Payments & selling · 2026
 
-### Sell a Stock Market Course in India: SEBI Rules (2026)
+### Classplus DIY: Login, Price and Own-App Alternative (2026)
 
-Teach trading on YouTube and want to sell your own course? What SEBI allows without registration, the 30-day price data rule, and which academy plan fits you.
+Classplus DIY login is at classplusapp.com/diy/login (checked 5 Dec 2026). Listed price ₹29,999 a year, what is not stated, and an option from ₹3,999 a month at 0%.
+
+By Amit Ratan 18 min read
+
+Read guide
+
+Brand & website · 2026
+
+### LMS With Mobile App: What to Check Before You Pay (2026)
+
+An LMS with a mobile app can mean a shared app, your own app or a mobile site. What each means for students, Play Store ownership and iOS, plus a 12-point checklist.
+
+By Amit Ratan 20 min read
+
+Read guide
+
+Academy building · 2026
+
+### Best LMS for Private Tutors in India (2026): What to Pick
+
+The best LMS for private tutors runs live classes, recordings, notes, tests and UPI fees under your own name. Needs list, honest cost maths and options compared.
+
+By Amit Ratan 18 min read
+
+Read guide
+
+Growth & income · 2026
+
+### Grow Online Coaching from 50 to 1,000 Students (2026 Plan)
+
+Grow online coaching students from 50 to 1,000 in three stages: retention first, then systems and a team, then channels and ads once your unit economics work.
+
+By Amit Ratan 19 min read
+
+Read guide
+
+Growth & income · 2026
+
+### YouTube Live vs Zoom for Teachers: Which to Use (2026)
+
+YouTube Live vs Zoom for teachers, compared: audience size, chat and breakout rooms, paid-only access, recordings, free-tier limits, and which to use for each class.
+
+By Amit Ratan 17 min read
+
+Read guide
+
+Brand & website · 2026
+
+### White Label LMS & App for Teachers in India (2026 Guide)
+
+A white label LMS is a ready-made academy platform that runs under your own brand, domain and app. What it must include, red flags and how to get one in India.
+
+By Amit Ratan 21 min read
+
+Read guide
+
+Brand & website · 2026
+
+### Coaching Name Ideas: 80 Coaching Centre Names List (2026)
+
+Coaching name ideas: a list of 80 coaching centre and institute names by exam and skill, Hindi and Sanskrit options, naming formulas, and domain and trade mark checks.
+
+By Amit Ratan 19 min read
+
+Read guide
+
+Payments & selling · 2026
+
+### Online Course Launch Plan: A 30-Day Checklist for Educators
+
+An online course launch plan for Indian educators: a 30-day, week-by-week checklist to check demand, build your course page, warm up students and launch honestly.
+
+By Amit Ratan 19 min read
+
+Read guide
+
+Marketing · 2026
+
+### Google Business Profile for Coaching Centre: Local SEO Guide
+
+A Google Business Profile puts your coaching centre on Google Maps. Who is eligible, how to set up and verify it, category and name rules, genuine reviews and tracking.
+
+By Amit Ratan 18 min read
+
+Read guide
+
+Course creation · 2026
+
+### How to Write a Course Description That Sells (+ Examples)
+
+How to write a course description that sells: an outcome-first title, who it is for, what is inside, real proof, price and FAQ, with before-and-after examples.
+
+By Amit Ratan 17 min read
+
+Read guide
+
+Brand & website · 2026
+
+### Domain Name for Coaching Institute: Choose, Buy, Connect
+
+How to pick a domain name for your coaching institute:.in or.com, where to buy it, privacy and renewal, DNS records, and how to connect it to your online academy.
+
+By Amit Ratan 18 min read
+
+Read guide
+
+Brand & website · 2026
+
+### Coaching Institute Website Without WordPress (2026 Guide)
+
+Build a coaching institute website without WordPress or a developer: the 7 pages it needs, a step-by-step build, SEO, UPI payments, legal pages and real costs.
 
 By Amit Ratan 17 min read
 
@@ -332,51 +322,61 @@ Read guide
 
 Start an academy · 2026
 
-### IELTS & PTE Coaching Online: Your Own App and Batches (2026)
+### How to Make a Coaching App Without Coding (India, 2026)
 
-Run an IELTS or PTE centre and want online batches? How to set up live speaking practice, recorded lessons, mock tests and fees on your own app, and which plan fits.
+How to make a coaching app without coding in India: compare agency, app builder and academy platform, see what the app needs, and launch your own branded app in 6 steps.
 
-By Amit Ratan 13 min read
+By Amit Ratan 20 min read
+
+Read guide
+
+Start an academy · 2026
+
+### WhatsApp Group to Online Academy: Step-by-Step Guide (2026)
+
+Move a paid coaching batch from WhatsApp groups to your own online academy: audit your tools, upload old notes as a course, add UPI checkout, set a switch-over date.
+
+By Amit Ratan 21 min read
+
+Read guide
+
+Start an academy · 2026
+
+### What Is an Online Academy? Meaning, Types & How It Works
+
+What an online academy is, in plain words: its meaning, how it differs from a course, YouTube channel, marketplace or LMS, the six types, how it works and what it costs.
+
+By Amit Ratan 17 min read
 
 Read guide
 
 Sell courses · 2026
 
-### NORCET Test Series on Your Own App: Guide for Nursing Faculty
+### How to Accept UPI Payments for Online Courses in India
 
-Teach NORCET aspirants and want to sell your own test series? The official exam pattern, how to build mocks with 1/3 negative marking, and which plan fits.
+Accept UPI payments for online courses in 8 steps: pick a payment route, finish PAN and bank KYC, link checkout to course access and test it on a student's phone.
 
-By Amit Ratan 12 min read
-
-Read guide
-
-Sell courses · 2026
-
-### UP PCS-J Coaching Online: Your Own App and Mock Tests (2026)
-
-Teach UP PCS-J aspirants and want your own app? The official 2026 Prelims and Mains pattern, how to build Law and GK mocks with 1/3 negative marking, and which plan fits.
-
-By Amit Ratan 11 min read
+By Amit Ratan 15 min read
 
 Read guide
 
-Sell courses · 2026
+Marketing · 2026
 
-### Kerala PSC Coaching in Malayalam on Your Own App (2026)
+### Meta Ads for Coaching Institutes in India (2026 Guide)
 
-Teach Kerala PSC aspirants in Malayalam and want your own app? The official OMR pattern, how to build bilingual mocks with 1/3 negative marking, and which plan fits.
+Meta ads for a coaching institute, step by step: the right objective, audiences for exam and skill courses, Hindi reels, Pixel tracking and an illustrative budget test.
 
-By Amit Ratan 11 min read
+By Amit Ratan 23 min read
 
 Read guide
 
-Sell courses · 2026
+Create a course · 2026
 
-### Teach German Online: Goethe A1 to B1 Batches on Your Own App
+### How to Create an Online Course in India (2026 Guide)
 
-Teach German to students and nurses headed for Germany and want your own app? The official Goethe A1 and B1 exam format, how to run batches and practice, and which plan fits.
+How to create an online course in India: pick one outcome, plan modules of 5–15 minute lessons, record on a phone budget, add PDF notes and tests, then pilot it.
 
-By Amit Ratan 11 min read
+By Amit Ratan 21 min read
 
 Read guide
 
@@ -387,16 +387,6 @@ Marketing · 2026
 Online academy SEO for Indian educators: find the keywords students type, structure course pages, get indexed and cited in Google and AI Overviews. Free tools, 90-day plan.
 
 By Amit Ratan 22 min read
-
-Read guide
-
-Strategy · 2026
-
-### Will Free Government Coaching Hurt My Coaching Institute?
-
-PM Modi announced free online coaching on 15 August 2026. What it actually means for private coaching educators in India, who is genuinely at risk, and what to do next.
-
-By Amit Ratan 21 min read
 
 Read guide
 
@@ -427,6 +417,16 @@ Compare · 2026
 Four ways to get your own coaching app in India: agency-built, app builders, an all-in-one academy platform, or WhatsApp and Telegram. Costs, ownership and fit.
 
 By Amit Ratan 13 min read
+
+Read guide
+
+Strategy · 2026
+
+### Will Free Government Coaching Hurt My Coaching Institute?
+
+PM Modi announced free online coaching on 15 August 2026. What it actually means for private coaching educators in India, who is genuinely at risk, and what to do next.
+
+By Amit Ratan 21 min read
 
 Read guide
 
@@ -540,16 +540,6 @@ By Amit Ratan 18 min read
 
 Read guide
 
-Compare · 2026
-
-### Skool in India (2026): Prices, Fees and Rupee Alternatives
-
-Skool in India bills in US dollars. Skool and Circle.so plans and fees next to rupee options with UPI, live classes and tests, and when to stay put.
-
-By Amit Ratan 14 min read
-
-Read guide
-
 Growth · 2026
 
 ### Switch Apps, Keep Every Student
@@ -607,6 +597,16 @@ Exam Coaching · 2026
 How a railway RRB NTPC or Group D educator goes independent: sectional tests, full mocks with rank and your own brand. Plans from ₹3,999 a month at 0% commission.
 
 By Amit Ratan 16 min read
+
+Read guide
+
+Compare · 2026
+
+### Skool in India (2026): Prices, Fees and Rupee Alternatives
+
+Skool in India bills in US dollars. Skool and Circle.so plans and fees next to rupee options with UPI, live classes and tests, and when to stay put.
+
+By Amit Ratan 14 min read
 
 Read guide
 

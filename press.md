@@ -35,7 +35,7 @@ Key facts
 - **Revenue model:** A 7-day free trial on every plan, with no card to sign up, then three plans (Starter, Growth, Pro) paid monthly at ₹3,999, ₹5,999 or ₹7,999 with **0% commission**, so educators keep 100% of every sale, or yearly at ₹6,999, ₹12,999 or ₹24,999 with a 10%, 7.5% or 5% platform fee on paid sales. No setup fee and no sales limit.
 - **Payout cadence:** automatic settlement. No minimum payout threshold.
 - **Headquarters:** Prayagraj, Uttar Pradesh, India.
-- **Languages:** English, Hindi, plus regional language support across the platform.
+- **Languages:** English and Hindi. Courses can be taught in any language.
 - **Compliance:** Aligned with DPDP Act 2023, IT Rules 2021, Consumer Protection E-Commerce Rules 2020, GST under SAC 999293.
 
 Founder bio
@@ -50,7 +50,7 @@ Founder & CEO
 
 **Medium bio (120 words):** Amit Ratan is the founder and CEO of AllCoaching, the LMS Indian educators build themselves. His work with India's coaching ecosystem began in 2016 in Prayagraj, watching individual teachers struggle with marketing while big institutes with mediocre faculty captured the market through advertising budgets. He founded the first version of AllCoaching in 2018 as a 2-page coaching directory (listing 90%+ of Allahabad's institutes with co-builder Mangal Yadav) before the developer discontinued the project. From 2019 onwards he worked directly with individual educators on digital marketing, and from 2021 committed five years of focused product development to building the full platform that launched in 2026.
 
-**Long bio:** [Full founder profile at /author/amit-ratan](https://allcoaching.in/author/amit-ratan) — includes complete founding story (2016 Prayagraj → 2018 v1 → 2026 launch), 12 areas of expertise, decade timeline, all 23 published guides, and verified social profiles.
+**Long bio:** [Full founder profile at /author/amit-ratan](https://allcoaching.in/author/amit-ratan) — includes complete founding story (2016 Prayagraj → 2018 v1 → 2026 launch), 12 areas of expertise, decade timeline, selected guides, and verified social profiles.
 
 Brand assets
 
@@ -134,4 +134,4 @@ For interview requests, podcast appearances, conference speaking, partnership in
 
 [contact@allcoaching.in](mailto:contact@allcoaching.in) [WhatsApp +91-9889977262](https://api.whatsapp.com/send/?phone=919889977262)
 
-Press kit last updated · 15 October 2026 · Prayagraj, India
+Press kit last updated · 23 December 2026 · Prayagraj, India

@@ -43,7 +43,7 @@
   <link rel="preload" as="image" href="/assets/blog/paying-for-coaching-app-but-not-earning/cover.webp?v=20261204" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261204" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261223" />
 
   <!-- Schema 1/6: Article -->
   <script type="application/ld+json">
@@ -74,7 +74,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","@id":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#glossary","name":"Glossary","hasDefinedTerm":[{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#dfn-fee-before-income","name":"Fee-Before-Income Model","description":"A pricing model in which the platform charges the educator a fixed subscription regardless of earnings, so the educator pays first and hopes to earn it back. Every slow month under this model is a pure loss.","inDefinedTermSet":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#dfn-fee-after-income","name":"Fee-After-Income Model","description":"A pricing model in which the platform is paid only as a share of actual sales — on AllCoaching, a further fee of 10% on yearly Starter or 0% on monthly plans on top of an annual plan — so that portion of the fee always arrives after the income and a month with no sales adds no extra platform fee.","inDefinedTermSet":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#dfn-break-even-count","name":"Break-Even Student Count","description":"The number of sales needed each month just to cover a subscription fee before the educator earns anything — the fee divided by the course price. Beyond AllCoaching's annual plan fee, the platform-fee portion of this count is zero.","inDefinedTermSet":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#dfn-fixed-cost-bleed","name":"Fixed-Cost Bleed","description":"The steady loss a fixed subscription inflicts through slow and seasonal months, charging the same in an empty month as in a full one and quietly consuming the surplus good months build.","inDefinedTermSet":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#dfn-sunk-cost","name":"Sunk Cost","description":"Money already paid that no future decision can recover — like the used months of an annual plan. Rational decisions ignore it and weigh only what happens from today forward.","inDefinedTermSet":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#dfn-crossover-point","name":"Crossover Point","description":"The monthly revenue at which a flat fee becomes arithmetically cheaper than a percentage of sales. It only favours the flat fee when revenue is high, stable, and self-supplied — brought in by the educator's own channels, month after month.","inDefinedTermSet":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#dfn-parallel-run","name":"Parallel Run","description":"Operating the old platform and the new studio simultaneously until the old plan lapses, so students never experience a gap in access. Adds no extra platform fee beyond the AllCoaching plan price.","inDefinedTermSet":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#dfn-keep-rate","name":"Keep-Rate","description":"The share of each sale an educator keeps after the platform fee. On AllCoaching the keep-rate is 90% on yearly Starter or 100% on monthly plans, with a 10% platform fee on yearly Starter or 0% commission on every monthly plan charged only on paid sales.","inDefinedTermSet":"https://allcoaching.in/blog/paying-for-coaching-app-but-not-earning#glossary"}]}
   </script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
   <link rel="alternate" type="text/markdown" href="/blog/paying-for-coaching-app-but-not-earning.md" title="Markdown version for AI agents" />
   <script src="/assets/attribution.js?v=5" defer></script>
 </head>
@@ -513,6 +513,11 @@
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -533,7 +538,7 @@
   var links=[].slice.call(document.querySelectorAll('#toc-list a'));
   var mob=document.querySelector('.v3-toc-m ol');
   if(mob){ links.forEach(function(a){ var li=document.createElement('li'); var c=a.cloneNode(true); c.addEventListener('click',function(){ mob.parentNode.removeAttribute('open'); }); li.appendChild(c); mob.appendChild(li); }); }
-  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
   function onScroll(){
     var h=document.documentElement, st=h.scrollTop||document.body.scrollTop, max=h.scrollHeight-h.clientHeight;
     if(pr) pr.style.width=(max>0?(st/max*100):0)+'%';
@@ -551,6 +556,6 @@
 <div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>

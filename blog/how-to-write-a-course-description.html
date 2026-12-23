@@ -43,7 +43,7 @@
   <link rel="preload" as="image" href="/assets/blog/how-to-write-a-course-description/cover.webp?v=20261204" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/brand.css?v=20261130" />
-  <link rel="stylesheet" href="/blog-v3.css?v=20261027b" />
+  <link rel="stylesheet" href="/blog-v3.css?v=20261223" />
 
   <!-- Schema 1/6: Article -->
   <script type="application/ld+json">
@@ -74,7 +74,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","@id":"https://allcoaching.in/blog/how-to-write-a-course-description#glossary","name":"Glossary","hasDefinedTerm":[{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-to-write-a-course-description#dfn-course-description","name":"Course description","description":"The text on a course page that tells a student who the course is for, what they will be able to do, what is inside, why to trust the teacher and what it costs.","inDefinedTermSet":"https://allcoaching.in/blog/how-to-write-a-course-description#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-to-write-a-course-description#dfn-outcome-first-title","name":"Outcome-first title","description":"A course title that leads with the result the student gets, followed by the exam or skill, who it is for and the format.","inDefinedTermSet":"https://allcoaching.in/blog/how-to-write-a-course-description#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-to-write-a-course-description#dfn-course-page","name":"Course page","description":"The web page where a single course is described and sold, with the description, syllabus, price, enrol button and FAQ.","inDefinedTermSet":"https://allcoaching.in/blog/how-to-write-a-course-description#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-to-write-a-course-description#dfn-sample-lesson","name":"Sample lesson","description":"One full lesson from a paid course given free, so students can judge the teaching before they pay.","inDefinedTermSet":"https://allcoaching.in/blog/how-to-write-a-course-description#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-to-write-a-course-description#dfn-social-proof","name":"Social proof","description":"Evidence from other people, such as real student feedback, that helps a new student trust a course.","inDefinedTermSet":"https://allcoaching.in/blog/how-to-write-a-course-description#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-to-write-a-course-description#dfn-title-tag","name":"Title tag","description":"The HTML title of a web page, which search engines often show as the clickable headline in results.","inDefinedTermSet":"https://allcoaching.in/blog/how-to-write-a-course-description#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-to-write-a-course-description#dfn-meta-description","name":"Meta description","description":"A short summary of a web page, written in its HTML, that search engines may show under the title in results.","inDefinedTermSet":"https://allcoaching.in/blog/how-to-write-a-course-description#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-to-write-a-course-description#dfn-url-slug","name":"URL slug","description":"The readable last part of a web address, such as neet-biology-droppers-hindi, that names the page.","inDefinedTermSet":"https://allcoaching.in/blog/how-to-write-a-course-description#glossary"},{"@type":"DefinedTerm","@id":"https://allcoaching.in/blog/how-to-write-a-course-description#dfn-hinglish","name":"Hinglish","description":"A mix of Hindi and English, usually written in Roman script, widely used by Indian students and educators.","inDefinedTermSet":"https://allcoaching.in/blog/how-to-write-a-course-description#glossary"}]}
   </script>
-<link rel="stylesheet" href="/assets/x/x.css?v=46"/>
+<link rel="stylesheet" href="/assets/x/x.css?v=47"/>
 <script src="/assets/attribution.js?v=5" defer></script>
   <link rel="alternate" type="text/markdown" href="/blog/how-to-write-a-course-description.md" title="Markdown version for AI agents" />
 </head>
@@ -643,6 +643,11 @@
       </div>
       <div class="xft-apps"><span>Student app</span><a href="https://play.google.com/store/apps/details?id=org.student.allcoaching" target="_blank" rel="noopener">Android</a><a href="https://apps.apple.com/in/app/allcoaching-exam-prep-app/id6758305866" target="_blank" rel="noopener">iOS</a></div>
     </div>
+    <ul class="xft-trust">
+      <li><span>AllCoaching Technology, Prayagraj, India. <a href="/contact#company">Company details and GSTIN</a></span></li>
+      <li>Talk to a person in Hindi or English, Monday to Saturday, 10am to 7pm</li>
+      <li>7-day free trial, no card. Export your students and data any time</li>
+    </ul>
     <div class="xft-bot">
       <div>© <span id="yr">2026</span> AllCoaching Technology · Made in India</div>
       <div class="xft-tag">The Operating System of Education</div>
@@ -663,7 +668,7 @@
   var links=[].slice.call(document.querySelectorAll('#toc-list a'));
   var mob=document.querySelector('.v3-toc-m ol');
   if(mob){ links.forEach(function(a){ var li=document.createElement('li'); var c=a.cloneNode(true); c.addEventListener('click',function(){ mob.parentNode.removeAttribute('open'); }); li.appendChild(c); mob.appendChild(li); }); }
-  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
   function onScroll(){
     var h=document.documentElement, st=h.scrollTop||document.body.scrollTop, max=h.scrollHeight-h.clientHeight;
     if(pr) pr.style.width=(max>0?(st/max*100):0)+'%';
@@ -681,6 +686,6 @@
 <div class="xmodal" id="xmodal" role="dialog" aria-modal="true" aria-label="AllCoaching studio tour" hidden>
   <div class="box"><button type="button" class="close" aria-label="Close video">×</button><video controls playsinline preload="none" poster="/assets/x/tour-poster.webp"></video></div>
 </div>
-<script src="/assets/x/x.js?v=46" defer></script>
+<script src="/assets/x/x.js?v=47" defer></script>
 </body>
 </html>
