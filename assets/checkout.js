@@ -64,6 +64,10 @@
   var SHOWN = ORDER.filter(function (k) { return !(CFG.plans && CFG.plans.length) || CFG.plans.indexOf(k) >= 0; });
   if (!SHOWN.length) SHOWN = ORDER.slice();
   function validPlan(p) { return PLANS[p] && SHOWN.indexOf(p) >= 0 ? p : null; }
+  // Pay-first pages (AC_CHECKOUT.payFirst): number, code, payment. The academy's name and
+  // category are asked inside the studio afterwards (studio /welcome), not before paying.
+  var PAY_FIRST = !!CFG.payFirst;
+  var PAY_STEP = PAY_FIRST ? 2 : 3;
   var BONUS = String(CFG.bonus || '').slice(0, 120);
 
   var PAGE = CFG.page || ('lp' + location.pathname.replace(/[^a-z0-9]+/gi, '_'));
@@ -95,6 +99,8 @@
   // ── helpers ─────────────────────────────────────────────────────────────
   function gb(bytes) { var g = bytes / 1073741824; return g >= 1024 ? (Math.round(g / 102.4) / 10) + ' TB' : Math.round(g) + ' GB'; }
   function rs(paise) { return '₹' + Math.round(paise / 100).toLocaleString('en-IN'); }
+  function rsx(paise) { return '₹' + (paise / 100).toLocaleString('en-IN', paise % 100 ? { minimumFractionDigits: 2, maximumFractionDigits: 2 } : {}); }
+  function gstOf(paise) { return Math.round(paise * 0.18); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function uuid() {
     if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
@@ -382,6 +388,24 @@
 
     // tablet and phone: one column, plan on top as a compact summary
     '@media (max-width:860px){.ck-ov{align-items:flex-end;padding:0}.ck{grid-template-columns:1fr;max-width:none;height:auto;max-height:96dvh;overflow:auto;border-radius:22px 22px 0 0;padding-bottom:env(safe-area-inset-bottom)}.ck-ov .ck{transform:translateY(40px)}.ck-as{overflow:visible;padding:20px 18px 18px;gap:14px}.ck-sa,.ck-sa-l{display:none}.ck-inc ul{grid-template-columns:1fr}.ck-price .amt{font-size:36px}.ck-hd{padding:16px 18px 12px}.ck-bd{overflow:visible;padding:24px 18px 18px}.ck-ft{padding:12px 18px 16px}.ck-x{background:rgba(255,255,255,.14);color:#fff}.ck-x:hover{background:rgba(255,255,255,.24);color:#fff}.ck-brand span{margin-right:46px}.ck h3{font-size:23px}}',
+    // pay-first pages: a light plan side in the page's own look, and a bill instead of a plan list
+    '.ck.pf,.ck.pf button,.ck.pf input,.ck.pf .ck-in input{font-family:"Inter Tight","Inter",system-ui,sans-serif}',
+    '.ck.pf .ck-in input.otp{font-family:"JetBrains Mono",ui-monospace,monospace}',
+    '.ck.pf .ck-as{color:#14161F;gap:0;padding:28px 30px 0;overflow:hidden;background:radial-gradient(60% 50% at 100% 0%,#9FB4FF,transparent),radial-gradient(80% 60% at 0% 100%,#5C74FF,transparent),#DCE5FF}',
+    '.ck.pf .ck-as:before,.ck.pf .ck-as:after{display:none}',
+    '.pf-h{margin:26px 0 0;font-size:38px;line-height:1.06;letter-spacing:-.035em;font-weight:200}.pf-h b{display:block;font-weight:700}',
+    '.pf-l{list-style:none;margin:20px 0 26px;padding:0;display:grid;gap:9px}',
+    '.pf-l li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.35;color:#14161F}',
+    '.pf-l svg{flex:none;width:20px;height:20px;padding:4px;border-radius:50%;background:#fff;color:#2B44FF}',
+    '.pf-art{position:relative;flex:1;min-height:190px;margin-right:-30px}',
+    '.pf-art img{position:absolute;display:block;max-width:none}',
+    '.pf-art .d{left:0;top:0;width:520px;border-radius:16px 0 0 0;box-shadow:0 30px 60px -20px rgba(20,22,31,.4)}',
+    '.pf-art .m{right:34px;top:56px;width:138px;border:5px solid #14161F;border-radius:26px;box-shadow:0 30px 50px -18px rgba(20,22,31,.6)}',
+    '.pf-bill{margin:0 0 20px;border:1px solid #E6E8F0;border-radius:16px;padding:6px 18px}',
+    '.pf-bill div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:13px 0;font-size:15.5px;color:#4A5063}',
+    '.pf-bill div+div{border-top:1px solid #EEF0F6}.pf-bill span:last-child{color:#14161F;font-variant-numeric:tabular-nums}',
+    '.pf-bill .t,.pf-bill .t span{color:#14161F;font-weight:700}.pf-bill .t span:last-child{font-size:24px;letter-spacing:-.02em}',
+    '@media (max-width:860px){.ck.pf .ck-as{padding:18px 18px 16px}.pf-h{margin-top:12px;font-size:clamp(21px,6.4vw,25px)}.pf-h b{display:inline}.pf-l,.pf-art{display:none}.ck.pf .ck-x{background:rgba(255,255,255,.7);color:#14161F}}',
     '@media (min-width:861px){.ck-inc summary{pointer-events:none}.ck-inc summary em{display:none}}',
     '@media (prefers-reduced-motion:reduce){.ck-ov,.ck,.ck-bd>*,.ck-inc li{transition:none;animation:none}.ck-spin{animation-duration:2s}}'
   ].join('');
@@ -424,19 +448,27 @@
       return '<li style="animation-delay:' + (0.05 * i).toFixed(2) + 's"><span class="ic">' + SVG[r[0]] + '</span><span><b>' + r[1] + '</b><small>' + r[2] + '</small></span></li>';
     }).join('');
     var wide = !window.matchMedia || window.matchMedia('(min-width:861px)').matches;
-    ov.innerHTML = '<div class="ck" role="dialog" aria-modal="true" aria-labelledby="ck-t">' +
+    var art = CFG.art || [], lines = CFG.lines || [];
+    var side = PAY_FIRST
+      ? '<div class="ck-brand"><img src="/assets/logo/allcoaching-logo.webp?v=20260707" alt="" width="30" height="30"/><b>AllCoaching</b></div>' +
+        '<div id="ck-pa" style="display:contents"></div>' +
+        '<ul class="pf-l">' + lines.map(function (t) { return '<li>' + SVG.check + '<span>' + esc(t) + '</span></li>'; }).join('') + '</ul>' +
+        (art.length && wide ? '<div class="pf-art" aria-hidden="true"><img class="d" src="' + esc(art[0]) + '" alt=""/>' + (art[1] ? '<img class="m" src="' + esc(art[1]) + '" alt=""/>' : '') + '</div>' : '')
+      : null;
+    ov.innerHTML = '<div class="ck' + (PAY_FIRST ? ' pf' : '') + '" role="dialog" aria-modal="true" aria-labelledby="ck-t">' +
       '<button type="button" class="ck-x" aria-label="Close">×</button>' +
       '<aside class="ck-as" aria-label="Your plan">' +
+        (side !== null ? side :
         '<div class="ck-brand"><img src="/assets/logo/allcoaching-logo.webp?v=20260707" alt="" width="30" height="30"/><b>AllCoaching</b><span>Studio plan</span></div>' +
         (SHOWN.length > 1 ? '<div class="ck-pills" role="group" aria-label="Choose a plan">' + SHOWN.map(function (k) {
           return '<button type="button" class="ck-pill" data-pick="' + k + '">' + PLANS[k].label + (k === 'pro' ? '<i>Best value</i>' : '') + '</button>';
         }).join('') + '</div>' : '<div class="ck-pills one"><span class="ck-pill on" data-pick="' + SHOWN[0] + '">' + PLANS[SHOWN[0]].label + ' plan</span></div>') +
         '<div id="ck-pa" style="display:contents"></div>' +
         '<div class="ck-sa-l"><i></i>What you set up in your studio</div><div class="ck-sa"></div>' +
-        '<details class="ck-inc"' + (wide ? ' open' : '') + '><summary>Everything included <em>Show</em></summary><ul>' + inc + '</ul></details>' +
+        '<details class="ck-inc"' + (wide ? ' open' : '') + '><summary>Everything included <em>Show</em></summary><ul>' + inc + '</ul></details>') +
       '</aside>' +
       '<div class="ck-main">' +
-        '<div class="ck-hd"><div class="ck-steps" aria-hidden="true"><span><i>1</i>Verify</span><b></b><span><i>2</i>Academy</span><b></b><span><i>3</i>Plan &amp; pay</span></div></div>' +
+        '<div class="ck-hd"><div class="ck-steps" aria-hidden="true"><span><i>1</i>Verify</span><b></b><span><i>2</i>' + (PAY_FIRST ? 'Pay' : 'Academy') + '</span><b></b><span><i>3</i>' + (PAY_FIRST ? 'Studio' : 'Plan &amp; pay') + '</span></div></div>' +
         '<div class="ck-bd" aria-live="polite"></div>' +
         '<div class="ck-ft"><span>' + SVG.lock + 'Secure checkout by Razorpay</span><span>' + SVG.check + 'UPI · cards · netbanking</span><span>' + SVG.check + 'GST invoice</span></div>' +
       '</div></div>';
@@ -446,7 +478,7 @@
     aside = ov.querySelector('.ck-as');
     ov.querySelector('.ck-x').addEventListener('click', close);
     var incEl = ov.querySelector('.ck-inc');
-    incEl.addEventListener('toggle', function () { incEl.querySelector('summary em').textContent = incEl.open ? 'Hide' : 'Show'; });
+    if (incEl) incEl.addEventListener('toggle', function () { incEl.querySelector('summary em').textContent = incEl.open ? 'Hide' : 'Show'; });
     var pills = ov.querySelectorAll('.ck-pill');
     for (var i = 0; i < pills.length; i++) pills[i].addEventListener('click', function () { pickPlan(this.getAttribute('data-pick')); });
     ov.addEventListener('mousedown', function (e) { if (e.target === ov && !busy) close(); });
@@ -477,6 +509,10 @@
   function paintAside() {
     if (!aside) return;
     var p = PLANS[S.plan];
+    if (PAY_FIRST) {
+      aside.querySelector('#ck-pa').innerHTML = '<p class="pf-h">Your own LMS. <b>' + rs(p.fee) + ' a year.</b></p>';
+      return;
+    }
     var pills = aside.querySelectorAll('.ck-pill');
     var offered = S.step === 'existing' ? body.querySelectorAll('input[name="ck-plan"]') : null;
     for (var i = 0; i < pills.length; i++) {
@@ -521,7 +557,7 @@
     return (a.length >= 3 ? a.slice(0, 20) : 'youracademy') + '.in';
   }
   function startBuild() {
-    var host = ov.querySelector('.ck-sa');
+    var host = ov.querySelector('.ck-sa');   // not on pay-first pages
     if (!host || (window.matchMedia && !window.matchMedia('(min-width:861px)').matches)) return;
     if (anim) { anim.start(); return; }
     function go() {
@@ -562,7 +598,7 @@
     var paidBefore = S.token && paidGet();
     if (paidBefore) { if (!busy) resumePaid(paidBefore); }
     else if (S.token && S.step === 'plan') renderPlan();
-    else if (S.token && S.step === 'details') renderDetails();
+    else if (S.token && S.step === 'details') afterVerify(false);
     else renderPhone();
   }
   function close() {
@@ -586,7 +622,7 @@
   function setBusy(btn, on, label) {
     busy = on;
     if (!btn) return;
-    if (on) { btn.setAttribute('data-l', btn.textContent); btn.textContent = label || 'Please wait…'; btn.disabled = true; }
+    if (on) { if (!btn.disabled) btn.setAttribute('data-l', btn.textContent); btn.textContent = label || 'Please wait…'; btn.disabled = true; }
     else { btn.textContent = btn.getAttribute('data-l') || btn.textContent; btn.disabled = false; }
   }
   // The plan being bought is always on the left pane, so the steps carry no summary line.
@@ -602,15 +638,16 @@
   // ── step 1: mobile number ─────────────────────────────────────────────
   function renderPhone() {
     S.step = 'phone'; progress(1);
-    body.innerHTML = '<h3 id="ck-t">Let’s open your studio</h3>' +
-      '<p class="sub">Verify your mobile number with a 6-digit code. Your studio is created on this number.</p>' +
+    body.innerHTML = (PAY_FIRST
+      ? '<h3 id="ck-t">Your mobile number</h3><p class="sub">Confirm it with a code, then pay. Your studio opens on this number.</p>'
+      : '<h3 id="ck-t">Let’s open your studio</h3><p class="sub">Verify your mobile number with a 6-digit code. Your studio is created on this number.</p>') +
       summary() +
       '<div class="ck-err" role="alert"></div>' +
       '<label class="l" for="ck-ph">Mobile number</label>' +
       '<div class="ck-in"><span>+91</span><input id="ck-ph" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="10-digit mobile number" value="' + esc(S.phone || '') + '"/></div>' +
       '<p class="ck-fine" style="margin:0 0 14px">By continuing you agree to the <a href="/terms" target="_blank" rel="noopener" style="color:#2B44FF">Terms &amp; Conditions</a> and <a href="/privacy" target="_blank" rel="noopener" style="color:#2B44FF">Privacy Policy</a>.</p>' +
       '<button type="button" class="ck-btn" id="ck-go">Send OTP</button>' +
-      '<div class="ck-trust"><span>Takes about a minute</span><span>Secure payment by Razorpay</span></div>';
+      (PAY_FIRST ? '' : '<div class="ck-trust"><span>Takes about a minute</span><span>Secure payment by Razorpay</span></div>');
     bindPlansLink();
     var ph = body.querySelector('#ck-ph'), go = body.querySelector('#ck-go');
     ph.addEventListener('input', function () { ph.value = ph.value.replace(/\D/g, '').slice(0, 10); setErr(''); });
@@ -661,7 +698,7 @@
       '<div class="ck-err" role="alert"></div>' +
       '<label class="l" for="ck-otp">Verification code</label>' +
       '<div class="ck-in"><input id="ck-otp" class="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••"/></div>' +
-      '<button type="button" class="ck-btn" id="ck-go">Verify &amp; continue</button>' +
+      '<button type="button" class="ck-btn" id="ck-go">' + (PAY_FIRST ? 'Verify and pay' : 'Verify &amp; continue') + '</button>' +
       '<div class="ck-row"><span>Didn’t get it?</span><button type="button" class="ck-link" id="ck-rs" disabled>Resend in 30s</button></div>';
     var otp = body.querySelector('#ck-otp'), go = body.querySelector('#ck-go'), rsb = body.querySelector('#ck-rs');
     body.querySelector('[data-act="chg"]').addEventListener('click', renderPhone);
@@ -731,7 +768,7 @@
       if (paidBefore) { resumePaid(paidBefore); return; }
       if (inst && isOnboarded(inst)) { loadExisting(false); return; }
       if (inst == null && d.organizations && d.organizations.length) { loadExisting(true); return; }
-      renderDetails();
+      afterVerify(true);
     }).catch(function (e) {
       setBusy(btn, false);
       setErr(e.message);
@@ -842,6 +879,32 @@
     });
   }
 
+  // ── number verified, nothing paid yet ─────────────────────────────────
+  // Pay-first: record where they came from, then straight to payment. `now` opens Razorpay
+  // without another click; after a refresh the bill waits for them instead.
+  function afterVerify(now) {
+    if (!PAY_FIRST) { renderDetails(); return; }
+    var patch = {}, at = attribution();
+    if (VERTICAL) patch.vertical = VERTICAL;
+    if (REF) patch.referral_code = REF;
+    if (Object.keys(at).length) patch.attribution = at;
+    if (Object.keys(patch).length) api('login/update', patch).catch(function () { /* never in the way of paying */ });
+    trackRegistered();
+    renderPlan();
+    if (now) launch(false, body.querySelector('#ck-pay'));
+  }
+  // Meta CompleteRegistration: a new studio was created on this number.
+  function trackRegistered() {
+    var rid = eduId();
+    if (S.isNew && rid && once('reg|' + rid)) {
+      push('sign_up', {
+        event_id: 'reg_' + rid, method: 'phone_otp', educator_id: rid, subject: VERTICAL || undefined,
+        content_name: 'Studio created', status: 'registered', currency: 'INR', value: 0,
+        user_data: { email: eduEmail(), phone: S.phone }, ac_attribution: attribution(), page: PAGE
+      });
+    }
+  }
+
   // ── step 2: name + academy ────────────────────────────────────────────
   function renderDetails() {
     S.step = 'details'; progress(2); save();
@@ -874,15 +937,7 @@
         S.saved = true; save();
         step('details_saved');
         identify();
-        // Meta CompleteRegistration: the new studio now has a name and an academy.
-        var rid = eduId();
-        if (S.isNew && rid && once('reg|' + rid)) {
-          push('sign_up', {
-            event_id: 'reg_' + rid, method: 'phone_otp', educator_id: rid, subject: VERTICAL || undefined,
-            content_name: 'Studio created', status: 'registered', currency: 'INR', value: 0,
-            user_data: { email: eduEmail(), phone: S.phone }, ac_attribution: attribution(), page: PAGE
-          });
-        }
+        trackRegistered();
         setBusy(go, false);
         renderPlan();
       }, function (e) {
@@ -900,8 +955,9 @@
 
   // ── step 3: plan + payment ────────────────────────────────────────────
   function renderPlan() {
-    S.step = 'plan'; progress(3); save();
+    S.step = 'plan'; progress(PAY_STEP); save();
     preloadRzp();
+    if (PAY_FIRST) { renderBill(); return; }
     var rows = SHOWN.map(function (k) {
       var p = PLANS[k];
       var tg = SHOWN.length < 2 ? '' : k === 'growth' ? '<span class="tg">Most popular</span>' : k === 'pro' ? '<span class="tg bv">Best value</span>' : '';
@@ -941,7 +997,31 @@
     paint();
     if (COUPON) applyCoupon(COUPON, true);
   }
+  // Pay-first: one plan, one bill, one button. A code still works from the link (?code=).
+  function renderBill() {
+    body.innerHTML = '<h3 id="ck-t">Pay and open your studio</h3>' +
+      '<p class="sub">You name your academy inside the studio, right after this.</p>' +
+      '<div class="ck-err" role="alert"></div>' +
+      '<div class="pf-bill" id="ck-bill"></div>' +
+      '<button type="button" class="ck-btn" id="ck-pay"></button>';
+    body.querySelector('#ck-pay').addEventListener('click', function () { if (!busy) launch(false, this); });
+    paint();
+    if (COUPON) applyCoupon(COUPON, true);
+  }
+  function paintBill(el) {
+    var p = PLANS[S.plan], q = quote && quote.tier === S.plan ? quote : null;
+    var net = q ? q.payable_paise : p.fee, total = net + gstOf(net);
+    function row(a, b, c) { return '<div' + (c ? ' class="t"' : '') + '><span>' + a + '</span><span>' + b + '</span></div>'; }
+    el.innerHTML = row(esc(p.label) + ' plan, one year', rsx(q ? q.fee_paise : p.fee)) +
+      (q && q.discount_paise ? row('Code ' + esc(q.code), '−' + rsx(q.discount_paise)) : '') +
+      row('GST, 18%', rsx(gstOf(net))) + row('Total', rsx(total), true);
+    var b = body.querySelector('#ck-pay');
+    if (b && !busy) b.textContent = 'Pay ' + rsx(total);
+    else if (b) b.setAttribute('data-l', 'Pay ' + rsx(total));
+  }
   function paint() {
+    var bill = body && body.querySelector('#ck-bill');
+    if (bill) { paintBill(bill); return; }
     var el = body && body.querySelector('#ck-amt');
     if (!el) return;
     var p = PLANS[S.plan];
@@ -1006,7 +1086,7 @@
     }).then(function (res) {
       if (res === 'dismissed') {
         setBusy(btn, false);
-        setErr('Payment not completed. Your details are saved — you can pay whenever you’re ready.');
+        setErr(PAY_FIRST ? 'Payment not completed. You can pay whenever you’re ready.' : 'Payment not completed. Your details are saved — you can pay whenever you’re ready.');
         step('payment_dismissed');
         return;
       }
@@ -1143,7 +1223,7 @@
     });
   }
   function renderUnconfirmed(p) {
-    S.step = 'paid'; save(); progress(3);
+    S.step = 'paid'; save(); progress(PAY_STEP);
     body.innerHTML = '<div class="ck-done"><h3 id="ck-t">We have your payment</h3>' +
       '<p class="sub">Your studio is not open yet because the confirmation did not come through. Please do not pay again. Check once more in a minute, or write to <a href="mailto:contact@allcoaching.in" style="color:#2B44FF">contact@allcoaching.in</a> with this payment id.</p>' +
       '<div class="ck-rcpt"><div><span>Payment id</span><b><code>' + esc(p.payment) + '</code></b></div></div>' +
@@ -1152,7 +1232,7 @@
   }
 
   function showWait(title, sub) {
-    progress(3);
+    progress(PAY_STEP);
     body.innerHTML = '<div class="ck-wait"><div class="ck-orb" aria-hidden="true"><img src="/assets/logo/allcoaching-logo.webp?v=20260707" alt="" width="44" height="44"/></div><h3 id="ck-t">' + esc(title) + '</h3><p class="sub">' + esc(sub || '') + '</p></div>';
   }
 
@@ -1239,7 +1319,7 @@
       : realPay ? 'Payment received. Welcome aboard.'
       : 'Your studio is open';
     var sub = trial ? 'Nothing was charged. Your studio is ready for your first course.'
-      : 'Your ' + P.label + ' plan is active for one year.';
+      : 'Your ' + P.label + ' plan is active for one year.' + (PAY_FIRST && !EXISTING ? ' Next, name your academy in your studio.' : '');
     var rows = [];
     if (S.academy) rows.push(['Academy', esc(S.academy)]);
     rows.push(['Plan', esc(P.label) + (trial ? ' · 7-day trial' : ' · 1 year')]);
@@ -1308,7 +1388,8 @@
         if (bits.length) P.meta = bits.join(' · ');
       });
       window.AC_PLANS = PLANS;
-      if (S.step === 'plan' && !busy) renderPlan();
+      if (S.step === 'plan' && PAY_FIRST) paint();
+      else if (S.step === 'plan' && !busy) renderPlan();
       paintAside();
     }, function () { pricingLoaded = false; });
   }
