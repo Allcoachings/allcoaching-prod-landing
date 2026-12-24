@@ -220,7 +220,7 @@ Graphy is covered in its option card above; for the plan-by-plan page see [AllCo
 
 A yearly price only tells half the story when a platform also takes a percentage. The table adds each published rupee plan to its published fee at five sales levels and picks the lowest-cost plan at each level. Kajabi is not on the table because it prices in US dollars, and we do not convert currencies: its Basic plan billed annually is US$1,716 a year whatever you sell, plus card processing fees.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | TagMango |
 | --- | --- | --- | --- |

@@ -104,7 +104,7 @@ No. A 0% platform fee only saves money once the fee you would otherwise pay is l
 
 These three educators are illustrative, not real people or averages: an SSC maths educator teaching in Hindi on YouTube, a spoken English coach growing on Instagram, and a small coaching institute moving its batches online. Each uses the plan that costs least at its sales level.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 ### 1. Exam educator teaching SSC maths in Hindi on YouTube
 

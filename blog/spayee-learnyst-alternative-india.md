@@ -230,7 +230,7 @@ For more on the Classplus side, see the [Classplus alternative guide](https://al
 
 A yearly price only tells half the story when a platform also takes a percentage. The table adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan each time. Graphy is not in the table because we could not confirm its rupee prices, and Testpress does not list prices.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst | Edmingle | Classplus |
 | --- | --- | --- | --- | --- |

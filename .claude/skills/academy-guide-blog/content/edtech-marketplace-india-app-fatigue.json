@@ -22,7 +22,7 @@
  "date_published": "2026-04-25",
  "date_modified": "2026-12-05",
  "checked": "25 Oct 2026",
- "cover_alt": "EdTech App Fatigue: cover with the AllCoaching studio integrations page and a student app screen",
+ "cover_alt": "EdTech App Fatigue: cover with the AllCoaching studio Home cards and a student app screen",
  "audience": "Indian educators, tutors, exam mentors, skill teachers and coaching institute owners whose students resist installing apps",
  "author_note": "We rewrote this guide in October 2026: the earlier version argued that one marketplace app was the cure for app fatigue, but what we see with educators is that students follow a teacher they trust to a link that simply opens; outside facts link to their sources and example figures are marked as illustrative.",
  "intro": [
@@ -280,5 +280,5 @@
   "/blog/online-coaching-academy-without-coding",
   "/blog/what-is-an-online-academy"
  ],
- "cover_v": "20261204"
+ "cover_v": "20261224"
 }

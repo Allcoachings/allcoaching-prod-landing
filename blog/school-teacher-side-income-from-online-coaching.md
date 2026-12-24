@@ -29,7 +29,7 @@ It costs ₹6,999 a year + 10% per sale (+ GST), after a 7-day free trial, which
 
 A school teacher can absolutely earn a side income from online coaching in 2026 — but the honest framing matters more than the yes. The question is not "can I earn extra?" It is this: **why is teaching, the one skill you have spent years perfecting, the only asset you have never been paid for beyond a fixed monthly salary?** A salary rents your skill to one employer at a fixed rate. An owned coaching income lets the same skill earn from many students, on your own terms.
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 This is not a pitch to leave your job. It is the practical path — what is realistic, what you do not need, the steps, and how to stay compliant alongside your school job — the same distribution-first logic as [starting an online academy in five steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps), scaled to a teacher's spare hours.
 

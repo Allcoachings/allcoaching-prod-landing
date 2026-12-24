@@ -24,7 +24,7 @@
  "category": "Technology",
  "date_published": "2026-06-29",
  "date_modified": "2026-12-05",
- "cover_alt": "Best AI Tools for Teachers in India: cover with the AllCoaching studio integrations page and a student app screen",
+ "cover_alt": "Best AI Tools for Teachers in India: cover with the AllCoaching studio integrations and a student app screen",
  "audience": "Indian teachers, tutors and coaching educators adopting AI tools in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -74,7 +74,7 @@
    "id": "marketplace",
    "h2": "Where AI-made teaching becomes income.",
    "toc": "Where AI-made teaching becomes income",
-   "html": "<p>If AI tools are the create layer, an <strong>academy you own is the deliver-and-sell layer</strong> — and that is exactly the role AllCoaching plays for a teacher using AI. The content you make fast with ChatGPT, Canva or an AI quiz generator needs somewhere to become a product students can buy and you can keep the money from. AllCoaching gives you that: a branded app and studio under your own name where AI-assisted courses, notes and test series become sellable products, with UPI payments and an owned student relationship — so the productivity of your AI tools turns into income you actually keep, at from Rs 3,999 a month or Rs 6,999 a year with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.</p>\n<figure class=\"v3-fig\">\n<img alt=\"AllCoaching studio courses page: course cards with status, students, revenue and price, and a New course button\" decoding=\"async\" height=\"720\" loading=\"lazy\" src=\"/assets/blog/_library/courses.webp\" width=\"1220\"/>\n<figcaption>Courses in the studio: each card shows its status, students, revenue and price. Sample data.</figcaption>\n</figure>\n<p>But the decisive word is <strong>own</strong>. Your academy is yours: your brand, your domain, your app and your student list, and finding students stays your job, through YouTube, WhatsApp and your existing batch. A <a href=\"https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery\">listing on the AllCoaching marketplace app</a> is an extra on top: students searching by exam, subject and language may find your course there, but it is not a guarantee. And AllCoaching gives AI-drafted questions a home — <strong>test series</strong> you build in the studio and sell where your students already are.</p>"
+   "html": "<p>If AI tools are the create layer, an <strong>academy you own is the deliver-and-sell layer</strong> — and that is exactly the role AllCoaching plays for a teacher using AI. The content you make fast with ChatGPT, Canva or an AI quiz generator needs somewhere to become a product students can buy and you can keep the money from. AllCoaching gives you that: a branded app and studio under your own name where AI-assisted courses, notes and test series become sellable products, with UPI payments and an owned student relationship — so the productivity of your AI tools turns into income you actually keep, at from Rs 3,999 a month or Rs 6,999 a year with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.</p>\n<figure class=\"v3-fig\">\n<img alt=\"AllCoaching studio courses page: course cards with status, students, revenue and price, and a New course button\" decoding=\"async\" height=\"720\" loading=\"lazy\" src=\"/assets/blog/_library/courses.webp?v=20261224\" width=\"1220\"/>\n<figcaption>Courses in the studio: each card shows its status, students, revenue and price. Sample data.</figcaption>\n</figure>\n<p>But the decisive word is <strong>own</strong>. Your academy is yours: your brand, your domain, your app and your student list, and finding students stays your job, through YouTube, WhatsApp and your existing batch. A <a href=\"https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery\">listing on the AllCoaching marketplace app</a> is an extra on top: students searching by exam, subject and language may find your course there, but it is not a guarantee. And AllCoaching gives AI-drafted questions a home — <strong>test series</strong> you build in the studio and sell where your students already are.</p>"
   },
   {
    "id": "workflow",
@@ -273,5 +273,5 @@
    ]
   ]
  },
- "cover_v": "20261204"
+ "cover_v": "20261224"
 }

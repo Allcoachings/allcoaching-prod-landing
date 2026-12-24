@@ -50,7 +50,7 @@ Ek chhota udaharan: 20 students, ₹500 mahina, 10 mahine = ₹1,00,000 fees. Sa
 5. **Ads aur tools ghataiye** Mic, editing app, thumbnail tool, ads, jo bhi saal mein kharch hoga.
 6. **Tax ke liye paisa alag rakhiye** Turnover ₹20 lakh ke paas ho to GST dekhiye, aur kamai par income tax ke liye hissa alag rakhiye; CA se baat kariye.
 
-Ek order, line by line: student ne kitna diya, platform fee, fee par GST, gateway charge, aur aapke bank mein kitna gaya. Studio preview · sample data.
+Ek order, line by line: student ne kitna diya, platform fee, fee par GST, gateway charge, aur aapke liye kitna bacha. Studio preview · sample data.
 
 ### Kul fees ko kamai mat samjhiye
 
@@ -184,7 +184,7 @@ AllCoaching par plan aapki saal ki sales se chuniye: lagbhag ₹2.4 lakh tak yea
 | Zyada storage, team, iOS app ya 4K chahiye | Monthly Growth ya Pro | Capacity ke liye; iOS Growth aur Pro par, 30 din ke baad |
 | Abhi 5 se kam students | Abhi koi plan nahi | WhatsApp aur UPI se pehla batch chalaiye |
 
-Payouts: kitna bank ki taraf ja raha hai aur har rupaya kahan gaya. Razorpay settlement, aam taur par T+2 din. Studio preview · sample data.
+Get paid: apna Razorpay ek baar connect kijiye, course ka paisa seedha usi me aata hai. Instant settlement Razorpay me available hai. Studio preview.
 
 Student ke pay karte hi course khul jaata hai, aur paisa Razorpay settlement se aapke bank mein aata hai, aam taur par T+2 din mein.[4] Studio mein har order ka hisaab line by line dikhta hai: fees, platform fee, fee par GST, gateway charge, aur aapke haath mein kitna. Hum har educator ko yahi salah dete hain ki pehle mahine ke baad yeh hisaab apne copy wale hisaab se milaiye.
 

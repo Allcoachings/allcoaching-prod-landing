@@ -218,7 +218,7 @@ Graphy is covered in its option card above; for the plan-by-plan page see [AllCo
 
 Udemy cannot be put on a cost table, because it has no plan price and we could not verify its revenue share. What you can compare is the cost of your own academy on each platform. The table adds each published rupee plan to its published fee at six sales levels and picks the lowest-cost plan at each level.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst | Exly |
 | --- | --- | --- | --- |

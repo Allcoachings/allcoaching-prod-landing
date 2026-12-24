@@ -31,7 +31,7 @@ This guide is the how-to. To compare gateways and their charges side by side, re
 
 Accepting UPI payment for online courses means a student pays your course fee from any UPI app, such as Google Pay, PhonePe or Paytm, and the money reaches your bank account with a record that links the payment to that student and that course. UPI moves the money; a payment gateway or platform verifies it and settles it to you.
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 Three parties are involved, and it helps to keep them apart:
 
@@ -39,7 +39,7 @@ Three parties are involved, and it helps to keep them apart:
 - **The payment gateway** (also called a payment aggregator) is the company that accepts payments on your behalf, confirms them and settles the money to your bank. Razorpay, for example, describes itself as an RBI-authorised payment aggregator.[1]
 - **Your course platform** is where the student actually buys: your website, app or academy. It decides what happens after payment, such as opening the course.
 
-Four steps from a student's UPI app to your bank account. The third step is where course access should open.
+Four steps from a student's UPI app to your bank account, through your own Razorpay. The third step is where course access should open.
 
 ## 3 ways to accept UPI payment for online courses
 

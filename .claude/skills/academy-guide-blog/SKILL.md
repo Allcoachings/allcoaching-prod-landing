@@ -124,7 +124,9 @@ Every post ships a cover + 6–12 in-article figures. The owner rejected the old
 
 **What a figure looks like**
 - One real screen, shown large and legible: a tight crop of one studio panel (≤ ~650 source px wide) in a soft browser window, or 1–2 phones with the top of each screen large, bleeding off the bottom edge. A second cropped panel may float over the first (for example the Rules card over the New test screen).
-- Soft light canvas (`#F6F6F7` with a faint blue glow and dot grid); covers are charcoal `#151515` with a blue glow.
+- **Colourful (owner, 2026-12-24, "premium and aesthetic bana kr colorful"):** each figure sits on a soft two-colour wash in the studio's own feature colour (payments green, tests amber, courses violet-pink, and so on; `HUES` / `HUE_OF` in `premium_figures.py`, or `"hue"` on a figure). Covers use the same hue as a deep saturated gradient with a white title. Blue stays the only accent for pills and highlighted words.
+- Dull sample thumbnails inside a screen are swapped for the colourful sample covers in `assets/x/shots/covers/` (`PATCH` table). Sample data only; showcase academies' own screenshots are never altered.
+- No plan price, seat count, iOS rule, payout speed or bank wording inside a product image: facts change and images do not.
 - At most 2–3 short floating pills (white or electric blue, a dot or check icon). Pills never cover the content they point at.
 - No headline inside an in-article image; the caption carries it. Captions end "Studio preview · sample data" / "Student view · sample data".
 - Where no real screen exists (comparisons, checklists, cost and plan tables, timelines): a clean illustration of white cards, big Inter type and very few words. Words and numbers come only from the claim-checked article.
@@ -137,6 +139,8 @@ Every post ships a cover + 6–12 in-article figures. The owner rejected the old
 3. `python3 .claude/skills/academy-guide-blog/scripts/premium_figures.py .claude/skills/academy-guide-blog/figures/<slug>.json [names]` renders WebP straight into `assets/blog/<slug>/` (1220 px wide = 2× the 610 px column; cover 1600×900). Needs node Playwright (pre-installed).
 4. Look at every WebP. Fix overlaps, covered content, empty space, unreadable text. Re-render.
 5. Keep the `{{fig:name|alt|caption}}` names; make alt and caption describe the new image. `build_v3_post.py` reads real sizes for width/height.
+
+**All images rebuilt in colour (2026-12-24).** Builders: `figures/_library_build.py` (28 shared figures), `figures/_covers_build.py` (covers and alts for posts without their own spec), `figures/_site_build.py` (`assets/x/g/` images for /features/*, tour poster), `scripts/recolour_graphics.py <slug>[/<name>]` (gives an older `graphics/*.py` infographic the wash and current screens; run it after re-running such a script). Images are cached for a year: after a re-render raise `?v=` in the pages, `cover_v` in `content/<slug>.json` and `IMG_V` in `build_v3_post.py`.
 
 **Shared library (owner, 2026-12-04, audit item 2).** `figures/_library_build.py` defines 28 real-screen figures (studio panels and student-app phone trios) rendered once into `assets/blog/_library/`; `figures/_library_meta.json` holds each one's alt, caption and topic tags. Use them as `{{fig:_library/<name>|alt|caption}}` when a post has no figure set of its own. Every older post now has a dark real-screen cover (`cover_v` in the content JSON cache-busts it, because images are cached for a year) and 1–3 library figures. Old SVG figures that printed our own plans, prices, seats or iOS rules inside the image were removed (an image cannot be read by `facts_check.py`); their decision guides became HTML tables. Never put a plan, price, seat count or iOS rule inside an image: write it in the text or a table.
 

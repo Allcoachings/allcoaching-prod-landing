@@ -98,13 +98,13 @@
  {
   "name": "order",
   "alt": "AllCoaching studio order detail: subtotal, platform fee, GST on the fee, gateway charge, net to the educator and the timeline",
-  "caption": "One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.",
+  "caption": "One order, line by line: what the student paid, each deduction and what is left for you. Sample data.",
   "tags": "gst tax invoice fee commission upi gateway accounts income tax legal"
  },
  {
   "name": "payouts",
-  "alt": "AllCoaching studio payouts: balance, amount on the way to the bank and where the money went",
-  "caption": "Payouts: what is on the way to your bank and where every rupee went. Razorpay settlement, usually T+2 days. Sample data.",
+  "alt": "AllCoaching studio Razorpay page: connect your account, check it is activated, turn on course payments and get paid by Razorpay",
+  "caption": "Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.",
   "tags": "payouts settlement bank money earn income upi gateway"
  },
  {

@@ -29,7 +29,7 @@ If you would rather not market the course yourself, a marketplace such as Udemy 
 
 A working professional in India can build a real side income teaching online in 2026 — around a full-time job, with little capital, and without trading away the evenings a second job would eat. The usual objection, "I don't have time for a side hustle", is right about second jobs and wrong about this. **A second job trades more of your hours for more money; a recorded course takes a block of hours once and can keep selling after that.**
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 The asset itself is something you already own and probably undervalue: the practical expertise your career gave you. Every professional is, in some area, an expert other people would pay to learn from — the skill a junior colleague keeps asking you to explain, the tool you use fluently that others struggle with, the exam you cleared to get where you are. **Job-tested knowledge is worth more to a learner than textbook theory, because you know how it works in practice, and working learners pay for skills that advance their careers.**
 

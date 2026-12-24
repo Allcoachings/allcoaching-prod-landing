@@ -177,7 +177,7 @@ We cannot say which costs less, because AppX does not publish a price. The only 
 
 What we can show is Classplus next to AllCoaching, since both publish prices. The table adds each plan price to its fee on sales at five sales levels and picks the lowest-cost plan each time.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus |
 | --- | --- | --- |

@@ -67,7 +67,7 @@ No, and this is the most common confusion. Being below the GST threshold means *
 
 Two different figures matter, and mixing them up is a common error. **Aggregate turnover** — essentially your total teaching receipts in a financial year — is what decides whether you cross the GST threshold. **Net taxable income** — your receipts minus legitimate business expenses — is what your income tax is computed on. The same rupees flow into both, but one is gross (for GST) and the other is net (for income tax), which is why a tutor can be below the GST line on turnover and still have taxable income.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 What counts as a business expense for income tax is also worth knowing, because it reduces your net income legitimately:
 

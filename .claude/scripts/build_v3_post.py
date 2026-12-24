@@ -35,6 +35,8 @@ SITE = 'https://allcoaching.in'
 ARROW = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3l5 5-5 5"/></svg>'
 
 
+IMG_V = '20261224'  # images are cached for a year: raise this when figures are re-rendered
+
 def e(t):
     return H.escape(t, quote=True).replace('&#x27;', "'")
 
@@ -64,7 +66,8 @@ def page_meta(path):
     slug = rel.split('/')[-1]
     local = os.path.join(ROOT, 'assets', 'blog', slug, 'cover.webp')
     if os.path.exists(local):
-        img = f'/assets/blog/{slug}/cover.webp'
+        v = re.search(rf'/assets/blog/{re.escape(slug)}/cover\.webp(\?v=\w+)', s)  # same cache-bust version as the post itself
+        img = f'/assets/blog/{slug}/cover.webp' + (v.group(1) if v else '')
     else:
         m = re.search(r'property="og:image" content="([^"]+)"', s)
         img = m.group(1) if m else ''
@@ -92,7 +95,7 @@ def expand(htm, c):
             src = f'/assets/blog/{slug}/{name}.webp'
         w, h = img_size(p)
         capt = f'\n        <figcaption>{cap}</figcaption>' if cap else ''
-        return (f'<figure class="v3-fig">\n        <img src="{src}" alt="{e(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async" />{capt}\n      </figure>')
+        return (f'<figure class="v3-fig">\n        <img src="{src}?v={IMG_V}" alt="{e(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async" />{capt}\n      </figure>')
 
     def q(m):
         qq, a = m.group(1).split('|', 1)

@@ -29,7 +29,7 @@ If you have sold almost nothing in those months, a cheaper platform will not fix
 
 If you are paying a monthly fee for your coaching app but not earning it back, and this has been true for three months or more, cancel at the next renewal — a subscription that bills you before you earn makes every slow month a pure loss, and hoping next month breaks the pattern is not a strategy. Most educators keep paying because of a false binary: they believe the only alternative to paying is quitting online teaching. That binary is wrong.
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 The real question underneath "should I cancel" is the direction of money. A subscription is fee-before-income: you pay first, on a fixed date, and then try to earn it back, so you carry the platform's risk. A revenue share is fee-after-income: the platform earns when you do. The fee is rarely huge, but it is certain while the income is not, and that mismatch is what bleeds you.
 
@@ -75,7 +75,7 @@ The infrastructure a subscription used to buy — branded app, hosting, payments
 
 On AllCoaching's yearly Starter plan you pay ₹6,999 a year plus 10% on paid sales only, so you keep 90%. Beyond the annual fee there is no further fixed cost, and a slow month adds no platform fee. It buys the same infrastructure a subscription buys — your own academy website, your own Android app, checkout and test series; finding students stays your job, and the marketplace listing is an extra, not a promise (the economics are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india)). When sales are high and steady, monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) charge 0% commission; above about ₹4 lakh of yearly sales, a monthly plan usually leaves you more than yearly Starter (illustrative, before GST).
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your own domain, courses, tests and notes are included on every plan. Your content, students and brand stay yours, with no lock-in.
 

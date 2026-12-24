@@ -210,8 +210,8 @@ b += lines(64, 440, ['Sign up, choose a plan, upload your', 'course, connect you
 b += laptop(560, 120, 520, 'studio-desktop.jpg')
 b += phone(1010, 220, 170, 'studio-mobile.jpg')
 b += text(560, 520, 'AllCoaching Studio preview · sample data', 14, MUTED)
-for k, (lab, ic, sub) in enumerate([('Website', 'globe', 'Your domain'), ('Your app', 'phone', 'Android'), ('Live classes', 'video', 'Unlimited'),
-                                     ('UPI & cards', 'card', 'Razorpay payouts'), ('Ads tracking', 'chart', 'Pixel + GTM')]):
+for k, (lab, ic, sub) in enumerate([('Website', 'globe', 'Your domain'), ('Your app', 'phone', 'Android'), ('Live classes', 'video', 'YouTube or Zoom'),
+                                     ('UPI & cards', 'card', 'Your own Razorpay'), ('Ads tracking', 'chart', 'Pixel + GTM')]):
     b += feature_tile(150 + k * 230, 600, lab, ic, sub, 88)
 b += button(60, 850, 540, 'Start your academy', 92, 36)
 b += text(640, 890, '0% commission on monthly plans', 28, INK, 800, font=F_HEAD, ls=-0.8) + text(640, 926, '7 days free · no card needed', 21, MUTED)

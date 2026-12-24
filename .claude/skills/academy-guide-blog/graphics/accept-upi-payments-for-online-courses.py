@@ -162,7 +162,7 @@ for i, t in enumerate(['Sent the screenshot?', 'Who paid for batch 2?', 'Add to 
     b += tape(40 + (i % 2) * 20, 320 + i * 100, 500, t, -1.3 if i % 2 else 1.0, 30)
 b += hand(260, 236, ['Payment', 'pending?'], 40, INK, -6) + arrow('M240 250 C 200 250, 170 235, 148 228', INK, 3)
 b += eyebrow(666, 84, 'After', BLUE) + headline(666, 150, ['Checkout on', '*your academy*'], 48)
-for i, t in enumerate(['Student pays on your course page', 'Access opens on its own', 'Every payment in Transactions', 'Payout to your bank']):
+for i, t in enumerate(['Student pays on your course page', 'Access opens on its own', 'Every payment in Transactions', 'Paid into your own Razorpay']):
     b += check_row(672, 330 + i * 76, t, 23)
 b += phone(1000, 580, 110, 'studio-mobile.jpg')
 b += text(672, 650, 'Studio preview · sample data', 15, MUTED)
@@ -185,13 +185,13 @@ save('upi-payment-mistakes', svg(W, H, b, 'Common UPI payment mistakes when sell
 W, H = 1220, 1000
 b = lockup(60, 54, 0.8)
 b += headline(60, 250, ['UPI checkout,', '*built into*', '*your academy.*'], 62)
-b += lines(64, 440, ['Students pay with UPI or cards.', 'Access opens. Payouts go to', 'your bank through Razorpay.'], 24, MUTED, 1.4)
+b += lines(64, 440, ['Students pay with UPI or cards.', 'Access opens. Money goes into', 'your own Razorpay account.'], 24, MUTED, 1.4)
 b += laptop(560, 120, 520, 'studio-desktop.jpg')
 b += phone(1010, 220, 170, 'studio-mobile.jpg')
 b += text(560, 520, 'AllCoaching Studio preview · sample data', 14, MUTED)
-for k, (lab, ic, sub) in enumerate([('UPI & cards', 'card', 'Every plan'), ('Access', 'bolt', 'Automatic'), ('Payouts', 'home', 'Via Razorpay'),
+for k, (lab, ic, sub) in enumerate([('UPI & cards', 'card', 'Every plan'), ('Access', 'bolt', 'Automatic'), ('Razorpay', 'home', 'Your own account'),
                                      ('Website', 'globe', 'Your domain'), ('Your app', 'phone', 'Android')]):
     b += feature_tile(150 + k * 230, 600, lab, ic, sub, 88)
 b += button(60, 850, 540, 'Start your academy', 92, 36)
 b += text(640, 890, '0% commission on monthly plans', 28, INK, 800, font=F_HEAD, ls=-0.8) + text(640, 926, '7 days free · no card needed', 21, MUTED)
-save('academy-upi-checkout', svg(W, H, b, 'AllCoaching Studio on a laptop and phone: UPI and card checkout, automatic access and Razorpay payouts on every plan'))
+save('academy-upi-checkout', svg(W, H, b, 'AllCoaching Studio on a laptop and phone: UPI and card checkout, automatic access and payments into your own Razorpay on every plan'))

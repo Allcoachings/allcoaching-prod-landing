@@ -23,7 +23,7 @@
  "category": "Operations Guide",
  "date_published": "2026-06-10",
  "date_modified": "2026-12-05",
- "cover_alt": "Excel/Google Form Se Coaching App Par Kaise Shift Karein: cover with the AllCoaching studio course students tab and a student app screen",
+ "cover_alt": "Excel/Google Form Se Coaching App Par Kaise Shift Karein: cover with the AllCoaching studio student list and a student app screen",
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -84,7 +84,7 @@
    "id": "ch8",
    "h2": "Form ka koi audience nahi hota.",
    "toc": "Discovery, Form ka koi audience nahi hota",
-   "html": "<p>Spreadsheet stack ki ek aur chhupi kamzori yeh hai: <strong>uska apna koi discovery nahi hota</strong>. Ek Google Form sirf un logon tak pahunchta hai jinhe aap link bhejte hain; woh naye students nahi laata. Ek isolated personal app bhi akela yeh problem solve nahi karta. Yahi reason hai ki <a href=\"https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue\">India ki app fatigue</a> itni real hai: student app ko nahi, bharosemand teacher ko follow karta hai, isliye link aapko hi share karna hoga.</p>\n<figure class=\"v3-fig\">\n<img alt=\"Student app screens of a test: the test runner with timer, the result with rank and percentile, and the leaderboard\" decoding=\"async\" height=\"940\" loading=\"lazy\" src=\"/assets/blog/_library/student-tests.webp\" width=\"1220\"/>\n<figcaption>In the student app: the timed test, the result with rank and percentile, and the leaderboard.</figcaption>\n</figure>\n<p>AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi student apne exam, subject ya language ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Matlab, aapko sirf apne purane contacts ko form bhejne par depend nahi karna padta; <strong>naye students bhi aapko dhoondh sakte hain jo kabhi aapke list me the hi nahi</strong>. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain. Pehla paid funnel banane ke liye <a href=\"https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series\">PDF notes aur test series bechne ka best platform</a> bhi ek accha starting point hai.</p>"
+   "html": "<p>Spreadsheet stack ki ek aur chhupi kamzori yeh hai: <strong>uska apna koi discovery nahi hota</strong>. Ek Google Form sirf un logon tak pahunchta hai jinhe aap link bhejte hain; woh naye students nahi laata. Ek isolated personal app bhi akela yeh problem solve nahi karta. Yahi reason hai ki <a href=\"https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue\">India ki app fatigue</a> itni real hai: student app ko nahi, bharosemand teacher ko follow karta hai, isliye link aapko hi share karna hoga.</p>\n<figure class=\"v3-fig\">\n<img alt=\"Student app screens of a test: the test runner with timer, the result with rank and percentile, and the leaderboard\" decoding=\"async\" height=\"940\" loading=\"lazy\" src=\"/assets/blog/_library/student-tests.webp?v=20261224\" width=\"1220\"/>\n<figcaption>In the student app: the timed test, the result with rank and percentile, and the leaderboard.</figcaption>\n</figure>\n<p>AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi student apne exam, subject ya language ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Matlab, aapko sirf apne purane contacts ko form bhejne par depend nahi karna padta; <strong>naye students bhi aapko dhoondh sakte hain jo kabhi aapke list me the hi nahi</strong>. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain. Pehla paid funnel banane ke liye <a href=\"https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series\">PDF notes aur test series bechne ka best platform</a> bhi ek accha starting point hai.</p>"
   },
   {
    "id": "conclusion",
@@ -274,5 +274,5 @@
    ]
   ]
  },
- "cover_v": "20261204"
+ "cover_v": "20261224"
 }

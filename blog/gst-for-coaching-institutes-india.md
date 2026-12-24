@@ -74,7 +74,7 @@ A ₹30,000 course fee kept at the same sticker price after registration is **�
 
 Input tax credit is the mechanism by which GST stops being a cost and becomes a pass-through. A registered institute on the regular scheme can **set off the GST it has already paid on business inputs against the GST it collects on fees**, and pay the government only the difference. This is not a concession or a scheme to apply for — it is how the tax is designed to work. The reason so many coaching institutes fail to benefit is not that they are ineligible; it is that credit requires paperwork discipline they never set up.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 For a coaching institute, the claimable inputs are more numerous than owners expect. Commercial rent carries GST. So do software and platform subscriptions, the interactive panel and projectors, computers and tablets, furniture for a new classroom, printing of study material, the security and housekeeping contracts, professional fees, and the advertising you buy before admission season. In a sector where [digital marketing for coaching institutes](https://allcoaching.in/blog/digital-marketing-strategies-for-coaching-institutes-india) is often the second-largest line after rent, the GST on ad spend alone is usually worth more than the effort of claiming it.
 

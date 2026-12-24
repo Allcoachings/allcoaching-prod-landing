@@ -51,7 +51,7 @@ Starting with notes is the fastest, lowest-effort entry because it needs no film
 
 Starting costs little. There is no website to build and no equipment beyond the phone in your pocket, and the first 7 days are free. **The whole path is short: set up a branded studio under your own name, upload your notes or record a short lesson from your phone, set a student-friendly price, and take payments by UPI.** The app, hosting and payments that once cost lakhs to build come with the plan.
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 On the money side, this matters more for a student than for anyone: on AllCoaching every plan starts with a 7-day free trial, so trying it costs nothing up front — after that plans start at ₹3,999 a month or ₹6,999 a year, and when you sell, you keep 90% on yearly Starter or 100% on monthly plans, and the money comes to your own bank by UPI. You never handle cash, never need a parent to manage payments, and never share bank details with strangers — the platform handles it cleanly and professionally, which also answers the safety question every student and parent rightly asks. Before the trial ends, line up your first buyers from juniors you know, because the plan price applies whether or not you have sold yet.
 

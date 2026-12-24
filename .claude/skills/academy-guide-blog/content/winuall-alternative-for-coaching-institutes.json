@@ -22,7 +22,7 @@
  "date_published": "2026-07-07",
  "date_modified": "2026-12-05",
  "checked": "24 Oct 2026",
- "cover_alt": "Winuall Alternative for Coaching Institutes: cover with the AllCoaching studio course settings and a student app screen",
+ "cover_alt": "Winuall Alternative for Coaching Institutes: cover with the AllCoaching studio Home cards and a student app screen",
  "audience": "Coaching institute owners in India who used Winuall and need a new platform",
  "intro": [
   "<strong>If your coaching institute used Winuall, the first job is to secure your student list, payment records, content, domain and app details; the second is to pick a new platform and move batch by batch.</strong> On 24 Oct 2026, winuall.com redirected to edify.club, a refurbished-laptop store, and www.winuall.com did not respond. We could not find any official Winuall page describing its current product or plans. Once your data is safe, AllCoaching suits an institute that wants to rebuild its own website and Android app itself.",
@@ -73,7 +73,7 @@
    "id": "cost",
    "h2": "What each Winuall alternative costs as you grow",
    "toc": "Cost as you grow",
-   "html": "<p>A yearly price tells half the story when a platform also takes a percentage. The table adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan each time.</p>\n      {{fig:_library/order|AllCoaching studio order detail: subtotal, platform fee, GST on the fee, gateway charge, net to the educator and the timeline|One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.}}\n      {{cost_table}}\n      <p><strong>The honest reading:</strong> up to about ₹2.3 lakh of sales a year, AllCoaching costs less on published prices. Above that, Classplus's listed ₹29,999 is lower on paper, provided Classplus confirms there is no fee on sales. On AllCoaching, above about ₹4 lakh a year a monthly plan at 0% commission usually leaves you more than yearly Starter. Learnyst's Launcher costs more than AllCoaching at every level on the table, and Edmingle's Core plan starts at ₹89,988 a year billed annually. AppX is not on the table because it lists no price.</p>\n      <p>No platform here is free to run. If an old article told you a coaching app could run with no fee of any kind, check the current pricing page. Run your own numbers in our <a href=\"/pricing#finder\">plan finder</a>.</p>\n      {{cta}}"
+   "html": "<p>A yearly price tells half the story when a platform also takes a percentage. The table adds each published plan price to its published fee at five sales levels and picks the lowest-cost plan each time.</p>\n      {{fig:_library/order|AllCoaching studio order detail: subtotal, platform fee, GST on the fee, gateway charge, net to the educator and the timeline|One order, line by line: what the student paid, each deduction and what is left for you. Sample data.}}\n      {{cost_table}}\n      <p><strong>The honest reading:</strong> up to about ₹2.3 lakh of sales a year, AllCoaching costs less on published prices. Above that, Classplus's listed ₹29,999 is lower on paper, provided Classplus confirms there is no fee on sales. On AllCoaching, above about ₹4 lakh a year a monthly plan at 0% commission usually leaves you more than yearly Starter. Learnyst's Launcher costs more than AllCoaching at every level on the table, and Edmingle's Core plan starts at ₹89,988 a year billed annually. AppX is not on the table because it lists no price.</p>\n      <p>No platform here is free to run. If an old article told you a coaching app could run with no fee of any kind, check the current pricing page. Run your own numbers in our <a href=\"/pricing#finder\">plan finder</a>.</p>\n      {{cta}}"
   },
   {
    "id": "choose",
@@ -239,5 +239,5 @@
   "/blog/multi-teacher-coaching-platform-rev-share",
   "/blog/best-lms-for-coaching-institutes-india"
  ],
- "cover_v": "20261204"
+ "cover_v": "20261224"
 }

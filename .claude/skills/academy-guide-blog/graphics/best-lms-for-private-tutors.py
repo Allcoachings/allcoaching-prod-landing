@@ -173,7 +173,7 @@ b += lines(62, 150, ['A plan most solo tutors can follow around their classes'],
 days = [('Day 1', 'Start the trial, name your academy', 'globe'),
         ('Day 2', 'Upload logo, colours, first course', 'upload'),
         ('Day 3', 'Add notes, recordings and one test', 'file'),
-        ('Day 4', 'Set fees and connect payouts', 'card'),
+        ('Day 4', 'Set fees and connect Razorpay', 'card'),
         ('Day 5', 'Import students from your sheet', 'users'),
         ('Day 6', 'Run one live class from the course', 'video'),
         ('Day 7', 'Message parents, set a switch date', 'message')]

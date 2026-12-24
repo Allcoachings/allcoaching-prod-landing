@@ -185,7 +185,7 @@ When educators set up an academy with us, the slowest step is rarely the technol
 
 **An online academy's cost is the sum of five things: the platform plan, any fee the platform takes on sales, your domain, payment-gateway charges and GST.** Content production (a mic, lighting and your time) comes on top. Add all of them before comparing platforms.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Six lines to add up before you launch.
 

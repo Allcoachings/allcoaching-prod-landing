@@ -24,7 +24,7 @@
  "category": "Marketplace & Distribution",
  "date_published": "2026-05-30",
  "date_modified": "2026-12-05",
- "cover_alt": "How the AllCoaching Marketplace Model Helps Discovery: cover with the AllCoaching studio live classes and a student app screen",
+ "cover_alt": "How the AllCoaching Marketplace Model Helps Discovery: cover with the AllCoaching studio Home cards and a student app screen",
  "audience": "Indian coaching educators, independent teachers, tutors, and institute owners deciding how to get discovered by students and grow their online teaching in 2026",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -410,5 +410,5 @@
    ]
   ]
  },
- "cover_v": "20261204"
+ "cover_v": "20261224"
 }

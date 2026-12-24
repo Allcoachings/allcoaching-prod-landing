@@ -22,7 +22,7 @@
  "date_published": "2026-06-10",
  "date_modified": "2026-12-05",
  "checked": "24 Oct 2026",
- "cover_alt": "Exly and Rigi Alternative for Coaches: cover with the AllCoaching studio domain page and a student app screen",
+ "cover_alt": "Exly and Rigi Alternative for Coaches: cover with the AllCoaching studio Home cards and a student app screen",
  "audience": "Coaches and educators in India selling courses, sessions and cohorts through Exly or Rigi",
  "intro": [
   "<strong>The best Exly alternative depends on whether you want your own Android app (iOS app on Growth and Pro, after 30 days) and structured courses, or simply the lowest cost while you sell to followers: for a coach who wants their own website and app on every plan, set up themselves, AllCoaching is the closest fit; for low sales without an app, staying on Exly's Starter plan costs less.</strong> If you are looking for a Rigi alternative, note that rigi.club now presents a different product, a short-drama video app, so Rigi users need a new home either way.",
@@ -73,7 +73,7 @@
    "id": "cost",
    "h2": "What each option really costs as you grow",
    "toc": "Cost as you grow",
-   "html": "<p>A commission matters more than the headline price once sales grow. The table adds each published plan price to its published commission at five sales levels and picks the lowest-cost plan each time. Exly is shown twice: as listed, and with its mobile app add-on, because AllCoaching includes your own app on every plan.</p>\n      {{fig:_library/order|AllCoaching studio order detail: subtotal, platform fee, GST on the fee, gateway charge, net to the educator and the timeline|One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.}}\n      {{cost_table}}\n      <p><strong>The honest reading:</strong> if you do not need your own app, Exly Starter costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no upfront fee. Above about ₹4.8 lakh a year, AllCoaching costs less at every level, because its Starter monthly plan takes 0% commission for a fixed ₹3,999 a month (₹47,988 a year), with no sales limit. With Exly's app add-on, AllCoaching costs less at every level in the table. Use our <a href=\"/pricing#finder\">plan finder</a> to run your own numbers, and see <a href=\"/blog/how-to-price-online-courses-india\">how to price online courses in India</a> for the course price itself.</p>\n      {{cta}}"
+   "html": "<p>A commission matters more than the headline price once sales grow. The table adds each published plan price to its published commission at five sales levels and picks the lowest-cost plan each time. Exly is shown twice: as listed, and with its mobile app add-on, because AllCoaching includes your own app on every plan.</p>\n      {{fig:_library/order|AllCoaching studio order detail: subtotal, platform fee, GST on the fee, gateway charge, net to the educator and the timeline|One order, line by line: what the student paid, each deduction and what is left for you. Sample data.}}\n      {{cost_table}}\n      <p><strong>The honest reading:</strong> if you do not need your own app, Exly Starter costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no upfront fee. Above about ₹4.8 lakh a year, AllCoaching costs less at every level, because its Starter monthly plan takes 0% commission for a fixed ₹3,999 a month (₹47,988 a year), with no sales limit. With Exly's app add-on, AllCoaching costs less at every level in the table. Use our <a href=\"/pricing#finder\">plan finder</a> to run your own numbers, and see <a href=\"/blog/how-to-price-online-courses-india\">how to price online courses in India</a> for the course price itself.</p>\n      {{cta}}"
   },
   {
    "id": "choose",
@@ -236,5 +236,5 @@
   "/blog/instagram-reels-educator-monetization-platform",
   "/blog/switch-coaching-apps-without-losing-students"
  ],
- "cover_v": "20261204"
+ "cover_v": "20261224"
 }

@@ -71,7 +71,7 @@ The stack extends the season both ways. A standalone percentile mock series at a
 
 Your branded coaching app — capped cohorts with pricing you control, VARC/DILR/QA sectional and full-length mocks with percentile feedback, evening and weekend live classes with recordings, WAT-PI modules, UPI checkout, your own domain and Android app — is included in every plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month), or yearly from ₹6,999 plus a 10%, 7.5% or 5% fee per sale.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Two things stay on your side of the line. **Ownership:** the cohort, the brand, the aspirant relationships and the percentile data remain yours — the platform supplies the engine and a marketplace listing as an extra, not a claim on your practice. **Discovery:** your own channels — YouTube, LinkedIn, Telegram and WhatsApp groups — bring most aspirants, a marketplace listing can add a few searching CAT and MBA entrance, and your free diagnostic mock converts interest into applications. The cold-start mechanics of turning first searches into a first full cohort are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
 

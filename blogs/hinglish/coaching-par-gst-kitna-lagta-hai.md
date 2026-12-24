@@ -123,7 +123,7 @@ E-invoicing (IRN wala) sirf ₹5 crore se zyada turnover par aur B2B supplies pa
 - **Har state me registration nahi:** registration wahan hota hai jahan se aap supply karte hain; doosre states ke students ko supply IGST se hoti hai.
 - **Student ka state record kijiye:** CBIC Circular No. 242/36/2024-GST ke hisaab se unregistered recipient ko online services ka place of supply record par diye pate ki location se tay hota hai.4 Checkout par student ka state capture hona chahiye.
 
-Ek order line by line: student ne kya diya, har katauti, aur bank me kya pahuncha. Studio preview · sample data.
+Ek order line by line: student ne kya diya, har katauti, aur aapke liye kya bacha. Studio preview · sample data.
 
 Live, teacher-led online class aur bilkul automatic content (OIDAR) ka classification alag ho sakta hai; advance rulings sirf us applicant par lagu hoti hain. Apni supply ka classification CA se karaiye.
 

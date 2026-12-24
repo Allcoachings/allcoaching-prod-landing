@@ -233,7 +233,7 @@ We have not put rupee figures on hosting or developer time, because they vary by
 
 For the cloud side, the table adds each published plan price to its published fee on sales at five sales levels, and picks the lowest-cost plan each time.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst | Edmingle |
 | --- | --- | --- | --- |

@@ -111,7 +111,7 @@ Question educators ask
 
 No. A no-fixed-fee plan moves the cost to your sales: on Exly Starter or TagMango Basic, every ₹1,000 you sell costs ₹100 in commission. That can be the right choice at small sales; it is not free.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 ## LMS platform pricing in India, platform by platform
 

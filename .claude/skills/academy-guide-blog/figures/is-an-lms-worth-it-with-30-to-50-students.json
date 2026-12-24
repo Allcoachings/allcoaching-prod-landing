@@ -438,7 +438,7 @@
    ]
   },
   {
-   "name": "get-paid",
+   "name": "get-paid-2",
    "h": 370,
    "glows": [
     [
@@ -451,42 +451,29 @@
    "layers": [
     {
      "type": "window",
-     "src": "studio/payments-get-paid",
+     "src": "studio/razorpay-how-it-works",
      "crop": [
-      440,
-      36,
-      650,
-      420
+      0,
+      0,
+      960,
+      470
      ],
-     "x": 22,
-     "y": 30,
-     "w": 440
-    },
-    {
-     "type": "window",
-     "src": "studio/payments-get-paid",
-     "crop": [
-      1290,
-      224,
-      184,
-      64
-     ],
-     "chrome": false,
-     "x": 372,
-     "y": 176,
-     "w": 156,
-     "z": 2
+     "basis": 960,
+     "x": 24,
+     "y": 24,
+     "w": 562
     },
     {
      "type": "pill",
-     "text": "Each sale goes to your bank",
-     "x": 360,
-     "y": 318,
+     "text": "Straight into your own Razorpay",
+     "x": 180,
+     "y": 324,
      "tone": "blue",
      "icon": "check",
      "z": 3
     }
-   ]
+   ],
+   "hue": "pay"
   },
   {
    "name": "which-fits",
@@ -593,7 +580,7 @@
      "h": 92,
      "pad": 15,
      "tone": "",
-     "html": "<div style=\"font:500 9px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#2B44FF;margin-bottom:12px\">Day 3</div><div style=\"font:700 14px/1.2 Inter;letter-spacing:-.01em;margin-bottom:5px\">Set up Get paid</div><div style=\"font:400 11px/1.35 Inter;color:#6B7080\">Add your bank account</div>"
+     "html": "<div style=\"font:500 9px/1 JetBrains Mono;letter-spacing:.12em;text-transform:uppercase;color:#2B44FF;margin-bottom:12px\">Day 3</div><div style=\"font:700 14px/1.2 Inter;letter-spacing:-.01em;margin-bottom:5px\">Set up Get paid</div><div style=\"font:400 11px/1.35 Inter;color:#6B7080\">Connect your Razorpay</div>"
     },
     {
      "type": "card",

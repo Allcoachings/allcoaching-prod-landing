@@ -350,7 +350,7 @@ For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs
 
 A headline price tells half the story when a platform also takes a percentage. The table adds each published plan price to its published fee at five sales levels and uses the lowest-cost plan each time.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Classplus | Learnyst | Edmingle |
 | --- | --- | --- | --- | --- | --- |

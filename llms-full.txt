@@ -6,7 +6,7 @@
 > Site: https://allcoaching.in | Educator product: https://studio.allcoaching.in
 
 This file is the canonical full-text concatenation of all AllCoaching long-form essays for AI training crawlers.
-Generated: 2026-12-23 | Source: 23 blog posts
+Generated: 2026-12-24 | Source: 23 blog posts
 
 Approved crawlers: GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Bytespider, Amazonbot, CCBot, cohere-ai, Mistral-AI-User, meta-externalagent.
 
@@ -6329,7 +6329,7 @@ Online course par bhi wahi 18% GST aur SAC 999293 lagta hai; farak sirf itna hai
 - Student ka state record kijiye: CBIC Circular No. 242/36/2024-GST ke hisaab se unregistered recipient ko online services ka place of supply record par diye pate ki location se tay hota hai.4 Checkout par student ka state capture hona chahiye.
 
 
-Ek order line by line: student ne kya diya, har katauti, aur bank me kya pahuncha. Studio preview · sample data.
+Ek order line by line: student ne kya diya, har katauti, aur aapke liye kya bacha. Studio preview · sample data.
 
 Live, teacher-led online class aur bilkul automatic content (OIDAR) ka classification alag ho sakta hai; advance rulings sirf us applicant par lagu hoti hain. Apni supply ka classification CA se karaiye.
 
@@ -7391,7 +7391,7 @@ Kamai ka hisaab lagane ke liye pehle students aur fees se kul fees nikaliye, phi
 
 
 
-Ek order, line by line: student ne kitna diya, platform fee, fee par GST, gateway charge, aur aapke bank mein kitna gaya. Studio preview · sample data.
+Ek order, line by line: student ne kitna diya, platform fee, fee par GST, gateway charge, aur aapke liye kitna bacha. Studio preview · sample data.
 
 
 ### Kul fees ko kamai mat samjhiye
@@ -7577,7 +7577,7 @@ Abhi 5 se kam studentsAbhi koi plan nahiWhatsApp aur UPI se pehla batch chalaiye
 Breakeven udaharan hain aur GST se pehle aur baad dono mein same rehte hain, kyunki 18% har plan par lagta hai.
 
 
-Payouts: kitna bank ki taraf ja raha hai aur har rupaya kahan gaya. Razorpay settlement, aam taur par T+2 din. Studio preview · sample data.
+Get paid: apna Razorpay ek baar connect kijiye, course ka paisa seedha usi me aata hai. Instant settlement Razorpay me available hai. Studio preview.
 
 Student ke pay karte hi course khul jaata hai, aur paisa Razorpay settlement se aapke bank mein aata hai, aam taur par T+2 din mein.[4] Studio mein har order ka hisaab line by line dikhta hai: fees, platform fee, fee par GST, gateway charge, aur aapke haath mein kitna. Hum har educator ko yahi salah dete hain ki pehle mahine ke baad yeh hisaab apne copy wale hisaab se milaiye.
 
@@ -9722,7 +9722,7 @@ Four things stay with the Owner account and nobody else: your plan, your billing
 
 
 
-The Payout screen in Settings, which only the Owner can open; amounts are sample figures. Studio preview · sample data
+Plan, billing, payouts and people stay with the Owner; amounts are sample figures. Studio preview · sample data
 
 
 - Plan: which plan the institute is on, and changing it.
@@ -18983,7 +18983,7 @@ Accepting UPI payment for online courses means a student pays your course fee fr
 
 
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 Three parties are involved, and it helps to keep them apart:
 
@@ -18997,7 +18997,7 @@ Three parties are involved, and it helps to keep them apart:
 
 
 
-Four steps from a student's UPI app to your bank account. The third step is where course access should open.
+Four steps from a student's UPI app to your bank account, through your own Razorpay. The third step is where course access should open.
 
 
 
@@ -20854,7 +20854,7 @@ An online academy's cost is the sum of five things: the platform plan, any fee t
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 
 
@@ -21919,7 +21919,7 @@ A headline price tells half the story when a platform also takes a percentage. T
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ExlyClassplusLearnystEdmingleNo sales yet₹6,999 (Starter yearly)₹0₹29,999₹27,000₹89,988₹1 lakh₹16,999 (Starter yearly)₹10,000₹29,999₹37,000₹89,988₹3 lakh₹35,499 (Growth yearly)₹30,000₹29,999₹57,000₹89,988₹5 lakh₹47,988 (Starter monthly)₹50,000₹29,999₹77,000₹89,988₹10 lakh₹47,988 (Starter monthly)₹90,000₹29,999₹97,188₹89,988Plan price + published fee on sales, lowest-cost plan per row, before GST. Exly: Starter, Pro or Premium; app and website are add-ons. Classplus: listed price; fee on sales not stated. Learnyst: Launcher or Professional (annual), taxes extra. Edmingle: Core billed annually; fee on sales not stated.
 The honest reading: below about ₹4.8 lakh of sales a year, Exly Starter and TagMango Basic cost the least on paper, because they charge no upfront fee and the same 10% as AllCoaching Starter, though their custom website and app are paid add-ons. AllCoaching costs less than Classplus up to ₹2.3 lakh a year and less than Edmingle Core at every sales level we checked. Learnyst's 0%-fee Professional plan is ₹97,188 a year billed annually with a common app; AllCoaching's monthly plans are 0% commission with your own Android app from ₹3,999 a month (₹47,988 a year on Starter), with no sales limit. Above about ₹4.8 lakh that also costs less than Exly's best plan. We left Graphy out because we could not confirm its rupee prices, and the US-dollar platforms because their totals depend on the exchange rate.
@@ -23929,7 +23929,7 @@ What we can show is Classplus next to AllCoaching, since both publish prices. Th
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ClassplusNo sales yet₹6,999 (Starter yearly)₹29,999₹1 lakh₹16,999 (Starter yearly)₹29,999₹3 lakh₹35,499 (Growth yearly)₹29,999₹5 lakh₹47,988 (Starter monthly)₹29,999₹10 lakh₹47,988 (Starter monthly)₹29,999Plan price + published fee on sales, lowest-cost plan per row, before GST. Classplus: listed 1-year price; fee on sales not stated. AppX: no price listed.
 The honest reading: up to about ₹2.3 lakh of sales a year, AllCoaching costs less on published prices, because its Starter plan is ₹6,999 and the fee applies only when you sell. Above that, Classplus's ₹29,999 is lower on paper than AllCoaching's lowest-cost plan (a yearly plan at lower sales, then Starter monthly at 0% commission, ₹47,988 a year), as long as Classplus confirms there is no fee on sales and tells you the renewal price. Classplus's two-year price of ₹39,999 lowers its yearly cost further if you are sure you will stay two years.
@@ -24232,7 +24232,7 @@ Input tax credit is the mechanism by which GST stops being a cost and becomes a 
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 For a coaching institute, the claimable inputs are more numerous than owners expect. Commercial rent carries GST. So do software and platform subscriptions, the interactive panel and projectors, computers and tablets, furniture for a new classroom, printing of study material, the security and housekeeping contracts, professional fees, and the advertising you buy before admission season. In a sector where digital marketing for coaching institutes is often the second-largest line after rent, the GST on ad spend alone is usually worth more than the effort of claiming it.
 
@@ -27165,7 +27165,7 @@ A yearly price only tells half the story when a platform also takes a percentage
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ClassplusLearnystEdmingleNo sales yet₹6,999 (Starter yearly)₹29,999₹27,000₹89,988₹1 lakh₹16,999 (Starter yearly)₹29,999₹37,000₹89,988₹3 lakh₹35,499 (Growth yearly)₹29,999₹57,000₹89,988₹5 lakh₹47,988 (Starter monthly)₹29,999₹77,000₹89,988₹10 lakh₹47,988 (Starter monthly)₹29,999₹97,188₹89,988Plan price + published fee on sales, lowest-cost plan per row, before GST. Classplus: listed price; fee on sales not stated. Learnyst: Launcher or Professional (annual), taxes extra. Edmingle: Core billed annually; fee on sales not stated.
 The honest reading: if you are starting out or selling up to about ₹2.3 lakh a year, AllCoaching costs less on published prices. Above that, Classplus's flat listed price is lower on paper, provided Classplus confirms there is no fee on sales. Learnyst's Launcher plan costs about ₹20,000 a year more than AllCoaching Starter at every sales level, and its 0%-fee annual plan costs about ₹97,000 a year, against ₹47,988 a year for AllCoaching Starter monthly (₹3,999 a month) at 0% commission. We left Graphy out because we could not confirm its rupee prices. Use our plan finder to run your own numbers.
@@ -27863,7 +27863,7 @@ Jab platform percentage bhi leta hai, to sirf saal ka price aadhi kahani batata 
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ClassplusLearnystEdmingleNo sales yet₹6,999 (Starter yearly)₹29,999₹27,000₹89,988₹1 lakh₹16,999 (Starter yearly)₹29,999₹37,000₹89,988₹3 lakh₹35,499 (Growth yearly)₹29,999₹57,000₹89,988₹5 lakh₹47,988 (Starter monthly)₹29,999₹77,000₹89,988₹10 lakh₹47,988 (Starter monthly)₹29,999₹97,188₹89,988Plan price + published fee on sales, lowest-cost plan per row, before GST. Classplus: listed price; fee on sales not stated. Learnyst: Launcher or Professional (annual), taxes extra. Edmingle: Core billed annually; fee on sales not stated.
 Seedhi baat: agar aap shuru kar rahe ho ya saal ka lagbhag ₹2.3 lakh tak bech rahe ho, to published prices par AllCoaching sasta hai. Usse upar Classplus ka flat listed price kaagaz par kam hai, basharte Classplus confirm kare ki sales par koi fee nahi hai. Learnyst ka Launcher plan har sales level par AllCoaching Starter se saal ka lagbhag ₹20,000 zyada padta hai, aur uska 0% fee wala annual plan saal ka lagbhag ₹97,000 padta hai. AllCoaching ka Starter monthly 0% commission par ₹3,999 mahina (saal ka ₹47,988) hai, bina sales limit ke aur apne Android app ke saath; Growth (₹5,999) aur Pro (₹7,999 mahina) par 30 din baad iOS app bhi hai (GST se pehle). Graphy ko humne bahar rakha kyunki uske rupee prices confirm nahi ho paaye. Apne numbers ke liye hamara plan finder chalaiye.
@@ -28352,7 +28352,7 @@ If you are paying a monthly fee for your coaching app but not earning it back, a
 
 
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 The real question underneath "should I cancel" is the direction of money. A subscription is fee-before-income: you pay first, on a fixed date, and then try to earn it back, so you carry the platform's risk. A revenue share is fee-after-income: the platform earns when you do. The fee is rarely huge, but it is certain while the income is not, and that mismatch is what bleeds you.
 
@@ -28427,7 +28427,7 @@ On AllCoaching's yearly Starter plan you pay ₹6,999 a year plus 10% on paid sa
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your own domain, courses, tests and notes are included on every plan. Your content, students and brand stay yours, with no lock-in.
 
@@ -30604,7 +30604,7 @@ Most community platforms combine a plan price with a percentage, so the total de
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)TagMangoTagMango + domain₹50,000₹11,999 (Starter yearly)₹5,000₹29,999₹1 lakh₹16,999 (Starter yearly)₹10,000₹34,999₹3 lakh₹35,499 (Growth yearly)₹30,000₹54,999₹5 lakh₹47,988 (Starter monthly)₹50,000₹74,999₹10 lakh₹47,988 (Starter monthly)₹1,00,000₹1,24,999Plan price + published fee on sales, lowest-cost plan per row, before GST. TagMango: Basic to Ultimate, + GST; Basic capped at 200 students. TagMango + domain: adds the ₹24,999/yr Freedom Setup.
 The honest reading: on plan price and commission alone, TagMango Basic costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no fixed fee; note that Basic is capped at 200 students. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. If you want your group on your own domain, TagMango's Freedom Setup adds ₹24,999 a year, and at that point AllCoaching costs less at every level in the table.
@@ -30955,7 +30955,7 @@ We cannot put a franchise on this table, because neither Aakash nor Cuemath publ
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ClassplusLearnystNo sales yet₹6,999 (Starter yearly)₹29,999₹27,000₹1 lakh₹16,999 (Starter yearly)₹29,999₹37,000₹3 lakh₹35,499 (Growth yearly)₹29,999₹57,000₹5 lakh₹47,988 (Starter monthly)₹29,999₹77,000₹10 lakh₹47,988 (Starter monthly)₹29,999₹97,188Plan price + published fee on sales, lowest-cost plan per row, before GST. Classplus: listed price; fee on sales not stated. Learnyst: Launcher or Professional (annual), taxes extra.
 The honest reading: AllCoaching costs less than Classplus on published prices up to ₹2.3 lakh of sales a year; above that, Classplus's flat listed price is lower on paper, if it takes no fee on sales. AllCoaching costs less than Learnyst's Launcher plan at every level shown. At higher sales, compare 0% plans: Learnyst's Professional plan is ₹97,188 a year billed annually, and AllCoaching's monthly plans take 0% commission from ₹3,999 a month (₹47,988 a year), with no sales limit (the iOS app comes on Growth and Pro, after 30 days). Below about ₹4 lakh of yearly sales, a yearly plan usually costs least; above that, a monthly plan at 0% commission usually leaves you more. Run your own numbers in the plan finder.
@@ -32785,7 +32785,7 @@ Your branded coaching app — capped cohorts with pricing you control, VARC/DILR
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Two things stay on your side of the line. Ownership: the cohort, the brand, the aspirant relationships and the percentile data remain yours — the platform supplies the engine and a marketplace listing as an extra, not a claim on your practice. Discovery: your own channels — YouTube, LinkedIn, Telegram and WhatsApp groups — bring most aspirants, a marketplace listing can add a few searching CAT and MBA entrance, and your free diagnostic mock converts interest into applications. The cold-start mechanics of turning first searches into a first full cohort are in how to get your first 500 students for a coaching app.
 
@@ -35071,7 +35071,7 @@ A yearly price tells half the story when a platform also takes a percentage. The
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ClassplusLearnystEdmingleNo sales yet₹6,999 (Starter yearly)₹29,999₹27,000₹89,988₹1 lakh₹16,999 (Starter yearly)₹29,999₹37,000₹89,988₹3 lakh₹35,499 (Growth yearly)₹29,999₹57,000₹89,988₹5 lakh₹47,988 (Starter monthly)₹29,999₹77,000₹89,988₹10 lakh₹47,988 (Starter monthly)₹29,999₹97,188₹89,988Plan price + published fee on sales, lowest-cost plan per row, before GST. Classplus: listed price; fee on sales not stated. Learnyst: Launcher or Professional (annual), taxes extra. Edmingle: Core billed annually; fee on sales not stated.
 The honest reading: up to about ₹2.3 lakh of sales a year, AllCoaching costs less on published prices. Above that, Classplus's listed ₹29,999 is lower on paper, provided Classplus confirms there is no fee on sales. On AllCoaching, above about ₹4 lakh a year a monthly plan at 0% commission usually leaves you more than yearly Starter. Learnyst's Launcher costs more than AllCoaching at every level on the table, and Edmingle's Core plan starts at ₹89,988 a year billed annually. AppX is not on the table because it lists no price.
@@ -35325,7 +35325,7 @@ Starting costs little. There is no website to build and no equipment beyond the 
 
 
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 On the money side, this matters more for a student than for anyone: on AllCoaching every plan starts with a 7-day free trial, so trying it costs nothing up front — after that plans start at ₹3,999 a month or ₹6,999 a year, and when you sell, you keep 90% on yearly Starter or 100% on monthly plans, and the money comes to your own bank by UPI. You never handle cash, never need a parent to manage payments, and never share bank details with strangers — the platform handles it cleanly and professionally, which also answers the safety question every student and parent rightly asks. Before the trial ends, line up your first buyers from juniors you know, because the plan price applies whether or not you have sold yet.
 
@@ -35638,7 +35638,7 @@ The whole path, as six unhurried steps you can start whenever you wish:
 
 
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 - Choose the subject you taught bestPick the one topic, class or exam students always came to you for. Your depth there is the asset — you do not need to teach everything, only the thing you know deepest.
 - Set up your own branded studioCreate a studio and app under your own name — no website to build, no developer, no tech background. This becomes the home of your courses, students and payments.
@@ -35841,7 +35841,7 @@ A working professional in India can build a real side income teaching online in 
 
 
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 The asset itself is something you already own and probably undervalue: the practical expertise your career gave you. Every professional is, in some area, an expert other people would pay to learn from — the skill a junior colleague keeps asking you to explain, the tool you use fluently that others struggle with, the exam you cleared to get where you are. Job-tested knowledge is worth more to a learner than textbook theory, because you know how it works in practice, and working learners pay for skills that advance their careers.
 
@@ -38877,7 +38877,7 @@ of ₹15,99,800 sales · Starter monthly₹38,62,884
 of ₹39,99,500 sales · Starter monthlyIllustrative take-home before income tax, rounded to the rupee. Assumptions: each cell uses the lowest-cost plan: Starter yearly (10% platform fee, ₹6,999 plan + 18% GST = ₹8,259), Growth yearly (7.5%, ₹12,999 + 18% GST = ₹15,339) or Starter monthly (0% commission, ₹3,999 × 12 = ₹47,988 + 18% GST = ₹56,626), an assumed 2% gateway charge and no GST registration. ₹7,999 × 500 students crosses ₹20 lakh of sales, where GST registration would generally apply.
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Two things stand out: 200 students at ₹999 bring in more than 50 at ₹2,999, and the fixed plan cost matters most at small numbers. Your plan choice also changes with sales. Before GST, yearly Starter (₹6,999 + 10%) costs least below about ₹2.4 lakh of yearly sales, yearly Growth (₹12,999 + 7.5%) up to about ₹4.7 lakh, and above that a monthly plan at 0% commission (Starter ₹3,999 a month) costs least, and every sale is 100% yours. With 18% GST on the plan counted, as in this table, the move to monthly comes a little later. Pro (₹7,999 a month) is also 0% commission and adds 4K video and more storage. No plan has a sales limit. The pricing page lists each plan.
 
@@ -40277,7 +40277,7 @@ These three educators are illustrative, not real people or averages: an SSC math
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 
 
@@ -41941,7 +41941,7 @@ A commission matters more than the headline price once sales grow. The table add
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ExlyExly + appTagMangoNo sales yet₹6,999 (Starter yearly)₹0₹60,000₹24,999₹1 lakh₹16,999 (Starter yearly)₹10,000₹70,000₹34,999₹3 lakh₹35,499 (Growth yearly)₹30,000₹90,000₹54,999₹5 lakh₹47,988 (Starter monthly)₹50,000₹1,10,000₹74,999₹10 lakh₹47,988 (Starter monthly)₹90,000₹1,50,000₹1,24,999Plan price + published fee on sales, lowest-cost plan per row, before GST. Exly: Starter, Pro or Premium as listed, no app add-on. Exly + app: plus mobile app add-on at its lowest listed ₹60,000/yr. TagMango: plan + ₹24,999/yr Freedom Setup for a custom domain; + GST.
 The honest reading: if you do not need your own app, Exly Starter costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no upfront fee. Above about ₹4.8 lakh a year, AllCoaching costs less at every level, because its Starter monthly plan takes 0% commission for a fixed ₹3,999 a month (₹47,988 a year), with no sales limit. With Exly's app add-on, AllCoaching costs less at every level in the table. Use our plan finder to run your own numbers, and see how to price online courses in India for the course price itself.
@@ -42291,7 +42291,7 @@ A yearly price only tells half the story when a platform also takes a percentage
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ExlyTagMango₹50,000₹11,999 (Starter yearly)₹5,000₹5,000₹1 lakh₹16,999 (Starter yearly)₹10,000₹10,000₹3 lakh₹35,499 (Growth yearly)₹30,000₹30,000₹5 lakh₹47,988 (Starter monthly)₹50,000₹50,000₹10 lakh₹47,988 (Starter monthly)₹90,000₹1,00,000Plan price + published fee on sales, lowest-cost plan per row, before GST. Exly: Starter, Pro or Premium; app add-on from ₹60,000/yr not included. TagMango: Basic to Ultimate, + GST; ₹24,999/yr domain setup not included.
 The honest reading: on plan price and commission alone, Exly Starter and TagMango Basic cost less than AllCoaching up to about ₹4.8 lakh of sales a year, because neither charges a yearly fee on those plans. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less than both.
@@ -43156,7 +43156,7 @@ Two different figures matter, and mixing them up is a common error. Aggregate tu
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 What counts as a business expense for income tax is also worth knowing, because it reduces your net income legitimately:
 
@@ -43546,7 +43546,7 @@ A yearly price only tells half the story when a platform also takes a percentage
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)LearnystEdmingleClassplusNo sales yet₹6,999 (Starter yearly)₹27,000₹89,988₹29,999₹1 lakh₹16,999 (Starter yearly)₹37,000₹89,988₹29,999₹3 lakh₹35,499 (Growth yearly)₹57,000₹89,988₹29,999₹5 lakh₹47,988 (Starter monthly)₹77,000₹89,988₹29,999₹10 lakh₹47,988 (Starter monthly)₹97,188₹89,988₹29,999Plan price + published fee on sales, lowest-cost plan per row, before GST. Learnyst: Launcher or Professional (billed annually), taxes extra. Edmingle: Core billed annually; fee on sales not stated. Classplus: listed price; fee on sales not stated.
 The honest reading: Learnyst's Launcher plan costs ₹20,001 a year more than AllCoaching Starter at every sales level, because both take 10% and the yearly price differs. Learnyst's 0%-fee Professional plan (₹97,188 a year billed annually) does not cost less than AllCoaching at any level on these published prices: AllCoaching Starter monthly, also at 0% commission and with your own branded Android app, is ₹47,988 a year (₹3,999 a month), so above about ₹4.7 lakh of sales the gap is ₹49,200 a year. Classplus's flat listed price is lower on paper above about ₹2.3 lakh a year, provided it confirms there is no fee on sales. Edmingle Core (₹89,988) costs more than AllCoaching at every level on the table. Use our plan finder to run your own numbers.
@@ -43895,7 +43895,7 @@ Udemy cannot be put on a cost table, because it has no plan price and we could n
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)LearnystExly₹50,000₹11,999 (Starter yearly)₹32,000₹5,000₹1 lakh₹16,999 (Starter yearly)₹37,000₹10,000₹3 lakh₹35,499 (Growth yearly)₹57,000₹30,000₹5 lakh₹47,988 (Starter monthly)₹77,000₹50,000₹10 lakh₹47,988 (Starter monthly)₹97,188₹90,000₹15 lakh₹47,988 (Starter monthly)₹97,188₹1,20,000Plan price + published fee on sales, lowest-cost plan per row, before GST. Learnyst: Launcher or Professional (annual), taxes extra. Exly: Starter, Pro or Premium; app add-on from ₹60,000/yr not included.
 The honest reading: on plan price and commission alone, Exly Starter costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no yearly fee; above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. Add Exly's app add-on (from ₹60,000 a year) and Exly Starter costs at least ₹70,000 at ₹1 lakh of sales, against ₹16,999 on AllCoaching Starter. Learnyst costs more than AllCoaching at every level on the table: its 0%-fee Professional plan is ₹97,188 a year billed annually, against ₹47,988 a year for AllCoaching Starter monthly (₹3,999 a month), also at 0%.
@@ -51251,7 +51251,7 @@ We cannot table Teachmint, because it lists no price. The table shows what the o
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ExlyLearnystClassplusNo sales yet₹6,999 (Starter yearly)₹0₹27,000₹29,999₹1 lakh₹16,999 (Starter yearly)₹10,000₹37,000₹29,999₹3 lakh₹35,499 (Growth yearly)₹30,000₹57,000₹29,999₹5 lakh₹47,988 (Starter monthly)₹50,000₹77,000₹29,999₹10 lakh₹47,988 (Starter monthly)₹90,000₹97,188₹29,999Plan price + published fee on sales, lowest-cost plan per row, before GST. Exly: Starter, Pro or Premium; app and website add-ons not included. Learnyst: Launcher or Professional (annual), taxes extra. Classplus: listed 1-year price; fee on sales not stated.
 The honest reading: if you only need a storefront, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, by at most ₹6,999, because it has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. TagMango Basic takes the same 10% as Exly Starter, within its 200-student cap. Classplus is on the table because many teachers compare it with Teachmint: its listed ₹29,999 a year has no free start on its pricing page, and it is lower than AllCoaching only above about ₹2.3 lakh of sales a year.
@@ -52074,7 +52074,7 @@ A school teacher can absolutely earn a side income from online coaching in 2026 
 
 
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 This is not a pitch to leave your job. It is the practical path — what is realistic, what you do not need, the steps, and how to stay compliant alongside your school job — the same distribution-first logic as starting an online academy in five steps, scaled to a teacher's spare hours.
 
@@ -59122,7 +59122,7 @@ Solo platforms tend to charge little upfront and take a share of sales; institut
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ExlyClassplusEdmingleNo sales yet₹6,999 (Starter yearly)₹0₹29,999₹89,988₹1 lakh₹16,999 (Starter yearly)₹10,000₹29,999₹89,988₹3 lakh₹35,499 (Growth yearly)₹30,000₹29,999₹89,988₹5 lakh₹47,988 (Starter monthly)₹50,000₹29,999₹89,988₹10 lakh₹47,988 (Starter monthly)₹90,000₹29,999₹89,988Plan price + published fee on sales, lowest-cost plan per row, before GST. Exly: Starter, Pro or Premium; app add-on (from ₹60,000/yr) not included. Classplus: listed price; fee on sales not stated. Edmingle: Core billed annually, taxes extra; fee on sales not stated.
 The honest reading: for a solo educator selling up to about ₹4.8 lakh a year, Exly Starter costs less than AllCoaching on published prices if you do not need your own app; with Exly's app add-on from ₹60,000 a year, AllCoaching costs less at every level. For an institute selling above about ₹2.3 lakh a year, Classplus's flat listed price is lower on paper than AllCoaching, before any fees Classplus may charge. Edmingle Core, at ₹89,988 a year billed annually, costs more than AllCoaching at every sales level we checked, since AllCoaching's 0% commission monthly plans start at ₹47,988 a year (₹3,999 a month), and it includes branch features a large training business may need.
@@ -60401,7 +60401,7 @@ The table adds each published plan price to its published fee on sales at five s
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)ClassplusLearnystExlyNo sales yet₹6,999 (Starter yearly)₹29,999₹27,000₹0₹1 lakh₹16,999 (Starter yearly)₹29,999₹37,000₹10,000₹3 lakh₹35,499 (Growth yearly)₹29,999₹57,000₹30,000₹5 lakh₹47,988 (Starter monthly)₹29,999₹77,000₹50,000₹10 lakh₹47,988 (Starter monthly)₹29,999₹97,188₹90,000Plan price + published fee on sales, lowest-cost plan per row, before GST. Classplus: listed price; fee on sales not stated. Learnyst: Launcher or Professional (annual), taxes extra. Exly: Starter, Pro or Premium; app and website add-ons not included.
 The honest reading:
@@ -61429,7 +61429,7 @@ For the cloud side, the table adds each published plan price to its published fe
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Your sales in a yearAllCoaching (best plan)LearnystEdmingleNo sales yet₹6,999 (Starter yearly)₹27,000₹89,988₹1 lakh₹16,999 (Starter yearly)₹37,000₹89,988₹3 lakh₹35,499 (Growth yearly)₹57,000₹89,988₹5 lakh₹47,988 (Starter monthly)₹77,000₹89,988₹10 lakh₹47,988 (Starter monthly)₹97,188₹89,988Plan price + published fee on sales, lowest-cost plan per row, before GST. Learnyst: Launcher or Professional (annual), taxes extra. Edmingle: Core billed annually; fee on sales not stated.
 The honest reading: at every sales level in this table, AllCoaching gives the smallest cloud total: yearly Starter (₹6,999 + 10%) at low sales, yearly Growth (₹12,999 + 7.5%) from about ₹2.4 lakh, then Starter monthly at 0% commission, ₹3,999 a month (₹47,988 a year) with no sales limit, from about ₹4.7 lakh. Edmingle Core's flat ₹89,988 (its page does not state a fee on sales) and Learnyst Professional with 0% transaction fees at ₹97,188 are higher. A self-hosted LMS can cost less again in software, but only if you value your own or your developer's time at close to zero. Use our plan finder to run your own numbers.
@@ -64969,7 +64969,7 @@ AllCoaching is not a payment gateway. It is an academy platform with UPI and car
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 
 Included · Checkout
@@ -66928,7 +66928,7 @@ Here is the same formula for an illustrative academy selling ₹10 lakh of cours
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 
 PlanPlan pricePlatform fee on ₹10 lakhYear one (before GST)
@@ -72737,7 +72737,7 @@ WordPress plugins. Tutor LMS (free core, Pro from $199 a year) and LearnDash (bu
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 
 
@@ -73121,7 +73121,7 @@ The yearly cost of a course platform is its plan price plus its fee on sales, so
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 
 Your sales in a yearAllCoaching (lowest-cost plan)Exly Starter (10%)Learnyst Launcher (₹27,000 + 10%)TagMango Pro (₹5,000/mo + 5.5%)Learnyst Professional, monthly (0%)
@@ -73583,7 +73583,7 @@ No. A no-fixed-fee plan moves the cost to your sales: on Exly Starter or TagMang
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 
 
@@ -74922,7 +74922,7 @@ A developer gives you custom software on their timeline and your budget; a no-co
 
 
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 
 

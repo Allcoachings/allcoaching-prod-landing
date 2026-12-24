@@ -198,7 +198,7 @@ If you are also weighing course platforms rather than community tools, see our [
 
 Most community platforms combine a plan price with a percentage, so the total depends on your sales. The table adds each published rupee plan to its published fee at five sales levels and picks the lowest-cost plan at each level. Skool and Circle.so are not on the table because they price in US dollars, and we do not convert currencies.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | TagMango | TagMango + domain |
 | --- | --- | --- | --- |

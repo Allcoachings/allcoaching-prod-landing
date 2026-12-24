@@ -22,7 +22,7 @@
   "date_published": "2026-06-04",
   "date_modified": "2026-12-05",
   "checked": "24 Oct 2026",
-  "cover_alt": "Teachmint Alternative: cover with the AllCoaching studio domain page and a student app screen",
+  "cover_alt": "Teachmint Alternative: cover with the AllCoaching studio Home cards and a student app screen",
   "audience": "Teachers, tutors and coaching institute owners in India looking for a free or low-cost alternative to Teachmint's paid features",
   "intro": [
     "<strong>None of the coaching platforms we checked gives you a full paid stack (your own app, website, live classes, tests and payments) free for good, but you can start without paying upfront.</strong> AllCoaching gives a 7-day free trial with no card, Edmingle a 7-day free start, Exly's Starter plan and TagMango's Basic plan charge no fixed fee and take a commission on sales instead, and free tools such as YouTube Live, Google Forms and WhatsApp cover the basics if you stitch them together. If you need a plan that stays free for good, AllCoaching is not it; it fits an educator ready to pay once the trial shows the academy works.",
@@ -73,7 +73,7 @@
       "id": "cost",
       "h2": "What \"free to start\" costs once you sell",
       "toc": "Cost once you sell",
-      "html": "<p>We cannot table Teachmint, because it lists no price. The table shows what the options with published prices cost at five sales levels, taking the lowest-cost plan each time.</p>\n      {{fig:_library/order|AllCoaching studio order detail: subtotal, platform fee, GST on the fee, gateway charge, net to the educator and the timeline|One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.}}\n      {{cost_table}}\n      <p><strong>The honest reading:</strong> if you only need a storefront, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, by at most ₹6,999, because it has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. TagMango Basic takes the same 10% as Exly Starter, within its 200-student cap. Classplus is on the table because many teachers compare it with Teachmint: its listed ₹29,999 a year has no free start on its pricing page, and it is lower than AllCoaching only above about ₹2.3 lakh of sales a year.</p>\n      <p>The picture changes if you want the features people usually mean by \"paid\": your own app and your own website. On Exly, those are add-ons from ₹60,000 a year each; on TagMango, a custom domain is ₹24,999 a year and branded apps are a ₹74,999 setup. Every AllCoaching plan already includes both. Learnyst's Launcher costs more than AllCoaching at every level on the table. Run your own numbers in our <a href=\"/pricing#finder\">plan finder</a>.</p>\n      {{cta}}"
+      "html": "<p>We cannot table Teachmint, because it lists no price. The table shows what the options with published prices cost at five sales levels, taking the lowest-cost plan each time.</p>\n      {{fig:_library/order|AllCoaching studio order detail: subtotal, platform fee, GST on the fee, gateway charge, net to the educator and the timeline|One order, line by line: what the student paid, each deduction and what is left for you. Sample data.}}\n      {{cost_table}}\n      <p><strong>The honest reading:</strong> if you only need a storefront, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, by at most ₹6,999, because it has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. TagMango Basic takes the same 10% as Exly Starter, within its 200-student cap. Classplus is on the table because many teachers compare it with Teachmint: its listed ₹29,999 a year has no free start on its pricing page, and it is lower than AllCoaching only above about ₹2.3 lakh of sales a year.</p>\n      <p>The picture changes if you want the features people usually mean by \"paid\": your own app and your own website. On Exly, those are add-ons from ₹60,000 a year each; on TagMango, a custom domain is ₹24,999 a year and branded apps are a ₹74,999 setup. Every AllCoaching plan already includes both. Learnyst's Launcher costs more than AllCoaching at every level on the table. Run your own numbers in our <a href=\"/pricing#finder\">plan finder</a>.</p>\n      {{cta}}"
     },
     {
       "id": "choose",
@@ -233,5 +233,5 @@
     "/blog/white-label-coaching-app-development-cost-india",
     "/blog/switch-coaching-apps-without-losing-students"
   ],
-  "cover_v": "20261204"
+  "cover_v": "20261224"
 }

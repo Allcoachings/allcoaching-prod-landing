@@ -363,7 +363,7 @@
    ]
   },
   {
-   "name": "connect-yours",
+   "name": "connect-yours-2",
    "h": 432,
    "glows": [
     [
@@ -376,16 +376,17 @@
    "layers": [
     {
      "type": "window",
-     "src": "studio/payments-get-paid",
+     "src": "studio/razorpay-how-it-works",
      "crop": [
-      440,
-      40,
-      680,
-      410
+      0,
+      0,
+      960,
+      470
      ],
+     "basis": 960,
      "x": 22,
      "y": 24,
-     "w": 420
+     "w": 480
     },
     {
      "type": "window",
@@ -404,9 +405,9 @@
     },
     {
      "type": "pill",
-     "text": "Each sale to your own bank",
-     "x": 396,
-     "y": 64,
+     "text": "Into your own Razorpay",
+     "x": 404,
+     "y": 48,
      "tone": "blue",
      "icon": "check",
      "z": 3
