@@ -1,10 +1,10 @@
-/* /landing/new-year: funnel events, the buy bar and the feature carousel. */
+/* /landing/new-year and /landing/free-trial: funnel events, the buy bar and the feature carousel. */
 (function () {
   'use strict';
-  var d = document, PAGE = 'lp_new_year_27', dl = window.dataLayer = window.dataLayer || [];
+  var d = document, CFG = window.AC_CHECKOUT || {}, PAGE = CFG.page || 'lp_new_year_27', dl = window.dataLayer = window.dataLayer || [];
   var $ = function (s) { return d.querySelector(s); };
   function push(ev, x) {
-    var o = { event: ev, event_id: 'ob.' + Date.now().toString(36) + '.' + Math.random().toString(36).slice(2, 10), page: PAGE, page_variant: 'v7', currency: 'INR' };
+    var o = { event: ev, event_id: 'ob.' + Date.now().toString(36) + '.' + Math.random().toString(36).slice(2, 10), page: PAGE, page_variant: CFG.lp || 'v7', currency: 'INR' };
     for (var k in x) o[k] = x[k];
     dl.push(o);
   }
@@ -146,5 +146,6 @@
     new IntersectionObserver(function (e) { seenYr = e[e.length - 1].isIntersecting; }).observe(b);
     requestAnimationFrame(paint);
   }
+  if (!$('.yr b')) return;
   if (d.fonts && d.fonts.ready) d.fonts.ready.then(year); else year();
 })();
