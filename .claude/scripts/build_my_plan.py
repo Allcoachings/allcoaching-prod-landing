@@ -104,7 +104,7 @@ ld = [
  {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': 'https://allcoaching.in/'}, {'@type': 'ListItem', 'position': 2, 'name': 'My plan', 'item': URL}]},
 ]
 p = F.shell_page('Which AllCoaching Plan Fits My Coaching? Get My Answer', 'Tell us what you teach, your students and your fees. See the AllCoaching plan that fits, its yearly cost, your first steps and when it is not for you.',
-                 'which LMS plan for my coaching, coaching app plan, LMS cost calculator for teachers India, AllCoaching plan finder', URL, 'https://allcoaching.in/assets/x/tour-poster.webp', 'The AllCoaching studio', F.jsonld(ld), main)
+                 'which LMS plan for my coaching, coaching app plan, LMS cost calculator for teachers India, AllCoaching plan finder', URL, 'https://allcoaching.in/assets/x/tour-poster.webp?v=20261224', 'The AllCoaching studio', F.jsonld(ld), main)
 p = p.replace('</head>', STYLE + '\n</head>', 1).replace('/vs/index.md', '/my-plan.md')
 i = p.rindex('</body>'); p = p[:i] + JS + '\n' + p[i:]
 open('my-plan.html', 'w', encoding='utf-8', newline='').write(p)

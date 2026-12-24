@@ -138,7 +138,7 @@ If your annual revenue is under ₹20 lakh and you're not GST-registered, items 
 
 [AllCoaching](https://allcoaching.in) is not a payment gateway. It is an academy platform with UPI and card checkout built in through Razorpay, so you do not integrate a gateway yourself. Here is what that does and does not cover — honestly:
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Included · Checkout
 

@@ -25,7 +25,7 @@
  "category": "Monetization Guide",
  "date_published": "2026-06-09",
  "date_modified": "2026-12-05",
- "cover_alt": "Telegram Channel Se Paid App Par Kaise Jaayein: cover with the AllCoaching studio course content tab and a student app screen",
+ "cover_alt": "Telegram Channel Se Paid App Par Kaise Jaayein: cover with the AllCoaching studio PDF watermark preview and a student app screen",
  "audience": "Indian educators, tutors and coaching institute owners",
  "author_note": "This guide is written from AllCoaching's side: plan prices are checked against the studio plan screen, and outside figures are linked to their source.",
  "intro": [
@@ -88,7 +88,7 @@
    "id": "ch8",
    "h2": "App par naye students kaha se aayenge?",
    "toc": "Discovery, naye students kaha se aayenge?",
-   "html": "<p>Shift ke baad har teacher ka asli dar yeh hota hai: \"App par to sirf woh log aayenge jo already mere Telegram members hain, naye students kaise milenge?\" Yeh valid concern hai. Ek isolated personal app ki sabse badi kamzori yahi hai, usme apni koi discovery nahi hoti. Yahi reason hai ki <a href=\"https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue\">India ki app fatigue</a> itni real hai: bahut saare alag-alag personal apps, par koi shared discovery nahi.</p>\n<figure class=\"v3-fig\">\n<img alt=\"AllCoaching studio integrations page: connected tools such as YouTube, Zoom and a custom domain, and others to connect\" decoding=\"async\" height=\"800\" loading=\"lazy\" src=\"/assets/blog/_library/integrations.webp\" width=\"1220\"/>\n<figcaption>Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.</figcaption>\n</figure>\n<p>AllCoaching me iska ek chhota supporting answer marketplace listing hai: aapki academy AllCoaching marketplace app par bhi list hoti hai, aur exam, subject ya language search karne wale students ko aapki listing dikh sakti hai. Yeh ek extra channel hai, students ki guarantee nahi; growth phir bhi aapke Telegram, YouTube, WhatsApp aur referrals se hi aati hai. Pehla paid funnel banane ke liye <a href=\"https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series\">PDF notes aur test series bechne ka best platform</a> bhi ek accha starting point hai.</p>"
+   "html": "<p>Shift ke baad har teacher ka asli dar yeh hota hai: \"App par to sirf woh log aayenge jo already mere Telegram members hain, naye students kaise milenge?\" Yeh valid concern hai. Ek isolated personal app ki sabse badi kamzori yahi hai, usme apni koi discovery nahi hoti. Yahi reason hai ki <a href=\"https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue\">India ki app fatigue</a> itni real hai: bahut saare alag-alag personal apps, par koi shared discovery nahi.</p>\n<figure class=\"v3-fig\">\n<img alt=\"AllCoaching studio integrations page: connected tools such as YouTube, Zoom and a custom domain, and others to connect\" decoding=\"async\" height=\"800\" loading=\"lazy\" src=\"/assets/blog/_library/integrations.webp?v=20261224\" width=\"1220\"/>\n<figcaption>Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.</figcaption>\n</figure>\n<p>AllCoaching me iska ek chhota supporting answer marketplace listing hai: aapki academy AllCoaching marketplace app par bhi list hoti hai, aur exam, subject ya language search karne wale students ko aapki listing dikh sakti hai. Yeh ek extra channel hai, students ki guarantee nahi; growth phir bhi aapke Telegram, YouTube, WhatsApp aur referrals se hi aati hai. Pehla paid funnel banane ke liye <a href=\"https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series\">PDF notes aur test series bechne ka best platform</a> bhi ek accha starting point hai.</p>"
   },
   {
    "id": "conclusion",
@@ -278,5 +278,5 @@
    ]
   ]
  },
- "cover_v": "20261204"
+ "cover_v": "20261224"
 }

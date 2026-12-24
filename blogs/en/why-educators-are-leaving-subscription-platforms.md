@@ -219,7 +219,7 @@ For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs
 
 The table adds each published plan price to its published fee on sales at five sales levels, and picks the lowest-cost plan each time. This is where the two models really differ.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Exly |
 | --- | --- | --- | --- | --- |

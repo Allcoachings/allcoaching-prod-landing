@@ -129,7 +129,7 @@ def constellation(pages):
 BRAND_TABS = [
     ('Website and domain', 'Your own web address.', 'Start on a free .allcoaching.in address, then connect a domain you buy from any registrar, like youracademy.in. Connecting is free on every plan.',
      ['Your own domain, registered in your name', 'Course pages and checkout built for you', 'Drag-and-drop page builder for your own pages'],
-     '/assets/x/f/academy-website-2.webp', 'An academy website built on AllCoaching showing its courses page', 'youracademy.in'),
+     '/assets/x/f/academy-website-2.webp?v=20261224', 'An academy website built on AllCoaching showing its courses page', 'youracademy.in'),
     ('Your own app', 'Your icon on their phone.', 'Publish your own Android app from your Google Play Console account. Your own iOS app comes with Growth and Pro, after 30 days on the plan.',
      ['Your app name, icon and colours', 'Published on your own store account', 'Courses, tests and live classes inside'],
      '/assets/x/f/mobile-app-3.webp', 'Three phone screens of an academy app: courses, a course page and test series', 'Your app'),
@@ -141,7 +141,7 @@ BRAND_TABS = [
      '/assets/x/f/academy-website-3.webp', 'Video watermark settings with a logo placed in the video frame', 'studio.allcoaching.in'),
     ('Theme and pages', 'Your look, your pages.', 'The Classic theme is free on every plan and fully customizable, with ready-made landing pages. Premium themes are ₹10,000 each, one-time.',
      ['Classic theme free on every plan', 'Ready-made landing pages', 'Blog for Google, up to 300 posts'],
-     '/assets/x/a-home.webp', 'The home page of an academy website in the Classic theme', 'youracademy.in'),
+     '/assets/x/a-home.webp?v=20261224', 'The home page of an academy website in the Classic theme', 'youracademy.in'),
 ]
 
 
@@ -157,8 +157,8 @@ def branding():
   <div class="jr-in">
     <div class="jr-bh">
       <div class="jr-duo" role="img" aria-label="Your academy website on your own domain, and the same academy as your own app on a phone">
-        <div class="jr-screen"><div class="jr-bar"><s></s><s></s><s></s><em>youracademy.in</em></div><img src="/assets/x/a-home.webp" alt="" width="1600" height="900"/></div>
-        <div class="jr-ph">{F.PHONE.replace('IMG', '/assets/x/m-home.webp').replace('ALT', 'The academy app on a phone')}</div>
+        <div class="jr-screen"><div class="jr-bar"><s></s><s></s><s></s><em>youracademy.in</em></div><img src="/assets/x/a-home.webp?v=20261224" alt="" width="1600" height="900"/></div>
+        <div class="jr-ph">{F.PHONE.replace('IMG', '/assets/x/m-home.webp?v=20261224').replace('ALT', 'The academy app on a phone')}</div>
         <span class="jr-tag t1"><b>1</b>Your website</span><span class="jr-tag t2"><b>2</b>Your app</span>
       </div>
       <span class="jr-chn">Before step 01 · what "own branding" means</span>
@@ -222,7 +222,7 @@ def build(pages):
     <p class="xlead" style="font-size:14px;color:rgba(255,255,255,.52)">Yearly plans from ₹6,999 · Monthly plans with 0% commission · Prices exclude GST</p>
   </div>
 </section>'''
-    main = hero + '\n' + open('assets/x/journey-build.html', encoding='utf-8').read().strip().replace('<!--PHONE-->', F.PHONE.replace('IMG', '/assets/x/m-home.webp').replace('ALT', 'The real academy app on a phone').replace(' loading="lazy"', '')) + '\n' + branding() + '\n<div class="jr-body"><nav class="jr-idx" aria-label="Stages">' + side + '</nav>\n' + '\n'.join(chapters) + '\n</div>\n' + final
+    main = hero + '\n' + open('assets/x/journey-build.html', encoding='utf-8').read().strip().replace('<!--PHONE-->', F.PHONE.replace('IMG', '/assets/x/m-home.webp?v=20261224').replace('ALT', 'The real academy app on a phone').replace(' loading="lazy"', '')) + '\n' + branding() + '\n<div class="jr-body"><nav class="jr-idx" aria-label="Stages">' + side + '</nav>\n' + '\n'.join(chapters) + '\n</div>\n' + final
     ld = F.jsonld([
         {'@context': 'https://schema.org', '@type': 'WebPage', '@id': URL + '#page', 'name': TITLE, 'description': DESC, 'url': URL, 'inLanguage': 'en-IN',
          'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website'}, 'dateModified': F.TODAY, 'about': {'@type': 'SoftwareApplication', '@id': SITE + '/#studio'}},

@@ -122,7 +122,7 @@ for i, (t, s, ic) in enumerate(calls):
     b += text(920, y + 78, s, 15, MUTED)
 b += f'<g filter="url(#sh)"><rect x="90" y="760" width="740" height="120" rx="24" fill="{NAVY_TILE}"/></g>'
 b += eyebrow(122, 806, 'Every plan', '#9FB0FF')
-b += text(122, 846, 'Unlimited live classes · unlimited videos via YouTube', 22, '#fff', 700, font=F_HEAD, ls=-0.4)
+b += text(122, 846, 'Unlimited videos and live classes via YouTube', 22, '#fff', 700, font=F_HEAD, ls=-0.4)
 b += signature(W, H)
 save('studio-build', svg(W, H, b, 'The AllCoaching studio used to create an online academy without code: courses, live classes, own branding and transactions in one login'))
 

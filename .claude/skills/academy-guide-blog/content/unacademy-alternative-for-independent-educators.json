@@ -21,7 +21,7 @@
  "category": "Compare",
  "date_published": "2026-06-10",
  "date_modified": "2026-12-05",
- "cover_alt": "Unacademy Alternative for Educators: cover with the AllCoaching studio test editor rules and a student app screen",
+ "cover_alt": "Unacademy Alternative for Educators: cover with the AllCoaching studio test ranks and a student app screen",
  "audience": "Independent educators in India who teach, or plan to teach, on large edtech platforms and are considering their own academy",
  "intro": [
   "<strong>The Unacademy alternative for an independent educator is an academy of your own: your website on your own domain and your own Android app (iOS app on Growth and Pro, after 30 days), where you set the price and keep the student list, built by you and, if your contract allows, run alongside your platform teaching.</strong> Unacademy describes itself as \"India's largest online learning platform\". For an educator it is a place to teach, not a tool you buy, so the honest comparison is between staying, building your own, or doing both. AllCoaching is one way to build that academy.",
@@ -231,5 +231,5 @@
   "/blogs/en/is-it-better-to-build-own-app-or-join-marketplace",
   "/blog/switch-coaching-apps-without-losing-students"
  ],
- "cover_v": "20261204"
+ "cover_v": "20261224"
 }

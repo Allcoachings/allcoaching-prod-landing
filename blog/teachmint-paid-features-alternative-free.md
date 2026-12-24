@@ -228,7 +228,7 @@ For our plan-by-plan page against Teachmint, see [AllCoaching vs Teachmint](http
 
 We cannot table Teachmint, because it lists no price. The table shows what the options with published prices cost at five sales levels, taking the lowest-cost plan each time.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Learnyst | Classplus |
 | --- | --- | --- | --- | --- |

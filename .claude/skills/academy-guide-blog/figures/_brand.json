@@ -1,0 +1,61 @@
+{
+ "slug": "_covers",
+ "figures": [
+  {
+   "name": "academy-features",
+   "slug": "seo-for-online-academy-beginners-guide",
+   "h": 500,
+   "bg": "dark",
+   "hue": "blue",
+   "layers": [
+    {
+     "type": "window",
+     "src": "studio/home-cards",
+     "crop": [
+      0,
+      0,
+      1200,
+      712
+     ],
+     "basis": 1200,
+     "x": 28,
+     "y": 30,
+     "w": 560,
+     "url": "studio.allcoaching.in"
+    },
+    {
+     "type": "phone",
+     "src": "student/home-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 250,
+     "y": 196,
+     "w": 158,
+     "z": 3
+    },
+    {
+     "type": "phone",
+     "src": "student/video-player-m",
+     "crop": [
+      0,
+      760
+     ],
+     "x": 424,
+     "y": 168,
+     "w": 158,
+     "z": 4
+    },
+    {
+     "type": "pill",
+     "text": "One login for everything",
+     "x": 26,
+     "y": 446,
+     "tone": "white",
+     "icon": "check"
+    }
+   ]
+  }
+ ]
+}

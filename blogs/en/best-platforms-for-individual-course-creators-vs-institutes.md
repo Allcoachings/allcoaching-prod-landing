@@ -287,7 +287,7 @@ For a deeper look at institute software, see [best LMS for coaching institutes i
 
 Solo platforms tend to charge little upfront and take a share of sales; institute platforms tend to charge a larger flat price. The table adds each published price to its published fee at five sales levels.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Classplus | Edmingle |
 | --- | --- | --- | --- | --- |

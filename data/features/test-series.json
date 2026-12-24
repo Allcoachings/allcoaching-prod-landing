@@ -86,7 +86,7 @@
     "Auto-submit when the timer reaches zero"
    ],
    "img": "/assets/x/f/test-series-4.webp",
-   "alt": "A mock test question in the student view with four options, marks for a right and wrong answer and the topic, sample data",
+   "alt": "A mock test open on a laptop and a phone: the question with four options, the timer and the question palette, sample data",
    "phone": "/assets/x/f/test-series-phone.webp",
    "phone_alt": "The question palette on a phone: answered, marked, skipped and not visited questions, sample data"
   },

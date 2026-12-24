@@ -132,7 +132,7 @@ The other common setup is no website at all: fees on WhatsApp, notes in Drive, a
 
 **A developer gives you custom software on their timeline and your budget; a no-code academy gives you a working academy tonight for a published yearly price, with you making every change yourself.** For one educator selling courses, no-code is usually the faster and more predictable route.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | What changes | Hire a developer | No-code academy (AllCoaching) |
 | --- | --- | --- |

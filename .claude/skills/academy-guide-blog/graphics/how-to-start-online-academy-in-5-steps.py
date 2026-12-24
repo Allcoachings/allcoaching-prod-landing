@@ -135,7 +135,7 @@ for i, (t, s, ic) in enumerate(calls):
     b += text(920, y + 78, s, 16, MUTED)
 b += f'<g filter="url(#sh)"><rect x="90" y="760" width="740" height="120" rx="24" fill="{NAVY_TILE}"/></g>'
 b += eyebrow(122, 806, 'Every plan', '#9FB0FF')
-b += text(122, 846, 'Unlimited videos via YouTube · unlimited live classes', 22, '#fff', 700, font=F_HEAD, ls=-0.4)
+b += text(122, 846, 'Unlimited videos and live classes via YouTube', 22, '#fff', 700, font=F_HEAD, ls=-0.4)
 b += signature(W, H)
 save('studio-upload', svg(W, H, b, 'Uploading the first course in the AllCoaching studio: create a course, add YouTube videos, PDFs and tests, mark a free demo lesson and publish'))
 
@@ -178,7 +178,7 @@ b += lines(62, 150, ['Four things, none of which need you.'], 22)
 flow = [('Student taps Buy', 'On your site or app', 'phone'),
         ('Pays by UPI or card', 'Google Pay, PhonePe, cards', 'card'),
         ('Access opens', 'Course unlocks itself', 'shield'),
-        ('Payout to your bank', 'Automatic via Razorpay', 'home')]
+        ('Into your Razorpay', 'Automatic via Razorpay', 'home')]
 for i, (t, s, ic) in enumerate(flow):
     x = 60 + i * 280
     b += white_panel(x, 210, 260, 300, 26)
@@ -195,7 +195,7 @@ for i, t in enumerate(['Check payment screenshots on WhatsApp', 'Add students to
     b += check_row(182, 656 + i * 40, t, 20, ok=False)
 b += text(60, H - 28, 'Gateway charges apply per transaction. Logos belong to their owners.', 16, MUTED)
 b += signature(W, H)
-save('payment-flow', svg(W, H, b, 'Online academy payment flow: student taps buy, pays by UPI or card, course access opens and the payout reaches the educator through Razorpay'))
+save('payment-flow', svg(W, H, b, 'Online academy payment flow: student taps buy, pays by UPI or card, course access opens and the money goes into the educator’s own Razorpay'))
 
 # 9. launch checklist ----------------------------------------------------------------------------
 W, H = 1220, 940

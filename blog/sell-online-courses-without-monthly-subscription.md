@@ -111,7 +111,7 @@ AllCoaching's monthly and yearly plans differ in more than billing. The monthly 
 
 The yearly cost of a course platform is its plan price plus its fee on sales, so the platform that costs least depends on how much you sell. The table works this out for six sales levels using published prices.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (lowest-cost plan) | Exly Starter (10%) | Learnyst Launcher (₹27,000 + 10%) | TagMango Pro (₹5,000/mo + 5.5%) | Learnyst Professional, monthly (0%) |
 | --- | --- | --- | --- | --- | --- |

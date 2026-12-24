@@ -87,7 +87,7 @@ The table below runs the same formula for three illustrative prices and three ba
 | ₹2,999 | ₹1,23,697 of ₹1,49,950 sales · Starter yearly | ₹5,31,178 of ₹5,99,800 sales · Starter monthly | ₹14,12,884 of ₹14,99,500 sales · Starter monthly |
 | ₹7,999 | ₹3,46,616 of ₹3,99,950 sales · Growth yearly | ₹15,11,178 of ₹15,99,800 sales · Starter monthly | ₹38,62,884 of ₹39,99,500 sales · Starter monthly |
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 Two things stand out: 200 students at ₹999 bring in more than 50 at ₹2,999, and the fixed plan cost matters most at small numbers. Your plan choice also changes with sales. Before GST, yearly Starter (₹6,999 + 10%) costs least below about ₹2.4 lakh of yearly sales, yearly Growth (₹12,999 + 7.5%) up to about ₹4.7 lakh, and above that a monthly plan at 0% commission (Starter ₹3,999 a month) costs least, and every sale is 100% yours. With 18% GST on the plan counted, as in this table, the move to monthly comes a little later. Pro (₹7,999 a month) is also 0% commission and adds 4K video and more storage. No plan has a sales limit. The [pricing page](https://allcoaching.in/pricing) lists each plan.
 

@@ -70,7 +70,7 @@ The role cards list courses, videos, PDFs, tests, community posts and analytics.
 
 **Four things stay with the Owner account and nobody else: your plan, your billing, your payouts and the right to add or remove people. There is one Owner per studio.** The Add a person screen says it in one line: neither role can see billing or payouts, or add people.
 
-The Payout screen in Settings, which only the Owner can open; amounts are sample figures. Studio preview · sample data
+Plan, billing, payouts and people stay with the Owner; amounts are sample figures. Studio preview · sample data
 
 - **Plan:** which plan the institute is on, and changing it.
 - **Billing:** what you pay AllCoaching and the invoices for it.

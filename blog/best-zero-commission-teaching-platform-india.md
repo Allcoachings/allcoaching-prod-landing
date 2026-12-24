@@ -240,7 +240,7 @@ Indian educators selling above about ₹4 lakh a year who want 0% with their own
 
 **WordPress plugins.** Tutor LMS (free core, Pro from $199 a year) and LearnDash (bundles from $350) state no fee on sales, but hosting, payment gateway and upkeep are yours to arrange.[9][10] See [cloud LMS vs self-hosted](https://allcoaching.in/blogs/en/cloud-lms-vs-self-hosted-for-coaching).
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 ## Zero-commission platforms side by side
 

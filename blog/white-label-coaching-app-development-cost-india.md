@@ -186,7 +186,7 @@ The year-one formula
 
 Here is the same formula for an illustrative academy selling ₹10 lakh of courses in a year on each AllCoaching plan, counting only the plan price and platform fee, before GST. Monthly billing is counted for 12 months. There is no setup fee, and the website and Android app are included on every plan.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Plan | Plan price | Platform fee on ₹10 lakh | Year one (before GST) |
 | --- | --- | --- | --- |

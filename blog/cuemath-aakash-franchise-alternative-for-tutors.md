@@ -193,7 +193,7 @@ For a plan-by-plan view of one app builder, see [AllCoaching vs Classplus](https
 
 We cannot put a franchise on this table, because neither Aakash nor Cuemath publishes current franchise costs. Use the fees in your own agreement as your comparison line. The table compares the platforms that do publish prices.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst |
 | --- | --- | --- | --- |

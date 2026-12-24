@@ -1,0 +1,1229 @@
+{
+"slug": "_covers",
+"figures": [
+{
+"name": "academy-website-1",
+"out": "assets/x/g/academy-website-1",
+"w": 800,
+"h": 500,
+"hue": "blue",
+"layers": [
+{
+"type": "window",
+"src": "f/academy-website-1",
+"crop": [
+0,
+40,
+1600,
+960
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "academy-website-2",
+"out": "assets/x/g/academy-website-2",
+"w": 800,
+"h": 450,
+"hue": "free",
+"layers": [
+{
+"type": "window",
+"src": "site/courses-d",
+"crop": [
+230,
+90,
+1130,
+700
+],
+"basis": 1600,
+"x": 34,
+"y": 30,
+"w": 610,
+"url": "youracademy.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 596,
+"y": 74,
+"w": 170,
+"z": 3
+}
+]
+},
+{
+"name": "academy-website-3",
+"out": "assets/x/g/academy-website-3",
+"w": 800,
+"h": 450,
+"hue": "video",
+"layers": [
+{
+"type": "window",
+"src": "f/academy-website-3",
+"crop": [
+0,
+0,
+1600,
+900
+],
+"basis": 1600,
+"x": 50,
+"y": 30,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "analytics-1",
+"out": "assets/x/g/analytics-1",
+"w": 800,
+"h": 450,
+"hue": "data",
+"layers": [
+{
+"type": "window",
+"src": "studio/analytics-overview",
+"crop": [
+282,
+530,
+1300,
+470
+],
+"basis": 1600,
+"x": 50,
+"y": 30,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "analytics-2",
+"out": "assets/x/g/analytics-2",
+"w": 800,
+"h": 450,
+"hue": "batch",
+"layers": [
+{
+"type": "window",
+"src": "studio/course-overview-insights",
+"crop": [
+286,
+380,
+1270,
+620
+],
+"basis": 1600,
+"x": 50,
+"y": 30,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "analytics-3",
+"out": "assets/x/g/analytics-3",
+"w": 800,
+"h": 450,
+"hue": "data",
+"layers": [
+{
+"type": "window",
+"src": "f/analytics-3",
+"crop": [
+0,
+0,
+1600,
+900
+],
+"basis": 1600,
+"x": 50,
+"y": 30,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "batches-1",
+"out": "assets/x/g/batches-1",
+"w": 800,
+"h": 500,
+"hue": "batch",
+"layers": [
+{
+"type": "window",
+"src": "f/batches-1",
+"crop": [
+284,
+30,
+1030,
+718
+],
+"basis": 1600,
+"x": 80,
+"y": 34,
+"w": 640,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "batches-2",
+"out": "assets/x/g/batches-2",
+"w": 800,
+"h": 450,
+"hue": "batch",
+"layers": [
+{
+"type": "window",
+"src": "studio/batches-attendance",
+"crop": [
+284,
+322,
+1280,
+650
+],
+"basis": 1600,
+"x": 50,
+"y": 30,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "batches-3",
+"out": "assets/x/g/batches-3",
+"w": 800,
+"h": 500,
+"hue": "team",
+"layers": [
+{
+"type": "window",
+"src": "f/batches-3",
+"crop": [
+330,
+270,
+940,
+420
+],
+"basis": 1600,
+"x": 80,
+"y": 70,
+"w": 640,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "community-1",
+"out": "assets/x/g/community-1",
+"w": 800,
+"h": 500,
+"hue": "live",
+"layers": [
+{
+"type": "window",
+"src": "f/community-1",
+"crop": [
+120,
+30,
+1360,
+867
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "community-2",
+"out": "assets/x/g/community-2",
+"w": 800,
+"h": 500,
+"hue": "blue",
+"layers": [
+{
+"type": "window",
+"src": "f/community-2",
+"crop": [
+120,
+60,
+1360,
+867
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "community-3",
+"out": "assets/x/g/community-3",
+"w": 800,
+"h": 500,
+"hue": "course",
+"layers": [
+{
+"type": "window",
+"src": "f/community-3",
+"crop": [
+120,
+20,
+1360,
+867
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "courses-1",
+"out": "assets/x/g/courses-1",
+"w": 800,
+"h": 450,
+"hue": "course",
+"layers": [
+{
+"type": "window",
+"src": "f/courses-1",
+"crop": [
+30,
+0,
+1500,
+857
+],
+"basis": 1600,
+"x": 50,
+"y": 30,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "courses-2",
+"out": "assets/x/g/courses-2",
+"w": 800,
+"h": 500,
+"hue": "video",
+"layers": [
+{
+"type": "window",
+"src": "f/courses-2",
+"crop": [
+170,
+20,
+1260,
+803
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "courses-3",
+"out": "assets/x/g/courses-3",
+"w": 800,
+"h": 450,
+"hue": "course",
+"layers": [
+{
+"type": "window",
+"src": "studio/course-curriculum",
+"crop": [
+282,
+296,
+1290,
+700
+],
+"basis": 1600,
+"x": 50,
+"y": 30,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "discount-codes-1",
+"out": "assets/x/g/discount-codes-1",
+"w": 800,
+"h": 500,
+"hue": "coupon",
+"layers": [
+{
+"type": "window",
+"src": "f/discount-codes-1",
+"crop": [
+0,
+0,
+1600,
+1000
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "discount-codes-2",
+"out": "assets/x/g/discount-codes-2",
+"w": 800,
+"h": 500,
+"hue": "tests",
+"layers": [
+{
+"type": "window",
+"src": "f/discount-codes-2",
+"crop": [
+0,
+0,
+1600,
+1000
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "discount-codes-3",
+"out": "assets/x/g/discount-codes-3",
+"w": 800,
+"h": 450,
+"hue": "coupon",
+"layers": [
+{
+"type": "window",
+"src": "studio/discounts-list",
+"crop": [
+284,
+80,
+1290,
+510
+],
+"basis": 1600,
+"x": 50,
+"y": 30,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "free-content-1",
+"out": "assets/x/g/free-content-1",
+"w": 800,
+"h": 450,
+"hue": "free",
+"layers": [
+{
+"type": "window",
+"src": "f/free-content-1",
+"crop": [
+0,
+20,
+1600,
+640
+],
+"basis": 1600,
+"x": 50,
+"y": 30,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "free-content-2",
+"out": "assets/x/g/free-content-2",
+"w": 800,
+"h": 500,
+"hue": "free",
+"layers": [
+{
+"type": "window",
+"src": "f/free-content-2",
+"crop": [
+330,
+20,
+950,
+662
+],
+"basis": 1600,
+"x": 80,
+"y": 34,
+"w": 640,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "free-content-3",
+"out": "assets/x/g/free-content-3",
+"w": 800,
+"h": 500,
+"hue": "pay",
+"layers": [
+{
+"type": "window",
+"src": "f/free-content-3",
+"crop": [
+180,
+0,
+1240,
+790
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "youracademy.in"
+}
+]
+},
+{
+"name": "integrations-1",
+"out": "assets/x/g/integrations-1",
+"w": 800,
+"h": 500,
+"hue": "link",
+"layers": [
+{
+"type": "window",
+"src": "f/integrations-1",
+"crop": [
+0,
+60,
+1600,
+940
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "integrations-2",
+"out": "assets/x/g/integrations-2",
+"w": 800,
+"h": 500,
+"hue": "video",
+"layers": [
+{
+"type": "window",
+"src": "f/integrations-2",
+"crop": [
+0,
+0,
+1600,
+1000
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "integrations-3",
+"out": "assets/x/g/integrations-3",
+"w": 800,
+"h": 500,
+"hue": "coupon",
+"layers": [
+{
+"type": "window",
+"src": "f/integrations-3",
+"crop": [
+0,
+0,
+1600,
+960
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "live-classes-1",
+"out": "assets/x/g/live-classes-1",
+"w": 800,
+"h": 450,
+"hue": "live",
+"layers": [
+{
+"type": "window",
+"src": "f/live-classes-1",
+"crop": [
+0,
+0,
+1600,
+420
+],
+"basis": 1600,
+"x": 50,
+"y": 80,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "live-classes-2",
+"out": "assets/x/g/live-classes-2",
+"w": 800,
+"h": 450,
+"hue": "live",
+"layers": [
+{
+"type": "window",
+"src": "f/live-classes-2",
+"crop": [
+0,
+0,
+1600,
+620
+],
+"basis": 1600,
+"x": 50,
+"y": 50,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "live-classes-3",
+"out": "assets/x/g/live-classes-3",
+"w": 800,
+"h": 450,
+"hue": "video",
+"layers": [
+{
+"type": "window",
+"src": "f/live-classes-3",
+"crop": [
+0,
+0,
+1600,
+620
+],
+"basis": 1600,
+"x": 50,
+"y": 50,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "mobile-app-1",
+"out": "assets/x/g/mobile-app-1",
+"w": 800,
+"h": 500,
+"hue": "blue",
+"layers": [
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+428,
+90,
+700,
+558
+],
+"basis": 1600,
+"x": 34,
+"y": 34,
+"w": 560,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "panel",
+"src": "studio/app-build-steps",
+"crop": [
+1110,
+92,
+345,
+494
+],
+"x": 520,
+"y": 78,
+"w": 240,
+"z": 3
+}
+]
+},
+{
+"name": "mobile-app-2",
+"out": "assets/x/g/mobile-app-2",
+"w": 800,
+"h": 450,
+"hue": "free",
+"layers": [
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+376,
+372,
+724,
+440
+],
+"basis": 1600,
+"x": 80,
+"y": 30,
+"w": 640,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "mobile-app-3",
+"out": "assets/x/g/mobile-app-3",
+"w": 800,
+"h": 500,
+"hue": "course",
+"layers": [
+{
+"type": "phone",
+"src": "student/courses-m",
+"crop": [
+0,
+760
+],
+"x": 74,
+"y": 60,
+"w": 200,
+"z": 3
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 300,
+"y": 36,
+"w": 200,
+"z": 3
+},
+{
+"type": "phone",
+"src": "student/test-list-m",
+"crop": [
+0,
+760
+],
+"x": 526,
+"y": 60,
+"w": 200,
+"z": 3
+}
+]
+},
+{
+"name": "notes-pdfs-1",
+"out": "assets/x/g/notes-pdfs-1",
+"w": 800,
+"h": 450,
+"hue": "pdf",
+"layers": [
+{
+"type": "window",
+"src": "f/notes-pdfs-1",
+"crop": [
+0,
+0,
+1600,
+900
+],
+"basis": 1600,
+"x": 50,
+"y": 30,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "notes-pdfs-2",
+"out": "assets/x/g/notes-pdfs-2",
+"w": 800,
+"h": 500,
+"hue": "pdf",
+"layers": [
+{
+"type": "window",
+"src": "f/notes-pdfs-2",
+"crop": [
+0,
+40,
+1600,
+960
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "notes-pdfs-3",
+"out": "assets/x/g/notes-pdfs-3",
+"w": 800,
+"h": 500,
+"hue": "free",
+"layers": [
+{
+"type": "window",
+"src": "f/notes-pdfs-3",
+"crop": [
+0,
+0,
+1560,
+994
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "payments-1b",
+"out": "assets/x/g/payments-1b",
+"w": 800,
+"h": 500,
+"hue": "pay",
+"layers": [
+{
+"type": "window",
+"src": "f/payments-1b",
+"crop": [
+0,
+250,
+1600,
+480
+],
+"basis": 1600,
+"x": 50,
+"y": 96,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "payments-2",
+"out": "assets/x/g/payments-2",
+"w": 800,
+"h": 500,
+"hue": "pay",
+"layers": [
+{
+"type": "window",
+"src": "studio/transactions-detail",
+"crop": [
+290,
+66,
+830,
+524
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "payments-3",
+"out": "assets/x/g/payments-3",
+"w": 800,
+"h": 500,
+"hue": "free",
+"layers": [
+{
+"type": "window",
+"src": "studio/transactions-list",
+"crop": [
+282,
+62,
+1296,
+800
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "team-1",
+"out": "assets/x/g/team-1",
+"w": 800,
+"h": 450,
+"hue": "team",
+"layers": [
+{
+"type": "window",
+"src": "studio/team-roles",
+"crop": [
+450,
+392,
+1036,
+398
+],
+"basis": 1600,
+"x": 50,
+"y": 50,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "team-2",
+"out": "assets/x/g/team-2",
+"w": 800,
+"h": 500,
+"hue": "team",
+"layers": [
+{
+"type": "window",
+"src": "f/team-2",
+"crop": [
+345,
+0,
+910,
+655
+],
+"basis": 1600,
+"x": 90,
+"y": 34,
+"w": 620,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "team-3",
+"out": "assets/x/g/team-3",
+"w": 800,
+"h": 500,
+"hue": "batch",
+"layers": [
+{
+"type": "window",
+"src": "f/team-3",
+"crop": [
+330,
+290,
+940,
+420
+],
+"basis": 1600,
+"x": 80,
+"y": 70,
+"w": 640,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "test-series-1",
+"out": "assets/x/g/test-series-1",
+"w": 800,
+"h": 500,
+"hue": "tests",
+"layers": [
+{
+"type": "window",
+"src": "f/test-series-1",
+"crop": [
+60,
+20,
+1480,
+943
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "test-series-2",
+"out": "assets/x/g/test-series-2",
+"w": 800,
+"h": 500,
+"hue": "tests",
+"layers": [
+{
+"type": "window",
+"src": "f/test-series-2",
+"crop": [
+60,
+0,
+1480,
+943
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "test-series-3",
+"out": "assets/x/g/test-series-3",
+"w": 800,
+"h": 500,
+"hue": "course",
+"layers": [
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+330,
+130,
+992,
+632
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "test-series-4",
+"out": "assets/x/g/test-series-4",
+"w": 800,
+"h": 500,
+"hue": "blue",
+"layers": [
+{
+"type": "window",
+"src": "site/runner-d",
+"crop": [
+0,
+0,
+1600,
+1000
+],
+"basis": 1600,
+"x": 34,
+"y": 34,
+"w": 560,
+"url": "youracademy.in"
+},
+{
+"type": "phone",
+"src": "student/test-runner-m",
+"crop": [
+0,
+760
+],
+"x": 580,
+"y": 60,
+"w": 186,
+"z": 3
+}
+]
+},
+{
+"name": "test-series-5",
+"out": "assets/x/g/test-series-5",
+"w": 800,
+"h": 500,
+"hue": "data",
+"layers": [
+{
+"type": "window",
+"src": "site/analysis-d",
+"crop": [
+240,
+470,
+1120,
+530
+],
+"basis": 1600,
+"x": 50,
+"y": 34,
+"w": 700,
+"url": "youracademy.in"
+}
+]
+},
+{
+"name": "s-getpaid-2",
+"out": "assets/x/s-getpaid-2",
+"w": 800,
+"h": 450,
+"hue": "pay",
+"layers": [
+{
+"type": "window",
+"src": "studio/razorpay-how-it-works",
+"crop": [
+0,
+0,
+960,
+470
+],
+"basis": 960,
+"x": 40,
+"y": 32,
+"w": 720,
+"url": "studio.allcoaching.in"
+}
+]
+},
+{
+"name": "s-tests",
+"out": "assets/x/s-tests",
+"w": 800,
+"h": 450,
+"hue": "tests",
+"layers": [
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+330,
+150,
+660,
+500
+],
+"basis": 1600,
+"x": 36,
+"y": 34,
+"w": 560,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-result-m",
+"crop": [
+0,
+760
+],
+"x": 584,
+"y": 62,
+"w": 180,
+"z": 3
+}
+]
+},
+{
+"name": "tour-poster",
+"out": "assets/x/tour-poster",
+"w": 800,
+"h": 450,
+"hue": "blue",
+"bg": "dark",
+"layers": [
+{
+"type": "text",
+"html": "Your academy, <span class=bl>one click away.</span>",
+"x": 48,
+"y": 225,
+"size": 46,
+"weight": 700,
+"lh": 1.06,
+"ls": "-0.035em",
+"w": 300,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+620
+],
+"basis": 1200,
+"x": 372,
+"y": 54,
+"w": 450,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 596,
+"y": 130,
+"w": 170,
+"z": 3
+}
+]
+}
+]
+}

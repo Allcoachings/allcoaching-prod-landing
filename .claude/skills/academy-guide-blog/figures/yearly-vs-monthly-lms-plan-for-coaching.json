@@ -242,41 +242,28 @@
    "layers": [
     {
      "type": "window",
-     "src": "studio/payouts",
+     "src": "studio/razorpay-how-it-works",
      "crop": [
-      438,
-      545,
-      1039,
-      405
+      0,
+      0,
+      960,
+      470
      ],
-     "x": 22,
-     "y": 130,
-     "w": 500
-    },
-    {
-     "type": "window",
-     "src": "studio/payouts",
-     "crop": [
-      456,
-      192,
-      1020,
-      236
-     ],
-     "chrome": false,
-     "x": 150,
-     "y": 22,
-     "w": 438,
-     "z": 2
+     "basis": 960,
+     "x": 24,
+     "y": 30,
+     "w": 562
     },
     {
      "type": "pill",
-     "text": "Razorpay settlement, usually T+2",
-     "x": 330,
-     "y": 368,
+     "text": "Into your own Razorpay",
+     "x": 210,
+     "y": 364,
      "tone": "blue",
      "z": 3
     }
-   ]
+   ],
+   "hue": "pay"
   },
   {
    "name": "formula",
@@ -408,7 +395,7 @@
   },
   {
    "name": "plan-usage",
-   "h": 372,
+   "h": 300,
    "glows": [
     [
      55,
@@ -425,7 +412,7 @@
       455,
       172,
       560,
-      284
+      142
      ],
      "x": 22,
      "y": 26,
@@ -442,7 +429,7 @@
      ],
      "chrome": false,
      "x": 446,
-     "y": 70,
+     "y": 36,
      "w": 130,
      "z": 2
     },
@@ -457,7 +444,7 @@
      ],
      "chrome": false,
      "x": 124,
-     "y": 272,
+     "y": 186,
      "w": 148,
      "z": 2
     },
@@ -472,7 +459,7 @@
      ],
      "chrome": false,
      "x": 282,
-     "y": 272,
+     "y": 186,
      "w": 148,
      "z": 2
     },
@@ -487,7 +474,7 @@
      ],
      "chrome": false,
      "x": 440,
-     "y": 272,
+     "y": 186,
      "w": 148,
      "z": 2
     }
@@ -516,7 +503,7 @@
    ]
   },
   {
-   "name": "get-paid",
+   "name": "get-paid-2",
    "h": 338,
    "glows": [
     [
@@ -529,12 +516,12 @@
    "layers": [
     {
      "type": "window",
-     "src": "studio/payments-get-paid",
+     "src": "f/payments-1b",
      "crop": [
-      440,
-      40,
-      1050,
-      450
+      0,
+      250,
+      1600,
+      480
      ],
      "x": 22,
      "y": 30,

@@ -181,3 +181,9 @@ Owner asked to optimise the site fully for AI bots and agents. Added: Content-Si
 - After a plan change run `build_agent_data.py`, then `build_my_plan.py`.
 - /about-us redirects to /about, /contact-us to /contact.
 - Off-site work left with the owner: Capterra, G2, SourceForge, AlternativeTo, Crunchbase, named reviews, Bing Webmaster Tools.
+
+## 2026-12-24: every site image rebuilt in colour (owner)
+- "images jitane bhi old hai … new premium and aesthetic bana kr colorful dukhao" and "jitane bhi asets hai sab tum enhanced version dikaho kyoki user ka trust and buy persona wahi se banta hai".
+- Blog covers, post figures, older infographics, the sign-up band, /features images, homepage and /start screens, header photos and the tour poster now use current studio and student screens on colourful washes. Old CDN covers point to the new local covers.
+- Payment images show the educator's own Razorpay only. The old mock dashboard ("Welcome back, Anika") is retired; do not use it again.
+- Showcase academies' screenshots were left as they are.

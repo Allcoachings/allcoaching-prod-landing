@@ -211,7 +211,7 @@ For the Kajabi side in more depth, see our [Kajabi alternative in India](https:/
 
 A commission matters more than the headline price once sales grow. The table adds each published plan price to its published commission at five sales levels and picks the lowest-cost plan each time. Exly is shown twice: as listed, and with its mobile app add-on, because AllCoaching includes your own app on every plan.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Exly + app | TagMango |
 | --- | --- | --- | --- | --- |

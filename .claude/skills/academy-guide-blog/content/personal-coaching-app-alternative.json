@@ -22,7 +22,7 @@
  "date_published": "2026-09-02",
  "date_modified": "2026-12-05",
  "checked": "24 Oct 2026",
- "cover_alt": "Personal Coaching App Alternative: cover with the AllCoaching studio app page and a student app screen",
+ "cover_alt": "Personal Coaching App Alternative: cover with the AllCoaching studio Home cards and a student app screen",
  "audience": "Independent educators and coaching institute owners in India deciding how to get their own coaching app",
  "intro": [
   "<strong>There are four ways to give your students an app of your own: have an agency build a custom app, use an app-builder platform, use an all-in-one academy platform that includes your app and website, or run on WhatsApp and Telegram without an app.</strong> They differ most in what you pay before you earn, who can change the app after launch, and whether payments, live classes and tests come built in. For most solo educators and small institutes, the all-in-one route, where AllCoaching sits, costs least before you earn.",
@@ -249,5 +249,5 @@
   "/blogs/en/is-it-better-to-build-own-app-or-join-marketplace",
   "/blog/switch-coaching-apps-without-losing-students"
  ],
- "cover_v": "20261204"
+ "cover_v": "20261224"
 }

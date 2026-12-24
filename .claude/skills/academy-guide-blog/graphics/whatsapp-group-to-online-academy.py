@@ -132,7 +132,7 @@ b += white_panel(640, 480, 520, 300, 26)
 b += eyebrow(670, 524, 'What you do instead')
 for i, t in enumerate(['Teach the class', 'Answer doubts', 'Plan the next module']):
     b += check_row(674, 584 + i * 60, t, 21)
-b += text(670, 760, 'Payouts reach your bank through Razorpay.', 17, MUTED)
+b += text(670, 760, 'Payments go into your own Razorpay.', 17, MUTED)
 b += text(60, H - 28, 'Illustrative.', 16, MUTED)
 b += signature(W, H)
 save('fee-collection', svg(W, H, b, 'Collecting coaching fees online: six manual steps with UPI screenshots on WhatsApp versus a two-step UPI or card checkout that opens course access automatically', ('split', 610)))

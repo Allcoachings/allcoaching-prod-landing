@@ -17,8 +17,54 @@ Layer types (all x / y / w in css px of the canvas):
   html    raw html at x,y (for one-off illustration pieces).
 Figure keys: name, h, bg light|dark|white|blue, glow [x%,y%] optional.
 No headline goes inside an in-article image: the caption carries it.
+
+Colour (owner, 2026-12-24): every figure sits on a colourful wash in the hue the
+studio's own Home cards use for that feature (HUES below). The hue is picked from
+the first screen in the figure; set "hue" on a figure to choose another. Dull
+sample thumbnails inside studio screenshots are swapped for the colourful sample
+course covers in assets/x/shots/covers/ (PATCH below).
+Extra layer type: panel, a borderless floating crop of one card (src, crop, w).
 """
 import json, os, shutil, subprocess, sys, tempfile, html as H
+
+# The studio's own card colours (ArtTile.tsx / studio Home cards): (hue, partner hue)
+HUES = {'blue': ('#2B44FF', '#22C3F5'), 'course': ('#7C3AED', '#EC4899'), 'video': ('#E11D48', '#FB923C'),
+        'pdf': ('#0891B2', '#34D399'), 'tests': ('#EA7A0B', '#FACC15'), 'live': ('#E5383B', '#F472B6'),
+        'free': ('#0D9488', '#84CC16'), 'pay': ('#16A34A', '#22D3EE'), 'coupon': ('#EA580C', '#FACC15'),
+        'batch': ('#0EA5E9', '#818CF8'), 'data': ('#9333EA', '#38BDF8'), 'link': ('#4F46E5', '#F472B6'),
+        'team': ('#7C3AED', '#38BDF8')}
+HUE_OF = [('test', 'tests'), ('pdf', 'pdf'), ('video', 'video'), ('live', 'live'), ('batch', 'batch'), ('discount', 'coupon'),
+          ('transaction', 'pay'), ('pay', 'pay'), ('billing', 'pay'), ('plan', 'link'), ('storage', 'video'), ('team', 'team'),
+          ('analytics-sales', 'pay'), ('analytics', 'data'), ('overview-insights', 'data'), ('domain', 'blue'), ('app-', 'blue'),
+          ('integrations', 'link'), ('dashboard', 'blue'), ('course-doubts', 'live'), ('course-reviews', 'tests'),
+          ('students', 'batch'), ('student-detail', 'batch'), ('pricing', 'pay'), ('course', 'course'), ('library', 'course'), ('home', 'blue')]
+_hd = ('ssc', 282, 57, 138, 78)
+_vid = [('maths', 332, 237 + round(i * 58.1), 73, 43) for i in range(6)] + [('physics', 332, 237 + round(i * 58.1), 73, 43) for i in range(6, 9)] \
+    + [('english', 332, 237 + round(i * 58.1), 73, 43) for i in range(9, 11)] + [('maths', 332, 237 + round(11 * 58.1), 73, 43)]
+PATCH = {'studio/' + k: [_hd] for k in ('course-overview-insights', 'course-reviews', 'course-doubts', 'course-students-list', 'course-student-detail')}
+PATCH['studio/course-curriculum'] = [_hd] + [('maths', 377, 525 + round(i * 77.6), 93, 53) for i in range(3)]
+PATCH['studio/course-settings-pricing'] = [_hd, ('ssc', 968, 535, 289, 162)]
+PATCH['studio/courses-list'] = [('ssc', 306, 268, 283, 159), ('physics', 619, 268, 283, 159), ('english', 932, 268, 283, 159), ('maths', 1245, 268, 283, 159), ('polity', 306, 614, 283, 159)]
+PATCH['studio/live-classes'] = [('maths', 300, 211, 295, 167), ('physics', 613, 211, 295, 167), ('ssc', 926, 211, 295, 167), ('english', 1239, 211, 295, 167),
+                                ('ssc', 300, 492, 295, 167), ('polity', 613, 492, 295, 167)]
+PATCH['studio/videos-library'] = _vid
+PATCH['studio/live-new-class'] = [('#fff', 800, 484, 132, 38)]  # the sample account's plan and hours left: never shown
+
+
+def rgba(h, a):
+    return f'rgba({int(h[1:3], 16)},{int(h[3:5], 16)},{int(h[5:7], 16)},{a})'
+
+
+def hue_for(fig):
+    if fig.get('hue'):
+        return HUES[fig['hue']]
+    for L in fig['layers']:
+        if L.get('src'):
+            for k, v in HUE_OF:
+                if k in L['src'].split('/')[-1]:
+                    return HUES[v]
+    return HUES['blue']
+
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..'))
 FONTS = ('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1'
@@ -77,6 +123,7 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;c
 .pill .c{width:16px;height:16px;border-radius:50%;background:#2B44FF;display:grid;place-items:center}
 .pill.blue .c{background:#fff}
 .pill .c svg{width:9px;height:9px}
+.pan{border-radius:14px;overflow:hidden;background:#fff;border:3px solid #fff;box-shadow:0 0 0 1px rgba(21,21,21,.05),0 18px 40px -12px rgba(21,21,21,.35)}
 .card{border-radius:16px;background:#fff;border:1px solid #E7E8EE;box-shadow:0 1px 2px rgba(21,21,21,.04),0 14px 34px -14px rgba(21,21,21,.16)}
 .card.dark{background:#1F1F22;border-color:rgba(255,255,255,.08);color:#fff}
 .card.blue{background:#2B44FF;border-color:#2B44FF;color:#fff}
@@ -85,7 +132,7 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;c
 .ey{font:500 9.5px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#6B7080}
 .bg-dark .ey{color:rgba(255,255,255,.55)}
 b.bl,.bl{color:#2B44FF}
-.bg-dark .bl{color:#7C8CFF}
+.bg-dark .bl{color:var(--tint)}
 """
 
 CHECK = '<svg viewBox="0 0 10 10"><path d="M2 5.2l2 2L8 3" fill="none" stroke="{c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -95,21 +142,28 @@ def src_path(s):
     if s.startswith('/'):
         s = s[1:]
     if not s.startswith('assets/'):
-        s = 'assets/x/shots/' + s
+        s = ('assets/x/' if s.startswith('f/') else 'assets/x/shots/') + s
     if not s.endswith('.webp') and not s.endswith('.png'):
         s += '.webp'
     p = os.path.join(ROOT, s)
     if not os.path.exists(p):
         sys.exit('missing screenshot: ' + p)
-    return 'file://' + p
+    return 'file:///' + p.replace(os.sep, '/').lstrip('/')
 
 
 def crop_html(src, cx, cy, cw, ch, w, basis):
     """basis = css width of the full screenshot (1600 desktop, 390 phone)."""
     s = w / cw
     h = ch * s
+    pat = ''
+    for c, px, py, pw, ph in PATCH.get(src.replace('.webp', ''), []):
+        if c[0] == '#':
+            pat += f'<div style="position:absolute;left:{(px-cx)*s:.1f}px;top:{(py-cy)*s:.1f}px;width:{pw*s:.1f}px;height:{ph*s:.1f}px;background:{c}"></div>'
+            continue
+        pat += (f'<img src="{src_path("assets/x/shots/covers/" + c)}" style="left:{(px-cx)*s:.1f}px;top:{(py-cy)*s:.1f}px;'
+                f'width:{pw*s:.1f}px;height:{ph*s:.1f}px;object-fit:cover;border-radius:{(12 if pw > 200 else 7)*s:.1f}px">')
     return (f'<div class="crop" style="width:{w}px;height:{h:.1f}px">'
-            f'<img src="{src_path(src)}" style="left:{-cx*s:.1f}px;top:{-cy*s:.1f}px;width:{basis*s:.1f}px"></div>'), h
+            f'<img src="{src_path(src)}" style="left:{-cx*s:.1f}px;top:{-cy*s:.1f}px;width:{basis*s:.1f}px">{pat}</div>'), h
 
 
 def layer(L):
@@ -126,6 +180,10 @@ def layer(L):
         if L.get('chrome', True):
             bar = f'<div class="bar"><i></i><i></i><i></i><span class="u">{H.escape(L.get("url", "studio.allcoaching.in"))}</span></div>'
         return f'<div class="L win" style="{style}width:{w}px">{bar}{inner}</div>'
+    if t == 'panel':
+        cx, cy, cw, ch = L['crop']
+        inner, h = crop_html(L['src'], cx, cy, cw, ch, L['w'], L.get('basis', 1600))
+        return f'<div class="L pan" style="{style}width:{L["w"]+6}px">{inner}</div>'
     if t == 'phone':
         cy, ch = L.get('crop', [0, 844])
         w = L['w']
@@ -152,6 +210,8 @@ def layer(L):
                                         '<span class="c">' + CHECK.format(c='#2B44FF' if tone == 'blue' else '#fff') + '</span>')
         return f'<div class="L pill {tone}" style="{style}">{icon}{L["text"]}</div>'
     if t == 'text':
+        if L.get('color') in ('#6B7080', '#8A8F9E'):   # muted grey is too faint on the coloured wash
+            L = {**L, 'color': '#2A2E45'}
         font = {'mono': "'JetBrains Mono',monospace", 'serif': "'Instrument Serif',serif"}.get(L.get('font'), 'Inter')
         fs = 'italic' if L.get('font') == 'serif' else 'normal'
         return (f'<div class="L" style="{style}width:{L.get("w", 500)}px;font-family:{font};font-style:{fs};'
@@ -166,18 +226,20 @@ def layer(L):
 
 
 def page(fig, cover):
-    W, Hh = (800, 450) if cover else (610, fig['h'])
+    W, Hh = (800, 450) if cover else (fig.get('w', 610), fig['h'])
     bg = fig.get('bg', 'light')
-    glows = ''
-    for g in fig.get('glows', [[50, 45, 0.18]] if bg in ('light', 'white') else [[60, 55, 0.45]]):
-        gx, gy, a = g[:3]
-        size = g[3] if len(g) > 3 else 420
-        glows += (f'<div class="glow" style="left:calc({gx}% - {size/2}px);top:calc({gy}% - {size/2}px);'
-                  f'width:{size}px;height:{size}px;background:rgba(43,68,255,{a})"></div>')
-    grid = '<div class="grid"></div>' if fig.get('grid', True) else ''
+    a, b = hue_for(fig)
+    if bg in ('light', 'white'):
+        wash = (f'radial-gradient(70% 75% at 96% 0%,{rgba(b, .62)},transparent 70%),radial-gradient(75% 80% at 0% 100%,{rgba(a, .60)},transparent 72%),'
+                f'radial-gradient(60% 60% at 60% 60%,{rgba(b, .22)},transparent 75%),linear-gradient(135deg,{rgba(a, .24)},{rgba(b, .20)}),#fff')
+    else:
+        wash = (f'radial-gradient(60% 85% at 100% 0%,{rgba(b, .85)},transparent 68%),radial-gradient(70% 90% at 62% 108%,{rgba(b, .45)},transparent 70%),'
+                f'linear-gradient(115deg,rgba(8,8,24,.42) 0%,rgba(8,8,24,.10) 58%,transparent 100%),{a}')
+    glows = f'<div style="position:absolute;inset:0;background:{wash}"></div>'
+    grid = ''
     body = ''.join(layer(L) for L in fig['layers'])
     return (f'<html><head><link href="{FONTS}" rel="stylesheet"><style>{CSS}{fig.get("css", "")}</style></head>'
-            f'<body><div id="cv" class="cv bg-{bg}" style="width:{W}px;height:{Hh}px">{glows}{grid}{body}</div></body></html>'), W, Hh
+            f'<body><div id="cv" class="cv bg-{bg}" style="width:{W}px;height:{Hh}px;--tint:color-mix(in srgb,{b} 38%,#fff)">{glows}{grid}{body}</div></body></html>'), W, Hh
 
 
 JS = r"""
@@ -185,30 +247,32 @@ const {chromium}=require('playwright');const fs=require('fs');
 (async()=>{const jobs=JSON.parse(fs.readFileSync(process.argv[2]));const b=await chromium.launch();
 const p=await b.newPage({deviceScaleFactor:2,viewport:{width:900,height:600}});
 for(const j of jobs){await p.setViewportSize({width:j.w,height:j.h});
- await p.goto('file://'+j.html,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
+ await p.goto('file:///'+j.html.replace(/\\/g,'/').replace(/^\//,''),{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
  const bad=await p.evaluate(()=>[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src));
  if(bad.length){console.log('BROKEN',bad);process.exitCode=1}
- await (await p.$('#cv')).screenshot({path:j.png});console.log('ok',j.png.split('/').pop())}
+ await (await p.$('#cv')).screenshot({path:j.png});console.log('ok',j.png.split(/[\\/]/).pop())}
 await b.close()})();
 """
 
 
 def main():
-    spec = json.load(open(sys.argv[1]))
+    spec = json.load(open(sys.argv[1], encoding='utf-8'))
     only = set(sys.argv[2:])
     slug = spec['slug']
     out = os.path.join(ROOT, 'assets', 'blog', slug)
-    os.makedirs(out, exist_ok=True)
+    if slug != '_covers':
+        os.makedirs(out, exist_ok=True)
     tmp = tempfile.mkdtemp(prefix='pf-')
     jobs = []
     for fig in spec['figures']:
-        if only and fig['name'] not in only:
+        if only and fig['name'] not in only and fig.get('slug') not in only:
             continue
         cover = fig['name'] == 'cover'
         doc, W, Hh = page(fig, cover)
-        hp = os.path.join(tmp, fig['name'] + '.html')
-        open(hp, 'w').write(doc)
-        jobs.append({'html': hp, 'w': W, 'h': Hh, 'png': os.path.join(tmp, fig['name'] + '.png'), 'name': fig['name']})
+        key = fig.get('slug', '') + fig['name']
+        hp = os.path.join(tmp, key + '.html')
+        open(hp, 'w', encoding='utf-8').write(doc)
+        jobs.append({'html': hp, 'w': W, 'h': Hh, 'png': os.path.join(tmp, key + '.png'), 'name': fig['name'], 'slug': fig.get('slug'), 'out': fig.get('out')})
     jp = os.path.join(tmp, 'jobs.json')
     json.dump(jobs, open(jp, 'w'))
     js = os.path.join(tmp, 'r.js')
@@ -218,7 +282,9 @@ def main():
     from PIL import Image
     for j in jobs:
         im = Image.open(j['png']).convert('RGB')
-        dst = os.path.join(out, j['name'] + '.webp')
+        dst = os.path.join(ROOT, 'assets', 'blog', j['slug'] or slug, j['name'] + '.webp')
+        if j['out']:
+            dst = os.path.join(ROOT, j['out'] + '.webp')
         im.save(dst, 'WEBP', quality=90, method=6)
         print(dst, im.size, os.path.getsize(dst) // 1024, 'KB')
 

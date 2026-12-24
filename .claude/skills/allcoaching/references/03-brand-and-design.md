@@ -53,6 +53,7 @@ Scale: display 38–72px · heading 28–48px · card title 17–20px/700 · bod
 Round gradient mark (`assets/logo/allcoaching-logo.webp`) + "AllCoaching" in Instrument Serif italic. Versions: on white (default), on navy (footer), on blue (social/ads). Clear space ≥ mark height; minimum mark 24px. Don't: bold sans wordmark, recolour, stretch, rotate, effects, busy photos.
 
 ## Imagery
+- **Colourful product images (owner, 2026-12-24):** real screens in a soft window or phone on a two-colour wash taken from the studio's feature colours; blog covers are the same hue, deep, with a white title. Blue `#2B44FF` stays the only accent for buttons, pills and links; the page itself keeps the charcoal, white and studio-grey look. Tooling: `academy-guide-blog` §5.
 - **Real studio screenshots** (2x, light mode) in MacBook/iPhone frames; caption sample data "Studio preview · sample data". Never mock up features that don't exist.
 - Showcase academies: only Biology Lessons, CHEMPSI, DigiteKM screenshots/logos (no numbers, no quotes).
 - No stock photos of "happy students"; prefer product, educator-at-work, real UI.

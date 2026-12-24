@@ -75,7 +75,7 @@ For example, a recorded course at ₹999 sold to 50 students over time, keeping 
 
 The whole path, as six unhurried steps you can start whenever you wish:
 
-Payments: what came in and where every rupee went. Instant settlement available. Sample data.
+Getting paid: connect your own Razorpay once and course payments go straight into it. Instant settlement is available in Razorpay.
 
 1. **Choose the subject you taught best** Pick the one topic, class or exam students always came to you for. Your depth there is the asset — you do not need to teach everything, only the thing you know deepest.
 2. **Set up your own branded studio** Create a studio and app under your own name — no website to build, no developer, no tech background. This becomes the home of your courses, students and payments.

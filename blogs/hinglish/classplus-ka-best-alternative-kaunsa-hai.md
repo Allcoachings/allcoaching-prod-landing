@@ -220,7 +220,7 @@ Graphy, Teachmint aur AppX upar ke cards mein hain. English mein poora compariso
 
 Jab platform percentage bhi leta hai, to sirf saal ka price aadhi kahani batata hai. Table har published plan price mein uski published sales fee jodta hai, paanch sales levels par, aur har baar sabse kam kharche wala plan chunta hai.
 
-One order, line by line: what the student paid, each deduction and what reaches your bank. Sample data.
+One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Edmingle |
 | --- | --- | --- | --- | --- |

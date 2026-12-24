@@ -1,0 +1,10117 @@
+{
+"slug": "_covers",
+"figures": [
+{
+"name": "cover",
+"slug": "accept-upi-payments-for-online-courses",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Sell courses",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Accept UPI Payments <span class=bl>for Online Courses in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/transactions-detail",
+"crop": [
+400,
+150,
+700,
+500
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "adda247-alternative-for-educators",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Adda247 Alternative <span class=bl>for Educators</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-runner-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 196,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "affordable-lms-for-independent-educators",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "LMS Software <span class=bl>Price in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "ai-based-mock-test-generator-for-indian-exams",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Education Technology",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "AI-Based Mock Test Generator <span class=bl>for Indian Exams</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-preview",
+"crop": [
+495,
+118,
+560,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-runner-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "apna-coaching-app-kaise-banaye-free",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Getting Started",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Apna Coaching <span class=bl>App Kaise Banaye</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "apni-coaching-ki-website-kaise-banaye-free",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "How-To Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Apni Coaching Ki Website <span class=bl>Kaise Banaye</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/domain-dns-records",
+"crop": [
+424,
+78,
+680,
+520
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/courses-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "appx-vs-classplus",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "AppX vs <span class=bl>Classplus</span>",
+"x": 48,
+"y": 225,
+"size": 46,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "automate-student-onboarding-for-coaching-app",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Operations",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Automate Student Onboarding for a Coaching <span class=bl>App</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-modules-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "automated-fee-management-software-for-teachers",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Operations",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Coaching Institute Fee Collection <span class=bl>&amp; Receipt App</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "bank-exam-coaching-app-for-educators",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Exam Coaching",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Bank Exam Coaching <span class=bl>App for Educators</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-leaderboard-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-ai-tools-for-teachers-india",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Technology",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best AI Tools for Teachers <span class=bl>in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-app-for-home-tutors-to-manage-students-and-fees",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Getting Started",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Home Tuition <span class=bl>App for Tutors</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/dashboard-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-app-for-state-psc-coaching-educators",
+"bg": "dark",
+"hue": "live",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Platforms &amp; Tools",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best App for State <span class=bl>PSC Coaching (UPPSC, BPSC, RAS)</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-leaderboard-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-free-tools-for-teachers-to-record-lectures",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Tools",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Record Video Lectures <span class=bl>on a Laptop</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-curriculum",
+"crop": [
+284,
+374,
+620,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/video-player-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-lms-for-coaching-institutes-india",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best LMS for Coaching <span class=bl>Institutes in India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-lms-for-private-tutors",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Academy building",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best LMS for Private <span class=bl>Tutors in India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-platform-for-selling-pdf-notes-and-test-series",
+"bg": "dark",
+"hue": "pdf",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Growth Strategy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best Platform to Sell <span class=bl>PDF Notes &amp; Test Series</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/pdfs-upload-watermark",
+"crop": [
+324,
+262,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/pdf-viewer-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-platform-to-sell-online-courses-in-india",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"html": "Best Platform to Sell <span class=bl>Online Courses in India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/courses-list",
+"crop": [
+292,
+256,
+640,
+491
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-platforms-for-individual-course-creators-vs-institutes",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best Platforms for Course <span class=bl>Creators vs Institutes</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/courses-list",
+"crop": [
+292,
+256,
+640,
+491
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-software-for-live-teaching-on-digital-board",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Studio &amp; Equipment",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best Software for Live <span class=bl>Teaching on a Digital Board</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/live-classes",
+"crop": [
+292,
+200,
+630,
+483
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-upi-payment-gateway-for-online-courses",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Payments",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Free UPI Payment Gateway <span class=bl>in India? Real Charges</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/transactions-detail",
+"crop": [
+400,
+150,
+700,
+500
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "best-zero-commission-teaching-platform-india",
+"bg": "dark",
+"hue": "pay",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best Zero-Commission <span class=bl>Teaching Platform India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/transactions-detail",
+"crop": [
+400,
+150,
+700,
+500
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "blockchain-for-course-certification-and-security",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Tech &amp; Trust",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Blockchain for Course <span class=bl>Certification &amp; Security</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/pdfs-upload-watermark",
+"crop": [
+324,
+262,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/pdf-viewer-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "branded-mobile-app-for-tutors-under-10000-free",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Platforms &amp; Tools",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Branded Mobile <span class=bl>App for Tutors</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "budget-home-studio-setup-for-online-teaching",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Setup",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Budget Home Studio Setup <span class=bl>for Online Teaching (₹15,000)</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/live-classes",
+"crop": [
+292,
+200,
+630,
+483
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "cat-mba-coaching-app-for-trainers",
+"bg": "dark",
+"hue": "live",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Exam Coaching",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "CAT/MBA Coaching <span class=bl>App for Trainers</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-result-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "cheapest-lms-for-early-stage-educators",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "LMS for Early-Stage <span class=bl>Educators</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "classplus-alternative-for-coaching-institutes",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best Classplus <span class=bl>Alternative</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "classplus-diy-alternative",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Payments &amp; selling",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Classplus <span class=bl>DIY</span>",
+"x": 48,
+"y": 225,
+"size": 46,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "classplus-ka-best-alternative-kaunsa-hai",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Classplus Ka Best Alternative <span class=bl>Kaunsa Hai? 6 Options</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "classplus-vs-graphy-vs-allcoaching",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Graphy vs Classplus <span class=bl>vs AllCoaching</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "clat-coaching-app-for-law-educators",
+"bg": "dark",
+"hue": "live",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Exam Coaching",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "CLAT Coaching App <span class=bl>for Law Educators</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-result-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "cloud-lms-vs-self-hosted-for-coaching",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Cloud LMS vs Self-Hosted <span class=bl>for Coaching</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "coaching-app-banane-me-kitna-paisa-lagta-hai",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Cost Analysis",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Coaching App Banane Me Kitna <span class=bl>Paisa Lagta Hai?</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "coaching-app-no-downloads-what-to-do",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "I Made a Coaching App <span class=bl>but No One Downloads It</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "coaching-centre-library-safety-norms-avoid-sealing-india",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compliance",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Coaching Centre Fire NOC <span class=bl>and Sealing Rules in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/batches-attendance",
+"crop": [
+508,
+300,
+1020,
+760
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-modules-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "coaching-institute-name-ideas",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Brand &amp; website",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Coaching Institute <span class=bl>Name Ideas</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "coaching-institute-website-without-wordpress",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Brand &amp; website",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Coaching Institute <span class=bl>Website Without WordPress</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/domain-dns-records",
+"crop": [
+424,
+78,
+680,
+520
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "coaching-marketplace-india-teachers-join-free",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Getting Started",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Coaching Marketplace <span class=bl>India for Teachers</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "create-your-first-online-course-india",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Create a course",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Create an Online <span class=bl>Course in India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/courses-list",
+"crop": [
+292,
+256,
+640,
+491
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "cuemath-aakash-franchise-alternative-for-tutors",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Cuemath &amp; Aakash Franchise <span class=bl>Alternative for Tutors</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "digital-marketing-strategies-for-coaching-institutes-india",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Marketing",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Digital Marketing for Coaching <span class=bl>Institutes in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "domain-name-for-coaching-institute",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Brand &amp; website",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Domain Name <span class=bl>for Coaching Institute</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/domain-dns-records",
+"crop": [
+424,
+78,
+680,
+520
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "edtech-marketplace-india-app-fatigue",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start an academy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "EdTech App <span class=bl>Fatigue</span>",
+"x": 48,
+"y": 225,
+"size": 46,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "excel-google-form-se-coaching-app-par-shift",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Operations Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Excel/Google Form Se Coaching <span class=bl>App Par Kaise Shift Karein</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-modules-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "exly-rigi-alternative-for-coaches",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Exly and Rigi <span class=bl>Alternative for Coaches</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "free-coaching-app-for-tutors-with-student-traffic",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Getting Started",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Coaching App for Tutors <span class=bl>With Student Traffic</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/dashboard-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "free-demo-class-se-students-kaise-laye",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Free Demo Class Se Students <span class=bl>Kaise Laye</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-modules-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "free-government-coaching-impact-on-private-educators",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Strategy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Will Free Government Coaching <span class=bl>Hurt My Coaching Institute?</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "free-sarkari-coaching-se-private-coaching-par-asar",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Strategy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Free Sarkari Coaching Se Private <span class=bl>Coaching Par Asar?</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "future-of-edtech-india-after-byjus-independent-educator",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Analysis",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "After Byju&#x27;s, Edtech <span class=bl>Belongs to Educators</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "future-ready-features-for-online-teaching-apps",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Platforms &amp; Tools",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Future-Ready Features for Online <span class=bl>Teaching Apps</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "google-business-profile-for-coaching-centre",
+"bg": "dark",
+"hue": "pay",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Marketing",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Google Business Profile <span class=bl>for Coaching Centre</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/batches-attendance",
+"crop": [
+508,
+300,
+1020,
+760
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-modules-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "graphy-alternative-for-course-creators-india",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best Graphy <span class=bl>Alternative in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/courses-list",
+"crop": [
+292,
+256,
+640,
+491
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "graphy-alternative-with-organic-marketplace-traffic",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Graphy Alternative <span class=bl>With Organic Traffic</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "grow-online-coaching-students",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth &amp; income",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Grow Online Coaching from 50 <span class=bl>to 1,000 Students</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/dashboard-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "gst-for-coaching-institutes-india",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compliance",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "SAC Code 999293 <span class=bl>GST for Coaching</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/analytics-sales-register-export",
+"crop": [
+290,
+190,
+720,
+553
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "hindi-medium-teacher-ke-liye-online-platform",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Niche Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Hindi Medium Teacher Ke Liye <span class=bl>Online Platform</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-doubts",
+"crop": [
+280,
+408,
+640,
+440
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/video-player-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-ai-search-will-change-student-teacher-discovery",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth &amp; Marketing",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How AI Search Will <span class=bl>Change Student-Teacher Discovery</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-allcoaching-marketplace-model-solves-discovery",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Marketplace &amp; Distribution",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How the AllCoaching Marketplace <span class=bl>Model Helps Discovery</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-college-students-can-earn-teaching-online-india",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How College Students Can Earn <span class=bl>by Teaching Online in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-housewives-can-start-teaching-online-india",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How a Housewife Can <span class=bl>Start Teaching Online in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-much-can-you-earn-teaching-online-india",
+"bg": "dark",
+"hue": "pay",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Grow your income",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How Much Do Online <span class=bl>Teachers Earn in India? Calculator</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-retired-teachers-can-earn-online-india",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How Retired Teachers Can <span class=bl>Earn Online in India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-become-an-online-tutor-in-india",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Getting Started",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Become an Online <span class=bl>Tutor in India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-conduct-live-classes-on-mobile-apps",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Workflow",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Conduct Live <span class=bl>Classes on Mobile Apps Fast</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/live-new-class",
+"crop": [
+432,
+350,
+640,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-create-interactive-mock-tests-online",
+"bg": "dark",
+"hue": "tests",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Operations",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Create Interactive <span class=bl>Mock Tests Online</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-preview",
+"crop": [
+495,
+118,
+560,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-solution-review-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-create-landing-page-for-online-course",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Onboarding",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Create a Landing <span class=bl>Page for an Online Course</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/courses-list",
+"crop": [
+292,
+256,
+640,
+491
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-get-first-500-students-for-coaching-app",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Growth Strategy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Get Your First <span class=bl>500 Students Online</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/dashboard-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-get-paid-students-for-online-coaching-free",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Marketing",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Get Students <span class=bl>Without Paid Ads</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/dashboard-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-make-coaching-app-without-coding",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start an academy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Make a Coaching <span class=bl>App Without Coding</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-optimize-coaching-website-for-ai-agents",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "AI &amp; Search",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Optimize a Coaching <span class=bl>Website for AI Agents</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-price-online-courses-india",
+"bg": "dark",
+"hue": "pay",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Sell courses",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online Course <span class=bl>Pricing in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/discounts-create",
+"crop": [
+950,
+160,
+405,
+330
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 310,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-record-upsc-lectures-and-sell-online",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Tools &amp; Workflow",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Record UPSC <span class=bl>Lectures and Sell Online</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-curriculum",
+"crop": [
+284,
+374,
+620,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/video-player-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-sell-banking-exam-test-series-online-india",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Teaching &amp; Content",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Sell Banking Exam <span class=bl>Test Series Online</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-preview",
+"crop": [
+495,
+118,
+560,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-solution-review-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-sell-courses-online-in-india",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Sell courses",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Sell Courses <span class=bl>Online in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/courses-list",
+"crop": [
+292,
+256,
+640,
+491
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-start-online-academy-in-5-steps",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start an academy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Start an Online <span class=bl>Academy in 5 Steps</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-start-online-upsc-coaching-from-home",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Getting Started",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online UPSC <span class=bl>Coaching From Home</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-leaderboard-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-teach-online-without-showing-your-face-india",
+"bg": "dark",
+"hue": "tests",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Teach Online Without Showing <span class=bl>Your Face in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-reviews",
+"crop": [
+280,
+305,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/profile-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-teach-ssc-online-and-earn-money-india",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Subject Niche",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Teach SSC Online <span class=bl>and Earn Money in India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-teach-yoga-fitness-classes-online-india",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Teach Yoga &amp; Fitness <span class=bl>Classes Online in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/live-classes",
+"crop": [
+292,
+200,
+630,
+483
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 196,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "how-to-write-a-course-description",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Course creation",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Write a Course <span class=bl>Description That Sells</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/courses-list",
+"crop": [
+292,
+256,
+640,
+491
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "impact-of-5g-on-online-teaching-in-rural-india",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Future of Learning",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "5G&#x27;s Impact on Rural <span class=bl>Online Teaching</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/live-classes",
+"crop": [
+292,
+200,
+630,
+483
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "indian-edtech-laws-and-regulations-for-teachers",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Compliance",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Laws for Online <span class=bl>Teachers in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/analytics-sales-register-export",
+"crop": [
+290,
+190,
+720,
+553
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "instagram-reels-educator-monetization-platform",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth &amp; Distribution",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Instagram Reels <span class=bl>Educator Monetization Platform</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/discounts-create",
+"crop": [
+950,
+160,
+405,
+330
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 310,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "instagram-se-course-kaise-beche",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Monetization Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Instagram Se Course <span class=bl>Kaise Bechein</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "integrate-zoom-in-teaching-app-tutorial",
+"bg": "dark",
+"hue": "live",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Platforms &amp; Tools",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Integrate Zoom <span class=bl>in a Teaching App</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/live-new-class",
+"crop": [
+432,
+350,
+640,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "is-it-better-to-build-own-app-or-join-marketplace",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Build Own App or Join <span class=bl>a Marketplace? 3 Paths Compared</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "kajabi-alternative-india-for-educators",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Kajabi Alternative <span class=bl>in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "lms-with-custom-domain-for-coaching-india",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Infrastructure",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "LMS With Custom <span class=bl>Domain</span>",
+"x": 48,
+"y": 225,
+"size": 46,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/domain-dns-records",
+"crop": [
+424,
+78,
+680,
+520
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "lms-with-mobile-app",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Brand &amp; website",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "LMS With Mobile <span class=bl>App</span>",
+"x": 48,
+"y": 225,
+"size": 46,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "local-tuition-teacher-online-presence-kaise-banaye",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Digital Literacy Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Local Tuition Teacher Online <span class=bl>Presence Kaise Banaye</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "meta-ads-for-coaching-institutes",
+"bg": "dark",
+"hue": "data",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Marketing",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Meta Ads for Coaching <span class=bl>Institutes in India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 196,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "migrate-offline-coaching-to-online-zero-cost",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Growth Strategy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Migrate Offline <span class=bl>Coaching to Online</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "monetize-youtube-teaching-channel-via-personal-app",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Creator Monetization",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Monetize a YouTube <span class=bl>Teaching Channel in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/discounts-create",
+"crop": [
+950,
+160,
+405,
+330
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 310,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "multi-language-lms-for-regional-indian-languages",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Onboarding",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Hindi LMS &amp; Multi-Language <span class=bl>LMS for Indian Educators</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "multi-teacher-coaching-platform-rev-share",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Platform Economics",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Multi-Teacher Coaching Platform <span class=bl>on Revenue Share</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "nda-cds-afcat-coaching-app-for-educators",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Exam Coaching",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Defence Exam <span class=bl>Coaching App</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-leaderboard-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "neet-coaching-online-kaise-shuru-kare",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start &amp; Earn Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "NEET Coaching Online <span class=bl>Kaise Shuru Kare</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-result-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "neet-jee-test-series-app-bina-commission-ke",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Test Series",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "NEET/JEE Test Series App <span class=bl>Bina Commission Ke Kaise Banaye</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-preview",
+"crop": [
+495,
+118,
+560,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-runner-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 196,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "new-coaching-center-rules-india-2026",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compliance",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "New Coaching <span class=bl>Rules in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/analytics-sales-register-export",
+"crop": [
+290,
+190,
+720,
+553
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-ca-cs-coaching-platform-for-educators",
+"bg": "dark",
+"hue": "tests",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start &amp; Earn",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online CA &amp; CS <span class=bl>Coaching Platform for Educators</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-leaderboard-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-coaching-academy-without-coding",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start an academy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Create an Online <span class=bl>Academy Without a Developer</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-coaching-business-plan-2026",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start an academy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online Coaching <span class=bl>Business Plan</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-coaching-course-price-kaise-decide-kare",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Pricing Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online Coaching Course Ka Price <span class=bl>Kaise Decide Kare</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/discounts-create",
+"crop": [
+950,
+160,
+405,
+330
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 310,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-course-launch-plan",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Payments &amp; selling",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online Course <span class=bl>Launch Plan</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/courses-list",
+"crop": [
+292,
+256,
+640,
+491
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-cuet-coaching-platform-for-educators",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Strategy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online CUET Coaching <span class=bl>Platform for Educators</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-result-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-gate-coaching-platform-for-educators",
+"bg": "dark",
+"hue": "tests",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Exam Coaching",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "GATE Coaching <span class=bl>Platform for Educators</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-result-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-home-tuition-kaise-shuru-kare",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"html": "Online Home Tuition <span class=bl>Kaise Shuru Kare</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-jee-coaching-platform-for-teachers",
+"bg": "dark",
+"hue": "tests",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start &amp; Earn",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online JEE Coaching <span class=bl>Platform for Teachers</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-result-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-neet-coaching-platform-for-educators",
+"bg": "dark",
+"hue": "tests",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Exam Coaching",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "NEET Coaching <span class=bl>Platform for Educators</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-runner-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 196,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-platform-for-ctet-coaching-teachers",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Exam Niche",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online Platform for CTET <span class=bl>Coaching Teachers</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-result-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-teaching-platform-for-spoken-english-teachers",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Educator Platforms",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online Teaching Platform for Spoken <span class=bl>English Teachers</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/live-classes",
+"crop": [
+292,
+200,
+630,
+483
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-teaching-side-income-for-working-professionals-india",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online Teaching Side Income <span class=bl>for Professionals in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-tuition-app-for-class-10-and-12-cbse-teachers",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Educator Platforms",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online Tuition App for Class <span class=bl>10 &amp; 12 CBSE Teachers</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-tuition-class-kaise-shuru-kare-aur-paise-kamaye",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Educator Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online Tuition <span class=bl>Kaise Start Kare</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/dashboard-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-tutor-gst-income-tax-india",
+"bg": "dark",
+"hue": "pay",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Operations",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Do Online Tutors Pay GST <span class=bl>and Income Tax in India?</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/analytics-sales-register-export",
+"crop": [
+290,
+190,
+720,
+553
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-ugc-net-coaching-platform-for-educators",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Exam Verticals",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Online UGC-NET Coaching <span class=bl>Platform for Educators</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-leaderboard-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "online-upsc-coaching-platform-for-educators",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Exam Coaching",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Best Platform <span class=bl>for UPSC Mentors</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-result-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "paying-for-coaching-app-but-not-earning",
+"bg": "dark",
+"hue": "pay",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Economics",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Paying for a Coaching <span class=bl>App but Not Earning</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "personal-brand-for-educators-india",
+"bg": "dark",
+"hue": "tests",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Strategy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Personal Brand for Educators <span class=bl>in India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-reviews",
+"crop": [
+280,
+305,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/profile-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "personal-coaching-app-alternative",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Personal Coaching <span class=bl>App Alternative</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "physics-wallah-alternative-for-educators",
+"bg": "dark",
+"hue": "pay",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "PW Alternative <span class=bl>for Teachers</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-runner-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "physics-wallah-jaise-coaching-app-kaise-banaye",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Aspiration",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "PhysicsWallah Jaise Coaching <span class=bl>App Kaise Banaye</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "predictive-analytics-for-student-results-in-apps",
+"bg": "dark",
+"hue": "data",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Future of Learning",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Predictive Analytics for Student <span class=bl>Results in Coaching Apps</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-overview-insights",
+"crop": [
+288,
+385,
+830,
+620
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-analysis-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "protect-course-content-from-piracy-for-free",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Security &amp; Digital Rights",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Protect Study Material <span class=bl>PDFs from Piracy</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/pdfs-upload-watermark",
+"crop": [
+324,
+262,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/pdf-viewer-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "railway-rrb-ntpc-group-d-coaching-app-for-educators",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Exam Coaching",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "RRB NTPC &amp; Group <span class=bl>D Coaching App for Educators</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-leaderboard-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "recorded-lecture-hosting-cheap-india-for-teachers",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Platforms &amp; tools",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Recorded Lecture <span class=bl>Hosting in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-curriculum",
+"crop": [
+284,
+374,
+620,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/video-player-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "reduce-student-dropout-online-coaching-india",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Operations",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Reduce Student <span class=bl>Drop-off in Online Coaching</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/dashboard-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "review-of-top-10-course-selling-apps-in-india",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Top 10 Course Selling <span class=bl>Apps in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/courses-list",
+"crop": [
+292,
+256,
+640,
+491
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "rise-of-micro-entrepreneurship-in-indian-teaching",
+"bg": "dark",
+"hue": "pay",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Future &amp; Economy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Micro-Entrepreneurship in Indian <span class=bl>Teaching</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "role-of-ai-in-personalized-learning-for-coaching",
+"bg": "dark",
+"hue": "data",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Teaching &amp; Content",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Role of AI in Personalized <span class=bl>Learning for Coaching</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "school-teacher-side-income-from-online-coaching",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Educator Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "School Teacher Side Income <span class=bl>From Online Coaching</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "secure-video-hosting-for-educational-content",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Security",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Secure Video Hosting <span class=bl>for Educational Content</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-curriculum",
+"crop": [
+284,
+374,
+620,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/video-player-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "sell-online-courses-without-monthly-subscription",
+"bg": "dark",
+"hue": "pay",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Sell courses",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Sell Online Courses <span class=bl>Without Monthly Subscription</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "seo-for-online-academy-beginners-guide",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"html": "Get Your Academy <span class=bl>Found on Google</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "seo-strategies-for-online-course-creators",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Growth Strategy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "SEO Strategies for Online <span class=bl>Course Creators</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "skool-circle-so-alternative-india",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Skool Alternatives <span class=bl>in India</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "spayee-learnyst-alternative-india",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Spayee and Learnyst <span class=bl>Alternative</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "spoken-english-online-class-kaise-shuru-kare",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start &amp; Earn Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Spoken English Online Class <span class=bl>Kaise Shuru Kare</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/live-classes",
+"crop": [
+292,
+200,
+630,
+483
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "student-progress-tracking-analytics-tools-coaching-india",
+"bg": "dark",
+"hue": "data",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Operations",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Student Progress Tracking <span class=bl>Tools for Coaching</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-overview-insights",
+"crop": [
+288,
+385,
+830,
+620
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-analysis-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "students-ko-online-certificate-kaise-de",
+"bg": "dark",
+"hue": "tests",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "How-To Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Students Ko Online <span class=bl>Certificate Kaise De</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-reviews",
+"crop": [
+280,
+305,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/profile-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "students-wont-download-coaching-app-whatsapp",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Students Won&#x27;t Download Your App, <span class=bl>Just Want WhatsApp?</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "switch-coaching-apps-without-losing-students",
+"bg": "dark",
+"hue": "batch",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "How to Switch Coaching <span class=bl>Apps Without Losing Your Students</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/dashboard-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "teachable-thinkific-alternative-india",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Teachable &amp; Thinkific <span class=bl>Alternative India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "teachers-ke-liye-best-coaching-app-2026",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Platforms &amp; Tools",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Teachers Ke Liye <span class=bl>Best Coaching App</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "teachmint-paid-features-alternative-free",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Teachmint <span class=bl>Alternative</span>",
+"x": 48,
+"y": 225,
+"size": 46,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "teachmint-vs-classplus-konsa-best-hai",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Teachmint vs <span class=bl>Classplus</span>",
+"x": 48,
+"y": 225,
+"size": 46,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "telegram-ban-india-educators-students",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Analysis",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Telegram Ban <span class=bl>in India</span>",
+"x": 48,
+"y": 225,
+"size": 46,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/pdfs-upload-watermark",
+"crop": [
+324,
+262,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/pdf-viewer-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "telegram-channel-se-paid-app-kaise-jaye",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Monetization Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Telegram Channel Se Paid <span class=bl>App Par Kaise Jaayein</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/pdfs-upload-watermark",
+"crop": [
+324,
+262,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/pdf-viewer-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "testbook-alternative-for-educators",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Testbook Alternative <span class=bl>for Educators</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-leaderboard-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "toppr-extramarks-alternative-for-educators",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Toppr &amp; Extramarks Alternative <span class=bl>for K-12 Teachers</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "udemy-alternative-for-indian-instructors",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Udemy Alternative <span class=bl>for Indian Instructors</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "unacademy-alternative-for-independent-educators",
+"bg": "dark",
+"hue": "pay",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Unacademy Alternative <span class=bl>for Educators</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-results-rank",
+"crop": [
+352,
+230,
+760,
+560
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-leaderboard-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "using-chatgpt-for-course-curriculum-design",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech Workflow",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "ChatGPT for Course <span class=bl>Curriculum Design</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/courses-list",
+"crop": [
+292,
+256,
+640,
+491
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "using-generative-ai-for-automated-quiz-creation",
+"bg": "dark",
+"hue": "tests",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "EdTech AI",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Generative AI Quiz <span class=bl>Creation for Teachers</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/tests-preview",
+"crop": [
+495,
+118,
+560,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/test-runner-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "vedantu-alternative-for-online-tuition",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Vedantu Alternative <span class=bl>for Tutors</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "video-drm-protection-for-indian-course-creators",
+"bg": "dark",
+"hue": "course",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Content Security",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Block Screen Recording in a Coaching <span class=bl>App</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-curriculum",
+"crop": [
+284,
+374,
+620,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/video-player-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "virtual-reality-in-indian-online-coaching",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Future of Learning",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Virtual Reality in Indian <span class=bl>Online Coaching</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "what-is-an-online-academy",
+"bg": "dark",
+"hue": "team",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start an academy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "What Is an Online Academy? Meaning, <span class=bl>Types &amp; How It Works</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "whatsapp-channels-for-coaching-educators-india",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "WhatsApp Channels for Coaching <span class=bl>Educators in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 196,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "whatsapp-group-se-paid-course-kaise-beche",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Monetization Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Paid WhatsApp Group Se Course <span class=bl>Kaise Bechein</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "whatsapp-group-to-online-academy",
+"bg": "dark",
+"hue": "data",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start an academy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "WhatsApp Group <span class=bl>to Online Academy</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "white-label-app-for-educators-india",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Brand &amp; website",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "White Label LMS &amp; App <span class=bl>for Teachers in India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "white-label-coaching-app-development-cost-india",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Start an academy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "White Label Coaching App <span class=bl>Development Cost in India</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/app-build-steps",
+"crop": [
+1092,
+82,
+600,
+460
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/my-library-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "why-coaching-app-not-getting-students",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Why Is My Coaching <span class=bl>App Not Getting New Students?</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/course-students-list",
+"crop": [
+284,
+414,
+620,
+476
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-modules-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "why-educators-are-leaving-subscription-platforms",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Why Educators <span class=bl>Leave Subscription Platforms</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 104,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "will-ai-tutors-replace-coaching-teachers-india",
+"bg": "dark",
+"hue": "link",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Strategy",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Will AI Tutors Replace <span class=bl>Coaching Teachers in India?</span>",
+"x": 48,
+"y": 225,
+"size": 33,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "winuall-alternative-for-coaching-institutes",
+"bg": "dark",
+"hue": "blue",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Compare",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Winuall Alternative <span class=bl>for Coaching Institutes</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/home-cards",
+"crop": [
+0,
+0,
+800,
+614
+],
+"basis": 1200,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/home-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "youtube-live-vs-zoom-for-teachers",
+"bg": "dark",
+"hue": "live",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Growth &amp; income",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "YouTube Live vs Zoom <span class=bl>for Teachers</span>",
+"x": 48,
+"y": 225,
+"size": 41,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/live-new-class",
+"crop": [
+432,
+350,
+640,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 196,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "youtube-se-coaching-app-par-kaise-shift-kare",
+"bg": "dark",
+"hue": "coupon",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Migration Guide",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "YouTube Se Coaching App <span class=bl>Par Kaise Shift Karein</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/integrations",
+"crop": [
+1196,
+112,
+420,
+290
+],
+"basis": 1600,
+"x": 392,
+"y": 62,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/live-class-m",
+"crop": [
+0,
+760
+],
+"x": 586,
+"y": 180,
+"w": 172,
+"z": 3
+}
+]
+},
+{
+"name": "cover",
+"slug": "zero-investment-online-teaching-business-india",
+"bg": "dark",
+"hue": "free",
+"layers": [
+{
+"type": "text",
+"font": "mono",
+"html": "Getting Started",
+"x": 48,
+"y": 52,
+"size": 11,
+"ls": "0.16em",
+"color": "rgba(255,255,255,.85)",
+"w": 300,
+"style": "text-transform:uppercase;"
+},
+{
+"type": "text",
+"html": "Zero Investment Online <span class=bl>Teaching Business India</span>",
+"x": 48,
+"y": 225,
+"size": 37,
+"weight": 700,
+"lh": 1.07,
+"ls": "-0.035em",
+"w": 318,
+"style": "transform:translateY(-50%);"
+},
+{
+"type": "window",
+"src": "studio/dashboard-home",
+"crop": [
+530,
+104,
+775,
+420
+],
+"basis": 1600,
+"x": 392,
+"y": 44,
+"w": 430,
+"url": "studio.allcoaching.in"
+},
+{
+"type": "phone",
+"src": "student/course-buy-m",
+"crop": [
+0,
+760
+],
+"x": 600,
+"y": 120,
+"w": 172,
+"z": 3
+}
+]
+}
+]
+}
