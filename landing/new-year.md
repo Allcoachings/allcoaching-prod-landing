@@ -1,12 +1,16 @@
+# Your Own LMS for ₹6,999 a Year | AllCoaching
+
 > A complete learning management system for Indian educators: branded website, Android app, courses, live classes, tests and payments. ₹6,999 a year plus GST.
 
 Source: https://allcoaching.in/landing/new-year · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
+
+Happy New Year **2027**
 
 # Your own LMS. ₹6,999 a year.
 
 Your brand. Your domain. Your students.
 
-Branded website, Android app, courses, live classes, tests, student management and payments, all included. Built for Indian educators.
+Make this the year your students learn under your name. Website, Android app, courses, live classes, tests and payments, all included.
 
 [Build your LMS for ₹6,999](https://studio.allcoaching.in/)
 
@@ -111,9 +115,9 @@ Not in this plan. You can upgrade later.
 
 ## Three steps from here to your studio.
 
-1. **Verify your mobile** One OTP, then your name and your academy’s name.
+1. **Verify your mobile** One OTP on your phone. No long form.
 2. **Pay on this page** UPI, card or netbanking, through Razorpay.
-3. **Open your studio** Log in with the same number and pick your theme.
+3. **Open your studio** It opens right after payment. Name your academy and pick your theme.
 
 ## Questions educators ask
 
@@ -123,7 +127,7 @@ If you can use WhatsApp and upload a video, you can do this. There is no code. I
 
 **What happens after I pay?**
 
-Your studio is ready. Log in with the same mobile number, choose a theme, upload your first course and set its price.
+Your studio opens. Name your academy, choose a theme, upload your first course and set its price. Later, log in with the same mobile number.
 
 **How does my Android app go live?**
 
@@ -145,4 +149,4 @@ Your academy goes offline when your paid year ends. You then have 30 days to exp
 
 [Build your LMS for ₹6,999](https://studio.allcoaching.in/)
 
-One full year, plus GST.
+One full year, plus GST. Happy New Year from AllCoaching.
