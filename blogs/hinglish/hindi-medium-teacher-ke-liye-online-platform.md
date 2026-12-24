@@ -121,7 +121,7 @@ Hindi-medium teachers jo sabse fast grow karte hain, woh perfection ka intezaar 
 - **Hindi me free content share karte raho**, taaki Hindi students aap tak pahunchein.
 - **Hindi me support aur community**, retention hi long-term earning hai.
 
-Mobile lijiye, studio.allcoaching.in par jaayein aur 7-din ke free trial me apna branded studio set kariye. Student ka payment Razorpay settlement ke hisaab se (aam taur par T+2) aapke account me aata hai.
+Mobile lijiye, studio.allcoaching.in par jaayein aur 7-din ke free trial me apna branded studio set kariye. Student ka payment seedha aapke apne Razorpay me aata hai, aur instant settlement available hai.
 
 Build your own academy. Try it free for 7 days.
 

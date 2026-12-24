@@ -165,7 +165,7 @@ schema_extra:
   - Courses, tests, PDF notes, DRM and watermarking
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
   - 'Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager'
-  - UPI and card checkout with automatic payouts
+  - UPI and card checkout with payments into your own Razorpay
   - Listing on the AllCoaching marketplace app
   - 7-day free trial, no card needed
   provider:

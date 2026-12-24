@@ -124,7 +124,7 @@ Built-in room ke ghante plan ke hisaab se hain, unlimited nahi; zyada class ho t
 
 Batch attendance: live class me bitaye time se ya haath se present, late ya absent. Studio preview, sample data.
 
-AllCoaching kab fit nahi: agar aapki saari classes free aur public hain, to YouTube akela kaafi hai; agar 2-4 bachche hain, to Meet ya WhatsApp. Aur koi platform students laakar nahi deta; marketplace listing sirf ek extra jagah hai. Fees students se UPI ya card se aati hai aur payout Razorpay settlement se, aam taur par T+2 din me, aapke bank me jaata hai.
+AllCoaching kab fit nahi: agar aapki saari classes free aur public hain, to YouTube akela kaafi hai; agar 2-4 bachche hain, to Meet ya WhatsApp. Aur koi platform students laakar nahi deta; marketplace listing sirf ek extra jagah hai. Fees students se UPI ya card se aati hai aur seedha aapke apne Razorpay me jaati hai, instant settlement available hai.
 
 Build your own academy. Try it free for 7 days.
 

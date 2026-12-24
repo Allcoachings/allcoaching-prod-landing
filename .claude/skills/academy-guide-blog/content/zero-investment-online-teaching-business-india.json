@@ -74,7 +74,7 @@
    "id": "ch6",
    "h2": "Pehle paid students tak — 7-step practical playbook.",
    "toc": "Pehle paid students tak — 7-step playbook",
-   "html": "<p>Yeh sequence AllCoaching par kaam karta hai; pehla paid student kab aayega, yeh aapki niche aur audience par depend karta hai.</p>\n      {{fig:_library/live|AllCoaching studio live classes: upcoming and past classes with their course and how students joined|Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.}}\n      <ol>\n<li><strong>Niche ek line me likhiye</strong> — subject + exam + bhasha.</li>\n<li><strong>studio.allcoaching.in par signup kariye</strong> — mobile OTP, naam, subject, brand color. 7 din free trial, card nahi.</li>\n<li><strong>Ek chhota course upload kariye</strong> — 5–10 lessons, ek \"mushkil topic\" par, PDF notes aur short videos mobile se.</li>\n<li><strong>Ek free demo live class rakhiye</strong> — YouTube Live, Zoom ya built-in live classroom par.</li>\n<li><strong>Link apne logon tak bhejiye</strong> — WhatsApp status, 3–5 relevant groups, Instagram story. Spam nahi, sahi log.</li>\n<li><strong>Marketplace listing on rakhiye</strong> — AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.</li>\n<li><strong>Trial ke andar plan chuniye</strong> — yearly Starter ₹6,999 + 10% (kam sales par) ya monthly ₹3,999 se 0% commission. Pehle student ka payment automatic payout se aapke bank me aata hai (gateway charges alag).</li>\n</ol>"
+   "html": "<p>Yeh sequence AllCoaching par kaam karta hai; pehla paid student kab aayega, yeh aapki niche aur audience par depend karta hai.</p>\n      {{fig:_library/live|AllCoaching studio live classes: upcoming and past classes with their course and how students joined|Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.}}\n      <ol>\n<li><strong>Niche ek line me likhiye</strong> — subject + exam + bhasha.</li>\n<li><strong>studio.allcoaching.in par signup kariye</strong> — mobile OTP, naam, subject, brand color. 7 din free trial, card nahi.</li>\n<li><strong>Ek chhota course upload kariye</strong> — 5–10 lessons, ek \"mushkil topic\" par, PDF notes aur short videos mobile se.</li>\n<li><strong>Ek free demo live class rakhiye</strong> — YouTube Live, Zoom ya built-in live classroom par.</li>\n<li><strong>Link apne logon tak bhejiye</strong> — WhatsApp status, 3–5 relevant groups, Instagram story. Spam nahi, sahi log.</li>\n<li><strong>Marketplace listing on rakhiye</strong> — AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.</li>\n<li><strong>Trial ke andar plan chuniye</strong> — yearly Starter ₹6,999 + 10% (kam sales par) ya monthly ₹3,999 se 0% commission. Pehle student ka payment seedha aapke apne Razorpay me aata hai (gateway charges alag).</li>\n</ol>"
   },
   {
    "id": "ch7",
@@ -172,7 +172,7 @@
   [
    "automatic-payouts",
    "Payments straight into your own Razorpay",
-   "Student ka payment automatic aapke bank account me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag aur settlement gateway ke schedule par."
+   "Student ka payment seedha aapke apne Razorpay me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag, aur instant settlement available."
   ],
   [
    "mobile-first",
@@ -238,7 +238,7 @@
    ],
    [
     "Plan chuniye",
-    "Trial ke andar yearly Starter (₹6,999 + 10%) ya monthly (₹3,999 se, 0% commission) chuniye. Payments automatic payout se bank me aate hain."
+    "Trial ke andar yearly Starter (₹6,999 + 10%) ya monthly (₹3,999 se, 0% commission) chuniye. Payments seedha aapke apne Razorpay me aate hain."
    ]
   ]
  },

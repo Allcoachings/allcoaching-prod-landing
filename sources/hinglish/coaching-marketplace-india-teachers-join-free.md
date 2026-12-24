@@ -173,7 +173,7 @@ schema_extra:
   - Own website and Android app on every plan; iOS on Growth and Pro, after 30 days
   - Listing on the AllCoaching marketplace app
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
-  - UPI and card checkout with automatic payouts
+  - UPI and card checkout with payments into your own Razorpay
   - DRM and watermarking
   - 7-day free trial, no card needed
   provider:
@@ -215,7 +215,7 @@ faq:
 - q: Big EdTech par teacher banna better hai ya apni academy?
   a: Big EdTech par reach mil sakti hai par students platform ke rehte hain aur terms platform tay karta hai. Apni academy me brand, price aur data aapke paas rehte hain. Kai educators agreement check karke dono karte hain.
 - q: AllCoaching par kitna revenue mera rehta hai?
-  a: Monthly plans par 0% commission — har sale ka 100% aapka. Yearly plans par 10% (Starter), 7.5% (Growth) ya 5% (Pro) fee per sale. Payment-gateway charges alag hain, aur payouts automatic aapke bank me aate hain.
+  a: Monthly plans par 0% commission — har sale ka 100% aapka. Yearly plans par 10% (Starter), 7.5% (Growth) ya 5% (Pro) fee per sale. Payment-gateway charges alag hain, aur paisa seedha aapke apne Razorpay me aata hai.
 - q: Kya mujhe apna app milega?
   a: Haan. Har plan me apna Android app, aapke Google Play Console account par ($25 ek baar). iOS app Growth aur Pro par, 30 din ke baad, aapke Apple Developer account par ($99 saal). Store review Google aur Apple karte hain.
 - q: Plan band karne par mere students aur data ka kya hoga?
@@ -342,7 +342,7 @@ faq:
 <ul>
 <li>Apni website (free .allcoaching.in address ya apna domain) aur apna Android app; iOS app Growth aur Pro par, 30 din ke baad — aapke apne developer accounts par.</li>
 <li>Courses, tests, PDF notes, YouTube Live ya Zoom par unlimited live classes, plus built-in live classroom ke monthly hours.</li>
-<li>UPI aur card checkout, automatic payouts, DRM aur watermarking.</li>
+<li>UPI aur card checkout, payments into your own Razorpay, DRM aur watermarking.</li>
 <li>AllCoaching marketplace app par listing — ek extra channel, guarantee nahi.</li>
 </ul>
 </section>
@@ -521,7 +521,7 @@ Pricing dekhein
 
         <details>
           <summary>AllCoaching par kitna revenue mera rehta hai?</summary>
-          <p>Monthly plans par 0% commission — har sale ka 100% aapka. Yearly plans par 10% (Starter), 7.5% (Growth) ya 5% (Pro) fee per sale. Payment-gateway charges alag hain, aur payouts automatic aapke bank me aate hain.</p>
+          <p>Monthly plans par 0% commission — har sale ka 100% aapka. Yearly plans par 10% (Starter), 7.5% (Growth) ya 5% (Pro) fee per sale. Payment-gateway charges alag hain, aur paisa seedha aapke apne Razorpay me aata hai.</p>
         </details>
 
         <details>

@@ -142,7 +142,7 @@ AllCoaching · Why Structurally Different
 - Marketplace listing included. Har plan me AllCoaching marketplace app par listing milti hai — ek extra channel, paid ads ya apne content ka replacement nahi.
 - **7 din free trial, phir monthly ₹3,999 se (0% commission) ya yearly ₹6,999 se.** No credit card, no setup fee. Yearly Starter par paid sales par 10% platform fee; monthly plans (₹3,999, ₹5,999 ya ₹7,999/mahina) par 0% commission.
 - **Educator-first ownership.** Aapke students aapke. Content portable. Data export available. Monthly plans kabhi bhi band kar sakte hain (paid mahine ke end tak chalte hain).
-- Monthly plans par 100% revenue (0% commission); yearly Starter par 90%. Payouts automatic aapke bank account me aate hain; gateway charges alag.
+- Monthly plans par 100% revenue (0% commission); yearly Starter par 90%. Paisa seedha aapke apne Razorpay me aata hai; gateway charges alag.
 - Hindi, English aur Hinglish. Aap kisi bhi bhasha me padha sakte ho; listing me apni bhasha aur exam saaf likhiye.
 
 Who it fits: Solo educators, small batch teachers, tuition centres, independent subject experts launching online for the first time, regional-language educators, aur teachers jo chahte hain ki students unke rahein (platform ke nahi). **Who it doesn't fit:** Multi-branch chains with 2,000+ existing students needing deep custom enterprise features (those fit white-label SaaS like Classplus/Teachmint), top 1% celebrity educators needing Big EdTech hyperscale reach.

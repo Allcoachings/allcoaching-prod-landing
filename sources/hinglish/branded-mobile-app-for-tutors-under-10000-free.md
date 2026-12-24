@@ -173,7 +173,7 @@ schema_extra:
   - Free .allcoaching.in address and own domain on every plan
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
   - Courses, tests and PDF notes with DRM and watermarking
-  - UPI and card checkout with automatic payouts
+  - UPI and card checkout with payments into your own Razorpay
   - Listing on the AllCoaching marketplace app
   - 7-day free trial, no card needed
   provider:
@@ -389,7 +389,7 @@ faq:
 <li><strong>Video</strong> — 512 GB storage aur 512 GB streaming mahina, 1080p; YouTube video unlimited (branded player).</li>
 <li><strong>Live classes</strong> — YouTube Live ya Zoom par unlimited; built-in live classroom 5 ghante mahina.</li>
 <li><strong>Courses, tests aur notes</strong> — unlimited courses, tests aur students; DRM aur watermarking.</li>
-<li><strong>Payments</strong> — UPI aur card checkout, automatic payouts aapke bank me (90% yearly Starter par; gateway charges alag).</li>
+<li><strong>Payments</strong> — UPI aur card checkout, paisa seedha aapke apne Razorpay me (90% yearly Starter par; gateway charges alag).</li>
 <li><strong>Team</strong> — 3 team seats; 6 ready landing pages; page builder aur blog.</li>
 <li><strong>Marketplace listing</strong> — AllCoaching marketplace app par listing, ek extra channel.</li>
 </ul>
@@ -450,7 +450,7 @@ faq:
 <p class="kicker">Section 07</p>
 <h2 class="h-chap font-display mt-3">Migration playbook —<br/><em>existing platform se AllCoaching tak.</em></h2>
 <p class="mt-7">Safe tareeka hai dono platform saath chalana: current students apne batch ke end tak wahin rahein, naye admissions nayi academy me jaayein. Time aapke content aur students par depend karta hai.</p>
-<div class="step-card mt-8"><div class="step-num">1</div><div><span class="step-l">Week 1 · Trial</span><h3>AllCoaching par academy banaiye.</h3><p>studio.allcoaching.in par signup kariye (7 din free, card nahi). Logo, colors aur ek poora course demo lesson ke saath upload kariye. Payout ke liye bank details jodiye.</p></div></div>
+<div class="step-card mt-8"><div class="step-num">1</div><div><span class="step-l">Week 1 · Trial</span><h3>AllCoaching par academy banaiye.</h3><p>studio.allcoaching.in par signup kariye (7 din free, card nahi). Logo, colors aur ek poora course demo lesson ke saath upload kariye. Payment ke liye apna Razorpay connect kijiye.</p></div></div>
 <div class="step-card"><div class="step-num">2</div><div><span class="step-l">Week 2-4 · Parallel run</span><h3>Dono platform saath chalaiye.</h3><p>Current students purane platform par rahein. Naye admissions ko apni website aur app ka link WhatsApp, YouTube aur Instagram par bhejiye. Apna Android app aapke Google Play Console se publish hota hai; store review Google karta hai.</p></div></div>
 <div class="step-card"><div class="step-num">3</div><div><span class="step-l">Term-end · Shift</span><h3>Records export kariye aur purana plan band kariye.</h3><p>Purane platform se student aur payment records download kariye, students ko pehle se inform kariye, aur purana plan renewal par khatam hone dijiye.</p></div></div>
 </section>
@@ -506,7 +506,7 @@ faq:
 <span style="opacity:.4;">·</span>
 <span>Monthly: stop any month</span>
 <span style="opacity:.4;">·</span>
-<span>Automatic payouts</span>
+<span>Payments into your own Razorpay</span>
 </div>
 </div>
 

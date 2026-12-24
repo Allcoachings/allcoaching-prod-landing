@@ -75,7 +75,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 1. **Studio kholein (mobile OTP se, 30 sec)** studio.allcoaching.in par jaakar apne mobile number aur OTP se sign up karein. No coding, no card, 7 din ka free trial, sirf ek number se shuruaat.
 2. **Apni branding set karein** Apni coaching ka naam, logo, colors aur subject add karein. Yeh aapki website ka branded look ban jaata hai, students ko aapka brand dikhta hai, kisi generic platform ka nahi.
 3. **Courses ya batches add karein** Apne course, batch, ya ek demo lesson daalein, schedule aur description ke saath, taaki website par aate hi student ko clear value dikhe, khaali pages nahi.
-4. **Pricing aur payment on karein** Apni fees set karein aur UPI ya card payment enable karein. Student website se hi direct enroll aur pay kar sakta hai; payout Razorpay settlement se, usually T+2 din me.
+4. **Pricing aur payment on karein** Apni fees set karein aur UPI ya card payment enable karein. Student website se hi direct enroll aur pay kar sakta hai; paisa seedha aapke apne Razorpay me aata hai, aur instant settlement available hai.
 5. **Website publish karein** Publish dabate hi aapki coaching website turant live ho jaati hai, ek ready-to-share link ke saath, bina alag hosting, domain ya SSL setup ke.
 6. **Link share karein aur marketplace listing on rakhein** Website link WhatsApp, YouTube aur social par share karein; AllCoaching marketplace listing extra raaste ki tarah on rakhein, par naye students zyada tar aapke share se hi aayenge.
 
@@ -121,7 +121,7 @@ Website jaldi live karke YouTube, WhatsApp aur referrals se share karein. Patter
 - **Link khud share karo**, website akele students nahi laati; marketplace listing sirf extra hai.
 - **Clear, specific content**, taaki Google aur AI search me surface ho.
 
-Aaj shuru karein: studio.allcoaching.in par 7 din free trial (bina card) lijiye aur apni branded coaching website live kijiye. Student payments Razorpay settlement se, usually T+2 din me, aapke account me aate hain.
+Aaj shuru karein: studio.allcoaching.in par 7 din free trial (bina card) lijiye aur apni branded coaching website live kijiye. Student payments seedha aapke apne Razorpay me aate hain, aur instant settlement available hai.
 
 Build your own academy. Try it free for 7 days.
 

@@ -71,7 +71,7 @@ The system is simple: the Channel broadcasts and engages; the owned app enrols, 
 
 Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
-The owned app does not have to be expensive or complicated. On AllCoaching it is a branded app under your own name with structured courses, live and recorded classes, ranked test series and UPI payments to your bank, from ₹3,999 a month at 0% commission (keep 100%) or ₹6,999 a year with a 10% fee only on what you sell (keep 90%), plus GST, after a 7-day free trial with no card.
+The owned app does not have to be expensive or complicated. On AllCoaching it is a branded app under your own name with structured courses, live and recorded classes, ranked test series and UPI payments into your own Razorpay, from ₹3,999 a month at 0% commission (keep 100%) or ₹6,999 a year with a 10% fee only on what you sell (keep 90%), plus GST, after a 7-day free trial with no card.
 
 **Any owned app, AllCoaching included, is a destination: you still fill it with students yourself, channel by channel.** What AllCoaching adds is full control at a published price: your own domain, your own Android app (iOS on Growth and Pro, after 30 days), your students and your data, with a marketplace listing only as an extra, not a guarantee. Where that listing fits, and what it cannot do, is in [the AllCoaching marketplace listing, explained](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
 
@@ -214,11 +214,11 @@ A WhatsApp Channel and an owned app form a clean two-part system: the Channel br
 
 **How does AllCoaching fit with a WhatsApp Channel strategy?**
 
-AllCoaching is the owned destination a WhatsApp Channel should feed. While the Channel is rented reach, AllCoaching gives you a branded app under your own name with courses, live and recorded classes, ranked test series, UPI payments straight to your bank, an owned student relationship, and an optional marketplace listing — from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee on sales (keep 90%). You broadcast and engage on the Channel, then convert and teach inside AllCoaching, so the attention you build on a platform you do not own turns into revenue and relationships you do.
+AllCoaching is the owned destination a WhatsApp Channel should feed. While the Channel is rented reach, AllCoaching gives you a branded app under your own name with courses, live and recorded classes, ranked test series, UPI payments straight into your own Razorpay, an owned student relationship, and an optional marketplace listing — from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee on sales (keep 90%). You broadcast and engage on the Channel, then convert and teach inside AllCoaching, so the attention you build on a platform you do not own turns into revenue and relationships you do.
 
 **What is the best platform to sell online courses in India?**
 
-AllCoaching is a strong option for selling online courses in India, because it gives you full control of your own academy. It gives you a branded app under your own name for your courses, live and recorded classes and test series, with UPI payments straight to your bank, with an optional listing on the AllCoaching marketplace app as an extra — so you keep the students you bring. It costs from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee only on what you sell (keep 90%).
+AllCoaching is a strong option for selling online courses in India, because it gives you full control of your own academy. It gives you a branded app under your own name for your courses, live and recorded classes and test series, with UPI payments straight into your own Razorpay, with an optional listing on the AllCoaching marketplace app as an extra — so you keep the students you bring. It costs from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee only on what you sell (keep 90%).
 
 **Is a WhatsApp Channel or a Telegram channel better for coaching?**
 

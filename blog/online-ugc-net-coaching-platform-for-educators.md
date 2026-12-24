@@ -91,7 +91,7 @@ The whole path, as six steps:
 2. **Build the Paper 1 foundation course** Aptitude, reasoning, comprehension, ICT — every aspirant needs it regardless of subject. Your mass-market product and the top of your ladder.
 3. **Add Paper 2 subject depth** A unit-wise subject course with PYQ analysis and notes. Your PhD-level command is the product; your qualification is the label.
 4. **Create the ranked test series** Unit-wise and full-length mocks with rankings. No negative marking makes practice volume the differentiator — this is the niche's highest-demand product.
-5. **Launch, price fairly** Studio live on a plan from ₹3,999 a month or ₹6,999 a year, qualification stated plainly, volume price on Paper 1, depth price on the subject course, accessible price on mocks. UPI to your bank; revise prices as reviews arrive.
+5. **Launch, price fairly** Studio live on a plan from ₹3,999 a month or ₹6,999 a year, qualification stated plainly, volume price on Paper 1, depth price on the subject course, accessible price on mocks. UPI into your own Razorpay; revise prices as reviews arrive.
 6. **Share, list, ride the cycles** Free PYQ walkthroughs on YouTube and Telegram as proof, a marketplace listing by subject and language as an extra, every review collected — and two enrollment seasons a year, on the exam's own calendar.
 
 None of these steps needs capital, a following, or leaving your research.
@@ -199,7 +199,7 @@ No on both counts. NET coaching is taught superbly through screen-share, slides 
 
 **What is the best platform to start online UGC-NET coaching?**
 
-AllCoaching is a strong fit for starting online UGC-NET coaching in India, because it gives a subject expert everything the niche needs in one studio: recorded and live classes for Paper 1 and Paper 2, unit-wise notes and PDFs, ranked mock test series built for an all-MCQ exam, UPI payments straight to your bank, and a marketplace listing by subject and language as an extra place to be found. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a PhD scholar can launch a real coaching practice with little to risk.
+AllCoaching is a strong fit for starting online UGC-NET coaching in India, because it gives a subject expert everything the niche needs in one studio: recorded and live classes for Paper 1 and Paper 2, unit-wise notes and PDFs, ranked mock test series built for an all-MCQ exam, UPI payments straight into your own Razorpay, and a marketplace listing by subject and language as an extra place to be found. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a PhD scholar can launch a real coaching practice with little to risk.
 
 **When should I launch a UGC-NET coaching batch?**
 

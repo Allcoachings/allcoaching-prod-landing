@@ -81,7 +81,7 @@ Getting paid: connect your own Razorpay once and course payments go straight int
 2. **Set up your own branded studio** Create a studio and app under your own name — no website to build, no developer, no tech background. This becomes the home of your courses, students and payments.
 3. **Record a signature course at your pace** Record your best topic once, in short calm lessons on your own schedule. It then sells again and again without you being live — the calm base of your income.
 4. **Add a small live batch or test series (optional)** If you want student contact, add a doubt session a few times a week or a ranked test series. Extras for those who want them — the recorded course alone can earn.
-5. **Price fairly and take UPI payments** Set a fair price and accept UPI straight to your bank — no cash, no agents, no middlemen.
+5. **Price fairly and take UPI payments** Set a fair price and accept UPI into your own Razorpay — no cash, no agents, no middlemen.
 6. **Reach students through your own circle** Share free lessons with former students, parents and WhatsApp groups; a marketplace listing is only an extra. State your experience plainly; reviews bring the next students.
 
 ## The verdict.
@@ -190,7 +190,7 @@ Yes, and for many subjects it is an advantage. A large share of Indian students 
 
 **What is the best platform for a retired teacher to earn online in India?**
 
-AllCoaching is one of the best platforms for a retired teacher to earn online in India, because it needs no technical background, starts with a 7-day free trial, and includes a marketplace listing as an extra. It gives you a branded app under your own name for recorded and live courses and test series, UPI payments straight to your bank, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — turning a career of experience into a dignified second income with a 7-day free trial to begin.
+AllCoaching is one of the best platforms for a retired teacher to earn online in India, because it needs no technical background, starts with a 7-day free trial, and includes a marketplace listing as an extra. It gives you a branded app under your own name for recorded and live courses and test series, UPI payments straight into your own Razorpay, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — turning a career of experience into a dignified second income with a 7-day free trial to begin.
 
 **Can I earn a passive income without teaching live every day?**
 

@@ -82,7 +82,7 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 - **Video** — 512 GB storage aur 512 GB streaming mahina, 1080p; YouTube video unlimited (branded player).
 - **Live classes** — YouTube Live ya Zoom par unlimited; built-in live classroom 5 ghante mahina.
 - **Courses, tests aur notes** — unlimited courses, tests aur students; DRM aur watermarking.
-- **Payments** — UPI aur card checkout, payments straight into your own Razorpay aapke bank me (90% yearly Starter par; gateway charges alag).
+- **Payments** — UPI aur card checkout, paisa seedha aapke apne Razorpay me (90% yearly Starter par; gateway charges alag).
 - **Team** — 3 team seats; 6 ready landing pages; page builder aur blog.
 - **Marketplace listing** — AllCoaching marketplace app par listing, ek extra channel.
 
@@ -138,7 +138,7 @@ Apni situation ke hisaab se chuniye. Honest answers, fast answers nahi:
 
 Safe tareeka hai dono platform saath chalana: current students apne batch ke end tak wahin rahein, naye admissions nayi academy me jaayein. Time aapke content aur students par depend karta hai.
 
-1. **Week 1 · Trial. AllCoaching par academy banaiye.** studio.allcoaching.in par signup kariye (7 din free, card nahi). Logo, colors aur ek poora course demo lesson ke saath upload kariye. Payout ke liye bank details jodiye.
+1. **Week 1 · Trial. AllCoaching par academy banaiye.** studio.allcoaching.in par signup kariye (7 din free, card nahi). Logo, colors aur ek poora course demo lesson ke saath upload kariye. Payment ke liye apna Razorpay connect kijiye.
 2. **Week 2: Dono platform saath chalaiye.** Current students purane platform par rahein. Naye admissions ko apni website aur app ka link WhatsApp, YouTube aur Instagram par bhejiye. Apna Android app aapke Google Play Console se publish hota hai; store review Google karta hai.
 3. **Term-end · Shift. Records export kariye aur purana plan band kariye.** Purane platform se student aur payment records download kariye, students ko pehle se inform kariye, aur purana plan renewal par khatam hone dijiye.
 

@@ -176,7 +176,7 @@ schema_extra:
   - Own website and Android app on every plan; iOS on Growth and Pro, after 30 days
   - Listing on the AllCoaching marketplace app
   - Unlimited live classes on YouTube Live or Zoom
-  - UPI and card checkout with automatic payouts
+  - UPI and card checkout with payments into your own Razorpay
   - DRM and watermarking
   provider:
     '@id': https://allcoaching.in/#organization
@@ -304,7 +304,7 @@ faq:
 <div class="cmp-scroll"><div class="cmp">
 <div class="cmp-h4"><span></span><span>Free tools</span><span>Free plan elsewhere</span><span style="color:#5B6CFF; font-weight:700;">★ AllCoaching</span></div>
 <div class="cmp-r4"><span>Cost</span><span>₹0</span><span>Check limits and fee per sale</span><span class="cmp-acc">7-day free trial, then ₹3,999/mo (0%) or ₹6,999/yr + 10%</span></div>
-<div class="cmp-r4"><span>Payments and access</span><span>Manual</span><span>Varies</span><span class="cmp-acc">Automatic checkout, access and payouts</span></div>
+<div class="cmp-r4"><span>Payments and access</span><span>Manual</span><span>Varies</span><span class="cmp-acc">Automatic checkout and access; payments into your own Razorpay</span></div>
 <div class="cmp-r4"><span>Own brand</span><span>Channel or group name</span><span>Often the platform's</span><span class="cmp-acc">Own domain and Android app; iOS on Growth and Pro</span></div>
 <div class="cmp-r4"><span>Where students come from</span><span>Your channels</span><span>Your channels</span><span class="cmp-acc">Your channels + marketplace listing</span></div>
 </div></div>
@@ -400,7 +400,7 @@ faq:
 <span style="opacity:.4;">·</span>
 <span>Marketplace listing included</span>
 <span style="opacity:.4;">·</span>
-<span>Automatic payouts</span>
+<span>Payments into your own Razorpay</span>
 </div>
 </div>
 

@@ -274,7 +274,7 @@ Two shifts are worth planning for.
 
 **1. UPI and WhatsApp are the default rails.** Parents pay on UPI and read WhatsApp. A fee system that is not UPI-first, or still relies on SMS-only reminders, is already behind.
 
-**2. Fee collection is moving into the platform you sell on.** Running checkout, content hosting, live classes and payouts in separate tools costs more and breaks more often than one platform that does all of it. Standalone fee tools will remain for institutes with mostly offline fees.
+**2. Fee collection is moving into the platform you sell on.** Running checkout, content hosting and live classes in separate tools costs more and breaks more often than one platform that does all of it. Standalone fee tools will remain for institutes with mostly offline fees.
 
 Build your own academy. Try it free for 7 days.
 
@@ -339,7 +339,7 @@ A service that processes online payments between a student's bank and the instit
 
 Checkout-Integrated Fees
 
-Fee management embedded within a selling platform such as AllCoaching, where fee collection, GST invoicing, content hosting, a marketplace listing, and unified payouts all live in one system. Contrasts with standalone fee management software, which handles only fees and leaves discovery, hosting, and marketing to the educator's own budget and operational time.
+Fee management embedded within a selling platform such as AllCoaching, where fee collection, GST invoicing, content hosting, a marketplace listing, and payments into your own Razorpay all live in one system. Contrasts with standalone fee management software, which handles only fees and leaves discovery, hosting, and marketing to the educator's own budget and operational time.
 
 ## Frequently asked questions
 

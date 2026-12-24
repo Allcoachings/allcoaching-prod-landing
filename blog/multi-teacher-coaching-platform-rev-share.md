@@ -58,13 +58,13 @@ For a faculty, check seats too: every plan includes 3, 5 or 7 team seats (Starte
 
 "Revenue share" can mean two things in an institute. On AllCoaching, **any fee per sale is between the platform and the institute: 0% on every monthly plan, or 10%, 7.5% or 5% on yearly Starter, Growth or Pro**. It is calculated on sales, not on the number of teachers.
 
-What the platform does not do is decide how the institute pays its teachers. **That internal split is the institute's own arrangement** — a revenue percentage, a salary, a per-batch share, whatever the institute and its faculty agree. Payouts reach the institute's bank; the institute pays its teachers on its own terms.
+What the platform does not do is decide how the institute pays its teachers. **That internal split is the institute's own arrangement** — a revenue percentage, a salary, a per-batch share, whatever the institute and its faculty agree. Payments go into the institute's own Razorpay; the institute pays its teachers on its own terms.
 
 Question Often Asked
 
 ### Does the platform automatically pay each of my teachers their share?
 
-No — and that is by design. **Payouts go to the institute: 100% of each sale on a monthly plan, or 90%, 92.5% or 95% on a yearly plan**, and the institute divides its share among teachers itself. There is no automated owner-to-teacher payout split, which keeps faculty arrangements in the institute's hands.
+No — and that is by design. **Sales go to the institute's own Razorpay: 100% of each sale on a monthly plan, or 90%, 92.5% or 95% on a yearly plan**, and the institute divides its share among teachers itself. There is no automated owner-to-teacher payout split, which keeps faculty arrangements in the institute's hands.
 
 ## What multi-teacher support includes.
 
@@ -75,7 +75,7 @@ Courses in the studio: each card shows its status, students, revenue and price. 
 1. **Launch the institute's branded studio** Start the 7-day free trial and create one branded studio and app under your institute's name and logo. No setup fee; the plan price is published — from ₹3,999 a month or ₹6,999 a year.
 2. **Add each teacher with a separate login** Give each faculty member their own login under the institute brand, within your plan's seats (3, 5 or 7 on Starter, Growth and Pro, yearly or monthly), so teachers manage their own work without sharing one account.
 3. **Let each teacher own their batches** Assign each teacher their own courses, batches, recorded lessons and test series. Roles apply to the whole studio, so agree who edits what; the institute keeps one branded student experience.
-4. **Set prices and take payments** Set course and batch prices and collect fees through UPI and card checkout. Payouts reach the institute's bank automatically.
+4. **Set prices and take payments** Set course and batch prices and collect fees through UPI and card checkout. Payments go straight into the institute's own Razorpay.
 5. **Keep up to 100%, settle teacher payments yourself** On a monthly plan the institute keeps 100% of each sale; on a yearly plan, 90–95%. How the institute pays its teachers is its own internal arrangement.
 6. **Switch on your marketplace listing** Turn on the AllCoaching marketplace listing so students browsing by exam, subject or language can find your courses — an extra channel alongside the institute's own marketing.
 
@@ -109,7 +109,7 @@ So what is the best multi-teacher coaching platform on revenue share? **It is th
 
 - **Pay on sales, not per seat** — choose monthly 0% or yearly fee-per-sale by your sales level.
 - **Count your seats** — 3, 5 or 7 on Starter, Growth and Pro, yearly or monthly; move up a plan as the faculty grows, and ask AllCoaching first above 7.
-- **Keep faculty economics in-house** — payouts reach the institute; the institute pays teachers on its own terms.
+- **Keep faculty economics in-house** — payments go into the institute's own Razorpay; the institute pays teachers on its own terms.
 - **Build discovery per teacher** — course pages, teacher content and a marketplace listing.
 
 You can start today. Set up your branded studio on studio.allcoaching.in with a 7-day free trial, add your teachers under one institute brand, and choose the plan that fits your sales — from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale.
@@ -165,7 +165,7 @@ How a multi-teacher institute divides its share of sales among individual teache
 
 Payments straight into your own Razorpay
 
-A settlement model where the institute's share of a student payment reaches its bank account automatically, rather than on a monthly cycle. **It keeps cash flow with the institute as fees are collected across all teachers.**
+A model where each student payment goes straight into the institute's own Razorpay account, rather than being paid out by the platform on a monthly cycle. **It keeps cash flow with the institute as fees are collected across all teachers.**
 
 Marketplace Discovery
 

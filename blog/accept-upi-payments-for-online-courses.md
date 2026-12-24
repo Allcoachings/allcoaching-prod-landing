@@ -100,7 +100,7 @@ Here is the full setup, in the order that avoids rework. Much of the time goes o
 5. **Connect payment to course access** Make sure a confirmed payment enrols the student in the right course automatically, so you never add students by hand.
 6. **Write a refund and support policy** Publish a short refund policy and one support contact before the first sale, so payment questions have a clear answer.
 7. **Test with a real payment** Buy your own course from a budget Android phone on mobile data with two or three UPI apps, then check the record, the access and the confirmation message.
-8. **Share the course link and reconcile monthly** Put one course link in YouTube, WhatsApp and Instagram, then match payouts in your bank to sales once a month and export the records.
+8. **Share the course link and reconcile monthly** Put one course link in YouTube, WhatsApp and Instagram, then match the money in your Razorpay to sales once a month and export the records.
 
 ### Step 5 in detail: connect payment to access
 

@@ -85,7 +85,7 @@ The eight basics students expect on day one. Studio preview · sample data.
 7. **Payments:** UPI and card checkout that opens the course automatically once the payment succeeds.
 8. **Your brand:** your academy name, logo and colours, so students know whose app they installed.
 
-On AllCoaching all eight sit in one studio. Videos come in through YouTube and are unlimited on every plan, PDF notes and test series live in the Content section, live classes run on YouTube Live or Zoom without limits, plus built-in live classroom hours, and UPI or card checkout opens access on its own, with payouts through Razorpay. The same courses appear on your academy website and in your app. For the course itself, our guide to [creating your first online course](https://allcoaching.in/blog/create-your-first-online-course-india) covers structure, recording and tests in detail.
+On AllCoaching all eight sit in one studio. Videos come in through YouTube and are unlimited on every plan, PDF notes and test series live in the Content section, live classes run on YouTube Live or Zoom without limits, plus built-in live classroom hours, and UPI or card checkout opens access on its own, with payments into your own Razorpay. The same courses appear on your academy website and in your app. For the course itself, our guide to [creating your first online course](https://allcoaching.in/blog/create-your-first-online-course-india) covers structure, recording and tests in detail.
 
 Question educators ask
 

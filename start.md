@@ -53,7 +53,7 @@ What happens after you sign up
 2. 02 **Choose a plan** Yearly from ₹6,999 with a small fee per sale, or monthly at 0% commission from ₹3,999. Move up any time.
 3. 03 **Upload a course** Recorded lectures, PDF notes, a test series. Set your prices. No coding, no developer.
 4. 04 **Connect your domain** Point a domain you already own at your academy, or launch on your free allcoaching.in address first.
-5. 05 **Set up payment** Switch on UPI and card checkout. Payments settle to your bank automatically.
+5. 05 **Set up payment** Switch on UPI and card checkout. Payments go straight into your own Razorpay.
 6. 06 **Publish and start selling** Share your link. Your courses can also be listed on the marketplace app, as an extra. **You keep 90–100%**, depending on your plan.
 
 What you get

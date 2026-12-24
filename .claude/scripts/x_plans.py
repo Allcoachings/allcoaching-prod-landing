@@ -167,7 +167,7 @@ def compare():
             ('Coupons &amp; lead forms', None, same(tick)),
             ('Plugins', 'YouTube, Zoom, WhatsApp, Meta Pixel, Tag Manager', same(tick)),
             ('Marketplace discovery', None, same(tick)),
-            ('Payouts to your bank', 'Razorpay settlement, usually T+2 days; instant available', same(tick)),
+            ('Student payments', 'Your own Razorpay, instant settlement available', same(tick)),
             ('Export your data', 'Any time, and for 30 days after you stop', same(tick)),
         ]),
     ]

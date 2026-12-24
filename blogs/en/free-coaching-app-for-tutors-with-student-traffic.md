@@ -62,7 +62,7 @@ What helps a listing: a specific niche ("NEET Biology, Hindi medium"), a clear c
 |  | Free tools | Free plan elsewhere | ★ AllCoaching |
 | --- | --- | --- | --- |
 | Cost | ₹0 | Check limits and fee per sale | 7-day free trial, then ₹3,999/mo (0%) or ₹6,999/yr + 10% |
-| Payments and access | Manual | Varies | Automatic checkout, access and payouts |
+| Payments and access | Manual | Varies | Automatic checkout and access; payments into your own Razorpay |
 | Own brand | Channel or group name | Often the platform's | Own domain and Android app; iOS on Growth and Pro |
 | Where students come from | Your channels | Your channels | Your channels + marketplace listing |
 

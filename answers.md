@@ -689,7 +689,7 @@ URL: https://allcoaching.in/answers/retired-teacher-first-online-course
 
 **Who helps me if I get stuck?** Write to us on WhatsApp at +91 98899 77262 or at contact@allcoaching.in. There is no sales call; you set it up yourself, and we answer questions on the way.
 
-**How do students pay me?** By UPI or card on your course page. The money, after the 10% fee and gateway charges, reaches your bank on Razorpay settlement, usually T+2 days.
+**How do students pay me?** By UPI or card on your course page. The money, after the 10% fee and gateway charges, is in your own Razorpay, with instant settlement available.
 
 **What if teaching online does not work out for me?** Try it in the 7-day free trial first, with no card. Paid plans have no refunds; if you stop later, the academy goes offline at the end of the paid period and you get 30 days to export your content.
 
@@ -852,7 +852,7 @@ URL: https://allcoaching.in/answers/two-partner-coaching-team-logins
 
 - Both partners need equal control of billing and payouts. The studio has one Owner, and only the Owner sees billing and payouts and adds people. Agree in writing who holds it.
 - Each teacher must see only their own batch. Editor and Analyst work across the academy; check in the free trial whether that is enough separation for you.
-- You want each teacher's share of sales paid out automatically. Payouts go to the academy's bank account; splitting income between partners and teachers stays your own arrangement.
+- You want each teacher's share of sales paid out automatically. Payments go into the academy's own Razorpay account; splitting income between partners and teachers stays your own arrangement.
 - Only five of you will ever log in and sales stay under about ₹4.8 lakh. Then yearly Growth, ₹12,999 a year plus 7.5% with 5 seats, costs less.
 
 **Also asked as:** "Coaching platform with separate logins for partners and teachers" · "How do I give teachers their own login without sharing the admin password?" · "Do partner aur 4 teacher hain, sabka alag login chahiye, kaunsa plan lein?" · "कोचिंग में पार्टनर और टीचरों के अलग-अलग लॉगिन कैसे बनाएं?" · "LMS with Owner, Editor and Analyst roles for a coaching team"
@@ -865,7 +865,7 @@ URL: https://allcoaching.in/answers/two-partner-coaching-team-logins
 
 **Does each teacher need a separate plan?** No. Seats are part of your plan: 7 on Pro, owner included. Each teacher signs in with the phone number or email you add.
 
-**How do we split income between partners?** Payouts go to the academy's bank account. Split it as your partnership deed says; the transactions export gives both partners the same numbers.
+**How do we split income between partners?** Payments go into the academy's own Razorpay account. Split it as your partnership deed says; the transactions export gives both partners the same numbers.
 
 ## I teach guitar and music theory online, and my students keep asking for a certificate when they finish. Which platform gives completion certificates in my academy's name?
 
@@ -1316,7 +1316,7 @@ URL: https://allcoaching.in/answers/two-branch-coaching-one-app-separate-batches
 **Not the fit when:**
 
 - All eight of you need your own login. Pro, the largest plan, has 7 seats with the owner included, on yearly or monthly billing. Ask AllCoaching at contact@allcoaching.in before you choose.
-- Each branch needs its own payouts. Online fees from every course settle to the academy's one bank account. Splitting money between branches stays your own accounting.
+- Each branch needs its own Razorpay account. Online fees from every course settle to the academy's one bank account. Splitting money between branches stays your own accounting.
 - A branch head must see only their own branch. There are no per-course permissions; Editor and Analyst logins work across the whole academy. Check in the free trial whether that is enough separation for you.
 - You need branch-wise accounts, salaries or a school ERP. The studio runs courses, batches, attendance, tests and online fees, not branch profit and loss or payroll.
 - Each branch should have its own brand and app. One academy has one name, one website and one app. Two brands means two academies, each on its own plan.

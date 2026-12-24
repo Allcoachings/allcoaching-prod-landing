@@ -189,7 +189,7 @@ Plans from Rs 3,999 a month or Rs 6,999 a year, renewing annually — no separat
 
 **Can I serve AILET and other law entrances from the same app?**
 
-Yes — and you should, because the preparation overlaps heavily. AILET and most other law entrances test the same passage-based skills with pattern differences, so a coach's passage bank, legal GK compendium and live discussions serve the whole cluster with exam-specific mock variants layered on top. The same studio sells the CLAT series, an AILET variant, the GK compendium as a subscription and the live batch as separate products under one brand, sharing one student account, one checkout and one payout, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
+Yes — and you should, because the preparation overlaps heavily. AILET and most other law entrances test the same passage-based skills with pattern differences, so a coach's passage bank, legal GK compendium and live discussions serve the whole cluster with exam-specific mock variants layered on top. The same studio sells the CLAT series, an AILET variant, the GK compendium as a subscription and the live batch as separate products under one brand, sharing one student account, one checkout and one Razorpay account, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
 
 **How long does it take to launch my own CLAT coaching app?**
 

@@ -75,7 +75,7 @@ The whole path, as six steps you fit around your job:
 2. **Check your employment terms** Take ten minutes to confirm your contract allows general outside teaching on your own time. Teach public skills, use your own equipment, share no confidential material.
 3. **Set up your own branded studio** Create a studio and app under your own name in an evening, on the 7-day free trial with no card. This is where your course, students and payments live.
 4. **Record a course over a few weekends** Record one short module a weekend over a month. Made once, it then sells again and again — the passive base of your side income.
-5. **Price it and take UPI payments** Price for the career value it delivers, and accept UPI straight to your bank. Because it is recorded, the income arrives while you work.
+5. **Price it and take UPI payments** Price for the career value it delivers, and accept UPI into your own Razorpay. Because it is recorded, the income arrives while you work.
 6. **Share it, keep live light** Share it on LinkedIn, YouTube and WhatsApp, with a marketplace listing as an extra; your credibility and reviews convert them. Add an optional weekend cohort only if you want it.
 
 ## The verdict.
@@ -184,7 +184,7 @@ Yes — a recorded course is one of the most genuine passive income options avai
 
 **What is the best platform for a working professional to teach online on the side?**
 
-AllCoaching suits a working professional building a teaching side income in India, because it is recorded-first, needs little capital, and earns without ongoing time. It gives you a branded app under your own name to host a recorded course and optional live cohorts, UPI payments straight to your bank, and a marketplace listing as an extra place to be found. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a professional can build a passive income stream around their job with little to risk to begin.
+AllCoaching suits a working professional building a teaching side income in India, because it is recorded-first, needs little capital, and earns without ongoing time. It gives you a branded app under your own name to host a recorded course and optional live cohorts, UPI payments straight into your own Razorpay, and a marketplace listing as an extra place to be found. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a professional can build a passive income stream around their job with little to risk to begin.
 
 **Does teaching on the side help my main career too?**
 

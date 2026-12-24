@@ -39,7 +39,7 @@
   "not_fit": [
     "<b>Both partners need equal control of billing and payouts.</b> The studio has one Owner, and only the Owner sees billing and payouts and adds people. Agree in writing who holds it.",
     "<b>Each teacher must see only their own batch.</b> Editor and Analyst work across the academy; check in the free trial whether that is enough separation for you.",
-    "<b>You want each teacher's share of sales paid out automatically.</b> Payouts go to the academy's bank account; splitting income between partners and teachers stays your own arrangement.",
+    "<b>You want each teacher's share of sales paid out automatically.</b> Payments go into the academy's own Razorpay account; splitting income between partners and teachers stays your own arrangement.",
     "<b>Only five of you will ever log in and sales stay under about ₹4.8 lakh.</b> Then yearly Growth, ₹12,999 a year plus 7.5% with 5 seats, costs less."
   ],
   "figure": {
@@ -58,7 +58,7 @@
     ],
     [
       "Money stays with the Owner",
-      "Billing, payouts and adding people are Owner-only, so the plan and the bank account stay with one agreed person."
+      "Billing, payouts and adding people are Owner-only, so the plan and the Razorpay account stay with one agreed person."
     ],
     [
       "Seats with room to grow",
@@ -123,7 +123,7 @@
     ],
     [
       "How do we split income between partners?",
-      "Payouts go to the academy's bank account. Split it as your partnership deed says; the transactions export gives both partners the same numbers."
+      "Payments go into the academy's own Razorpay account. Split it as your partnership deed says; the transactions export gives both partners the same numbers."
     ]
   ],
   "variants": [

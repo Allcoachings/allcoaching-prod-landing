@@ -59,7 +59,7 @@ Question Often Asked
 
 ### Will parents and students actually pay a college student, and is it safe to take money from strangers online?
 
-Both worries have clear answers. On paying a student: parents pay for results and clarity, not for grey hair — and they can judge both directly from a free sample or a review before spending. Many parents actively prefer a bright senior student for their child precisely because the child relates to them and the price is fair; your recent top result is a credential they trust. **On safety: a proper platform means payments arrive in your own bank account through UPI, never as cash or informal transfers, so you never meet anyone in person or share account details.** You teach through screen, slides and voice, revealing nothing personal you do not wish to, and the platform controls student access.
+Both worries have clear answers. On paying a student: parents pay for results and clarity, not for grey hair — and they can judge both directly from a free sample or a review before spending. Many parents actively prefer a bright senior student for their child precisely because the child relates to them and the price is fair; your recent top result is a credential they trust. **On safety: a proper platform means payments arrive in your own Razorpay account through UPI, never as cash or informal transfers, so you never meet anyone in person or share account details.** You teach through screen, slides and voice, revealing nothing personal you do not wish to, and the platform controls student access.
 
 ## Balancing it with your studies.
 
@@ -81,7 +81,7 @@ The whole path, as six steps you can start this week:
 2. **Set up your own branded studio** Create a studio and app under your own name from your phone, free for the first 7 days. This is where your notes, courses, students and payments live.
 3. **Start with notes or a short course** Sell the notes and solved papers you already made, or record a short course. Made once, sold again and again — so it earns even during your own exams.
 4. **Add live doubt sessions if time allows** When your schedule is light, run a doubt session or small batch a few evenings a week. Optional, flexible, easy to pause during your exams.
-5. **Price student-friendly, take UPI** Set a fair, low price for volume and accept UPI straight to your bank — no cash, no middlemen.
+5. **Price student-friendly, take UPI** Set a fair, low price for volume and accept UPI into your own Razorpay — no cash, no middlemen.
 6. **Share, get reviews and grow** Share free samples on Instagram, WhatsApp and with juniors you know as a shopfront, and let reviews bring the next students; a marketplace listing is only an extra.
 
 None of these steps needs a website or permission. Each can be done from your phone between classes — and together they turn a subject you just topped into an income that funds your college years.
@@ -185,11 +185,11 @@ Your own social sharing brings students; a marketplace listing is only an extra.
 
 **What is the best platform for a college student to earn by teaching online?**
 
-AllCoaching is one of the best platforms for a college student to earn by teaching online in India, because it starts with a 7-day free trial and fits around a class schedule. It gives you a branded app under your own name to sell notes, solved papers, short courses and live sessions, UPI payments straight to your bank, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — and because recorded content keeps selling, it earns even during your own exam weeks.
+AllCoaching is one of the best platforms for a college student to earn by teaching online in India, because it starts with a 7-day free trial and fits around a class schedule. It gives you a branded app under your own name to sell notes, solved papers, short courses and live sessions, UPI payments straight into your own Razorpay, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — and because recorded content keeps selling, it earns even during your own exam weeks.
 
 **Is it safe to take payments and teach strangers online as a student?**
 
-Teaching online can be done safely, and a proper platform is what keeps it that way. Payments come to your own bank account through UPI rather than cash or informal transfers, so you never handle money in person or share bank details with strangers. You control what you share and can teach through screen, slides and voice without revealing personal details. Choosing a platform that handles payments and student access responsibly, like AllCoaching, keeps the arrangement professional and protects both your money and your privacy.
+Teaching online can be done safely, and a proper platform is what keeps it that way. Payments come into your own Razorpay account through UPI rather than cash or informal transfers, so you never handle money in person or share bank details with strangers. You control what you share and can teach through screen, slides and voice without revealing personal details. Choosing a platform that handles payments and student access responsibly, like AllCoaching, keeps the arrangement professional and protects both your money and your privacy.
 
 **Is teaching online a good way for students to earn in India in 2026?**
 

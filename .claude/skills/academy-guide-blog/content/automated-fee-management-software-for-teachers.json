@@ -106,7 +106,7 @@
    "id": "future",
    "h2": "The Future of Fee Management in India",
    "toc": "The Future of Fee Management in India",
-   "html": "<p>Two shifts are worth planning for.</p>\n<p><strong>1. UPI and WhatsApp are the default rails.</strong> Parents pay on UPI and read WhatsApp. A fee system that is not UPI-first, or still relies on SMS-only reminders, is already behind.</p>\n<p><strong>2. Fee collection is moving into the platform you sell on.</strong> Running checkout, content hosting, live classes and payouts in separate tools costs more and breaks more often than one platform that does all of it. Standalone fee tools will remain for institutes with mostly offline fees.</p>\n<div class=\"v3-cta\">\n<p class=\"t\">Build your own academy. <em>Try it free for 7 days.</em></p>\n<p class=\"s\">Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).</p>\n<div class=\"row\"><a class=\"v3-btn\" href=\"https://studio.allcoaching.in/\">Start free trial</a><a class=\"v3-btn ghost\" href=\"/pricing\">See plans</a></div>\n<small>No card needed · Cancel anytime in the trial · Export your data any time</small>\n</div>"
+   "html": "<p>Two shifts are worth planning for.</p>\n<p><strong>1. UPI and WhatsApp are the default rails.</strong> Parents pay on UPI and read WhatsApp. A fee system that is not UPI-first, or still relies on SMS-only reminders, is already behind.</p>\n<p><strong>2. Fee collection is moving into the platform you sell on.</strong> Running checkout, content hosting and live classes in separate tools costs more and breaks more often than one platform that does all of it. Standalone fee tools will remain for institutes with mostly offline fees.</p>\n<div class=\"v3-cta\">\n<p class=\"t\">Build your own academy. <em>Try it free for 7 days.</em></p>\n<p class=\"s\">Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).</p>\n<div class=\"row\"><a class=\"v3-btn\" href=\"https://studio.allcoaching.in/\">Start free trial</a><a class=\"v3-btn ghost\" href=\"/pricing\">See plans</a></div>\n<small>No card needed · Cancel anytime in the trial · Export your data any time</small>\n</div>"
   },
   {
    "id": "conclusion",
@@ -204,7 +204,7 @@
   [
    "marketplace-fees",
    "Checkout-Integrated Fees",
-   "Fee management embedded within a selling platform such as AllCoaching, where fee collection, GST invoicing, content hosting, a marketplace listing, and unified payouts all live in one system. Contrasts with standalone fee management software, which handles only fees and leaves discovery, hosting, and marketing to the educator's own budget and operational time."
+   "Fee management embedded within a selling platform such as AllCoaching, where fee collection, GST invoicing, content hosting, a marketplace listing, and payments into your own Razorpay all live in one system. Contrasts with standalone fee management software, which handles only fees and leaves discovery, hosting, and marketing to the educator's own budget and operational time."
   ]
  ],
  "references": [

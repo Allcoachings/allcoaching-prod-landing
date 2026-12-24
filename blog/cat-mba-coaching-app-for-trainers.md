@@ -189,7 +189,7 @@ Plans from Rs 3,999 a month or Rs 6,999 a year (Starter), with monthly plans at 
 
 **Can I sell a mock series or WAT-PI module separately from the main cohort?**
 
-Yes — the same studio sells the flagship cohort, a standalone mock series and a WAT-PI module as separate products under one brand, and staggering them matches the aspirant's season. A standalone percentile mock series serves aspirants who cannot afford the full cohort and becomes a feeder into it; the WAT-PI and interview module sells after results to a wider pool than your own students, because every shortlisted aspirant suddenly needs it. Everything shares one student account, one checkout and one payout, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
+Yes — the same studio sells the flagship cohort, a standalone mock series and a WAT-PI module as separate products under one brand, and staggering them matches the aspirant's season. A standalone percentile mock series serves aspirants who cannot afford the full cohort and becomes a feeder into it; the WAT-PI and interview module sells after results to a wider pool than your own students, because every shortlisted aspirant suddenly needs it. Everything shares one student account, one checkout and one Razorpay account, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
 
 **How long does it take to launch my own CAT coaching cohort?**
 

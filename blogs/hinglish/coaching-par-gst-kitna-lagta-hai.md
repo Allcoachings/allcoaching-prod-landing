@@ -163,7 +163,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 AllCoaching har fee ek proper checkout se leta hai aur har order, settlement aur sales register export karne deta hai; woh aapka GST return file nahi karta aur aapki taraf se GST tax invoice ka zimma nahi leta. Compliance aapki aur aapke CA ki hai.
 
-Payouts Razorpay settlement se aam taur par T+2 din me bank me aate hain, aur har order me platform fee, us par GST aur gateway charge alag dikhte hain, jo CA ke kaam ki cheez hai.
+Payments seedha aapke apne Razorpay me aate hain aur instant settlement available hai, aur har order me platform fee, us par GST aur gateway charge alag dikhte hain, jo CA ke kaam ki cheez hai.
 
 - **Saal ki bikri ₹4 lakh se kam:** yearly Starter ₹6,999 + 10% per sale aam taur par sabse kam padta hai (illustrative, GST se pehle).
 - **Bikri ₹4 lakh se zyada:** monthly plan (Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month, 0% commission) aam taur par zyada bachata hai.

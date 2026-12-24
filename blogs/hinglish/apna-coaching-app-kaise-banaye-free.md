@@ -139,7 +139,7 @@ Alag-alag jodne par har layer ka alag bill aur maintenance. AllCoaching ke har p
 
 1. **Live class server.** Zoom-like infrastructure jaha attendance tracking, recording, doubt-solving, breakout rooms ho. DIY route me Zoom subscription + custom integration; white-label me plan par depend. AllCoaching me har plan me YouTube Live ya Zoom par unlimited live classes, aur built-in live classroom ke monthly hours (monthly plans: 20/50/90 ghante; yearly: 5/10/15) milte hain.
 2. **Video DRM & CDN.** HLS+AES encrypted streaming, forensic watermarking, screen-record blocking. Bina protection ke recorded lectures leak hone ka risk rehta hai. Alag se CDN aur DRM lena mehenga hota hai. AllCoaching ke har plan me DRM aur watermarking included hai; uploaded video ki storage aur streaming plan ke hisaab se hoti hai.
-3. **Payment gateway.** UPI/card/net-banking/EMI accept karne ka infrastructure. Razorpay standalone account free me available hai but onboarding 5-7 din, KYC complete karna pad ta hai, GST registration zaruri hai. AllCoaching me pre-integrated — student pay karta hai, automatic payout se educator ke bank account me monthly plans par 100% aur yearly par 90–95% aata hai (gateway charges alag).
+3. **Payment gateway.** UPI/card/net-banking/EMI accept karne ka infrastructure. Razorpay standalone account free me available hai but onboarding 5-7 din, KYC complete karna pad ta hai, GST registration zaruri hai. AllCoaching me pre-integrated — student pay karta hai, paisa seedha educator ke apne Razorpay me aata hai: monthly plans par 100% aur yearly par 90–95% (gateway charges alag).
 4. **Student CRM.** Attendance, fee payment status, course progress, communication history. 20+ students par WhatsApp + Excel khatm ho jaate hain — Excel formulas tut-te hain, WhatsApp groups overflowing ho jaate hain. Alag CRM ka alag kharcha hai. AllCoaching me student records included hain.
 5. **Fee management.** Installment tracking, automatic reminders, GST-compliant invoicing, refund processing. [Automated fee management software for teachers](https://allcoaching.in/blog/automated-fee-management-software-for-teachers) guide me detail hai. Manual tracking 100+ students par bahut time leti hai. AllCoaching me fee collection aur student records ek jagah rehte hain.
 6. **Marketing & discovery.** Yahi sabse expensive layer hai — aur most underestimated. Har route me aapko content marketing, SEO, WhatsApp/YouTube ya ads khud chalane padte hain. AllCoaching marketplace listing ek extra channel jodti hai, par marketing aapka kaam rehta hai.
@@ -432,7 +432,7 @@ Haan — har plan par educator studio fully white-labeled hai. Aap apna logo upl
 
 **Kya AllCoaching pe payments straight into your own Razorpay hote hain ya monthly?**
 
-AllCoaching pe payouts automatic hote hain — student ne payment ki, educator ke registered bank account me yearly Starter par 90% (10% fee per sale) aur monthly plans par 100% (0% commission) credit ho jaata hai. Payment-gateway charges alag hote hain, aur settlement gateway ke schedule par hota hai.
+AllCoaching par payment seedha aapke apne Razorpay me aata hai, aur instant settlement available hai. Yearly Starter par aap 90% rakhte hain (10% fee per sale) aur monthly plans par 100% (0% commission). Payment-gateway charges alag hote hain, aur settlement gateway ke schedule par hota hai.
 
 ## Sources
 

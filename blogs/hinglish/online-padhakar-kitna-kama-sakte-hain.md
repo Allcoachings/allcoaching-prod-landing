@@ -186,7 +186,7 @@ AllCoaching par plan aapki saal ki sales se chuniye: lagbhag ₹2.4 lakh tak yea
 
 Get paid: apna Razorpay ek baar connect kijiye, course ka paisa seedha usi me aata hai. Instant settlement Razorpay me available hai. Studio preview.
 
-Student ke pay karte hi course khul jaata hai, aur paisa Razorpay settlement se aapke bank mein aata hai, aam taur par T+2 din mein.[4] Studio mein har order ka hisaab line by line dikhta hai: fees, platform fee, fee par GST, gateway charge, aur aapke haath mein kitna. Hum har educator ko yahi salah dete hain ki pehle mahine ke baad yeh hisaab apne copy wale hisaab se milaiye.
+Student ke pay karte hi course khul jaata hai, aur paisa seedha aapke apne Razorpay mein aata hai, instant settlement available hai.[4] Studio mein har order ka hisaab line by line dikhta hai: fees, platform fee, fee par GST, gateway charge, aur aapke haath mein kitna. Hum har educator ko yahi salah dete hain ki pehle mahine ke baad yeh hisaab apne copy wale hisaab se milaiye.
 
 **AllCoaching aapke liye nahi hai agar:** aap chahte ho ki platform students laakar de (Vedantu jaise platform par padhana behtar fit hai), aapko kabhi kuch pay nahi karna (free plan nahi, sirf 7 din ka trial), ya abhi aapke paas 4-5 students hi hain. 500+ educators AllCoaching par bechte hain, par kisi ki kamai ki guarantee nahi; students aur fees aapki mehnat se aate hain.
 
