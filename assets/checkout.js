@@ -13,6 +13,7 @@
  *     plan: 'starter',          // default plan
  *     coupon: '',               // activation code applied automatically (campaign offers)
  *     trial: true,              // offer the 7-day free trial next to buying
+ *     trialFirst: true,         // free-trial pages: number, code, trial starts, studio
  *     plans: ['growth'],        // optional: only these plans can be bought (offer pages)
  *     bonus: ''                 // optional: extra line under the plan, e.g. a free theme
  *   };
@@ -66,7 +67,10 @@
   function validPlan(p) { return PLANS[p] && SHOWN.indexOf(p) >= 0 ? p : null; }
   // Pay-first pages (AC_CHECKOUT.payFirst): number, code, payment. The academy's name and
   // category are asked inside the studio afterwards (studio /welcome), not before paying.
-  var PAY_FIRST = !!CFG.payFirst;
+  // Trial-first pages (AC_CHECKOUT.trialFirst): the same short sheet, but the code starts the
+  // 7-day free trial and nothing is paid.
+  var TRIAL_FIRST = !!CFG.trialFirst;
+  var PAY_FIRST = !!CFG.payFirst || TRIAL_FIRST;
   var PAY_STEP = PAY_FIRST ? 2 : 3;
   var BONUS = String(CFG.bonus || '').slice(0, 120);
 
@@ -468,9 +472,11 @@
         '<details class="ck-inc"' + (wide ? ' open' : '') + '><summary>Everything included <em>Show</em></summary><ul>' + inc + '</ul></details>') +
       '</aside>' +
       '<div class="ck-main">' +
-        '<div class="ck-hd"><div class="ck-steps" aria-hidden="true"><span><i>1</i>Verify</span><b></b><span><i>2</i>' + (PAY_FIRST ? 'Pay' : 'Academy') + '</span><b></b><span><i>3</i>' + (PAY_FIRST ? 'Studio' : 'Plan &amp; pay') + '</span></div></div>' +
+        '<div class="ck-hd"><div class="ck-steps" aria-hidden="true"><span><i>1</i>Verify</span><b></b><span><i>2</i>' + (TRIAL_FIRST ? 'Free trial' : PAY_FIRST ? 'Pay' : 'Academy') + '</span><b></b><span><i>3</i>' + (PAY_FIRST ? 'Studio' : 'Plan &amp; pay') + '</span></div></div>' +
         '<div class="ck-bd" aria-live="polite"></div>' +
-        '<div class="ck-ft"><span>' + SVG.lock + 'Secure checkout by Razorpay</span><span>' + SVG.check + 'UPI · cards · netbanking</span><span>' + SVG.check + 'GST invoice</span></div>' +
+        '<div class="ck-ft">' + (TRIAL_FIRST
+          ? '<span>' + SVG.check + 'No card needed</span><span>' + SVG.check + 'Nothing is charged</span>'
+          : '<span>' + SVG.lock + 'Secure checkout by Razorpay</span><span>' + SVG.check + 'UPI · cards · netbanking</span><span>' + SVG.check + 'GST invoice</span>') + '</div>' +
       '</div></div>';
     document.body.appendChild(ov);
     box = ov.querySelector('.ck');
@@ -510,7 +516,9 @@
     if (!aside) return;
     var p = PLANS[S.plan];
     if (PAY_FIRST) {
-      aside.querySelector('#ck-pa').innerHTML = '<p class="pf-h">Your own LMS. <b>' + rs(p.fee) + ' a year.</b></p>';
+      aside.querySelector('#ck-pa').innerHTML = TRIAL_FIRST && !trialOver
+        ? '<p class="pf-h">Your own academy. <b style="white-space:nowrap">Free for 7 days.</b></p>'
+        : '<p class="pf-h">Your own LMS. <b>' + rs(p.fee) + ' a year.</b></p>';
       return;
     }
     var pills = aside.querySelectorAll('.ck-pill');
@@ -585,7 +593,8 @@
     startBuild();
     step('open', { where: where || '' });
     // Meta InitiateCheckout / GA4 begin_checkout: once per page view, valued at the plan on screen.
-    if (!opened && !(S.token && paidGet())) {
+    // Not on free-trial pages: nothing is being bought there.
+    if (!TRIAL_FIRST && !opened && !(S.token && paidGet())) {
       opened = true;
       var p0 = PLANS[S.plan];
       push('begin_checkout', {
@@ -637,9 +646,10 @@
 
   // ── step 1: mobile number ─────────────────────────────────────────────
   function renderPhone() {
+    trialOver = false; ov.querySelector('.ck-ft').style.display = '';
     S.step = 'phone'; progress(1);
     body.innerHTML = (PAY_FIRST
-      ? '<h3 id="ck-t">Your mobile number</h3><p class="sub">Confirm it with a code, then pay. Your studio opens on this number.</p>'
+      ? '<h3 id="ck-t">Your mobile number</h3><p class="sub">' + (TRIAL_FIRST ? 'We send a code to confirm it. Your studio opens on this number.' : 'Confirm it with a code, then pay. Your studio opens on this number.') + '</p>'
       : '<h3 id="ck-t">Let’s open your studio</h3><p class="sub">Verify your mobile number with a 6-digit code. Your studio is created on this number.</p>') +
       summary() +
       '<div class="ck-err" role="alert"></div>' +
@@ -698,7 +708,7 @@
       '<div class="ck-err" role="alert"></div>' +
       '<label class="l" for="ck-otp">Verification code</label>' +
       '<div class="ck-in"><input id="ck-otp" class="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••"/></div>' +
-      '<button type="button" class="ck-btn" id="ck-go">' + (PAY_FIRST ? 'Verify and pay' : 'Verify &amp; continue') + '</button>' +
+      '<button type="button" class="ck-btn" id="ck-go">' + (TRIAL_FIRST ? 'Start my free trial' : PAY_FIRST ? 'Verify and pay' : 'Verify &amp; continue') + '</button>' +
       '<div class="ck-row"><span>Didn’t get it?</span><button type="button" class="ck-link" id="ck-rs" disabled>Resend in 30s</button></div>';
     var otp = body.querySelector('#ck-otp'), go = body.querySelector('#ck-go'), rsb = body.querySelector('#ck-rs');
     body.querySelector('[data-act="chg"]').addEventListener('click', renderPhone);
@@ -780,7 +790,7 @@
   // ── already has a studio ──────────────────────────────────────────────
   // A studio on its free trial can buy a plan here; a paid one can move up a plan.
   // Reads the same /institute/usage/ studio's Settings ▸ Plan reads.
-  var EXISTING = null;
+  var EXISTING = null, trialOver = false;
   function loadExisting(teammate) {
     if (teammate) { renderExisting(null); return; }
     showWait('Checking your studio…', '');
@@ -812,6 +822,10 @@
     var tick = '<div class="ck-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>';
     var team = !ex && S.auth && S.auth.organizations && S.auth.organizations.length && S.auth.organizations[0].role !== 'owner'
       ? S.auth.organizations[0] : null;
+    // A trial that has run out still reads as a trial; say that it ended.
+    var over = !!(ex && ex.onTrial && ex.trialEnds && new Date(ex.trialEnds) < new Date());
+    // On a free-trial page a running trial needs its studio, not a bill.
+    if (TRIAL_FIRST && ex && ex.onTrial && !over) offer = [];
     if (!offer.length) {
       body.innerHTML = '<div class="ck-done">' + tick +
         '<h3 id="ck-t">' + (team ? 'This number is a team login' : 'You already have a studio') + '</h3>' +
@@ -826,6 +840,8 @@
       return;
     }
     if (offer.indexOf(S.plan) < 0) S.plan = offer[0];
+    // A free-trial page that now has to sell: drop the lines that say nothing is charged.
+    if (TRIAL_FIRST) { trialOver = true; ov.querySelector('.ck-ft').style.display = 'none'; }
     var rows = offer.map(function (k) {
       var p = PLANS[k], same = ex.plan === k;
       var tag = ex.onTrial && same ? 'Your trial plan' : (!ex.onTrial && same ? 'Renew' : (k === 'growth' ? 'Most popular' : ''));
@@ -834,8 +850,8 @@
         '<span><b>' + p.label + '</b><small>Keep ' + p.keep + ' of every sale · ' + p.meta + '</small></span>' +
         '<span class="p">' + rs(p.fee) + '<small>/yr</small></span></label>';
     }).join('');
-    var title = ex.onTrial ? 'Your free trial is running' : ex.plan ? 'Move up a plan' : 'Choose your plan';
-    var sub = ex.onTrial
+    var title = over ? 'Your free trial has ended' : ex.onTrial ? 'Your free trial is running' : ex.plan ? 'Move up a plan' : 'Choose your plan';
+    var sub = over ? 'Pick a plan to bring your academy back online. Your year starts today.' : ex.onTrial
       ? 'Pick a plan to keep your academy live' + (ex.trialEnds ? ' after ' + esc(niceDate(ex.trialEnds)) : '') + '. Your year starts today.'
       : ex.plan ? 'You’re on ' + PLANS[ex.plan].label + '. Upgrade now and what you already paid this year is credited.'
       : 'Pick a plan for your studio. Your year starts today.';
@@ -891,7 +907,7 @@
     if (Object.keys(patch).length) api('login/update', patch).catch(function () { /* never in the way of paying */ });
     trackRegistered();
     renderPlan();
-    if (now) launch(false, body.querySelector('#ck-pay'));
+    if (now) launch(TRIAL_FIRST, body.querySelector('#ck-pay'));
   }
   // Meta CompleteRegistration: a new studio was created on this number.
   function trackRegistered() {
@@ -956,6 +972,7 @@
   // ── step 3: plan + payment ────────────────────────────────────────────
   function renderPlan() {
     S.step = 'plan'; progress(PAY_STEP); save();
+    if (TRIAL_FIRST) { renderTrial(); return; }
     preloadRzp();
     if (PAY_FIRST) { renderBill(); return; }
     var rows = SHOWN.map(function (k) {
@@ -996,6 +1013,15 @@
     if (tb) tb.addEventListener('click', function () { if (!busy) launch(true, this); });
     paint();
     if (COUPON) applyCoupon(COUPON, true);
+  }
+  // Trial-first: seen for a moment while the trial starts, or after a refresh.
+  function renderTrial() {
+    body.innerHTML = '<h3 id="ck-t">Start your free trial</h3>' +
+      '<p class="sub">7 days of the full Starter plan. You name your academy inside the studio, right after this.</p>' +
+      '<div class="ck-err" role="alert"></div>' +
+      '<div class="pf-bill"><div><span>Starter plan, 7 days</span><span>Free</span></div><div class="t"><span>To pay today</span><span>₹0</span></div></div>' +
+      '<button type="button" class="ck-btn" id="ck-pay">Start my free trial</button>';
+    body.querySelector('#ck-pay').addEventListener('click', function () { if (!busy) launch(true, this); });
   }
   // Pay-first: one plan, one bill, one button. A code still works from the link (?code=).
   function renderBill() {
@@ -1066,6 +1092,8 @@
       if (!claim.must_pay) return 'open';
       if (trial) {
         if (!claim.trial_available) {
+          // The trial is spent: show the plan that brings the studio back.
+          if (TRIAL_FIRST) return 'used';
           var e = new Error('Your free trial has already been used. Choose a plan to open your studio.');
           e.keep = true;
           throw e;
@@ -1084,6 +1112,7 @@
         return 'open';
       });
     }).then(function (res) {
+      if (res === 'used') { setBusy(btn, false); loadExisting(false); return; }
       if (res === 'dismissed') {
         setBusy(btn, false);
         setErr(PAY_FIRST ? 'Payment not completed. You can pay whenever you’re ready.' : 'Payment not completed. Your details are saved — you can pay whenever you’re ready.');
@@ -1318,7 +1347,7 @@
     var title = trial ? 'Your 7-day trial has started'
       : realPay ? 'Payment received. Welcome aboard.'
       : 'Your studio is open';
-    var sub = trial ? 'Nothing was charged. Your studio is ready for your first course.'
+    var sub = trial ? 'Nothing was charged. ' + (TRIAL_FIRST ? 'Next, name your academy in your studio.' : 'Your studio is ready for your first course.')
       : 'Your ' + P.label + ' plan is active for one year.' + (PAY_FIRST && !EXISTING ? ' Next, name your academy in your studio.' : '');
     var rows = [];
     if (S.academy) rows.push(['Academy', esc(S.academy)]);
@@ -1417,6 +1446,18 @@
       var v = a.getAttribute('data-vertical');
       if (v && VERTICALS.indexOf(v) >= 0) VERTICAL = v;
       open(a.getAttribute('data-plan'), a.getAttribute('data-where'));
+    });
+    // A number typed on the page itself (form[data-checkout-form]): the sheet opens with the code on its way.
+    document.addEventListener('submit', function (e) {
+      var f = e.target;
+      if (!f.matches || !f.matches('[data-checkout-form]')) return;
+      e.preventDefault();
+      var i = f.querySelector('input'), v = i.value.replace(/\D/g, '').replace(/^(?:91|0)(?=\d{10}$)/, ''), ok = /^[6-9]\d{9}$/.test(v);
+      f.classList.toggle('bad', !ok); i.setAttribute('aria-invalid', ok ? 'false' : 'true');
+      if (!ok) { i.focus(); return; }
+      open(f.getAttribute('data-plan'), f.getAttribute('data-where'));
+      var ph = body && body.querySelector('#ck-ph'), go = body && body.querySelector('#ck-go');
+      if (ph && go && !busy) { ph.value = v; go.click(); }
     });
     // Resume after a refresh mid-checkout (e.g. the OTP SMS took the educator away).
     if (S.token && (S.step === 'details' || S.step === 'plan' || paidGet()) && Q.get('checkout') !== '0') {

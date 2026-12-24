@@ -6,6 +6,7 @@
 | `/landing/wordpress-vs-allcoaching` | Educators on (or considering) WordPress | plans + 7-day trial |
 | `/landing/skills` | Skill coaches, pay-first | plans only, no trial |
 | `/landing/new-year` | Meta Purchase ads, New Year 2027. Same words as the LMS ad: "Your own LMS. ₹6,999 a year. Your brand. Your domain. Your students." Feature carousel under the hero, then website, app, courses, tests, students and payments, marketing. Sample-academy screens only. No outside links except the legal ones. Own files in `landing/ny27/` |
+| `/landing/free-trial` | Meta StartTrial or Lead ads. "Your own academy. Free for 7 days." The number is typed on the page, then the code, then the trial starts (`trialFirst`). Shares `ny27/page.css`, `ny27/page.js` and its screens; own styles in `trial.css` | 7-day trial, no payment |
 | `/landing/growth-upsc` | UPSC / State PSC educators, sent as a personal invite (`?name=Rahul%20Sir` shows "Prepared for"). Growth plan + premium Rajya Seva theme (₹10,000 value) free. Live preview of `/landing/themes/rajya-seva.html` | Growth only (`plans:['growth']`), no trial |
 
 - Shared styles: `lp2.css` for every page (`landing.css` is the retired v1 sheet; bump `?v=` on every page's `<link>` after editing; CSS is cached for a year).
