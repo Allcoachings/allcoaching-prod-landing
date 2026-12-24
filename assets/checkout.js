@@ -549,7 +549,7 @@
     startBuild();
     step('open', { where: where || '' });
     // Meta InitiateCheckout / GA4 begin_checkout: once per page view, valued at the plan on screen.
-    if (!opened) {
+    if (!opened && !(S.token && paidGet())) {
       opened = true;
       var p0 = PLANS[S.plan];
       push('begin_checkout', {
@@ -559,7 +559,9 @@
       });
     }
     loadPricing();
-    if (S.token && S.step === 'plan') renderPlan();
+    var paidBefore = S.token && paidGet();
+    if (paidBefore) { if (!busy) resumePaid(paidBefore); }
+    else if (S.token && S.step === 'plan') renderPlan();
     else if (S.token && S.step === 'details') renderDetails();
     else renderPhone();
   }
@@ -725,6 +727,8 @@
           ac_attribution: attribution(), page: PAGE
         });
       }
+      var paidBefore = paidGet();
+      if (paidBefore) { resumePaid(paidBefore); return; }
       if (inst && isOnboarded(inst)) { loadExisting(false); return; }
       if (inst == null && d.organizations && d.organizations.length) { loadExisting(true); return; }
       renderDetails();
@@ -946,6 +950,11 @@
     } else {
       el.innerHTML = '<b>' + rs(p.fee) + '</b>';
     }
+    // The exact amount Razorpay will ask for, so GST is never a surprise. With a code, only the server knows it.
+    var note = body.querySelector('#ck-note');
+    if (note) note.textContent = quote && quote.tier === S.plan
+      ? 'You’ll see the final amount, including any tax, on the payment screen before you pay.'
+      : 'Plus 18% GST. You pay ₹' + (p.fee * 1.18 / 100).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' on the next screen.';
   }
   function applyCoupon(code, quiet) {
     var tier = S.plan;
@@ -1032,7 +1041,6 @@
       var order = j.data || {};
       if (order.waived) return { paid: true, amountPaise: 0, waived: true };
       return openRazorpay(order, tier, claim.fee_paise, 'login/onboarding/pay/verify',
-        function (d) { return !!d.paid; }, renderPlan,
         order.label ? order.label + ' plan · one year of studio' : 'Studio activation');
     });
   }
@@ -1047,12 +1055,11 @@
       var desc = onTrial ? (order.label || PLANS[tier].label) + ' — your first year'
         : renew ? 'Renew ' + (order.label || PLANS[tier].label) + ' — one more year'
         : 'Upgrade to ' + (order.label || PLANS[tier].label) + ' — one year';
-      return openRazorpay(order, tier, PLANS[tier].fee, 'institute/plan/verify/',
-        function (d) { return !!d.plan; }, function () { renderExisting(EXISTING); }, desc);
+      return openRazorpay(order, tier, PLANS[tier].fee, 'institute/plan/verify/', desc);
     });
   }
 
-  function openRazorpay(order, tier, fallbackPaise, verifyPath, verified, onFail, description) {
+  function openRazorpay(order, tier, fallbackPaise, verifyPath, description) {
     if (!order.order_id || !order.key_id) return Promise.reject(new Error('Couldn’t open the payment window. Please try again.'));
     return preloadRzp().then(function (ok) {
       if (!ok || !window.Razorpay) throw new Error('Couldn’t load the payment window. Check your connection and try again.');
@@ -1075,16 +1082,13 @@
           prefill: { name: S.name || undefined, contact: S.phone || undefined, email: eduEmail() },
           theme: { color: '#2B44FF' },
           handler: function (resp) {
-            showWait('Confirming your payment…', 'Please don’t close this window.');
-            var stuck = 'We received your payment but could not confirm it yet. Please contact us on WhatsApp with your payment id ' + resp.razorpay_payment_id + '.';
-            api(verifyPath, {
-              razorpay_order_id: resp.razorpay_order_id,
-              razorpay_payment_id: resp.razorpay_payment_id,
-              razorpay_signature: resp.razorpay_signature
-            }, stuck).then(function (v) {
-              if (!verified(v.data || {})) { onFail(); reject(new Error(stuck)); return; }
-              resolve({ paid: true, paymentId: resp.razorpay_payment_id, orderId: resp.razorpay_order_id, amountPaise: order.amount, tier: order.tier || (v.data && v.data.plan) || tier, label: order.label });
-            }, function (e) { onFail(); reject(e); });
+            var p = {
+              path: verifyPath, phone: S.phone, at: Date.now(), existing: EXISTING,
+              order: resp.razorpay_order_id, payment: resp.razorpay_payment_id, signature: resp.razorpay_signature,
+              amountPaise: order.amount, tier: order.tier || tier, label: order.label
+            };
+            paidSet(p);
+            confirmPaid(p).then(resolve, reject);
           },
           modal: { ondismiss: function () { resolve({ paid: false }); }, confirm_close: true }
         });
@@ -1094,6 +1098,57 @@
         rz.open();
       });
     });
+  }
+
+  // ── money taken, studio not confirmed yet ─────────────────────────────
+  // Razorpay said yes, but our server's answer can still be lost (weak signal, a refresh).
+  // The payment is remembered until the server confirms it, so the educator is never asked
+  // to pay a second time: we ask the server again instead. Ids only, no session token.
+  var PKEY = 'ac_ck_paid';
+  function paidSet(p) { try { if (p) localStorage.setItem(PKEY, JSON.stringify(p)); else localStorage.removeItem(PKEY); } catch (e) {} }
+  function paidGet() {
+    try {
+      var p = JSON.parse(localStorage.getItem(PKEY) || 'null');
+      return p && p.payment && p.phone === S.phone && Date.now() - p.at < 864e5 ? p : null;
+    } catch (e) { return null; }
+  }
+  function confirmPaid(p) {
+    showWait('Confirming your payment…', 'Please don’t close this window.');
+    var waits = [1500, 3000, 6000];
+    function ask() {
+      return api(p.path, { razorpay_order_id: p.order, razorpay_payment_id: p.payment, razorpay_signature: p.signature }).then(function (v) {
+        var d = v.data || {};
+        if (!d.paid && !d.plan) throw new Error('not confirmed');
+        paidSet(null);
+        return { paid: true, paymentId: p.payment, orderId: p.order, amountPaise: p.amountPaise, tier: p.tier, label: p.label };
+      }).catch(function (e) {
+        var final = e.status >= 400 && e.status < 500 && e.status !== 408 && e.status !== 429;
+        if (!final && waits.length) return new Promise(function (go) { setTimeout(go, waits.shift()); }).then(ask);
+        if (e.status !== 401) renderUnconfirmed(p);
+        throw e;
+      });
+    }
+    return ask();
+  }
+  function resumePaid(p) {
+    busy = true;
+    EXISTING = p.existing || null;
+    confirmPaid(p).then(function (r) {
+      r.category = p.existing && !p.existing.onTrial ? 'Studio upgrade' : 'Studio activation';
+      finish(r, false, p.tier);
+    }, function (e) {
+      busy = false;
+      if (e.status === 401) expired();
+      step('error', { at: 'verify', error: String(e.message).slice(0, 100) });
+    });
+  }
+  function renderUnconfirmed(p) {
+    S.step = 'paid'; save(); progress(3);
+    body.innerHTML = '<div class="ck-done"><h3 id="ck-t">We have your payment</h3>' +
+      '<p class="sub">Your studio is not open yet because the confirmation did not come through. Please do not pay again. Check once more in a minute, or write to <a href="mailto:contact@allcoaching.in" style="color:#2B44FF">contact@allcoaching.in</a> with this payment id.</p>' +
+      '<div class="ck-rcpt"><div><span>Payment id</span><b><code>' + esc(p.payment) + '</code></b></div></div>' +
+      '<button type="button" class="ck-btn" id="ck-again">Check again</button></div>';
+    body.querySelector('#ck-again').addEventListener('click', function () { if (!busy) resumePaid(p); });
   }
 
   function showWait(title, sub) {
@@ -1188,7 +1243,7 @@
     var rows = [];
     if (S.academy) rows.push(['Academy', esc(S.academy)]);
     rows.push(['Plan', esc(P.label) + (trial ? ' · 7-day trial' : ' · 1 year')]);
-    if (realPay && paid.amountPaise) rows.push(['Paid', rs(paid.amountPaise)]);
+    if (realPay && paid.amountPaise) rows.push(['Paid', '₹' + (paid.amountPaise / 100).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })]);
     if (paid && paid.paymentId) rows.push(['Payment id', '<code>' + esc(paid.paymentId) + '</code>']);
     if (S.phone) rows.push(['Studio login', '+91 ' + esc(S.phone.slice(0, 5) + ' ' + S.phone.slice(5))]);
     body.innerHTML = '<div class="ck-done"><div class="ck-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>' +
@@ -1199,12 +1254,13 @@
         ? 'Signing you in to your studio…'
         : 'Opening your studio. Sign in with the same number, +91 ' + esc(S.phone || '') + '.') + '</p>' +
       '<button type="button" class="ck-btn" id="ck-go">Open my studio <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button></div>';
-    body.querySelector('#ck-go').addEventListener('click', function () { goStudio(true); });
-    setTimeout(function () { goStudio(true); }, 2400);
+    var fresh = !EXISTING;
+    body.querySelector('#ck-go').addEventListener('click', function () { goStudio(true, fresh); });
+    setTimeout(function () { goStudio(true, fresh); }, 2400);
   }
 
   var leaving = false;
-  function goStudio(done) {
+  function goStudio(done, fresh) {
     if (leaving) return;
     leaving = true;
     var auth = S.auth;
@@ -1212,7 +1268,8 @@
     var ready = !!window.AC_HANDOFF_READY;
     var url;
     if (ready && auth && auth.key) {
-      var env = { key: auth.key, created: auth.created, user: auth.user, organizations: auth.organizations, onboardingCompleted: !!done, launched: true };
+      if (auth.user && !auth.user.name && S.name) auth.user.name = S.name;
+      var env = { key: auth.key, created: auth.created, user: auth.user, organizations: auth.organizations, onboardingCompleted: !!done, launched: !!fresh };
       url = STUDIO + 'handoff#auth=' + b64url(JSON.stringify(env));
     } else {
       // Studio can't take the session yet: sign in there with the same number.
@@ -1281,7 +1338,7 @@
       open(a.getAttribute('data-plan'), a.getAttribute('data-where'));
     });
     // Resume after a refresh mid-checkout (e.g. the OTP SMS took the educator away).
-    if (S.token && (S.step === 'details' || S.step === 'plan') && Q.get('checkout') !== '0') {
+    if (S.token && (S.step === 'details' || S.step === 'plan' || paidGet()) && Q.get('checkout') !== '0') {
       open(S.plan, 'resume');
     } else if (Q.get('checkout') === '1') {
       open(S.plan, 'url');
