@@ -98,7 +98,7 @@ Transactions: every order with its payment method, status and what reaches you. 
 2. **Set up your own branded studio** Start the 7-day free trial (no card) and set up your academy and app under your own name. This is where your batches, programs, students and payments live.
 3. **Run your first live batch** Fix a slot — a few mornings or evenings a week — and launch a founding batch at a fair monthly fee, even if it starts with five students. The fixed time is the product; protect it.
 4. **Record your signature program** Record a structured program once — a 30-day beginner course, an 8-week back-care series — and sell it again and again to students who want self-paced practice.
-5. **Price fairly and take UPI payments** Monthly fee for the batch, one-time price for the program, UPI straight to your bank. Monthly fees renew — that is what makes this an income and not a hustle.
+5. **Price fairly and take UPI payments** Monthly fee for the batch, one-time price for the program, UPI into your own Razorpay. Monthly fees renew — that is what makes this an income and not a hustle.
 6. **Share, get reviews and grow** Short free videos as the shopfront, WhatsApp and referrals for people with intent, a free trial class to convert, and every honest review collected. Reviews fill the next batch.
 
 ## The verdict.
@@ -211,7 +211,7 @@ Students come from your own channels: free short videos, WhatsApp and referrals.
 
 **What is the best platform to teach yoga and fitness classes online in India?**
 
-AllCoaching is one of the best platforms for a yoga instructor or fitness trainer to teach online in India, because it gives you an owned branded app under your own name. You run live batches on a fixed schedule, sell recorded programs, manage students, and take UPI payments straight to your bank inside an app under your own name — while a listing on the AllCoaching marketplace app is an extra that may help students searching for yoga and fitness find you. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every fee on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — so there is no studio rent, and a 7-day free trial to begin.
+AllCoaching is one of the best platforms for a yoga instructor or fitness trainer to teach online in India, because it gives you an owned branded app under your own name. You run live batches on a fixed schedule, sell recorded programs, manage students, and take UPI payments straight into your own Razorpay inside an app under your own name — while a listing on the AllCoaching marketplace app is an extra that may help students searching for yoga and fitness find you. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every fee on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — so there is no studio rent, and a 7-day free trial to begin.
 
 **Can I teach international students from India?**
 

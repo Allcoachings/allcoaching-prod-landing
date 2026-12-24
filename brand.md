@@ -28,7 +28,7 @@ Proof
 
 ### Your brand, your money
 
-Own domain on every plan, 0% commission on every monthly plan so you keep 100% of every sale, paid to your bank automatically.
+Own domain on every plan, 0% commission on every monthly plan so you keep 100% of every sale, paid straight into your own Razorpay.
 
 Feeling
 

@@ -187,3 +187,4 @@ Owner asked to optimise the site fully for AI bots and agents. Added: Content-Si
 - Blog covers, post figures, older infographics, the sign-up band, /features images, homepage and /start screens, header photos and the tour poster now use current studio and student screens on colourful washes. Old CDN covers point to the new local covers.
 - Payment images show the educator's own Razorpay only. The old mock dashboard ("Welcome back, Anika") is retired; do not use it again.
 - Showcase academies' screenshots were left as they are.
+- **Payment wording, second pass (owner: "Haan, theek karo"):** about 40 posts and a few pages still said AllCoaching pays educators out, "T+2 days" or "straight to your bank". They now say payments go straight into the educator's own Razorpay, with instant settlement available. Razorpay's own T+2 cycle stays only where a post explains gateways in general, with its source. `facts_check.py` rule `bank-payout` covers the old phrases.

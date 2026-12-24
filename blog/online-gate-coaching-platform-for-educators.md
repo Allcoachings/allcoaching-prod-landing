@@ -194,7 +194,7 @@ Plans from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial — no s
 
 **Can I sell the test series separately from the full course?**
 
-Yes, and for GATE you should — the test series is the natural entry product. Many aspirants prepare from free lectures and books but pay for a ranked, exam-faithful mock series, so a standalone series at an accessible price captures buyers the full course never would, and doubles as the feeder into it. The same studio sells the branch course, the test series, a PYQ-solutions module and the general-aptitude add-on as separate products under one brand, sharing one student account, one checkout and one payout, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
+Yes, and for GATE you should — the test series is the natural entry product. Many aspirants prepare from free lectures and books but pay for a ranked, exam-faithful mock series, so a standalone series at an accessible price captures buyers the full course never would, and doubles as the feeder into it. The same studio sells the branch course, the test series, a PYQ-solutions module and the general-aptitude add-on as separate products under one brand, sharing one student account, one checkout and one Razorpay account, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
 
 **How long does it take to launch a branch-wise GATE studio?**
 

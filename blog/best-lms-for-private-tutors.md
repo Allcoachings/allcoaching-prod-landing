@@ -174,14 +174,14 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 ## How to move your tuition onto an LMS in one week: 7 steps
 
-Start a trial and set up your brand, upload one batch's notes, recordings and a test, set fees and payouts, import your students, run one live class from the course, then tell parents the switch date. Keep WhatsApp as an announcement channel; move the teaching.
+Start a trial and set up your brand, upload one batch's notes, recordings and a test, set fees and connect Razorpay, import your students, run one live class from the course, then tell parents the switch date. Keep WhatsApp as an announcement channel; move the teaching.
 
 Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
 1. **Start a trial and name your academy** Sign up, choose your academy name and web address, and note what each plan includes before the trial ends.
 2. **Add your brand and first course** Upload your logo and colours, then create one course for one batch, for example Class 10 Maths 2026-27.
 3. **Upload notes, recordings and one test** Add chapter-wise PDFs, last month's recordings and one chapter test with marks, so the course is useful on day one.
-4. **Set fees and connect payouts** Set the monthly or course fee, connect your payout account, and make one small test payment yourself.
+4. **Set fees and connect Razorpay** Set the monthly or course fee, connect your own Razorpay account, and make one small test payment yourself.
 5. **Import your students** Clean your student sheet (name, class, phone, parent contact) and bulk-import it from Excel or Google Sheet.
 6. **Run one live class from the course** Schedule the next class inside the course on Zoom, YouTube Live or a built-in room, and add the recording the same day.
 7. **Tell parents and set a switch date** Send one WhatsApp message with the academy link, how to log in and the date after which notes and links move there.

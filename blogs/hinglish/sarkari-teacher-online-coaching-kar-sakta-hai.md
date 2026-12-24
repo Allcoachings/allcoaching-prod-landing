@@ -150,7 +150,7 @@ Jawab "na" ho to "na" hi maaniye. Letter sambhaal kar rakhiye, aur retirement, r
 | Retire ho gaye ya resign kar diya | Apna sabse strong subject course ya chhote live batch me badaliye. | Haan. Yearly Starter se shuru. |
 | Private school teacher, contract aur state niyam allow karte hain | Weekend batch ya ek recorded course se shuru. | Haan. Yearly Starter se shuru. |
 
-Jab aap free hon, AllCoaching par aapki apni academy aapke naam se chalti hai: apne domain par website, apne Play Console account par apna Android app, recorded courses, YouTube Live, Zoom ya built-in classroom me live classes, rank aur percentile wali test series, aur UPI checkout jiska paisa Razorpay settlement se (aam taur par T+2 din) aapke bank me aata hai.
+Jab aap free hon, AllCoaching par aapki apni academy aapke naam se chalti hai: apne domain par website, apne Play Console account par apna Android app, recorded courses, YouTube Live, Zoom ya built-in classroom me live classes, rank aur percentile wali test series, aur UPI checkout jiska paisa seedha aapke apne Razorpay me aata hai, instant settlement available hai.
 
 - **Yearly plans (kam fixed fee, har sale par chhoti fee):** Starter ₹6,999 saal + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
 - **Monthly plans (0% commission):** Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 mahina.

@@ -181,7 +181,7 @@ Plans from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial — no s
 
 **Can I serve both RRB NTPC and Group-D from the same app?**
 
-Yes — both fall under the same Railway Recruitment Board system and share a meaningful overlap in General Awareness and Reasoning content, though NTPC and Group-D differ in difficulty level and, for Group-D, the addition of General Science and a Physical Efficiency Test rather than further written stages. The same studio can sell an NTPC-specific series and a Group-D-specific series as separate products under one brand, sharing one student account, one checkout and one payout, with the same fee: 10% on yearly Starter or 0% commission on every monthly plan.
+Yes — both fall under the same Railway Recruitment Board system and share a meaningful overlap in General Awareness and Reasoning content, though NTPC and Group-D differ in difficulty level and, for Group-D, the addition of General Science and a Physical Efficiency Test rather than further written stages. The same studio can sell an NTPC-specific series and a Group-D-specific series as separate products under one brand, sharing one student account, one checkout and one Razorpay account, with the same fee: 10% on yearly Starter or 0% commission on every monthly plan.
 
 **How long does it take to launch my own railway exam coaching app?**
 

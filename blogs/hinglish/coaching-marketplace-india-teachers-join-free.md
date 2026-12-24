@@ -190,7 +190,7 @@ Big EdTech par reach mil sakti hai par students platform ke rehte hain aur terms
 
 **AllCoaching par kitna revenue mera rehta hai?**
 
-Monthly plans par 0% commission — har sale ka 100% aapka. Yearly plans par 10% (Starter), 7.5% (Growth) ya 5% (Pro) fee per sale. Payment-gateway charges alag hain, aur payouts automatic aapke bank me aate hain.
+Monthly plans par 0% commission — har sale ka 100% aapka. Yearly plans par 10% (Starter), 7.5% (Growth) ya 5% (Pro) fee per sale. Payment-gateway charges alag hain, aur paisa seedha aapke apne Razorpay me aata hai.
 
 **Kya mujhe apna app milega?**
 

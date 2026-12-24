@@ -19,7 +19,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 ## When AllCoaching is not the fit
 
 - **All eight of you need your own login.** Pro, the largest plan, has 7 seats with the owner included, on yearly or monthly billing. Ask AllCoaching at contact@allcoaching.in before you choose.
-- **Each branch needs its own payouts.** Online fees from every course settle to the academy's one bank account. Splitting money between branches stays your own accounting.
+- **Each branch needs its own Razorpay account.** Online fees from every course settle to the academy's one bank account. Splitting money between branches stays your own accounting.
 - **A branch head must see only their own branch.** There are no per-course permissions; Editor and Analyst logins work across the whole academy. Check in the free trial whether that is enough separation for you.
 - **You need branch-wise accounts, salaries or a school ERP.** The studio runs courses, batches, attendance, tests and online fees, not branch profit and loss or payroll.
 - **Each branch should have its own brand and app.** One academy has one name, one website and one app. Two brands means two academies, each on its own plan.

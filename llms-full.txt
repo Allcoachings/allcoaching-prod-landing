@@ -6395,7 +6395,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 AllCoaching har fee ek proper checkout se leta hai aur har order, settlement aur sales register export karne deta hai; woh aapka GST return file nahi karta aur aapki taraf se GST tax invoice ka zimma nahi leta. Compliance aapki aur aapke CA ki hai.
 
-Payouts Razorpay settlement se aam taur par T+2 din me bank me aate hain, aur har order me platform fee, us par GST aur gateway charge alag dikhte hain, jo CA ke kaam ki cheez hai.
+Payments seedha aapke apne Razorpay me aate hain aur instant settlement available hai, aur har order me platform fee, us par GST aur gateway charge alag dikhte hain, jo CA ke kaam ki cheez hai.
 
 - Saal ki bikri ₹4 lakh se kam: yearly Starter ₹6,999 + 10% per sale aam taur par sabse kam padta hai (illustrative, GST se pehle).
 
@@ -6838,7 +6838,7 @@ Sirf free content dete hainNaam ka galat istemaal karne wali copies report kijiy
 
 Takedown aap khud ya aapka lawyer file karta hai.
 
-Studio me aur kya madad karta hai: course ka access period, student list ka export (watermark wala naam account se milaane ke liye), aapke apne domain par website aur aapke apne Play Console account par aapki Android app. Payout Razorpay settlement par, aam taur par T+2 din.
+Studio me aur kya madad karta hai: course ka access period, student list ka export (watermark wala naam account se milaane ke liye), aapke apne domain par website aur aapke apne Play Console account par aapki Android app. Paisa seedha aapke apne Razorpay me, instant settlement available.
 
 - Yearly plans (kam fixed fee, har sale par chhoti fee): Starter ₹6,999 saal + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
 
@@ -7171,7 +7171,7 @@ Built-in room ke ghante plan ke hisaab se hain, unlimited nahi; zyada class ho t
 
 Batch attendance: live class me bitaye time se ya haath se present, late ya absent. Studio preview, sample data.
 
-AllCoaching kab fit nahi: agar aapki saari classes free aur public hain, to YouTube akela kaafi hai; agar 2-4 bachche hain, to Meet ya WhatsApp. Aur koi platform students laakar nahi deta; marketplace listing sirf ek extra jagah hai. Fees students se UPI ya card se aati hai aur payout Razorpay settlement se, aam taur par T+2 din me, aapke bank me jaata hai.
+AllCoaching kab fit nahi: agar aapki saari classes free aur public hain, to YouTube akela kaafi hai; agar 2-4 bachche hain, to Meet ya WhatsApp. Aur koi platform students laakar nahi deta; marketplace listing sirf ek extra jagah hai. Fees students se UPI ya card se aati hai aur seedha aapke apne Razorpay me jaati hai, instant settlement available hai.
 
 Build your own academy. Try it free for 7 days.
 
@@ -7579,7 +7579,7 @@ Breakeven udaharan hain aur GST se pehle aur baad dono mein same rehte hain, kyu
 
 Get paid: apna Razorpay ek baar connect kijiye, course ka paisa seedha usi me aata hai. Instant settlement Razorpay me available hai. Studio preview.
 
-Student ke pay karte hi course khul jaata hai, aur paisa Razorpay settlement se aapke bank mein aata hai, aam taur par T+2 din mein.[4] Studio mein har order ka hisaab line by line dikhta hai: fees, platform fee, fee par GST, gateway charge, aur aapke haath mein kitna. Hum har educator ko yahi salah dete hain ki pehle mahine ke baad yeh hisaab apne copy wale hisaab se milaiye.
+Student ke pay karte hi course khul jaata hai, aur paisa seedha aapke apne Razorpay mein aata hai, instant settlement available hai.[4] Studio mein har order ka hisaab line by line dikhta hai: fees, platform fee, fee par GST, gateway charge, aur aapke haath mein kitna. Hum har educator ko yahi salah dete hain ki pehle mahine ke baad yeh hisaab apne copy wale hisaab se milaiye.
 
 AllCoaching aapke liye nahi hai agar: aap chahte ho ki platform students laakar de (Vedantu jaise platform par padhana behtar fit hai), aapko kabhi kuch pay nahi karna (free plan nahi, sirf 7 din ka trial), ya abhi aapke paas 4-5 students hi hain. 500+ educators AllCoaching par bechte hain, par kisi ki kamai ki guarantee nahi; students aur fees aapki mehnat se aate hain.
 
@@ -7940,7 +7940,7 @@ Private school teacher, contract aur state niyam allow karte hainWeekend batch y
 
 Aakhri faisla aapke employer ke likhit shabdon ka hai.
 
-Jab aap free hon, AllCoaching par aapki apni academy aapke naam se chalti hai: apne domain par website, apne Play Console account par apna Android app, recorded courses, YouTube Live, Zoom ya built-in classroom me live classes, rank aur percentile wali test series, aur UPI checkout jiska paisa Razorpay settlement se (aam taur par T+2 din) aapke bank me aata hai.
+Jab aap free hon, AllCoaching par aapki apni academy aapke naam se chalti hai: apne domain par website, apne Play Console account par apna Android app, recorded courses, YouTube Live, Zoom ya built-in classroom me live classes, rank aur percentile wali test series, aur UPI checkout jiska paisa seedha aapke apne Razorpay me aata hai, instant settlement available hai.
 
 - Yearly plans (kam fixed fee, har sale par chhoti fee): Starter ₹6,999 saal + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
 
@@ -11403,7 +11403,7 @@ For your books, the Sales register report lists every order in a period with its
 
 The Sales register report and its Export button. Studio preview · sample data
 
-There is one more choice that affects your records. In the studio's payment set-up you can connect your own Razorpay account, so students pay straight into it, or add a bank account and let AllCoaching collect and pay you out. With your own Razorpay connected, the payment history also sits in an account that is yours.
+There is one more choice that affects your records. In the studio's payment set-up you connect your own Razorpay account, so students pay straight into it. With your own Razorpay connected, the payment history also sits in an account that is yours.
 
 
 Build your own academy. Try it free for 7 days.
@@ -12845,7 +12845,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 ## How to move your tuition onto an LMS in one week: 7 steps
 
-Start a trial and set up your brand, upload one batch's notes, recordings and a test, set fees and payouts, import your students, run one live class from the course, then tell parents the switch date. Keep WhatsApp as an announcement channel; move the teaching.
+Start a trial and set up your brand, upload one batch's notes, recordings and a test, set fees and connect Razorpay, import your students, run one live class from the course, then tell parents the switch date. Keep WhatsApp as an announcement channel; move the teaching.
 
 
 
@@ -12858,7 +12858,7 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 
 - Upload notes, recordings and one testAdd chapter-wise PDFs, last month's recordings and one chapter test with marks, so the course is useful on day one.
 
-- Set fees and connect payoutsSet the monthly or course fee, connect your payout account, and make one small test payment yourself.
+- Set fees and connect RazorpaySet the monthly or course fee, connect your own Razorpay account, and make one small test payment yourself.
 
 - Import your studentsClean your student sheet (name, class, phone, parent contact) and bulk-import it from Excel or Google Sheet.
 
@@ -18033,7 +18033,7 @@ The eight basics students expect on day one. Studio preview · sample data.
 - Your brand: your academy name, logo and colours, so students know whose app they installed.
 
 
-On AllCoaching all eight sit in one studio. Videos come in through YouTube and are unlimited on every plan, PDF notes and test series live in the Content section, live classes run on YouTube Live or Zoom without limits, plus built-in live classroom hours, and UPI or card checkout opens access on its own, with payouts through Razorpay. The same courses appear on your academy website and in your app. For the course itself, our guide to creating your first online course covers structure, recording and tests in detail.
+On AllCoaching all eight sit in one studio. Videos come in through YouTube and are unlimited on every plan, PDF notes and test series live in the Content section, live classes run on YouTube Live or Zoom without limits, plus built-in live classroom hours, and UPI or card checkout opens access on its own, with payments into your own Razorpay. The same courses appear on your academy website and in your app. For the course itself, our guide to creating your first online course covers structure, recording and tests in detail.
 
 
 Question educators ask
@@ -19105,7 +19105,7 @@ Here is the full setup, in the order that avoids rework. Much of the time goes o
 
 - Test with a real paymentBuy your own course from a budget Android phone on mobile data with two or three UPI apps, then check the record, the access and the confirmation message.
 
-- Share the course link and reconcile monthlyPut one course link in YouTube, WhatsApp and Instagram, then match payouts in your bank to sales once a month and export the records.
+- Share the course link and reconcile monthlyPut one course link in YouTube, WhatsApp and Instagram, then match the money in your Razorpay to sales once a month and export the records.
 
 
 
@@ -22334,7 +22334,7 @@ Getting started costs ₹6,999 a year on yearly Starter plus a 10% platform fee 
 
 ### What every plan actually covers
 
-One thing worth stating plainly, because burying it would be the dishonest move: every plan covers the whole academy. Starter at ₹6,999 a year and the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) all cover the studio, your academy website, the student app on your own domain, recorded courses, PDF notes, test series, live classes, checkout, payouts and the marketplace listing. There is no per-hour meter on live video and no tier that unlocks the custom domain later; Growth and Pro add more video storage, streaming and the iOS app (after 30 days).
+One thing worth stating plainly, because burying it would be the dishonest move: every plan covers the whole academy. Starter at ₹6,999 a year and the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) all cover the studio, your academy website, the student app on your own domain, recorded courses, PDF notes, test series, live classes, checkout and the marketplace listing. There is no per-hour meter on live video and no tier that unlocks the custom domain later; Growth and Pro add more video storage, streaming and the iOS app (after 30 days).
 
 
 Question Often Asked
@@ -22407,7 +22407,7 @@ This is the full sequence, in the order that wastes the least money. Steps three
 - Paste the TXT and CNAME records at your registrarOpen the DNS panel and add both records exactly as shown. Copy and paste rather than retyping, and set a low TTL such as 300 seconds. If your registrar appends the domain name to the host field automatically, watch for the doubled-name mistake — it is the most common failure of the whole process.
 - Let verification and HTTPS complete by themselvesThe platform re-checks every few minutes, turns the domain on once both records resolve, and issues the certificate automatically — renewing it on its own from then on. Your free address keeps working throughout.
 - Load real content before you announce the addressAt minimum: one complete course, one PDF note set and one test series behind the checkout, plus a template, a logo and a plain paragraph saying who you teach and for which exam. A live domain with an empty catalogue converts nothing, and a first impression on a paid site is expensive to repair.
-- Run one real purchase end to end before telling anyoneBuy one of your own items for a small amount, from a phone not logged in as the educator. Confirm the payment completes, the receipt arrives, access unlocks immediately, the video and PDF open, and the sale appears in your studio with the payout recorded. Only then send the link to students.
+- Run one real purchase end to end before telling anyoneBuy one of your own items for a small amount, from a phone not logged in as the educator. Confirm the payment completes, the receipt arrives, access unlocks immediately, the video and PDF open, and the sale appears in your studio with the amount that is yours. Only then send the link to students.
 
 
 
@@ -22458,7 +22458,7 @@ Mistake 06
 
 ### Never running a real test purchase
 
-The first person to discover the checkout is broken should not be a paying student. Buy your own item from a logged-out phone and follow it through to the payout record.
+The first person to discover the checkout is broken should not be a paying student. Buy your own item from a logged-out phone and follow it through to the order record.
 
 
 
@@ -22501,7 +22501,7 @@ The educators who do this well share a short discipline:
 
 - They check entitlement before aesthetics — who can open what, until when, is the layer that pays.
 
-- They run one real test purchase — logged out, on a phone, all the way to the payout record.
+- They run one real test purchase — logged out, on a phone, all the way to the order record.
 
 - They budget for attention, not just software — or they choose a model that supplies some of it.
 
@@ -24709,7 +24709,7 @@ Moving off the diary is a weekend of work, not a project, and it is worth doing 
 - Saturday morning · 60–90 minutes. List every student in one placeGo through the diary, your phone contacts, and your memory, and write down every current student with name, class or exam, parent contact, days and timing, and the agreed fee. This list is the asset — everything after this is mechanical. Expect to find two or three students you had half-forgotten.
 - Saturday afternoon · 30 minutes. Define batches and fee cyclesGroup students into the batches you really teach — by class, by subject, or simply by slot — and set each one's fee cycle, usually monthly on a fixed date. Grouping is what turns twenty separate arrangements into four repeatable ones, and it is the step that makes reminders possible to automate.
 - Saturday evening · the uncomfortable hour. Enter opening dues honestlyRecord what each student actually owes today, including partial payments and the informal adjustments you have been carrying in your head. Resist the urge to round it kindly. A clean opening balance is what makes every number after it trustworthy, and this is the only time you will have to do it.
-- Sunday morning · 20 minutes. Switch collection to a payment linkStop sending a personal UPI QR and start sending a payment link tied to the student record. Money then arrives already labelled with student, month and remaining balance, and settles to your bank automatically. Tell parents once, in a single message; nobody objects to a link that works.
+- Sunday morning · 20 minutes. Switch collection to a payment linkStop sending a personal UPI QR and start sending a payment link tied to the student record. Money then arrives already labelled with student, month and remaining balance, and goes straight into your own Razorpay. Tell parents once, in a single message; nobody objects to a link that works.
 - Sunday afternoon · 10 minutes. Turn on automated remindersSchedule one reminder a few days before the due date and one a few days after, going to the parent's number automatically. This is the step that actually changes your income, because it removes you from the asking — and the asking, not the tracking, is what has been costing you money.
 
 By Sunday evening the operation that lived in five places lives in one, and the questions that used to require a scroll now take a second. The part most tutors underestimate is how much attention this frees: the exceptions you were holding in your head — who is behind, who promised what, who to avoid annoying — are now written down, and you can stop carrying them.
@@ -24734,7 +24734,7 @@ What a home tutor gets from ₹3,999 a month or ₹6,999 a year
 
 - Fee collection by UPI and card, tied to the student record (payment-gateway charges apply).
 
-- Payments straight into your own Razorpay to your bank account.
+- Payments go straight into your own Razorpay.
 
 - A branded studio carrying your own name, on web and app.
 
@@ -29718,7 +29718,7 @@ How do aspirants find my railway coaching without a big brand?Through your own r
 
 What does it cost to run a railway-exam coaching practice on AllCoaching?Plans from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial — no separate setup fee and no card required just to sign up. The platform is paid a 10% platform fee on yearly Starter or 0% commission on every monthly plan out of actual sales, so the coach keeps 90% on yearly Starter or 100% on monthly plans. Connecting your own custom domain is included in every plan, along with courses, tests, notes, student logins and an installable phone app. Illustratively — not a promise — a Rs 149 test series sold to 2,000 aspirants adds about Rs 3 lakh a season, keeping roughly Rs 2.7 lakh at 90%; volume, not price, carries the economics here.
 
-Can I serve both RRB NTPC and Group-D from the same app?Yes — both fall under the same Railway Recruitment Board system and share a meaningful overlap in General Awareness and Reasoning content, though NTPC and Group-D differ in difficulty level and, for Group-D, the addition of General Science and a Physical Efficiency Test rather than further written stages. The same studio can sell an NTPC-specific series and a Group-D-specific series as separate products under one brand , sharing one student account, one checkout and one payout, with the same fee: 10% on yearly Starter or 0% commission on every monthly plan.
+Can I serve both RRB NTPC and Group-D from the same app?Yes — both fall under the same Railway Recruitment Board system and share a meaningful overlap in General Awareness and Reasoning content, though NTPC and Group-D differ in difficulty level and, for Group-D, the addition of General Science and a Physical Efficiency Test rather than further written stages. The same studio can sell an NTPC-specific series and a Group-D-specific series as separate products under one brand , sharing one student account, one checkout and one Razorpay account, with the same fee: 10% on yearly Starter or 0% commission on every monthly plan.
 
 How long does it take to launch my own railway exam coaching app?The studio is created in a few clicks; a sellable start is realistically a weekend — author the first sectional drills, assemble one full-length mock with explanations, and publish it free as proof of quality. Because every plan starts with a 7-day free trial, you can build and publish before paying anything.
 
@@ -30372,7 +30372,7 @@ How do aspirants find my defence coaching without a big brand?Through your own c
 
 What does it cost to run a defence-exam coaching practice on AllCoaching?Plans from Rs 3,999 a month or Rs 6,999 a year, renewing annually — no separate setup fee and no card required just to sign up. The platform takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the coach keeps 90% or 100%. Your own custom domain is included in every plan (from Rs 3,999 a month or Rs 6,999 a year), along with courses, tests, notes, student logins and an installable phone app. Illustratively — not a promise — a Rs 999 written test series sold to 300 aspirants adds about Rs 3 lakh a season, keeping roughly Rs 2.7 lakh; a 20-seat live SSB-prep batch at Rs 4,999 adds about Rs 1 lakh, keeping roughly Rs 90,000.
 
-Can I serve NDA, CDS and AFCAT from the same app?Yes — the SSB stage is common to NDA, CDS and most other defence entries, so a coach's SSB-prep module (psychological-test practice, mock interviews, GD sessions) serves aspirants across all three, while the written test bank is built per exam to match each one's actual pattern and syllabus. The same studio sells an NDA written series, a CDS written series, an AFCAT written series and a shared SSB-prep batch as separate products under one brand , sharing one student account, one checkout and one payout.
+Can I serve NDA, CDS and AFCAT from the same app?Yes — the SSB stage is common to NDA, CDS and most other defence entries, so a coach's SSB-prep module (psychological-test practice, mock interviews, GD sessions) serves aspirants across all three, while the written test bank is built per exam to match each one's actual pattern and syllabus. The same studio sells an NDA written series, a CDS written series, an AFCAT written series and a shared SSB-prep batch as separate products under one brand , sharing one student account, one checkout and one Razorpay account.
 
 How long does it take to launch my own defence exam coaching app?The studio is set up in a few clicks; a sellable start is realistically a weekend — author the first written sectional drills, assemble one full-length mock with explanations, and publish it free as proof of quality. The SSB mock-interview batch opens once the first enrolments arrive. Because every plan starts with a 7-day free trial, you can build and publish before paying anything ; after that you pay the plan price, with 0% commission on monthly plans or 10% per sale on yearly Starter.
 
@@ -31200,7 +31200,7 @@ Haan — content-writing aur teaching alag skills hain, aur test series me teach
 
 ## NEET aur JEE, ek hi app se.
 
-NEET aur JEE alag subjects test karte hain — NEET Biology, Physics, Chemistry par focused hai; JEE Physics, Chemistry aur Maths par — lekin product ka structure same hai: sectional tests, full mocks with rank, PYQ, detailed solutions. Isliye agar aap dono exams ke liye content bana sakte hain (jaise Physics/Chemistry dono me common hai), ek hi branded studio par NEET series alag product ki tarah aur JEE series alag product ki tarah list kar sakte hain, ek hi student account, ek hi checkout aur ek hi payout ke saath — jaisa NEET coaching platform ke liye best app guide me full coaching ke liye discuss kiya gaya hai, yahan sirf test series ke focused product ke liye.
+NEET aur JEE alag subjects test karte hain — NEET Biology, Physics, Chemistry par focused hai; JEE Physics, Chemistry aur Maths par — lekin product ka structure same hai: sectional tests, full mocks with rank, PYQ, detailed solutions. Isliye agar aap dono exams ke liye content bana sakte hain (jaise Physics/Chemistry dono me common hai), ek hi branded studio par NEET series alag product ki tarah aur JEE series alag product ki tarah list kar sakte hain, ek hi student account, ek hi checkout aur ek hi Razorpay account ke saath — jaisa NEET coaching platform ke liye best app guide me full coaching ke liye discuss kiya gaya hai, yahan sirf test series ke focused product ke liye.
 
 Multiple subjects ya multiple exams akela handle karna mushkil lage to team seats har plan me hain (Starter par 3, Growth par 5, Pro par 7, yearly aur monthly dono par same) — ek colleague ko dusre exam ya subject ke liye add kar sakte hain, ek hi brand ke neeche. Yeh option boutique test-series practices ke liye especially useful hai jaha ek teacher NEET Biology me strong hai aur doosra JEE Maths me.
 
@@ -31339,7 +31339,7 @@ Apni coaching ka NEET ya JEE test series app kaise banaye bina commission ke?All
 
 Test series aggregator apps kitna commission lete hain?Yeh platform se platform alag hota hai, lekin bohot se test-series aggregator ya reseller-style apps ka model ek revenue-share ya outright content-buyout par based hota hai jaha educator ko sirf ek chota hissa milta hai aur test series aggregator ke brand ke naam se bikti hai, educator ke naam se nahi. Isliye educator ka naam kabhi student tak nahi pahunchta , aur agla product bhi aggregator hi bechta hai, aapka brand nahi banta.
 
-NEET aur JEE dono ka test series ek hi app se becha ja sakta hai?Haan. Dono exams alag subjects test karte hain (NEET: Biology/Physics/Chemistry, JEE: Physics/Chemistry/Maths) lekin dono ka product-shape same hai — sectional tests, full mocks with rank, PYQ, detailed solutions. Ek hi branded studio par aap NEET series alag product ki tarah aur JEE series alag product ki tarah list kar sakte hain , ek hi student account, ek hi checkout aur ek hi payout ke saath.
+NEET aur JEE dono ka test series ek hi app se becha ja sakta hai?Haan. Dono exams alag subjects test karte hain (NEET: Biology/Physics/Chemistry, JEE: Physics/Chemistry/Maths) lekin dono ka product-shape same hai — sectional tests, full mocks with rank, PYQ, detailed solutions. Ek hi branded studio par aap NEET series alag product ki tarah aur JEE series alag product ki tarah list kar sakte hain , ek hi student account, ek hi checkout aur ek hi Razorpay account ke saath.
 
 All India rank kaise kaam karta hai ek independent teacher ke test series me?Jab aapke test series ke sabhi students ek hi full-length mock attempt karte hain, system unki marks ke hisaab se ek rank list generate karta hai — jaise ek real exam me hota hai. Yeh rank sirf aapke apne enrolled students ke beech hoti hai, lekin agar aapka series enough students tak pahunchta hai (jaise YouTube, Telegram aur referrals se), yeh ek meaningful comparative signal banta hai jo students ko apni exam-readiness samajhne me madad karta hai.
 
@@ -31621,7 +31621,7 @@ How do aspirants find my law-entrance coaching without a big brand?Through your 
 
 What does it cost to run a CLAT coaching practice on AllCoaching?Plans from Rs 3,999 a month or Rs 6,999 a year, renewing annually — no separate setup fee and no card required just to sign up. The platform takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the coach keeps 90% or 100%. Your own custom domain is included in every plan (from Rs 3,999 a month or Rs 6,999 a year), along with courses, tests, notes, student logins and an installable phone app. Illustratively — not a promise — a 50-seat live batch at Rs 1,499 per month collects about Rs 75,000 monthly, of which the coach keeps roughly Rs 67,500 on yearly Starter (all of it on monthly plans); a Rs 799 mock series sold to 250 aspirants adds about Rs 1.8 lakh a season at 90% on yearly Starter.
 
-Can I serve AILET and other law entrances from the same app?Yes — and you should, because the preparation overlaps heavily. AILET and most other law entrances test the same passage-based skills with pattern differences, so a coach's passage bank, legal GK compendium and live discussions serve the whole cluster with exam-specific mock variants layered on top. The same studio sells the CLAT series, an AILET variant, the GK compendium as a subscription and the live batch as separate products under one brand , sharing one student account, one checkout and one payout, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
+Can I serve AILET and other law entrances from the same app?Yes — and you should, because the preparation overlaps heavily. AILET and most other law entrances test the same passage-based skills with pattern differences, so a coach's passage bank, legal GK compendium and live discussions serve the whole cluster with exam-specific mock variants layered on top. The same studio sells the CLAT series, an AILET variant, the GK compendium as a subscription and the live batch as separate products under one brand , sharing one student account, one checkout and one Razorpay account, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
 
 How long does it take to launch my own CLAT coaching app?The studio is set up in a few clicks; a sellable start is realistically a weekend — author the first passage-based sectional drills, assemble one full-length mock with explanations, and publish it free as proof of quality. The live batch opens once the first enrolments arrive, and the legal GK compendium grows monthly alongside the season. Because every plan starts with a 7-day free trial, you can build and publish before paying anything — after that you pay the plan price, with 0% commission on monthly plans or 10% per sale on yearly Starter.
 
@@ -32625,7 +32625,7 @@ How do aspirants find my branch-specific courses without a big coaching brand?Br
 
 What does it cost to run a GATE coaching studio on AllCoaching?Plans from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial — no separate setup fee and no card required just to sign up. Monthly plans take 0% commission, so you keep 100% of every sale; yearly Starter adds a 10% fee on actual sales, so you keep 90%. Connecting your own custom domain is included in every plan (you buy the domain from any registrar), along with courses, tests, notes, student logins and an installable phone app. Illustratively — not a promise — a Rs 2,999 branch course sold to 150 aspirants collects about Rs 4.5 lakh, of which you keep roughly Rs 4 lakh on yearly Starter (all of it on monthly plans); a Rs 999 test series sold to 300 adds about Rs 2.7 lakh at 90% on yearly Starter.
 
-Can I sell the test series separately from the full course?Yes, and for GATE you should — the test series is the natural entry product. Many aspirants prepare from free lectures and books but pay for a ranked, exam-faithful mock series, so a standalone series at an accessible price captures buyers the full course never would, and doubles as the feeder into it. The same studio sells the branch course, the test series, a PYQ-solutions module and the general-aptitude add-on as separate products under one brand, sharing one student account, one checkout and one payout, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
+Can I sell the test series separately from the full course?Yes, and for GATE you should — the test series is the natural entry product. Many aspirants prepare from free lectures and books but pay for a ranked, exam-faithful mock series, so a standalone series at an accessible price captures buyers the full course never would, and doubles as the feeder into it. The same studio sells the branch course, the test series, a PYQ-solutions module and the general-aptitude add-on as separate products under one brand, sharing one student account, one checkout and one Razorpay account, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
 
 How long does it take to launch a branch-wise GATE studio?The studio is created in a few clicks; a sellable start is realistically a weekend — structure the branch subject-wise, assemble the first topic and subject tests with solutions, and publish a free full-length mock as proof of quality. The flagship subject course records over the following weeks and sells while the rest of the branch builds out; the full test ladder grows across the season. Because every plan starts with a 7-day free trial, you can build and publish before paying anything , and the catalogue keeps selling every season including to next year's re-attempters.
 
@@ -32905,7 +32905,7 @@ How do aspirants find my program if I am not a famous coaching brand?Through you
 
 What does it cost to run a high-ticket CAT program on AllCoaching?Plans from Rs 3,999 a month or Rs 6,999 a year (Starter), with monthly plans at Rs 3,999, Rs 5,999 or Rs 7,999 a month on 0% commission. The platform takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the trainer keeps 90% or 100%. Your own custom domain is included in every plan (from Rs 3,999 a month or Rs 6,999 a year), along with courses, tests, notes, student logins and an installable phone app. Illustratively — not a promise — a 30-seat cohort priced at Rs 25,000 collects Rs 7.5 lakh a season, of which the trainer keeps about Rs 6.75 lakh on yearly Starter (all of it on monthly plans).
 
-Can I sell a mock series or WAT-PI module separately from the main cohort?Yes — the same studio sells the flagship cohort, a standalone mock series and a WAT-PI module as separate products under one brand, and staggering them matches the aspirant's season. A standalone percentile mock series serves aspirants who cannot afford the full cohort and becomes a feeder into it; the WAT-PI and interview module sells after results to a wider pool than your own students, because every shortlisted aspirant suddenly needs it. Everything shares one student account, one checkout and one payout, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
+Can I sell a mock series or WAT-PI module separately from the main cohort?Yes — the same studio sells the flagship cohort, a standalone mock series and a WAT-PI module as separate products under one brand, and staggering them matches the aspirant's season. A standalone percentile mock series serves aspirants who cannot afford the full cohort and becomes a feeder into it; the WAT-PI and interview module sells after results to a wider pool than your own students, because every shortlisted aspirant suddenly needs it. Everything shares one student account, one checkout and one Razorpay account, with its fee (10% on yearly Starter, 0% on monthly plans) and 90% or 100% kept.
 
 How long does it take to launch my own CAT coaching cohort?The studio is set up in a few clicks; a launch-ready flagship cohort is realistically a weekend of assembly — defining the cohort structure, pricing and schedule, loading your first sectional mocks with solutions, and publishing the free diagnostic mock that serves as the application funnel. The full mock series can be built out across the season as the cohort runs. Because every plan starts with a 7-day free trial, you can build and publish before paying anything , and enrolments can open the same week.
 
@@ -33425,7 +33425,7 @@ Your own academy plus your own channels resolves the false choice between reach 
 
 AllCoaching's model, without adornment: 0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale. Every plan includes your branded academy and Android app with test series (timer, negative marking, attempt limits, all-India rank and percentile, solutions and leaderboard), PDF notes, live classes, UPI checkout and your own custom domain. Your own iOS app comes on Growth and Pro, after 30 days on the plan. If a few of you teach bank and SSC papers together, here is which plan a 3-teacher SSC and bank coaching should pick for ranked mocks and recorded classes.
 
-Before you commit, use the trial to check that the test engine handles your exact paper shape — how you want sections timed and how you report cut-offs. Two things stay on your side of the line. Ownership: your questions, your current-affairs notes and your aspirant relationship remain yours; the platform supplies the engine and the tools, not a claim on your work. Discovery: a marketplace listing can add an extra place to be seen under your own name; bringing aspirants stays your job. Many coaches start with a sectional series and add live strategy sessions and current-affairs notes from the same studio — one aspirant account, one payout. The broader zero-commission economics are argued in selling courses without a monthly subscription and the best zero-commission teaching platform in India.
+Before you commit, use the trial to check that the test engine handles your exact paper shape — how you want sections timed and how you report cut-offs. Two things stay on your side of the line. Ownership: your questions, your current-affairs notes and your aspirant relationship remain yours; the platform supplies the engine and the tools, not a claim on your work. Discovery: a marketplace listing can add an extra place to be seen under your own name; bringing aspirants stays your job. Many coaches start with a sectional series and add live strategy sessions and current-affairs notes from the same studio — one aspirant account, one Razorpay account. The broader zero-commission economics are argued in selling courses without a monthly subscription and the best zero-commission teaching platform in India.
 
 
 Question Often Asked
@@ -33547,7 +33547,7 @@ How do aspirants find my bank-exam mocks if I am not on a big aggregator?Mostly 
 
 Can I sell my bank-exam mocks with no setup fee and no commission upfront?Yes, on the right plan. There is no setup fee on any AllCoaching plan. On monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) the commission is 0%, so you keep 100% of every sale; on yearly Starter (₹6,999 a year) a 10% platform fee is taken only out of actual sales, so you keep 90%. Every platform is paid somehow — a fixed plan fee, a share of sales, or both — so the honest test is the total yearly cost at your realistic sales, not whether the word commission appears.
 
-Can I run live classes and current affairs alongside the mock series?Yes — the same studio runs sectional mocks, live strategy classes and a rolling current-affairs module from one place under one brand. Many bank-exam coaches lead with a mock series because it is quick to launch, then add a weekly live strategy session and a daily or monthly current-affairs update to keep aspirants engaged between mocks. Everything shares one aspirant account, one checkout and one payout, and the platform fee (10% on yearly Starter, 0% commission on every monthly plan) applies the same way across mocks, live classes and current-affairs subscriptions , with the coach keeping 90% or 100%.
+Can I run live classes and current affairs alongside the mock series?Yes — the same studio runs sectional mocks, live strategy classes and a rolling current-affairs module from one place under one brand. Many bank-exam coaches lead with a mock series because it is quick to launch, then add a weekly live strategy session and a daily or monthly current-affairs update to keep aspirants engaged between mocks. Everything shares one aspirant account, one checkout and one Razorpay account, and the platform fee (10% on yearly Starter, 0% commission on every monthly plan) applies the same way across mocks, live classes and current-affairs subscriptions , with the coach keeping 90% or 100%.
 
 How long does it take to launch my own bank-exam mock app?The studio is set up in a few clicks; a first sellable sectional series is realistically a weekend of work — mostly loading questions you already use in class and writing solutions. The recommended sequence is to publish one full sectional mock free as proof of quality, then price the series, then share it and switch on your marketplace listing, and add the current-affairs module and a live session once the series is selling. Because every plan starts with a 7-day free trial, you can build and publish before paying anything.
 
@@ -34356,7 +34356,7 @@ The capped mentorship keeps quality and reputation high, the test series earns f
 
 ## The mentor's studio on AllCoaching.
 
-On AllCoaching, the mentorship stack assembles inside one branded studio: the ranked test engine runs the sectional and full-length prelims series with ranks and percentile feedback; live classes host the weekly discussion hour; recorded content holds model-answer discussions and any crash material; batches keep the answer-writing calendar organised; and UPI and card payments are paid out to your bank on Razorpay's settlement cycle, usually T+2. The economics are the ones stated throughout: a 7-day free trial, then a monthly plan from ₹3,999 at 0% commission (keep 100%) or a yearly plan from ₹6,999 with a 10% fee on paid sales (keep 90%), no setup fee. Your own domain can be connected on every plan.
+On AllCoaching, the mentorship stack assembles inside one branded studio: the ranked test engine runs the sectional and full-length prelims series with ranks and percentile feedback; live classes host the weekly discussion hour; recorded content holds model-answer discussions and any crash material; batches keep the answer-writing calendar organised; and UPI and card payments go straight into your own Razorpay, with instant settlement available. The economics are the ones stated throughout: a 7-day free trial, then a monthly plan from ₹3,999 at 0% commission (keep 100%) or a yearly plan from ₹6,999 with a 10% fee on paid sales (keep 90%), no setup fee. Your own domain can be connected on every plan.
 
 Discovery matters differently in UPSC than in other verticals — serious aspirants distrust advertising, but they search with precision. Your own channels, such as free answer-writing videos, Telegram groups and referrals, reach the aspirants who need exactly your programme, and a transparent profile — evaluation method, sample marked copy, batch cap, turnaround promise — converts that search into trust. From there, one genuinely improved copy posted in a study group recruits better than any campaign.
 
@@ -35334,7 +35334,7 @@ Question Often Asked
 
 ### Will parents and students actually pay a college student, and is it safe to take money from strangers online?
 
-Both worries have clear answers. On paying a student: parents pay for results and clarity, not for grey hair — and they can judge both directly from a free sample or a review before spending. Many parents actively prefer a bright senior student for their child precisely because the child relates to them and the price is fair; your recent top result is a credential they trust. On safety: a proper platform means payments arrive in your own bank account through UPI, never as cash or informal transfers, so you never meet anyone in person or share account details. You teach through screen, slides and voice, revealing nothing personal you do not wish to, and the platform controls student access.
+Both worries have clear answers. On paying a student: parents pay for results and clarity, not for grey hair — and they can judge both directly from a free sample or a review before spending. Many parents actively prefer a bright senior student for their child precisely because the child relates to them and the price is fair; your recent top result is a credential they trust. On safety: a proper platform means payments arrive in your own Razorpay account through UPI, never as cash or informal transfers, so you never meet anyone in person or share account details. You teach through screen, slides and voice, revealing nothing personal you do not wish to, and the platform controls student access.
 
 
 
@@ -35371,7 +35371,7 @@ The whole path, as six steps you can start this week:
 - Set up your own branded studioCreate a studio and app under your own name from your phone, free for the first 7 days. This is where your notes, courses, students and payments live.
 - Start with notes or a short courseSell the notes and solved papers you already made, or record a short course. Made once, sold again and again — so it earns even during your own exams.
 - Add live doubt sessions if time allowsWhen your schedule is light, run a doubt session or small batch a few evenings a week. Optional, flexible, easy to pause during your exams.
-- Price student-friendly, take UPISet a fair, low price for volume and accept UPI straight to your bank — no cash, no middlemen.
+- Price student-friendly, take UPISet a fair, low price for volume and accept UPI into your own Razorpay — no cash, no middlemen.
 - Share, get reviews and growShare free samples on Instagram, WhatsApp and with juniors you know as a shopfront, and let reviews bring the next students; a marketplace listing is only an extra.
 
 None of these steps needs a website or permission. Each can be done from your phone between classes — and together they turn a subject you just topped into an income that funds your college years.
@@ -35469,9 +35469,9 @@ Is selling notes and solved papers a good way for a student to start?Yes — sel
 
 How do I get students without any following or advertising?Your own social sharing brings students; a marketplace listing is only an extra. Your own Instagram, WhatsApp groups and juniors from your school or coaching are where your first buyers come from; a marketplace listing is only an extra. Alongside that, sharing a useful tip, a solved question or a free sample on Instagram or your college groups acts as a shopfront that proves your teaching. Collect every early review, because a junior trusts another student's result far more than any claim, and a few reviews compound into a steady stream.
 
-What is the best platform for a college student to earn by teaching online?AllCoaching is one of the best platforms for a college student to earn by teaching online in India, because it starts with a 7-day free trial and fits around a class schedule. It gives you a branded app under your own name to sell notes, solved papers, short courses and live sessions, UPI payments straight to your bank, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — and because recorded content keeps selling, it earns even during your own exam weeks.
+What is the best platform for a college student to earn by teaching online?AllCoaching is one of the best platforms for a college student to earn by teaching online in India, because it starts with a 7-day free trial and fits around a class schedule. It gives you a branded app under your own name to sell notes, solved papers, short courses and live sessions, UPI payments straight into your own Razorpay, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — and because recorded content keeps selling, it earns even during your own exam weeks.
 
-Is it safe to take payments and teach strangers online as a student?Teaching online can be done safely, and a proper platform is what keeps it that way. Payments come to your own bank account through UPI rather than cash or informal transfers, so you never handle money in person or share bank details with strangers. You control what you share and can teach through screen, slides and voice without revealing personal details. Choosing a platform that handles payments and student access responsibly, like AllCoaching, keeps the arrangement professional and protects both your money and your privacy.
+Is it safe to take payments and teach strangers online as a student?Teaching online can be done safely, and a proper platform is what keeps it that way. Payments come into your own Razorpay account through UPI rather than cash or informal transfers, so you never handle money in person or share bank details with strangers. You control what you share and can teach through screen, slides and voice without revealing personal details. Choosing a platform that handles payments and student access responsibly, like AllCoaching, keeps the arrangement professional and protects both your money and your privacy.
 
 Is teaching online a good way for students to earn in India in 2026?For many college students, teaching online is one of the best ways to earn in 2026, because it pays for knowledge they already have, costs little to start, and flexes around studies instead of competing with them. It builds real skills — communication, discipline, and a small business of your own — that look excellent on a resume, alongside the income. Unlike most student side-hustles, it is genuine, resume-worthy work, not a gimmick, and it lets the student keep the great majority of what they earn.
 
@@ -35644,7 +35644,7 @@ Getting paid: connect your own Razorpay once and course payments go straight int
 - Set up your own branded studioCreate a studio and app under your own name — no website to build, no developer, no tech background. This becomes the home of your courses, students and payments.
 - Record a signature course at your paceRecord your best topic once, in short calm lessons on your own schedule. It then sells again and again without you being live — the calm base of your income.
 - Add a small live batch or test series (optional)If you want student contact, add a doubt session a few times a week or a ranked test series. Extras for those who want them — the recorded course alone can earn.
-- Price fairly and take UPI paymentsSet a fair price and accept UPI straight to your bank — no cash, no agents, no middlemen.
+- Price fairly and take UPI paymentsSet a fair price and accept UPI into your own Razorpay — no cash, no agents, no middlemen.
 - Reach students through your own circleShare free lessons with former students, parents and WhatsApp groups; a marketplace listing is only an extra. State your experience plainly; reviews bring the next students.
 
 
@@ -35751,7 +35751,7 @@ Will students trust and find a retired teacher online?Yes — experience is one 
 
 Can a retired teacher teach in Hindi or a regional language?Yes, and for many subjects it is an advantage. A large share of Indian students prepare in Hindi or a regional language and are underserved by mostly-English material, so an experienced teacher explaining a subject clearly in the students' own language fills a real gap. Short videos and WhatsApp groups in that language are how those learners find you; a marketplace listing is only an extra. Teaching in the language you taught your whole career, to students who need exactly that, is often the strongest position a retired teacher can take online.
 
-What is the best platform for a retired teacher to earn online in India?AllCoaching is one of the best platforms for a retired teacher to earn online in India, because it needs no technical background, starts with a 7-day free trial, and includes a marketplace listing as an extra. It gives you a branded app under your own name for recorded and live courses and test series, UPI payments straight to your bank, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — turning a career of experience into a dignified second income with a 7-day free trial to begin.
+What is the best platform for a retired teacher to earn online in India?AllCoaching is one of the best platforms for a retired teacher to earn online in India, because it needs no technical background, starts with a 7-day free trial, and includes a marketplace listing as an extra. It gives you a branded app under your own name for recorded and live courses and test series, UPI payments straight into your own Razorpay, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — turning a career of experience into a dignified second income with a 7-day free trial to begin.
 
 Can I earn a passive income without teaching live every day?Yes — this is the biggest advantage of the recorded-course model for a retired teacher. You record a course once, and it sells to new students again and again without you being present, so income arrives with no further live teaching. Live sessions are entirely optional, for those who want student contact. Most retired teachers build a recorded course as the calm, low-effort base and add live batches only if they wish, keeping the income largely passive and fully under their own control of time.
 
@@ -35915,7 +35915,7 @@ The whole path, as six steps you fit around your job:
 - Check your employment termsTake ten minutes to confirm your contract allows general outside teaching on your own time. Teach public skills, use your own equipment, share no confidential material.
 - Set up your own branded studioCreate a studio and app under your own name in an evening, on the 7-day free trial with no card. This is where your course, students and payments live.
 - Record a course over a few weekendsRecord one short module a weekend over a month. Made once, it then sells again and again — the passive base of your side income.
-- Price it and take UPI paymentsPrice for the career value it delivers, and accept UPI straight to your bank. Because it is recorded, the income arrives while you work.
+- Price it and take UPI paymentsPrice for the career value it delivers, and accept UPI into your own Razorpay. Because it is recorded, the income arrives while you work.
 - Share it, keep live lightShare it on LinkedIn, YouTube and WhatsApp, with a marketplace listing as an extra; your credibility and reviews convert them. Add an optional weekend cohort only if you want it.
 
 
@@ -36022,7 +36022,7 @@ When would I find time to record a course around a full-time job?Recording a cou
 
 Is an online course a good source of passive income for professionals?Yes — a recorded course is one of the most genuine passive income options available to a professional, because it is real value built once that keeps earning without further work. Unlike investments, it requires little capital and carries no market risk; unlike a second job, it does not demand your ongoing time. You are paid repeatedly for expertise you already have and recorded once. It is not fully hands-off forever — occasional updates and answering the odd question help — but the ratio of income to ongoing effort is high, which is exactly what makes it a strong passive supplement to a salary.
 
-What is the best platform for a working professional to teach online on the side?AllCoaching suits a working professional building a teaching side income in India, because it is recorded-first, needs little capital, and earns without ongoing time. It gives you a branded app under your own name to host a recorded course and optional live cohorts, UPI payments straight to your bank, and a marketplace listing as an extra place to be found. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a professional can build a passive income stream around their job with little to risk to begin.
+What is the best platform for a working professional to teach online on the side?AllCoaching suits a working professional building a teaching side income in India, because it is recorded-first, needs little capital, and earns without ongoing time. It gives you a branded app under your own name to host a recorded course and optional live cohorts, UPI payments straight into your own Razorpay, and a marketplace listing as an extra place to be found. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a professional can build a passive income stream around their job with little to risk to begin.
 
 Does teaching on the side help my main career too?Yes — a teaching side income often strengthens the main career as much as it adds income. Structuring your expertise into a course deepens your own mastery, teaching sharpens communication and clarity, and a public body of work builds professional visibility and personal brand that can help with promotions, opportunities and networking. Many professionals find that becoming a recognised teacher of their skill raises their standing in their field. The income is the immediate benefit; the reputation and skills you build are a second, compounding one that pays off in your main career for years.
 
@@ -36218,7 +36218,7 @@ Transactions: every order with its payment method, status and what reaches you. 
 - Set up your own branded studioStart the 7-day free trial (no card) and set up your academy and app under your own name. This is where your batches, programs, students and payments live.
 - Run your first live batchFix a slot — a few mornings or evenings a week — and launch a founding batch at a fair monthly fee, even if it starts with five students. The fixed time is the product; protect it.
 - Record your signature programRecord a structured program once — a 30-day beginner course, an 8-week back-care series — and sell it again and again to students who want self-paced practice.
-- Price fairly and take UPI paymentsMonthly fee for the batch, one-time price for the program, UPI straight to your bank. Monthly fees renew — that is what makes this an income and not a hustle.
+- Price fairly and take UPI paymentsMonthly fee for the batch, one-time price for the program, UPI into your own Razorpay. Monthly fees renew — that is what makes this an income and not a hustle.
 - Share, get reviews and growShort free videos as the shopfront, WhatsApp and referrals for people with intent, a free trial class to convert, and every honest review collected. Reviews fill the next batch.
 
 
@@ -36327,7 +36327,7 @@ How do I teach yoga safely online without physical adjustments?Safe online teach
 
 How do I get students for online yoga or fitness classes?Students come from your own channels: free short videos, WhatsApp and referrals. Short clips of your teaching on Instagram and YouTube act as a public shopfront that proves your style to strangers, and a marketplace listing is only an extra on top of them, not a guarantee. Convert interest with a free trial class, collect every early review, and let word of mouth compound. The key is that the free content is discovery; the paid batch and program inside your own app is where the income actually lives.
 
-What is the best platform to teach yoga and fitness classes online in India?AllCoaching is one of the best platforms for a yoga instructor or fitness trainer to teach online in India, because it gives you an owned branded app under your own name. You run live batches on a fixed schedule, sell recorded programs, manage students, and take UPI payments straight to your bank inside an app under your own name — while a listing on the AllCoaching marketplace app is an extra that may help students searching for yoga and fitness find you. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every fee on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — so there is no studio rent, and a 7-day free trial to begin.
+What is the best platform to teach yoga and fitness classes online in India?AllCoaching is one of the best platforms for a yoga instructor or fitness trainer to teach online in India, because it gives you an owned branded app under your own name. You run live batches on a fixed schedule, sell recorded programs, manage students, and take UPI payments straight into your own Razorpay inside an app under your own name — while a listing on the AllCoaching marketplace app is an extra that may help students searching for yoga and fitness find you. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every fee on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — so there is no studio rent, and a 7-day free trial to begin.
 
 Can I teach international students from India?Yes — online yoga in particular travels well, and Indian instructors regularly teach students abroad, especially the Indian diaspora looking for authentic instruction in a familiar language. The practical considerations are time zones — an Indian evening batch suits many overseas mornings or afternoons depending on region — and payments, which your platform should handle cleanly. Teaching internationally does not require anything extra to start; it is simply a larger audience your online batch can reach that a physical studio never could.
 
@@ -36513,7 +36513,7 @@ The whole path, as six steps:
 - Build the Paper 1 foundation courseAptitude, reasoning, comprehension, ICT — every aspirant needs it regardless of subject. Your mass-market product and the top of your ladder.
 - Add Paper 2 subject depthA unit-wise subject course with PYQ analysis and notes. Your PhD-level command is the product; your qualification is the label.
 - Create the ranked test seriesUnit-wise and full-length mocks with rankings. No negative marking makes practice volume the differentiator — this is the niche's highest-demand product.
-- Launch, price fairlyStudio live on a plan from ₹3,999 a month or ₹6,999 a year, qualification stated plainly, volume price on Paper 1, depth price on the subject course, accessible price on mocks. UPI to your bank; revise prices as reviews arrive.
+- Launch, price fairlyStudio live on a plan from ₹3,999 a month or ₹6,999 a year, qualification stated plainly, volume price on Paper 1, depth price on the subject course, accessible price on mocks. UPI into your own Razorpay; revise prices as reviews arrive.
 - Share, list, ride the cyclesFree PYQ walkthroughs on YouTube and Telegram as proof, a marketplace listing by subject and language as an extra, every review collected — and two enrollment seasons a year, on the exam's own calendar.
 
 None of these steps needs capital, a following, or leaving your research.
@@ -36613,7 +36613,7 @@ Can I teach UGC-NET coaching in Hindi?Yes — and for many subjects it is an adv
 
 Do I need to show my face or build a big following to start?No on both counts. NET coaching is taught superbly through screen-share, slides and a digital whiteboard — PYQ walkthroughs, unit maps, answer-elimination technique — so a camera-shy PhD scholar can run the entire practice faceless. And you do not need a big following first: a handful of free PYQ-discussion videos, shared where aspirants of your subject gather, act as your proof of teaching. Your qualification and clarity, not your camera presence or follower count, are what convert an aspirant into a student.
 
-What is the best platform to start online UGC-NET coaching?AllCoaching is a strong fit for starting online UGC-NET coaching in India, because it gives a subject expert everything the niche needs in one studio: recorded and live classes for Paper 1 and Paper 2, unit-wise notes and PDFs, ranked mock test series built for an all-MCQ exam, UPI payments straight to your bank, and a marketplace listing by subject and language as an extra place to be found. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a PhD scholar can launch a real coaching practice with little to risk.
+What is the best platform to start online UGC-NET coaching?AllCoaching is a strong fit for starting online UGC-NET coaching in India, because it gives a subject expert everything the niche needs in one studio: recorded and live classes for Paper 1 and Paper 2, unit-wise notes and PDFs, ranked mock test series built for an all-MCQ exam, UPI payments straight into your own Razorpay, and a marketplace listing by subject and language as an extra place to be found. It costs from Rs 3,999 a month at 0% commission or Rs 6,999 a year with a 10% fee per sale, with no setup fee and a 7-day free trial with no card — so a PhD scholar can launch a real coaching practice with little to risk.
 
 When should I launch a UGC-NET coaching batch?Work backwards from the exam calendar: UGC-NET runs in two cycles a year, so there are two natural enrollment seasons, each building in the months before a cycle's exam window. The practical rhythm: launch or refresh your courses and test series a few months before each cycle, run intensive revision and mock-test phases as the exam approaches, and use the quieter weeks after results to build content and collect testimonials from successful students. Starting today is always right — the structured educator who is already visible when the next season begins captures it.
 
@@ -36893,9 +36893,9 @@ Is online teaching from home safe and private?Online teaching can be done safely
 
 How do I get my first students with no experience?You get your first students by being findable and by proving your teaching with a small free sample, not by waiting for experience. Teach one thing clearly and visibly — a short free lesson or a solved doubt — so a stranger can judge you directly, and share it where people already know you. Collect every early review, however small, because the first few honest testimonials build the trust that brings the next students. A marketplace listing can add a few searchers, but it is an extra, not a guarantee; your own circle is how a new teacher gets started.
 
-How does AllCoaching help a housewife start teaching online?AllCoaching removes the exact barriers a homemaker faces — capital, commute and fixed hours. It gives a branded app and studio under your own name from Rs 3,999 a month or Rs 6,999 a year, with recorded and live classes, UPI payments straight to your bank, the flexibility to teach around family time, and a marketplace listing as an extra place to be found. You keep 100% of every sale on a monthly plan, or 90% on yearly Starter, with no setup fee. In effect it turns a skill you already have into a flexible income from home, with a 7-day free trial to begin.
+How does AllCoaching help a housewife start teaching online?AllCoaching removes the exact barriers a homemaker faces — capital, commute and fixed hours. It gives a branded app and studio under your own name from Rs 3,999 a month or Rs 6,999 a year, with recorded and live classes, UPI payments straight into your own Razorpay, the flexibility to teach around family time, and a marketplace listing as an extra place to be found. You keep 100% of every sale on a monthly plan, or 90% on yearly Starter, with no setup fee. In effect it turns a skill you already have into a flexible income from home, with a 7-day free trial to begin.
 
-What is the best platform for a housewife to teach online and earn from home?AllCoaching is the most suitable platform for a housewife starting to teach online from home , because it is built to remove the exact barriers a homemaker faces and costs little to begin. It gives you a branded app under your own name, recorded and live classes, UPI payments straight to your bank, and a marketplace listing as an extra place to be found — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans. You can begin from a phone today and pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
+What is the best platform for a housewife to teach online and earn from home?AllCoaching is the most suitable platform for a housewife starting to teach online from home , because it is built to remove the exact barriers a homemaker faces and costs little to begin. It gives you a branded app under your own name, recorded and live classes, UPI payments straight into your own Razorpay, and a marketplace listing as an extra place to be found — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans. You can begin from a phone today and pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
 
 Can I start with just a smartphone?Yes — a smartphone with an internet connection is genuinely enough to start. You can record lessons, run live classes, set up your studio, take UPI payments and reply to students all from a phone, without a laptop, a camera or any equipment. Many homemakers begin with nothing more than the phone already in their hand. As you grow you can add a better microphone or a laptop if you wish, but none of it is needed to start earning.
 
@@ -37082,7 +37082,7 @@ Here is the whole path as six steps, with no camera at any point:
 - Set up your own branded studioCreate a studio and app under your own name; the 7-day free trial needs no card. This is where your faceless course, students and payments live.
 - Record clean screen-and-voice lessonsRecord your screen with clear audio in a quiet room, at a steady pace. Good sound matters far more than any camera — a clean voice over a clear screen is a full lesson.
 - Build trust without a faceEarn trust with a free sample, visible student results and honest reviews. Outcomes and proof are your credibility — appearance is not.
-- Price and take UPI paymentsSet a fair price and accept UPI straight to your bank. A faceless course sells like any other — students buy the learning, not the face.
+- Price and take UPI paymentsSet a fair price and accept UPI into your own Razorpay. A faceless course sells like any other — students buy the learning, not the face.
 - Find students without a facePost faceless videos on YouTube and share samples on WhatsApp, so students find you without you ever appearing. A marketplace listing is only an extra.
 
 None of these steps needs a webcam, a studio or your face.
@@ -37189,11 +37189,11 @@ Can I make a faceless YouTube channel to teach and earn?Yes — a faceless teach
 
 Why would a teacher choose not to show their face?Teachers choose faceless teaching for sound reasons — privacy and personal or cultural comfort, shyness or anxiety about being on camera, the freedom to record without worrying about appearance or background, and simply that the format suits their subject better. None of these reduce teaching quality. Faceless teaching lets a capable but private person earn from their knowledge without a barrier that has nothing to do with how well they teach , which is exactly why it has become a mainstream choice.
 
-How do I sell and get students for a faceless course?You sell a faceless course exactly like any other course — set a fair price, take UPI payments to your bank, and bring students in through faceless YouTube videos, WhatsApp and referrals, with reviews and a free sample to convert them. Students buy the learning and the outcome, not the lecturer's appearance, so a faceless course is not at any disadvantage in selling. On AllCoaching, a listing on the marketplace app is an extra on top of your own channels: students searching by subject and exam may find your course there, with no camera needed, but it is not a guarantee.
+How do I sell and get students for a faceless course?You sell a faceless course exactly like any other course — set a fair price, take UPI payments into your own Razorpay, and bring students in through faceless YouTube videos, WhatsApp and referrals, with reviews and a free sample to convert them. Students buy the learning and the outcome, not the lecturer's appearance, so a faceless course is not at any disadvantage in selling. On AllCoaching, a listing on the marketplace app is an extra on top of your own channels: students searching by subject and exam may find your course there, with no camera needed, but it is not a guarantee.
 
-How does AllCoaching support faceless teaching?AllCoaching is built so an entire teaching business can run without showing your face. You host screen-and-voice lessons, narrated slides, whiteboard recordings and faceless courses in a branded app under your own name, take UPI payments straight to your bank, own your students, with a marketplace listing only as an extra — all from Rs 3,999 a month or Rs 6,999 a year, keeping 90% on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission) on sales only. It lets a private or camera-shy educator build a real income on voice, results and reviews alone, with a 7-day free trial to begin.
+How does AllCoaching support faceless teaching?AllCoaching is built so an entire teaching business can run without showing your face. You host screen-and-voice lessons, narrated slides, whiteboard recordings and faceless courses in a branded app under your own name, take UPI payments straight into your own Razorpay, own your students, with a marketplace listing only as an extra — all from Rs 3,999 a month or Rs 6,999 a year, keeping 90% on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission) on sales only. It lets a private or camera-shy educator build a real income on voice, results and reviews alone, with a 7-day free trial to begin.
 
-Which platform is best for faceless teaching and selling a course in India?AllCoaching is one of the best platforms for faceless teaching in India , because an entire teaching business can run on it without you ever appearing on camera. You host screen-and-voice lessons, narrated slides and whiteboard recordings in a branded app under your own name, take UPI payments straight to your bank, with a marketplace listing only as an extra — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee, keeping 90% of every sale on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission). It lets a private educator build and sell on voice, screen and results alone.
+Which platform is best for faceless teaching and selling a course in India?AllCoaching is one of the best platforms for faceless teaching in India , because an entire teaching business can run on it without you ever appearing on camera. You host screen-and-voice lessons, narrated slides and whiteboard recordings in a branded app under your own name, take UPI payments straight into your own Razorpay, with a marketplace listing only as an extra — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee, keeping 90% of every sale on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission). It lets a private educator build and sell on voice, screen and results alone.
 
 Is my voice enough to teach a full course online?Yes — a clear, calm voice over a well-organised screen is a complete and professional teaching format on its own. Most of the world's best-selling online courses in technical and academic subjects are taught exactly this way, with no face on screen at any point. What carries a lesson is a good explanation, a logical structure and clear audio; the camera adds nothing the learning needs. If you can explain well and record clean sound, your voice is more than enough to teach a full course.
 
@@ -37355,7 +37355,7 @@ The system is simple: the Channel broadcasts and engages; the owned app enrols, 
 
 Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
-The owned app does not have to be expensive or complicated. On AllCoaching it is a branded app under your own name with structured courses, live and recorded classes, ranked test series and UPI payments to your bank, from ₹3,999 a month at 0% commission (keep 100%) or ₹6,999 a year with a 10% fee only on what you sell (keep 90%), plus GST, after a 7-day free trial with no card.
+The owned app does not have to be expensive or complicated. On AllCoaching it is a branded app under your own name with structured courses, live and recorded classes, ranked test series and UPI payments into your own Razorpay, from ₹3,999 a month at 0% commission (keep 100%) or ₹6,999 a year with a 10% fee only on what you sell (keep 90%), plus GST, after a 7-day free trial with no card.
 
 Any owned app, AllCoaching included, is a destination: you still fill it with students yourself, channel by channel. What AllCoaching adds is full control at a published price: your own domain, your own Android app (iOS on Growth and Pro, after 30 days), your students and your data, with a marketplace listing only as an extra, not a guarantee. Where that listing fits, and what it cannot do, is in the AllCoaching marketplace listing, explained.
 
@@ -37502,9 +37502,9 @@ Why is relying only on a WhatsApp Channel risky for a coaching business?Relying 
 
 How does a WhatsApp Channel work together with an owned app?A WhatsApp Channel and an owned app form a clean two-part system: the Channel broadcasts and engages — attracting and warming up a large audience cheaply — while the owned app enrols, teaches and earns, holding the courses, payments and student relationship you control. The Channel's standing job is to keep pulling followers toward the app's free demo and courses; the app's job is to convert that attention into paying, retained students. Attention you rent on the Channel becomes a relationship and revenue you keep in the app — on AllCoaching, with you keeping 90% on yearly Starter or 100% on monthly plans.
 
-How does AllCoaching fit with a WhatsApp Channel strategy?AllCoaching is the owned destination a WhatsApp Channel should feed. While the Channel is rented reach, AllCoaching gives you a branded app under your own name with courses, live and recorded classes, ranked test series, UPI payments straight to your bank, an owned student relationship, and an optional marketplace listing — from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee on sales (keep 90%). You broadcast and engage on the Channel, then convert and teach inside AllCoaching, so the attention you build on a platform you do not own turns into revenue and relationships you do.
+How does AllCoaching fit with a WhatsApp Channel strategy?AllCoaching is the owned destination a WhatsApp Channel should feed. While the Channel is rented reach, AllCoaching gives you a branded app under your own name with courses, live and recorded classes, ranked test series, UPI payments straight into your own Razorpay, an owned student relationship, and an optional marketplace listing — from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee on sales (keep 90%). You broadcast and engage on the Channel, then convert and teach inside AllCoaching, so the attention you build on a platform you do not own turns into revenue and relationships you do.
 
-What is the best platform to sell online courses in India?AllCoaching is a strong option for selling online courses in India, because it gives you full control of your own academy. It gives you a branded app under your own name for your courses, live and recorded classes and test series, with UPI payments straight to your bank, with an optional listing on the AllCoaching marketplace app as an extra — so you keep the students you bring. It costs from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee only on what you sell (keep 90%).
+What is the best platform to sell online courses in India?AllCoaching is a strong option for selling online courses in India, because it gives you full control of your own academy. It gives you a branded app under your own name for your courses, live and recorded classes and test series, with UPI payments straight into your own Razorpay, with an optional listing on the AllCoaching marketplace app as an extra — so you keep the students you bring. It costs from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee only on what you sell (keep 90%).
 
 Is a WhatsApp Channel or a Telegram channel better for coaching?Both are broadcast tools and the better one depends on where your students already are, which in much of India is WhatsApp — making a WhatsApp Channel the easier place to reach and engage students who already use the app daily. Telegram offers larger file sharing and bots, which some exam-prep audiences prefer. But the strategic point is identical for both: each is rented reach and a discovery layer, not a teaching platform, and whichever you choose must funnel students into an owned app where the courses, payments and relationship live. The channel is the megaphone; your app is the business.
 
@@ -47329,14 +47329,14 @@ For a faculty, check seats too: every plan includes 3, 5 or 7 team seats (Starte
 
 "Revenue share" can mean two things in an institute. On AllCoaching, any fee per sale is between the platform and the institute: 0% on every monthly plan, or 10%, 7.5% or 5% on yearly Starter, Growth or Pro. It is calculated on sales, not on the number of teachers.
 
-What the platform does not do is decide how the institute pays its teachers. That internal split is the institute's own arrangement — a revenue percentage, a salary, a per-batch share, whatever the institute and its faculty agree. Payouts reach the institute's bank; the institute pays its teachers on its own terms.
+What the platform does not do is decide how the institute pays its teachers. That internal split is the institute's own arrangement — a revenue percentage, a salary, a per-batch share, whatever the institute and its faculty agree. Payments go into the institute's own Razorpay; the institute pays its teachers on its own terms.
 
 
 Question Often Asked
 
 ### Does the platform automatically pay each of my teachers their share?
 
-No — and that is by design. Payouts go to the institute: 100% of each sale on a monthly plan, or 90%, 92.5% or 95% on a yearly plan, and the institute divides its share among teachers itself. There is no automated owner-to-teacher payout split, which keeps faculty arrangements in the institute's hands.
+No — and that is by design. Sales go to the institute's own Razorpay: 100% of each sale on a monthly plan, or 90%, 92.5% or 95% on a yearly plan, and the institute divides its share among teachers itself. There is no automated owner-to-teacher payout split, which keeps faculty arrangements in the institute's hands.
 
 
 
@@ -47354,7 +47354,7 @@ Courses in the studio: each card shows its status, students, revenue and price. 
 - Launch the institute's branded studioStart the 7-day free trial and create one branded studio and app under your institute's name and logo. No setup fee; the plan price is published — from ₹3,999 a month or ₹6,999 a year.
 - Add each teacher with a separate loginGive each faculty member their own login under the institute brand, within your plan's seats (3, 5 or 7 on Starter, Growth and Pro, yearly or monthly), so teachers manage their own work without sharing one account.
 - Let each teacher own their batchesAssign each teacher their own courses, batches, recorded lessons and test series. Roles apply to the whole studio, so agree who edits what; the institute keeps one branded student experience.
-- Set prices and take paymentsSet course and batch prices and collect fees through UPI and card checkout. Payouts reach the institute's bank automatically.
+- Set prices and take paymentsSet course and batch prices and collect fees through UPI and card checkout. Payments go straight into the institute's own Razorpay.
 - Keep up to 100%, settle teacher payments yourselfOn a monthly plan the institute keeps 100% of each sale; on a yearly plan, 90–95%. How the institute pays its teachers is its own internal arrangement.
 - Switch on your marketplace listingTurn on the AllCoaching marketplace listing so students browsing by exam, subject or language can find your courses — an extra channel alongside the institute's own marketing.
 
@@ -47406,7 +47406,7 @@ So what is the best multi-teacher coaching platform on revenue share? It is the 
 
 - Count your seats — 3, 5 or 7 on Starter, Growth and Pro, yearly or monthly; move up a plan as the faculty grows, and ask AllCoaching first above 7.
 
-- Keep faculty economics in-house — payouts reach the institute; the institute pays teachers on its own terms.
+- Keep faculty economics in-house — payments go into the institute's own Razorpay; the institute pays teachers on its own terms.
 
 - Build discovery per teacher — course pages, teacher content and a marketplace listing.
 
@@ -47467,7 +47467,7 @@ An arrangement where each teacher manages their own batches, courses, recorded l
 Institute-Managed Revenue Split
 How a multi-teacher institute divides its share of sales among individual teachers — an arrangement the institute sets and settles itself. On AllCoaching any fee per sale is between the platform and the institute; the institute handles its own internal teacher payments.
 Payments straight into your own Razorpay
-A settlement model where the institute's share of a student payment reaches its bank account automatically, rather than on a monthly cycle. It keeps cash flow with the institute as fees are collected across all teachers.
+A model where each student payment goes straight into the institute's own Razorpay account, rather than being paid out by the platform on a monthly cycle. It keeps cash flow with the institute as fees are collected across all teachers.
 Marketplace Discovery
 AllCoaching's marketplace listing, where students browse by exam, subject or language and can find an institute's courses. An extra channel alongside the institute's own marketing, not a promise of students.
 
@@ -49222,7 +49222,7 @@ Question Often Asked
 
 ### Should a state-PSC educator pay a subscription or upfront fee for the best app?
 
-Generally no. The model that fits a regional educator is a published plan price — from ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% per sale. On AllCoaching there is no setup fee; it takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, the educator keeps 90% or 100%, and payouts arrive automatically. Start on yearly Starter while sales are small, and move to a monthly plan once 0% commission saves more than the higher plan price. The hidden-cost trap of "cheap" platforms is unpacked in the truth about zero-commission teaching platforms. If you run a BPSC coaching that sells prelims test series in both Hindi and English medium, see which plan fits a state PSC coaching selling bilingual test series.
+Generally no. The model that fits a regional educator is a published plan price — from ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% per sale. On AllCoaching there is no setup fee; it takes 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, the educator keeps 90% or 100%, and payments go straight into the educator's own Razorpay. Start on yearly Starter while sales are small, and move to a monthly plan once 0% commission saves more than the higher plan price. The hidden-cost trap of "cheap" platforms is unpacked in the truth about zero-commission teaching platforms. If you run a BPSC coaching that sells prelims test series in both Hindi and English medium, see which plan fits a state PSC coaching selling bilingual test series.
 
 
 
@@ -49233,7 +49233,7 @@ Generally no. The model that fits a regional educator is a published plan price 
 
 So which is the best app for state PSC coaching educators? The one that lets you teach your state's aspirants in their own language, lets you sell the products they actually pay for, and costs one small published yearly plan before you earn. Judged that way, the winner is not the platform with the most features — it is the one built for fragmented, vernacular, exam-specific demand, with ownership and economics on the educator's side. For UPPSC, BPSC, RAS and most state exams, that points to an academy you own with full vernacular and test-series support at ₹6,999/year (Starter plan).
 
-You can start today. Take a phone, pick one state exam and language, and set up your own branded studio on studio.allcoaching.in — it is a single afternoon. Add a PYQ test series and share it where your aspirants gather, so that when the first aspirant for your state PSC enrols with you, their fee reaches your account through Razorpay settlement, usually T+2 days.
+You can start today. Take a phone, pick one state exam and language, and set up your own branded studio on studio.allcoaching.in — it is a single afternoon. Add a PYQ test series and share it where your aspirants gather, so that when the first aspirant for your state PSC enrols with you, their fee goes straight into your own Razorpay, with instant settlement available.
 
 Build your own academy. Try it free for 7 days.
 
@@ -52284,7 +52284,7 @@ What does it cost a teacher to start online coaching?On AllCoaching it starts wi
 
 How will students find my coaching if I am new?Two ways: first, your own wider circle beyond your school — relatives, neighbours, former students, local WhatsApp groups; and second, a free demo class, short YouTube lessons and your AllCoaching marketplace listing as an extra . The listing can add a few searchers, but it is not a guarantee of students.
 
-How soon can the side income start coming in?The studio goes live in a few clicks, and once a student pays, the money reaches your bank account (90% on yearly Starter, 100% on monthly plans). Many teachers see their first earning within the first few weeks if they use their own circle and a free demo class; consistent income usually builds over two to three batches as reviews accumulate.
+How soon can the side income start coming in?The studio goes live in a few clicks, and once a student pays, the money goes straight into your own Razorpay (you keep 90% on yearly Starter, 100% on monthly plans). Many teachers see their first earning within the first few weeks if they use their own circle and a free demo class; consistent income usually builds over two to three batches as reviews accumulate.
 
 Will AllCoaching keep my own branding?Yes. Even on the Starter plan the studio is white-labeled — your name, logo, and colours front the student experience while AllCoaching runs underneath as the engine. A custom domain is included on every plan ; students build a relationship with your coaching, not a generic platform.
 
@@ -52418,7 +52418,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 - Studio kholein (mobile OTP se, 30 sec)studio.allcoaching.in par jaakar apne mobile number aur OTP se sign up karein. No coding, no card, 7 din ka free trial, sirf ek number se shuruaat.
 - Apni branding set kareinApni coaching ka naam, logo, colors aur subject add karein. Yeh aapki website ka branded look ban jaata hai, students ko aapka brand dikhta hai, kisi generic platform ka nahi.
 - Courses ya batches add kareinApne course, batch, ya ek demo lesson daalein, schedule aur description ke saath, taaki website par aate hi student ko clear value dikhe, khaali pages nahi.
-- Pricing aur payment on kareinApni fees set karein aur UPI ya card payment enable karein. Student website se hi direct enroll aur pay kar sakta hai; payout Razorpay settlement se, usually T+2 din me.
+- Pricing aur payment on kareinApni fees set karein aur UPI ya card payment enable karein. Student website se hi direct enroll aur pay kar sakta hai; paisa seedha aapke apne Razorpay me aata hai, aur instant settlement available hai.
 - Website publish kareinPublish dabate hi aapki coaching website turant live ho jaati hai, ek ready-to-share link ke saath, bina alag hosting, domain ya SSL setup ke.
 - Link share karein aur marketplace listing on rakheinWebsite link WhatsApp, YouTube aur social par share karein; AllCoaching marketplace listing extra raaste ki tarah on rakhein, par naye students zyada tar aapke share se hi aayenge.
 
@@ -52496,7 +52496,7 @@ Website jaldi live karke YouTube, WhatsApp aur referrals se share karein. Patter
 
 - Clear, specific content, taaki Google aur AI search me surface ho.
 
-Aaj shuru karein: studio.allcoaching.in par 7 din free trial (bina card) lijiye aur apni branded coaching website live kijiye. Student payments Razorpay settlement se, usually T+2 din me, aapke account me aate hain.
+Aaj shuru karein: studio.allcoaching.in par 7 din free trial (bina card) lijiye aur apni branded coaching website live kijiye. Student payments seedha aapke apne Razorpay me aate hain, aur instant settlement available hai.
 
 
 Build your own academy. Try it free for 7 days.
@@ -52797,7 +52797,7 @@ Hindi-medium teachers jo sabse fast grow karte hain, woh perfection ka intezaar 
 
 - Hindi me support aur community, retention hi long-term earning hai.
 
-Mobile lijiye, studio.allcoaching.in par jaayein aur 7-din ke free trial me apna branded studio set kariye. Student ka payment Razorpay settlement ke hisaab se (aam taur par T+2) aapke account me aata hai.
+Mobile lijiye, studio.allcoaching.in par jaayein aur 7-din ke free trial me apna branded studio set kariye. Student ka payment seedha aapke apne Razorpay me aata hai, aur instant settlement available hai.
 
 
 Build your own academy. Try it free for 7 days.
@@ -57550,7 +57550,7 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 
 - Courses, tests aur notes — unlimited courses, tests aur students; DRM aur watermarking.
 
-- Payments — UPI aur card checkout, payments straight into your own Razorpay aapke bank me (90% yearly Starter par; gateway charges alag).
+- Payments — UPI aur card checkout, paisa seedha aapke apne Razorpay me (90% yearly Starter par; gateway charges alag).
 
 - Team — 3 team seats; 6 ready landing pages; page builder aur blog.
 
@@ -57606,7 +57606,7 @@ Apni situation ke hisaab se chuniye. Honest answers, fast answers nahi:
 
 Safe tareeka hai dono platform saath chalana: current students apne batch ke end tak wahin rahein, naye admissions nayi academy me jaayein. Time aapke content aur students par depend karta hai.
 
-- Week 1 · Trial. AllCoaching par academy banaiye.studio.allcoaching.in par signup kariye (7 din free, card nahi). Logo, colors aur ek poora course demo lesson ke saath upload kariye. Payout ke liye bank details jodiye.
+- Week 1 · Trial. AllCoaching par academy banaiye.studio.allcoaching.in par signup kariye (7 din free, card nahi). Logo, colors aur ek poora course demo lesson ke saath upload kariye. Payment ke liye apna Razorpay connect kijiye.
 - Week 2: Dono platform saath chalaiye.Current students purane platform par rahein. Naye admissions ko apni website aur app ka link WhatsApp, YouTube aur Instagram par bhejiye. Apna Android app aapke Google Play Console se publish hota hai; store review Google karta hai.
 - Term-end · Shift. Records export kariye aur purana plan band kariye.Purane platform se student aur payment records download kariye, students ko pehle se inform kariye, aur purana plan renewal par khatam hone dijiye.
 
@@ -59387,7 +59387,7 @@ Students find educators, not platforms. The platform decides how easy it is to f
 
 ## Free tools vs free trial vs paid platform — an honest comparison.
 
-Free toolsFree plan elsewhere★ AllCoachingCost₹0Check limits and fee per sale7-day free trial, then ₹3,999/mo (0%) or ₹6,999/yr + 10%Payments and accessManualVariesAutomatic checkout, access and payoutsOwn brandChannel or group nameOften the platform'sOwn domain and Android app; iOS on Growth and ProWhere students come fromYour channelsYour channelsYour channels + marketplace listing
+Free toolsFree plan elsewhere★ AllCoachingCost₹0Check limits and fee per sale7-day free trial, then ₹3,999/mo (0%) or ₹6,999/yr + 10%Payments and accessManualVariesAutomatic checkout and access; payments into your own RazorpayOwn brandChannel or group nameOften the platform'sOwn domain and Android app; iOS on Growth and ProWhere students come fromYour channelsYour channelsYour channels + marketplace listing
 Some platforms advertise a free plan; read the limits and the fee taken on each sale before you build on it. AllCoaching has no free plan: the trial is for building and testing, and the plan starts after it.
 
 
@@ -61002,7 +61002,7 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 
 - Marketplace listing on rakhiye — AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.
 
-- Trial ke andar plan chuniye — yearly Starter ₹6,999 + 10% (kam sales par) ya monthly ₹3,999 se 0% commission. Pehle student ka payment automatic payout se aapke bank me aata hai (gateway charges alag).
+- Trial ke andar plan chuniye — yearly Starter ₹6,999 + 10% (kam sales par) ya monthly ₹3,999 se 0% commission. Pehle student ka payment seedha aapke apne Razorpay me aata hai (gateway charges alag).
 
 
 
@@ -61129,7 +61129,7 @@ AllCoaching marketplace app par aapke courses ki listing, jaha students subject,
 First Paid Student
 Pehla student jo aapka course ya class kharidta hai. Yeh aapki niche aur audience par depend karta hai — kisi ko din lagte hain, kisi ko hafte ya mahine.
 Payments straight into your own Razorpay
-Student ka payment automatic aapke bank account me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag aur settlement gateway ke schedule par.
+Student ka payment seedha aapke apne Razorpay me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag, aur instant settlement available.
 Mobile-First Teaching
 Teaching business jo sirf smartphone se chal sake — upload, live class, messages aur payments. Laptop baad me convenience ke liye.
 
@@ -61774,7 +61774,7 @@ Alag-alag jodne par har layer ka alag bill aur maintenance. AllCoaching ke har p
 
 - Video DRM & CDN. HLS+AES encrypted streaming, forensic watermarking, screen-record blocking. Bina protection ke recorded lectures leak hone ka risk rehta hai. Alag se CDN aur DRM lena mehenga hota hai. AllCoaching ke har plan me DRM aur watermarking included hai; uploaded video ki storage aur streaming plan ke hisaab se hoti hai.
 
-- Payment gateway. UPI/card/net-banking/EMI accept karne ka infrastructure. Razorpay standalone account free me available hai but onboarding 5-7 din, KYC complete karna pad ta hai, GST registration zaruri hai. AllCoaching me pre-integrated — student pay karta hai, automatic payout se educator ke bank account me monthly plans par 100% aur yearly par 90–95% aata hai (gateway charges alag).
+- Payment gateway. UPI/card/net-banking/EMI accept karne ka infrastructure. Razorpay standalone account free me available hai but onboarding 5-7 din, KYC complete karna pad ta hai, GST registration zaruri hai. AllCoaching me pre-integrated — student pay karta hai, paisa seedha educator ke apne Razorpay me aata hai: monthly plans par 100% aur yearly par 90–95% (gateway charges alag).
 
 - Student CRM. Attendance, fee payment status, course progress, communication history. 20+ students par WhatsApp + Excel khatm ho jaate hain — Excel formulas tut-te hain, WhatsApp groups overflowing ho jaate hain. Alag CRM ka alag kharcha hai. AllCoaching me student records included hain.
 
@@ -62122,7 +62122,7 @@ Kya AllCoaching ka coaching app Play Store aur App Store par list hota hai?AllCo
 
 Free coaching app par main apni branding (logo, colors, name) kar sakta hu?Haan — har plan par educator studio fully white-labeled hai. Aap apna logo upload kar sakte hain, brand colors set kar sakte hain, apna naam aur tagline rakh sakte hain. Student-facing experience me aapka brand prominent dikhta hai. Apna domain har plan me connect kar sakte hain.
 
-Kya AllCoaching pe payments straight into your own Razorpay hote hain ya monthly?AllCoaching pe payouts automatic hote hain — student ne payment ki, educator ke registered bank account me yearly Starter par 90% (10% fee per sale) aur monthly plans par 100% (0% commission) credit ho jaata hai. Payment-gateway charges alag hote hain, aur settlement gateway ke schedule par hota hai.
+Kya AllCoaching pe payments straight into your own Razorpay hote hain ya monthly?AllCoaching par payment seedha aapke apne Razorpay me aata hai, aur instant settlement available hai. Yearly Starter par aap 90% rakhte hain (10% fee per sale) aur monthly plans par 100% (0% commission). Payment-gateway charges alag hote hain, aur settlement gateway ke schedule par hota hai.
 
 
 
@@ -62451,7 +62451,7 @@ Coaching app aur coaching marketplace me kya farak hai?Coaching app aapka apna s
 
 Big EdTech par teacher banna better hai ya apni academy?Big EdTech par reach mil sakti hai par students platform ke rehte hain aur terms platform tay karta hai. Apni academy me brand, price aur data aapke paas rehte hain. Kai educators agreement check karke dono karte hain.
 
-AllCoaching par kitna revenue mera rehta hai?Monthly plans par 0% commission — har sale ka 100% aapka. Yearly plans par 10% (Starter), 7.5% (Growth) ya 5% (Pro) fee per sale. Payment-gateway charges alag hain, aur payouts automatic aapke bank me aate hain.
+AllCoaching par kitna revenue mera rehta hai?Monthly plans par 0% commission — har sale ka 100% aapka. Yearly plans par 10% (Starter), 7.5% (Growth) ya 5% (Pro) fee per sale. Payment-gateway charges alag hain, aur paisa seedha aapke apne Razorpay me aata hai.
 
 Kya mujhe apna app milega?Haan. Har plan me apna Android app, aapke Google Play Console account par ($25 ek baar). iOS app Growth aur Pro par, 30 din ke baad, aapke Apple Developer account par ($99 saal). Store review Google aur Apple karte hain.
 
@@ -62704,7 +62704,7 @@ AllCoaching · Why Structurally Different
 
 - Educator-first ownership. Aapke students aapke. Content portable. Data export available. Monthly plans kabhi bhi band kar sakte hain (paid mahine ke end tak chalte hain).
 
-- Monthly plans par 100% revenue (0% commission); yearly Starter par 90%. Payouts automatic aapke bank account me aate hain; gateway charges alag.
+- Monthly plans par 100% revenue (0% commission); yearly Starter par 90%. Paisa seedha aapke apne Razorpay me aata hai; gateway charges alag.
 
 - Hindi, English aur Hinglish. Aap kisi bhi bhasha me padha sakte ho; listing me apni bhasha aur exam saaf likhiye.
 
@@ -65034,7 +65034,7 @@ Question Often Asked
 
 ### Is there a UPI payment gateway without KYC or GST registration for selling courses?
 
-No legitimate gateway will pay out to a merchant with zero KYC — identity verification is a regulatory requirement, and the "personal UPI QR" workaround breaks at scale: no automatic course access on payment, no receipts, no refunds workflow, and a checkout that looks informal to a paying parent. On a platform like AllCoaching you do not build a gateway integration yourself, but payouts still require your PAN and bank details to be verified. Whether GST applies to your coaching income depends on your turnover and category under GST law — that part is general information, not tax advice.
+No legitimate gateway will pay out to a merchant with zero KYC — identity verification is a regulatory requirement, and the "personal UPI QR" workaround breaks at scale: no automatic course access on payment, no receipts, no refunds workflow, and a checkout that looks informal to a paying parent. On a platform like AllCoaching you do not build a gateway integration yourself, but Razorpay still verifies your PAN and bank details when you connect your account. Whether GST applies to your coaching income depends on your turnover and category under GST law — that part is general information, not tax advice.
 
 
 
@@ -65046,7 +65046,7 @@ No legitimate gateway will pay out to a merchant with zero KYC — identity veri
 If you are on a standalone gateway plus separate tools and want to move to AllCoaching, the move is operationally straightforward:
 
 - Day 1: Pull 6–12 months of data from your current gatewayExport as CSV. This becomes the source of truth for the parallel run.
-- Day 2: Start the 7-day free trial and complete payout detailsSign up at studio.allcoaching.in, add your branding, and complete the PAN and bank details needed for payouts.
+- Day 2: Start the 7-day free trial and connect your RazorpaySign up at studio.allcoaching.in, add your branding, and connect your own Razorpay account; Razorpay checks your PAN and bank details.
 - Day 3: Match current pricing across batches and coursesCreate your courses, batches and test series and set prices. Agree your GST treatment with your CA.
 - Day 4: Share the new academy linkSend current students the new academy link on WhatsApp so their next payment comes through the new checkout.
 - Day 5: Both old and new collection accept paymentsReconcile both at week-end. Confirm no dropped students and no missed transactions.
@@ -65124,13 +65124,13 @@ The umbrella organisation operating retail payment and settlement systems in Ind
 UPI Autopay (e-mandate)
 NPCI's recurring payment authorisation framework launched 2021. A student authorises a one-time mandate that allows scheduled debits up to ₹15,000 per transaction without OTP (above ₹15,000 requires per-transaction OTP since 2023). Used for monthly tuition, recurring batch fees, and subscription test series.
 T+1 Settlement
-Industry term for funds settling to the merchant's bank account one working day after the transaction. The default for most major UPI gateways in 2026 on premium plans. Standard plans typically default to T+2. AllCoaching settles automatically to all educators with no add-on subscription, no minimum threshold.
+Industry term for funds settling to the merchant's bank account one working day after the transaction. The default for most major UPI gateways in 2026 on premium plans. Standard plans typically default to T+2. On AllCoaching, payments go straight into your own Razorpay, with instant settlement available.
 Instant Settlement
 Settlement of merchant funds within minutes of transaction (rather than T+1 or T+2). Available as a paid add-on on most gateways at approximately 0.15% of settlement amount. Useful for cash-flow-tight merchants. Carries the risk-management cost of pre-funding by the gateway.
 SAC 999293
 Services Accounting Code under Indian GST law for "commercial training and coaching services". Carries 18% GST. Applies to competitive exam coaching (NEET, JEE, UPSC, SSC, banking), skill development, and continuing education. School-recognised education and degree institution coursework are exempt.
 Stack Cost
-The cumulative cost of running a standalone payment setup — gateway fees, GST invoicing tool, reconciliation tool, refund management labour, bank charges, accountant fees. For Indian course sellers, the realistic all-in stack cost on a "free UPI" standalone gateway is 7.3–18.8% of revenue. Integrated academy platforms like AllCoaching fold checkout, access and payouts into the plan price; gateway charges and tax work remain.
+The cumulative cost of running a standalone payment setup — gateway fees, GST invoicing tool, reconciliation tool, refund management labour, bank charges, accountant fees. For Indian course sellers, the realistic all-in stack cost on a "free UPI" standalone gateway is 7.3–18.8% of revenue. Integrated academy platforms like AllCoaching fold checkout and access into the plan price; gateway charges and tax work remain.
 VPA (Virtual Payment Address)
 The user-readable identifier used by UPI in the form name@bank (e.g., amit@okhdfcbank). Acts as an alias to the underlying bank account number + IFSC, so users do not share sensitive bank details. Each merchant gateway issues its own VPA pattern for collection.
 Payment Reconciliation
@@ -65163,7 +65163,7 @@ How much does running a UPI payment stack actually cost a ₹10 lakh revenue edu
 
 How does AllCoaching's integrated UPI compare with a standalone gateway?They solve different jobs. A standalone gateway collects payments; you still need course delivery, access control and a website or app around it. AllCoaching runs checkout through a gateway inside your own academy — access on payment, payments straight into your own Razorpay, your own website and app — for 0% commission on every monthly plan (from ₹3,999 a month) or a 10%, 7.5% or 5% fee per sale on yearly plans. The gateway's own charges still apply, and GST invoicing stays with your CA. If a payment link is all you need, a standalone gateway is cheaper; if you want the whole academy under your brand, the integrated route is usually simpler.
 
-Which UPI payment tools are best suited for collecting fees from students online in India?For collecting student fees online in India, UPI is the most frictionless option, and the best setup is one where payment is built into the platform students already use to access your content, not a separate link you chase. Standalone UPI links and gateways work but add reconciliation and follow-up effort. AllCoaching has UPI and card checkout built in with payment-to-access to your bank, so fees are collected automatically when a student buys, the educator keeps 90–100%, and there is nothing to reconcile by hand.
+Which UPI payment tools are best suited for collecting fees from students online in India?For collecting student fees online in India, UPI is the most frictionless option, and the best setup is one where payment is built into the platform students already use to access your content, not a separate link you chase. Standalone UPI links and gateways work but add reconciliation and follow-up effort. AllCoaching has UPI and card checkout built in with access on payment, so fees are collected automatically when a student buys, the educator keeps 90–100%, and there is nothing to reconcile by hand.
 
 
 
@@ -65559,7 +65559,7 @@ Two shifts are worth planning for.
 
 1. UPI and WhatsApp are the default rails. Parents pay on UPI and read WhatsApp. A fee system that is not UPI-first, or still relies on SMS-only reminders, is already behind.
 
-2. Fee collection is moving into the platform you sell on. Running checkout, content hosting, live classes and payouts in separate tools costs more and breaks more often than one platform that does all of it. Standalone fee tools will remain for institutes with mostly offline fees.
+2. Fee collection is moving into the platform you sell on. Running checkout, content hosting and live classes in separate tools costs more and breaks more often than one platform that does all of it. Standalone fee tools will remain for institutes with mostly offline fees.
 
 
 Build your own academy. Try it free for 7 days.
@@ -65631,7 +65631,7 @@ A pre-scheduled sequence of partial payments that together fulfil the total fee 
 Payment Gateway
 A service that processes online payments between a student's bank and the institute's bank, handling UPI, card, net banking, and EMI rails. Razorpay, PayU, Cashfree, and Instamojo are common Indian providers. Most standalone fee management software bundles its own gateway, often at a markup over direct rates; on integrated platforms the gateway is built into checkout, though its charges still apply.
 Checkout-Integrated Fees
-Fee management embedded within a selling platform such as AllCoaching, where fee collection, GST invoicing, content hosting, a marketplace listing, and unified payouts all live in one system. Contrasts with standalone fee management software, which handles only fees and leaves discovery, hosting, and marketing to the educator's own budget and operational time.
+Fee management embedded within a selling platform such as AllCoaching, where fee collection, GST invoicing, content hosting, a marketplace listing, and payments into your own Razorpay all live in one system. Contrasts with standalone fee management software, which handles only fees and leaves discovery, hosting, and marketing to the educator's own budget and operational time.
 
 
 

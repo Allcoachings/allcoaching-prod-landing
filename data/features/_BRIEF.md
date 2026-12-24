@@ -64,7 +64,7 @@ For each section image, crop the relevant area of a 4K shot (crop box in 3840x21
 
 ## Writing rules
 - Voice: calm, confident, editorial. Say "educator", "studio", "your students". No exclamation marks. No "unlock", "maximize", "creator".
-- Never claim: free plan, free forever, ₹0, "#1", cheapest, 14-day trial, AI question or test generation, a live or free demo, guaranteed students or income, sales limits, payout speed other than "Razorpay settlement, usually T+2 days, instant settlement available", fabricated numbers.
+- Never claim: free plan, free forever, ₹0, "#1", cheapest, 14-day trial, AI question or test generation, a live or free demo, guaranteed students or income, sales limits, payout speed other than "straight into your own Razorpay, instant settlement available", fabricated numbers.
 - Trial is 7 days, no card needed. "0% commission / keep 100%" is monthly plans only. iOS app is Growth and Pro, after 30 days; never Starter. Apps are published on the educator's own Play Console / App Store Connect. DRM and watermarking are on every plan (do not name DRM standards).
 - Only describe what the tutorial script or the screenshots show. If unsure, leave it out.
 - Do not mention or show Biology Lessons, CHEMPSI or DigiteKM.

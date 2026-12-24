@@ -214,7 +214,7 @@ Two ways: first, your own wider circle beyond your school — relatives, neighbo
 
 **How soon can the side income start coming in?**
 
-The studio goes live in a few clicks, and once a student pays, the money reaches your bank account (90% on yearly Starter, 100% on monthly plans). Many teachers see their first earning within the first few weeks if they use their own circle and a free demo class; consistent income usually builds over two to three batches as reviews accumulate.
+The studio goes live in a few clicks, and once a student pays, the money goes straight into your own Razorpay (you keep 90% on yearly Starter, 100% on monthly plans). Many teachers see their first earning within the first few weeks if they use their own circle and a free demo class; consistent income usually builds over two to three batches as reviews accumulate.
 
 **Will AllCoaching keep my own branding?**
 

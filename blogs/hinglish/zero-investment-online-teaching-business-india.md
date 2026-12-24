@@ -103,7 +103,7 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 4. **Ek free demo live class rakhiye** — YouTube Live, Zoom ya built-in live classroom par.
 5. **Link apne logon tak bhejiye** — WhatsApp status, 3–5 relevant groups, Instagram story. Spam nahi, sahi log.
 6. **Marketplace listing on rakhiye** — AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.
-7. **Trial ke andar plan chuniye** — yearly Starter ₹6,999 + 10% (kam sales par) ya monthly ₹3,999 se 0% commission. Pehle student ka payment automatic payout se aapke bank me aata hai (gateway charges alag).
+7. **Trial ke andar plan chuniye** — yearly Starter ₹6,999 + 10% (kam sales par) ya monthly ₹3,999 se 0% commission. Pehle student ka payment seedha aapke apne Razorpay me aata hai (gateway charges alag).
 
 ## Pehle 30 din ka week-by-week plan.
 
@@ -192,7 +192,7 @@ Pehla student jo aapka course ya class kharidta hai. Yeh aapki niche aur audienc
 
 Payments straight into your own Razorpay
 
-Student ka payment automatic aapke bank account me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag aur settlement gateway ke schedule par.
+Student ka payment seedha aapke apne Razorpay me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag, aur instant settlement available.
 
 Mobile-First Teaching
 

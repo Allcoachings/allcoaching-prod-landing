@@ -73,7 +73,7 @@ schema_extra:
   - '@type': HowToStep
     position: 7
     name: Plan chuniye
-    text: Trial ke andar yearly Starter (₹6,999 + 10%) ya monthly (₹3,999 se, 0% commission) chuniye. Payments automatic payout se bank me aate hain.
+    text: Trial ke andar yearly Starter (₹6,999 + 10%) ya monthly (₹3,999 se, 0% commission) chuniye. Payments seedha aapke apne Razorpay me aate hain.
     url: https://studio.allcoaching.in/
   tool:
   - '@type': HowToTool
@@ -94,7 +94,7 @@ schema_extra:
   applicationCategory: BusinessApplication
   applicationSubCategory: EducationLaunchPlatform
   operatingSystem: Web, Android, iOS
-  description: 'Self-serve LMS where Indian teachers build their own academy from a phone: 7-day free trial, then yearly Starter ₹6,999 a year + 10% per sale or monthly plans from ₹3,999 at 0% commission (GST extra). Includes course hosting, live classes, UPI and card checkout, automatic payouts and a listing on the AllCoaching marketplace app.'
+  description: 'Self-serve LMS where Indian teachers build their own academy from a phone: 7-day free trial, then yearly Starter ₹6,999 a year + 10% per sale or monthly plans from ₹3,999 at 0% commission (GST extra). Includes course hosting, live classes, UPI and card checkout, payments into your own Razorpay and a listing on the AllCoaching marketplace app.'
   url: https://studio.allcoaching.in/
   image: https://allcoaching-store.b-cdn.net/blog-images/zero-investment-online-teaching-business-india.webp
   offers:
@@ -186,7 +186,7 @@ schema_extra:
   - 7-day free trial, no card needed
   - Mobile-first studio
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
-  - Automatic payouts (100% on monthly plans, 90% on yearly Starter; gateway charges separate)
+  - Payments into your own Razorpay (100% on monthly plans, 90% on yearly Starter; gateway charges separate)
   - Listing on the AllCoaching marketplace app
   - Own Android app on every plan; iOS on Growth and Pro, after 30 days
   provider:
@@ -226,8 +226,8 @@ schema_extra:
     description: Pehla student jo aapka course ya class kharidta hai. Yeh aapki niche aur audience par depend karta hai — kisi ko din lagte hain, kisi ko hafte ya mahine.
   - '@type': DefinedTerm
     '@id': '#dfn-automatic-payouts'
-    name: Automatic Payouts
-    description: 'Student ka payment automatic aapke bank account me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag aur settlement gateway ke schedule par.'
+    name: Payments into your own Razorpay
+    description: 'Student ka payment seedha aapke apne Razorpay me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag, aur instant settlement available.'
   - '@type': DefinedTerm
     '@id': '#dfn-mobile-first'
     name: Mobile-First Teaching
@@ -381,7 +381,7 @@ faq:
 <li><strong>Ek free demo live class rakhiye</strong> — YouTube Live, Zoom ya built-in live classroom par.</li>
 <li><strong>Link apne logon tak bhejiye</strong> — WhatsApp status, 3–5 relevant groups, Instagram story. Spam nahi, sahi log.</li>
 <li><strong>Marketplace listing on rakhiye</strong> — AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.</li>
-<li><strong>Trial ke andar plan chuniye</strong> — yearly Starter ₹6,999 + 10% (kam sales par) ya monthly ₹3,999 se 0% commission. Pehle student ka payment automatic payout se aapke bank me aata hai (gateway charges alag).</li>
+<li><strong>Trial ke andar plan chuniye</strong> — yearly Starter ₹6,999 + 10% (kam sales par) ya monthly ₹3,999 se 0% commission. Pehle student ka payment seedha aapke apne Razorpay me aata hai (gateway charges alag).</li>
 </ol>
 </section>
 <div class="orn">· · ·</div>
@@ -478,7 +478,7 @@ faq:
 <span style="opacity:.4;">·</span>
 <span>Mobile-only</span>
 <span style="opacity:.4;">·</span>
-<span>Automatic payouts</span>
+<span>Payments into your own Razorpay</span>
 <span style="opacity:.4;">·</span>
 <span>0% commission on monthly plans</span>
 </div>
@@ -516,7 +516,7 @@ faq:
 <div class="def">
 <p class="def-l">Term</p>
 <h3><dfn id="dfn-automatic-payouts">Automatic Payouts</dfn></h3>
-<p>Student ka payment automatic aapke bank account me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag aur settlement gateway ke schedule par.</p>
+<p>Student ka payment seedha aapke apne Razorpay me aana: AllCoaching par monthly plans par 100%, yearly Starter par 90%; gateway charges alag, aur instant settlement available.</p>
 </div>
 <div class="def">
 <p class="def-l">Term</p>

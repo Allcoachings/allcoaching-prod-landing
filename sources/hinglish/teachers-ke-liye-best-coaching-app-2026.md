@@ -171,7 +171,7 @@ schema_extra:
   - Integrated UPI / card / EMI / net-banking payment gateway
   - Student CRM with attendance, progress, and communication history
   - Coupons and lead forms
-  - Automatic payouts to the educator's bank account (100% on monthly plans, 90–95% on yearly)
+  - Payments into the educator's own Razorpay (100% on monthly plans, 90–95% on yearly)
   - Teach in Hindi, English or Hinglish
   - Multi-format content — recorded courses, PDF notes, test series, live classes
   - Marketplace listing in shared AllCoaching student app (Play Store)
@@ -469,7 +469,7 @@ faq:
 <li><strong></strong>Marketplace listing included. Har plan me AllCoaching marketplace app par listing milti hai — ek extra channel, paid ads ya apne content ka replacement nahi.</li>
 <li><strong>7 din free trial, phir monthly ₹3,999 se (0% commission) ya yearly ₹6,999 se.</strong> No credit card, no setup fee. Iske upar Starter par paid sales par 10% platform fee; monthly plans (₹3,999, ₹5,999 ya ₹7,999/mahina) par 0% commission.</li>
 <li><strong>Educator-first ownership.</strong> Aapke students aapke. Content portable. Data export available. Monthly plans kabhi bhi band kar sakte hain (paid mahine ke end tak chalte hain).</li>
-<li><strong></strong>Monthly plans par 100% revenue (0% commission); yearly Starter par 90%. Payouts automatic aapke bank account me aate hain; gateway charges alag.</li>
+<li><strong></strong>Monthly plans par 100% revenue (0% commission); yearly Starter par 90%. Paisa seedha aapke apne Razorpay me aata hai; gateway charges alag.</li>
 <li><strong></strong>Hindi, English aur Hinglish. Aap kisi bhi bhasha me padha sakte ho; listing me apni bhasha aur exam saaf likhiye.</li>
 </ul>
 </div>
@@ -697,7 +697,7 @@ faq:
 <span style="opacity:.4;">·</span>
 <span>Stop any month</span>
 <span style="opacity:.4;">·</span>
-<span>Automatic payouts</span>
+<span>Payments into your own Razorpay</span>
 </div>
 </div>
 <!-- ========= GLOSSARY ========= -->

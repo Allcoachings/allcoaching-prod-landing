@@ -176,7 +176,7 @@ schema_extra:
   - Courses, tests, PDF notes, DRM and watermarking
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
   - 'Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager'
-  - UPI and card checkout with automatic payouts
+  - UPI and card checkout with payments into your own Razorpay
   - Listing on the AllCoaching marketplace app
   - 7-day free trial, no card needed
   provider:
@@ -275,7 +275,7 @@ faq:
 - q: Which features matter most for Indian educators?
   a: Your own website and app, UPI checkout with automatic access, live classes, tests, content protection, Hindi or regional language support and data export are mature and matter most. AI drafting tools and predictive analytics are earlier and vary by vendor.
 - q: What does AllCoaching offer today?
-  a: Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, UPI and card checkout with automatic payouts, and a listing on the AllCoaching marketplace app.
+  a: Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, UPI and card checkout with payments into your own Razorpay, and a listing on the AllCoaching marketplace app.
 - q: How much does AllCoaching cost?
   a: Every plan starts with a 7-day free trial, no card needed. Then monthly plans are ₹3,999, ₹5,999 or ₹7,999 at 0% commission, or yearly plans are ₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5% per sale. Prices exclude GST; there is no setup fee.
 - q: Does a marketplace listing guarantee students?
@@ -355,7 +355,7 @@ faq:
 <li>Unlimited live classes on YouTube Live or Zoom, plus a built-in live classroom with monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly).</li>
 <li>DRM and watermarking; coupons and lead forms; page builder and blog.</li>
 <li>Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager, Play Console and App Store Connect.</li>
-<li>UPI and card checkout with automatic payouts; a listing on the AllCoaching marketplace app.</li>
+<li>UPI and card checkout with payments into your own Razorpay; a listing on the AllCoaching marketplace app.</li>
 </ul>
 <p>Pricing: 7-day free trial (no card), then monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale; GST extra. For anything not on this list — such as specific AI tools — ask us and test it in the trial before relying on it.</p>
 </section>
@@ -575,7 +575,7 @@ faq:
 
         <details>
           <summary>What does AllCoaching offer today?</summary>
-          <p>Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, UPI and card checkout with automatic payouts, and a listing on the AllCoaching marketplace app.</p>
+          <p>Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, UPI and card checkout with payments into your own Razorpay, and a listing on the AllCoaching marketplace app.</p>
         </details>
 
         <details>

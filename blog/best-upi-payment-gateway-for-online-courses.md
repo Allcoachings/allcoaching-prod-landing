@@ -194,14 +194,14 @@ Question Often Asked
 
 ### Is there a UPI payment gateway without KYC or GST registration for selling courses?
 
-No legitimate gateway will pay out to a merchant with zero KYC — identity verification is a regulatory requirement, and the "personal UPI QR" workaround breaks at scale: no automatic course access on payment, no receipts, no refunds workflow, and a checkout that looks informal to a paying parent. On a platform like AllCoaching you do not build a gateway integration yourself, but **payouts still require your PAN and bank details to be verified**. Whether GST applies to your coaching income depends on your turnover and category under GST law — that part is general information, not tax advice.
+No legitimate gateway will pay out to a merchant with zero KYC — identity verification is a regulatory requirement, and the "personal UPI QR" workaround breaks at scale: no automatic course access on payment, no receipts, no refunds workflow, and a checkout that looks informal to a paying parent. On a platform like AllCoaching you do not build a gateway integration yourself, but **Razorpay still verifies your PAN and bank details when you connect your account**. Whether GST applies to your coaching income depends on your turnover and category under GST law — that part is general information, not tax advice.
 
 ## 7-day switch playbook — standalone stack to integrated.
 
 If you are on a standalone gateway plus separate tools and want to move to [AllCoaching](https://allcoaching.in/pricing), the move is operationally straightforward:
 
 1. **Day 1: Pull 6–12 months of data from your current gateway** Export as CSV. This becomes the source of truth for the parallel run.
-2. **Day 2: Start the 7-day free trial and complete payout details** Sign up at studio.allcoaching.in, add your branding, and complete the PAN and bank details needed for payouts.
+2. **Day 2: Start the 7-day free trial and connect your Razorpay** Sign up at studio.allcoaching.in, add your branding, and connect your own Razorpay account; Razorpay checks your PAN and bank details.
 3. **Day 3: Match current pricing across batches and courses** Create your courses, batches and test series and set prices. Agree your GST treatment with your CA.
 4. **Day 4: Share the new academy link** Send current students the new academy link on WhatsApp so their next payment comes through the new checkout.
 5. **Day 5: Both old and new collection accept payments** Reconcile both at week-end. Confirm no dropped students and no missed transactions.
@@ -265,7 +265,7 @@ NPCI's recurring payment authorisation framework launched 2021. A student author
 
 T+1 Settlement
 
-Industry term for funds settling to the merchant's bank account **one working day after the transaction**. The default for most major UPI gateways in 2026 on premium plans. Standard plans typically default to T+2. AllCoaching settles automatically to all educators with no add-on subscription, no minimum threshold.
+Industry term for funds settling to the merchant's bank account **one working day after the transaction**. The default for most major UPI gateways in 2026 on premium plans. Standard plans typically default to T+2. On AllCoaching, payments go straight into your own Razorpay, with instant settlement available.
 
 Instant Settlement
 
@@ -277,7 +277,7 @@ Services Accounting Code under Indian GST law for **"commercial training and coa
 
 Stack Cost
 
-The cumulative cost of running a standalone payment setup — **gateway fees, GST invoicing tool, reconciliation tool, refund management labour, bank charges, accountant fees**. For Indian course sellers, the realistic all-in stack cost on a "free UPI" standalone gateway is 7.3–18.8% of revenue. Integrated academy platforms like AllCoaching fold checkout, access and payouts into the plan price; gateway charges and tax work remain.
+The cumulative cost of running a standalone payment setup — **gateway fees, GST invoicing tool, reconciliation tool, refund management labour, bank charges, accountant fees**. For Indian course sellers, the realistic all-in stack cost on a "free UPI" standalone gateway is 7.3–18.8% of revenue. Integrated academy platforms like AllCoaching fold checkout and access into the plan price; gateway charges and tax work remain.
 
 VPA (Virtual Payment Address)
 
@@ -331,7 +331,7 @@ They solve different jobs. A standalone gateway collects payments; you still nee
 
 **Which UPI payment tools are best suited for collecting fees from students online in India?**
 
-For collecting student fees online in India, UPI is the most frictionless option, and the best setup is one where payment is built into the platform students already use to access your content, not a separate link you chase. Standalone UPI links and gateways work but add reconciliation and follow-up effort. AllCoaching has UPI and card checkout built in with payment-to-access to your bank, so fees are collected automatically when a student buys, the educator keeps 90–100%, and there is nothing to reconcile by hand.
+For collecting student fees online in India, UPI is the most frictionless option, and the best setup is one where payment is built into the platform students already use to access your content, not a separate link you chase. Standalone UPI links and gateways work but add reconciliation and follow-up effort. AllCoaching has UPI and card checkout built in with access on payment, so fees are collected automatically when a student buys, the educator keeps 90–100%, and there is nothing to reconcile by hand.
 
 ## Sources
 

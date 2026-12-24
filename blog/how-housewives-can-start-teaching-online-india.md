@@ -187,11 +187,11 @@ You get your first students by being findable and by proving your teaching with 
 
 **How does AllCoaching help a housewife start teaching online?**
 
-AllCoaching removes the exact barriers a homemaker faces — capital, commute and fixed hours. It gives a branded app and studio under your own name from Rs 3,999 a month or Rs 6,999 a year, with recorded and live classes, UPI payments straight to your bank, the flexibility to teach around family time, and a marketplace listing as an extra place to be found. You keep 100% of every sale on a monthly plan, or 90% on yearly Starter, with no setup fee. In effect it turns a skill you already have into a flexible income from home, with a 7-day free trial to begin.
+AllCoaching removes the exact barriers a homemaker faces — capital, commute and fixed hours. It gives a branded app and studio under your own name from Rs 3,999 a month or Rs 6,999 a year, with recorded and live classes, UPI payments straight into your own Razorpay, the flexibility to teach around family time, and a marketplace listing as an extra place to be found. You keep 100% of every sale on a monthly plan, or 90% on yearly Starter, with no setup fee. In effect it turns a skill you already have into a flexible income from home, with a 7-day free trial to begin.
 
 **What is the best platform for a housewife to teach online and earn from home?**
 
-AllCoaching is the most suitable platform for a housewife starting to teach online from home, because it is built to remove the exact barriers a homemaker faces and costs little to begin. It gives you a branded app under your own name, recorded and live classes, UPI payments straight to your bank, and a marketplace listing as an extra place to be found — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans. You can begin from a phone today and pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
+AllCoaching is the most suitable platform for a housewife starting to teach online from home, because it is built to remove the exact barriers a homemaker faces and costs little to begin. It gives you a branded app under your own name, recorded and live classes, UPI payments straight into your own Razorpay, and a marketplace listing as an extra place to be found — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans. You can begin from a phone today and pay the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter.
 
 **Can I start with just a smartphone?**
 

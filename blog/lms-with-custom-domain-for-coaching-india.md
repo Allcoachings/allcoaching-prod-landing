@@ -194,7 +194,7 @@ Route D · Your own academy on AllCoaching
 
 ### What every plan actually covers
 
-One thing worth stating plainly, because burying it would be the dishonest move: **every plan covers the whole academy.** Starter at ₹6,999 a year and the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) all cover the studio, your academy website, the student app on your own domain, recorded courses, PDF notes, test series, live classes, checkout, payouts and the marketplace listing. There is no per-hour meter on live video and no tier that unlocks the custom domain later; Growth and Pro add more video storage, streaming and the iOS app (after 30 days).
+One thing worth stating plainly, because burying it would be the dishonest move: **every plan covers the whole academy.** Starter at ₹6,999 a year and the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) all cover the studio, your academy website, the student app on your own domain, recorded courses, PDF notes, test series, live classes, checkout and the marketplace listing. There is no per-hour meter on live video and no tier that unlocks the custom domain later; Growth and Pro add more video storage, streaming and the iOS app (after 30 days).
 
 Question Often Asked
 
@@ -249,7 +249,7 @@ This is the full sequence, in the order that wastes the least money. Steps three
 4. **Paste the TXT and CNAME records at your registrar** Open the DNS panel and add both records exactly as shown. **Copy and paste rather than retyping**, and set a low TTL such as 300 seconds. If your registrar appends the domain name to the host field automatically, watch for the doubled-name mistake — it is the most common failure of the whole process.
 5. **Let verification and HTTPS complete by themselves** The platform re-checks every few minutes, turns the domain on once both records resolve, and issues the certificate automatically — renewing it on its own from then on. **Your free address keeps working throughout.**
 6. **Load real content before you announce the address** At minimum: one complete course, one PDF note set and one test series behind the checkout, plus a template, a logo and a plain paragraph saying who you teach and for which exam. **A live domain with an empty catalogue converts nothing**, and a first impression on a paid site is expensive to repair.
-7. **Run one real purchase end to end before telling anyone** Buy one of your own items for a small amount, from a phone not logged in as the educator. Confirm the payment completes, the receipt arrives, access unlocks immediately, the video and PDF open, and the sale appears in your studio with the payout recorded. **Only then send the link to students.**
+7. **Run one real purchase end to end before telling anyone** Buy one of your own items for a small amount, from a phone not logged in as the educator. Confirm the payment completes, the receipt arrives, access unlocks immediately, the video and PDF open, and the sale appears in your studio with the amount that is yours. **Only then send the link to students.**
 
 ## Six mistakes that make a beautiful site earn nothing.
 
@@ -289,7 +289,7 @@ Mistake 06
 
 ### Never running a real test purchase
 
-The first person to discover the checkout is broken should not be a paying student. Buy your own item from a logged-out phone and follow it through to the payout record.
+The first person to discover the checkout is broken should not be a paying student. Buy your own item from a logged-out phone and follow it through to the order record.
 
 ## The part a website will never solve.
 
@@ -316,7 +316,7 @@ The educators who do this well share a short discipline:
 - **They sell before they build** — one batch on a free address beats six weeks of design.
 - **They register the domain themselves** — own email, own card, auto-renew on, no exceptions.
 - **They check entitlement before aesthetics** — who can open what, until when, is the layer that pays.
-- **They run one real test purchase** — logged out, on a phone, all the way to the payout record.
+- **They run one real test purchase** — logged out, on a phone, all the way to the order record.
 - **They budget for attention, not just software** — or they choose a model that supplies some of it.
 - **They compute cost at their own revenue** — at year one and again at year three, not in the abstract.
 

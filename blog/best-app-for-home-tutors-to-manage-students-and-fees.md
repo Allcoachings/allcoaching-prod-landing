@@ -150,7 +150,7 @@ Moving off the diary is a weekend of work, not a project, and it is worth doing 
 1. **Saturday morning · 60–90 minutes. List every student in one place** Go through the diary, your phone contacts, and your memory, and write down every current student with name, class or exam, parent contact, days and timing, and the agreed fee. **This list is the asset** — everything after this is mechanical. Expect to find two or three students you had half-forgotten.
 2. **Saturday afternoon · 30 minutes. Define batches and fee cycles** Group students into the batches you really teach — by class, by subject, or simply by slot — and set each one's fee cycle, usually monthly on a fixed date. **Grouping is what turns twenty separate arrangements into four repeatable ones**, and it is the step that makes reminders possible to automate.
 3. **Saturday evening · the uncomfortable hour. Enter opening dues honestly** Record what each student actually owes today, including partial payments and the informal adjustments you have been carrying in your head. **Resist the urge to round it kindly.** A clean opening balance is what makes every number after it trustworthy, and this is the only time you will have to do it.
-4. **Sunday morning · 20 minutes. Switch collection to a payment link** Stop sending a personal UPI QR and start sending a payment link tied to the student record. Money then arrives **already labelled with student, month and remaining balance**, and settles to your bank automatically. Tell parents once, in a single message; nobody objects to a link that works.
+4. **Sunday morning · 20 minutes. Switch collection to a payment link** Stop sending a personal UPI QR and start sending a payment link tied to the student record. Money then arrives **already labelled with student, month and remaining balance**, and goes straight into your own Razorpay. Tell parents once, in a single message; nobody objects to a link that works.
 5. **Sunday afternoon · 10 minutes. Turn on automated reminders** Schedule one reminder a few days before the due date and one a few days after, going to the parent's number automatically. **This is the step that actually changes your income**, because it removes you from the asking — and the asking, not the tracking, is what has been costing you money.
 
 By Sunday evening the operation that lived in five places lives in one, and the questions that used to require a scroll now take a second. The part most tutors underestimate is how much attention this frees: the exceptions you were holding in your head — who is behind, who promised what, who to avoid annoying — are now written down, and you can stop carrying them.
@@ -165,7 +165,7 @@ What a home tutor gets from ₹3,999 a month or ₹6,999 a year
 - **Student records** with contact, batch and the payments they made through your academy.
 - **Batches and slots** covering offline home students and online students together.
 - **Fee collection** by UPI and card, tied to the student record (payment-gateway charges apply).
-- **Payments straight into your own Razorpay** to your bank account.
+- **Payments go straight into your own Razorpay**.
 - **A branded studio** carrying your own name, on web and app.
 - **Sell alongside teaching** — recorded courses, notes and test series, keeping 100% on a monthly plan or 90–95% on a yearly plan.
 

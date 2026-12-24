@@ -154,7 +154,7 @@ For your books, the Sales register report lists every order in a period with its
 
 The Sales register report and its Export button. Studio preview · sample data
 
-There is one more choice that affects your records. In the studio's payment set-up you can connect your own Razorpay account, so students pay straight into it, or add a bank account and let AllCoaching collect and pay you out. With your own Razorpay connected, the payment history also sits in an account that is yours.
+There is one more choice that affects your records. In the studio's payment set-up you connect your own Razorpay account, so students pay straight into it. With your own Razorpay connected, the payment history also sits in an account that is yours.
 
 Build your own academy. Try it free for 7 days.
 

@@ -200,7 +200,7 @@ AllCoaching leak se pehle kaam aata hai, baad me nahi. Har plan me video aapki a
 | Koi business aapka course bech raha hai | Saboot, phir lawyer ka notice aur police complaint. | Iska ilaaj nahi. Platform aapki taraf se kanooni karyavahi nahi kar sakta. |
 | Sirf free content dete hain | Naam ka galat istemaal karne wali copies report kijiye. | Nahi. Free content ke liye paid academy ki zaroorat nahi. |
 
-Studio me aur kya madad karta hai: course ka access period, student list ka export (watermark wala naam account se milaane ke liye), aapke apne domain par website aur aapke apne Play Console account par aapki Android app. Payout Razorpay settlement par, aam taur par T+2 din.
+Studio me aur kya madad karta hai: course ka access period, student list ka export (watermark wala naam account se milaane ke liye), aapke apne domain par website aur aapke apne Play Console account par aapki Android app. Paisa seedha aapke apne Razorpay me, instant settlement available.
 
 - **Yearly plans (kam fixed fee, har sale par chhoti fee):** Starter ₹6,999 saal + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
 - **Monthly plans (0% commission):** Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 mahina.

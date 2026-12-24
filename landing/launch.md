@@ -86,9 +86,9 @@ GST extra · No setup fee · No sales limit · 7-day free trial, no card needed
 
 Your brand, your domain and your Android app, published on your own Play Console. Your students and data stay yours.
 
-**Payments to your bank**
+**Payments into your own Razorpay**
 
-Students pay by UPI or card through Razorpay, and your earnings are settled to your own bank account.
+Students pay by UPI or card straight into your own Razorpay, with instant settlement available.
 
 **Leave whenever you want**
 

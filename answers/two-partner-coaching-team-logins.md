@@ -20,7 +20,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 
 - **Both partners need equal control of billing and payouts.** The studio has one Owner, and only the Owner sees billing and payouts and adds people. Agree in writing who holds it.
 - **Each teacher must see only their own batch.** Editor and Analyst work across the academy; check in the free trial whether that is enough separation for you.
-- **You want each teacher's share of sales paid out automatically.** Payouts go to the academy's bank account; splitting income between partners and teachers stays your own arrangement.
+- **You want each teacher's share of sales paid out automatically.** Payments go into the academy's own Razorpay account; splitting income between partners and teachers stays your own arrangement.
 - **Only five of you will ever log in and sales stay under about ₹4.8 lakh.** Then yearly Growth, ₹12,999 a year plus 7.5% with 5 seats, costs less.
 
 Adding a person: phone number or email, then Editor or Analyst. Neither role sees billing or payouts or adds people; only the Owner does.
@@ -29,7 +29,7 @@ Adding a person: phone number or email, then Editor or Analyst. Neither role see
 
 1. **One login per person** Each person signs in with their own phone number or email. When a teacher leaves, you remove that one login; nobody changes a shared password.
 2. **Roles that match the work** Editors create and edit courses, videos, PDFs and tests and post in the community. Analysts see analytics, sales and content but change nothing.
-3. **Money stays with the Owner** Billing, payouts and adding people are Owner-only, so the plan and the bank account stay with one agreed person.
+3. **Money stays with the Owner** Billing, payouts and adding people are Owner-only, so the plan and the Razorpay account stay with one agreed person.
 4. **Seats with room to grow** Yearly Pro has 7 seats for your six people, 3 TB of video storage, 15 hours a month of built-in live classroom and a 5% fee per sale, the lowest on a yearly plan. If more than seven people need their own login, ask AllCoaching at contact@allcoaching.in before you choose.
 
 ## Seats decide the plan
@@ -60,7 +60,7 @@ No. Seats are part of your plan: 7 on Pro, owner included. Each teacher signs in
 
 **How do we split income between partners?**
 
-Payouts go to the academy's bank account. Split it as your partnership deed says; the transactions export gives both partners the same numbers.
+Payments go into the academy's own Razorpay account. Split it as your partnership deed says; the transactions export gives both partners the same numbers.
 
 ## Asked in other ways
 
