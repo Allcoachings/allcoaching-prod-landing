@@ -1,3 +1,6 @@
+/* Own copies of the two fonts, cut to the letters these pages use (Latin, the rupee sign, arrows). */
+@font-face{font-family:"Inter Tight";font-weight:200 700;font-display:swap;src:url(/landing/ny27/inter-tight.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(/landing/ny27/instrument-serif-logo.woff2) format("woff2")}
 /* /landing/new-year: one package, shown part by part. Tokens follow the studio's index.css. */
 :root{--ink:#14161F;--ink2:#4A5063;--mist:#F6F8FC;--line:#E6E8F0;--line2:#D9DCE7;--blue:#2B44FF;--deep:#1A2FD9;--soft:#E8F0FF;
 --sh:0 0 0 1px rgba(20,22,31,.07),0 40px 70px -40px rgba(20,22,31,.4),0 12px 24px -16px rgba(20,22,31,.16);--ease:cubic-bezier(.22,.85,.25,1)}
