@@ -93,7 +93,7 @@
     try {
       sessionStorage.setItem(SKEY, JSON.stringify({
         step: S.step, phone: S.phone, token: S.token, auth: S.auth, isNew: S.isNew,
-        name: S.name, academy: S.academy, plan: S.plan, saved: S.saved, tried: S.tried
+        name: S.name, academy: S.academy, plan: S.plan, saved: S.saved, tried: S.tried, trialOk: S.trialOk
       }));
     } catch (e) {}
   }
@@ -209,6 +209,27 @@
     } catch (e) {}
     Q.forEach(function (v, k) { if (/^(utm_[a-z_]+|gclid|gbraid|wbraid|fbclid|twclid|msclkid)$/.test(k) && v) out[k] = v.slice(0, 200); });
     if (!out.landing_page) out.landing_page = location.pathname;
+    return out;
+  }
+  // Where this educator first came from, for the CRM, in the shape studio sends it: the first
+  // visit if it says anything, else the latest tagged one. It goes with the OTP check, where the
+  // server reads it and keeps it once (login/update is multipart: a source sent there is dropped).
+  function firstTouch() {
+    var out = {};
+    try {
+      var m = document.cookie.match(/(?:^|; )ac_attr=([^;]*)/);
+      var st = m ? JSON.parse(decodeURIComponent(m[1])) || {} : {};
+      var says = function (t) { return !!t && Object.keys(t).some(function (k) { return k === 'ref' || /^utm_|clid$|braid$/.test(k); }); };
+      var src = says(st.first) ? st.first : says(st.last) ? st.last : st.first || {};
+      // The studio may have flattened the cookie: its own first touch, at the top level.
+      if (!st.first && (st.utm_source || st.referrer || st.landing_page)) src = st;
+      Object.keys(src).forEach(function (k) { if (/^(utm_(source|medium|campaign|content|term)|gclid|gbraid|wbraid|fbclid|referrer|landing_page|first_seen)$/.test(k)) out[k] = src[k]; });
+      if (src.ref) out.referrer = src.ref;
+      if (src.lp) out.landing_page = src.lp;
+      if (src.ts) out.first_seen = new Date(src.ts).toISOString();
+      if (st.vid) out.vid = st.vid;
+    } catch (e) {}
+    if (!Object.keys(out).length) out = attribution();   // cookies blocked: this page's own tags
     return out;
   }
   // Razorpay order amounts include 18% GST. Ad platforms get the ex-GST value plus a separate tax.
@@ -410,9 +431,10 @@
     '.pf-bill div+div{border-top:1px solid #EEF0F6}.pf-bill span:last-child{color:#14161F;font-variant-numeric:tabular-nums}',
     '.pf-bill .t,.pf-bill .t span{color:#14161F;font-weight:700}.pf-bill .t span:last-child{font-size:24px;letter-spacing:-.02em}',
     '.pf-tot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 18px;padding:13px 16px;border:1px solid #E6E8F0;border-radius:14px;font-size:14px;color:#4A5063}.pf-tot b{color:#14161F;font-size:18px;letter-spacing:-.01em;font-variant-numeric:tabular-nums;white-space:nowrap}',
+    '.pf-why{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}.pf-why li{display:flex;gap:9px;align-items:center;font-size:14px;line-height:1.4;color:#4A5063}.pf-why svg{flex:none;width:16px;height:16px;color:#16A34A}.pf-ask{margin:12px 0 0;font-size:14px;color:#4A5063}.pf-ask a{display:inline-block;padding:6px 0;color:#2B44FF;font-weight:600}',
     '.ck-rec{margin:18px 0 0}.ck-rec p{margin:0 0 8px;font-size:14px;font-weight:600;color:#14161F}',
     '.ck-rec button,.ck-rec a{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;box-sizing:border-box;min-height:56px;padding:9px 16px;border:1px solid #E6E8F0;border-bottom-width:0;background:#fff;color:#14161F;font:600 15px/1.3 "Inter",system-ui,sans-serif;text-align:left;text-decoration:none;cursor:pointer}',
-    '.ck-rec p+*{border-radius:14px 14px 0 0}.ck-rec>:last-child{border-radius:0 0 14px 14px;border-bottom-width:1px}',
+    '.ck-rec .g+.g{margin-top:18px}.ck-rec p+*{border-radius:14px 14px 0 0}.ck-rec .g>:last-child{border-radius:0 0 14px 14px;border-bottom-width:1px}.ck-rec .g>p+:last-child{border-radius:14px}.ck-rec [data-via=trial]{background:#F5F7FF;border-color:#C7D2FF}',
     '.ck.pf .ck-rec a{font-family:"Inter Tight","Inter",system-ui,sans-serif}',
     '.ck-rec small{display:block;margin-top:2px;font-weight:400;font-size:13px;color:#4A5063}.ck-rec i{font-style:normal;color:#2B44FF}.ck-rec button:hover,.ck-rec a:hover{background:#F5F7FF}',
     '@media (max-width:860px){.rec .sub,.rec .pf-bill div:not(.t){display:none}.rec .pf-bill .t{border-top:0}.rec .ck-err{margin-top:14px}}',
@@ -657,7 +679,7 @@
     trialOver = false; ov.querySelector('.ck-ft').style.display = '';
     S.step = 'phone'; progress(1);
     body.innerHTML = (PAY_FIRST
-      ? '<h3 id="ck-t">Your mobile number</h3><p class="sub">' + (TRIAL_FIRST ? 'We send a code to confirm it. Your studio opens on this number.' : 'Confirm it with a code, then pay. Your studio opens on this number.') + '</p>'
+      ? '<h3 id="ck-t">Your mobile number</h3><p class="sub">' + (TRIAL_FIRST ? 'We send a code to confirm it. Your studio opens on this number.' : 'We send a 6-digit code to confirm it. Nothing is charged until you approve the payment.') + '</p>'
       : '<h3 id="ck-t">Let’s open your studio</h3><p class="sub">Verify your mobile number with a 6-digit code. Your studio is created on this number.</p>') +
       summary() +
       (PAY_FIRST && !TRIAL_FIRST ? '<div class="pf-tot" id="ck-tot1"></div>' : '') +
@@ -666,7 +688,10 @@
       '<div class="ck-in"><span>+91</span><input id="ck-ph" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="10-digit mobile number" value="' + esc(S.phone || '') + '"/></div>' +
       '<p class="ck-fine" style="margin:0 0 14px">By continuing you agree to the <a href="/terms" target="_blank" rel="noopener" style="color:#2B44FF">Terms &amp; Conditions</a> and <a href="/privacy" target="_blank" rel="noopener" style="color:#2B44FF">Privacy Policy</a>.</p>' +
       '<button type="button" class="ck-btn" id="ck-go">Send OTP</button>' +
-      (PAY_FIRST ? '' : '<div class="ck-trust"><span>Takes about a minute</span><span>Secure payment by Razorpay</span></div>');
+      (PAY_FIRST ? '<ul class="pf-why"><li>' + SVG.check + '<span>500+ educators teach on AllCoaching</span></li>' +
+        '<li>' + SVG.check + '<span>' + (TRIAL_FIRST ? 'Your studio opens as soon as the code is confirmed' : 'Your studio opens as soon as you pay') + '</span></li></ul>' +
+        '<p class="pf-ask">Have a question first? <a target="_blank" rel="noopener" href="' + esc('https://api.whatsapp.com/send/?phone=919889977262&text=' + encodeURIComponent(TRIAL_FIRST ? 'Hi, I have a question before I start the AllCoaching free trial.' : 'Hi, I have a question before I buy the AllCoaching ' + PLANS[S.plan].label + ' plan.')) + '">Ask us on WhatsApp</a></p>'
+        : '<div class="ck-trust"><span>Takes about a minute</span><span>Secure payment by Razorpay</span></div>');
     bindPlansLink();
     paint();
     var ph = body.querySelector('#ck-ph'), go = body.querySelector('#ck-go');
@@ -718,7 +743,8 @@
       '<div class="ck-err" role="alert"></div>' +
       '<label class="l" for="ck-otp">Verification code</label>' +
       '<div class="ck-in"><input id="ck-otp" class="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••"/></div>' +
-      '<button type="button" class="ck-btn" id="ck-go">' + (TRIAL_FIRST ? 'Start my free trial' : PAY_FIRST ? 'Verify and pay' + (COUPON ? '' : ' ' + rsx(grossOf())) : 'Verify &amp; continue') + '</button>' +
+      '<button type="button" class="ck-btn" id="ck-go">' + (TRIAL_FIRST ? 'Start my free trial' : PAY_FIRST ? 'Verify and continue' : 'Verify &amp; continue') + '</button>' +
+      (PAY_FIRST && !TRIAL_FIRST ? '<p class="ck-fine" style="margin:12px 0 0;text-align:center">Next: pay ' + (COUPON ? '' : rsx(grossOf()) + ' ') + 'by UPI, card or netbanking.</p>' : '') +
       '<div class="ck-row"><span>Didn’t get it?</span><button type="button" class="ck-link" id="ck-rs" disabled>Resend in 30s</button></div>';
     var otp = body.querySelector('#ck-otp'), go = body.querySelector('#ck-go'), rsb = body.querySelector('#ck-rs');
     body.querySelector('[data-act="chg"]').addEventListener('click', renderPhone);
@@ -758,7 +784,7 @@
   }
   function verifyOtp(code, btn) {
     setBusy(btn, true, 'Verifying…');
-    api('login/verify', { phone: S.phone, otp: code }, 'That code didn’t work. Please try again.').then(function (j) {
+    api('login/verify', { phone: S.phone, otp: code, attribution: firstTouch() }, 'That code didn’t work. Please try again.').then(function (j) {
       setBusy(btn, false);
       clearInterval(countdownTimer);
       var d = j.data || {};
@@ -907,14 +933,13 @@
   }
 
   // ── number verified, nothing paid yet ─────────────────────────────────
-  // Pay-first: record where they came from, then straight to payment. `now` opens Razorpay
+  // Pay-first: straight to payment. `now` opens Razorpay
   // without another click; after a refresh the bill waits for them instead.
   function afterVerify(now) {
     if (!PAY_FIRST) { renderDetails(); return; }
-    var patch = {}, at = attribution();
+    var patch = {};
     if (VERTICAL) patch.vertical = VERTICAL;
     if (REF) patch.referral_code = REF;
-    if (Object.keys(at).length) patch.attribution = at;
     if (Object.keys(patch).length) api('login/update', patch).catch(function () { /* never in the way of paying */ });
     trackRegistered();
     if (now) S.tried = false;
@@ -959,8 +984,6 @@
       var patch = { director_name: n, name: a };
       if (VERTICAL) patch.vertical = VERTICAL;
       if (REF) patch.referral_code = REF;
-      var at = attribution();
-      if (Object.keys(at).length) patch.attribution = at;
       api('login/update', patch, 'Could not save your details.').then(function () {
         S.saved = true; save();
         step('details_saved');
@@ -1111,6 +1134,7 @@
     api('login/onboarding/claim', { tier: tier }, 'Couldn’t confirm your plan just now. Please try again.').then(function (j) {
       var claim = j.data;
       if (!claim) throw new Error('Couldn’t confirm your plan just now. Please try again.');
+      S.trialOk = !!claim.trial_available;
       if (!claim.must_pay) return 'open';
       if (trial) {
         if (!claim.trial_available) {
@@ -1184,11 +1208,16 @@
     function row(tag, attrs, title, sub) { return '<' + tag + ' ' + attrs + '><span>' + title + '<small>' + sub + '</small></span><i aria-hidden="true">→</i></' + tag + '>'; }
     var el = document.createElement('div');
     el.className = 'ck-rec';
-    el.innerHTML = '<p>Other ways to pay</p>' +
+    // A new studio can start its free trial instead, so closing the payment is not the end.
+    // Someone who closed it sees the trial first; a payment that failed gets the ways to pay first.
+    var failed = payFail || S.tried === 'failed';
+    var trial = S.trialOk && !EXISTING && !body.querySelector('#ck-trial')
+      ? '<div class="g"><p>Not ready to pay today?</p>' + row('button', 'type="button" data-via="trial"', 'Start a 7-day free trial', 'Full Starter plan. No card needed, nothing is charged.') + '</div>' : '';
+    el.innerHTML = (failed ? '' : trial) + '<div class="g"><p>Other ways to pay</p>' +
       (IN_APP && ANDROID ? row('a', 'data-via="chrome" href="' + esc(chromeUrl()) + '"', 'Open in Chrome', 'If your UPI app did not open. You verify your number once more.') : '') +
       row('button', 'type="button" data-via="card"', 'Card or netbanking', 'Pay without a UPI app') +
       (ON_PHONE ? row('button', 'type="button" data-via="qr"', 'UPI QR code', 'Scan it from another phone') : '') +
-      row('a', 'data-via="whatsapp" target="_blank" rel="noopener" href="' + esc('https://api.whatsapp.com/send/?phone=919889977262&text=' + encodeURIComponent(help)) + '"', 'Get help on WhatsApp', 'We can send you a payment link');
+      row('a', 'data-via="whatsapp" target="_blank" rel="noopener" href="' + esc('https://api.whatsapp.com/send/?phone=919889977262&text=' + encodeURIComponent(help)) + '"', 'Get help on WhatsApp', 'We can send you a payment link') + '</div>' + (failed ? trial : '');
     btn.insertAdjacentElement('afterend', el);
     body.classList.add('rec');
     el.addEventListener('click', function (e) {
@@ -1197,6 +1226,7 @@
       var via = t.getAttribute('data-via');
       if (busy) { e.preventDefault(); return; }
       step('payment_retry', { via: via });
+      if (via === 'trial') launch(true, btn);
       if (VIA[via]) { payVia = via; btn.click(); }
     });
     var er = body.querySelector('.ck-err');
@@ -1419,6 +1449,7 @@
 
   function renderDone(trial, paid) {
     progress(3);
+    if (trial && PAY_FIRST && !TRIAL_FIRST) ov.querySelectorAll('.ck-steps span')[1].lastChild.textContent = 'Free trial';
     var realPay = paid && paid.paid && !paid.waived;
     var tier = (paid && paid.tier) || (trial ? 'starter' : S.plan);
     var P = PLANS[tier] || PLANS[S.plan];
@@ -1426,7 +1457,7 @@
     var title = trial ? 'Your 7-day trial has started'
       : realPay ? 'Payment received. Welcome aboard.'
       : 'Your studio is open';
-    var sub = trial ? 'Nothing was charged. ' + (TRIAL_FIRST ? 'Next, name your academy in your studio.' : 'Your studio is ready for your first course.')
+    var sub = trial ? 'Nothing was charged. ' + (PAY_FIRST ? 'Next, name your academy in your studio.' : 'Your studio is ready for your first course.')
       : 'Your ' + P.label + ' plan is active for one year.' + (PAY_FIRST && !EXISTING ? ' Next, name your academy in your studio.' : '');
     var rows = [];
     if (S.academy) rows.push(['Academy', esc(S.academy)]);
