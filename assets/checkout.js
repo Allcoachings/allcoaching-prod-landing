@@ -27,7 +27,7 @@
  *   start_trial, user_identified
  * so the GTM tags (Meta Pixel, Google Ads, GA4) keyed on them fire here unchanged.
  * Funnel steps go out as `lp_checkout` (step = open | otp_sent | otp_verified | details_saved |
- * payment_open | payment_dismissed | done | error).
+ * payment_open | payment_dismissed | payment_retry | done | error).
  *
  * The page keeps working without this file: every [data-checkout] element is also a plain
  * link to studio.allcoaching.in.
@@ -93,7 +93,7 @@
     try {
       sessionStorage.setItem(SKEY, JSON.stringify({
         step: S.step, phone: S.phone, token: S.token, auth: S.auth, isNew: S.isNew,
-        name: S.name, academy: S.academy, plan: S.plan, saved: S.saved
+        name: S.name, academy: S.academy, plan: S.plan, saved: S.saved, tried: S.tried
       }));
     } catch (e) {}
   }
@@ -409,6 +409,13 @@
     '.pf-bill div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:13px 0;font-size:15.5px;color:#4A5063}',
     '.pf-bill div+div{border-top:1px solid #EEF0F6}.pf-bill span:last-child{color:#14161F;font-variant-numeric:tabular-nums}',
     '.pf-bill .t,.pf-bill .t span{color:#14161F;font-weight:700}.pf-bill .t span:last-child{font-size:24px;letter-spacing:-.02em}',
+    '.pf-tot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 18px;padding:13px 16px;border:1px solid #E6E8F0;border-radius:14px;font-size:14px;color:#4A5063}.pf-tot b{color:#14161F;font-size:18px;letter-spacing:-.01em;font-variant-numeric:tabular-nums;white-space:nowrap}',
+    '.ck-rec{margin:18px 0 0}.ck-rec p{margin:0 0 8px;font-size:14px;font-weight:600;color:#14161F}',
+    '.ck-rec button,.ck-rec a{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;box-sizing:border-box;min-height:56px;padding:9px 16px;border:1px solid #E6E8F0;border-bottom-width:0;background:#fff;color:#14161F;font:600 15px/1.3 "Inter",system-ui,sans-serif;text-align:left;text-decoration:none;cursor:pointer}',
+    '.ck-rec p+*{border-radius:14px 14px 0 0}.ck-rec>:last-child{border-radius:0 0 14px 14px;border-bottom-width:1px}',
+    '.ck.pf .ck-rec a{font-family:"Inter Tight","Inter",system-ui,sans-serif}',
+    '.ck-rec small{display:block;margin-top:2px;font-weight:400;font-size:13px;color:#4A5063}.ck-rec i{font-style:normal;color:#2B44FF}.ck-rec button:hover,.ck-rec a:hover{background:#F5F7FF}',
+    '@media (max-width:860px){.rec .sub,.rec .pf-bill div:not(.t){display:none}.rec .pf-bill .t{border-top:0}.rec .ck-err{margin-top:14px}}',
     '@media (max-width:860px){.ck.pf .ck-as{padding:18px 18px 16px}.pf-h{margin-top:12px;font-size:clamp(21px,6.4vw,25px)}.pf-h b{display:inline}.pf-l,.pf-art{display:none}.ck.pf .ck-x{background:rgba(255,255,255,.7);color:#14161F}}',
     '@media (min-width:861px){.ck-inc summary{pointer-events:none}.ck-inc summary em{display:none}}',
     '@media (prefers-reduced-motion:reduce){.ck-ov,.ck,.ck-bd>*,.ck-inc li{transition:none;animation:none}.ck-spin{animation-duration:2s}}'
@@ -582,7 +589,7 @@
     document.head.appendChild(sc);
   }
   function stopBuild() { if (anim) anim.stop(); }
-  var opened = false;
+  var opened = Q.get('again') === '1';   // same visit, moved to Chrome: already counted
   function open(plan, where) {
     mount();
     if (validPlan(plan)) S.plan = plan;
@@ -646,12 +653,14 @@
 
   // ── step 1: mobile number ─────────────────────────────────────────────
   function renderPhone() {
+    body.classList.remove('rec');
     trialOver = false; ov.querySelector('.ck-ft').style.display = '';
     S.step = 'phone'; progress(1);
     body.innerHTML = (PAY_FIRST
       ? '<h3 id="ck-t">Your mobile number</h3><p class="sub">' + (TRIAL_FIRST ? 'We send a code to confirm it. Your studio opens on this number.' : 'Confirm it with a code, then pay. Your studio opens on this number.') + '</p>'
       : '<h3 id="ck-t">Let’s open your studio</h3><p class="sub">Verify your mobile number with a 6-digit code. Your studio is created on this number.</p>') +
       summary() +
+      (PAY_FIRST && !TRIAL_FIRST ? '<div class="pf-tot" id="ck-tot1"></div>' : '') +
       '<div class="ck-err" role="alert"></div>' +
       '<label class="l" for="ck-ph">Mobile number</label>' +
       '<div class="ck-in"><span>+91</span><input id="ck-ph" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="10-digit mobile number" value="' + esc(S.phone || '') + '"/></div>' +
@@ -659,6 +668,7 @@
       '<button type="button" class="ck-btn" id="ck-go">Send OTP</button>' +
       (PAY_FIRST ? '' : '<div class="ck-trust"><span>Takes about a minute</span><span>Secure payment by Razorpay</span></div>');
     bindPlansLink();
+    paint();
     var ph = body.querySelector('#ck-ph'), go = body.querySelector('#ck-go');
     ph.addEventListener('input', function () { ph.value = ph.value.replace(/\D/g, '').slice(0, 10); setErr(''); });
     ph.addEventListener('keydown', function (e) { if (e.key === 'Enter') go.click(); });
@@ -708,7 +718,7 @@
       '<div class="ck-err" role="alert"></div>' +
       '<label class="l" for="ck-otp">Verification code</label>' +
       '<div class="ck-in"><input id="ck-otp" class="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••"/></div>' +
-      '<button type="button" class="ck-btn" id="ck-go">' + (TRIAL_FIRST ? 'Start my free trial' : PAY_FIRST ? 'Verify and pay' : 'Verify &amp; continue') + '</button>' +
+      '<button type="button" class="ck-btn" id="ck-go">' + (TRIAL_FIRST ? 'Start my free trial' : PAY_FIRST ? 'Verify and pay' + (COUPON ? '' : ' ' + rsx(grossOf())) : 'Verify &amp; continue') + '</button>' +
       '<div class="ck-row"><span>Didn’t get it?</span><button type="button" class="ck-link" id="ck-rs" disabled>Resend in 30s</button></div>';
     var otp = body.querySelector('#ck-otp'), go = body.querySelector('#ck-go'), rsb = body.querySelector('#ck-rs');
     body.querySelector('[data-act="chg"]').addEventListener('click', renderPhone);
@@ -875,13 +885,14 @@
       if (busy) return;
       var btn = this, tier = S.plan;
       setErr('');
+      dropRecover();
       setBusy(btn, true, 'Opening payment…');
       preloadRzp();
       payPlan(tier, ex.plan === tier, ex.onTrial).then(function (r) {
         if (!r.paid) {
           setBusy(btn, false);
-          setErr('Payment not completed. You can pay whenever you’re ready.');
-          step('payment_dismissed', { existing: true });
+          recover();
+          step('payment_dismissed', { existing: true, failed: !!payFail });
           return;
         }
         r.category = ex.onTrial ? 'Studio activation' : 'Studio upgrade';
@@ -906,6 +917,7 @@
     if (Object.keys(at).length) patch.attribution = at;
     if (Object.keys(patch).length) api('login/update', patch).catch(function () { /* never in the way of paying */ });
     trackRegistered();
+    if (now) S.tried = false;
     renderPlan();
     if (now) launch(TRIAL_FIRST, body.querySelector('#ck-pay'));
   }
@@ -1033,6 +1045,8 @@
     body.querySelector('#ck-pay').addEventListener('click', function () { if (!busy) launch(false, this); });
     paint();
     if (COUPON) applyCoupon(COUPON, true);
+    // Back after a payment that was opened and never finished (a UPI app can reload the page).
+    if (S.tried) recover(true);
   }
   function paintBill(el) {
     var p = PLANS[S.plan], q = quote && quote.tier === S.plan ? quote : null;
@@ -1045,7 +1059,14 @@
     if (b && !busy) b.textContent = 'Pay ' + rsx(total);
     else if (b) b.setAttribute('data-l', 'Pay ' + rsx(total));
   }
+  function grossOf() { var f = PLANS[S.plan].fee; return f + gstOf(f); }
   function paint() {
+    var t1 = body && body.querySelector('#ck-tot1');
+    if (t1) {
+      var f1 = PLANS[S.plan].fee;
+      t1.innerHTML = '<span>' + rsx(f1) + ' + 18% GST, one year</span>' + (COUPON ? '<span>Before your code</span>' : '<b>' + rsx(grossOf()) + '</b>');
+      return;
+    }
     var bill = body && body.querySelector('#ck-bill');
     if (bill) { paintBill(bill); return; }
     var el = body && body.querySelector('#ck-amt');
@@ -1083,6 +1104,7 @@
   // studio's handleComplete(), step for step: claim → (trial | pay) → flush → conversions.
   function launch(trial, btn) {
     setErr('');
+    dropRecover();
     setBusy(btn, true, trial ? 'Starting your trial…' : 'Confirming your plan…');
     var tier = trial ? 'starter' : S.plan;
     var paidResult = null, startedTrial = false;
@@ -1115,8 +1137,8 @@
       if (res === 'used') { setBusy(btn, false); loadExisting(false); return; }
       if (res === 'dismissed') {
         setBusy(btn, false);
-        setErr(PAY_FIRST ? 'Payment not completed. You can pay whenever you’re ready.' : 'Payment not completed. Your details are saved — you can pay whenever you’re ready.');
-        step('payment_dismissed');
+        recover();
+        step('payment_dismissed', { failed: !!payFail });
         return;
       }
       finish(paidResult, startedTrial, tier);
@@ -1126,6 +1148,59 @@
       setErr(e.message || 'Something went wrong. Please try again.');
       step('error', { at: trial ? 'trial' : 'pay', error: String(e.message).slice(0, 100) });
     });
+  }
+
+  // ── payment closed or failed: other ways to pay ───────────────────────
+  // UPI apps do not always open, or finish in time, from the browser inside Facebook and
+  // Instagram. Each row here avoids that in its own way. payVia is read once by openRazorpay.
+  var payVia = '', payFail = false;
+  var UA = navigator.userAgent || '';
+  var IN_APP = /FBAN|FBAV|FB_IAB|Instagram|; wv\)/i.test(UA);
+  var ANDROID = /Android/i.test(UA);
+  var ON_PHONE = ANDROID || /iPhone|iPad|iPod/i.test(UA);
+  var VIA = {
+    card: { blocks: { other: { name: 'Card or netbanking', instruments: [{ method: 'card' }, { method: 'netbanking' }] } }, sequence: ['block.other'], preferences: { show_default_blocks: false } },
+    // The usual methods stay below the QR, in case a phone does not show it.
+    qr: { blocks: { qr: { name: 'UPI QR code', instruments: [{ method: 'upi', flows: ['qr'] }] } }, sequence: ['block.qr'], preferences: { show_default_blocks: true } }
+  };
+  // This page, in Chrome, with the ad's own parameters kept. The number is verified again
+  // there: a sign-in never travels in a link.
+  function chromeUrl() {
+    var q = new URLSearchParams(location.search);
+    q.set('checkout', '1'); q.set('again', '1');
+    var path = location.host + location.pathname + '?' + q.toString();
+    return 'intent://' + path + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent('https://' + path) + ';end';
+  }
+  function dropRecover() { var r = body.querySelector('.ck-rec'); if (r) r.remove(); body.classList.remove('rec'); }
+  function recover(back) {
+    var btn = body.querySelector('#ck-pay');
+    if (!btn) return;
+    dropRecover();
+    setErr(payFail || S.tried === 'failed'
+      ? 'The payment did not go through. If money left your account, please do not pay again. Message us on WhatsApp.'
+      : back ? 'Your last payment was not completed here. If money left your account, please do not pay again. Message us on WhatsApp.'
+      : 'Payment not completed. Try again, or choose another way to pay.');
+    var help = 'Hi, I tried to pay for the AllCoaching ' + PLANS[S.plan].label + ' plan and the payment did not complete. My studio number is +91 ' + S.phone + '. Please help me pay.';
+    function row(tag, attrs, title, sub) { return '<' + tag + ' ' + attrs + '><span>' + title + '<small>' + sub + '</small></span><i aria-hidden="true">→</i></' + tag + '>'; }
+    var el = document.createElement('div');
+    el.className = 'ck-rec';
+    el.innerHTML = '<p>Other ways to pay</p>' +
+      (IN_APP && ANDROID ? row('a', 'data-via="chrome" href="' + esc(chromeUrl()) + '"', 'Open in Chrome', 'If your UPI app did not open. You verify your number once more.') : '') +
+      row('button', 'type="button" data-via="card"', 'Card or netbanking', 'Pay without a UPI app') +
+      (ON_PHONE ? row('button', 'type="button" data-via="qr"', 'UPI QR code', 'Scan it from another phone') : '') +
+      row('a', 'data-via="whatsapp" target="_blank" rel="noopener" href="' + esc('https://api.whatsapp.com/send/?phone=919889977262&text=' + encodeURIComponent(help)) + '"', 'Get help on WhatsApp', 'We can send you a payment link');
+    btn.insertAdjacentElement('afterend', el);
+    body.classList.add('rec');
+    el.addEventListener('click', function (e) {
+      var t = e.target.closest('[data-via]');
+      if (!t) return;
+      var via = t.getAttribute('data-via');
+      if (busy) { e.preventDefault(); return; }
+      step('payment_retry', { via: via });
+      if (VIA[via]) { payVia = via; btn.click(); }
+    });
+    var er = body.querySelector('.ck-err');
+    if (er && er.scrollIntoView) er.scrollIntoView({ block: 'nearest' });
   }
 
   var rzpLoading = null;
@@ -1180,8 +1255,11 @@
         page: PAGE, vertical: VERTICAL || undefined
       });
       step('payment_open', { value: value, existing: !!EXISTING });
+      var via = VIA[payVia]; payVia = ''; payFail = false;
+      S.tried = 'open'; save();
       return new Promise(function (resolve, reject) {
         var rz = new window.Razorpay({
+          config: via ? { display: via } : undefined,
           key: order.key_id,
           order_id: order.order_id,
           amount: order.amount,
@@ -1202,6 +1280,7 @@
           modal: { ondismiss: function () { resolve({ paid: false }); }, confirm_close: true }
         });
         rz.on && rz.on('payment.failed', function (r) {
+          payFail = true; S.tried = 'failed'; save();
           step('error', { at: 'razorpay', error: (r && r.error && r.error.description || 'payment failed').slice(0, 100) });
         });
         rz.open();
@@ -1417,7 +1496,7 @@
         if (bits.length) P.meta = bits.join(' · ');
       });
       window.AC_PLANS = PLANS;
-      if (S.step === 'plan' && PAY_FIRST) paint();
+      if (PAY_FIRST && (S.step === 'plan' || S.step === 'phone')) paint();
       else if (S.step === 'plan' && !busy) renderPlan();
       paintAside();
     }, function () { pricingLoaded = false; });
