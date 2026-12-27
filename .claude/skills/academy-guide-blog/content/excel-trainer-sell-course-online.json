@@ -1,0 +1,204 @@
+{
+ "slug": "excel-trainer-sell-course-online",
+ "dir": "blog",
+ "lang": "en-IN",
+ "title": "Excel Trainer: Sell Your Excel Course and Company Training",
+ "description": "Excel or data trainer selling online? Course by job role, practice files, tests, company batches, honest certificates, sample costs and which plan fits you.",
+ "og_description": "Excel or data trainer selling online? Course by job role, practice files, tests, company batches, honest certificates, sample costs and which plan fits you.",
+ "keywords": [
+  "sell excel course online",
+  "how to teach excel online",
+  "excel trainer own website",
+  "corporate excel training platform india",
+  "advanced excel course platform",
+  "power bi trainer sell course"
+ ],
+ "h1": "I Teach Excel. How Do I Sell My Course and Train Companies Online? <em>Job roles, practice files, tests and the right plan</em>",
+ "dek": "Nobody wants to learn Excel. They want to finish the salary sheet before lunch. Here is how to sell training by job, teach with files, and serve companies too.",
+ "category": "Sell courses",
+ "date_published": "2026-12-27",
+ "date_modified": "2026-12-27",
+ "checked": "27 Dec 2026",
+ "cover_alt": "Excel training. On your own app: cover with an AllCoaching studio screen and a student app screen",
+ "cover_v": "20261227",
+ "audience": "Excel, Power BI and office-skills trainers in India who sell to individuals and companies",
+ "author_note": "Search figures are from Google Keyword Planner for India, read on 27 Dec 2026. Fees, batch sizes and course outlines on this page are examples. Rules change, so read the linked source or ask a professional before you act on one.",
+ "intro": [
+  "If you teach Excel, sell it by job role: Excel for accountants, for HR, for sales reports. Give a practice file with every lesson and a short test after every module. AllCoaching holds the videos, tests with explanations, live classes, company batches and certificates on your own website and app, from ₹6,999 a year + 10% per sale (+ 18% GST), with a 7-day free trial and no card.",
+  "It is not the fit if you need students to type formulas inside the platform and have them checked. The tests are multiple-choice."
+ ],
+ "takeaways": [
+  "<strong>Where to begin:</strong> Start with the job your past students had most often.",
+  "<strong>Product order:</strong> role course, then dashboard course, then company batch.",
+  "<strong>Testing skills:</strong> Test the decision, not the typing.",
+  "<strong>Certificates and claims:</strong> Say that it is a completion certificate from your academy.",
+  "<strong>Cost:</strong> yearly Starter is ₹6,999 a year + 10% per sale; monthly Starter is ₹3,999 a month with 0% commission; both + 18% GST.",
+  "<strong>Not for you if:</strong> students must type formulas and be auto-graded. Better fit: A spreadsheet testing tool."
+ ],
+ "sections": [
+  {
+   "id": "demand",
+   "h2": "Do people still pay to learn Excel?",
+   "toc": "The demand",
+   "html": "\n<p><strong>\"Online excel course\" gets about 3,600 searches a month in India, unchanged on the year.</strong><sup><a href=\"#ref-1\">1</a></sup> That steady number is useful: this is not a fashion, and each new job sends someone back to learn it.</p><p>There is a second buyer who does not search like this at all, the company. An HR manager looking to train 25 people wants a schedule, an attendance sheet and one invoice. Your course page for individuals will not answer that, so write a separate page.</p>\n"
+  },
+  {
+   "id": "first-course",
+   "h2": "Which Excel course should I sell first?",
+   "toc": "What to sell first",
+   "html": "\n<p><strong>Start with the job your past students had most often.</strong></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Product</th><th>What it covers</th><th>Format</th><th>How to price it</th></tr></thead>\n<tbody>\n<tr><td>Role course</td><td>For example, Excel for accounts: ledgers, GST sheets, reconciliation</td><td>Recorded, with practice files</td><td>One-time price</td></tr>\n<tr><td>Dashboard course</td><td>Pivot tables, charts, one full report</td><td>Recorded, with weekly live doubts</td><td>Higher one-time price</td></tr>\n<tr><td>Company batch</td><td>Their own reports, cleaned of real data</td><td>Live, private batch</td><td>Quote per batch</td></tr>\n</tbody>\n<caption>A suggested order. Change it to match your own students.</caption>\n</table>\n</div>\n<p>Name the course after the task. \"Finish your monthly sales report in one hour\" is clearer than \"Advanced Excel, Level 2\".</p>\n{{fig:_library/test-preview|AllCoaching test preview: countdown timer, question palette, a question with four options and marks chips|The test as a student sees it: countdown timer, question palette and marks for each question. Studio preview · sample data.}}\n"
+  },
+  {
+   "id": "teaching",
+   "h2": "How do I teach Excel so that it is easy to follow?",
+   "toc": "Teaching the screen",
+   "html": "\n<p><strong>Zoom the sheet to 150% and use small tables.</strong> On a phone, a full screen of cells cannot be read.</p><ul><li><strong>One lesson, one problem.</strong> Under eight minutes is a good target.</li><li><strong>Say the logic before the formula.</strong> \"Find this name in that list and bring back the price\" comes before any function.</li><li><strong>Show the error.</strong> Students meet #N/A on the first day at work.</li><li><strong>Teach a method that works in older versions too</strong>, since many offices do not have the newest functions.</li><li><strong>Give a before file and an after file</strong> with each lesson.</li></ul>\n{{fig:_library/attendance|AllCoaching studio batch attendance: classes by date and students marked present, late or absent|Batches with attendance: present, late or absent, marked from time in the live class or by hand. Studio preview · sample data.}}\n"
+  },
+  {
+   "id": "practice",
+   "h2": "How do I test Excel skills with multiple-choice questions?",
+   "toc": "Testing skills",
+   "html": "\n<p><strong>Test the decision, not the typing.</strong> Show a picture of a small sheet and ask which formula gives the right total, why a lookup failed, or what a pivot table will show. The student must still think it through.</p><p>For real practice, set a task on the file and review it in the live class. Share the practice files as a link inside the module's PDF. In a company batch, attendance and test scores together make a simple report for the HR manager.</p>\n"
+  },
+  {
+   "id": "rules",
+   "h2": "What can I say about certificates and jobs?",
+   "toc": "Certificates and claims",
+   "html": "\n<p><strong>Say that it is a completion certificate from your academy.</strong> It shows that a person finished your course. It is not a Microsoft certification, and a Microsoft logo on it would suggest that it is.</p><p>Do not promise a raise. Under the 2024 central guidelines on misleading coaching ads, guaranteed salary increase and job security are listed as false claims.<sup><a href=\"#ref-2\">2</a></sup> And never use a company's real salary or customer sheet as an example. Rebuild it with invented names first.</p>\n"
+  },
+  {
+   "id": "cost",
+   "h2": "What will the platform cost me?",
+   "toc": "What it costs",
+   "html": "\n<p><strong>In these two examples, yearly Starter costs least at the smaller size and monthly Starter at the larger one.</strong> Put your own fee and student count in place of ours.</p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Example</th><th>Fees in a year</th><th>Yearly Starter</th><th>Yearly Growth</th><th>Monthly Starter, 0%</th></tr></thead>\n<tbody>\n<tr><td>12 role courses a month at ₹1,499</td><td>₹2,15,856</td><td><strong>₹28,585</strong></td><td>₹29,188</td><td>₹47,988</td></tr>\n<tr><td>12 a month at ₹1,499 and eight company batches at ₹35,000</td><td>₹4,95,856</td><td>₹56,585</td><td>₹50,188</td><td><strong>₹47,988</strong></td></tr>\n</tbody>\n<caption>Illustrative fees and student numbers, not a promise of income. Yearly platform cost before 18% GST and payment-gateway charges; the lowest is in bold.</caption>\n</table>\n</div>\n<p>For help with the fee itself, read <a href=\"/blog/how-to-price-online-courses-india\">how to price an online course in India</a>.</p>\n"
+  },
+  {
+   "id": "steps",
+   "h2": "How to start: seven steps",
+   "toc": "Seven steps",
+   "html": "\n<p><strong>Launch small, learn from the first group, then record more.</strong></p>\n{{steps}}\n"
+  },
+  {
+   "id": "which-fits",
+   "h2": "Which option fits you?",
+   "toc": "Which option fits you",
+   "html": "\n<p><strong>Match your monthly fees and your way of teaching to a row.</strong></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Your situation</th><th>What fits</th><th>Why</th></tr></thead>\n<tbody>\n<tr><td>Course fees under about ₹20,000 a month</td><td>AllCoaching yearly Starter, ₹6,999 a year + 10% per sale</td><td>Lowest fixed cost while you are small</td></tr>\n<tr><td>About ₹20,000 to ₹39,000 a month</td><td>AllCoaching yearly Growth, ₹12,999 a year + 7.5% per sale</td><td>Lower fee per sale, 5 team seats</td></tr>\n<tr><td>Above about ₹39,000 a month</td><td>AllCoaching monthly Starter, ₹3,999 a month</td><td>0% commission</td></tr>\n<tr><td>Many students use iPhones</td><td>AllCoaching Growth or Pro</td><td>iOS app after 30 days on the plan</td></tr>\n<tr><td>Students must type formulas and be auto-graded</td><td>A spreadsheet testing tool</td><td>AllCoaching tests are multiple-choice</td></tr>\n<tr><td>A client needs SCORM files for its own LMS</td><td>Ask us before you choose a plan</td><td>SCORM support is built on demand, not included in a plan</td></tr>\n<tr><td>You want a platform to find students for you</td><td>A marketplace</td><td>AllCoaching does not promise students</td></tr>\n</tbody>\n<caption>Approximate, before 18% GST and payment-gateway charges.</caption>\n</table>\n</div>\n"
+  },
+  {
+   "id": "allcoaching",
+   "h2": "What AllCoaching does for Excel trainers",
+   "toc": "What AllCoaching does",
+   "html": "\n<p><strong>It puts your courses, live classes, notes and fees under your own name, on your own domain and Android app.</strong> Students pay by UPI or card straight into your own Razorpay, and the course opens for them. You set it up yourself, without a developer, and you can export your students and data at any time.</p>\n{{fig:_library/export|AllCoaching studio sales register: orders with invoice, student, course and amount, with an export button|The sales register: every order with invoice number and amount, ready to export for your accountant. Studio preview · sample data.}}\n<ul>\n<li><strong>Yearly plans (fixed fee, small fee per sale):</strong> Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.</li>\n<li><strong>Monthly plans (0% commission):</strong> Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.</li>\n<li>All prices + 18% GST; payment-gateway charges are separate. 7-day free trial, no card needed. iOS app on Growth and Pro, after 30 days.</li>\n</ul>\n{{cta}}\n"
+  }
+ ],
+ "steps": {
+  "name": "How to start selling Excel training online",
+  "description": "Seven steps from a first course to a second product.",
+  "total_time": "P21D",
+  "items": [
+   [
+    "Pick one job role",
+    "Accounts, HR, sales or operations."
+   ],
+   [
+    "List ten tasks from that job",
+    "Each task becomes a lesson."
+   ],
+   [
+    "Build clean practice files",
+    "Invented names, small tables, one before and one after file."
+   ],
+   [
+    "Record in short lessons",
+    "Zoomed sheet, one problem each."
+   ],
+   [
+    "Write a test for each module",
+    "Use pictures of sheets as questions, with explanations."
+   ],
+   [
+    "Set up your academy",
+    "Start the free trial, connect your domain and Razorpay, and turn on certificates."
+   ],
+   [
+    "Write to five companies",
+    "Offer one free 30-minute session to their team."
+   ]
+  ]
+ },
+ "faq": [
+  [
+   "I am an Excel trainer. How do I sell my course online in India?",
+   "Sell by job role, give practice files, and test each module. Put it on your own website with UPI payment. AllCoaching starts at ₹6,999 a year + 10% per sale plus GST on yearly Starter, with a 7-day free trial."
+  ],
+  [
+   "Can I train a company's staff on the same platform?",
+   "Yes. Make a private batch for the company with its own timetable, live classes, attendance and tests. You can export attendance and test ranks as CSV."
+  ],
+  [
+   "Can students practise Excel inside AllCoaching?",
+   "No. They practise in Excel or Google Sheets on their own computer with your files. The platform runs the lessons, live classes and multiple-choice tests."
+  ],
+  [
+   "Excel sikhakar paise kaise kamaye?",
+   "Ek job role chuniye, jaise accounts, uske das kaam ke chhote lesson banaiye, practice file dijiye aur apni website par bechiye. Saath mein companies ke liye alag batch rakhiye."
+  ],
+  [
+   "Is my certificate the same as a Microsoft certificate?",
+   "No. Yours shows completion of your course. Microsoft certifications are awarded only through Microsoft's own exams."
+  ]
+ ],
+ "glossary": [
+  [
+   "pivot",
+   "Pivot table",
+   "An Excel feature that summarises a long list into a small table."
+  ],
+  [
+   "lookup",
+   "Lookup",
+   "A formula that finds a value in one list and brings back a matching value."
+  ],
+  [
+   "role-course",
+   "Role course",
+   "A course built around the tasks of one job."
+  ]
+ ],
+ "references": [
+  "Google Keyword Planner, average monthly searches in India, Dec 2025 to Nov 2026. Google rounds these figures. <a href=\"https://ads.google.com/home/tools/keyword-planner/\" target=\"_blank\" rel=\"noopener nofollow\">ads.google.com</a>, checked 27 Dec 2026.",
+  "Central Consumer Protection Authority, \"Guidelines for Prevention of Misleading Advertisement in Coaching Sector, 2024\", clauses 2, 3 and 4, text reproduced at <a href=\"https://taxguru.in/corporate-law/guidelines-misleading-ads-coaching-sector.html\" target=\"_blank\" rel=\"noopener nofollow\">taxguru.in</a>, checked 27 Dec 2026."
+ ],
+ "citations": [
+  "https://ads.google.com/home/tools/keyword-planner/",
+  "https://taxguru.in/corporate-law/guidelines-misleading-ads-coaching-sector.html"
+ ],
+ "about": [
+  {
+   "name": "Microsoft Excel",
+   "sameAs": "https://en.wikipedia.org/wiki/Microsoft_Excel"
+  },
+  {
+   "name": "Corporate training",
+   "sameAs": "https://en.wikipedia.org/wiki/Training_and_development"
+  }
+ ],
+ "mentions": [
+  {
+   "name": "Razorpay",
+   "url": "https://razorpay.com/",
+   "type": "Organization"
+  },
+  {
+   "name": "Google Keyword Planner",
+   "url": "https://ads.google.com/home/tools/keyword-planner/",
+   "type": "Thing"
+  }
+ ],
+ "related": [
+  "/answers/tally-gst-trainer-course-with-certificates",
+  "/blog/digital-marketing-trainer-sell-course",
+  "/blog/best-screen-recorder-for-software-tutorials",
+  "/blog/course-completion-certificate-for-online-courses"
+ ]
+}

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-to-sell-courses-online-in-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 29 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 29 min read
 
 **On this page**
 
@@ -67,6 +67,8 @@ Include four things: the outcome, the buyer, the language and the time it takes.
 Students buy the removal of a worry (losing marks, freezing in an interview), not coverage of topics. Lead with the result; the syllabus is the proof.
 
 A narrow name is also easier to find: "Class 12 CBSE Physics numericals in Hinglish" matches a real search, while "Complete physics for all classes" competes with everything. If you teach in Hindi, Hinglish or a regional language, put the language in the course name too. A Hindi-medium tutor teaching Class 10 at home can follow [the first steps for a Hindi-medium home tutor's first online course](https://allcoaching.in/answers/hindi-medium-home-tutor-first-online-course).
+
+If you teach a skill rather than an exam, start with the guide for your own field: [singing](https://allcoaching.in/blog/teach-singing-online-own-app), [dance](https://allcoaching.in/blog/teach-dance-online-own-app), [drawing and painting](https://allcoaching.in/blog/teach-drawing-art-online-own-app), [baking and cooking](https://allcoaching.in/blog/sell-baking-cooking-classes-online), [makeup, mehndi and nail art](https://allcoaching.in/blog/makeup-artist-sell-course-online), [tailoring and fashion design](https://allcoaching.in/blog/tailoring-fashion-design-classes-online), [graphic design, video editing and photography](https://allcoaching.in/blog/sell-graphic-design-video-editing-course), [digital marketing](https://allcoaching.in/blog/digital-marketing-trainer-sell-course), [Excel](https://allcoaching.in/blog/excel-trainer-sell-course-online), [astrology and vastu](https://allcoaching.in/blog/astrology-vastu-teacher-sell-course), [crochet, resin art and crafts](https://allcoaching.in/blog/crochet-craft-resin-art-classes-online), [handwriting and calligraphy](https://allcoaching.in/blog/teach-handwriting-calligraphy-online) and [public speaking](https://allcoaching.in/blog/public-speaking-coach-sell-course-online).
 
 ## Step 2: How to validate demand before you record
 

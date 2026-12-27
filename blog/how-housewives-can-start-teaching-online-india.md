@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/how-housewives-can-start-teaching-online-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -44,6 +44,8 @@ The other two barriers are about control of time and permission. **Fixed hours**
 You can teach almost anything you genuinely know well, and the best choice is the meeting point of what you are confident in and what students are looking for. There is no need to be an expert in many things — being truly good at one is enough to start. The most in-demand subjects from home educators are **school subjects for younger classes, spoken and written English, homework and concept help, and the basics of common exams** — areas where a patient, clear teacher is always needed and where a homemaker's own education usually fits. These have the largest, steadiest audiences.
 
 But academic subjects are far from the only option. Skills you may have built over years — **music, singing, drawing and art, cooking, stitching and craft, a regional language, even spoken-English confidence** — all sell well online, because there are always learners searching for exactly these. The honest test for choosing is two questions: can I explain this clearly and patiently? and are students looking for it? If both answers are yes, you have your subject. **Start with one thing, teach it well, and you can always add more later** — but the mistake to avoid is trying to teach everything at once, which makes you hard to remember and hard to find. The way to pick a price for whatever you choose is covered in [how to price your online course in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
+
+If your skill is something you make with your hands, these guides cover the first class step by step: [drawing and painting](https://allcoaching.in/blog/teach-drawing-art-online-own-app), [baking and cooking](https://allcoaching.in/blog/sell-baking-cooking-classes-online), [makeup, mehndi and nail art](https://allcoaching.in/blog/makeup-artist-sell-course-online), [tailoring and fashion design](https://allcoaching.in/blog/tailoring-fashion-design-classes-online), [crochet, resin art and crafts](https://allcoaching.in/blog/crochet-craft-resin-art-classes-online) and [handwriting and calligraphy](https://allcoaching.in/blog/teach-handwriting-calligraphy-online).
 
 ## How to start this week.
 
