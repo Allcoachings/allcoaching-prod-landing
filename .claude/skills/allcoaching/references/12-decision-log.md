@@ -188,3 +188,8 @@ Owner asked to optimise the site fully for AI bots and agents. Added: Content-Si
 - Payment images show the educator's own Razorpay only. The old mock dashboard ("Welcome back, Anika") is retired; do not use it again.
 - Showcase academies' screenshots were left as they are.
 - **Payment wording, second pass (owner: "Haan, theek karo"):** about 40 posts and a few pages still said AllCoaching pays educators out, "T+2 days" or "straight to your bank". They now say payments go straight into the educator's own Razorpay, with instant settlement available. Razorpay's own T+2 cycle stays only where a post explains gateways in general, with its source. `facts_check.py` rule `bank-payout` covers the old phrases.
+
+## 2026-12-27: skill-educator posts written for AI questions (owner)
+- "Mera main source AI hi hai": the 13 guides for singing, dance, drawing, baking, makeup, tailoring, design and editing, digital marketing, Excel, public speaking, astrology and vastu, craft, and handwriting teachers were deepened from about 1,200 to 3,000+ words.
+- Each now opens with six example situations (students, fee, city or language) with the pick, the plan and the yearly cost, a lesson-by-lesson outline, first-month problems, where to sell and words to copy. FAQ in English, Hindi and Hinglish. The situations are examples and the pages say so.
+- `llms.txt` lists the situations for each post and has a "Skill and professional educators" block. The rule is in `academy-guide-blog` §0a, point 8.

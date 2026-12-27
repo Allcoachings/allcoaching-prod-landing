@@ -1,10 +1,10 @@
 # Teach Drawing Online: Sell Art Classes on Your Own App
 
-> Art teacher selling drawing or painting classes? The overhead camera setup, a first course outline, how to review student artwork, fees and the plan that fits.
+> Drawing or painting teacher? Answers for home classes, portrait artists and folk art: what to sell first, a 10-lesson plan, phone setup and the plan that fits.
 
 Source: https://allcoaching.in/blog/teach-drawing-art-online-own-app · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 8 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -18,12 +18,55 @@ It is not the fit if you want to sell finished paintings. That is an online shop
 
 ## Key takeaways
 
+- **Personal answers first:** six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
 - **Where to begin:** Launch one medium at one level. A pencil-only course needs no costly material, so more people can start today.
 - **Product order:** pencil foundation, then kids' weekend batch, then medium course.
 - **Reviewing artwork:** Review in the live class, on screen, a few pieces each week.
 - **References and copyright:** Use your own photos and drawings in a paid course.
 - **Cost:** yearly Starter is ₹6,999 a year + 10% per sale; monthly Starter is ₹3,999 a month with 0% commission; both + 18% GST.
 - **Not for you if:** you want to sell paintings or prints. Better fit: An online store.
+
+## Six art teachers, six different answers. Which one is you?
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I teach drawing to 25 children in my flat in Thane on weekends at ₹800 a month. How do I go online without losing them?
+
+**Keep the weekend class and sell a second product online: a recorded holiday drawing course for the same children and their cousins.** At ₹999 and 40 sales in the year, that is ₹39,960. Start with AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹10,995 for the year).
+
+Do not turn the flat class into a Zoom class. Parents pay you for two quiet hours away from a screen. The recorded course works for summer, Diwali and the weeks when a child travels.
+
+### I am a fine arts graduate. I paint portraits and want to teach adults. I have 12,000 followers on Instagram.
+
+**Teach one medium for one result: a graphite portrait from a photo, in ten lessons.** Followers who paint at home already know that faces are hard, so you do not have to explain why they need it. At ₹1,999 and 12 sales a month, the year is ₹2,87,856. The plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹34,588 for the year).
+
+Show the ugly middle stage of a portrait in your reels, not only the finished face. It tells a beginner that their own bad middle stage is normal, and that is the reason they will trust your course.
+
+### I want to teach Madhubani and Warli to people in cities and abroad. I am not good with technology.
+
+**You can do this from a phone. You need an overhead stand, good daylight and one course of six motifs.** For 100 students a year at ₹1,499, fees are ₹1,49,900, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹21,989 for the year).
+
+Set-up is by forms and buttons, and there are short studio tutorials in Hindi. Tell the story of each motif, because that is what a city student cannot get from a printout. If you learnt from a family or a village tradition, name it and give credit on the page.
+
+### Parents ask me to prepare their child for Elementary and Intermediate drawing grade exams. Can I run that online?
+
+**Yes. Make it a dated exam batch: one live class a week, one timed practice paper every fortnight.** With 30 children at ₹1,000 a month for six months, fees are ₹1,80,000, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹24,999 for the year).
+
+Take the paper pattern, size and dates from the exam authority's current notice, and put that notice in the course. Timed practice is the part parents cannot do at home. Do not promise a grade.
+
+### I sell digital art and use Procreate. Should I teach on my own site or on a course marketplace?
+
+**Use both for different things, if the marketplace's terms allow it: a short beginner class there to be found, and the full course with weekly reviews on your own site.** At ₹2,499 and 10 sales a month, your own site brings ₹2,99,880 a year on AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹35,490 for the year).
+
+Never give two places the same course at two prices. Check the marketplace agreement for exclusivity and for who sets discounts.
+
+### I am a school art teacher. I want one small course as a side income and very little daily work.
+
+**Make a recorded course of five finished drawings and no live class. Answer questions once a week.** At ₹499 and 10 sales a month, the year is ₹59,880, so AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹12,987 for the year) is enough.
+
+Check that your school allows private teaching. If you sell fewer than about 20 courses in the year, an unlisted playlist and UPI may cost you less than any platform.
+
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=music&from=instagram&students=144&fee=1999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [a school teacher's side income](https://allcoaching.in/answers/school-teacher-side-income-online-course) and [followers who do not buy](https://allcoaching.in/answers/instagram-followers-low-course-sales).
 
 ## Are learners searching for online art classes?
 
@@ -45,6 +88,18 @@ End every module with a finished piece. A student who has five drawings on the w
 
 Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them. Studio preview · sample data.
 
+### A ten-lesson pencil foundation, drawing by drawing
+
+Five drawings, two lessons each. The student needs one pencil set, paper and an eraser.
+
+- **1 and 2, an apple.** Light, shadow and the edge between them.
+- **3 and 4, a glass of water.** Straight and curved lines, and drawing what is behind the glass.
+- **5 and 6, a leaf.** Pattern without copying every vein.
+- **7 and 8, a folded cloth.** Soft and hard shadows.
+- **9 and 10, a simple eye.** Proportion first, detail last.
+
+End each pair with the same question for the student: which area is the darkest, and did you go dark enough? Beginners almost always stop too light.
+
 ## What setup do I need to film drawing lessons?
 
 **A phone fixed above the paper, pointing straight down, with light from the side opposite your drawing hand.** That one angle does most of the work.
@@ -62,6 +117,13 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 **Review in the live class, on screen, a few pieces each week.** AllCoaching does not have a space where students upload artwork for marking. Ask them to send a photo on WhatsApp the day before, choose three or four pieces that show a common mistake, and correct them live with the student's permission.
 
 For children, send parents two photos: the first week's drawing and the latest one. That comparison explains progress better than a report.
+
+### Problems that art teachers meet online
+
+- **The paper looks yellow or grey on video.** Turn off the room bulb and use daylight, or use two lamps of the same colour.
+- **Children finish at different speeds.** Keep a border design ready for the fast ones.
+- **Parents correct the drawing.** Ask them, kindly, to help with the camera and nothing else.
+- **Students buy costly paint and then do not begin.** Give a three-item list for lesson one.
 
 ## What about reference photos and characters?
 
@@ -91,6 +153,23 @@ For help with the fee itself, read [how to price an online course in India](http
 5. **Set up your academy** Start the free trial, add your brand and connect Razorpay.
 6. **Open one weekly live review** Same day, same time, for everyone who bought the course.
 7. **Show student work** With permission, post before and after drawings and link to the course page.
+
+### Words you can copy: page headline and WhatsApp message
+
+**Course page headline:** "Draw a face that looks like the person. Ten lessons, one pencil set."
+
+**WhatsApp message to parents:** "Hello. I have made a drawing course for ages 8 to 12 for the holidays: five drawings, ten short videos, printable references. Your child can do it at any time of day. Watch the first lesson free here: [link]. Send me a photo of the finished apple, and I will reply with one tip."
+
+## Own website, YouTube, or a course marketplace for an art teacher?
+
+**Your own academy suits you when: you want weekly reviews, repeat students and your own price.** Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+| Where | Good when | What to know |
+| --- | --- | --- |
+| Your own academy | You want weekly reviews, repeat students and your own price | You bring the students and keep their contact details |
+| YouTube and Instagram | Time-lapse and tips that make people follow you | A viewer enjoys watching you draw. That is different from learning to draw |
+| A course marketplace | You want to be found by strangers with a short class | The marketplace sets the terms, and students remember its name |
+| WhatsApp photos and UPI | A home class of 10 to 15 children | Enough, until you want to sell recordings |
 
 ## Which option fits you?
 
@@ -174,6 +253,26 @@ Phone ko table ke upar seedha neeche ki taraf lagaiye, paanch drawing ke lesson 
 **Can I sell a recorded painting course and live classes together?**
 
 Yes. Put the recorded lessons and the weekly live class in one course, with one price and one access period.
+
+**Which platform is best for a drawing teacher in India who wants an own app?**
+
+Look for four things: recorded lessons, live classes, UPI payment and an app in your own name. AllCoaching gives all four, from ₹6,999 a year plus 10% per sale on yearly Starter, plus GST. It is not the fit if students must upload artwork for grading inside the app.
+
+**How do I teach drawing online to children of different ages?**
+
+Make separate batches by age, such as 6 to 8 and 9 to 12. Give both the same subject with a different level of detail, so that you prepare one lesson and not two.
+
+**Can I sell Madhubani or Warli classes to students abroad?**
+
+Yes, live or recorded. Write the course in the language they read, set class times for their evening, and check with Razorpay that international cards work on your account.
+
+**मैं ड्रॉइंग सिखाता हूँ। ऑनलाइन कोर्स बेचने के लिए क्या चाहिए?**
+
+एक फोन, टेबल के ऊपर लगाने वाला स्टैंड, दिन की रोशनी और पाँच तैयार ड्रॉइंग के पाठ। कोर्स अपनी वेबसाइट पर रखिए और फीस UPI से लीजिए। AllCoaching पर 7 दिन का फ्री ट्रायल है और कार्ड नहीं चाहिए।
+
+**Kya bachchon ki drawing class ke liye alag app banana zaroori hai?**
+
+Agar sirf ek ghar ki class hai to nahi. Jab recorded course, do ya zyada batch aur fees ka hisaab ek saath chahiye, tab apna app kaam aata hai.
 
 ## Sources
 

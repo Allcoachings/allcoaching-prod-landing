@@ -1,10 +1,10 @@
 # Sell Crochet, Resin Art and Craft Classes Online
 
-> Craft maker who wants to teach crochet, resin art or candles? Kits and materials, close-up filming, safety, workshop pricing and which plan suits a small seller.
+> Crochet, resin, embroidery or candle maker? Six situations answered: products or classes, kits, holiday camps, a 6-project course plan and the plan that fits.
 
 Source: https://allcoaching.in/blog/crochet-craft-resin-art-classes-online · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 8 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -18,12 +18,55 @@ It is not a shop for finished products or kits that need delivery tracking. Keep
 
 ## Key takeaways
 
+- **Personal answers first:** six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
 - **Where to begin:** One small project that looks good in a photo. A student who finishes will post it, and that is your best advertisement.
 - **Product order:** weekend project, then pattern course, then seller's batch.
 - **Materials and kits:** Begin with a shopping list, not a kit.
 - **Safety and patterns:** Read the safety sheet of every material before you teach it, and repeat its instructions in the first lesson.
 - **Cost:** yearly Starter is ₹6,999 a year + 10% per sale; monthly Starter is ₹3,999 a month with 0% commission; both + 18% GST.
 - **Not for you if:** you mainly sell finished products. Better fit: Instagram, a store or a craft marketplace.
+
+## Six makers who want to teach, and our answer to each
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I sell crochet toys on Instagram from Coimbatore. Orders take all my time. Can teaching replace some of them?
+
+**It can add to them first, and replace them later. Teach your best-selling small toy as a recorded pattern course.** At ₹699 and 25 sales a month, the year is ₹2,09,700, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹27,969 for the year).
+
+A toy you make once is sold once. A lesson on that toy can be sold again. Keep two order-free days a month for filming, and do not teach a customer's custom design.
+
+### I do resin art. I invested in moulds and materials, and I want to hold paid workshops. Online or offline?
+
+**Offline first for beginners, because you can watch gloves, air and mixing. Then sell the recording to people who already have materials.** For ten online buyers a month at ₹999, the year is ₹1,19,880, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,987 for the year).
+
+Online, start with a coaster and never with a large table. Give the mixing ratio only for the brand you use, and tell students to follow the label of theirs.
+
+### I am a retired teacher. I know embroidery: kantha, chikankari, phulkari. My daughter will handle the phone. Is there a market?
+
+**We cannot promise a market, but you can test it in one evening.** Hold a two-hour class on one stitch for 12 people at ₹299. If they ask for the next stitch, record six and sell them together at ₹999. At 8 sales a month, ₹95,904 a year fits AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹16,589 for the year).
+
+Name the region and the family of each stitch. People who buy craft classes also care where the craft comes from.
+
+### I make candles and soap and want to teach people to start a business. What can I promise?
+
+**Promise the product and the costing, not the business.** "Make three candles and know what each one costs you" is honest. A four-week seller's batch of 15 at ₹4,999, three times a year, is ₹2,24,955, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹29,494 for the year).
+
+Selling soap can come under cosmetics rules in India, so ask the licensing authority or a consultant before you tell students that they may sell it. Say this in lesson one.
+
+### I want to teach origami, clay and paper craft to children during school holidays.
+
+**Sell a ten-day holiday camp: one live hour a day and one finished object.** With 30 children at ₹999 and three camps a year, fees are ₹89,910, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹15,990 for the year).
+
+Choose materials that are already in an Indian home: newspaper, old cards, atta dough. A camp that needs a shopping trip loses parents. Close the camp with a display on the screen, where each child shows one piece.
+
+### I have a craft supplies shop. If I teach, people will buy my yarn. How should I plan that?
+
+**Make the classes good enough to stand alone, and use your shop's exact product names in the materials list.** Free or low-priced starter lessons bring people to the shop; one paid course covers the platform. At ₹799 and 12 sales a month, ₹1,15,056 a year fits AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,505 for the year).
+
+Yarn orders stay in your shop's own system, because AllCoaching does not handle stock or delivery. Tell students that they can use another brand of the same weight.
+
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=instagram&students=300&fee=699). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [selling from an Instagram page](https://allcoaching.in/answers/instagram-educator-sell-course-own-website) and [what a platform under ₹10,000 a year covers](https://allcoaching.in/answers/online-teaching-platform-under-10000-a-year).
 
 ## Is there demand for online craft classes?
 
@@ -45,6 +88,19 @@ Choose crochet, candle or resin for the first course, not all three. A page that
 
 PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded. Studio preview · sample data.
 
+### A six-project crochet course, piece by piece
+
+Each project adds one skill. Nothing is thrown away: every piece can be used or given.
+
+- **1, a bookmark.** Chain and single crochet. Counting.
+- **2, a coaster.** Working in a circle without it curling.
+- **3, a flower.** Taller stitches and clean endings.
+- **4, a small pouch.** Joining, and hiding the thread.
+- **5, a scrunchie.** Working around elastic.
+- **6, a tiny toy.** Shaping, stuffing and a face that looks right.
+
+For every project give one PDF: yarn weight, hook size, stitch count for each row and a photo of the wrong side as well as the right side.
+
 ## How do I film small, detailed craft work?
 
 **Fill the frame with your hands and use contrast.** Light yarn on a dark cloth, a thick hook and slow movement let a beginner count each stitch.
@@ -62,6 +118,13 @@ One app for the student: buy the course, join the live class and read the notes.
 **Begin with a shopping list, not a kit.** Give the exact yarn weight, hook size or resin type, with two places in India that stock it. Posting kits means buying stock, packing and handling lost parcels before you know if the class sells.
 
 If students ask for a kit, take the kit order separately, on WhatsApp or your store, and keep the class fee on the course page. AllCoaching does not manage stock or shipping.
+
+### Problems craft teachers meet online
+
+- **The student's circle turns into a bowl.** Too few increases. Show a photo of the bowl next to the flat one.
+- **Words differ by country.** UK and US crochet terms use the same names for different stitches. Say which one you use.
+- **The material is not sold in a small town.** Name two substitutes and one online source.
+- **The student stops at project three.** Send a message in week two asking for a photo, not for progress.
 
 ## Safety and copied patterns: what should I check?
 
@@ -91,6 +154,23 @@ For help with the fee itself, read [how to price an online course in India](http
 5. **Set up your academy** Start the free trial, add your brand and connect Razorpay.
 6. **Ask students to share their piece** Repost with permission and add the class link.
 7. **Build the six-project course** Use the workshops that sold best.
+
+### Words you can copy: page headline and Instagram caption
+
+**Course page headline:** "Six small crochet projects. By the sixth, you will have made a toy."
+
+**Instagram caption:** "You keep asking for the pattern of this one, so I made it a class. One hook, one ball of yarn, one weekend. I show each stitch from my side of the table, slowly. The pattern is in the lesson as a PDF. First lesson free, link in bio. Left-handed? There is a lesson for you too."
+
+## Instagram, a craft marketplace or my own site: where do I sell classes?
+
+**Your own academy suits you when: pattern courses and workshops that you will repeat.** Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+| Where | Good when | What to know |
+| --- | --- | --- |
+| Your own academy | Pattern courses and workshops that you will repeat | You bring the students. Lessons, PDFs and payment stay together |
+| Instagram | Showing the finished piece | Best for resin and candles, which look good on video. Payment by DM is slow |
+| A craft marketplace | Selling finished products | Made for goods, not for lessons |
+| A café or community hall | A hands-on Sunday class | A pleasant way to find your first online students |
 
 ## Which option fits you?
 
@@ -174,6 +254,26 @@ Ek chhota project chuniye, haath ke paas se video banaiye, saaman ki list aur pa
 **How do I stop people from sharing my pattern PDF?**
 
 Upload it as view-only with the student's name as a watermark, or allow download only where printing is needed. It discourages sharing, but cannot fully prevent it.
+
+**I make handmade products. Is it better to sell products or classes?**
+
+Products bring income each time you make one. Classes take longer to prepare and can be sold again. Keep the products, and test teaching with one live class before you record anything.
+
+**What can I use to sell craft workshops and pattern PDFs in India?**
+
+You need a class page, UPI payment, live class and PDF protection. AllCoaching has them under your own name, from ₹6,999 a year plus 10% per sale, plus GST. For delivery of kits or products, use a store.
+
+**Can I teach embroidery or crochet online to older women who are not comfortable with apps?**
+
+Yes. Keep one link, large close-ups and slow speech. Call each new student once and help them open the first lesson.
+
+**मैं क्रोशिया और कढ़ाई करती हूँ। ऑनलाइन सिखाकर कमाई हो सकती है?**
+
+हो सकती है, पर कितनी होगी यह कोई नहीं बता सकता। पहले 10 से 12 लोगों की एक लाइव क्लास लीजिए। अगर वे अगली क्लास माँगें, तब छह प्रोजेक्ट का कोर्स रिकॉर्ड कीजिए और पैटर्न PDF में दीजिए।
+
+**Resin art class me kit deni chahiye ya nahi?**
+
+Shuru mein nahi. Saaman ki list dijiye, brand aur matra ke saath. Jab kai students khud kit maangein, tab alag se order lijiye aur delivery ka kharch jodiye.
 
 ## Sources
 

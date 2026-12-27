@@ -1,10 +1,10 @@
 # Sell Baking and Cooking Classes Online: Home Baker's Plan
 
-> Home baker or chef who wants to teach? How to film recipes, sell workshops and recorded courses, what FSSAI covers, what to charge and which plan fits you.
+> Home baker or cook who wants to teach? Six real-life situations answered, an 8-lesson cake course plan, FSSAI basics, launch message and the plan that fits you.
 
 Source: https://allcoaching.in/blog/sell-baking-cooking-classes-online · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 8 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -18,12 +18,55 @@ It is not for taking cake orders or delivery. Keep those on WhatsApp or an order
 
 ## Key takeaways
 
+- **Personal answers first:** six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
 - **Where to begin:** A paid live workshop. It tests demand in one evening, and the questions become your course outline.
 - **Product order:** live workshop, then recorded course, then professional batch.
 - **Practice and questions:** Send the ingredient list two days before a live class, so that students can cook along.
 - **FSSAI and teaching:** FSSAI registration is about selling food. If you also sell cakes, you need it for that business.
 - **Cost:** yearly Starter is ₹6,999 a year + 10% per sale; monthly Starter is ₹3,999 a month with 0% commission; both + 18% GST.
 - **Not for you if:** you want to take cake orders. Better fit: An ordering app or WhatsApp catalogue.
+
+## What kind of baker or cook are you? Six situations answered
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I bake eggless cakes from home in Indore and get 5 or 6 messages a week asking me to teach. How do I start?
+
+**Take the recipe asked for most often and run one paid workshop on Zoom, two weeks from now.** With 20 people at ₹499 it brings ₹9,980. If you do this every month, the year is ₹1,19,760, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,975 for the year).
+
+Reply to the next five messages with the date and a link, not with free tips. Keep Saturday free of cake orders for the first workshop. Baking for a client and teaching at the same hour goes badly.
+
+### I am a trained pastry chef. I want to teach people who will open their own cake business. What should I charge and how?
+
+**Sell a four-week professional batch to a small group, and price it as business training, not as a recipe class.** For example, 12 people at ₹9,999, four times a year, is ₹4,79,952. The plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+Your students are paying for costing, shelf life, packing and what to say to a customer who wants a discount. Give a costing sheet in week one. Do not promise orders or income, and put your own training on the page so they can judge it.
+
+### I cook regional food, Bengali and Assamese. My audience is Indians abroad who miss it. Will a course work?
+
+**Yes, with a recorded course, because time zones make live cooking hard.** Teach ten dishes and give a substitute for each ingredient that is hard to buy abroad. At ₹1,999 and 15 sales a month, the year is ₹3,59,820, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹39,986 for the year).
+
+If most of your buyers use iPhones, compare Growth, which has your own iOS app after 30 days. Ask Razorpay about international cards on your account before the launch.
+
+### I have a YouTube cooking channel with 80,000 subscribers. Ads pay very little. What can I sell?
+
+**Sell a plan, not more recipes: a four-week tiffin course with menus, shopping lists and what to prepare on Sunday.** Free recipes are everywhere. Knowing what to cook on Thursday is not. At ₹799 and 40 sales a month, the year is ₹3,83,520, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹41,763 for the year).
+
+Put the course link first in the description of your ten most-watched videos. Those videos still bring people, months after you made them.
+
+### I only teach hands-on classes in my kitchen in Delhi, 6 people at a time. Do I need this?
+
+**No, not for the kitchen class. A payment link and a WhatsApp list are enough for six people.**
+
+It becomes useful when someone outside Delhi asks, or when you want to send people the theory before they come. A one-hour recorded lesson on oven, tins and measuring would leave your kitchen time for baking.
+
+### My mother cooks wonderfully but speaks only Hindi. Can we make a course together?
+
+**Yes. She cooks and talks in Hindi; you film, write the recipe PDF and handle the page.** Begin with five pickles or five winter sweets. At ₹499 and 15 sales a month the year is ₹89,820, and AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹15,981 for the year) is the plan. Starter has three logins, so each of you can have one.
+
+Do not make her perform. The way she says "itna namak" and shows it in her palm is why people will buy. Weigh that palm once and write the grams in the PDF.
+
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=instagram&students=240&fee=499). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [followers who do not buy](https://allcoaching.in/answers/instagram-followers-low-course-sales) and [starting from home](https://allcoaching.in/blog/how-housewives-can-start-teaching-online-india).
 
 ## How many people want to learn baking and cooking online?
 
@@ -45,6 +88,19 @@ The professional batch usually has fewer buyers and a higher price. Offer it onl
 
 Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch. Studio preview · sample data.
 
+### An eight-lesson eggless cake course, lesson by lesson
+
+One base, then small changes. A student who finishes can bake four different cakes.
+
+- **Lesson 1:** your oven. Finding the hot side with slices of bread.
+- **Lesson 2:** measuring in grams and in cups, and why the two differ.
+- **Lesson 3:** the vanilla sponge, in full, with what the batter should look like.
+- **Lesson 4:** three failures on purpose: sunk, cracked, gummy.
+- **Lesson 5:** chocolate and fruit versions of the same sponge.
+- **Lesson 6:** whipped cream in Indian heat, and what to do when it splits.
+- **Lesson 7:** levelling and a simple finish with a spoon, no turntable needed.
+- **Lesson 8:** storing, carrying and cutting.
+
 ## How do I film baking and cooking lessons?
 
 **Use two views: one above the bowl and one from the side for texture.** Batter is ready when it looks right, so the student must see it fall from the spoon.
@@ -62,6 +118,13 @@ PDF notes: add your logo and each student's name as a watermark, and choose whet
 **Send the ingredient list two days before a live class, so that students can cook along.** Keep the last 20 minutes for questions. In the recorded course, students can ask a question on the lesson, and you answer once for everyone who has the same problem.
 
 A short quiz works for baking science, such as why the cake cracked or which leavening to use. Taste and texture you judge from a photo, on WhatsApp or in class.
+
+### What goes wrong in a live cooking class
+
+- **Half the class is still chopping.** Send the list and a photo of everything laid out, two days before.
+- **Ovens finish at different times.** End the live class when the tin goes in, and collect photos later.
+- **One person asks ten questions.** Keep a fixed question time after each stage.
+- **Someone has an allergy.** List nuts, milk, gluten and egg on the course page, and ask people to tell you before the class.
 
 ## Do I need an FSSAI licence to teach baking?
 
@@ -91,6 +154,23 @@ For help with the fee itself, read [how to price an online course in India](http
 5. **Set up your academy** Start the free trial, add your brand, connect Razorpay and upload watermarked recipe PDFs.
 6. **Sell the course to workshop students first** Give them a discount code for one week.
 7. **Repeat by season** Plan one new workshop before Diwali, Christmas and the wedding months.
+
+### Words you can copy: page headline and WhatsApp message
+
+**Course page headline:** "Eggless sponge that does not sink. Bake it with me, live, this Sunday."
+
+**WhatsApp message to past customers:** "Many of you asked how I make the eggless vanilla cake. I am teaching it live on [date] at 11 am, two hours, on Zoom. You will bake along with me. You get the printed recipe and the recording. Seats are for 20 people, so that I can answer everyone. Book here: [link]."
+
+## Where should a home baker sell: own site, YouTube or a workshop marketplace?
+
+**Your own academy suits you when: you already get requests and want repeat students.** Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+| Where | Good when | What to know |
+| --- | --- | --- |
+| Your own academy | You already get requests and want repeat students | You bring the people, and you keep their names for the next workshop |
+| YouTube or Instagram | Showing the cut slice and being found | Free recipes build trust, not a steady fee |
+| An event or workshop listing | You want strangers in your city for one date | Good for a single class. The buyer belongs to the listing |
+| WhatsApp and UPI | One workshop for people you know | Works. Checking 30 payment screenshots on the day is the hard part |
 
 ## Which option fits you?
 
@@ -174,6 +254,26 @@ It depends on the recipe, your name and the length. The ₹499 on this page is a
 **Online cooking class kaise shuru karein?**
 
 Ek recipe chuniye jo log sabse zyada poochte hain, do ghante ki live workshop rakhiye, payment pehle lijiye aur saaman ki list do din pehle bhejiye. Phir usi ko record karke course banaiye.
+
+**I am a home baker with only 3,000 followers. Is that enough to sell a workshop?**
+
+It can be, if some of them already ask for recipes. A workshop needs 10 to 20 people, not thousands. Message past customers first, because they have tasted your work.
+
+**Which app is best for selling cooking classes in India?**
+
+Choose by what you sell. For live workshops, recorded courses and recipe PDFs under your own name, AllCoaching fits, from ₹6,999 a year plus 10% per sale, plus GST. For taking food orders, use an ordering app or a WhatsApp catalogue.
+
+**Should I sell a recipe e-book or a video course?**
+
+Sell the video course when texture and timing matter, as in bread and cakes. A PDF alone suits people who already cook. On AllCoaching you can put the PDF inside the course.
+
+**मैं घर से केक बनाती हूँ। बेकिंग क्लास ऑनलाइन कैसे बेचूँ?**
+
+जिस रेसिपी के बारे में लोग सबसे ज़्यादा पूछते हैं, उसकी दो घंटे की लाइव वर्कशॉप रखिए। पेमेंट पहले लीजिए और सामान की सूची दो दिन पहले भेजिए। फिर उसी को रिकॉर्ड करके कोर्स बनाइए।
+
+**Kya mujhe cooking course ke liye GST lena padega?**
+
+Ye aapki saal ki kul kamai aur state par depend karta hai. Course ki fees aur cake ki bikri dono ginti mein aati hain, isliye apne CA se ek baar poochh lijiye.
 
 ## Sources
 

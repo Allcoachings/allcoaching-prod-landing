@@ -50,7 +50,7 @@ data = {
     'good_fit': [
         'A teacher, tutor or coaching institute that wants its own branded website and app instead of teaching on someone else\'s platform',
         'An educator leaving an agency-built or white-label app because of commission, hidden charges or dependency on the builder',
-        'Exam prep (JEE, NEET, UPSC, State PSC, SSC, banking, CA), school tuition, and skill educators (languages, coding, music, yoga, trading)',
+        'Exam prep (JEE, NEET, UPSC, State PSC, SSC, banking, CA), school tuition, and skill and professional educators (languages, coding, Excel, digital marketing, design and video editing, music, singing, dance, drawing, baking, makeup and mehndi, tailoring, craft, astrology and vastu, public speaking, handwriting, yoga, trading)',
         'Someone who wants to set it up themselves the same day, without a developer or a sales call',
     ],
     'not_a_fit': [
