@@ -1,10 +1,10 @@
 # Teach Dance Online: Run Paid Batches on Your Own App
 
-> Dance teacher moving classes online? How to film steps so students can follow, handle music rights, run paid batches, set fees and choose the plan that fits you.
+> Dance teacher in India? Answers for Kathak schools, choreographers and NRI batches: what to sell first, a 6-week routine plan, camera tips and the plan that fits.
 
 Source: https://allcoaching.in/blog/teach-dance-online-own-app · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 8 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -18,12 +18,55 @@ It is not the fit if you only want to post reels, or if you rent out a studio by
 
 ## Key takeaways
 
+- **Personal answers first:** six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
 - **Where to begin:** Start with a fixed-length batch, because a clear end date is easier to buy.
 - **Product order:** six-week live batch, then step library, then event package.
 - **Correcting students:** Keep the live batch small enough to look at every student once.
 - **Music rights:** Assume a popular song needs permission when it is inside a paid recorded course.
 - **Cost:** yearly Starter is ₹6,999 a year + 10% per sale; monthly Starter is ₹3,999 a month with 0% commission; both + 18% GST.
 - **Not for you if:** you earn mainly from reels and brand deals. Better fit: Stay on Instagram and YouTube.
+
+## Tell us your dance class: six situations and what we would do
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I run a Kathak class for 45 children in Lucknow. Parents want online classes during exams and holidays. What do I set up?
+
+**Do not open a separate online school. Add an online option to the batches you already have, on AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).** If all 45 pay ₹1,200 a month through your academy, that is ₹6,48,000 a year, and a monthly plan has 0% commission.
+
+Keep the same timetable and mark attendance for both kinds of students in one place. Record the footwork lessons, tatkar and chakkar, as a step library, so a child who missed two weeks can catch up without a private class.
+
+### I am a Bollywood choreographer with 1 lakh Instagram followers. I get DMs for sangeet choreography. Can I sell it as a course?
+
+**Yes. Sell a ready sangeet routine as a package: a recorded breakdown and two live checks before the function.** One price for the whole group is easier for a family than a fee for each person. At ₹4,999 and 8 groups a month in the season, four months bring ₹1,59,968. The plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹22,996 for the year).
+
+Offer three routines only: for friends, for the couple, for parents. The parents' routine needs steps that work in heavy clothes. Teach with counts, and let the family play the song at home, because the song rights are not yours to sell.
+
+### I teach Bharatanatyam to children of Indian families in the UK, Canada and Dubai. They want certificates and their own app.
+
+**Choose Growth, because families abroad often use iPhones and Growth has your own iOS app after 30 days on the plan.** For 35 students at ₹3,500 a month, fees are ₹14,70,000 a year, and the plan is AllCoaching monthly Growth (₹5,999 a month with 0% commission, ₹71,988 for the year).
+
+Make a batch for each time zone. Your academy can issue a course completion certificate, which is not the same as a graded exam from a dance board. If parents want the graded exam, tell them which board you prepare for and that the board examines the child.
+
+### I have a fitness dance class of 60 women in my society and nearby. Should it be live or recorded?
+
+**Live in the morning, recorded for the rest of the day, in one monthly membership.** At ₹800 a month, 60 members pay ₹5,76,000 a year. The plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+YouTube Live is enough for this class, because you do not correct each person. Keep Zoom for a small beginners' group. Ask new members about injuries before they jump, and tell them to see a doctor if they have pain.
+
+### I teach dance at a school and want a side income on weekends. I have no followers.
+
+**Start with 10 students you can reach by phone, for one weekend batch of six weeks.** At ₹1,500 each it is ₹15,000 for a batch. Use the 7-day free trial to build the page, and pay for AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹14,499 for the year) only when the first batch is ready to start.
+
+Read your school contract before you teach its students privately. Ask the first ten parents for one short review, and use that instead of an advertisement.
+
+### We are a studio with four instructors in Bengaluru: hip hop, contemporary, salsa and kids. Can we run everything from one app?
+
+**Yes. Take a plan with five logins, so that you and four instructors each have your own.** That is Growth. With 120 online students at ₹1,000 a month, fees are ₹14,40,000 a year, and the choice is AllCoaching monthly Growth (₹5,999 a month with 0% commission, ₹71,988 for the year).
+
+One course for each style, one batch for each slot. Instructors get the Editor role: they can add lessons, and they cannot see your billing. Slot booking for the studio floor stays in the tool you use now.
+
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=music&from=offline&students=45&fee=14400). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [selling from an Instagram page](https://allcoaching.in/answers/instagram-educator-sell-course-own-website) and [offline batches and attendance](https://allcoaching.in/answers/offline-coaching-batches-attendance-software).
 
 ## Do people search for online dance classes?
 
@@ -45,6 +88,19 @@ Keep a kids' batch and an adult batch separate from the first day. They learn at
 
 A batch timetable: subject, days, time and teacher, with its live classes. Studio preview · sample data.
 
+### A six-week beginner routine, class by class
+
+For adults who have never danced, one style, one song at home. Two classes a week.
+
+- **Week 1:** posture, weight change, the first eight counts. No music in class one.
+- **Week 2:** two more sets of eight. Add music at the end, at a slow speed.
+- **Week 3:** arms and direction. This is where most beginners get confused, so teach feet and arms in separate lessons.
+- **Week 4:** joining the four sets. Students send one short clip on WhatsApp if they are comfortable.
+- **Week 5:** expression and energy. The steps do not change this week.
+- **Week 6:** full routine, twice, and a group recording for those who agree to it.
+
+Record a five-minute recap after each class. Students can repeat it at home without sitting through the waiting in a class recording.
+
 ## How should I film dance steps for students?
 
 **Show every step three ways: from the front, from behind and slowly with counts.** A student copying a front view has to swap left and right in their head. The back view removes that problem.
@@ -61,6 +117,13 @@ What students see in your app: your academy home, the lesson player and their li
 **Keep the live batch small enough to look at every student once.** Split the class: teach the step for ten minutes, then watch two or three students at a time while the others practise.
 
 AllCoaching does not collect or mark practice videos. Ask for a short clip on WhatsApp before the next class, and use attendance to see who is falling behind. Some students will not want to send a video, especially minors, so let parents decide.
+
+### Common problems in online dance batches
+
+- **Everyone is half a beat behind on Zoom.** That is the internet, not the students. Judge steps, not timing, or ask them to dance to music playing in their own room.
+- **You cannot see feet.** Show one photo of the right phone position before class one.
+- **Strong students are bored.** Give them the next set in the step library, not a separate class.
+- **A flat with people living below.** Offer a version of every step without jumps.
 
 ## Can I use popular songs in my dance classes?
 
@@ -90,6 +153,23 @@ For help with the fee itself, read [how to price an online course in India](http
 5. **Create the batch** Set days and time, connect Zoom, and limit the batch size.
 6. **Share a free lesson** Open one step as a free demo, and link to it from your Instagram bio.
 7. **Offer the next level** In week five, open the next batch to current students first.
+
+### Words you can copy: page headline and WhatsApp message
+
+**Course page headline:** "Dance at your sister's sangeet in three weeks, even if you have never learnt."
+
+**WhatsApp message to parents:** "Hello, this is [name] from the dance class. We are opening a weekend online batch for ages 7 to 10 from [date], Saturday and Sunday at 11 am, six weeks, one full routine. You can see how I teach in this free lesson: [link]. Children need a clear space of about six feet and a phone kept at waist height."
+
+## Own app, Instagram, or a class marketplace: where should a dance teacher sell?
+
+**Your own academy suits you when: you already get enquiries and want batches, recordings and fees together.** Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+| Where | Good when | What to know |
+| --- | --- | --- |
+| Your own academy | You already get enquiries and want batches, recordings and fees together | You do the marketing, and the student list is yours |
+| Instagram and YouTube | Showing your style and getting the first enquiry | You do not own the audience, and a DM is a poor place to track 40 payments |
+| Fitness or class-booking apps | You want walk-ins for a studio near you | They sell a slot, not a course that you own |
+| Zoom link and UPI | One batch of friends and neighbours | Fine for the start. Recordings and renewals become manual work |
 
 ## Which option fits you?
 
@@ -173,6 +253,26 @@ Ek style aur ek level chuniye, chhe hafte ka batch banaiye, aur har step aage se
 **Do online dance students get a certificate?**
 
 You can give a course completion certificate in your academy's name. It is proof of completion, not a degree or a government certificate.
+
+**I am a dance teacher with no followers. How do I get my first online students?**
+
+Call or message the parents and past students you already know, offer one six-week batch with a clear routine, and let them watch one free lesson. Ten known families are a better start than an advertisement. AllCoaching gives you the page and the payment; it does not bring students.
+
+**Can I teach dance to students in the USA or UK from India?**
+
+Yes. Make a batch for their time zone and run it live, with recordings for missed classes. Check with Razorpay that international cards work on your account. If they need an iPhone app, choose Growth or Pro, where it comes after 30 days on the plan.
+
+**Is it better to charge monthly or for the whole batch?**
+
+Charge for the whole batch when it ends with one routine. Charge monthly when the class never ends, such as Kathak training or fitness dance.
+
+**मैं डांस टीचर हूँ। अपना खुद का ऐप कैसे बनाऊँ?**
+
+AllCoaching पर अपना नाम और लोगो डालिए, पहला बैच बनाइए, अपना Razorpay जोड़िए और Android ऐप अपने Google Play खाते पर डालिए। डेवलपर की ज़रूरत नहीं है। 7 दिन का फ्री ट्रायल है। उसके बाद yearly Starter ₹6,999 साल और हर बिक्री पर 10% है, GST अलग।
+
+**Kathak ya Bharatanatyam online sikhana possible hai?**
+
+Haan, basic footwork, hastak aur theory online achhe se ho jaati hai. Batch chhota rakhiye, camera mein pair dikhne chahiye, aur mahine mein ek baar offline class ho sake to rakhiye.
 
 ## Sources
 

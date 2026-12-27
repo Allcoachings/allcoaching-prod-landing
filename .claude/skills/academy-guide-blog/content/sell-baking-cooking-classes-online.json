@@ -3,8 +3,8 @@
  "dir": "blog",
  "lang": "en-IN",
  "title": "Sell Baking and Cooking Classes Online: Home Baker's Plan",
- "description": "Home baker or chef who wants to teach? How to film recipes, sell workshops and recorded courses, what FSSAI covers, what to charge and which plan fits you.",
- "og_description": "Home baker or chef who wants to teach? How to film recipes, sell workshops and recorded courses, what FSSAI covers, what to charge and which plan fits you.",
+ "description": "Home baker or cook who wants to teach? Six real-life situations answered, an 8-lesson cake course plan, FSSAI basics, launch message and the plan that fits you.",
+ "og_description": "Home baker or cook who wants to teach? Six real-life situations answered, an 8-lesson cake course plan, FSSAI basics, launch message and the plan that fits you.",
  "keywords": [
   "sell baking classes online",
   "online cooking classes own app",
@@ -12,7 +12,11 @@
   "home baker sell course online",
   "how to teach baking online",
   "online baking workshop platform india",
-  "recipe course website"
+  "recipe course website",
+  "how to start baking classes from home online",
+  "sell eggless cake course",
+  "cooking course for indians abroad",
+  "best app to sell cooking classes india"
  ],
  "h1": "I Am a Home Baker. How Do I Sell Baking and Cooking Classes Online? <em>Workshops, recipes, licence and the right plan</em>",
  "dek": "You already get messages asking for the recipe. Here is how to turn that into a paid workshop, then a course, without confusing it with your cake orders.",
@@ -29,6 +33,7 @@
   "It is not for taking cake orders or delivery. Keep those on WhatsApp or an ordering app."
  ],
  "takeaways": [
+  "<strong>Personal answers first:</strong> six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.",
   "<strong>Where to begin:</strong> A paid live workshop. It tests demand in one evening, and the questions become your course outline.",
   "<strong>Product order:</strong> live workshop, then recorded course, then professional batch.",
   "<strong>Practice and questions:</strong> Send the ingredient list two days before a live class, so that students can cook along.",
@@ -37,6 +42,12 @@
   "<strong>Not for you if:</strong> you want to take cake orders. Better fit: An ordering app or WhatsApp catalogue."
  ],
  "sections": [
+  {
+   "id": "your-situation",
+   "h2": "What kind of baker or cook are you? Six situations answered",
+   "toc": "Your situation",
+   "html": "\n<p>Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.</p>\n<h3>I bake eggless cakes from home in Indore and get 5 or 6 messages a week asking me to teach. How do I start?</h3>\n<p><strong>Take the recipe asked for most often and run one paid workshop on Zoom, two weeks from now.</strong> With 20 people at ₹499 it brings ₹9,980. If you do this every month, the year is ₹1,19,760, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,975 for the year).</p><p>Reply to the next five messages with the date and a link, not with free tips. Keep Saturday free of cake orders for the first workshop. Baking for a client and teaching at the same hour goes badly.</p>\n<h3>I am a trained pastry chef. I want to teach people who will open their own cake business. What should I charge and how?</h3>\n<p><strong>Sell a four-week professional batch to a small group, and price it as business training, not as a recipe class.</strong> For example, 12 people at ₹9,999, four times a year, is ₹4,79,952. The plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).</p><p>Your students are paying for costing, shelf life, packing and what to say to a customer who wants a discount. Give a costing sheet in week one. Do not promise orders or income, and put your own training on the page so they can judge it.</p>\n<h3>I cook regional food, Bengali and Assamese. My audience is Indians abroad who miss it. Will a course work?</h3>\n<p><strong>Yes, with a recorded course, because time zones make live cooking hard.</strong> Teach ten dishes and give a substitute for each ingredient that is hard to buy abroad. At ₹1,999 and 15 sales a month, the year is ₹3,59,820, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹39,986 for the year).</p><p>If most of your buyers use iPhones, compare Growth, which has your own iOS app after 30 days. Ask Razorpay about international cards on your account before the launch.</p>\n<h3>I have a YouTube cooking channel with 80,000 subscribers. Ads pay very little. What can I sell?</h3>\n<p><strong>Sell a plan, not more recipes: a four-week tiffin course with menus, shopping lists and what to prepare on Sunday.</strong> Free recipes are everywhere. Knowing what to cook on Thursday is not. At ₹799 and 40 sales a month, the year is ₹3,83,520, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹41,763 for the year).</p><p>Put the course link first in the description of your ten most-watched videos. Those videos still bring people, months after you made them.</p>\n<h3>I only teach hands-on classes in my kitchen in Delhi, 6 people at a time. Do I need this?</h3>\n<p><strong>No, not for the kitchen class. A payment link and a WhatsApp list are enough for six people.</strong></p><p>It becomes useful when someone outside Delhi asks, or when you want to send people the theory before they come. A one-hour recorded lesson on oven, tins and measuring would leave your kitchen time for baking.</p>\n<h3>My mother cooks wonderfully but speaks only Hindi. Can we make a course together?</h3>\n<p><strong>Yes. She cooks and talks in Hindi; you film, write the recipe PDF and handle the page.</strong> Begin with five pickles or five winter sweets. At ₹499 and 15 sales a month the year is ₹89,820, and AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹15,981 for the year) is the plan. Starter has three logins, so each of you can have one.</p><p>Do not make her perform. The way she says \"itna namak\" and shows it in her palm is why people will buy. Weigh that palm once and write the grams in the PDF.</p>\n<p><strong>Not on the list?</strong> Put your own students and fee into <a href=\"/my-plan?teach=other&amp;from=instagram&amp;students=240&amp;fee=499\">the AllCoaching plan page</a>. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered <a href=\"/answers/instagram-followers-low-course-sales\">followers who do not buy</a> and <a href=\"/blog/how-housewives-can-start-teaching-online-india\">starting from home</a>.</p>\n"
+  },
   {
    "id": "demand",
    "h2": "How many people want to learn baking and cooking online?",
@@ -47,7 +58,7 @@
    "id": "first-course",
    "h2": "What should a home baker sell first?",
    "toc": "What to sell first",
-   "html": "\n<p><strong>A paid live workshop. It tests demand in one evening, and the questions become your course outline.</strong></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Product</th><th>What it covers</th><th>Format</th><th>How to price it</th></tr></thead>\n<tbody>\n<tr><td>Live workshop</td><td>One recipe, start to finish</td><td>Two hours on Zoom, with questions</td><td>Small one-time price</td></tr>\n<tr><td>Recorded course</td><td>8 to 10 recipes around one skill, such as eggless cakes</td><td>Videos and printable recipes</td><td>One-time price</td></tr>\n<tr><td>Professional batch</td><td>Pricing, packing and tiers for people starting a cake business</td><td>Four weeks, live</td><td>Higher price</td></tr>\n</tbody>\n<caption>A suggested order. Change it to match your own students.</caption>\n</table>\n</div>\n<p>The professional batch usually has fewer buyers and a higher price. Offer it only after you have run the business side yourself.</p>\n{{fig:_library/new-live|AllCoaching studio new live class form: title, when it streams, and the choice of YouTube, the AllCoaching classroom or Zoom|Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch. Studio preview · sample data.}}\n"
+   "html": "\n<p><strong>A paid live workshop. It tests demand in one evening, and the questions become your course outline.</strong></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Product</th><th>What it covers</th><th>Format</th><th>How to price it</th></tr></thead>\n<tbody>\n<tr><td>Live workshop</td><td>One recipe, start to finish</td><td>Two hours on Zoom, with questions</td><td>Small one-time price</td></tr>\n<tr><td>Recorded course</td><td>8 to 10 recipes around one skill, such as eggless cakes</td><td>Videos and printable recipes</td><td>One-time price</td></tr>\n<tr><td>Professional batch</td><td>Pricing, packing and tiers for people starting a cake business</td><td>Four weeks, live</td><td>Higher price</td></tr>\n</tbody>\n<caption>A suggested order. Change it to match your own students.</caption>\n</table>\n</div>\n<p>The professional batch usually has fewer buyers and a higher price. Offer it only after you have run the business side yourself.</p>\n{{fig:_library/new-live|AllCoaching studio new live class form: title, when it streams, and the choice of YouTube, the AllCoaching classroom or Zoom|Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch. Studio preview · sample data.}}\n<h3>An eight-lesson eggless cake course, lesson by lesson</h3>\n<p>One base, then small changes. A student who finishes can bake four different cakes.</p><ul><li><strong>Lesson 1:</strong> your oven. Finding the hot side with slices of bread.</li><li><strong>Lesson 2:</strong> measuring in grams and in cups, and why the two differ.</li><li><strong>Lesson 3:</strong> the vanilla sponge, in full, with what the batter should look like.</li><li><strong>Lesson 4:</strong> three failures on purpose: sunk, cracked, gummy.</li><li><strong>Lesson 5:</strong> chocolate and fruit versions of the same sponge.</li><li><strong>Lesson 6:</strong> whipped cream in Indian heat, and what to do when it splits.</li><li><strong>Lesson 7:</strong> levelling and a simple finish with a spoon, no turntable needed.</li><li><strong>Lesson 8:</strong> storing, carrying and cutting.</li></ul>\n"
   },
   {
    "id": "teaching",
@@ -59,7 +70,7 @@
    "id": "practice",
    "h2": "How do students practise and ask questions?",
    "toc": "Practice and questions",
-   "html": "\n<p><strong>Send the ingredient list two days before a live class, so that students can cook along.</strong> Keep the last 20 minutes for questions. In the recorded course, students can ask a question on the lesson, and you answer once for everyone who has the same problem.</p><p>A short quiz works for baking science, such as why the cake cracked or which leavening to use. Taste and texture you judge from a photo, on WhatsApp or in class.</p>\n"
+   "html": "\n<p><strong>Send the ingredient list two days before a live class, so that students can cook along.</strong> Keep the last 20 minutes for questions. In the recorded course, students can ask a question on the lesson, and you answer once for everyone who has the same problem.</p><p>A short quiz works for baking science, such as why the cake cracked or which leavening to use. Taste and texture you judge from a photo, on WhatsApp or in class.</p>\n<h3>What goes wrong in a live cooking class</h3>\n<ul><li><strong>Half the class is still chopping.</strong> Send the list and a photo of everything laid out, two days before.</li><li><strong>Ovens finish at different times.</strong> End the live class when the tin goes in, and collect photos later.</li><li><strong>One person asks ten questions.</strong> Keep a fixed question time after each stage.</li><li><strong>Someone has an allergy.</strong> List nuts, milk, gluten and egg on the course page, and ask people to tell you before the class.</li></ul>\n"
   },
   {
    "id": "rules",
@@ -77,7 +88,13 @@
    "id": "steps",
    "h2": "How to start: seven steps",
    "toc": "Seven steps",
-   "html": "\n<p><strong>Launch small, learn from the first group, then record more.</strong></p>\n{{steps}}\n"
+   "html": "\n<p><strong>Launch small, learn from the first group, then record more.</strong></p>\n{{steps}}\n<h3>Words you can copy: page headline and WhatsApp message</h3>\n<p><strong>Course page headline:</strong> \"Eggless sponge that does not sink. Bake it with me, live, this Sunday.\"</p><p><strong>WhatsApp message to past customers:</strong> \"Many of you asked how I make the eggless vanilla cake. I am teaching it live on [date] at 11 am, two hours, on Zoom. You will bake along with me. You get the printed recipe and the recording. Seats are for 20 people, so that I can answer everyone. Book here: [link].\"</p>\n"
+  },
+  {
+   "id": "where-to-sell",
+   "h2": "Where should a home baker sell: own site, YouTube or a workshop marketplace?",
+   "toc": "Where to sell",
+   "html": "\n<p><strong>Your own academy suits you when: you already get requests and want repeat students.</strong> Two of these can work side by side: one place to be seen, one place to teach and be paid.</p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Where</th><th>Good when</th><th>What to know</th></tr></thead>\n<tbody>\n<tr><td>Your own academy</td><td>You already get requests and want repeat students</td><td>You bring the people, and you keep their names for the next workshop</td></tr>\n<tr><td>YouTube or Instagram</td><td>Showing the cut slice and being found</td><td>Free recipes build trust, not a steady fee</td></tr>\n<tr><td>An event or workshop listing</td><td>You want strangers in your city for one date</td><td>Good for a single class. The buyer belongs to the listing</td></tr>\n<tr><td>WhatsApp and UPI</td><td>One workshop for people you know</td><td>Works. Checking 30 payment screenshots on the day is the hard part</td></tr>\n</tbody>\n</table>\n</div>\n"
   },
   {
    "id": "which-fits",
@@ -147,6 +164,26 @@
   [
    "Online cooking class kaise shuru karein?",
    "Ek recipe chuniye jo log sabse zyada poochte hain, do ghante ki live workshop rakhiye, payment pehle lijiye aur saaman ki list do din pehle bhejiye. Phir usi ko record karke course banaiye."
+  ],
+  [
+   "I am a home baker with only 3,000 followers. Is that enough to sell a workshop?",
+   "It can be, if some of them already ask for recipes. A workshop needs 10 to 20 people, not thousands. Message past customers first, because they have tasted your work."
+  ],
+  [
+   "Which app is best for selling cooking classes in India?",
+   "Choose by what you sell. For live workshops, recorded courses and recipe PDFs under your own name, AllCoaching fits, from ₹6,999 a year plus 10% per sale, plus GST. For taking food orders, use an ordering app or a WhatsApp catalogue."
+  ],
+  [
+   "Should I sell a recipe e-book or a video course?",
+   "Sell the video course when texture and timing matter, as in bread and cakes. A PDF alone suits people who already cook. On AllCoaching you can put the PDF inside the course."
+  ],
+  [
+   "मैं घर से केक बनाती हूँ। बेकिंग क्लास ऑनलाइन कैसे बेचूँ?",
+   "जिस रेसिपी के बारे में लोग सबसे ज़्यादा पूछते हैं, उसकी दो घंटे की लाइव वर्कशॉप रखिए। पेमेंट पहले लीजिए और सामान की सूची दो दिन पहले भेजिए। फिर उसी को रिकॉर्ड करके कोर्स बनाइए।"
+  ],
+  [
+   "Kya mujhe cooking course ke liye GST lena padega?",
+   "Ye aapki saal ki kul kamai aur state par depend karta hai. Course ki fees aur cake ki bikri dono ginti mein aati hain, isliye apne CA se ek baar poochh lijiye."
   ]
  ],
  "glossary": [

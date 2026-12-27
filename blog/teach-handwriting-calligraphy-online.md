@@ -1,10 +1,10 @@
 # Teach Handwriting or Calligraphy Online: Batches and Fees
 
-> Handwriting or calligraphy teacher? Plan a 30-day batch, print practice sheets, set the camera for kids, show parents progress and choose the plan that fits.
+> Handwriting or calligraphy teacher? Six situations answered: home batches, Hindi script, board exam speed, a 30-day sheet plan and the plan that fits your fees.
 
 Source: https://allcoaching.in/blog/teach-handwriting-calligraphy-online · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 8 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -18,12 +18,55 @@ If you teach five children in your building, a printed workbook and UPI are enou
 
 ## Key takeaways
 
+- **Personal answers first:** six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
 - **Where to begin:** A 30-day batch with a fixed start date. The date brings parents to a decision, and the length matches the habit.
 - **Product order:** 30-day handwriting batch, then cursive follow-up, then calligraphy course.
 - **Daily practice:** Ask for one photo a week, not one a day.
 - **Promises to parents:** Promise clearer, more even writing with daily practice. Do not promise marks.
 - **Cost:** yearly Starter is ₹6,999 a year + 10% per sale; monthly Starter is ₹3,999 a month with 0% commission; both + 18% GST.
 - **Not for you if:** you teach a few children nearby. Better fit: A printed workbook and UPI.
+
+## Six handwriting and calligraphy teachers, six plans
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I teach handwriting to 35 children in Kanpur in two batches at ₹600 a month. Schools ask me to come too. How do I grow without opening a second centre?
+
+**Open one online 30-day batch beside the two offline ones, and use it for children who live far from you.** With 20 children at ₹999, ten times a year, fees are ₹1,99,800, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹26,979 for the year).
+
+For schools, offer a short teachers' session and a printed sheet set, billed to the school. Put the school's children in their own batch, so that attendance is separate.
+
+### My child's classmates' parents keep asking me to teach them. I am a mother with neat handwriting, not a trained teacher. Can I?
+
+**You can, for basic neatness, if you say who you are and start small.** Teach five children for one month at a low fee, and compare their first and last page.
+
+You do not need a platform for five children. When 15 or more families ask, AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹16,587 for the year) suits you: 15 children at ₹799, eight months a year, is ₹95,880. Learn stroke order and grip from a good source before the first class.
+
+### I am a calligrapher. I do wedding cards. Adults want to learn modern calligraphy as a hobby.
+
+**Sell a recorded brush-pen course that ends in one finished greeting card.** At ₹1,299 and 15 sales a month, the year is ₹2,33,820, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹30,381 for the year).
+
+Hobby learners want a pleasant evening, not homework. Keep each lesson to one letter family, and give the practice sheets as downloads. Launch it before Diwali or the wedding season, when people want to write by hand.
+
+### Parents of Class 10 students want faster writing for board exams. Can I run a course just for speed?
+
+**Yes, as a 21-day batch before the exams, and call it speed and legibility.** With 40 students at ₹1,199 and three batches a year, fees are ₹1,43,880, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹21,387 for the year).
+
+Measure words per minute on day one, and again every week, with the same kind of passage. Do not promise marks. Tell the parents what changes: spacing, letter height and a pen grip that does not tire the hand.
+
+### I teach Hindi and Marathi handwriting, not English. Most online classes are only English. Is that a problem?
+
+**No, it is your advantage. Say "Hindi handwriting" in the course title, because parents search for the script.** With 25 children at ₹799 and ten batches a year, fees are ₹1,99,750, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹26,974 for the year).
+
+Teach the headline, the matras and the joined letters as three separate weeks. These are the places where Hindi writing becomes hard to read. If you teach two scripts, make two courses.
+
+### I want to train other teachers in my handwriting method and let them run batches under my name.
+
+**Start with a teachers' course, and do not call it a franchise until a lawyer has written the agreement.** With 12 teachers at ₹15,000 and two batches a year, fees are ₹3,60,000, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹39,999 for the year).
+
+On one academy, teachers can have logins, up to 7 on Pro, you included. The platform does not divide income between you and them, so your agreement has to say who collects the fee.
+
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=offline&students=200&fee=999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [abacus and Vedic maths teachers](https://allcoaching.in/answers/abacus-vedic-maths-teacher-own-app) and [collecting monthly fees with reminders](https://allcoaching.in/answers/collect-coaching-fees-online-with-reminders).
 
 ## Do parents look for online handwriting classes?
 
@@ -45,6 +88,18 @@ Group children by class, not by quality. A Class 2 child and a Class 8 child nee
 
 Batches with attendance: present, late or absent, marked from time in the live class or by hand. Studio preview · sample data.
 
+### A 30-day handwriting batch, week by week
+
+One sheet a day, ten to fifteen minutes. Sundays are free.
+
+- **Days 1 to 3:** the day-one sample, posture, paper angle and grip.
+- **Days 4 to 9:** lines and curves, then letters that begin with the same stroke, together.
+- **Days 10 to 15:** letter height. Three kinds only: tall, small and hanging.
+- **Days 16 to 20:** spacing. One finger between words at first, then by eye.
+- **Days 21 to 25:** full sentences, copied slowly.
+- **Days 26 to 29:** the same sentences, a little faster each day.
+- **Day 30:** the four lines from day one, written again.
+
 ## How do I set up the camera for handwriting?
 
 **You need two views: your page from above, and the child's hand from the side.** The page shows the letter. The side view shows the grip, and grip is where many problems begin.
@@ -62,6 +117,13 @@ PDF notes: add your logo and each student's name as a watermark, and choose whet
 **Ask for one photo a week, not one a day.** Daily photos from twenty children become your second job. AllCoaching does not collect or mark sheets, so parents send the weekly page on WhatsApp.
 
 On day one, ask each child to write the same four lines. On day thirty, ask for those lines again. Put the two photos side by side and send them to the parent. That picture is also your strongest reason for the next batch. Attendance shows which children need a call.
+
+### Problems with children's handwriting batches
+
+- **The sheet is done in two minutes.** Give fewer letters, and ask the child to circle the best one.
+- **The grip is right in class and wrong at school.** Send the grip photo to the parent, to put on the study table.
+- **The parent writes the sheet.** It happens. Ask for a ten-second video in place of a photo.
+- **The child cries.** Stop for the day. Handwriting that becomes a punishment does not improve.
 
 ## What should I promise parents?
 
@@ -91,6 +153,23 @@ For help with the fee itself, read [how to price an online course in India](http
 5. **Send the camera photo to parents** Before the first class, with a tools list.
 6. **Collect the day-one sample** The same four lines from every child.
 7. **Show the change on day thirty** Then open admissions for the cursive batch.
+
+### Words you can copy: page headline and message to parents
+
+**Course page headline:** "Thirty days, one sheet a day. Compare your child's first page with the last."
+
+**WhatsApp message to parents:** "Hello. My next 30-day handwriting batch begins on [date] for Classes 3 to 5. One sheet a day, about 15 minutes, and live correction on Tuesday and Friday at 5 pm. You will get two photos at the end: day one and day thirty. I do not promise marks. I do promise to look at every child's grip. Free first lesson: [link]."
+
+## Workbook, home class or own app: what does a handwriting teacher need?
+
+**Your own academy suits you when: batches of 15 or more, parents in other cities, or sheets you want to protect.** Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+| Where | Good when | What to know |
+| --- | --- | --- |
+| Your own academy | Batches of 15 or more, parents in other cities, or sheets you want to protect | Lessons, sheets, attendance and fees in one place. You bring the parents |
+| Home class | Young children who need a hand on theirs | The best start for ages 4 to 6 |
+| A printed workbook | Parents who will sit with the child | Low effort for you, and nobody corrects the grip |
+| WhatsApp group | A single batch of friends' children | Fine until sheets, photos and fees mix in one chat |
 
 ## Which option fits you?
 
@@ -174,6 +253,26 @@ Yes. Allow download for the sheets so that parents can print them, and keep your
 **What is the right batch size for children?**
 
 About 10 to 15 is a practical range for one teacher, so that each child is seen in a class. Use smaller groups for the youngest.
+
+**Which online platform should I use for handwriting classes for kids?**
+
+For one batch of known families, WhatsApp and UPI are enough. For several batches, printable sheets and attendance under your own name, AllCoaching fits, from ₹6,999 a year plus 10% per sale, plus GST. It does not score handwriting automatically.
+
+**How long does it take to improve a child's handwriting?**
+
+Many teachers use a 30-day cycle because it is long enough to build a daily habit. How much changes depends on age, grip and practice, so compare samples and do not promise a date.
+
+**Can I teach Hindi handwriting online?**
+
+Yes. Make a separate course for the script, with sheets for the headline, matras and joined letters. Put the word Hindi in the title so that parents can find it.
+
+**मेरे पास 20 बच्चे हैं जिनकी लिखावट सुधारनी है। ऑनलाइन बैच कैसे चलाऊँ?**
+
+10-10 बच्चों के दो बैच बनाइए। रोज़ एक शीट और एक छोटा वीडियो दीजिए, हफ्ते में दो लाइव क्लास रखिए। पहले दिन और तीसवें दिन एक जैसी चार लाइनें लिखवाइए और दोनों फोटो माता-पिता को भेजिए।
+
+**Calligraphy course me kaun sa pen bataun?**
+
+Beginner ke liye ek hi brush pen aur chikna kaagaz bataiye. Zyada saaman ki list dekhkar log shuru nahi karte. Doosre pen aakhri lesson mein dikhaiye.
 
 ## Sources
 

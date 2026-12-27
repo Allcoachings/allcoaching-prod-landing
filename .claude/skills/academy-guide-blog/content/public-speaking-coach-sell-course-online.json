@@ -3,15 +3,19 @@
  "dir": "blog",
  "lang": "en-IN",
  "title": "Public Speaking Coach: Sell Your Course and Batches Online",
- "description": "Public speaking or personality development trainer? Build speaking time into batches, give feedback, train companies, avoid job claims and choose the right plan.",
- "og_description": "Public speaking or personality development trainer? Build speaking time into batches, give feedback, train companies, avoid job claims and choose the right plan.",
+ "description": "Public speaking or interview coach? Six situations answered, from kids batches to ex-HR trainers: what to sell first, six weekly speeches and the plan that fits.",
+ "og_description": "Public speaking or interview coach? Six situations answered, from kids batches to ex-HR trainers: what to sell first, six weekly speeches and the plan that fits.",
  "keywords": [
   "sell public speaking course",
   "how to teach public speaking online",
   "personality development course platform",
   "communication skills trainer own website",
   "online public speaking classes for kids platform",
-  "corporate soft skills training platform india"
+  "corporate soft skills training platform india",
+  "public speaking classes for kids online own app",
+  "interview coaching batch platform",
+  "personality development course sell online",
+  "corporate communication trainer platform"
  ],
  "h1": "I Coach Public Speaking. How Do I Sell My Course Online? <em>Speaking time, feedback, company batches and the right plan</em>",
  "dek": "Nobody learns to speak by watching. The hard part of selling this skill online is giving every student time on stage. Here is a batch plan that does it, and what it costs.",
@@ -28,6 +32,7 @@
   "It is not the fit if you coach one executive at a time. A calendar and an invoice do that job."
  ],
  "takeaways": [
+  "<strong>Personal answers first:</strong> six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.",
   "<strong>Where to begin:</strong> A six-week batch of ten people that ends with a recorded speech.",
   "<strong>Product order:</strong> six-week batch, then interview sprint, then company batch.",
   "<strong>Giving feedback:</strong> One thing to keep, one thing to change.",
@@ -36,6 +41,12 @@
   "<strong>Not for you if:</strong> you coach one person at a time. Better fit: A calendar and invoices."
  ],
  "sections": [
+  {
+   "id": "your-situation",
+   "h2": "Six speaking coaches and the setup that suits each",
+   "toc": "Your situation",
+   "html": "\n<p>Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.</p>\n<h3>I left a corporate job in HR and want to coach freshers for interviews. I have no website and no brand. What do I do first?</h3>\n<p><strong>Run a one-week interview sprint for 10 students from one college, before you build anything bigger.</strong> At ₹999 it is ₹9,990 for a week. Twelve sprints in a year are ₹1,19,880, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,987 for the year).</p><p>You have interviewed people for a living, so lead with that. Offer the college's placement cell a free 45-minute talk, and open the paid sprint to those who stay for questions. Do not promise a job or a selection.</p>\n<h3>I train children aged 8 to 14 for school debates and annual day speeches. Parents pay ₹1,500 a month. I have 40 children.</h3>\n<p><strong>Take AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year). Yearly fees are ₹7,20,000, and at this size a plan without commission costs less.</strong> Keep 8 children in a batch and group them by age.</p><p>Record each child's first speech only with the parent's written permission, and send it to that parent alone. A parent who hears month one and month four side by side does not ask what the fee is for.</p>\n<h3>I coach senior managers one to one at ₹8,000 a session. Should I have a course?</h3>\n<p><strong>Keep the coaching outside the platform and add one recorded course for the people who cannot pay ₹8,000.</strong> For example, \"Presenting numbers to a leadership team\", at ₹4,999. With 5 sales a month the year is ₹2,99,940, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹35,494 for the year).</p><p>A manager who has watched your course arrives at the first session with better questions. Do not put private client stories in the course, even without names, if a colleague could recognise them.</p>\n<h3>I teach spoken English and personality development together in Bhopal, in Hindi medium. 80 students offline.</h3>\n<p><strong>Sell them as two steps: English first, speaking in public second.</strong> A student who is still searching for words is not ready to work on pauses. If 30 of the 80 take an online evening batch at ₹800 a month, the year is ₹2,88,000, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹34,599 for the year).</p><p>Explain in Hindi and let them speak in English. For the English part, our <a href=\"/answers/spoken-english-trainer-batches-platform\">answer for spoken English trainers</a> has the batch details.</p>\n<h3>I am a Toastmaster and give good speeches. People in my club want paid coaching from me. Is a small batch enough to begin?</h3>\n<p><strong>Yes. Eight people, six weeks, one speech.</strong> At ₹2,500 each the batch is ₹20,000. Four batches a year are ₹80,000, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹14,999 for the year).</p><p>Check your club's rules about selling to members and about using its name, and keep your course clearly your own. What you add over a club is a fixed teacher, a fixed path and feedback every week.</p>\n<h3>Companies ask me for a two-day presentation workshop for 25 people. How do I use a platform for that?</h3>\n<p><strong>Use it before and after the workshop, not in place of it.</strong> Send three short lessons and a quiz a week before. Afterwards, keep the recordings and one live follow-up open for 30 days, in a private batch.</p><p>If companies pay your invoice directly, choose the plan by your public sales. At ₹1,50,000 of public sales a year, that is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹21,999 for the year). You can export attendance as a CSV for the HR team.</p>\n<p><strong>Not on the list?</strong> Put your own students and fee into <a href=\"/my-plan?teach=language&amp;from=new&amp;students=120&amp;fee=999\">the AllCoaching plan page</a>. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered <a href=\"/answers/spoken-english-trainer-batches-platform\">spoken English trainers</a> and <a href=\"/answers/two-partner-coaching-team-logins\">two partners with separate logins</a>.</p>\n"
+  },
   {
    "id": "demand",
    "h2": "Is there demand for online speaking courses?",
@@ -46,7 +57,7 @@
    "id": "first-course",
    "h2": "What should a speaking coach sell first?",
    "toc": "What to sell first",
-   "html": "\n<p><strong>A six-week batch of ten people that ends with a recorded speech.</strong></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Product</th><th>What it covers</th><th>Format</th><th>How to price it</th></tr></thead>\n<tbody>\n<tr><td>Six-week batch</td><td>One speech built week by week</td><td>Live, 8 to 10 people</td><td>One price for the batch</td></tr>\n<tr><td>Interview sprint</td><td>Introduction, common questions, mock rounds</td><td>Live, one week</td><td>Small one-time price</td></tr>\n<tr><td>Company batch</td><td>Presentations with the team's own slides</td><td>Private batch, their schedule</td><td>Quote per batch</td></tr>\n</tbody>\n<caption>A suggested order. Change it to match your own students.</caption>\n</table>\n</div>\n<p>Do not begin with a recorded-only course. Without an audience the student never faces the fear they came to you with.</p>\n{{fig:_library/timetable|AllCoaching studio create batch timetable: subject, days, time, length and teacher, with live classes on the batch|A batch timetable: subject, days, time and teacher, with its live classes. Studio preview · sample data.}}\n"
+   "html": "\n<p><strong>A six-week batch of ten people that ends with a recorded speech.</strong></p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Product</th><th>What it covers</th><th>Format</th><th>How to price it</th></tr></thead>\n<tbody>\n<tr><td>Six-week batch</td><td>One speech built week by week</td><td>Live, 8 to 10 people</td><td>One price for the batch</td></tr>\n<tr><td>Interview sprint</td><td>Introduction, common questions, mock rounds</td><td>Live, one week</td><td>Small one-time price</td></tr>\n<tr><td>Company batch</td><td>Presentations with the team's own slides</td><td>Private batch, their schedule</td><td>Quote per batch</td></tr>\n</tbody>\n<caption>A suggested order. Change it to match your own students.</caption>\n</table>\n</div>\n<p>Do not begin with a recorded-only course. Without an audience the student never faces the fear they came to you with.</p>\n{{fig:_library/timetable|AllCoaching studio create batch timetable: subject, days, time, length and teacher, with live classes on the batch|A batch timetable: subject, days, time and teacher, with its live classes. Studio preview · sample data.}}\n<h3>Six speeches in six weeks</h3>\n<p>Every week the student speaks once for three minutes. The task gets harder, the time does not grow.</p><ul><li><strong>Week 1, my work or my study.</strong> A topic with no research, so the fear is only of speaking.</li><li><strong>Week 2, one object.</strong> Hold it, describe it. Hands get something to do.</li><li><strong>Week 3, a story with one turn.</strong> Beginning, problem, change. No moral at the end.</li><li><strong>Week 4, disagree politely.</strong> A view the class does not share, with two reasons.</li><li><strong>Week 5, explain a number.</strong> One chart or one figure, made clear to a child.</li><li><strong>Week 6, the first speech again.</strong> The same topic as week one. Play both recordings to the student in private.</li></ul>\n"
   },
   {
    "id": "teaching",
@@ -58,7 +69,7 @@
    "id": "practice",
    "h2": "How do I give useful feedback?",
    "toc": "Giving feedback",
-   "html": "\n<p><strong>One thing to keep, one thing to change.</strong> A list of nine mistakes makes a nervous speaker stop.</p><p>Ask students to record themselves on their phone each week and watch it alone first. AllCoaching does not collect or mark student recordings, so if you want to see a clip, ask for a link or a WhatsApp video. Save the first speech and the last one. The student hears the difference, and you do not have to argue for it.</p>\n"
+   "html": "\n<p><strong>One thing to keep, one thing to change.</strong> A list of nine mistakes makes a nervous speaker stop.</p><p>Ask students to record themselves on their phone each week and watch it alone first. AllCoaching does not collect or mark student recordings, so if you want to see a clip, ask for a link or a WhatsApp video. Save the first speech and the last one. The student hears the difference, and you do not have to argue for it.</p>\n<h3>Problems in online speaking batches</h3>\n<ul><li><strong>Two students talk, eight listen.</strong> Publish the speaking order before class.</li><li><strong>A student goes blank.</strong> Teach one rescue line in week one, such as \"Let me say that again\", and let everybody practise it.</li><li><strong>Feedback turns into praise.</strong> Ask each listener to name the sentence they remember.</li><li><strong>Cameras are off because of poor internet.</strong> Let them speak on audio and send a phone recording of the same speech.</li></ul>\n"
   },
   {
    "id": "rules",
@@ -76,7 +87,13 @@
    "id": "steps",
    "h2": "How to start: seven steps",
    "toc": "Seven steps",
-   "html": "\n<p><strong>Launch small, learn from the first group, then record more.</strong></p>\n{{steps}}\n"
+   "html": "\n<p><strong>Launch small, learn from the first group, then record more.</strong></p>\n{{steps}}\n<h3>Words you can copy: page headline and WhatsApp message</h3>\n<p><strong>Course page headline:</strong> \"Six weeks, six speeches, ten people. You will speak in every class.\"</p><p><strong>WhatsApp message to a college group:</strong> \"Placement interviews begin next month. I spent [number] years on the other side of the table. This week I am running five evenings of practice for 10 students: introduction, three common questions, one mock round each. [Dates], 7 pm, on Zoom. Details and booking: [link]. I cannot promise a job. I can promise that you will answer out loud every day.\"</p>\n"
+  },
+  {
+   "id": "where-to-sell",
+   "h2": "Club, institute, one-to-one or own academy: how should a coach sell?",
+   "toc": "Where to sell",
+   "html": "\n<p><strong>Your own academy suits you when: you want repeat batches, recorded theory and fees in one place.</strong> Two of these can work side by side: one place to be seen, one place to teach and be paid.</p>\n<div class=\"v3-table\">\n<table>\n<thead><tr><th>Where</th><th>Good when</th><th>What to know</th></tr></thead>\n<tbody>\n<tr><td>Your own academy</td><td>You want repeat batches, recorded theory and fees in one place</td><td>You find the first ten people. After that, their friends help</td></tr>\n<tr><td>One-to-one coaching</td><td>Senior people with a specific speech</td><td>High fee, limited by your hours</td></tr>\n<tr><td>Working for a training company</td><td>Regular corporate days</td><td>They own the client and set the slides</td></tr>\n<tr><td>Free talks and LinkedIn</td><td>Letting people hear you before they pay</td><td>A good first step. Always end with a date for the paid batch</td></tr>\n</tbody>\n</table>\n</div>\n"
   },
   {
    "id": "which-fits",
@@ -146,6 +163,26 @@
   [
    "Can I use students' speech videos as testimonials?",
    "Only with written permission. For a minor, ask the parent. Many people will prefer that a first attempt stays private."
+  ],
+  [
+   "I want to start a public speaking academy for kids online. How do I set it up?",
+   "Group by age, keep 6 to 8 children in a batch and give each child a turn in every class. Sell a term, not a single class. On AllCoaching you can run the batches, attendance, recordings and parents' fees under your own name."
+  ],
+  [
+   "What is the difference between a personality development course and a public speaking course?",
+   "Public speaking teaches one skill you can hear improve. Personality development is wider: grooming, manners, body language, confidence. For selling, a specific promise, such as speaking for three minutes without notes, is easier to believe."
+  ],
+  [
+   "Do I need a studio or a professional camera to coach speaking online?",
+   "No. A phone or laptop at eye level, light from the front and clear audio are enough. Spend on a microphone before a camera, because your voice is the lesson."
+  ],
+  [
+   "मैं बच्चों को पब्लिक स्पीकिंग सिखाना चाहती हूँ। शुरुआत कैसे करूँ?",
+   "6 से 8 बच्चों का एक बैच बनाइए, उम्र के हिसाब से। हर क्लास में हर बच्चे को बोलने का मौका दीजिए। पहली और आखिरी स्पीच की रिकॉर्डिंग माता-पिता की लिखित अनुमति से ही कीजिए। फीस और हाज़िरी AllCoaching पर रखी जा सकती है।"
+  ],
+  [
+   "Interview preparation ka online batch kitne din ka rakhun?",
+   "Ek hafte ka sprint kaafi hai: roz ek ghanta, das log, aur sabka ek mock interview. Isse lamba rakhne par students beech mein chhod sakte hain."
   ]
  ],
  "glossary": [

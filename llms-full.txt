@@ -21,9 +21,9 @@ See also: https://allcoaching.in/llms.txt (summary index) and https://allcoachin
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Teach astrology, vastu, numerology or tarot? Plan a level-wise course, know what ads the law bars, separate classes from consultations, and pick the right plan.
+**Summary:** Astrology, vastu, tarot or numerology teacher? Six situations answered, from WhatsApp groups to NRI students: a 12-lesson plan, ad rules and the plan that fits.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -46,6 +46,8 @@ It is not a consultation booking tool. If your income is mostly one-to-one readi
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: Three levels, sold one after another. Each level must make sense even if the student stops there.
 
 - Product order: foundation, then practice, then advanced.
@@ -58,6 +60,54 @@ It is not a consultation booking tool. If your income is mostly one-to-one readi
 
 - Not for you if: you mostly sell one-to-one consultations. Better fit: A booking and payment link.
 
+
+
+
+
+
+
+## Six astrology and vastu teachers, answered one by one
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I am a practising astrologer in Varanasi with 200 regular clients. Some want to learn. How do I teach without hurting my consultations?
+
+Teach the foundation as a recorded course and keep your consultation days as they are. If 5 people a month join at ₹3,999, the year is ₹2,39,940, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹30,993 for the year).
+
+Say on the page that the course does not include a personal reading. Otherwise every live class becomes a queue of birth charts. Fix one evening a week for students, and do not take clients on that evening.
+
+### I teach KP astrology in Tamil to 40 people on WhatsApp. I send voice notes and photos of charts. It is getting out of hand.
+
+Move the lessons first and leave the group for conversation. With 40 students at ₹1,000 a month, fees are ₹4,80,000 a year, and the plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+Collect your best voice notes, record each again as a short lesson with the chart on screen, and put them in order. New students then start at lesson one, not in the middle of an old discussion. You can add the 40 people in one go from an Excel sheet.
+
+### I am an architect who has studied vastu. I want to teach interior designers, not the public.
+
+Good choice. Sell a small professional batch: reading real floor plans, with corrections that do not break walls. With 15 designers at ₹12,000 and two batches a year, fees are ₹3,60,000, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹39,999 for the year).
+
+Professionals will ask why. Separate three kinds of advice on every slide: tradition, building practice and your own opinion. Never suggest a structural change without an engineer's check.
+
+### I have a tarot page on Instagram with 30,000 followers. Can I sell a beginner tarot course?
+
+Yes. Teach 22 cards in 22 short lessons, one a day, with a practice question each evening. At ₹1,111 and 20 sales a month, the year is ₹2,66,640, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹32,997 for the year).
+
+Draw the line early: a student may practise on friends, and should not advise anyone on illness, law or money. The card pictures in a printed deck usually belong to its publisher, so check the terms before you put them in a PDF.
+
+### I want to teach numerology in Hindi. Everything is free on YouTube. Why would anyone pay me?
+
+They pay for one method in order, and for someone who checks their working. Free videos disagree with each other, and that confuses a serious learner. At ₹799 and 25 sales a month, the year is ₹2,39,700, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹30,969 for the year).
+
+Put your method on YouTube in one honest ten-minute video. Then sell the 15 lessons, the worksheet and a weekly class where you check three students' calculations.
+
+### My students are Indians in Singapore, the UK and Australia. They want live classes at their time and a proper certificate.
+
+Run one weekend class at a time that suits two of the three countries, and record it for the third. With 30 students at ₹24,000 a year, fees are ₹7,20,000. If they need an iPhone app, the plan is AllCoaching yearly Pro (₹24,999 a year + 5% per sale, about ₹60,999 for the year).
+
+The certificate can carry your academy's name and say that the course was completed. It is not a university degree. Ask Razorpay whether international cards are active on your account before you open admissions.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered moving a WhatsApp group to your own app and selling recorded courses only.
 
 
 
@@ -95,6 +145,21 @@ Put your tables, such as lordships or direction charts, in one PDF. Students ret
 Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them. Studio preview · sample data.
 
 
+### A twelve-lesson astrology foundation, topic by topic
+
+Written for a Parashari foundation. If you teach another school, keep the order and change the content.
+
+- 1. What this course covers, and what it will not claim.
+- 2 and 3. The twelve signs: element, quality, lord.
+- 4 and 5. The nine grahas: nature, friends, strength.
+- 6 and 7. The twelve houses, with one question from daily life for each.
+- 8. Drawing a chart by hand once, even if software does it later.
+- 9. Lordship: which graha speaks for which house.
+- 10. Aspects, in one table.
+- 11. Two signals that disagree, and how your school decides.
+- 12. One full chart of a public figure, from birth data that is openly published.
+For vastu, the same twelve places become: directions, the plot, the entrance, kitchen, bedrooms, water, toilets, stairs, offices, flats, common corrections and one complete house.
+
 
 
 
@@ -126,6 +191,13 @@ PDF notes: add your logo and each student's name as a watermark, and choose whet
 Use short tests for facts and live class for judgement. Lordship, aspects, directions and number meanings suit multiple-choice questions. How to weigh two opposite signals does not, so hear students read a chart aloud.
 
 Give the certificate for completing the course and the tests. Write on it that it comes from your academy. It is not a university degree, and it does not license anyone to practise.
+
+### Problems astrology and vastu teachers face
+
+- Every student wants their own chart read. Take one volunteer chart a month, with permission, and use it for the whole class.
+- Students from another school argue. State your school in lesson one and compare schools only at the end.
+- A student begins to advise people about illness. Stop it at once. Say in class that health questions go to a doctor.
+- Different software gives different positions. Tell everyone which ayanamsa and settings your class uses.
 
 
 
@@ -183,6 +255,29 @@ Launch small, learn from the first group, then record more.
 - Open the practice batchOffer it to students who finished the foundation tests.
 
 
+
+### Words you can copy: page headline and WhatsApp message
+
+Course page headline: "Learn to read a chart in one tradition, in the right order. Twelve lessons, one live class a week."
+
+WhatsApp message to clients: "Namaste. Some of you have asked to learn Jyotish yourselves. From [date] I am opening a foundation course in Hindi: twelve recorded lessons, tables as PDF and a live class every [day] at 8 pm. No earlier knowledge is needed. This is for learning and does not include a personal reading. First lesson: [link]."
+
+
+
+
+
+
+## Astrology apps, YouTube or my own academy: where should I teach?
+
+
+Your own academy suits you when: you teach a method over months and want lasting students. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyYou teach a method over months and want lasting studentsYour name and tradition stay in front. You bring the students
+A consultation appYou want paid calls by the minuteIt sells your time, not your teaching
+YouTubeExplaining your approach in publicAttracts the curious. The serious ones look for a course link
+WhatsApp groupA few known studentsLessons get buried under good-morning messages
 
 
 
@@ -292,6 +387,16 @@ Jyotish course online kaise beche?Apni paddhati saaf likhiye, foundation ke chho
 
 Can I give a certificate in vastu or astrology?You can give a completion certificate from your academy. It is not a degree or a government licence, and the course page should say so.
 
+Which platform can I use to sell a Vedic astrology course in Hindi?One that holds recorded lessons, PDF tables, live classes and UPI payment under your own name. AllCoaching does this from ₹6,999 a year plus 10% per sale, plus GST. It has no chart calculation and no pay-per-minute calls.
+
+How do I move my astrology students from WhatsApp to a course?Record your main lessons in order, bulk-import the students from an Excel sheet and post the academy link in the group. Keep the group for conversation, and send new material only through the course.
+
+Can I sell an astrology course to students outside India?Yes. Lessons open anywhere, and you can hold live classes at their time. Check with Razorpay that international cards are enabled on your account, and follow the advertising rules of the country where you run ads.
+
+मैं ज्योतिष सिखाता हूँ। हिंदी में ऑनलाइन कोर्स कैसे बनाऊँ?अपनी पद्धति साफ लिखिए, 12 छोटे पाठ रिकॉर्ड कीजिए, तालिकाओं का एक PDF दीजिए और हफ्ते में एक लाइव कुंडली क्लास रखिए। इलाज या गारंटी का दावा मत कीजिए। AllCoaching पर कोर्स, लाइव क्लास और UPI फीस एक जगह रहती है।
+
+Vastu course me certificate de sakte hain?Haan, apni academy ke naam ka completion certificate de sakte hain. Us par saaf likhiye ki ye degree ya sarkari licence nahi hai.
+
 
 
 
@@ -323,9 +428,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Craft maker who wants to teach crochet, resin art or candles? Kits and materials, close-up filming, safety, workshop pricing and which plan suits a small seller.
+**Summary:** Crochet, resin, embroidery or candle maker? Six situations answered: products or classes, kits, holiday camps, a 6-project course plan and the plan that fits.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -348,6 +453,8 @@ It is not a shop for finished products or kits that need delivery tracking. Keep
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: One small project that looks good in a photo. A student who finishes will post it, and that is your best advertisement.
 
 - Product order: weekend project, then pattern course, then seller's batch.
@@ -360,6 +467,54 @@ It is not a shop for finished products or kits that need delivery tracking. Keep
 
 - Not for you if: you mainly sell finished products. Better fit: Instagram, a store or a craft marketplace.
 
+
+
+
+
+
+
+## Six makers who want to teach, and our answer to each
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I sell crochet toys on Instagram from Coimbatore. Orders take all my time. Can teaching replace some of them?
+
+It can add to them first, and replace them later. Teach your best-selling small toy as a recorded pattern course. At ₹699 and 25 sales a month, the year is ₹2,09,700, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹27,969 for the year).
+
+A toy you make once is sold once. A lesson on that toy can be sold again. Keep two order-free days a month for filming, and do not teach a customer's custom design.
+
+### I do resin art. I invested in moulds and materials, and I want to hold paid workshops. Online or offline?
+
+Offline first for beginners, because you can watch gloves, air and mixing. Then sell the recording to people who already have materials. For ten online buyers a month at ₹999, the year is ₹1,19,880, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,987 for the year).
+
+Online, start with a coaster and never with a large table. Give the mixing ratio only for the brand you use, and tell students to follow the label of theirs.
+
+### I am a retired teacher. I know embroidery: kantha, chikankari, phulkari. My daughter will handle the phone. Is there a market?
+
+We cannot promise a market, but you can test it in one evening. Hold a two-hour class on one stitch for 12 people at ₹299. If they ask for the next stitch, record six and sell them together at ₹999. At 8 sales a month, ₹95,904 a year fits AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹16,589 for the year).
+
+Name the region and the family of each stitch. People who buy craft classes also care where the craft comes from.
+
+### I make candles and soap and want to teach people to start a business. What can I promise?
+
+Promise the product and the costing, not the business. "Make three candles and know what each one costs you" is honest. A four-week seller's batch of 15 at ₹4,999, three times a year, is ₹2,24,955, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹29,494 for the year).
+
+Selling soap can come under cosmetics rules in India, so ask the licensing authority or a consultant before you tell students that they may sell it. Say this in lesson one.
+
+### I want to teach origami, clay and paper craft to children during school holidays.
+
+Sell a ten-day holiday camp: one live hour a day and one finished object. With 30 children at ₹999 and three camps a year, fees are ₹89,910, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹15,990 for the year).
+
+Choose materials that are already in an Indian home: newspaper, old cards, atta dough. A camp that needs a shopping trip loses parents. Close the camp with a display on the screen, where each child shows one piece.
+
+### I have a craft supplies shop. If I teach, people will buy my yarn. How should I plan that?
+
+Make the classes good enough to stand alone, and use your shop's exact product names in the materials list. Free or low-priced starter lessons bring people to the shop; one paid course covers the platform. At ₹799 and 12 sales a month, ₹1,15,056 a year fits AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,505 for the year).
+
+Yarn orders stay in your shop's own system, because AllCoaching does not handle stock or delivery. Tell students that they can use another brand of the same weight.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered selling from an Instagram page and what a platform under ₹10,000 a year covers.
 
 
 
@@ -397,6 +552,18 @@ Choose crochet, candle or resin for the first course, not all three. A page that
 PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded. Studio preview · sample data.
 
 
+### A six-project crochet course, piece by piece
+
+Each project adds one skill. Nothing is thrown away: every piece can be used or given.
+
+- 1, a bookmark. Chain and single crochet. Counting.
+- 2, a coaster. Working in a circle without it curling.
+- 3, a flower. Taller stitches and clean endings.
+- 4, a small pouch. Joining, and hiding the thread.
+- 5, a scrunchie. Working around elastic.
+- 6, a tiny toy. Shaping, stuffing and a face that looks right.
+For every project give one PDF: yarn weight, hook size, stitch count for each row and a photo of the wrong side as well as the right side.
+
 
 
 
@@ -428,6 +595,13 @@ One app for the student: buy the course, join the live class and read the notes.
 Begin with a shopping list, not a kit. Give the exact yarn weight, hook size or resin type, with two places in India that stock it. Posting kits means buying stock, packing and handling lost parcels before you know if the class sells.
 
 If students ask for a kit, take the kit order separately, on WhatsApp or your store, and keep the class fee on the course page. AllCoaching does not manage stock or shipping.
+
+### Problems craft teachers meet online
+
+- The student's circle turns into a bowl. Too few increases. Show a photo of the bowl next to the flat one.
+- Words differ by country. UK and US crochet terms use the same names for different stitches. Say which one you use.
+- The material is not sold in a small town. Name two substitutes and one online source.
+- The student stops at project three. Send a message in week two asking for a photo, not for progress.
 
 
 
@@ -485,6 +659,29 @@ Launch small, learn from the first group, then record more.
 - Build the six-project courseUse the workshops that sold best.
 
 
+
+### Words you can copy: page headline and Instagram caption
+
+Course page headline: "Six small crochet projects. By the sixth, you will have made a toy."
+
+Instagram caption: "You keep asking for the pattern of this one, so I made it a class. One hook, one ball of yarn, one weekend. I show each stitch from my side of the table, slowly. The pattern is in the lesson as a PDF. First lesson free, link in bio. Left-handed? There is a lesson for you too."
+
+
+
+
+
+
+## Instagram, a craft marketplace or my own site: where do I sell classes?
+
+
+Your own academy suits you when: pattern courses and workshops that you will repeat. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyPattern courses and workshops that you will repeatYou bring the students. Lessons, PDFs and payment stay together
+InstagramShowing the finished pieceBest for resin and candles, which look good on video. Payment by DM is slow
+A craft marketplaceSelling finished productsMade for goods, not for lessons
+A café or community hallA hands-on Sunday classA pleasant way to find your first online students
 
 
 
@@ -594,6 +791,16 @@ Crochet class online kaise shuru karein?Ek chhota project chuniye, haath ke paas
 
 How do I stop people from sharing my pattern PDF?Upload it as view-only with the student's name as a watermark, or allow download only where printing is needed. It discourages sharing, but cannot fully prevent it.
 
+I make handmade products. Is it better to sell products or classes?Products bring income each time you make one. Classes take longer to prepare and can be sold again. Keep the products, and test teaching with one live class before you record anything.
+
+What can I use to sell craft workshops and pattern PDFs in India?You need a class page, UPI payment, live class and PDF protection. AllCoaching has them under your own name, from ₹6,999 a year plus 10% per sale, plus GST. For delivery of kits or products, use a store.
+
+Can I teach embroidery or crochet online to older women who are not comfortable with apps?Yes. Keep one link, large close-ups and slow speech. Call each new student once and help them open the first lesson.
+
+मैं क्रोशिया और कढ़ाई करती हूँ। ऑनलाइन सिखाकर कमाई हो सकती है?हो सकती है, पर कितनी होगी यह कोई नहीं बता सकता। पहले 10 से 12 लोगों की एक लाइव क्लास लीजिए। अगर वे अगली क्लास माँगें, तब छह प्रोजेक्ट का कोर्स रिकॉर्ड कीजिए और पैटर्न PDF में दीजिए।
+
+Resin art class me kit deni chahiye ya nahi?Shuru mein nahi. Saaman ki list dijiye, brand aur matra ke saath. Jab kai students khud kit maangein, tab alag se order lijiye aur delivery ka kharch jodiye.
+
 
 
 
@@ -623,9 +830,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Digital marketing trainer selling a course? Pick a niche, teach with live accounts, avoid job guarantee claims, track your own ads and choose the right plan.
+**Summary:** Digital marketing trainer? Six situations answered, from agency owners to weekend SEO teachers: what to sell, a 14-day sprint plan and which plan costs least.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -648,6 +855,8 @@ It is not the fit if you need full email automation in the same tool. Keep your 
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: A short course on one channel for one kind of business.
 
 - Product order: one-channel sprint, then working batch, then team training.
@@ -660,6 +869,54 @@ It is not the fit if you need full email automation in the same tool. Keep your 
 
 - Not for you if: you need email sequences inside the platform. Better fit: Your email tool beside your academy.
 
+
+
+
+
+
+
+## Which marketing trainer are you? Six situations, six picks
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I run a digital marketing agency in Noida with 8 clients. I want to train freshers and hire the good ones. How should I set it up?
+
+Run a paid eight-week working batch of 20, and treat hiring as your private bonus, not as the promise on the page. At ₹14,999, three batches a year bring ₹8,99,940. The plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+Tell students honestly that you may interview some of them, without a number and without a guarantee. Use demo accounts and never a client's live account for practice.
+
+### I am an SEO specialist with a job. I want to teach on weekends without my employer objecting.
+
+Check your employment contract, then sell a two-week weekend sprint on one topic your employer does not sell. At ₹2,499 for 12 people, six times a year, it is ₹1,79,928. The plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹24,992 for the year).
+
+Use public websites for live audits, not company data. Teaching under your own domain helps here, because it keeps this work clearly separate from your job.
+
+### I teach Meta ads to coaching institutes. They ask for the course and also want me to run their ads.
+
+Sell two separate things: a course for the owner, and a monthly service with its own agreement. For the course, 10 owners a month at ₹4,999 is ₹5,99,880 a year, and the plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+The course brings better clients, because an owner who understands cost per lead asks sensible questions. Keep service invoices outside the academy, so that student fees and agency fees do not mix in your accounts.
+
+### I train small shop owners in Hindi: Google Business Profile, WhatsApp catalogue, basic reels. What price will they pay?
+
+A small one, for a result they can see the same week. Try ₹799 for a three-day evening workshop. With 30 people a month the year is ₹2,87,640, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹34,572 for the year).
+
+Do the set-up with them, live, on their own phone. End day one with their shop's profile claimed. Do not teach funnels. Collect the next question they ask, and make that the next workshop.
+
+### A company wants me to train 40 sales staff on LinkedIn and lead handling. How do I deliver and bill it?
+
+Create a private batch for the company, add its staff in bulk from an Excel sheet and quote one price. You can show the HR team attendance and test scores as a CSV file.
+
+If the company pays you by bank transfer against your invoice, that money does not pass through the course checkout. Your platform plan can then be chosen by your public sales alone. For ₹3,00,000 of public course sales a year, that is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹35,499 for the year).
+
+### I already sell a ₹25,000 course with 100 students a year through a payment link and Google Drive. Why should I change?
+
+Change only if Drive is costing you sales or time. At this size, choose AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year). Yearly fees are ₹25,00,000, so a plan with a percentage fee would be the wrong choice.
+
+What you gain is video that is not one forward away from free, access that ends on its date, and your Meta Pixel on your own checkout page. Move the next batch first. Let the running batch finish where it is.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered keeping 100% of course sales and followers who do not buy.
 
 
 
@@ -697,6 +954,19 @@ Team training often takes a longer talk to close, but one company brings several
 Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more. Studio preview · sample data.
 
 
+### A two-week local SEO sprint, day by day
+
+One audience, clinics, and one result: the clinic's profile is complete and can be measured.
+
+- Day 1: what a patient types, and what Google shows. Students search for three clinics near them.
+- Day 2: claiming and filling the profile. Category, hours, services, photos.
+- Day 3: reviews: how to ask, what never to do, how to answer a bad one.
+- Day 5: one page on the clinic's website for one treatment and one area.
+- Day 7: live audit of four students' profiles.
+- Day 9: calls, directions and clicks: which numbers matter.
+- Day 11: writing a one-page report the doctor will read.
+- Day 14: each student presents one real profile, before and after.
+
 
 
 
@@ -727,6 +997,13 @@ Test rules: time limit, marks, negative marking, attempts, explanations and a pu
 Give each student one real business to work on for the whole course. Their uncle's shop or their own page is enough. Four weeks on one account teaches more than ten sample dashboards.
 
 Review screens in the live class. AllCoaching does not have a project submission feature, so students share a report link. Give a certificate for finishing the course and the campaign, and say on the page what the student had to do to earn it.
+
+### Problems marketing trainers face
+
+- The screen changed after you recorded. Pin a dated note under the lesson and replace only that video.
+- A student's ad account gets restricted. Teach policy before the first campaign, and tell them to appeal through the platform's own form.
+- Students compare leads. Different towns and budgets give different numbers. Grade the reasoning.
+- People want a job, not a skill. Say on the page what you do and do not help with after the course.
 
 
 
@@ -784,6 +1061,31 @@ Launch small, learn from the first group, then record more.
 - Follow up every enquiryCall the leads who filled your form and did not buy.
 
 
+
+### Words you can copy: page headline and LinkedIn post
+
+Course page headline: "Two weeks. One clinic. A Google profile that patients can find."
+
+LinkedIn post: "I looked at 20 clinic profiles in [city] this week. [Number] had no services listed. I am teaching a two-week sprint on fixing exactly this, with a live audit of your own client's profile. Starts [date], [number] seats, syllabus here: [link]. No job guarantee. You leave with one finished profile and the report you would give a client."
+
+Count the profiles yourself before you post a number.
+
+
+
+
+
+
+## Should a marketing trainer use a marketplace, an institute or an own domain?
+
+
+Your own academy on your own domain suits you when: you want your Pixel, your leads and your price. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academy on your own domainYou want your Pixel, your leads and your priceYour page is also proof of your skill. A slow or confusing page will cost you students
+Teaching for an instituteSteady hours and ready batchesYou are paid for time. The students are theirs
+A course marketplaceA low-priced introductionStudents find you by search there. You do not get your own Pixel on its checkout
+LinkedIn and YouTubeCase studies that build trustThey start the conversation. They do not run a batch
 
 
 
@@ -893,6 +1195,16 @@ Digital marketing course kaise beche?Ek channel aur ek tarah ka business chuniye
 
 Can I run separate batches for companies?Yes. Create one batch for each company with its own timetable, live classes and attendance.
 
+I want to start my own digital marketing institute online. What do I need?A narrow first course, a website on your own domain, a way to take payment, live classes and a place for recordings. AllCoaching covers these from ₹6,999 a year plus 10% per sale, plus GST. You still need your own students, and email automation stays in your email tool.
+
+Can I add my own Meta Pixel and Google Tag Manager to my course website?Yes. AllCoaching lets you add your own Meta Pixel, Google Tag Manager and Google Analytics 4, so that you can measure your own sales page.
+
+Which plan suits a course priced at ₹25,000?With a high price, look at total sales. Above about ₹4 lakh a year, a monthly plan with 0% commission usually costs less than a yearly plan with a fee per sale. Monthly Starter is ₹3,999 a month, plus GST.
+
+मैं डिजिटल मार्केटिंग सिखाता हूँ। अपना कोर्स बेचने के लिए कौन सा प्लेटफॉर्म लूँ?ऐसा प्लेटफॉर्म लीजिए जिसमें अपना डोमेन, अपना Meta Pixel और अपने छात्रों की सूची आपके पास रहे। AllCoaching में यह सब है। छोटे स्तर पर yearly Starter और साल में लगभग ₹4 लाख से ज़्यादा बिक्री पर monthly प्लान आम तौर पर सही रहता है।
+
+Digital marketing course me placement ka vaada karna theek hai?Nahi. Naukri ki guarantee ko 2024 ki central guidelines mein galat daava bataya gaya hai. Ye likhiye ki student kya banayega aur kya seekhega.
+
 
 
 
@@ -924,9 +1236,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Excel or data trainer selling online? Course by job role, practice files, tests, company batches, honest certificates, sample costs and which plan fits you.
+**Summary:** Excel trainer or accountant who teaches Excel? Six situations answered: company workshops, LinkedIn followers, computer classes, a 10-task course and your plan.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -949,6 +1261,8 @@ It is not the fit if you need students to type formulas inside the platform and 
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: Start with the job your past students had most often.
 
 - Product order: role course, then dashboard course, then company batch.
@@ -961,6 +1275,54 @@ It is not the fit if you need students to type formulas inside the platform and 
 
 - Not for you if: students must type formulas and be auto-graded. Better fit: A spreadsheet testing tool.
 
+
+
+
+
+
+
+## Six Excel trainers, six setups. Find yours
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I am an accountant in Ahmedabad. I teach Excel to 15 juniors in my office for free. Can I sell this?
+
+Yes. You already have the course: it is the ten things you keep explaining to juniors. Name it "Excel for accounts assistants". At ₹999 and 10 sales a month, the year is ₹1,19,880, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,987 for the year).
+
+Ask your firm before you use any format it owns, and rebuild every sheet with invented parties and amounts. A person who does the work every day teaches it with better examples than a full-time trainer.
+
+### I am a corporate trainer. I do 3 or 4 Excel workshops a month in companies. What does a platform add?
+
+It gives the participants something after you leave: recordings, a test and a certificate. That can also justify a higher quote. If companies pay by invoice and only 5 individuals a month buy at ₹1,999, the sales on the platform are ₹1,19,940 a year, and AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,993 for the year) is enough.
+
+Send a ten-question test before the workshop. You will know who needs basics, and the HR manager gets a score from before and after.
+
+### I teach MS Office and Tally in a computer class in a small town, 60 students. How do I take it online?
+
+Put the theory and tests online and keep the computer lab for practice. With 60 students at ₹600 a month, yearly fees are ₹4,32,000. If all of it goes through the academy, the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹45,399 for the year).
+
+Many of your students may not own a computer, so lessons must be readable on a phone: large cells, short videos. Add the free website address first, and your own domain when the name is fixed.
+
+### I have 25,000 LinkedIn followers from Excel tips. What should be my first paid product?
+
+A one-day dashboard workshop on a Sunday, with the file included. At ₹999 for 50 people it brings ₹49,950. Four in a year bring ₹1,99,800, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹26,979 for the year).
+
+Do not sell the tips you already give away. Sell the full report that needs twenty of those tips in the right order. The recording becomes your recorded course the next day.
+
+### I want to teach Power BI and SQL after Excel. One course or three?
+
+Three courses and one path. Sell each alone, and make a fourth course that holds all three at one price. If 10 people a month buy the set at ₹5,999, the year is ₹7,19,880, and the plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+Someone who struggles with lookups will not finish SQL. Put a short test at the end of the Excel course, and suggest the next one only to students who pass it.
+
+### I am a woman returning to work after a career break. I know Excel well. Is this a realistic side income?
+
+It can become one slowly. Begin with one live batch of 8 people, not with 40 recorded lessons. At ₹1,499 a batch is ₹11,992. Use the 7-day trial to set up the page, and take AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹14,194 for the year) when the first batch is full.
+
+We cannot tell you what you will earn; that depends on whom you can reach. Your former colleagues are the first people to message. Write to them about the task you can teach, not about your break.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered Tally and GST trainers and coding trainers.
 
 
 
@@ -998,6 +1360,22 @@ Name the course after the task. "Finish your monthly sales report in one hour" i
 The test as a student sees it: countdown timer, question palette and marks for each question. Studio preview · sample data.
 
 
+### Excel for accounts assistants: ten lessons
+
+Every lesson is one task that comes up in a month of accounts work.
+
+- 1. Cleaning a bank statement that was pasted badly.
+- 2. Dates that Excel reads as text, and how to correct them.
+- 3. Finding a party name in another sheet.
+- 4. Matching purchase entries with a supplier's list.
+- 5. Finding duplicate invoices.
+- 6. Party-wise and month-wise totals.
+- 7. An ageing report: who owes money for more than 60 days.
+- 8. A pivot table that the manager can filter.
+- 9. Protecting formulas and leaving input cells open.
+- 10. One page to print or send on the last day of the month.
+A sample test question: "The total shows 0, but the cells have numbers. What is the most likely reason?" Give four choices, and explain in the solution why the numbers were stored as text.
+
 
 
 
@@ -1029,6 +1407,13 @@ Batches with attendance: present, late or absent, marked from time in the live c
 Test the decision, not the typing. Show a picture of a small sheet and ask which formula gives the right total, why a lookup failed, or what a pivot table will show. The student must still think it through.
 
 For real practice, set a task on the file and review it in the live class. Share the practice files as a link inside the module's PDF. In a company batch, attendance and test scores together make a simple report for the HR manager.
+
+### Problems in Excel classes, and what helps
+
+- Students have three different versions. Say in the first line of the lesson if a function needs a newer version, and give the older way.
+- They watch and do not practise. Leave the last step out of the video and ask for the answer in the test.
+- A formula works for you and fails for them. Check the list separator and the cell references first.
+- Companies ask for many topics in two hours. Offer to do one of their own reports properly instead.
 
 
 
@@ -1086,6 +1471,29 @@ Launch small, learn from the first group, then record more.
 - Write to five companiesOffer one free 30-minute session to their team.
 
 
+
+### Words you can copy: page headline and email to a company
+
+Course page headline: "Close the month faster. Ten Excel tasks every accounts assistant does."
+
+Email to an HR or finance manager: "Dear [name], I train accounts teams in Excel. Instead of a general class, I take one of your monthly reports, with sample data, and teach your team to build it in two sessions of 90 minutes. You get attendance, a test score from before and after, and recordings for 60 days. Could I show you a sample session of 20 minutes next week?"
+
+
+
+
+
+
+## LinkedIn, a marketplace, companies or my own site: where do Excel courses sell?
+
+
+Your own academy suits you when: you want individuals and company batches in one place. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyYou want individuals and company batches in one placeYou bring both. Tests, attendance and certificates stay with you
+A course marketplaceA general course at a low priceMany Excel courses are already there, so a job-role title matters even more
+Company workshopsYou are comfortable selling to HR and finance headsFewer buyers, larger fees, slower decisions
+LinkedIn and YouTubeShort tips that show how you explainPeople save a tip and forget it. Link the full task
 
 
 
@@ -1195,6 +1603,16 @@ Excel sikhakar paise kaise kamaye?Ek job role chuniye, jaise accounts, uske das 
 
 Is my certificate the same as a Microsoft certificate?No. Yours shows completion of your course. Microsoft certifications are awarded only through Microsoft's own exams.
 
+I am good at Excel but not a teacher. Can I sell a course?Yes, if you can explain one work task clearly. Teach it to two colleagues first and watch where they get stuck. Those two or three places are the real lessons.
+
+Which platform should a corporate Excel trainer use in India?Choose one with private batches, attendance, tests and exports. AllCoaching has these, along with certificates, from ₹6,999 a year plus 10% per sale, plus GST. If a client needs SCORM files for its own system, ask us before you choose a plan.
+
+Should I teach Excel or Google Sheets?Teach what your learner's office uses. For accounts work, that is often Excel. The logic of lookups and pivot tables carries over, so a short lesson on the differences is enough.
+
+मैं एक्सेल सिखाता हूँ। कंपनियों को ट्रेनिंग कैसे बेचूँ?कंपनी की एक मासिक रिपोर्ट चुनिए और उसी को बनाना सिखाइए। ट्रेनिंग से पहले और बाद में छोटा टेस्ट लीजिए, ताकि HR को फर्क दिखे। AllCoaching पर कंपनी के लिए अलग बैच, हाज़िरी और टेस्ट के नंबर CSV में मिलते हैं।
+
+Excel course ke liye laptop zaroori hai ya phone se ho jayega?Lesson aur test phone par ho jaate hain, par practice ke liye computer chahiye. Ye baat course page par payment se pehle likh dijiye.
+
 
 
 
@@ -1226,9 +1644,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Makeup artist, mehndi or nail artist who wants to teach? What to sell first, how to film skin and detail, client photo consent, fees and which plan fits.
+**Summary:** Makeup, mehndi or nail artist? Six situations answered, from off-season bridal artists to viral reels: what to sell first, a 7-lesson plan and the plan that fits.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -1251,6 +1669,8 @@ It is not a salon booking tool. Keep client appointments where they are.
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: Sell the course with the smallest kit. Every extra product on the list loses a buyer.
 
 - Product order: self makeup basics, then mehndi from zero, then professional batch.
@@ -1263,6 +1683,54 @@ It is not a salon booking tool. Keep client appointments where they are.
 
 - Not for you if: you need appointment booking for clients. Better fit: A salon booking tool.
 
+
+
+
+
+
+
+## Makeup, mehndi or nails: which of these six is your situation?
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I am a bridal makeup artist in Jaipur. From April to September I have few bookings. Can a course fill those months?
+
+Yes, if you prepare it now and sell it in the quiet months: one self-makeup course and one professional batch. For example, 60 self-makeup students at ₹999 and two batches of 10 at ₹8,000 bring ₹2,19,940 in the season. The plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹28,993 for the year).
+
+Film during the wedding months, when your kit is open and your hands are quick, but never film a client without written permission. Use a friend as the model.
+
+### I do mehndi in Hyderabad. Girls ask me to teach them before Eid and Karva Chauth. I speak Hindi and Telugu.
+
+Sell a "mehndi from zero" course in one language first, timed three weeks before the festival. At ₹499 and 30 sales in each of four festival months, the year is ₹59,880. Start on AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹12,987 for the year).
+
+Choose the language your last ten students spoke. Record the second language only after the first one sells. Practice sheets have very few words, so the same PDFs work for both.
+
+### I have a salon with 3 staff in Surat and want to start an academy with certificates. Should it be online or offline?
+
+Both: theory and product knowledge online, hands-on practice in the salon. With 40 students a year at ₹15,000, fees are ₹6,00,000, and the plan is AllCoaching yearly Pro (₹24,999 a year + 5% per sale, about ₹54,999 for the year). That plan has logins for you and your three staff.
+
+The certificate you issue is a completion certificate in your academy's name. If your students want a government-recognised beauty certificate, they need an approved training centre, so say this on the page before they pay.
+
+### I am a nail artist with viral reels but no idea how to turn views into money.
+
+Sell the exact design from the reel that did best, as one two-hour live class. At ₹699 for 25 people it brings ₹17,475. One class a month is ₹2,09,700 a year, on AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹27,969 for the year).
+
+Do not begin with a complete nail course. People saved that one reel. Teach it, note which tool they did not have, and let that list become lesson one of the full course.
+
+### Beginners keep asking which products to buy. Can I earn from the course and from selling a kit?
+
+Sell the course on your academy and the kit somewhere else. AllCoaching has no stock, shipping or returns, so a kit needs a store, a distributor or WhatsApp orders.
+
+Give three versions of the product list in the PDF: what they may already have at home, a starter list and a professional list. If a brand pays you or gives you a commission, write that next to its name.
+
+### I want to teach self-makeup to working women over 40. Everyone else teaches college girls. Is that a good idea?
+
+Yes. A clear learner makes the course easier to sell: "office makeup in ten minutes, for skin over 40". At ₹1,499 and 10 sales a month, the year is ₹1,79,880, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹24,987 for the year).
+
+Use a model of that age. Show the base on dry skin and around lines, and keep the shades wearable in an office. Offer the live class on Sunday morning, not on a weekday evening.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered selling from an Instagram page and completion certificates for skill courses.
 
 
 
@@ -1300,6 +1768,18 @@ For the professional batch, say clearly what is online and what is not. If a han
 Course settings: price, MRP and GST, status and banner for one course. Studio preview · sample data.
 
 
+### A seven-lesson self-makeup course, lesson by lesson
+
+Total kit: under ten products. Each lesson can be done before work.
+
+- Lesson 1: washing, moisturiser, sunscreen and a patch test.
+- Lesson 2: finding your shade in daylight, on the jaw and not on the hand.
+- Lesson 3: base in five minutes, and how to use less.
+- Lesson 4: brows. One lesson only for this, because it changes the face the most.
+- Lesson 5: kajal and liner that stay in a humid city.
+- Lesson 6: three looks from the same products: office, dinner, wedding guest.
+- Lesson 7: removing it, cleaning the brushes and what to throw away.
+
 
 
 
@@ -1331,6 +1811,13 @@ One app for the student: buy the course, join the live class and read the notes.
 Ask for one photo in daylight, without a filter, and review it in the next live class. AllCoaching has no feature for submitting and marking photos, so collect them on WhatsApp.
 
 Mehndi is easier to track. Give printable practice sheets as PDFs and ask students to fill one page a day before they work on a hand. Use a short quiz for hygiene, patch tests and product order, which is knowledge you can check on screen.
+
+### Problems beauty educators run into
+
+- The base looks different on every student's screen. Say the undertone in words. Do not rely on the video.
+- Students compare themselves with the model. Show your own bare face in lesson one.
+- Someone gets a reaction. Ask them to stop using the product and see a doctor. Do not suggest a remedy.
+- Professional students want your client list. Say on the page that the batch teaches how to find clients and does not supply them.
 
 
 
@@ -1388,6 +1875,29 @@ Launch small, learn from the first group, then record more.
 - Open a professional batchInvite the best students from the recorded course first.
 
 
+
+### Words you can copy: page headline and WhatsApp message
+
+Course page headline: "Your own face, ten products, ten minutes. Self-makeup for people who never learnt it."
+
+WhatsApp message to old clients: "Hello. I did your makeup for [event]. Many of you asked how to do a simple version at home. I have recorded a short course with a small product list. The first lesson is free: [link]. If you want help with your shade, send me one photo in daylight and I will reply."
+
+
+
+
+
+
+## Instagram, a beauty academy franchise or my own app: where should I teach?
+
+
+Your own academy suits you when: you have clients or followers who already ask to learn. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyYou have clients or followers who already ask to learnYour name is on the course and the certificate. You do the marketing
+InstagramShowing work and starting conversationsA reel gets a like. A course page takes the payment
+Teaching for an established academyYou want a fixed fee per batch and ready studentsTheir brand, their price, their syllabus. Read the contract about teaching on your own
+Hands-on class in your salonBridal and advanced workThe best place for pressure and blending, with as many seats as your room has
 
 
 
@@ -1497,6 +2007,16 @@ Makeup course online kaise beche?Chhoti kit wala self makeup course pehle banaiy
 
 Should I put my makeup course on YouTube for free instead?Use YouTube for single looks that bring people to you. Sell the ordered course, the kit list and your corrections.
 
+I am a makeup artist and want my own academy app. Which platform should I choose?Choose one that sells recorded courses and live batches under your own name, with UPI payment and video protection. AllCoaching does this from ₹6,999 a year plus 10% per sale, plus GST, with your own Android app. It does not book salon appointments.
+
+Can I teach makeup online and still be taken seriously as an academy?Yes, if you are honest about what is online. Teach skin, shades, products and order online, and add a hands-on day for blending and bridal work. Put both on the course page.
+
+How much can I charge for a makeup or mehndi course?Look at what people already pay you for one appointment or one class, then decide what the course saves them. The prices on this page are examples. Begin with one price, sell to 20 people and review it.
+
+मैं मेहंदी आर्टिस्ट हूँ। ऑनलाइन मेहंदी क्लास कैसे शुरू करूँ?पहले पाँच आसान डिज़ाइन चुनिए, हाथ के ठीक ऊपर से वीडियो बनाइए और प्रैक्टिस शीट का PDF दीजिए। त्योहार से तीन हफ्ते पहले कोर्स खोलिए और फीस UPI से लीजिए।
+
+Beauty parlour ke saath online course kaise chalaun?Hafte mein do subah recording ke liye rakhiye, jab parlour khaali ho. Theory online daaliye, haath ka kaam parlour mein sikhaiye. Dono ki fees alag likhiye.
+
 
 
 
@@ -1526,9 +2046,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Public speaking or personality development trainer? Build speaking time into batches, give feedback, train companies, avoid job claims and choose the right plan.
+**Summary:** Public speaking or interview coach? Six situations answered, from kids batches to ex-HR trainers: what to sell first, six weekly speeches and the plan that fits.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -1551,6 +2071,8 @@ It is not the fit if you coach one executive at a time. A calendar and an invoic
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: A six-week batch of ten people that ends with a recorded speech.
 
 - Product order: six-week batch, then interview sprint, then company batch.
@@ -1563,6 +2085,54 @@ It is not the fit if you coach one executive at a time. A calendar and an invoic
 
 - Not for you if: you coach one person at a time. Better fit: A calendar and invoices.
 
+
+
+
+
+
+
+## Six speaking coaches and the setup that suits each
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I left a corporate job in HR and want to coach freshers for interviews. I have no website and no brand. What do I do first?
+
+Run a one-week interview sprint for 10 students from one college, before you build anything bigger. At ₹999 it is ₹9,990 for a week. Twelve sprints in a year are ₹1,19,880, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,987 for the year).
+
+You have interviewed people for a living, so lead with that. Offer the college's placement cell a free 45-minute talk, and open the paid sprint to those who stay for questions. Do not promise a job or a selection.
+
+### I train children aged 8 to 14 for school debates and annual day speeches. Parents pay ₹1,500 a month. I have 40 children.
+
+Take AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year). Yearly fees are ₹7,20,000, and at this size a plan without commission costs less. Keep 8 children in a batch and group them by age.
+
+Record each child's first speech only with the parent's written permission, and send it to that parent alone. A parent who hears month one and month four side by side does not ask what the fee is for.
+
+### I coach senior managers one to one at ₹8,000 a session. Should I have a course?
+
+Keep the coaching outside the platform and add one recorded course for the people who cannot pay ₹8,000. For example, "Presenting numbers to a leadership team", at ₹4,999. With 5 sales a month the year is ₹2,99,940, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹35,494 for the year).
+
+A manager who has watched your course arrives at the first session with better questions. Do not put private client stories in the course, even without names, if a colleague could recognise them.
+
+### I teach spoken English and personality development together in Bhopal, in Hindi medium. 80 students offline.
+
+Sell them as two steps: English first, speaking in public second. A student who is still searching for words is not ready to work on pauses. If 30 of the 80 take an online evening batch at ₹800 a month, the year is ₹2,88,000, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹34,599 for the year).
+
+Explain in Hindi and let them speak in English. For the English part, our answer for spoken English trainers has the batch details.
+
+### I am a Toastmaster and give good speeches. People in my club want paid coaching from me. Is a small batch enough to begin?
+
+Yes. Eight people, six weeks, one speech. At ₹2,500 each the batch is ₹20,000. Four batches a year are ₹80,000, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹14,999 for the year).
+
+Check your club's rules about selling to members and about using its name, and keep your course clearly your own. What you add over a club is a fixed teacher, a fixed path and feedback every week.
+
+### Companies ask me for a two-day presentation workshop for 25 people. How do I use a platform for that?
+
+Use it before and after the workshop, not in place of it. Send three short lessons and a quiz a week before. Afterwards, keep the recordings and one live follow-up open for 30 days, in a private batch.
+
+If companies pay your invoice directly, choose the plan by your public sales. At ₹1,50,000 of public sales a year, that is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹21,999 for the year). You can export attendance as a CSV for the HR team.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered spoken English trainers and two partners with separate logins.
 
 
 
@@ -1600,6 +2170,17 @@ Do not begin with a recorded-only course. Without an audience the student never 
 A batch timetable: subject, days, time and teacher, with its live classes. Studio preview · sample data.
 
 
+### Six speeches in six weeks
+
+Every week the student speaks once for three minutes. The task gets harder, the time does not grow.
+
+- Week 1, my work or my study. A topic with no research, so the fear is only of speaking.
+- Week 2, one object. Hold it, describe it. Hands get something to do.
+- Week 3, a story with one turn. Beginning, problem, change. No moral at the end.
+- Week 4, disagree politely. A view the class does not share, with two reasons.
+- Week 5, explain a number. One chart or one figure, made clear to a child.
+- Week 6, the first speech again. The same topic as week one. Play both recordings to the student in private.
+
 
 
 
@@ -1631,6 +2212,13 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 One thing to keep, one thing to change. A list of nine mistakes makes a nervous speaker stop.
 
 Ask students to record themselves on their phone each week and watch it alone first. AllCoaching does not collect or mark student recordings, so if you want to see a clip, ask for a link or a WhatsApp video. Save the first speech and the last one. The student hears the difference, and you do not have to argue for it.
+
+### Problems in online speaking batches
+
+- Two students talk, eight listen. Publish the speaking order before class.
+- A student goes blank. Teach one rescue line in week one, such as "Let me say that again", and let everybody practise it.
+- Feedback turns into praise. Ask each listener to name the sentence they remember.
+- Cameras are off because of poor internet. Let them speak on audio and send a phone recording of the same speech.
 
 
 
@@ -1688,6 +2276,29 @@ Launch small, learn from the first group, then record more.
 - Offer the company versionSend past students' managers a one-page plan.
 
 
+
+### Words you can copy: page headline and WhatsApp message
+
+Course page headline: "Six weeks, six speeches, ten people. You will speak in every class."
+
+WhatsApp message to a college group: "Placement interviews begin next month. I spent [number] years on the other side of the table. This week I am running five evenings of practice for 10 students: introduction, three common questions, one mock round each. [Dates], 7 pm, on Zoom. Details and booking: [link]. I cannot promise a job. I can promise that you will answer out loud every day."
+
+
+
+
+
+
+## Club, institute, one-to-one or own academy: how should a coach sell?
+
+
+Your own academy suits you when: you want repeat batches, recorded theory and fees in one place. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyYou want repeat batches, recorded theory and fees in one placeYou find the first ten people. After that, their friends help
+One-to-one coachingSenior people with a specific speechHigh fee, limited by your hours
+Working for a training companyRegular corporate daysThey own the client and set the slides
+Free talks and LinkedInLetting people hear you before they payA good first step. Always end with a date for the paid batch
 
 
 
@@ -1797,6 +2408,16 @@ Public speaking class online kaise shuru karein?Das logon ka chhe hafte ka batch
 
 Can I use students' speech videos as testimonials?Only with written permission. For a minor, ask the parent. Many people will prefer that a first attempt stays private.
 
+I want to start a public speaking academy for kids online. How do I set it up?Group by age, keep 6 to 8 children in a batch and give each child a turn in every class. Sell a term, not a single class. On AllCoaching you can run the batches, attendance, recordings and parents' fees under your own name.
+
+What is the difference between a personality development course and a public speaking course?Public speaking teaches one skill you can hear improve. Personality development is wider: grooming, manners, body language, confidence. For selling, a specific promise, such as speaking for three minutes without notes, is easier to believe.
+
+Do I need a studio or a professional camera to coach speaking online?No. A phone or laptop at eye level, light from the front and clear audio are enough. Spend on a microphone before a camera, because your voice is the lesson.
+
+मैं बच्चों को पब्लिक स्पीकिंग सिखाना चाहती हूँ। शुरुआत कैसे करूँ?6 से 8 बच्चों का एक बैच बनाइए, उम्र के हिसाब से। हर क्लास में हर बच्चे को बोलने का मौका दीजिए। पहली और आखिरी स्पीच की रिकॉर्डिंग माता-पिता की लिखित अनुमति से ही कीजिए। फीस और हाज़िरी AllCoaching पर रखी जा सकती है।
+
+Interview preparation ka online batch kitne din ka rakhun?Ek hafte ka sprint kaafi hai: roz ek ghanta, das log, aur sabka ek mock interview. Isse lamba rakhne par students beech mein chhod sakte hain.
+
 
 
 
@@ -1828,9 +2449,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Home baker or chef who wants to teach? How to film recipes, sell workshops and recorded courses, what FSSAI covers, what to charge and which plan fits you.
+**Summary:** Home baker or cook who wants to teach? Six real-life situations answered, an 8-lesson cake course plan, FSSAI basics, launch message and the plan that fits you.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -1853,6 +2474,8 @@ It is not for taking cake orders or delivery. Keep those on WhatsApp or an order
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: A paid live workshop. It tests demand in one evening, and the questions become your course outline.
 
 - Product order: live workshop, then recorded course, then professional batch.
@@ -1865,6 +2488,54 @@ It is not for taking cake orders or delivery. Keep those on WhatsApp or an order
 
 - Not for you if: you want to take cake orders. Better fit: An ordering app or WhatsApp catalogue.
 
+
+
+
+
+
+
+## What kind of baker or cook are you? Six situations answered
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I bake eggless cakes from home in Indore and get 5 or 6 messages a week asking me to teach. How do I start?
+
+Take the recipe asked for most often and run one paid workshop on Zoom, two weeks from now. With 20 people at ₹499 it brings ₹9,980. If you do this every month, the year is ₹1,19,760, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹18,975 for the year).
+
+Reply to the next five messages with the date and a link, not with free tips. Keep Saturday free of cake orders for the first workshop. Baking for a client and teaching at the same hour goes badly.
+
+### I am a trained pastry chef. I want to teach people who will open their own cake business. What should I charge and how?
+
+Sell a four-week professional batch to a small group, and price it as business training, not as a recipe class. For example, 12 people at ₹9,999, four times a year, is ₹4,79,952. The plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+Your students are paying for costing, shelf life, packing and what to say to a customer who wants a discount. Give a costing sheet in week one. Do not promise orders or income, and put your own training on the page so they can judge it.
+
+### I cook regional food, Bengali and Assamese. My audience is Indians abroad who miss it. Will a course work?
+
+Yes, with a recorded course, because time zones make live cooking hard. Teach ten dishes and give a substitute for each ingredient that is hard to buy abroad. At ₹1,999 and 15 sales a month, the year is ₹3,59,820, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹39,986 for the year).
+
+If most of your buyers use iPhones, compare Growth, which has your own iOS app after 30 days. Ask Razorpay about international cards on your account before the launch.
+
+### I have a YouTube cooking channel with 80,000 subscribers. Ads pay very little. What can I sell?
+
+Sell a plan, not more recipes: a four-week tiffin course with menus, shopping lists and what to prepare on Sunday. Free recipes are everywhere. Knowing what to cook on Thursday is not. At ₹799 and 40 sales a month, the year is ₹3,83,520, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹41,763 for the year).
+
+Put the course link first in the description of your ten most-watched videos. Those videos still bring people, months after you made them.
+
+### I only teach hands-on classes in my kitchen in Delhi, 6 people at a time. Do I need this?
+
+No, not for the kitchen class. A payment link and a WhatsApp list are enough for six people.
+
+It becomes useful when someone outside Delhi asks, or when you want to send people the theory before they come. A one-hour recorded lesson on oven, tins and measuring would leave your kitchen time for baking.
+
+### My mother cooks wonderfully but speaks only Hindi. Can we make a course together?
+
+Yes. She cooks and talks in Hindi; you film, write the recipe PDF and handle the page. Begin with five pickles or five winter sweets. At ₹499 and 15 sales a month the year is ₹89,820, and AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹15,981 for the year) is the plan. Starter has three logins, so each of you can have one.
+
+Do not make her perform. The way she says "itna namak" and shows it in her palm is why people will buy. Weigh that palm once and write the grams in the PDF.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered followers who do not buy and starting from home.
 
 
 
@@ -1902,6 +2573,19 @@ The professional batch usually has fewer buyers and a higher price. Offer it onl
 Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch. Studio preview · sample data.
 
 
+### An eight-lesson eggless cake course, lesson by lesson
+
+One base, then small changes. A student who finishes can bake four different cakes.
+
+- Lesson 1: your oven. Finding the hot side with slices of bread.
+- Lesson 2: measuring in grams and in cups, and why the two differ.
+- Lesson 3: the vanilla sponge, in full, with what the batter should look like.
+- Lesson 4: three failures on purpose: sunk, cracked, gummy.
+- Lesson 5: chocolate and fruit versions of the same sponge.
+- Lesson 6: whipped cream in Indian heat, and what to do when it splits.
+- Lesson 7: levelling and a simple finish with a spoon, no turntable needed.
+- Lesson 8: storing, carrying and cutting.
+
 
 
 
@@ -1933,6 +2617,13 @@ PDF notes: add your logo and each student's name as a watermark, and choose whet
 Send the ingredient list two days before a live class, so that students can cook along. Keep the last 20 minutes for questions. In the recorded course, students can ask a question on the lesson, and you answer once for everyone who has the same problem.
 
 A short quiz works for baking science, such as why the cake cracked or which leavening to use. Taste and texture you judge from a photo, on WhatsApp or in class.
+
+### What goes wrong in a live cooking class
+
+- Half the class is still chopping. Send the list and a photo of everything laid out, two days before.
+- Ovens finish at different times. End the live class when the tin goes in, and collect photos later.
+- One person asks ten questions. Keep a fixed question time after each stage.
+- Someone has an allergy. List nuts, milk, gluten and egg on the course page, and ask people to tell you before the class.
 
 
 
@@ -1990,6 +2681,29 @@ Launch small, learn from the first group, then record more.
 - Repeat by seasonPlan one new workshop before Diwali, Christmas and the wedding months.
 
 
+
+### Words you can copy: page headline and WhatsApp message
+
+Course page headline: "Eggless sponge that does not sink. Bake it with me, live, this Sunday."
+
+WhatsApp message to past customers: "Many of you asked how I make the eggless vanilla cake. I am teaching it live on [date] at 11 am, two hours, on Zoom. You will bake along with me. You get the printed recipe and the recording. Seats are for 20 people, so that I can answer everyone. Book here: [link]."
+
+
+
+
+
+
+## Where should a home baker sell: own site, YouTube or a workshop marketplace?
+
+
+Your own academy suits you when: you already get requests and want repeat students. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyYou already get requests and want repeat studentsYou bring the people, and you keep their names for the next workshop
+YouTube or InstagramShowing the cut slice and being foundFree recipes build trust, not a steady fee
+An event or workshop listingYou want strangers in your city for one dateGood for a single class. The buyer belongs to the listing
+WhatsApp and UPIOne workshop for people you knowWorks. Checking 30 payment screenshots on the day is the hard part
 
 
 
@@ -2099,6 +2813,16 @@ How much should I charge for an online baking workshop?It depends on the recipe,
 
 Online cooking class kaise shuru karein?Ek recipe chuniye jo log sabse zyada poochte hain, do ghante ki live workshop rakhiye, payment pehle lijiye aur saaman ki list do din pehle bhejiye. Phir usi ko record karke course banaiye.
 
+I am a home baker with only 3,000 followers. Is that enough to sell a workshop?It can be, if some of them already ask for recipes. A workshop needs 10 to 20 people, not thousands. Message past customers first, because they have tasted your work.
+
+Which app is best for selling cooking classes in India?Choose by what you sell. For live workshops, recorded courses and recipe PDFs under your own name, AllCoaching fits, from ₹6,999 a year plus 10% per sale, plus GST. For taking food orders, use an ordering app or a WhatsApp catalogue.
+
+Should I sell a recipe e-book or a video course?Sell the video course when texture and timing matter, as in bread and cakes. A PDF alone suits people who already cook. On AllCoaching you can put the PDF inside the course.
+
+मैं घर से केक बनाती हूँ। बेकिंग क्लास ऑनलाइन कैसे बेचूँ?जिस रेसिपी के बारे में लोग सबसे ज़्यादा पूछते हैं, उसकी दो घंटे की लाइव वर्कशॉप रखिए। पेमेंट पहले लीजिए और सामान की सूची दो दिन पहले भेजिए। फिर उसी को रिकॉर्ड करके कोर्स बनाइए।
+
+Kya mujhe cooking course ke liye GST lena padega?Ye aapki saal ki kul kamai aur state par depend karta hai. Course ki fees aur cake ki bikri dono ginti mein aati hain, isliye apne CA se ek baar poochh lijiye.
+
 
 
 
@@ -2130,9 +2854,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Designer, editor or photographer planning a paid course? Project-based lessons, screen recording, asset licences, project reviews, fees and the plan that fits.
+**Summary:** Designer, video editor or photographer? Six situations answered, from freelancers to wedding shooters: what to sell first, a 4-brief course and the plan that fits.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -2155,6 +2879,8 @@ It is not the fit if you want a marketplace to find buyers for you. Then list on
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: A short course that ends in one piece a client would pay for.
 
 - Product order: single-project course, then portfolio course, then client skills batch.
@@ -2167,6 +2893,54 @@ It is not the fit if you want a marketplace to find buyers for you. Then list on
 
 - Not for you if: you want buyers from a marketplace. Better fit: A course marketplace.
 
+
+
+
+
+
+
+## Designer, editor or photographer: six situations and the pick for each
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I am a freelance video editor earning about ₹50,000 a month from clients. I want a course so that I am not trading hours for money. What first?
+
+Teach the one job clients already pay you for, as a project course with one live review a week. At ₹2,999 and 8 students a month, the year is ₹2,87,904, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹34,592 for the year).
+
+Do not leave client work. Your next module comes from this month's client problem, once the names are removed. Block two mornings a week for recording and treat them as a client booking.
+
+### I design YouTube thumbnails. I have 9,000 followers on X and LinkedIn, no YouTube channel. Can I sell a small course?
+
+Yes. Five thumbnails, five real briefs, two and a half hours of video. At ₹1,299 and 15 sales a month, the year is ₹2,33,820, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹30,381 for the year).
+
+Post one before-and-after a day for two weeks, with the reason for each change, and link the course under the best three. Do not promise clicks or views. You can teach contrast, hierarchy and wording; you cannot control what a video earns.
+
+### I am a wedding photographer in Udaipur. Assistants learn from me for free and then leave. Should I teach instead?
+
+Yes. Turn the training you already give into a paid batch, and hire from it. For example, 15 people at ₹12,000, three times a year, is ₹5,40,000, and the plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+Put camera settings, culling and editing online. Keep one real shoot day for the end, with the couple's written permission. The best two or three students become your season's assistants, and they arrive trained.
+
+### I teach at a design institute that pays me per class. Can I start my own course on the side?
+
+Read your contract first, then build something the institute does not teach. Look for words such as exclusivity, non-compete and ownership of material. Do not reuse slides you made for them.
+
+Start at a small size: 5 students a month at ₹2,499 is ₹1,49,940 a year, on AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹21,993 for the year). Client skills, meaning briefs, revisions and invoices, are a good first topic, because many institutes leave them out.
+
+### I want to teach mobile video editing in Hindi to shop owners and local sellers. They will not buy an "editing course".
+
+So do not call it one. Call it "make your shop's reel in 20 minutes, from your phone". At ₹499 and 40 sales a month, the year is ₹2,39,520, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹30,951 for the year).
+
+Teach one app, one format and one offer: a new-stock reel. Add a WhatsApp number on the page, since this buyer likes to ask before paying. Everything they see should be in Hindi, including the button names you read aloud.
+
+### We are two people, one designer and one motion artist. We want a cohort course with 50 students at ₹15,000.
+
+Take a plan with 0% commission before the first payment. Two cohorts a year bring ₹15,00,000. The plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year). A yearly plan with a fee per sale would cost more at this size.
+
+Each of you gets a login. With 50 students, individual reviews are not possible in one session, so divide them into five groups of ten and review two projects from each group every week.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered adding your own academy beside Udemy and protecting course videos.
 
 
 
@@ -2204,6 +2978,16 @@ The client skills batch is where your working experience shows. A tutorial chann
 Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them. Studio preview · sample data.
 
 
+### A four-week project course, brief by brief
+
+Shown here for short video editing. The same shape works for thumbnails, posters or food photography.
+
+- Week 1, brief one: a 30-second reel for a local café. Sorting clips, first cut, sound. No effects.
+- Week 2, brief two: the same clips for a different customer. The student learns that the message changes the cut.
+- Week 3, brief three: a talking-head video with captions. Pace, pauses, readable text on a phone.
+- Week 4, brief four: a real person's video, found by the student. They must ask what the person wants before they open the software.
+For every brief give three things: the starting files, a one-page brief as PDF, and your own version, which opens after the live review. Scheduled content lets you hold that last file back.
+
 
 
 
@@ -2235,6 +3019,13 @@ What students see in your app: your academy home, the lesson player and their li
 Ask for a link, not a file, and review four or five projects live each week. AllCoaching has no project submission or marking feature, so students share a Drive, Behance or unlisted video link in your group.
 
 Use the same five questions for everyone: is the message clear, what do you see first, does the type read on a phone, is the pacing right, does it answer the brief. Students soon start asking those questions themselves.
+
+### Problems design and editing teachers face
+
+- Students have different software. Name one tool for the course and say so before payment. Explain ideas in a way that carries over.
+- Laptops are slow. Give lighter copies of the video files.
+- Everybody's work looks like yours. Show two finished versions of each brief that do not match.
+- Students ask for jobs. Teach them to write to ten small businesses, and make that the last assignment.
 
 
 
@@ -2292,6 +3083,29 @@ Launch small, learn from the first group, then record more.
 - Show student workWith permission, publish before and after pieces beside the course link.
 
 
+
+### Words you can copy: page headline and launch post
+
+Course page headline: "Four client briefs. Four finished edits. One review every Saturday."
+
+LinkedIn or Instagram post: "I have edited reels for local brands for [number] years. The hardest part was never the software. It was knowing what to leave out. I am taking [number] people through four real briefs, starting [date]. Files included, live review every Saturday. The first lesson is open: [link]."
+
+
+
+
+
+
+## Udemy-style marketplace, YouTube or my own site: where should a designer sell?
+
+
+Your own academy suits you when: you want live reviews, your own price and repeat students. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyYou want live reviews, your own price and repeat studentsYou bring the buyers. Your site is also your portfolio
+A course marketplaceA short introductory class that strangers can findThe marketplace decides discounts and terms. Check them on its own pages
+YouTubeShowing taste and problem-solvingViewers come for a single answer. A course sells order and feedback
+Teaching for an instituteA fixed income per classTheir students and their brand. Your contract may limit your own course
 
 
 
@@ -2401,6 +3215,16 @@ Video editing course kaise beche?Ek chhota project chuniye, jaise reel ya highli
 
 Do I need a high-end camera to teach photography online?No. You need to show the decision before the shot: position, light and settings. A phone can film that while you shoot with your own camera.
 
+I am a graphic designer. Should I sell on Udemy or on my own website?A marketplace can bring strangers and sets its own terms and discounts. Your own website keeps your price, your student list and your brand, but you do the marketing. Many designers can use a short class on one and the full course on the other, if the marketplace's agreement allows it.
+
+How do I price a design course when free tutorials are everywhere?Price the review and the real briefs, not the hours of video. Compare it with what one small client job pays. The prices on this page are examples.
+
+Can I stop students from downloading and sharing my project files?Not fully. Files that students must edit have to be downloaded. Protect the lessons, which play in a DRM player with the student's name on screen, and share only files you are allowed to give away.
+
+मैं वीडियो एडिटर हूँ। अपना कोर्स अपनी वेबसाइट पर कैसे बेचूँ?एक असली क्लाइंट जैसा प्रोजेक्ट चुनिए, शुरू से एक्सपोर्ट तक रिकॉर्ड कीजिए और हफ्ते में एक लाइव रिव्यू रखिए। AllCoaching पर कोर्स पेज, UPI पेमेंट और वीडियो सुरक्षा एक जगह मिलती है। 7 दिन का फ्री ट्रायल है।
+
+Mobile video editing ka course kitne din ka hona chahiye?Dukandaar jaise busy logon ke liye ek hafta kaafi hai: roz 15 minute aur aakhir mein ek taiyaar reel. Career banane walon ke liye chaar hafte aur chaar project rakhiye.
+
 
 
 
@@ -2434,9 +3258,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Tailoring, stitching or fashion design teacher? A first blouse or kurti course, filming cutting clearly, pattern PDFs, fees, and the plan that fits you.
+**Summary:** Tailoring or fashion teacher? Six situations answered, from village students to design entrance batches: what to sell, a 9-lesson kurti plan and the plan that fits.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -2459,6 +3283,8 @@ It is not the fit if you want to take stitching orders. That needs an order and 
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: One garment, start to finish. The student should be able to wear the result.
 
 - Product order: first kurti, then blouse course, then design batch.
@@ -2471,6 +3297,54 @@ It is not the fit if you want to take stitching orders. That needs an order and 
 
 - Not for you if: you want to take stitching orders. Better fit: An order book or boutique software.
 
+
+
+
+
+
+
+## Six tailoring and fashion teachers, and what each should do
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I run a ladies tailoring class in Nagpur with 30 women at ₹700 a month. I want to teach women in villages who cannot come. How?
+
+Record one kurti course in the language you already teach in, and keep the videos short, because many will watch on mobile data. At ₹599 and 20 sales a month the year is ₹1,43,760, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹21,375 for the year).
+
+Your present students are your best sellers. Each one has a sister or cousin in another town. Give them a discount code to share. Add one live doubt class on Sunday afternoon, when the house is quieter.
+
+### I have a boutique in Kochi. I want to train my own staff and also sell the same lessons outside. Possible?
+
+Yes. Use one course for both, with your staff added by hand and outside students paying online. If outside students bring ₹1,43,904 a year, at ₹1,499 and 8 sales a month, the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹21,389 for the year).
+
+Keep your boutique's own finishing methods and client measurements out of the public course. Make a second course only for staff if you need one.
+
+### I studied at a fashion institute and want to help students prepare for design entrance exams. What should I build?
+
+Build an exam batch, not a stitching course: drawing practice, visual tests with a timer, and a weekly live review. With 40 students at ₹12,000 a year, fees are ₹4,80,000, and the plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+Objective questions can run as timed tests with rank and percentile. Drawings cannot be graded inside the app, so review them live. Take the pattern from the institute's current official notice, and do not promise selection.
+
+### I am a tailor. I know the work, but I have never taught and I am shy on camera.
+
+You do not need to show your face. Film your hands, the cloth and the chalk. Choose the garment customers praise most. Record one helper learning it from you, and keep the questions that person asks.
+
+Start with 10 people you know at ₹399. If they finish the garment, put the course on AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹14,181 for the year), which fits even at 15 sales a month, ₹71,820 a year.
+
+### I teach blouse cutting on YouTube in Telugu, with 60,000 subscribers. People ask for paper patterns.
+
+Sell the pattern set with a fitting course: ten bust sizes, printable, with one video on changing each size. At ₹799 and 50 sales a month, the year is ₹4,79,400, and the plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+Allow download for the pattern PDFs, because people must print them, and keep the student's name on each page. Show in the first minute how to check that the print came out at the right size: draw a one-inch square on every sheet.
+
+### I want to teach fashion illustration and design to college students as a 3-month course with a certificate.
+
+Run it live with 20 students and end it with a portfolio of eight pieces. At ₹9,000 for three months and three batches a year, fees are ₹5,40,000. The plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+The certificate shows completion of your course. It is not a diploma. The portfolio is what a student will show at an internship interview, so spend the last month on it.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered completion certificates for skill courses and selling recorded courses only.
 
 
 
@@ -2508,6 +3382,20 @@ Teach the blouse after the kurti. Fitting mistakes in a blouse make beginners gi
 PDF notes: add your logo and each student's name as a watermark, and choose whether it can be downloaded. Studio preview · sample data.
 
 
+### A first kurti course, lesson by lesson
+
+For someone who has a machine at home and has never cut cloth.
+
+- 1. The machine: threading, tension and a straight line on waste cloth.
+- 2. Six measurements: how to take them on yourself and on another person.
+- 3. The paper pattern: front and back, drawn at full size.
+- 4. Cutting: grain line, folding, seam allowance.
+- 5. Shoulders and neck: with the facing shown slowly.
+- 6. Sleeves: the joint where most beginners stop, in two camera views.
+- 7. Side seams and slits.
+- 8. Hem and pressing.
+- 9. Fitting: tight at the chest, loose at the back, pulling at the arm, and the correction for each.
+
 
 
 
@@ -2539,6 +3427,13 @@ Doubts: every student question is tied to the lesson and the minute in the video
 Run one live doubt class a week and ask for three photos: front, side and back, worn. Most fitting problems show up in those three views. AllCoaching has no feature for submitting photos for marking, so collect them on WhatsApp.
 
 Give a size chart and a blank measurement sheet as PDFs. A student who writes down six measurements before the class asks a clearer question. A short quiz on seam allowance and fabric grain catches the usual mistakes before the scissors do.
+
+### Problems that come up in stitching classes
+
+- The student's kurti is tight at the armhole. Ask for the shoulder measurement again before you look at anything else.
+- Two students have different machines. Make one lesson each for the hand machine and the motor machine.
+- Cloth is wasted and the student feels guilty. Make old bedsheets the official cloth of week one.
+- Women share one phone at home. Keep lessons under eight minutes and open for the full access period.
 
 
 
@@ -2596,6 +3491,29 @@ Launch small, learn from the first group, then record more.
 - Sell the next garmentOffer the blouse course when a student finishes the kurti.
 
 
+
+### Words you can copy: page headline and WhatsApp message
+
+Course page headline: "Stitch your first kurti at home. Nine short lessons, pattern included."
+
+WhatsApp message in Hinglish: "Namaste. Maine ghar baithe kurti silna sikhane ka course banaya hai. Nau chhote video, pattern ka PDF, aur Sunday ko live doubt class. Pehla lesson free dekh sakte hain: [link]. Purani bedsheet se practice shuru ho jaati hai, naya kapda mat kaatiye."
+
+
+
+
+
+
+## YouTube, a boutique class or my own app: where should I teach stitching?
+
+
+Your own academy suits you when: you want to sell a complete garment course and patterns in your own name. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyYou want to sell a complete garment course and patterns in your own nameYou bring the students, and you can add the next garment any time
+YouTubeSingle tips such as a neck designGood for being found in your language. It does not take a student from start to finish
+A class at your boutiqueFitting, fabric and advanced blousesBest for touch, limited to people near you
+WhatsApp videosA few relatives and neighboursVideos get forwarded, and new students ask you to resend everything
 
 
 
@@ -2705,6 +3623,16 @@ Silai class online kaise shuru karein?Ek kurti ka course banaiye, cutting upar s
 
 Should fashion design and stitching be one course?No. A stitching student wants a wearable garment. A design student wants sketching, fabric knowledge and a portfolio. Sell them separately.
 
+I teach stitching in a small town. Can I sell a course online if my students are not used to apps?Yes, if you keep it simple: one link, UPI payment and short videos. Help the first ten students by phone. Their questions tell you what to write on the page.
+
+Which platform is right for a tailoring teacher who wants an app in their own name?Look for recorded lessons, PDF patterns with download control, live classes and UPI payment. AllCoaching has these with your own Android app, from ₹6,999 a year plus 10% per sale, plus GST. It does not manage stitching orders or measurements.
+
+Can I sell printable sewing patterns with my course?Yes. Add them as PDFs inside the course and allow download for those files. Each PDF can carry the student's name as a watermark.
+
+मैं सिलाई सिखाती हूँ। गाँव की महिलाओं को ऑनलाइन कैसे सिखाऊँ?एक कुर्ती का कोर्स अपनी भाषा में रिकॉर्ड कीजिए, वीडियो छोटे रखिए और नाप का PDF दीजिए। रविवार को एक लाइव क्लास रखिए। फीस UPI से लीजिए और पहले दस लोगों की फोन पर मदद कीजिए।
+
+Silai course ki fees kitni rakhni chahiye?Apni offline class ki fees se shuru kijiye. Ek garment ka recorded course aam taur par poore mahine ki class se kam rakha jaata hai. Is page ke daam sirf udaharan hain.
+
 
 
 
@@ -2736,9 +3664,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Dance teacher moving classes online? How to film steps so students can follow, handle music rights, run paid batches, set fees and choose the plan that fits you.
+**Summary:** Dance teacher in India? Answers for Kathak schools, choreographers and NRI batches: what to sell first, a 6-week routine plan, camera tips and the plan that fits.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 15 min read
 
 
 On this page
@@ -2761,6 +3689,8 @@ It is not the fit if you only want to post reels, or if you rent out a studio by
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: Start with a fixed-length batch, because a clear end date is easier to buy.
 
 - Product order: six-week live batch, then step library, then event package.
@@ -2773,6 +3703,54 @@ It is not the fit if you only want to post reels, or if you rent out a studio by
 
 - Not for you if: you earn mainly from reels and brand deals. Better fit: Stay on Instagram and YouTube.
 
+
+
+
+
+
+
+## Tell us your dance class: six situations and what we would do
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I run a Kathak class for 45 children in Lucknow. Parents want online classes during exams and holidays. What do I set up?
+
+Do not open a separate online school. Add an online option to the batches you already have, on AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year). If all 45 pay ₹1,200 a month through your academy, that is ₹6,48,000 a year, and a monthly plan has 0% commission.
+
+Keep the same timetable and mark attendance for both kinds of students in one place. Record the footwork lessons, tatkar and chakkar, as a step library, so a child who missed two weeks can catch up without a private class.
+
+### I am a Bollywood choreographer with 1 lakh Instagram followers. I get DMs for sangeet choreography. Can I sell it as a course?
+
+Yes. Sell a ready sangeet routine as a package: a recorded breakdown and two live checks before the function. One price for the whole group is easier for a family than a fee for each person. At ₹4,999 and 8 groups a month in the season, four months bring ₹1,59,968. The plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹22,996 for the year).
+
+Offer three routines only: for friends, for the couple, for parents. The parents' routine needs steps that work in heavy clothes. Teach with counts, and let the family play the song at home, because the song rights are not yours to sell.
+
+### I teach Bharatanatyam to children of Indian families in the UK, Canada and Dubai. They want certificates and their own app.
+
+Choose Growth, because families abroad often use iPhones and Growth has your own iOS app after 30 days on the plan. For 35 students at ₹3,500 a month, fees are ₹14,70,000 a year, and the plan is AllCoaching monthly Growth (₹5,999 a month with 0% commission, ₹71,988 for the year).
+
+Make a batch for each time zone. Your academy can issue a course completion certificate, which is not the same as a graded exam from a dance board. If parents want the graded exam, tell them which board you prepare for and that the board examines the child.
+
+### I have a fitness dance class of 60 women in my society and nearby. Should it be live or recorded?
+
+Live in the morning, recorded for the rest of the day, in one monthly membership. At ₹800 a month, 60 members pay ₹5,76,000 a year. The plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+YouTube Live is enough for this class, because you do not correct each person. Keep Zoom for a small beginners' group. Ask new members about injuries before they jump, and tell them to see a doctor if they have pain.
+
+### I teach dance at a school and want a side income on weekends. I have no followers.
+
+Start with 10 students you can reach by phone, for one weekend batch of six weeks. At ₹1,500 each it is ₹15,000 for a batch. Use the 7-day free trial to build the page, and pay for AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹14,499 for the year) only when the first batch is ready to start.
+
+Read your school contract before you teach its students privately. Ask the first ten parents for one short review, and use that instead of an advertisement.
+
+### We are a studio with four instructors in Bengaluru: hip hop, contemporary, salsa and kids. Can we run everything from one app?
+
+Yes. Take a plan with five logins, so that you and four instructors each have your own. That is Growth. With 120 online students at ₹1,000 a month, fees are ₹14,40,000 a year, and the choice is AllCoaching monthly Growth (₹5,999 a month with 0% commission, ₹71,988 for the year).
+
+One course for each style, one batch for each slot. Instructors get the Editor role: they can add lessons, and they cannot see your billing. Slot booking for the studio floor stays in the tool you use now.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered selling from an Instagram page and offline batches and attendance.
 
 
 
@@ -2810,6 +3788,18 @@ Keep a kids' batch and an adult batch separate from the first day. They learn at
 A batch timetable: subject, days, time and teacher, with its live classes. Studio preview · sample data.
 
 
+### A six-week beginner routine, class by class
+
+For adults who have never danced, one style, one song at home. Two classes a week.
+
+- Week 1: posture, weight change, the first eight counts. No music in class one.
+- Week 2: two more sets of eight. Add music at the end, at a slow speed.
+- Week 3: arms and direction. This is where most beginners get confused, so teach feet and arms in separate lessons.
+- Week 4: joining the four sets. Students send one short clip on WhatsApp if they are comfortable.
+- Week 5: expression and energy. The steps do not change this week.
+- Week 6: full routine, twice, and a group recording for those who agree to it.
+Record a five-minute recap after each class. Students can repeat it at home without sitting through the waiting in a class recording.
+
 
 
 
@@ -2840,6 +3830,13 @@ What students see in your app: your academy home, the lesson player and their li
 Keep the live batch small enough to look at every student once. Split the class: teach the step for ten minutes, then watch two or three students at a time while the others practise.
 
 AllCoaching does not collect or mark practice videos. Ask for a short clip on WhatsApp before the next class, and use attendance to see who is falling behind. Some students will not want to send a video, especially minors, so let parents decide.
+
+### Common problems in online dance batches
+
+- Everyone is half a beat behind on Zoom. That is the internet, not the students. Judge steps, not timing, or ask them to dance to music playing in their own room.
+- You cannot see feet. Show one photo of the right phone position before class one.
+- Strong students are bored. Give them the next set in the step library, not a separate class.
+- A flat with people living below. Offer a version of every step without jumps.
 
 
 
@@ -2897,6 +3894,29 @@ Launch small, learn from the first group, then record more.
 - Offer the next levelIn week five, open the next batch to current students first.
 
 
+
+### Words you can copy: page headline and WhatsApp message
+
+Course page headline: "Dance at your sister's sangeet in three weeks, even if you have never learnt."
+
+WhatsApp message to parents: "Hello, this is [name] from the dance class. We are opening a weekend online batch for ages 7 to 10 from [date], Saturday and Sunday at 11 am, six weeks, one full routine. You can see how I teach in this free lesson: [link]. Children need a clear space of about six feet and a phone kept at waist height."
+
+
+
+
+
+
+## Own app, Instagram, or a class marketplace: where should a dance teacher sell?
+
+
+Your own academy suits you when: you already get enquiries and want batches, recordings and fees together. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyYou already get enquiries and want batches, recordings and fees togetherYou do the marketing, and the student list is yours
+Instagram and YouTubeShowing your style and getting the first enquiryYou do not own the audience, and a DM is a poor place to track 40 payments
+Fitness or class-booking appsYou want walk-ins for a studio near youThey sell a slot, not a course that you own
+Zoom link and UPIOne batch of friends and neighboursFine for the start. Recordings and renewals become manual work
 
 
 
@@ -3006,6 +4026,16 @@ Online dance class kaise shuru karein?Ek style aur ek level chuniye, chhe hafte 
 
 Do online dance students get a certificate?You can give a course completion certificate in your academy's name. It is proof of completion, not a degree or a government certificate.
 
+I am a dance teacher with no followers. How do I get my first online students?Call or message the parents and past students you already know, offer one six-week batch with a clear routine, and let them watch one free lesson. Ten known families are a better start than an advertisement. AllCoaching gives you the page and the payment; it does not bring students.
+
+Can I teach dance to students in the USA or UK from India?Yes. Make a batch for their time zone and run it live, with recordings for missed classes. Check with Razorpay that international cards work on your account. If they need an iPhone app, choose Growth or Pro, where it comes after 30 days on the plan.
+
+Is it better to charge monthly or for the whole batch?Charge for the whole batch when it ends with one routine. Charge monthly when the class never ends, such as Kathak training or fitness dance.
+
+मैं डांस टीचर हूँ। अपना खुद का ऐप कैसे बनाऊँ?AllCoaching पर अपना नाम और लोगो डालिए, पहला बैच बनाइए, अपना Razorpay जोड़िए और Android ऐप अपने Google Play खाते पर डालिए। डेवलपर की ज़रूरत नहीं है। 7 दिन का फ्री ट्रायल है। उसके बाद yearly Starter ₹6,999 साल और हर बिक्री पर 10% है, GST अलग।
+
+Kathak ya Bharatanatyam online sikhana possible hai?Haan, basic footwork, hastak aur theory online achhe se ho jaati hai. Batch chhota rakhiye, camera mein pair dikhne chahiye, aur mahine mein ek baar offline class ho sake to rakhiye.
+
 
 
 
@@ -3039,9 +4069,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Art teacher selling drawing or painting classes? The overhead camera setup, a first course outline, how to review student artwork, fees and the plan that fits.
+**Summary:** Drawing or painting teacher? Answers for home classes, portrait artists and folk art: what to sell first, a 10-lesson plan, phone setup and the plan that fits.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -3064,6 +4094,8 @@ It is not the fit if you want to sell finished paintings. That is an online shop
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: Launch one medium at one level. A pencil-only course needs no costly material, so more people can start today.
 
 - Product order: pencil foundation, then kids' weekend batch, then medium course.
@@ -3076,6 +4108,54 @@ It is not the fit if you want to sell finished paintings. That is an online shop
 
 - Not for you if: you want to sell paintings or prints. Better fit: An online store.
 
+
+
+
+
+
+
+## Six art teachers, six different answers. Which one is you?
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I teach drawing to 25 children in my flat in Thane on weekends at ₹800 a month. How do I go online without losing them?
+
+Keep the weekend class and sell a second product online: a recorded holiday drawing course for the same children and their cousins. At ₹999 and 40 sales in the year, that is ₹39,960. Start with AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹10,995 for the year).
+
+Do not turn the flat class into a Zoom class. Parents pay you for two quiet hours away from a screen. The recorded course works for summer, Diwali and the weeks when a child travels.
+
+### I am a fine arts graduate. I paint portraits and want to teach adults. I have 12,000 followers on Instagram.
+
+Teach one medium for one result: a graphite portrait from a photo, in ten lessons. Followers who paint at home already know that faces are hard, so you do not have to explain why they need it. At ₹1,999 and 12 sales a month, the year is ₹2,87,856. The plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹34,588 for the year).
+
+Show the ugly middle stage of a portrait in your reels, not only the finished face. It tells a beginner that their own bad middle stage is normal, and that is the reason they will trust your course.
+
+### I want to teach Madhubani and Warli to people in cities and abroad. I am not good with technology.
+
+You can do this from a phone. You need an overhead stand, good daylight and one course of six motifs. For 100 students a year at ₹1,499, fees are ₹1,49,900, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹21,989 for the year).
+
+Set-up is by forms and buttons, and there are short studio tutorials in Hindi. Tell the story of each motif, because that is what a city student cannot get from a printout. If you learnt from a family or a village tradition, name it and give credit on the page.
+
+### Parents ask me to prepare their child for Elementary and Intermediate drawing grade exams. Can I run that online?
+
+Yes. Make it a dated exam batch: one live class a week, one timed practice paper every fortnight. With 30 children at ₹1,000 a month for six months, fees are ₹1,80,000, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹24,999 for the year).
+
+Take the paper pattern, size and dates from the exam authority's current notice, and put that notice in the course. Timed practice is the part parents cannot do at home. Do not promise a grade.
+
+### I sell digital art and use Procreate. Should I teach on my own site or on a course marketplace?
+
+Use both for different things, if the marketplace's terms allow it: a short beginner class there to be found, and the full course with weekly reviews on your own site. At ₹2,499 and 10 sales a month, your own site brings ₹2,99,880 a year on AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹35,490 for the year).
+
+Never give two places the same course at two prices. Check the marketplace agreement for exclusivity and for who sets discounts.
+
+### I am a school art teacher. I want one small course as a side income and very little daily work.
+
+Make a recorded course of five finished drawings and no live class. Answer questions once a week. At ₹499 and 10 sales a month, the year is ₹59,880, so AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹12,987 for the year) is enough.
+
+Check that your school allows private teaching. If you sell fewer than about 20 courses in the year, an unlisted playlist and UPI may cost you less than any platform.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered a school teacher's side income and followers who do not buy.
 
 
 
@@ -3113,6 +4193,17 @@ End every module with a finished piece. A student who has five drawings on the w
 Course content: modules hold videos, PDFs, tests and live classes, in the order you drag them. Studio preview · sample data.
 
 
+### A ten-lesson pencil foundation, drawing by drawing
+
+Five drawings, two lessons each. The student needs one pencil set, paper and an eraser.
+
+- 1 and 2, an apple. Light, shadow and the edge between them.
+- 3 and 4, a glass of water. Straight and curved lines, and drawing what is behind the glass.
+- 5 and 6, a leaf. Pattern without copying every vein.
+- 7 and 8, a folded cloth. Soft and hard shadows.
+- 9 and 10, a simple eye. Proportion first, detail last.
+End each pair with the same question for the student: which area is the darkest, and did you go dark enough? Beginners almost always stop too light.
+
 
 
 
@@ -3144,6 +4235,13 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 Review in the live class, on screen, a few pieces each week. AllCoaching does not have a space where students upload artwork for marking. Ask them to send a photo on WhatsApp the day before, choose three or four pieces that show a common mistake, and correct them live with the student's permission.
 
 For children, send parents two photos: the first week's drawing and the latest one. That comparison explains progress better than a report.
+
+### Problems that art teachers meet online
+
+- The paper looks yellow or grey on video. Turn off the room bulb and use daylight, or use two lamps of the same colour.
+- Children finish at different speeds. Keep a border design ready for the fast ones.
+- Parents correct the drawing. Ask them, kindly, to help with the camera and nothing else.
+- Students buy costly paint and then do not begin. Give a three-item list for lesson one.
 
 
 
@@ -3201,6 +4299,29 @@ Launch small, learn from the first group, then record more.
 - Show student workWith permission, post before and after drawings and link to the course page.
 
 
+
+### Words you can copy: page headline and WhatsApp message
+
+Course page headline: "Draw a face that looks like the person. Ten lessons, one pencil set."
+
+WhatsApp message to parents: "Hello. I have made a drawing course for ages 8 to 12 for the holidays: five drawings, ten short videos, printable references. Your child can do it at any time of day. Watch the first lesson free here: [link]. Send me a photo of the finished apple, and I will reply with one tip."
+
+
+
+
+
+
+## Own website, YouTube, or a course marketplace for an art teacher?
+
+
+Your own academy suits you when: you want weekly reviews, repeat students and your own price. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyYou want weekly reviews, repeat students and your own priceYou bring the students and keep their contact details
+YouTube and InstagramTime-lapse and tips that make people follow youA viewer enjoys watching you draw. That is different from learning to draw
+A course marketplaceYou want to be found by strangers with a short classThe marketplace sets the terms, and students remember its name
+WhatsApp photos and UPIA home class of 10 to 15 childrenEnough, until you want to sell recordings
 
 
 
@@ -3310,6 +4431,16 @@ Drawing classes online kaise start karein?Phone ko table ke upar seedha neeche k
 
 Can I sell a recorded painting course and live classes together?Yes. Put the recorded lessons and the weekly live class in one course, with one price and one access period.
 
+Which platform is best for a drawing teacher in India who wants an own app?Look for four things: recorded lessons, live classes, UPI payment and an app in your own name. AllCoaching gives all four, from ₹6,999 a year plus 10% per sale on yearly Starter, plus GST. It is not the fit if students must upload artwork for grading inside the app.
+
+How do I teach drawing online to children of different ages?Make separate batches by age, such as 6 to 8 and 9 to 12. Give both the same subject with a different level of detail, so that you prepare one lesson and not two.
+
+Can I sell Madhubani or Warli classes to students abroad?Yes, live or recorded. Write the course in the language they read, set class times for their evening, and check with Razorpay that international cards work on your account.
+
+मैं ड्रॉइंग सिखाता हूँ। ऑनलाइन कोर्स बेचने के लिए क्या चाहिए?एक फोन, टेबल के ऊपर लगाने वाला स्टैंड, दिन की रोशनी और पाँच तैयार ड्रॉइंग के पाठ। कोर्स अपनी वेबसाइट पर रखिए और फीस UPI से लीजिए। AllCoaching पर 7 दिन का फ्री ट्रायल है और कार्ड नहीं चाहिए।
+
+Kya bachchon ki drawing class ke liye alag app banana zaroori hai?Agar sirf ek ghar ki class hai to nahi. Jab recorded course, do ya zyada batch aur fees ka hisaab ek saath chahiye, tab apna app kaam aata hai.
+
 
 
 
@@ -3341,9 +4472,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Handwriting or calligraphy teacher? Plan a 30-day batch, print practice sheets, set the camera for kids, show parents progress and choose the plan that fits.
+**Summary:** Handwriting or calligraphy teacher? Six situations answered: home batches, Hindi script, board exam speed, a 30-day sheet plan and the plan that fits your fees.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 14 min read
 
 
 On this page
@@ -3366,6 +4497,8 @@ If you teach five children in your building, a printed workbook and UPI are enou
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: A 30-day batch with a fixed start date. The date brings parents to a decision, and the length matches the habit.
 
 - Product order: 30-day handwriting batch, then cursive follow-up, then calligraphy course.
@@ -3378,6 +4511,54 @@ If you teach five children in your building, a printed workbook and UPI are enou
 
 - Not for you if: you teach a few children nearby. Better fit: A printed workbook and UPI.
 
+
+
+
+
+
+
+## Six handwriting and calligraphy teachers, six plans
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I teach handwriting to 35 children in Kanpur in two batches at ₹600 a month. Schools ask me to come too. How do I grow without opening a second centre?
+
+Open one online 30-day batch beside the two offline ones, and use it for children who live far from you. With 20 children at ₹999, ten times a year, fees are ₹1,99,800, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹26,979 for the year).
+
+For schools, offer a short teachers' session and a printed sheet set, billed to the school. Put the school's children in their own batch, so that attendance is separate.
+
+### My child's classmates' parents keep asking me to teach them. I am a mother with neat handwriting, not a trained teacher. Can I?
+
+You can, for basic neatness, if you say who you are and start small. Teach five children for one month at a low fee, and compare their first and last page.
+
+You do not need a platform for five children. When 15 or more families ask, AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹16,587 for the year) suits you: 15 children at ₹799, eight months a year, is ₹95,880. Learn stroke order and grip from a good source before the first class.
+
+### I am a calligrapher. I do wedding cards. Adults want to learn modern calligraphy as a hobby.
+
+Sell a recorded brush-pen course that ends in one finished greeting card. At ₹1,299 and 15 sales a month, the year is ₹2,33,820, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹30,381 for the year).
+
+Hobby learners want a pleasant evening, not homework. Keep each lesson to one letter family, and give the practice sheets as downloads. Launch it before Diwali or the wedding season, when people want to write by hand.
+
+### Parents of Class 10 students want faster writing for board exams. Can I run a course just for speed?
+
+Yes, as a 21-day batch before the exams, and call it speed and legibility. With 40 students at ₹1,199 and three batches a year, fees are ₹1,43,880, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹21,387 for the year).
+
+Measure words per minute on day one, and again every week, with the same kind of passage. Do not promise marks. Tell the parents what changes: spacing, letter height and a pen grip that does not tire the hand.
+
+### I teach Hindi and Marathi handwriting, not English. Most online classes are only English. Is that a problem?
+
+No, it is your advantage. Say "Hindi handwriting" in the course title, because parents search for the script. With 25 children at ₹799 and ten batches a year, fees are ₹1,99,750, and the plan is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹26,974 for the year).
+
+Teach the headline, the matras and the joined letters as three separate weeks. These are the places where Hindi writing becomes hard to read. If you teach two scripts, make two courses.
+
+### I want to train other teachers in my handwriting method and let them run batches under my name.
+
+Start with a teachers' course, and do not call it a franchise until a lawyer has written the agreement. With 12 teachers at ₹15,000 and two batches a year, fees are ₹3,60,000, and the plan is AllCoaching yearly Growth (₹12,999 a year + 7.5% per sale, about ₹39,999 for the year).
+
+On one academy, teachers can have logins, up to 7 on Pro, you included. The platform does not divide income between you and them, so your agreement has to say who collects the fee.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered abacus and Vedic maths teachers and collecting monthly fees with reminders.
 
 
 
@@ -3415,6 +4596,18 @@ Group children by class, not by quality. A Class 2 child and a Class 8 child nee
 Batches with attendance: present, late or absent, marked from time in the live class or by hand. Studio preview · sample data.
 
 
+### A 30-day handwriting batch, week by week
+
+One sheet a day, ten to fifteen minutes. Sundays are free.
+
+- Days 1 to 3: the day-one sample, posture, paper angle and grip.
+- Days 4 to 9: lines and curves, then letters that begin with the same stroke, together.
+- Days 10 to 15: letter height. Three kinds only: tall, small and hanging.
+- Days 16 to 20: spacing. One finger between words at first, then by eye.
+- Days 21 to 25: full sentences, copied slowly.
+- Days 26 to 29: the same sentences, a little faster each day.
+- Day 30: the four lines from day one, written again.
+
 
 
 
@@ -3446,6 +4639,13 @@ PDF notes: add your logo and each student's name as a watermark, and choose whet
 Ask for one photo a week, not one a day. Daily photos from twenty children become your second job. AllCoaching does not collect or mark sheets, so parents send the weekly page on WhatsApp.
 
 On day one, ask each child to write the same four lines. On day thirty, ask for those lines again. Put the two photos side by side and send them to the parent. That picture is also your strongest reason for the next batch. Attendance shows which children need a call.
+
+### Problems with children's handwriting batches
+
+- The sheet is done in two minutes. Give fewer letters, and ask the child to circle the best one.
+- The grip is right in class and wrong at school. Send the grip photo to the parent, to put on the study table.
+- The parent writes the sheet. It happens. Ask for a ten-second video in place of a photo.
+- The child cries. Stop for the day. Handwriting that becomes a punishment does not improve.
 
 
 
@@ -3503,6 +4703,29 @@ Launch small, learn from the first group, then record more.
 - Show the change on day thirtyThen open admissions for the cursive batch.
 
 
+
+### Words you can copy: page headline and message to parents
+
+Course page headline: "Thirty days, one sheet a day. Compare your child's first page with the last."
+
+WhatsApp message to parents: "Hello. My next 30-day handwriting batch begins on [date] for Classes 3 to 5. One sheet a day, about 15 minutes, and live correction on Tuesday and Friday at 5 pm. You will get two photos at the end: day one and day thirty. I do not promise marks. I do promise to look at every child's grip. Free first lesson: [link]."
+
+
+
+
+
+
+## Workbook, home class or own app: what does a handwriting teacher need?
+
+
+Your own academy suits you when: batches of 15 or more, parents in other cities, or sheets you want to protect. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyBatches of 15 or more, parents in other cities, or sheets you want to protectLessons, sheets, attendance and fees in one place. You bring the parents
+Home classYoung children who need a hand on theirsThe best start for ages 4 to 6
+A printed workbookParents who will sit with the childLow effort for you, and nobody corrects the grip
+WhatsApp groupA single batch of friends' childrenFine until sheets, photos and fees mix in one chat
 
 
 
@@ -3612,6 +4835,16 @@ Handwriting class online kaise shuru karein?30 din ka batch banaiye, roz ek shee
 
 What is the right batch size for children?About 10 to 15 is a practical range for one teacher, so that each child is seen in a class. Use smaller groups for the youngest.
 
+Which online platform should I use for handwriting classes for kids?For one batch of known families, WhatsApp and UPI are enough. For several batches, printable sheets and attendance under your own name, AllCoaching fits, from ₹6,999 a year plus 10% per sale, plus GST. It does not score handwriting automatically.
+
+How long does it take to improve a child's handwriting?Many teachers use a 30-day cycle because it is long enough to build a daily habit. How much changes depends on age, grip and practice, so compare samples and do not promise a date.
+
+Can I teach Hindi handwriting online?Yes. Make a separate course for the script, with sheets for the headline, matras and joined letters. Put the word Hindi in the title so that parents can find it.
+
+मेरे पास 20 बच्चे हैं जिनकी लिखावट सुधारनी है। ऑनलाइन बैच कैसे चलाऊँ?10-10 बच्चों के दो बैच बनाइए। रोज़ एक शीट और एक छोटा वीडियो दीजिए, हफ्ते में दो लाइव क्लास रखिए। पहले दिन और तीसवें दिन एक जैसी चार लाइनें लिखवाइए और दोनों फोटो माता-पिता को भेजिए।
+
+Calligraphy course me kaun sa pen bataun?Beginner ke liye ek hi brush pen aur chikna kaagaz bataiye. Zyada saaman ki list dekhkar log shuru nahi karte. Doosre pen aakhri lesson mein dikhaiye.
+
 
 
 
@@ -3641,9 +4874,9 @@ Amit builds AllCoaching, the academy platform Indian educators set up themselves
 **Updated:** 2026-12-27T09:00:00+05:30  
 **Author:** Amit Ratan, Founder &amp; CEO, AllCoaching  
 
-**Summary:** Singing teacher planning paid online classes? What to sell first, how to get clean sound on Zoom, how to handle song copyright, what to charge and which plan fits.
+**Summary:** Singing teacher in India? Answers for home teachers, Instagram singers and NRI batches: what to sell first, an 8-week plan, sound setup and the plan that fits.
 
-Amit RatanUpdated 27 Dec 2026 · 8 min read
+Amit RatanUpdated 27 Dec 2026 · 16 min read
 
 
 On this page
@@ -3666,6 +4899,8 @@ If you teach only a few private students, one to one, Zoom and UPI are enough fo
 ## Key takeaways
 
 
+- Personal answers first: six situations with the pick, the plan and the yearly cost for each. Yours may be one of them.
+
 - Where to begin: Sell a small live batch first, then record the parts you repeat.
 
 - Product order: beginner live batch, then recorded riyaz course, then song workshop.
@@ -3678,6 +4913,54 @@ If you teach only a few private students, one to one, Zoom and UPI are enough fo
 
 - Not for you if: you teach one-to-one only, by time slot. Better fit: A booking calendar and UPI.
 
+
+
+
+
+
+
+## Which singing teacher are you? Six situations, six answers
+
+
+Find the one closest to you and read that answer first. The people and round numbers are examples that show how we choose, not customer stories. Yearly costs are before 18% GST and payment-gateway charges.
+
+### I teach Hindustani vocal to 30 students at home in Pune at ₹1,500 a month. About 12 want to continue online. What should I use?
+
+Keep the home classes as they are and open one online batch for the 12, on AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹28,599 for the year). Fees come to ₹2,16,000 a year if all 12 stay. Two 60-minute classes a week, six students in each, gives everyone a turn to sing alone.
+
+Run the class on Zoom from inside your academy, so the recording and the riyaz lesson sit in the same course. Do not move the other 18. Their reason for coming is the room, the tanpura and you.
+
+### I have 40,000 followers on Instagram who like my covers, but I have never sold a class. Where do I begin?
+
+Sell one short thing first: a four-week beginner batch for 15 people, not a full vocal course. At ₹1,200 each that is ₹18,000 from one launch. If you run it six times in a year, the plan that costs least is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹17,799 for the year).
+
+Followers came for your voice, not for lessons, so expect a small share of them to pay. Post one reel that corrects a common beginner mistake, such as running out of breath before the line ends, and link the batch page in your bio. The people who save that reel are your students.
+
+### I teach Carnatic music and my students are children of Indian families in the US and the Gulf. Can I run this from Chennai?
+
+Yes. Make one batch for each time zone and keep all of them in one academy. With 24 children at ₹3,000 a month, yearly fees are ₹8,64,000, and the plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year). If many families use iPhones, compare the plans that include your own iOS app after 30 days. The pick there is AllCoaching yearly Pro (₹24,999 a year + 5% per sale, about ₹68,199 for the year).
+
+Two things to check before you announce it. Ask Razorpay whether international cards are switched on for your account, because the money goes straight into your own Razorpay. And ask parents to test the sound settings once before the first class.
+
+### I only teach one to one, 10 students, each at a different time. Do I need a platform?
+
+Not yet. A calendar, Zoom and UPI are enough for 10 private students. AllCoaching has no slot booking, so it would not solve your scheduling.
+
+Look again when you notice you are explaining the same breathing exercise to all 10. Record it once, sell it as a riyaz course to them and to people who cannot pay for private lessons, and then a platform has a job to do.
+
+### I want to earn from recorded riyaz lessons only, without live classes. Will people buy that?
+
+Some will, if the recording does something a free video does not: it must be a daily routine in the student's own scale. Thirty exercises of 15 minutes, each in two or three scales, is a product. Ten lectures on the theory of ragas is not, because YouTube has it.
+
+At ₹999 and 15 sales a month the year is ₹1,79,820, so choose AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹24,981 for the year). Add one live question hour a month. It keeps people singing, and you hear what the next lesson should be.
+
+### We are three music teachers: vocal, harmonium and tabla. We want one school, one app and separate logins.
+
+Take one academy with a login for each teacher. Three logins fit in any plan, because Starter has three, you included. With 70 students at ₹1,000 a month, fees are ₹8,40,000 a year, and the plan is AllCoaching monthly Starter (₹3,999 a month with 0% commission, ₹47,988 for the year).
+
+Make each instrument its own course with its own batches. One of you must hold the Owner login, which handles the plan and the money. The studio does not split income between teachers, so settle that among yourselves in writing.
+
+Not on the list? Put your own students and fee into the AllCoaching plan page. It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered guitar and keyboard teachers and moving a WhatsApp group to your own app.
 
 
 
@@ -3715,6 +4998,19 @@ The riyaz course is the one that keeps earning. Record each exercise in the scal
 Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch. Studio preview · sample data.
 
 
+### An eight-week beginner singing course, week by week
+
+This outline is for adult beginners. Use it as a starting point and replace the songs with your own repertoire.
+
+- Week 1, breath and Sa. Sitting posture, slow breath, holding one steady Sa against the tanpura. Homework: five minutes, morning and evening.
+- Week 2, seven swaras. Up and down slowly, eyes closed, recording yourself on the phone.
+- Week 3, first alankars. Two patterns, two speeds. Listen for the swara that slips flat.
+- Week 4, taal. Clapping Teental and Keherwa while counting aloud, then singing over it.
+- Week 5, first bhajan, line one and two. Words first, then tune, then both.
+- Week 6, the full bhajan. Where to breathe is marked on the PDF.
+- Week 7, voice care and common faults. Singing from the throat, rushing, dropping the last word.
+- Week 8, a small recital. Each student sings alone for three minutes in the live class, with family invited.
+
 
 
 
@@ -3745,6 +5041,13 @@ What students see in your app: your academy home, the lesson player and their li
 Give one exercise a day and hear each student once a week in class. AllCoaching does not collect or mark audio recordings, so ask for a short voice note on WhatsApp, or keep the first ten minutes of class for listening.
 
 Use a short test for what can be checked on screen: naming swaras, taal counts, or which note a phrase ends on. For the voice itself, nothing replaces your ear.
+
+### What goes wrong in the first month, and the fix
+
+- Students join late and miss the warm-up. Put the warm-up in a recorded lesson and start the class with singing.
+- The tanpura app and the voice do not match. Fix the scale for the whole batch and write it on the class title.
+- People stop after week three. That is when it stops feeling new. Teach the first song line by then, even if the swaras are not perfect.
+- Fees come late. Set the access period to one month. Reminders go out before it ends, and you do not have to ask.
 
 
 
@@ -3802,6 +5105,31 @@ Launch small, learn from the first group, then record more.
 - Add the next productAfter two months, sell the riyaz course to people who cannot join your batch time.
 
 
+
+### Words you can copy: page headline and WhatsApp message
+
+Course page headline: "Sing your first bhajan in tune in eight weeks. For adults who have never learnt."
+
+WhatsApp message to old students: "Namaste. From 5 January I am starting a beginner singing batch online, Tuesday and Friday at 8 pm, eight weeks, only 8 seats. Each class is recorded, so a missed day is not lost. The first lesson is free to watch here: [link]. If someone at home wants to learn, please share it with them."
+
+Change the date, time and seats to your own. Give a number of seats only if you mean it.
+
+
+
+
+
+
+## Should I sell singing classes on my own app, on YouTube or through a class website?
+
+
+Your own academy suits you when: you have, or can find, your first 10 students and want to keep them for years. Two of these can work side by side: one place to be seen, one place to teach and be paid.
+
+WhereGood whenWhat to know
+
+Your own academyYou have, or can find, your first 10 students and want to keep them for yearsYou bring the students. The name, student list and fees stay yours
+YouTube channelYou want strangers to hear you teachGood for being found. Ad income depends on views, and a free viewer is hard to turn into a monthly student
+A tutor listing siteYou have no audience and want enquiries this weekYou compete on price beside other teachers. Read the site's fee rules first
+WhatsApp group and ZoomFewer than 10 studentsWorks well. It starts to hurt when recordings, fees and absent students are in five different chats
 
 
 
@@ -3910,6 +5238,16 @@ Can a group sing together in an online class?Not in time. Sound reaches each per
 Singing class online kaise start karein?Pehle ek chhota beginner batch Zoom par shuru kijiye, hafte mein do class. Riyaz ke exercise record karke course bana dijiye. Fees UPI se lijiye. Jab har mahine fees yaad dilana mushkil lage, tab apne app par aaiye.
 
 How much should I charge for online singing classes?It depends on your training, batch size and city. A common way is to start from what your offline students pay and adjust for group size. The examples on this page are illustrative.
+
+Compare: should I teach singing on Zoom with UPI, or pay for an academy app?Stay with Zoom and UPI while you teach fewer than about 10 students and rarely repeat a lesson. Move to an academy when you want to sell recorded riyaz, run more than one batch or stop chasing fees. On AllCoaching, yearly Starter is ₹6,999 plus 10% per sale, plus GST.
+
+Can I teach singing online in Marathi, Tamil or Bengali?Yes. Your lessons, course page and notes can be in any language you teach in. Say the language in the course title, because students search for it.
+
+What equipment do I need to teach singing online?A phone or laptop, wired earphones, a quiet room and Zoom with original sound for musicians turned on. A better microphone helps the recorded course more than it helps the live class.
+
+मैं घर पर संगीत सिखाती हूँ। ऑनलाइन क्लास कैसे शुरू करूँ?पहले 6 से 8 लोगों का एक छोटा बैच Zoom पर शुरू कीजिए, हफ्ते में दो क्लास। रोज़ के रियाज़ के अभ्यास रिकॉर्ड करके कोर्स में रखिए। फीस UPI से लीजिए। AllCoaching पर यह सब आपकी अपनी वेबसाइट और Android ऐप पर चलता है, 7 दिन का फ्री ट्रायल है और कार्ड नहीं चाहिए।
+
+Mere paas sirf phone hai. Kya main singing class online chala sakti hoon?Haan. Phone, wired earphone aur shaant kamra kaafi hai. Live class phone se chal jaati hai aur recorded lesson bhi phone par ban jaate hain. Laptop baad mein lijiye, jab ek se zyada batch ho.
 
 
 
