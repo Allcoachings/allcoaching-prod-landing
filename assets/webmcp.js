@@ -25,7 +25,7 @@
     { name: 'allcoaching_recommend_plan', title: 'Recommend an AllCoaching plan',
       description: 'The AllCoaching plan with the lowest estimated yearly cost for an educator, for what they teach, their students, fees and team, with first steps and a shareable link.',
       inputSchema: { type: 'object', additionalProperties: false, properties: {
-        teaches: { type: 'string', enum: ['neet', 'jee', 'upsc', 'statepsc', 'ssc', 'teaching', 'gate', 'defence', 'ca', 'school', 'language', 'coding', 'music', 'yoga', 'other'] },
+        teaches: { type: 'string', enum: ['neet', 'jee', 'upsc', 'statepsc', 'ssc', 'teaching', 'gate', 'defence', 'ca', 'school', 'language', 'coding', 'music', 'yoga', 'singing', 'dance', 'art', 'baking', 'makeup', 'tailoring', 'design', 'marketing', 'excel', 'speaking', 'astrology', 'craft', 'handwriting', 'other'] },
         currently: { type: 'string', enum: ['new', 'offline', 'youtube', 'whatsapp', 'instagram', 'app', 'agency', 'market'] },
         students: { type: 'integer', minimum: 0 }, fee_per_student_per_year_inr: { type: 'number', minimum: 0 }, team_logins: { type: 'integer', minimum: 1 },
         answer_language: { type: 'string', enum: ['english', 'hinglish'] },

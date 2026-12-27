@@ -11,10 +11,13 @@ URL = 'https://allcoaching.in/my-plan'
 php = lambda code: subprocess.run(['php', '-r', "require 'acapi/plan-lib.php';" + code], capture_output=True, text=True, check=True).stdout
 TEACH, FROM = json.loads(php('echo json_encode([PL_TEACH,PL_FROM]);'))
 opt = lambda d, sel, names=None: ''.join('<option value="%s"%s>%s</option>' % (k, ' selected' if k == sel else '', e((names or {}).get(k) or v[0])) for k, v in d.items())
-NAMES = {'school': 'School tuition (Class 6 to 12)', 'other': 'Something else', 'language': 'Spoken English or languages', 'coding': 'Coding or computer skills', 'music': 'Music, art or dance', 'yoga': 'Yoga or fitness'}
+NAMES = {'school': 'School tuition (Class 6 to 12)', 'other': 'Something else', 'language': 'Spoken English or languages', 'coding': 'Coding or computer skills', 'music': 'Music or an instrument', 'yoga': 'Yoga or fitness',
+         'singing': 'Singing', 'dance': 'Dance', 'art': 'Drawing or painting', 'baking': 'Baking or cooking', 'makeup': 'Makeup, mehndi or nail art', 'tailoring': 'Tailoring or fashion design', 'design': 'Graphic design, video editing or photography', 'marketing': 'Digital marketing', 'excel': 'Excel or office skills', 'speaking': 'Public speaking or interviews', 'astrology': 'Astrology, vastu, tarot or numerology', 'craft': 'Crochet, resin or handmade craft', 'handwriting': 'Handwriting or calligraphy'}
+GROUP = lambda k: 'Exams and school' if TEACH[k][2] in ('exam', 'lecture', 'school') else 'Skills and professions'
+teach_opt = ''.join('<optgroup label="%s">%s</optgroup>' % (g, opt({k: v for k, v in TEACH.items() if k != 'other' and GROUP(k) == g}, 'neet', NAMES)) for g in ('Exams and school', 'Skills and professions')) + opt({'other': TEACH['other']}, 'neet', NAMES)
 
 form = f'''<form class="mp-form" action="/my-plan" method="get">
-  <label>What do you teach?<select name="teach">{opt(TEACH, 'neet', NAMES)}</select></label>
+  <label>What do you teach?<select name="teach">{teach_opt}</select></label>
   <label>Where are you teaching now?<select name="from">{opt(FROM, 'offline')}</select></label>
   <label>Students who will pay online<input name="students" type="number" inputmode="numeric" min="0" max="1000000" value="100"/></label>
   <label>Fee per student, per year (₹)<input name="fee" type="number" inputmode="numeric" min="0" max="1000000" value="3000"/></label>

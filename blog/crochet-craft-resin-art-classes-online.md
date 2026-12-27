@@ -66,7 +66,7 @@ Choose materials that are already in an Indian home: newspaper, old cards, atta 
 
 Yarn orders stay in your shop's own system, because AllCoaching does not handle stock or delivery. Tell students that they can use another brand of the same weight.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=instagram&students=300&fee=699). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [selling from an Instagram page](https://allcoaching.in/answers/instagram-educator-sell-course-own-website) and [what a platform under ₹10,000 a year covers](https://allcoaching.in/answers/online-teaching-platform-under-10000-a-year).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=craft&from=instagram&students=300&fee=699). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [selling from an Instagram page](https://allcoaching.in/answers/instagram-educator-sell-course-own-website) and [what a platform under ₹10,000 a year covers](https://allcoaching.in/answers/online-teaching-platform-under-10000-a-year).
 
 ## Is there demand for online craft classes?
 

@@ -2,7 +2,7 @@
 """Write acapi/agent-data.json: the plan facts the MCP server (acapi/mcp.php) and WebMCP tools
 (assets/webmcp.js) answer from. Plans come from x_plans.PLANS (copied from the studio's plan picker),
 so there is one source. Run after any plan change:  python3 .claude/scripts/build_agent_data.py"""
-import json, os, sys, time
+import re, json, os, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import glob  # noqa
@@ -47,6 +47,8 @@ data = {
     'on_demand': {'note': 'Built for one academy on request, with scope and date agreed first. Not part of the standard plans.', 'items': [t for t, _ in x_everything.ON_DEMAND]},
     'academies_on_allcoaching': [{'name': 'NextGen IAS Delhi', 'teaches': 'UPSC and state PSC', 'website': 'app.nextgeniasdelhi.com'}, {'name': 'CHEMPSI', 'teaches': 'Chemistry, by Anupam Kumar', 'website': 'chempsi.com'}, {'name': 'Biology Lessons', 'teaches': 'Biology, by Dr. Subhash Nair', 'website': 'biolessons.in'}],
     'answer_titles': {j['slug']: j['title'] for j in sorted((json.load(open(p, encoding='utf-8')) for p in glob.glob('.claude/skills/academy-guide-blog/answers/*.json')), key=lambda j: j['order'])},
+    # guides that acapi/plan-lib.php links as 'blog/<slug>'
+    'guide_titles': {s: json.load(open('.claude/skills/academy-guide-blog/content/' + s[5:] + '.json', encoding='utf-8'))['title'] for s in re.findall(r"'(blog/[a-z0-9-]+)'", open('acapi/plan-lib.php', encoding='utf-8').read())},
     'good_fit': [
         'A teacher, tutor or coaching institute that wants its own branded website and app instead of teaching on someone else\'s platform',
         'An educator leaving an agency-built or white-label app because of commission, hidden charges or dependency on the builder',

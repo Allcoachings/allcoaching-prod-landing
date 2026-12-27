@@ -66,7 +66,7 @@ Never give two places the same course at two prices. Check the marketplace agree
 
 Check that your school allows private teaching. If you sell fewer than about 20 courses in the year, an unlisted playlist and UPI may cost you less than any platform.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=music&from=instagram&students=144&fee=1999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [a school teacher's side income](https://allcoaching.in/answers/school-teacher-side-income-online-course) and [followers who do not buy](https://allcoaching.in/answers/instagram-followers-low-course-sales).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=art&from=instagram&students=144&fee=1999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [a school teacher's side income](https://allcoaching.in/answers/school-teacher-side-income-online-course) and [followers who do not buy](https://allcoaching.in/answers/instagram-followers-low-course-sales).
 
 ## Are learners searching for online art classes?
 

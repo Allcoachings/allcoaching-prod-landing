@@ -66,7 +66,7 @@ Check your club's rules about selling to members and about using its name, and k
 
 If companies pay your invoice directly, choose the plan by your public sales. At ₹1,50,000 of public sales a year, that is AllCoaching yearly Starter (₹6,999 a year + 10% per sale, about ₹21,999 for the year). You can export attendance as a CSV for the HR team.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=language&from=new&students=120&fee=999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [spoken English trainers](https://allcoaching.in/answers/spoken-english-trainer-batches-platform) and [two partners with separate logins](https://allcoaching.in/answers/two-partner-coaching-team-logins).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=speaking&from=new&students=120&fee=999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [spoken English trainers](https://allcoaching.in/answers/spoken-english-trainer-batches-platform) and [two partners with separate logins](https://allcoaching.in/answers/two-partner-coaching-team-logins).
 
 ## Is there demand for online speaking courses?
 

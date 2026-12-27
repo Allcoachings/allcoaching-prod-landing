@@ -66,7 +66,7 @@ At ₹999 and 15 sales a month the year is ₹1,79,820, so choose AllCoaching ye
 
 Make each instrument its own course with its own batches. One of you must hold the Owner login, which handles the plan and the money. The studio does not split income between teachers, so settle that among yourselves in writing.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=music&from=offline&students=12&fee=18000). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [guitar and keyboard teachers](https://allcoaching.in/answers/music-teacher-guitar-keyboard-online-classes) and [moving a WhatsApp group to your own app](https://allcoaching.in/answers/whatsapp-group-coaching-move-to-own-app).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=singing&from=offline&students=12&fee=18000). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [guitar and keyboard teachers](https://allcoaching.in/answers/music-teacher-guitar-keyboard-online-classes) and [moving a WhatsApp group to your own app](https://allcoaching.in/answers/whatsapp-group-coaching-move-to-own-app).
 
 ## Are people looking for online singing classes?
 

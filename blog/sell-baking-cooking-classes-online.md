@@ -66,7 +66,7 @@ It becomes useful when someone outside Delhi asks, or when you want to send peop
 
 Do not make her perform. The way she says "itna namak" and shows it in her palm is why people will buy. Weigh that palm once and write the grams in the PDF.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=instagram&students=240&fee=499). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [followers who do not buy](https://allcoaching.in/answers/instagram-followers-low-course-sales) and [starting from home](https://allcoaching.in/blog/how-housewives-can-start-teaching-online-india).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=baking&from=instagram&students=240&fee=499). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [followers who do not buy](https://allcoaching.in/answers/instagram-followers-low-course-sales) and [starting from home](https://allcoaching.in/blog/how-housewives-can-start-teaching-online-india).
 
 ## How many people want to learn baking and cooking online?
 

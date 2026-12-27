@@ -11,8 +11,22 @@ const PL_TEACH = [
     'teaching' => ['CTET, TET or teacher recruitment', 'CTET, TET ya teacher bharti', 'exam'], 'gate' => ['GATE', 'GATE', 'exam'],
     'defence' => ['NDA, CDS or defence', 'NDA, CDS ya defence', 'exam'], 'ca' => ['CA, CS or commerce', 'CA, CS ya commerce', 'lecture'],
     'school' => ['school tuition', 'school tuition', 'school'], 'language' => ['spoken English or languages', 'spoken English ya bhasha', 'skill'],
-    'coding' => ['coding or computer skills', 'coding ya computer', 'skill'], 'music' => ['music, art or dance', 'music, art ya dance', 'live'],
-    'yoga' => ['yoga or fitness', 'yoga ya fitness', 'live'], 'other' => ['your subject', 'aapka subject', 'skill'],
+    'coding' => ['coding or computer skills', 'coding ya computer', 'skill'], 'music' => ['music', 'music', 'live'],
+    'yoga' => ['yoga or fitness', 'yoga ya fitness', 'live'],
+    'singing' => ['singing', 'singing', 'live'],
+    'dance' => ['dance', 'dance', 'live'],
+    'art' => ['drawing and painting', 'drawing aur painting', 'live'],
+    'baking' => ['baking and cooking', 'baking aur cooking', 'skill'],
+    'makeup' => ['makeup, mehndi or nail art', 'makeup, mehndi ya nail art', 'skill'],
+    'tailoring' => ['tailoring and fashion design', 'silai aur fashion design', 'skill'],
+    'design' => ['graphic design, video editing or photography', 'graphic design, video editing ya photography', 'skill'],
+    'marketing' => ['digital marketing', 'digital marketing', 'skill'],
+    'excel' => ['Excel and office skills', 'Excel aur office skills', 'skill'],
+    'speaking' => ['public speaking', 'public speaking', 'live'],
+    'astrology' => ['astrology and vastu', 'jyotish aur vastu', 'skill'],
+    'craft' => ['crochet, resin and handmade craft', 'crochet, resin aur handmade craft', 'skill'],
+    'handwriting' => ['handwriting and calligraphy', 'handwriting aur calligraphy', 'live'],
+    'other' => ['your subject', 'aapka subject', 'skill'],
 ];
 const PL_FROM = [
     'new' => ['Just starting', 'Abhi shuru kar rahe hain'], 'offline' => ['Offline coaching or tuition', 'Offline coaching ya tuition'],
@@ -27,11 +41,59 @@ const PL_PAGES = [
     'gate' => ['gate-faculty-sell-test-series-alone'], 'defence' => ['nda-defence-coaching-online-batches'], 'ca' => ['ca-faculty-recorded-lectures-own-app', 'class-11-12-commerce-tutor-60-students'],
     'school' => ['class-11-12-physics-tutor-100-students', 'class-10-tutor-recorded-backup-lectures'], 'language' => ['spoken-english-trainer-batches-platform'],
     'coding' => ['coding-trainer-python-web-course-platform', 'tally-gst-trainer-course-with-certificates'], 'music' => ['music-teacher-guitar-keyboard-online-classes'],
-    'yoga' => ['yoga-trainer-online-batches-which-platform'], 'other' => ['skill-course-completion-certificates-platform'],
+    'yoga' => ['yoga-trainer-online-batches-which-platform'],
+    // 'blog/<slug>' = a guide; build_agent_data.py reads its title into guide_titles
+    'singing' => ['blog/teach-singing-online-own-app', 'music-teacher-guitar-keyboard-online-classes'],
+    'dance' => ['blog/teach-dance-online-own-app'],
+    'art' => ['blog/teach-drawing-art-online-own-app'],
+    'baking' => ['blog/sell-baking-cooking-classes-online'],
+    'makeup' => ['blog/makeup-artist-sell-course-online', 'skill-course-completion-certificates-platform'],
+    'tailoring' => ['blog/tailoring-fashion-design-classes-online', 'skill-course-completion-certificates-platform'],
+    'design' => ['blog/sell-graphic-design-video-editing-course', 'udemy-instructor-add-own-academy'],
+    'marketing' => ['blog/digital-marketing-trainer-sell-course', 'instagram-followers-low-course-sales'],
+    'excel' => ['blog/excel-trainer-sell-course-online', 'tally-gst-trainer-course-with-certificates'],
+    'speaking' => ['blog/public-speaking-coach-sell-course-online', 'spoken-english-trainer-batches-platform'],
+    'astrology' => ['blog/astrology-vastu-teacher-sell-course'],
+    'craft' => ['blog/crochet-craft-resin-art-classes-online'],
+    'handwriting' => ['blog/teach-handwriting-calligraphy-online', 'abacus-vedic-maths-teacher-own-app'],
+    'other' => ['skill-course-completion-certificates-platform'],
     'from:offline' => ['offline-coaching-going-hybrid-which-platform'], 'from:youtube' => ['youtube-teacher-40-paying-students-which-platform'],
     'from:whatsapp' => ['whatsapp-group-coaching-move-to-own-app'], 'from:instagram' => ['instagram-educator-sell-course-own-website'],
     'from:app' => ['move-students-from-classplus-app-to-own-app'], 'from:agency' => ['leaving-agency-built-coaching-app'], 'from:market' => ['udemy-instructor-add-own-academy'],
     'from:new' => ['online-teaching-platform-under-10000-a-year'],
+];
+
+/** Subject words an assistant may send that belong to one of the keys above. */
+const PL_ALIAS = [
+    'vocal' => 'singing', 'vocals' => 'singing',
+    'choreography' => 'dance',
+    'drawing' => 'art', 'painting' => 'art',
+    'cooking' => 'baking',
+    'mehndi' => 'makeup', 'beauty' => 'makeup', 'nailart' => 'makeup',
+    'fashion' => 'tailoring', 'stitching' => 'tailoring', 'silai' => 'tailoring',
+    'photography' => 'design', 'videoediting' => 'design', 'editing' => 'design',
+    'seo' => 'marketing', 'digitalmarketing' => 'marketing',
+    'office' => 'excel', 'powerbi' => 'excel',
+    'publicspeaking' => 'speaking', 'interview' => 'speaking',
+    'vastu' => 'astrology', 'jyotish' => 'astrology', 'tarot' => 'astrology', 'numerology' => 'astrology',
+    'crochet' => 'craft', 'resin' => 'craft', 'embroidery' => 'craft',
+    'calligraphy' => 'handwriting',
+];
+/** The one case where each skill needs a different tool: English, Hinglish. */
+const PL_NOT = [
+    'singing' => ['You teach only one-to-one lessons by time slot. A calendar, Zoom and UPI do that job.', 'Aap sirf one-to-one lesson time slot par sikhate hain. Uske liye calendar, Zoom aur UPI kaafi hai.'],
+    'dance' => ['You rent out studio space by the hour. That needs a slot-booking tool.', 'Aap studio ghante ke hisaab se kiraye par dete hain. Uske liye slot-booking tool chahiye.'],
+    'art' => ['Students must upload artwork for grading inside the app. There is no artwork submission feature.', 'Students ko app me artwork upload karke grading chahiye. Aisa feature nahi hai.'],
+    'baking' => ['You want to take cake or food orders. Use an ordering app or a WhatsApp catalogue.', 'Aapko cake ya khane ke order lene hain. Uske liye ordering app ya WhatsApp catalogue lijiye.'],
+    'makeup' => ['You need appointment booking for salon clients. AllCoaching sells courses and batches.', 'Aapko parlour clients ki appointment booking chahiye. AllCoaching course aur batch ke liye hai.'],
+    'tailoring' => ['You want to take stitching orders and keep measurements. That needs boutique software.', 'Aapko silai ke order aur naap ka hisaab rakhna hai. Uske liye boutique software chahiye.'],
+    'design' => ['Students must submit project files for grading in the app. AllCoaching has tests, not project uploads.', 'Students ko project file app me jama karke grading chahiye. AllCoaching me test hain, project upload nahi.'],
+    'marketing' => ['You need email sequences inside the same tool. Keep your email tool beside your academy.', 'Aapko isi tool me email sequence chahiye. Apna email tool saath me rakhiye.'],
+    'excel' => ['Students must type formulas and be graded automatically. Tests here are multiple-choice.', 'Students ko formula type karke auto-grading chahiye. Yahan test multiple-choice hain.'],
+    'speaking' => ['You coach one person at a time. A calendar and invoices do that job.', 'Aap ek baar me ek hi vyakti ko coach karte hain. Uske liye calendar aur invoice kaafi hai.'],
+    'astrology' => ['You mostly sell one-to-one consultations, or need software that calculates charts.', 'Aap zyada tar one-to-one consultation dete hain, ya kundli banane wala software chahiye.'],
+    'craft' => ['You mainly sell finished products or kits. AllCoaching has no stock or delivery tools.', 'Aap zyada tar taiyaar saaman ya kit bechte hain. AllCoaching me stock ya delivery ke tools nahi hain.'],
+    'handwriting' => ['You want an app that scores handwriting on its own. AllCoaching does not analyse writing.', 'Aapko handwriting ko khud number dene wala app chahiye. AllCoaching likhawat ki jaanch nahi karta.'],
 ];
 
 function pl_data(): array {
@@ -42,6 +104,7 @@ function pl_data(): array {
 
 /** Clean, bounded input. Every value is an enum or a number, so nothing the visitor types is echoed. */
 function pl_input(array $g): array {
+    if (isset($g['teach']) && is_string($g['teach'])) $g['teach'] = PL_ALIAS[strtolower($g['teach'])] ?? $g['teach'];
     $num = fn($k, $max) => isset($g[$k]) && is_scalar($g[$k]) && is_numeric($n = str_replace([',', ' '], '', (string) $g[$k])) ? (int) max(0, min($max, (float) $n)) : null;
     $yes = fn($k) => isset($g[$k]) && is_scalar($g[$k]) && in_array(strtolower((string) $g[$k]), ['1', 'true', 'yes', 'on'], true);
     $pick = fn($k, $set, $def) => isset($g[$k]) && is_string($g[$k]) && isset($set[strtolower($g[$k])]) ? strtolower($g[$k]) : $def;
@@ -89,7 +152,7 @@ function pl_answer(array $i): array {
     $b = pl_best($rows);
     if (!$b) return ['error' => 'Plan data is not available right now. See https://allcoaching.in/pricing'];
     [$tEn, $tHi, $kind] = PL_TEACH[$i['teach']];
-    $teach = $T($tEn, $tHi);
+    $teach = $T($tEn, $tHi); $verb = in_array($kind, ['exam', 'lecture', 'school'], true) ? 'padhate' : 'sikhate';
     $yr = $b['billing'] === 'yearly';
     $price = pl_inr($b['price']) . ($yr ? $T(' a year', ' saal ka') : $T(' a month', ' mahine ka'));
     $feeTxt = $b['fee_percent'] ? $T("plus a {$b['fee_percent']}% fee on each sale", "aur har sale par {$b['fee_percent']}% fee") : $T('with 0% commission', '0% commission ke saath');
@@ -104,9 +167,9 @@ function pl_answer(array $i): array {
 
     $who = $sales > 0 && $i['students']
         ? $T("You teach $teach to about {$i['students']} students at " . pl_inr($i['fee']) . " a year each, so about " . pl_inr($sales) . " of yearly sales.",
-             "Aap $teach padhate hain, lagbhag {$i['students']} students, " . pl_inr($i['fee']) . " saal ki fees. Yaani saal ki sale lagbhag " . pl_inr($sales) . ".")
-        : ($sales > 0 ? $T("You teach $teach, with about " . pl_inr($sales) . " of yearly sales.", "Aap $teach padhate hain, saal ki sale lagbhag " . pl_inr($sales) . ".")
-                      : $T("You teach $teach and have no online sales yet.", "Aap $teach padhate hain aur online sale abhi shuru nahi hui."));
+             "Aap $teach $verb hain, lagbhag {$i['students']} students, " . pl_inr($i['fee']) . " saal ki fees. Yaani saal ki sale lagbhag " . pl_inr($sales) . ".")
+        : ($sales > 0 ? $T("You teach $teach, with about " . pl_inr($sales) . " of yearly sales.", "Aap $teach $verb hain, saal ki sale lagbhag " . pl_inr($sales) . ".")
+                      : $T("You teach $teach and have no online sales yet.", "Aap $teach $verb hain aur online sale abhi shuru nahi hui."));
     $answer = $T("Pick $name: $price, $feeTxt. Your estimated cost is " . pl_inr($b['total']) . " a year, or " . pl_inr($b['total_gst']) . " with 18% GST. Start with the 7-day free trial, no card needed.",
                  "$name lijiye: $price, $feeTxt. Aapka andazan kharch " . pl_inr($b['total']) . " saal ka hai, 18% GST ke saath " . pl_inr($b['total_gst']) . ". Pehle 7 din ka free trial lijiye, card nahi chahiye.");
 
@@ -126,6 +189,7 @@ function pl_answer(array $i): array {
     if ($sales == 0 || ($i['students'] !== null && $i['students'] > 0 && $i['students'] <= 15)) $not[] = $T('You only want to share a few recordings with a small group. An unlisted YouTube playlist or a Drive folder is enough for now.', 'Aapko bas chhote group ko kuch recordings bhejni hain. Abhi ke liye unlisted YouTube playlist ya Drive folder kaafi hai.');
     if ($i['team'] > 7) $not[] = $T('All ' . $i['team'] . ' people need their own login. Pro has 7, the most on any plan. Message us before you choose.', 'Sabhi ' . $i['team'] . ' logon ko alag login chahiye. Pro me 7 login hain, yahi sabse zyada hai. Plan lene se pehle humse baat kijiye.');
     if ($i['from'] === 'market') $not[] = $T('Your agreement with the platform stops you from selling on your own. Read it first.', 'Platform ke saath aapka agreement apna course bechne se rokta ho. Pehle use padh lijiye.');
+    if (isset(PL_NOT[$i['teach']])) $not[] = $T(...PL_NOT[$i['teach']]);
     $not[] = $T('You want the platform to bring you students. Your marketing brings them; AllCoaching runs the academy.', 'Aap chahte hain ki platform hi students laaye. Students aapki marketing se aate hain, AllCoaching academy chalata hai.');
     $not[] = $T('You need a permanently free plan, AI-written questions or a full school ERP.', 'Aapko hamesha ke liye free plan, AI se bane questions ya poora school ERP chahiye.');
 
@@ -145,9 +209,11 @@ function pl_answer(array $i): array {
               $T('Share the course link with your current students and ask three of them to buy and check it.', 'Course ka link apne students ko bhejiye aur teen students se khareed kar check karwaiye.')];
 
     $titles = pl_data()['answer_titles'] ?? [];
+    $guides = pl_data()['guide_titles'] ?? [];
     $pages = [];
     foreach (array_merge(PL_PAGES[$i['teach']], PL_PAGES['from:' . $i['from']]) as $slug)
-        if (isset($titles[$slug]) && !isset($pages[$slug])) $pages[$slug] = ['title' => $titles[$slug], 'url' => "https://allcoaching.in/answers/$slug"];
+        if (isset($guides[$slug])) $pages[$slug] = ['title' => $guides[$slug], 'url' => "https://allcoaching.in/$slug"];
+        else if (isset($titles[$slug]) && !isset($pages[$slug])) $pages[$slug] = ['title' => $titles[$slug], 'url' => "https://allcoaching.in/answers/$slug"];
     if ($i['from'] === 'app') $pages['vs'] = ['title' => 'AllCoaching compared with Classplus, Graphy, Teachmint and AppX', 'url' => 'https://allcoaching.in/vs/'];
 
     return ['situation' => $who, 'plan' => $name, 'price' => $price . ', ' . $feeTxt, 'answer' => $answer, 'cost_per_year_inr' => (int) round($b['total']),

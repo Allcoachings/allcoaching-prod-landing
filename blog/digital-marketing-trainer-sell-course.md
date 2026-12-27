@@ -66,7 +66,7 @@ If the company pays you by bank transfer against your invoice, that money does n
 
 What you gain is video that is not one forward away from free, access that ends on its date, and your Meta Pixel on your own checkout page. Move the next batch first. Let the running batch finish where it is.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=new&students=72&fee=2499). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [keeping 100% of course sales](https://allcoaching.in/answers/keep-100-percent-of-course-sales-zero-commission) and [followers who do not buy](https://allcoaching.in/answers/instagram-followers-low-course-sales).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=marketing&from=new&students=72&fee=2499). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [keeping 100% of course sales](https://allcoaching.in/answers/keep-100-percent-of-course-sales-zero-commission) and [followers who do not buy](https://allcoaching.in/answers/instagram-followers-low-course-sales).
 
 ## Is the digital marketing course market too crowded?
 
