@@ -10,9 +10,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SLUG = 'online-class-kaise-le-mobile-se'
 
 F = [{"name": "cover", "bg": "dark", "glows": [[72, 58, 0.55, 520]], "layers": [
-    {"type": "text", "font": "mono", "html": "Live class · mobile se", "x": 56, "y": 64, "size": 11, "ls": "0.16em",
+    {"type": "text", "font": "mono", "html": "Teachers ke liye", "x": 56, "y": 64, "size": 11, "ls": "0.16em",
      "color": "rgba(255,255,255,.6)", "w": 360, "style": "text-transform:uppercase"},
-    {"type": "text", "html": "Phone se online class, <span class=bl>bina tension ke.</span>",
+    {"type": "text", "html": "Phone se live class <span class=bl>kaise padhaye.</span>",
      "x": 56, "y": 92, "size": 36, "weight": 700, "lh": 1.08, "ls": "-0.03em", "w": 320},
     {"type": "text", "html": "YouTube Live, Zoom aur Google Meet ki limits, simple setup, aur apna live room kab.",
      "x": 56, "y": 236, "size": 14, "weight": 300, "lh": 1.45, "color": "rgba(255,255,255,.72)", "w": 290},

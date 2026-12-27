@@ -14,7 +14,7 @@ Start your online academy today. **7 days free.**
 
 Online tuition padhane ke liye ek subject aur class chuniye, phone ya laptop se Zoom ya YouTube par live class lijiye, pehle 3-5 students apne jaan-pehchaan walon se laaiye, ek free demo class dijiye aur fees UPI se lijiye. Shuru me sirf phone, internet aur ek saaf awaaz wala mic kaafi hai. Beginner ki monthly batch fee aam taur par Rs 300 se 1,500 rehti hai (illustrative), subject aur class ke hisaab se.
 
-Agar aap abhi ghar par home tuition padhate hain, to apne existing students ko hi pehla online batch banaiye, aur live class ke saath chapter tests aur doubt-solving rakhiye. Class lene ka tarika step by step chahiye to [mobile se online class kaise le](https://allcoaching.in/blogs/hinglish/online-class-kaise-le-mobile-se) padhiye. Jab apne naam ka app aur website chahiye, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru hota hai (GST alag).
+Agar aap abhi ghar par home tuition padhate hain, to apne existing students ko hi pehla online batch banaiye, aur live class ke saath chapter tests aur doubt-solving rakhiye. Class lene ka tarika step by step chahiye to [phone se live class kaise padhaye](https://allcoaching.in/blogs/hinglish/online-class-kaise-le-mobile-se) padhiye. Jab apne naam ka app aur website chahiye, AllCoaching par 7 din free trial ke baad yearly Starter Rs 6,999 + 10% per sale se shuru hota hai (GST alag).
 
 Agar abhi sirf 2-4 bachche padhate hain, to WhatsApp aur UPI kaafi hai, platform ki zaroorat nahi. Aur koi bhi platform students laakar nahi deta; pehle students aapki mehnat se aayenge.
 

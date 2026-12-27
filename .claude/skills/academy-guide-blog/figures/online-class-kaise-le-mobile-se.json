@@ -16,7 +16,7 @@
     {
      "type": "text",
      "font": "mono",
-     "html": "Live class · mobile se",
+     "html": "Teachers ke liye",
      "x": 56,
      "y": 64,
      "size": 11,
@@ -27,7 +27,7 @@
     },
     {
      "type": "text",
-     "html": "Phone se online class, <span class=bl>bina tension ke.</span>",
+     "html": "Phone se live class <span class=bl>kaise padhaye.</span>",
      "x": 56,
      "y": 92,
      "size": 36,
