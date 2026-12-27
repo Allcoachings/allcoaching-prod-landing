@@ -686,7 +686,7 @@
       '<div class="ck-err" role="alert"></div>' +
       '<label class="l" for="ck-ph">Mobile number</label>' +
       '<div class="ck-in"><span>+91</span><input id="ck-ph" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="10-digit mobile number" value="' + esc(S.phone || '') + '"/></div>' +
-      '<p class="ck-fine" style="margin:0 0 14px">By continuing you agree to the <a href="/terms" target="_blank" rel="noopener" style="color:#2B44FF">Terms &amp; Conditions</a> and <a href="/privacy" target="_blank" rel="noopener" style="color:#2B44FF">Privacy Policy</a>.</p>' +
+      '<p class="ck-fine" style="margin:0 0 14px">By continuing you agree to the <a href="/terms" target="_blank" rel="noopener" style="color:#2B44FF">Terms &amp; Conditions</a> and <a href="/privacy" target="_blank" rel="noopener" style="color:#2B44FF">Privacy Policy</a>' + (PAY_FIRST && !TRIAL_FIRST ? ', and our team may call or WhatsApp you to help you finish' : '') + '.</p>' +
       '<button type="button" class="ck-btn" id="ck-go">Send OTP</button>' +
       (PAY_FIRST ? '<ul class="pf-why"><li>' + SVG.check + '<span>500+ educators teach on AllCoaching</span></li>' +
         '<li>' + SVG.check + '<span>' + (TRIAL_FIRST ? 'Your studio opens as soon as the code is confirmed' : 'Your studio opens as soon as you pay') + '</span></li></ul>' +
@@ -706,9 +706,15 @@
     });
     setTimeout(function () { ph.focus(); }, 60);
   }
+  // Sale pages (payFirst, not trialFirst) name themselves with the number: the CRM puts it in
+  // Interested, tagged "Sale page", even when the code is never entered (server crm/sale_page.py).
+  function lead(o) {
+    if (PAY_FIRST && !TRIAL_FIRST) { o.lead_page = PAGE; o.attribution = firstTouch(); }
+    return o;
+  }
   function sendOtp(phone, btn) {
     setBusy(btn, true, 'Sending code…');
-    api('login/', { phone: phone }, 'Could not send the code. Please try again.').then(function () {
+    api('login/', lead({ phone: phone }), 'Could not send the code. Please try again.').then(function () {
       setBusy(btn, false);
       S.phone = phone; save();
       step('otp_sent');
@@ -768,7 +774,7 @@
     rsb.addEventListener('click', function () {
       if (rsb.disabled || busy) return;
       rsb.disabled = true;
-      api('login/', { phone: S.phone }, 'Could not resend the code.').then(function () {
+      api('login/', lead({ phone: S.phone }), 'Could not resend the code.').then(function () {
         setErr('A new code has been sent.', true);
         step('otp_sent', { resend: true });
         left = 30; rsb.textContent = 'Resend in 30s';
@@ -784,7 +790,7 @@
   }
   function verifyOtp(code, btn) {
     setBusy(btn, true, 'Verifying…');
-    api('login/verify', { phone: S.phone, otp: code, attribution: firstTouch() }, 'That code didn’t work. Please try again.').then(function (j) {
+    api('login/verify', lead({ phone: S.phone, otp: code, attribution: firstTouch() }), 'That code didn’t work. Please try again.').then(function (j) {
       setBusy(btn, false);
       clearInterval(countdownTimer);
       var d = j.data || {};
