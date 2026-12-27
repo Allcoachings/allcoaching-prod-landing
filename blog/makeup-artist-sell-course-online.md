@@ -66,7 +66,7 @@ Give three versions of the product list in the PDF: what they may already have a
 
 Use a model of that age. Show the base on dry skin and around lines, and keep the shades wearable in an office. Offer the live class on Sunday morning, not on a weekday evening.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=instagram&students=120&fee=999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [selling from an Instagram page](https://allcoaching.in/answers/instagram-educator-sell-course-own-website) and [completion certificates for skill courses](https://allcoaching.in/answers/skill-course-completion-certificates-platform).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=makeup&from=instagram&students=120&fee=999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [selling from an Instagram page](https://allcoaching.in/answers/instagram-educator-sell-course-own-website) and [completion certificates for skill courses](https://allcoaching.in/answers/skill-course-completion-certificates-platform).
 
 ## Is there demand for online makeup, mehndi and nail courses?
 

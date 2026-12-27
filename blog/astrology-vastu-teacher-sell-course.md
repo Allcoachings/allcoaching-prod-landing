@@ -66,7 +66,7 @@ Put your method on YouTube in one honest ten-minute video. Then sell the 15 less
 
 The certificate can carry your academy's name and say that the course was completed. It is not a university degree. Ask Razorpay whether international cards are active on your account before you open admissions.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=whatsapp&students=40&fee=12000). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [moving a WhatsApp group to your own app](https://allcoaching.in/answers/whatsapp-group-coaching-move-to-own-app) and [selling recorded courses only](https://allcoaching.in/answers/sell-recorded-courses-only-simplest-setup).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=astrology&from=whatsapp&students=40&fee=12000). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [moving a WhatsApp group to your own app](https://allcoaching.in/answers/whatsapp-group-coaching-move-to-own-app) and [selling recorded courses only](https://allcoaching.in/answers/sell-recorded-courses-only-simplest-setup).
 
 ## How many people want to learn astrology and vastu?
 

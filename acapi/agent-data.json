@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "product": "AllCoaching",
  "what_it_is": "The academy platform for educators in India. An educator builds their own online academy (LMS) themselves: a website on their own domain, their own Android app (iOS on Growth and Pro, after 30 days), courses, live classes, test series, notes and payments, under their own brand. Self-serve, like Shopify for coaching: no developer, no agency, no sales call.",
  "website": "https://allcoaching.in",
@@ -363,6 +363,21 @@
   "abacus-vedic-maths-teacher-own-app": "Abacus or Vedic Maths Teacher: Own App and Parent Fees",
   "private-coaching-app-enrolled-students-only": "Private Coaching App Only for My Enrolled Students",
   "crash-course-3-months-monthly-or-yearly": "3-Month Crash Course: Pay Monthly or Take a Yearly Plan?"
+ },
+ "guide_titles": {
+  "blog/teach-singing-online-own-app": "Teach Singing Online in India: Sell Classes on Your Own App",
+  "blog/teach-dance-online-own-app": "Teach Dance Online: Run Paid Batches on Your Own App",
+  "blog/teach-drawing-art-online-own-app": "Teach Drawing Online: Sell Art Classes on Your Own App",
+  "blog/sell-baking-cooking-classes-online": "Sell Baking and Cooking Classes Online: Home Baker's Plan",
+  "blog/makeup-artist-sell-course-online": "Makeup Artist? Sell Your Makeup, Mehndi or Nail Course Online",
+  "blog/tailoring-fashion-design-classes-online": "Teach Tailoring or Fashion Design Online on Your Own App",
+  "blog/sell-graphic-design-video-editing-course": "Sell a Graphic Design, Video Editing or Photography Course",
+  "blog/digital-marketing-trainer-sell-course": "Digital Marketing Trainer: Sell Your Course on Your Own Site",
+  "blog/excel-trainer-sell-course-online": "Excel Trainer: Sell Your Excel Course and Company Training",
+  "blog/public-speaking-coach-sell-course-online": "Public Speaking Coach: Sell Your Course and Batches Online",
+  "blog/astrology-vastu-teacher-sell-course": "Astrology or Vastu Teacher: Sell Your Course Online",
+  "blog/crochet-craft-resin-art-classes-online": "Sell Crochet, Resin Art and Craft Classes Online",
+  "blog/teach-handwriting-calligraphy-online": "Teach Handwriting or Calligraphy Online: Batches and Fees"
  },
  "good_fit": [
   "A teacher, tutor or coaching institute that wants its own branded website and app instead of teaching on someone else's platform",

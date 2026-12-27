@@ -66,7 +66,7 @@ Allow download for the pattern PDFs, because people must print them, and keep th
 
 The certificate shows completion of your course. It is not a diploma. The portfolio is what a student will show at an internship interview, so spend the last month on it.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=offline&students=240&fee=599). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [completion certificates for skill courses](https://allcoaching.in/answers/skill-course-completion-certificates-platform) and [selling recorded courses only](https://allcoaching.in/answers/sell-recorded-courses-only-simplest-setup).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=tailoring&from=offline&students=240&fee=599). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [completion certificates for skill courses](https://allcoaching.in/answers/skill-course-completion-certificates-platform) and [selling recorded courses only](https://allcoaching.in/answers/sell-recorded-courses-only-simplest-setup).
 
 ## Do people want to learn tailoring online?
 

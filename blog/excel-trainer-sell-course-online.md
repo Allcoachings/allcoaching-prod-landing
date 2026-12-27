@@ -66,7 +66,7 @@ Someone who struggles with lookups will not finish SQL. Put a short test at the 
 
 We cannot tell you what you will earn; that depends on whom you can reach. Your former colleagues are the first people to message. Write to them about the task you can teach, not about your break.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=coding&from=new&students=120&fee=999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [Tally and GST trainers](https://allcoaching.in/answers/tally-gst-trainer-course-with-certificates) and [coding trainers](https://allcoaching.in/answers/coding-trainer-python-web-course-platform).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=excel&from=new&students=120&fee=999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [Tally and GST trainers](https://allcoaching.in/answers/tally-gst-trainer-course-with-certificates) and [coding trainers](https://allcoaching.in/answers/coding-trainer-python-web-course-platform).
 
 ## Do people still pay to learn Excel?
 

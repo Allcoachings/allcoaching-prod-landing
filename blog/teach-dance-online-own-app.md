@@ -66,7 +66,7 @@ Read your school contract before you teach its students privately. Ask the first
 
 One course for each style, one batch for each slot. Instructors get the Editor role: they can add lessons, and they cannot see your billing. Slot booking for the studio floor stays in the tool you use now.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=music&from=offline&students=45&fee=14400). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [selling from an Instagram page](https://allcoaching.in/answers/instagram-educator-sell-course-own-website) and [offline batches and attendance](https://allcoaching.in/answers/offline-coaching-batches-attendance-software).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=dance&from=offline&students=45&fee=14400). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [selling from an Instagram page](https://allcoaching.in/answers/instagram-educator-sell-course-own-website) and [offline batches and attendance](https://allcoaching.in/answers/offline-coaching-batches-attendance-software).
 
 ## Do people search for online dance classes?
 

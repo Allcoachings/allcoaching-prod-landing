@@ -66,7 +66,7 @@ Teach the headline, the matras and the joined letters as three separate weeks. T
 
 On one academy, teachers can have logins, up to 7 on Pro, you included. The platform does not divide income between you and them, so your agreement has to say who collects the fee.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=offline&students=200&fee=999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [abacus and Vedic maths teachers](https://allcoaching.in/answers/abacus-vedic-maths-teacher-own-app) and [collecting monthly fees with reminders](https://allcoaching.in/answers/collect-coaching-fees-online-with-reminders).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=handwriting&from=offline&students=200&fee=999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [abacus and Vedic maths teachers](https://allcoaching.in/answers/abacus-vedic-maths-teacher-own-app) and [collecting monthly fees with reminders](https://allcoaching.in/answers/collect-coaching-fees-online-with-reminders).
 
 ## Do parents look for online handwriting classes?
 

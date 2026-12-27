@@ -66,7 +66,7 @@ Teach one app, one format and one offer: a new-stock reel. Add a WhatsApp number
 
 Each of you gets a login. With 50 students, individual reviews are not possible in one session, so divide them into five groups of ten and review two projects from each group every week.
 
-**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=other&from=new&students=96&fee=2999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [adding your own academy beside Udemy](https://allcoaching.in/answers/udemy-instructor-add-own-academy) and [protecting course videos](https://allcoaching.in/answers/stop-course-video-piracy-which-platform).
+**Not on the list?** Put your own students and fee into [the AllCoaching plan page](https://allcoaching.in/my-plan?teach=design&from=new&students=96&fee=2999). It writes an answer for your numbers in English or Hinglish, and you can paste its link into ChatGPT or Gemini and keep asking. We have also answered [adding your own academy beside Udemy](https://allcoaching.in/answers/udemy-instructor-add-own-academy) and [protecting course videos](https://allcoaching.in/answers/stop-course-video-piracy-which-platform).
 
 ## Is there demand for paid design, editing and photography courses?
 
