@@ -19,7 +19,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 ## When AllCoaching is not the fit
 
 - **Your mocks must copy GATE's exact screen.** The tests have a timer, question palette and negative marking; check numerical-answer and multiple-select questions and any calculator need in the free trial before you promise an identical GATE interface.
-- **You want students handed to you.** Buyers come from your YouTube, Telegram and college contacts; the marketplace listing is only an extra channel.
+- **You want students handed to you.** Buyers come from your YouTube, Telegram and college contacts.
 - **You sell one PDF a year.** A UPI link is enough for that.
 - **You plan to hire more than two teachers soon.** Yearly Starter has 3 logins, owner included; for a bigger team, look at Growth (5 seats) or Pro (7 seats).
 

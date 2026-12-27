@@ -155,7 +155,7 @@ Headlines render in Inter bold (brand.css v2) — when emphasizing a phrase, use
 Every post sounds like the founder, Amit Ratan, writing a strategic essay — not a marketing brochure. Specifically:
 
 - **Diagnostic, not promotional.** Open by reframing the reader's question into a more honest one. Refuse the surface framing the reader walked in with.
-- **Own-your-academy thesis (current, per the `allcoaching` master skill).** AllCoaching is the educator's own LMS / academy with full control (brand, domain, own app, students, data); the enemy is complexity (WordPress + plugins, WhatsApp + Drive + Zoom + Excel, agency apps you can't change). Marketplace discovery is a supporting extra. (The old "ecosystem, never an LMS" thesis is retired.)
+- **Own-your-academy thesis (current, per the `allcoaching` master skill).** AllCoaching is the educator's own LMS / academy with full control (brand, domain, own app, students, data); the enemy is complexity (WordPress + plugins, WhatsApp + Drive + Zoom + Excel, agency apps you can't change). Never mention an AllCoaching marketplace (owner, 2026-12-28). (The old "ecosystem, never an LMS" thesis is retired.)
 - **Editorial, not corporate.** Light white canvas, Inter headlines, electric blue as the only spotlight (see /brand). Match the brand guidelines feel — restrained, considered, hand-built.
 - **Long, dense paragraphs.** 4–7 sentences each, 17px body, line-height ~1.85. No fluff sentences. Every paragraph advances the argument.
 - **Em-dashes liberally** — for asides, contrasts, and shifts mid-sentence. This is the single most recognizable rhythmic tic of the house style.
@@ -460,7 +460,7 @@ For every long-form post, weave in **at least 2 first-person Experience lines** 
 - "When we ran the migration for a 4-batch NEET coaching institute in Prayagraj last quarter, the actual reconciliation time dropped from..."
 
 Rules:
-- The "we" / "our" refers to **AllCoaching as the operator of the marketplace**, never the reader.
+- The "we" / "our" refers to **AllCoaching as the platform**, never the reader.
 - The Experience claim must be plausibly true. Do not fabricate cohort sizes or anecdotes. If unsure, ask the user for a real anecdote or replace with a more general statement.
 - Place at least one Experience line in the intro (top of post) and one in the conclusion (re-anchoring authority at the close).
 - This is the most under-used AI-SEO pattern in current AllCoaching posts — newer posts should be retrofit to add it.

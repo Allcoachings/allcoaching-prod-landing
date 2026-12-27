@@ -35,7 +35,7 @@ Two ways to pay, same three plans. 7-day free trial on every plan, **no card nee
 | Own iOS app | no | **yes, after 30 days** | **yes, after 30 days** |
 
 ### Every plan (both billings)
-Unlimited YouTube video (branded player) · unlimited live classes on YouTube Live or Zoom (built-in classroom hours above are separate) · unlimited courses, tests and students · watermarking, DRM and piracy protection · marketplace listing (extra channel, no ad spend) · free `.allcoaching.in` address · own domain · drag-and-drop page builder (up to 100 pages) · blog (up to 300 posts) · Classic theme free (premium themes ₹10,000 each, one-time) · plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager, Play Console, App Store Connect · coupons and lead forms · automatic payouts to the educator's bank.
+Unlimited YouTube video (branded player) · unlimited live classes on YouTube Live or Zoom (built-in classroom hours above are separate) · unlimited courses, tests and students · watermarking, DRM and piracy protection · free `.allcoaching.in` address · own domain · drag-and-drop page builder (up to 100 pages) · blog (up to 300 posts) · Classic theme free (premium themes ₹10,000 each, one-time) · plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager, Play Console, App Store Connect · coupons and lead forms · automatic payouts to the educator's bank.
 
 ## Copy rules
 - "0% commission", "keep 100%", "zero commission" = **monthly only**. Say "0% commission on every monthly plan" or "keep 90–100% of every sale".

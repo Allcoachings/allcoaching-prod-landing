@@ -163,7 +163,7 @@ Apna domain: registrar par dikhaye gaye DNS records daaliye, aur academy usi naa
 
 Educators humse aksar yahi kehte hain: "App to ban gaya, par ise badlwane ke liye har baar request daalni padti hai." Isi wajah se humne studio aisa banaya ki chhota badlav, jaise naya batch ya naya price, aap khud kar lo, bina kisi ko request bheje.
 
-**AllCoaching aapke liye nahi hai agar:** aap chahte ho ki koi team sab bana kar chalaye (AppX jaisa model behtar hai), aapko kabhi kuch pay nahi karna (free plan nahi hai, sirf 7 din ka trial), aapko school ke liye smart board ya ERP chahiye (Teachmint jaisa offer dekhiye), ya aap chahte ho ki platform students laakar de. 500+ educators AllCoaching par bechte hain, par students unki apni mehnat se aate hain; marketplace listing sirf ek extra hai.
+**AllCoaching aapke liye nahi hai agar:** aap chahte ho ki koi team sab bana kar chalaye (AppX jaisa model behtar hai), aapko kabhi kuch pay nahi karna (free plan nahi hai, sirf 7 din ka trial), aapko school ke liye smart board ya ERP chahiye (Teachmint jaisa offer dekhiye), ya aap chahte ho ki platform students laakar de. 500+ educators AllCoaching par bechte hain, par students unki apni mehnat se aate hain.
 
 Build your own academy. Try it free for 7 days.
 
@@ -260,7 +260,7 @@ AppX done-for-you hai: unki team aapki website aur app banati hai aur price demo
 
 **Kya AppX, Classplus ya Teachmint students laakar dete hain?**
 
-Inki websites aisa koi vaada nahi karti, aur kisi bhi platform se students ki guarantee mat maaniye. Students aapke YouTube, WhatsApp, referrals aur local pehchaan se aate hain. AllCoaching par bhi marketplace listing sirf ek extra hai, students ka vaada nahi.
+Inki websites aisa koi vaada nahi karti, aur kisi bhi platform se students ki guarantee mat maaniye. Students aapke YouTube, WhatsApp, referrals aur local pehchaan se aate hain. AllCoaching par bhi students ka vaada nahi.
 
 **AllCoaching in teeno se kaise alag hai?**
 

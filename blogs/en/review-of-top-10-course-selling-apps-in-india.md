@@ -278,7 +278,7 @@ Question educators ask
 
 ### Which course selling app brings me students?
 
-Mostly, you bring your own students from YouTube, Instagram, WhatsApp and search, whichever app you choose. Udemy has its own global learner base. AllCoaching also lists your courses on the AllCoaching marketplace app, which helps discovery, but your own channels remain the main way students find you.
+Mostly, you bring your own students from YouTube, Instagram, WhatsApp and search, whichever app you choose. Udemy has its own global learner base. Your own channels remain the main way students find you.
 
 Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
@@ -375,7 +375,7 @@ On published prices, Exly Starter and TagMango Basic have no upfront fee and tak
 
 **Which course selling app brings me students?**
 
-Mostly you bring your own students, whichever app you choose. Udemy has its own global learner base, and AllCoaching lists your courses on its marketplace app as an extra, but YouTube, Instagram, WhatsApp and search stay the main channels.
+Mostly you bring your own students, whichever app you choose. Udemy has its own global learner base; with AllCoaching, YouTube, Instagram, WhatsApp and search stay the main channels.
 
 **Should I use Udemy as an Indian educator?**
 

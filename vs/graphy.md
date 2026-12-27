@@ -51,7 +51,7 @@ Key takeaways — 6 facts, each with a source
 - **At the same fee rate, AllCoaching costs ₹18,000, ₹37,000 or ₹75,000 less a year**, at every sales level. Monthly Pro (₹95,988 for 12 months, 0%, no sales limit) also costs less than Rise (₹99,999 plus 5%) at any sales level.
 - **Both offer a free trial.** Graphy lists 14 days; AllCoaching gives 7 days and needs no card to start.
 - **Where Graphy is stronger:** built-in AI agents and bulk email marketing, 5,000 to 15,000 emails a month by plan.
-- **Where AllCoaching adds more:** your own Android app (iOS app on Growth and Pro, after 30 days) on every plan (Graphy's iOS app needs Rise, ₹99,999), your brand on every plan and a listing on the AllCoaching marketplace.
+- **Where AllCoaching adds more:** your own Android app (iOS app on Growth and Pro, after 30 days) on every plan (Graphy's iOS app needs Rise, ₹99,999) and your brand on every plan.
 
 Watch the 4-minute demo
 
@@ -103,7 +103,7 @@ Graphy column: only what its own website lists. AllCoaching column: what every p
 | **iOS app** | Only on Rise (₹99,999) | Your own white-label iOS app on Growth and Pro, after 30 days (from ₹5,999 a month or ₹12,999 a year) |
 | **Platform branding** | Graphy branding removed from Grow (₹49,999) up | Your logo, colours and domain on every plan |
 | **AI and email tools** | AI website builder, AI agents from Grow, 5,000 to 15,000 marketing emails a month | Not the focus |
-| **Finding students** | Not listed | Listing on the AllCoaching marketplace app (Android, iOS and web), as an extra to your own channels |
+| **Finding students** | Not listed | Course pages with SEO and checkout on your own domain |
 
 Graphy: [graphy.com/pricing](https://www.graphy.com/pricing), checked 27 November 2026 · AllCoaching: [/pricing](https://allcoaching.in/pricing)
 
@@ -140,7 +140,7 @@ AllCoaching suits you when
 - You want the **same fee rates for ₹18,000 to ₹75,000 less** a year on a yearly plan.
 - You want **0% commission**: monthly plans from ₹3,999 a month keep 100% of each sale, with no lock-in and no sales limit.
 - You want **your brand from the first plan**, on your own domain.
-- You want a **marketplace listing as an extra**, on top of your own followers.
+- You want to sell to your own followers under your own brand.
 - You want to **try it free for 7 days** with no card.
 
 Switching, step by step
@@ -205,7 +205,7 @@ Graphy lists an AI website builder, AI agents from Grow and 5,000 to 15,000 mark
 
 **What does AllCoaching include that Graphy's price does not mention?**
 
-Every AllCoaching plan carries your own Android app (iOS app on Growth and Pro, after 30 days), logo, colours and own domain, while Graphy removes its own branding only from the Grow plan up and keeps its iOS app for Rise. AllCoaching also lists your courses on the AllCoaching marketplace, where students on Android, iOS and web can browse educators, as an extra to your own channels.
+Every AllCoaching plan carries your own Android app (iOS app on Growth and Pro, after 30 days), logo, colours and own domain, while Graphy removes its own branding only from the Grow plan up and keeps its iOS app for Rise.
 
 **Can I move from Graphy to AllCoaching?**
 

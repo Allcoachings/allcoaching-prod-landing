@@ -58,7 +58,7 @@ schema_extra:
   - '@type': HowToStep
     position: 3
     name: Students kahan se aayenge, yeh plan banaiye
-    text: App students nahi laata. Apna YouTube, WhatsApp, Instagram aur offline batch main raaste hain; marketplace listing ek extra channel hai.
+    text: App students nahi laata. Apna YouTube, WhatsApp, Instagram aur offline batch main raaste hain.
   - '@type': HowToStep
     position: 4
     name: 7 din ka free trial chalaiye
@@ -78,9 +78,9 @@ schema_extra:
   '@type': SoftwareApplication
   name: AllCoaching — Branded Mobile App For Indian Tutors
   applicationCategory: BusinessApplication
-  applicationSubCategory: EducatorMarketplace
+  applicationSubCategory: LearningManagementSystem
   operatingSystem: Web, Android, iOS
-  description: A self-serve LMS where Indian tutors build their own branded academy and app. Yearly Starter is ₹6,999 a year + 10% per sale (plus GST) with the own Android app; monthly plans start at ₹3,999 with 0% commission. Every plan starts with a 7-day free trial, no card needed. Includes courses, tests, live classes (unlimited on YouTube Live or Zoom), UPI and card checkout, DRM and watermarking, and a listing on the AllCoaching marketplace app.
+  description: A self-serve LMS where Indian tutors build their own branded academy and app. Yearly Starter is ₹6,999 a year + 10% per sale (plus GST) with the own Android app; monthly plans start at ₹3,999 with 0% commission. Every plan starts with a 7-day free trial, no card needed. Includes courses, tests, live classes (unlimited on YouTube Live or Zoom), UPI and card checkout, and DRM and watermarking.
   url: https://studio.allcoaching.in/
   image: https://allcoaching.in/assets/blog/branded-mobile-app-for-tutors-under-10000-free/cover.webp?v=20261204
   offers:
@@ -174,7 +174,7 @@ schema_extra:
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
   - Courses, tests and PDF notes with DRM and watermarking
   - UPI and card checkout with payments into your own Razorpay
-  - Listing on the AllCoaching marketplace app
+  - Course pages with SEO
   - 7-day free trial, no card needed
   provider:
     '@id': https://allcoaching.in/#organization
@@ -252,13 +252,13 @@ faq:
 - q: Classplus ya Teachmint se AllCoaching kaise alag hai?
   a: Classplus apne pricing page par ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai; GST, sales fee aur renewal nahi likhe. Teachmint price publish nahi karta (dono 24 Oct 2026 ko check). AllCoaching par aap bina sales call khud signup karte ho, prices published hain, monthly plans par 0% commission hai, aur app aapke apne developer account par jaata hai.
 - q: Hindi-medium tutor ke liye AllCoaching fit hai?
-  a: Haan. Aap Hindi, English ya Hinglish me apni academy bana aur padha sakte ho, aur marketplace listing me apni bhasha aur exam saaf likh sakte ho. Students zyada tar aapke apne channels se aayenge; listing ek extra raasta hai.
+  a: Haan. Aap Hindi, English ya Hinglish me apni academy bana aur padha sakte ho, aur apni website par apni bhasha aur exam saaf likh sakte ho. Students aapke apne channels se aayenge.
 - q: Kya AllCoaching par lock-in hai? Leave karne par data ka kya hota hai?
   a: Monthly plans kabhi bhi band kar sakte ho (paid mahine ke end tak chalte hain). Plan chalte hue content aur data kabhi bhi export kar sakte ho. Plan band karne par academy paid period ke end me offline hoti hai, aur 30 din tak content aur data export kar sakte ho ya wapas aa sakte ho; uske baad uploaded videos delete ho jaate hain.
 - q: Custom domain ke bina shuru kar sakte hain?
   a: Haan. Har plan me free .allcoaching.in address milta hai. Apna domain (jaise yourbrand.in) registrar se lagbhag ₹600–1,200 saal me khareed kar kisi bhi plan me free me connect kar sakte ho.
 - q: Mera app Play Store par alag se list hota hai?
-  a: Haan. Aapka apna Android app aapke Google Play Console account par publish hota hai, aur iOS app Growth aur Pro par, 30 din ke baad App Store par. Saath me aapke courses AllCoaching marketplace app par bhi list ho sakte hain.
+  a: Haan. Aapka apna Android app aapke Google Play Console account par publish hota hai, aur iOS app Growth aur Pro par, 30 din ke baad App Store par. 
 - q: Classplus ya Teachmint se migrate kaise karoon?
   a: Contract ke aakhri mahino me AllCoaching par trial shuru kariye, ek course upload kariye, aur naye admissions nayi academy par bhejiye. Current students ko batch end tak purane platform par rehne dijiye, records export kariye, aur purana plan renewal par khatam hone dijiye. Renewal ki notice date pehle se note kariye.
 ---
@@ -274,7 +274,7 @@ faq:
 <li><strong>Headline price poora kharcha nahi batata.</strong> Sales par fee, GST, renewal price, Google Play ($25 ek baar) aur Apple ($99 saal) developer accounts, aur domain (lagbhag ₹600–1,200 saal) bhi jodiye.</li>
 <li><strong>Competitors ke published prices dekhiye.</strong> Classplus ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai; GST, sales fee aur renewal page par nahi likhe. Teachmint price publish nahi karta (dono 24 Oct 2026 ko check).</li>
 <li><strong>Sales badhe to monthly plan dekhiye.</strong> Monthly plans ₹3,999, ₹5,999 aur ₹7,999 mahina par 0% commission hain; lagbhag ₹4 lakh saalana sales ke upar monthly plan aksar yearly Starter se zyada bachata hai (illustrative, GST se pehle).</li>
-<li><strong>App students nahi laata.</strong> Students aapke YouTube, WhatsApp, Instagram aur offline batch se aate hain; AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.</li>
+<li><strong>App students nahi laata.</strong> Students aapke YouTube, WhatsApp, Instagram aur offline batch se aate hain.</li>
 <li><strong>Monthly plan kabhi bhi band kar sakte hain.</strong> Plan band karne par academy paid period ke end me offline hoti hai, aur 30 din tak content aur data export kar sakte hain (ya wapas aa sakte hain).</li>
 </ul>
 </div>
@@ -391,7 +391,7 @@ faq:
 <li><strong>Courses, tests aur notes</strong> — unlimited courses, tests aur students; DRM aur watermarking.</li>
 <li><strong>Payments</strong> — UPI aur card checkout, paisa seedha aapke apne Razorpay me (90% yearly Starter par; gateway charges alag).</li>
 <li><strong>Team</strong> — 3 team seats; 6 ready landing pages; page builder aur blog.</li>
-<li><strong>Marketplace listing</strong> — AllCoaching marketplace app par listing, ek extra channel.</li>
+<li><strong>Apni website</strong> — aapke apne domain par, aapka apna channel.</li>
 </ul>
 <p><strong>Kya nahi milta ya limited hai (honest):</strong></p>
 <ul>
@@ -461,7 +461,7 @@ faq:
 <p class="kicker">Strategic Conclusion</p>
 <h2 class="h-chap font-display mt-3">"Branded app under ₹10,000" —<br/><em>seedha jawab.</em></h2>
 <p class="mt-7">"Branded mobile app for tutors under ₹10,000" ka seedha jawab: haan, fixed fee ₹10,000 se kam me mil sakta hai — AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, apna Android aur iOS app included. Iske upar store accounts, domain aur gateway charges jodiye.</p>
-<p>Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata hai. Aur kisi bhi platform par, students laana aapka kaam rehta hai — marketplace listing sirf ek extra channel hai.</p>
+<p>Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata hai. Aur kisi bhi platform par, students laana aapka kaam rehta hai.</p>
 <p>Shuru karne ka sabse kam-risk tareeka: 7 din ke free trial me ek course bana kar apne existing students ko dikhaiye, phir plan chuniye.</p>
 </section>
 
@@ -582,14 +582,14 @@ faq:
           <div class="blog-card-cta">Read guide</div>
         </div>
       </a>
-      <a style="text-decoration:none" href="/blogs/en/graphy-alternative-with-organic-marketplace-traffic" class="blog-card" aria-label="Read: Graphy Alternative with Organic Marketplace Traffic">
+      <a style="text-decoration:none" href="/blogs/en/graphy-alternative-with-organic-marketplace-traffic" class="blog-card" aria-label="Read: Graphy Alternative With Your Own Organic Traffic">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cover.webp?v=20261204" alt="Graphy Alternative with Organic Marketplace Traffic — AllCoaching own-academy platform 2026" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cover.webp?v=20261204" alt="Graphy Alternative With Your Own Organic Traffic — AllCoaching own-academy platform 2026" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">Platforms · 2026</span>
-          <h3>Graphy Alternative with Organic Marketplace Traffic</h3>
-          <p>Distribution-first marketplace vs website-builder LMS for distribution-bottlenecked Indian creators.</p>
+          <h3>Graphy Alternative With Your Own Organic Traffic</h3>
+          <p>Own-academy LMS vs website-builder LMS for distribution-bottlenecked Indian educators.</p>
           <div class="blog-card-meta">
             <span>By Amit Ratan</span><span class="dot"></span><span>22 min read</span>
           </div>
@@ -634,7 +634,7 @@ faq:
 
         <details>
           <summary>Hindi-medium tutor ke liye AllCoaching fit hai?</summary>
-          <p>Haan. Aap Hindi, English ya Hinglish me apni academy bana aur padha sakte ho, aur marketplace listing me apni bhasha aur exam saaf likh sakte ho. Students zyada tar aapke apne channels se aayenge; listing ek extra raasta hai.</p>
+          <p>Haan. Aap Hindi, English ya Hinglish me apni academy bana aur padha sakte ho, aur apni website par apni bhasha aur exam saaf likh sakte ho. Students aapke apne channels se aayenge.</p>
         </details>
 
         <details>
@@ -649,7 +649,7 @@ faq:
 
         <details>
           <summary>Mera app Play Store par alag se list hota hai?</summary>
-          <p>Haan. Aapka apna Android app aapke Google Play Console account par publish hota hai, aur iOS app Growth aur Pro par, 30 din ke baad App Store par. Saath me aapke courses AllCoaching marketplace app par bhi list ho sakte hain.</p>
+          <p>Haan. Aapka apna Android app aapke Google Play Console account par publish hota hai, aur iOS app Growth aur Pro par, 30 din ke baad App Store par. </p>
         </details>
 
         <details>

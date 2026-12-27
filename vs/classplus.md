@@ -143,7 +143,7 @@ Classplus column: only what its own website lists. AllCoaching column: what ever
 | **Own app** | Branded app, as listed; a “semi whitelabel” iOS app on Enterprise | Your own white-label Android app (iOS app on Growth and Pro, after 30 days), every plan |
 | **Live classes** | Included, as listed; limits not stated | Unlimited on YouTube Live or Zoom on every plan, plus built-in live classroom hours (20–90 a month monthly, 5–15 yearly) |
 | **Storage** | Not stated on the current plan cards | 512 GB to 3 TB by plan, can be extended |
-| **Finding students** | Marketing agency support and ₹3,000 in Meta ad credits, as listed | Your own marketing (YouTube, WhatsApp, Instagram, referrals), plus an optional AllCoaching marketplace listing as an extra |
+| **Finding students** | Marketing agency support and ₹3,000 in Meta ad credits, as listed | Your own marketing (YouTube, WhatsApp, Instagram, referrals) |
 
 Classplus: [classplusapp.com/new-web](https://classplusapp.com/new-web), [classplusforcreators.co](https://classplusforcreators.co/#pricing) and [monthly.classplusapp.com](https://monthly.classplusapp.com/), checked 23 December 2026 · AllCoaching: [/pricing](https://allcoaching.in/pricing)
 
@@ -179,7 +179,7 @@ AllCoaching suits you when
 
 - You are **starting or growing** and want the lowest price before your first sale.
 - You want to **try it free for 7 days** and build it yourself, with no sales call.
-- You want your academy **on your own domain** plus an optional marketplace listing as an extra.
+- You want your academy **on your own** domain.
 - You want to **keep 100% of each sale** on a monthly plan with no lock-in, or a low yearly price while you start.
 - You want **every fee published** before you pay anything.
 
@@ -249,7 +249,7 @@ On published prices, once your sales pass about ₹90,000 a year. At that point 
 
 **What does AllCoaching include that the Classplus price does not mention?**
 
-Every AllCoaching plan includes your own connected domain, a 7-day free trial, and an optional listing on the AllCoaching marketplace app, an extra on top of your own marketing, not a guarantee of students. AllCoaching also publishes its storage (512 GB to 3 TB by plan) and its fee on sales. To be fair, Classplus lists marketing agency support and ₹3,000 in Meta ad credits, which AllCoaching's plan prices do not include. AllCoaching adds your own iOS app on Growth (from ₹5,999 a month) and Pro, after 30 days; Classplus lists an iOS app on Enterprise.
+Every AllCoaching plan includes your own connected domain and a 7-day free trial. AllCoaching also publishes its storage (512 GB to 3 TB by plan) and its fee on sales. To be fair, Classplus lists marketing agency support and ₹3,000 in Meta ad credits, which AllCoaching's plan prices do not include. AllCoaching adds your own iOS app on Growth (from ₹5,999 a month) and Pro, after 30 days; Classplus lists an iOS app on Enterprise.
 
 **What should I ask Classplus before paying?**
 

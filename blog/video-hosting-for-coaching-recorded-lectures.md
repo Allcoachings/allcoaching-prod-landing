@@ -253,7 +253,7 @@ AllCoaching is not the right fit if you need a permanently free plan, only raw v
 - **You want unlimited storage.** Plans include 512 GB to 3 TB, and storage can be extended, but it is not unlimited.
 - **You want a written guarantee against piracy.** We do not give one, and nobody honestly can.
 - **You want your uploaded videos kept after you stop paying.** If you stop, the academy goes offline at the end of the paid period, you get 30 days to export or come back, and then uploaded videos are deleted. Details are in [what happens to your students and data if you leave an LMS](https://allcoaching.in/blog/what-happens-to-students-and-data-if-you-leave-lms).
-- **You expect the platform to bring students.** Your courses are also listed on the AllCoaching app, but that is a supporting extra, not a promise.
+- **You expect the platform to bring students.**
 - **You need AI-generated questions or school ERP.** Neither is offered.
 
 ## What mistakes do educators make when moving recorded lectures?

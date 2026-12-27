@@ -23,7 +23,7 @@ Agar group me 10-15 log hain aur aap free padhate hain, to abhi app ki zaroorat 
 - **Ek WhatsApp group sirf 1024 members tak chalta hai, broadcast 256 tak.** Yeh ek paid business ke liye hard ceiling hai; owned app par aisi koi limit nahi.
 - **App par payment event hi access event hai.** Student pay karta hai to access turant milta hai; subscription lapse hote hi access auto-expire ho jaata hai. Koi screenshot, koi manual add-remove nahi.
 - **Owned app par aap yearly Starter par 90% aur monthly plans par 100% revenue rakhte hain.** AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%, manual UPI tracking ke ulta.
-- **AllCoaching marketplace listing ek extra raasta hai, WhatsApp ka replacement nahi.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
+- **Apni academy website ek extra raasta hai, WhatsApp ka replacement nahi.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
 
 ## Asli problem teaching nahi, manual payment treadmill hai.
 
@@ -59,7 +59,7 @@ Shift ko "ya WhatsApp ya app" ki tarah sochna sabse badi galti hai. Sahi mental 
 
 Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
-Iss model me WhatsApp band karna utna hi bewakoofi hai jitna apna sabse bharosemand channel tod dena. Aap free notes ke teasers daalte rahein, doubt clips bhejte rahein, parents ke sawaal answer karte rahein, woh aapka trust engine hai. Lekin har message ab ek **clear destination** ki taraf ishaara karta hai: aapka owned app, jaha paid content aur payment rehta hai. Detail ke liye padhein: [AllCoaching marketplace listing kaise kaam karti hai](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) — yeh extra raasta hai, WhatsApp ka replacement nahi. Yeh same shift Telegram teachers ke liye bhi kaam karti hai, jise hum [Telegram channel se paid app par kaise jaaye](https://allcoaching.in/blogs/hinglish/telegram-channel-se-paid-app-kaise-jaye) me detail me dekhte hain.
+Iss model me WhatsApp band karna utna hi bewakoofi hai jitna apna sabse bharosemand channel tod dena. Aap free notes ke teasers daalte rahein, doubt clips bhejte rahein, parents ke sawaal answer karte rahein, woh aapka trust engine hai. Lekin har message ab ek **clear destination** ki taraf ishaara karta hai: aapka owned app, jaha paid content aur payment rehta hai. Yeh same shift Telegram teachers ke liye bhi kaam karti hai, jise hum [Telegram channel se paid app par kaise jaaye](https://allcoaching.in/blogs/hinglish/telegram-channel-se-paid-app-kaise-jaye) me detail me dekhte hain.
 
 ## Pay karo, access apne aap milta hai.
 
@@ -82,7 +82,7 @@ Yeh woh exact sequence hai jo shift ko safe banata hai, koi reach ya trust loss 
 3. **Payment gateway on karein, access automate karein** UPI, card aur net-banking checkout on karein. Ab pay karte hi access turant milta hai aur lapse hote hi access auto-expire ho jaata hai. Koi screenshot verify nahi, koi manual add-remove nahi.
 4. **WhatsApp ko free funnel banayein** WhatsApp group ya channel band nahi karna. Use free clips, doubt-solving aur announcements ke liye chalaayein, aur har broadcast me ek single clear CTA dein: full paid course aur live classes app par.
 5. **Existing paid students ko migrate karein** Apne current paying WhatsApp students ke liye ek early-bird ya bonus launch offer announce karein. Yeh log already pay kar rahe hain, sabse aasaan first automated batch yahi se banta hai.
-6. **Marketplace listing on karein (extra)** App ka AllCoaching marketplace listing extra raaste ki tarah on rakhein; naye students exam ya subject search karke aapko dekh sakte hain, par main reach WhatsApp aur YouTube se hi aayegi.
+6. **Academy link share karein (extra)Apni website ke course pages** extra raaste ki tarah kaam me lein; naye students Google par exam ya subject search karke aapko dekh sakte hain, par main reach WhatsApp aur YouTube se hi aayegi.
 
 ## Kya WhatsApp par rakhein, kya app par le jaaye.
 
@@ -116,7 +116,7 @@ Owned app par equation badal jaati hai: collection ka time **zero** ho jaata hai
 
 Shift ke baad har teacher ka asli dar yeh hota hai: "App par to sirf woh log aayenge jo already mere WhatsApp contacts hain, naye students kaise milenge?" Yeh valid concern hai. Ek isolated personal app ki sabse badi kamzori yahi hai, usme apni koi discovery nahi hoti. Yahi reason hai ki [India ki app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) itni real hai: student app ko nahi, bharosemand teacher ko follow karta hai, isliye app ka link aapko hi share karna hoga.
 
-AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi student apne exam, subject ya language ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
+AllCoaching me iska ek supporting answer aapki apni website hai. Aapki academy ke course pages aapke apne domain par hote hain. Jab koi student apne exam, subject ya language ke liye search karta hai, to Google par aapka course page bhi dikh sakta hai. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
 
 ## Shift ka asli answer.
 
@@ -177,9 +177,9 @@ Payments straight into your own Razorpay
 
 Settlement model jaha student ka payment seedha educator ke apne Razorpay me aata hai (monthly plans par 100%, yearly Starter par 90%). Manual UPI ke ulta, jisme educator khud track karta hai ki kisne diya, yaha cash-flow automatic aur educator ke saath rehta hai.
 
-Marketplace Discovery
+Own-Brand Discovery
 
-AllCoaching ka marketplace app jaha students exam, subject ya language search karke educators ko dhoondh sakte hain, **educator ko WhatsApp contacts ke alawa ek extra jagah dikhata hai** aur naye students tak pahunchne ka ek extra raasta deta hai, guarantee nahi.
+Apni academy website ke course pages, jo exam, subject ya language ke Google search me dikh sakte hain, **educator ko WhatsApp contacts ke alawa ek extra jagah dikhate hain** aur naye students tak pahunchne ka ek extra raasta dete hain, guarantee nahi.
 
 ## Frequently asked questions
 
@@ -217,7 +217,7 @@ AllCoaching par branded paid app Rs 3,999/mahina (0% commission) ya Rs 6,999/yea
 
 **WhatsApp students ko app par kaise laaye?**
 
-Teen levers se: har WhatsApp broadcast, group announcement aur status me ek single clear CTA; existing paying students ke liye ek launch offer (early-bird ya bonus) taaki woh aasaani se shift ho jaayein; aur app par woh structure aur value jo WhatsApp de hi nahi sakta, jaise organized course, live classes, test series with ranks. Plus AllCoaching ka marketplace listing un students tak pahunchne ka ek extra raasta hai jo aapke WhatsApp contacts me the hi nahi (guarantee nahi).
+Teen levers se: har WhatsApp broadcast, group announcement aur status me ek single clear CTA; existing paying students ke liye ek launch offer (early-bird ya bonus) taaki woh aasaani se shift ho jaayein; aur app par woh structure aur value jo WhatsApp de hi nahi sakta, jaise organized course, live classes, test series with ranks. Plus Google search par aapki website un students tak pahunchne ka ek extra raasta hai jo aapke WhatsApp contacts me the hi nahi (guarantee nahi).
 
 **WhatsApp se app par shift karne me kitna time lagta hai?**
 

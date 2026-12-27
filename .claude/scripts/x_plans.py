@@ -166,7 +166,7 @@ def compare():
             ('Team seats', 'You included', both(lambda c: str(c['seats']), lambda c: str(c['seats']))),
             ('Coupons &amp; lead forms', None, same(tick)),
             ('Plugins', 'YouTube, Zoom, WhatsApp, Meta Pixel, Tag Manager', same(tick)),
-            ('Marketplace discovery', None, same(tick)),
+            ('Course pages with SEO', 'Ready for Google, created for you', same(tick)),
             ('Student payments', 'Your own Razorpay, instant settlement available', same(tick)),
             ('Export your data', 'Any time, and for 30 days after you stop', same(tick)),
         ]),

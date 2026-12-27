@@ -104,7 +104,7 @@ Teachmint column: only what its own website lists. AllCoaching column: what ever
 | **How you start** | Book a demo or call sales | Sign up yourself, no sales call |
 | **Own website and domain** | Not stated | Website on your own domain, every plan |
 | **Own app** | Not stated | Your own Android app (iOS app on Growth and Pro, after 30 days) |
-| **Finding students** | Not stated | Listing on the AllCoaching marketplace |
+| **Finding students** | Not stated | Course pages with SEO on your own domain |
 | **Classroom hardware** | Interactive panels, 65 to 86 inch | Not offered |
 
 Teachmint: [teachmint.com/pricing](https://www.teachmint.com/pricing) and [teachmint.com](https://www.teachmint.com/), checked 27 November 2026 · AllCoaching: [/pricing](https://allcoaching.in/pricing)
@@ -142,7 +142,7 @@ AllCoaching suits you when
 - You **teach online** and want your own academy: website, app, courses and tests.
 - You want to **see every price before you talk to anyone**.
 - You want to **try it free for 7 days** and build it yourself.
-- You want a **marketplace listing as an extra** on top of your own channels.
+- You want to grow through your own channels.
 
 Switching, step by step
 
@@ -202,7 +202,7 @@ Its site does not list a product for individual tutors. If you teach online and 
 
 **How is AllCoaching different from Teachmint?**
 
-Teachmint now focuses on classroom technology for institutions, sold through a demo. AllCoaching is an LMS you build yourself in a few clicks, with your own website on your domain, your own Android app (iOS app on Growth and Pro, after 30 days), published prices and a listing on the AllCoaching marketplace.
+Teachmint now focuses on classroom technology for institutions, sold through a demo. AllCoaching is an LMS you build yourself in a few clicks, with your own website on your domain, your own Android app (iOS app on Growth and Pro, after 30 days) and published prices.
 
 **What should I ask Teachmint before paying?**
 

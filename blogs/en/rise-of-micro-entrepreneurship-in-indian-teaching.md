@@ -56,7 +56,7 @@ Revenue over time in the studio: what students paid each day, before fees, GST a
 
 ## Why good educators still fail: distribution.
 
-A course nobody finds earns nothing. Successful one-person businesses spend as much effort on reaching students as on teaching: regular YouTube or Instagram content, a WhatsApp or Telegram community, referrals from past students, and listings on marketplaces. On AllCoaching your courses can also be listed on the AllCoaching marketplace app, as an extra channel; it does not guarantee students.
+A course nobody finds earns nothing. Successful one-person businesses spend as much effort on reaching students as on teaching: regular YouTube or Instagram content, a WhatsApp or Telegram community, referrals from past students, and listings on marketplaces. On AllCoaching your courses get pages on your own website, as an extra channel; it does not guarantee students.
 
 ## What it is not: three honest concessions.
 

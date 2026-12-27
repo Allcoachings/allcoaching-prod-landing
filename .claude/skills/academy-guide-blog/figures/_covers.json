@@ -2233,7 +2233,7 @@
 },
 {
 "name": "cover",
-"slug": "coaching-marketplace-india-teachers-join-free",
+"slug": "teachers-ke-liye-best-coaching-app-2026",
 "bg": "dark",
 "hue": "link",
 "layers": [
@@ -2251,7 +2251,7 @@
 },
 {
 "type": "text",
-"html": "Coaching Marketplace <span class=bl>India for Teachers</span>",
+"html": "Own Coaching Academy in<span class=bl> India for Teachers</span>",
 "x": 48,
 "y": 225,
 "size": 37,
@@ -3472,14 +3472,14 @@
 },
 {
 "name": "cover",
-"slug": "how-allcoaching-marketplace-model-solves-discovery",
+"slug": "how-to-get-first-500-students-for-coaching-app",
 "bg": "dark",
 "hue": "course",
 "layers": [
 {
 "type": "text",
 "font": "mono",
-"html": "Marketplace &amp; Distribution",
+"html": "Marketing &amp; Distribution",
 "x": 48,
 "y": 52,
 "size": 11,
@@ -3490,7 +3490,7 @@
 },
 {
 "type": "text",
-"html": "How the AllCoaching Marketplace <span class=bl>Model Helps Discovery</span>",
+"html": "How Your Own Academy <span class=bl>Helps Students Find You</span>",
 "x": 48,
 "y": 225,
 "size": 33,

@@ -231,7 +231,7 @@ Watermarking does not prevent piracy, but it deters and traces it. A visible wat
 
 **How does AllCoaching protect my course videos?**
 
-On AllCoaching, your course videos are delivered inside your branded studio behind a student login and streamed rather than handed out as downloadable files, which removes the easiest form of leakage. Beyond that, the platform's strongest anti-piracy is structural: fair course pricing, continuous updates, live doubt-solving, community and marketplace trust make your legit course a better deal than any static pirated copy. This comes with every plan, from ₹3,999 a month at 0% commission (keep 100%) or ₹6,999 a year (keep 90%).
+On AllCoaching, your course videos are delivered inside your branded studio behind a student login and streamed rather than handed out as downloadable files, which removes the easiest form of leakage. Beyond that, the platform's strongest anti-piracy is structural: fair course pricing, continuous updates, live doubt-solving, community and brand trust make your legit course a better deal than any static pirated copy. This comes with every plan, from ₹3,999 a month at 0% commission (keep 100%) or ₹6,999 a year (keep 90%).
 
 **Is enterprise hardware DRM included free on AllCoaching?**
 

@@ -75,7 +75,7 @@ Kam kharche me teaching business shuru karne ke teen real raaste hain:
 | Payment aur access | Manual (UPI screenshot) | Manual | Automatic checkout aur access |
 | Content protection | Links forward ho sakte hain | Files forward ho sakti hain | Login-based access, DRM aur watermark |
 | Apna brand | Channel ka naam | Group ka naam | Apni website aur Android app (iOS Growth aur Pro par) |
-| Naye students | YouTube search aur recommendations | Aapke contacts | Aapke channels + marketplace listing (extra) |
+| Naye students | YouTube search aur recommendations | Aapke contacts | Aapke channels + apni website (extra) |
 
 Har raasta apni jagah sahi hai. 10–20 students ka closed batch Telegram + UPI se chal sakta hai. YouTube trust aur reach banata hai. Jab students badhte hain aur payment, access aur records manually sambhalna mushkil ho jaata hai, tab ready platform ka kharcha justify hota hai. Kai educators YouTube ko free funnel rakhte hain aur paid course apni academy me bechte hain.
 
@@ -89,7 +89,7 @@ Shuruaat me sabse common galti "main sab padha sakta hu" wali positioning hai. S
 2. **Ek exam ya level** — "Physics" ki jagah "JEE Mains Physics" ya "Class 11 Physics".
 3. **Ek bhasha** — Hindi, English ya Hinglish; jisme aap natural padhate ho.
 
-Output ek line hona chahiye: "NEET Biology, Hindi medium, Botany focus" ya "CA Foundation Accounts, Hinglish". Yahi line aapki website, YouTube description aur marketplace listing par dikhni chahiye, taaki sahi students aapko pehchaan sakein.
+Output ek line hona chahiye: "NEET Biology, Hindi medium, Botany focus" ya "CA Foundation Accounts, Hinglish". Yahi line aapki website, YouTube description aur course pages par dikhni chahiye, taaki sahi students aapko pehchaan sakein.
 
 ## Pehle paid students tak — 7-step practical playbook.
 
@@ -102,7 +102,7 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 3. **Ek chhota course upload kariye** — 5–10 lessons, ek "mushkil topic" par, PDF notes aur short videos mobile se.
 4. **Ek free demo live class rakhiye** — YouTube Live, Zoom ya built-in live classroom par.
 5. **Link apne logon tak bhejiye** — WhatsApp status, 3–5 relevant groups, Instagram story. Spam nahi, sahi log.
-6. **Marketplace listing on rakhiye** — AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.
+6. **Course pages taiyar rakhiye** — apni website ek extra channel hai, guarantee nahi.
 7. **Trial ke andar plan chuniye** — yearly Starter ₹6,999 + 10% (kam sales par) ya monthly ₹3,999 se 0% commission. Pehle student ka payment seedha aapke apne Razorpay me aata hai (gateway charges alag).
 
 ## Pehle 30 din ka week-by-week plan.
@@ -122,7 +122,7 @@ Inse bachne par mahine bach sakte hain:
 
 - **"Pehle laptop le lo"** — mobile se shuru ho sakta hai.
 - **"Pehle studio banao"** — natural light aur phone mic kaafi hai.
-- **"Platform students laayega"** — nahi; students aapke content aur channels se aate hain, marketplace listing sirf madad karti hai.
+- **"Platform students laayega"** — nahi; students aapke content aur channels se aate hain, course pages ka SEO sirf madad karta hai.
 - **"Pehle mahine ads chalao"** — pehle organic test kariye, phir ads.
 - **"Pehle 1,000 free students"** — chhote paid offer se validation jaldi milti hai.
 - **"Sab subjects padhaunga"** — ek niche se shuru kariye.
@@ -182,9 +182,9 @@ Platform Fee
 
 Har sale ka woh percentage jo platform rakhta hai. AllCoaching par monthly plans par 0%, yearly Starter, Growth ya Pro par 10%, 7.5% ya 5%.
 
-Marketplace Listing
+Your Own Website
 
-AllCoaching marketplace app par aapke courses ki listing, jaha students subject, exam ya bhasha search kar sakte hain. Ek extra channel, students ki guarantee nahi.
+Apni website par aapke courses ke pages, jo Google par subject, exam ya bhasha search me dikh sakte hain. Ek extra channel, students ki guarantee nahi.
 
 First Paid Student
 
@@ -234,7 +234,7 @@ Services par GST registration ek turnover threshold ke baad zaroori hota hai. Ap
 
 **Pehla paid student aane me kitna time lagta hai?**
 
-Yeh aapki niche aur audience par depend karta hai. Jinke paas pehle se students ya YouTube/WhatsApp audience hai, unhe jaldi mil sakta hai; bina audience ke hafte ya mahine lag sakte hain. Marketplace listing madad karti hai, guarantee nahi.
+Yeh aapki niche aur audience par depend karta hai. Jinke paas pehle se students ya YouTube/WhatsApp audience hai, unhe jaldi mil sakta hai; bina audience ke hafte ya mahine lag sakte hain. Course pages ka SEO madad karta hai, guarantee nahi.
 
 **Sabse common failure pattern kya hai?**
 

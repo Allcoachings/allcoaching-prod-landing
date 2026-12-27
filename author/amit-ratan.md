@@ -184,11 +184,11 @@ Selected guides
 
 Practical guides for educators, grouped by theme. More are in the [blog](https://allcoaching.in/blog/).
 
-### Architecture & Marketplace Thesis 3 guides
+### Architecture Thesis 3 guides
 
 Architecture · 2026
 
-EdTech Marketplace India: Ending App Fatigue
+EdTech India: Ending App Fatigue
 
 Read →
 
@@ -200,7 +200,7 @@ Read →
 
 Strategy · 2026
 
-Online Coaching Business Plan 2026 — AI-First Marketplace Playbook
+Online Coaching Business Plan 2026 — AI-First Academy Playbook
 
 Read →
 
@@ -340,7 +340,7 @@ Connect directly
 
 ## Reach out directly.
 
-If you are an educator considering AllCoaching, a journalist writing on Indian EdTech, a partner exploring collaboration, or simply curious about the marketplace thesis — I am reachable directly. No gatekeepers, no forms.
+If you are an educator considering AllCoaching, a journalist writing on Indian EdTech, a partner exploring collaboration, or simply curious about the own-academy thesis — I am reachable directly. No gatekeepers, no forms.
 
 [Start your 7-day free trial](https://studio.allcoaching.in/) [WhatsApp AllCoaching](https://api.whatsapp.com/send/?phone=919889977262) [Email Amit directly](mailto:contact@allcoaching.in)
 

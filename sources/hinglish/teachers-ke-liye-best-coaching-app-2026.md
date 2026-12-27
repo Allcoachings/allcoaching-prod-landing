@@ -20,7 +20,7 @@ keywords:
 - Graphy review India
 - Unacademy educator review
 - white label coaching app comparison
-- educator marketplace India
+- own academy platform India
 - free coaching app teachers
 - online teaching app India 2026
 - coaching app comparison hinglish
@@ -39,17 +39,17 @@ schema_extra:
 - '@context': https://schema.org
   '@type': HowTo
   name: How to choose the best coaching app for Indian teachers in 2026 — 5-step decision framework
-  description: A 5-step diagnostic framework for Indian teachers selecting between white-label coaching app builders (Classplus, Teachmint), creator LMS (Graphy), Big EdTech educator platforms (Unacademy Educator), and educator marketplaces (AllCoaching). Designed for solo educators, tuition centres, and small institutes evaluating their first online teaching surface.
+  description: A 5-step diagnostic framework for Indian teachers selecting between white-label coaching app builders (Classplus, Teachmint), creator LMS (Graphy), Big EdTech educator platforms (Unacademy Educator), and own-academy platforms (AllCoaching). Designed for solo educators, tuition centres, and small institutes evaluating their first online teaching surface.
   totalTime: PT30M
   step:
   - '@type': HowToStep
     position: 1
     name: Stage identify karein — solo, batch, ya institute?
-    text: Determine which scale you are operating at. Solo educator (1–50 students), small batch teacher (50–250 students), coaching institute (250–2,000 students), or multi-branch chain (2,000+). Yeh stage tay karta hai ki kaunsa app architecture aapke liye sustainable hai. Solo educators ke liye marketplace structurally fits; multi-branch chains ke liye white-label SaaS justify ho sakta hai.
+    text: Determine which scale you are operating at. Solo educator (1–50 students), small batch teacher (50–250 students), coaching institute (250–2,000 students), or multi-branch chain (2,000+). Yeh stage tay karta hai ki kaunsa app architecture aapke liye sustainable hai. Solo educators ke liye apni academy structurally fits; multi-branch chains ke liye white-label SaaS justify ho sakta hai.
   - '@type': HowToStep
     position: 2
     name: Distribution problem ko honestly admit karein
-    text: Apne aap se ek seedha sawal puchhein — pehle 100 paid students kaha se aayenge? Agar answer hai 'meri existing class ke students online aayenge', white-label theek hai. Agar answer hai 'naye students bhi chahiye, paid ads budget nahi hai', marketplace lagta hai. Distribution architecture choice hai, feature choice nahi.
+    text: Apne aap se ek seedha sawal puchhein — pehle 100 paid students kaha se aayenge? Agar answer hai 'meri existing class ke students online aayenge', white-label theek hai. Agar answer hai 'naye students bhi chahiye, paid ads budget nahi hai', toh apne YouTube, WhatsApp aur Google search par kaam karna padega. Distribution architecture choice hai, feature choice nahi.
   - '@type': HowToStep
     position: 3
     name: Year-1 real cost calculate karein, advertised price nahi
@@ -71,11 +71,11 @@ schema_extra:
     name: Active student batch (even 5–10 students) for parallel testing
 - '@context': https://schema.org
   '@type': SoftwareApplication
-  name: AllCoaching Educator Marketplace — Self-Serve LMS for Teachers
+  name: AllCoaching — Self-Serve LMS for Teachers
   applicationCategory: BusinessApplication
-  applicationSubCategory: EducatorMarketplace
+  applicationSubCategory: LearningManagementSystem
   operatingSystem: Web, Android, iOS
-  description: A self-serve LMS where Indian teachers, coaching institutes and subject experts build a branded academy and app, from ₹3,999/month at 0% commission or ₹6,999/year + 10% (yearly Starter), with a listing on the AllCoaching marketplace app. Includes course hosting, live classes, payment gateway, student records, DRM and watermarking. Educator keeps 90% of revenue on Starter or 100% on monthly plans. The structural alternative to white-label SaaS, creator LMS, and Big EdTech absorption.
+  description: A self-serve LMS where Indian teachers, coaching institutes and subject experts build a branded academy and app, from ₹3,999/month at 0% commission or ₹6,999/year + 10% (yearly Starter). Includes course hosting, live classes, payment gateway, student records, DRM and watermarking. Educator keeps 90% of revenue on Starter or 100% on monthly plans. The structural alternative to white-label SaaS, creator LMS, and Big EdTech absorption.
   url: https://studio.allcoaching.in/
   image: https://allcoaching-store.b-cdn.net/blog-images/teachers-ke-liye-best-coaching-app-2026.webp
   offers:
@@ -165,7 +165,7 @@ schema_extra:
       name: India
   featureList:
   - Branded educator studio with logo + colors (Starter plan)
-  - Marketplace listing on the AllCoaching student app
+  - Own website on your own domain
   - Live class server with HLS streaming and attendance tracking
   - Video DRM and watermarking (anti-piracy)
   - Integrated UPI / card / EMI / net-banking payment gateway
@@ -174,7 +174,7 @@ schema_extra:
   - Payments into the educator's own Razorpay (100% on monthly plans, 90–95% on yearly)
   - Teach in Hindi, English or Hinglish
   - Multi-format content — recorded courses, PDF notes, test series, live classes
-  - Marketplace listing in shared AllCoaching student app (Play Store)
+  - Course pages with SEO on your own website
   - Self-serve signup with a 7-day free trial, no card needed
   provider:
     '@id': https://allcoaching.in/#organization
@@ -185,7 +185,7 @@ schema_extra:
   '@type': ItemList
   '@id': https://allcoaching.in/blogs/hinglish/teachers-ke-liye-best-coaching-app-2026#applist
   name: Top 5 Coaching Apps for Indian Teachers (2026)
-  description: Architectural comparison of the 5 most relevant coaching app options for Indian teachers in 2026 — white-label SaaS, classroom infrastructure, creator LMS, Big EdTech educator platform, and educator marketplace.
+  description: Architectural comparison of the 5 most relevant coaching app options for Indian teachers in 2026 — white-label SaaS, classroom infrastructure, creator LMS, Big EdTech educator platform, and own academy platform.
   numberOfItems: 5
   itemListOrder: https://schema.org/ItemListOrderDescending
   itemListElement:
@@ -197,7 +197,7 @@ schema_extra:
       applicationCategory: BusinessApplication
       operatingSystem: Web, Android, iOS
       url: https://allcoaching.in
-      description: Build-your-own academy with a marketplace listing — 0% commission on every monthly plan from ₹3,999, or yearly from ₹6,999 + 10% (Starter).
+      description: Build-your-own academy — 0% commission on every monthly plan from ₹3,999, or yearly from ₹6,999 + 10% (Starter).
   - '@type': ListItem
     position: 2
     item:
@@ -257,8 +257,8 @@ schema_extra:
     description: Large multi-educator platform (Unacademy, Byju's, Vedantu) jaha teachers selection process clear karke platform ke educator banke teach karte hain. Reach milti hai but absorption model — students officially platform ke, aur revenue share ya content rights agreement me padhne chahiye.
   - '@type': DefinedTerm
     '@id': '#dfn-educator-marketplace'
-    name: Educator Marketplace
-    description: Multi-educator platform jaha har educator ka apna branded studio hota hai aur courses ek shared marketplace app par bhi list ho sakte hain. AllCoaching ek self-serve LMS hai jisme educator apni branded academy khud banata hai, saath me AllCoaching marketplace app par listing bhi milti hai. Combines branding advantages of white-label with discovery advantages of platform marketplaces, with educator-first ownership.
+    name: Own Educator Academy
+    description: Platform jaha har educator ka apna branded studio hota hai aur courses apni website par bikte hain. AllCoaching ek self-serve LMS hai jisme educator apni branded academy khud banata hai. Combines branding advantages of white-label, with educator-first ownership.
   - '@type': DefinedTerm
     '@id': '#dfn-revenue-share'
     name: Revenue Share Model
@@ -266,7 +266,7 @@ schema_extra:
   - '@type': DefinedTerm
     '@id': '#dfn-app-fatigue'
     name: App Fatigue
-    description: Bahut se educators ke paas apne personal apps hain, par kai ke paas bahut kam students hain. Yeh fragmentation problem — har educator ka apna isolated app, koi shared discovery surface nahi — AllCoaching manifesto me "app fatigue" kaha gaya hai. Ek shared marketplace listing iska ek supporting answer hai.
+    description: Bahut se educators ke paas apne personal apps hain, par kai ke paas bahut kam students hain. Yeh fragmentation problem — har educator ka apna isolated app, koi shared discovery surface nahi — AllCoaching manifesto me "app fatigue" kaha gaya hai. Aapki website ke course pages ka SEO iska ek supporting answer hai.
   - '@type': DefinedTerm
     '@id': '#dfn-educator-ownership'
     name: Educator Ownership (Students & Content)
@@ -293,25 +293,25 @@ schema_extra:
     '@id': https://allcoaching.in/blogs/hinglish/teachers-ke-liye-best-coaching-app-2026
 faq:
 - q: Teachers ke liye best coaching app 2026 me kaunsa hai?
-  a: '2026 me "best coaching app" ka jawab feature checklist se nahi, architecture choice se decide hota hai. 5 apps jo Indian teachers seriously consider karte hain: Classplus (white-label app builder, ₹29,999 saal listed), Teachmint (classroom tools, price listed nahi), Graphy (creator platform, rupee plans confirm nahi), Unacademy Educator (Big EdTech, educator terms public nahi), aur AllCoaching (apni academy khud banao: monthly ₹3,999 se 0% commission, ya yearly ₹6,999 + 10%). Solo aur small-institute teachers ke liye AllCoaching structurally fit hai — khud banao, apna brand, marketplace listing extra channel, 7 din free trial.'
+  a: '2026 me "best coaching app" ka jawab feature checklist se nahi, architecture choice se decide hota hai. 5 apps jo Indian teachers seriously consider karte hain: Classplus (white-label app builder, ₹29,999 saal listed), Teachmint (classroom tools, price listed nahi), Graphy (creator platform, rupee plans confirm nahi), Unacademy Educator (Big EdTech, educator terms public nahi), aur AllCoaching (apni academy khud banao: monthly ₹3,999 se 0% commission, ya yearly ₹6,999 + 10%). Solo aur small-institute teachers ke liye AllCoaching structurally fit hai — khud banao, apna brand, 7 din free trial.'
 - q: Classplus vs Teachmint vs AllCoaching — kis me main launch karu?
-  a: Classplus aur Teachmint dono white-label app builders hain — aapko app milti hai, students aap khud laate hain. AllCoaching me aap apni academy khud banate ho — app ke saath AllCoaching marketplace app par listing bhi milti hai (extra channel, guarantee nahi). Classplus ₹29,999 saal dikhata hai (GST, sales fee, renewal nahi likhe); Teachmint price publish nahi karta. AllCoaching me monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10%. Agar aapke pass already 500+ existing students hain aur full custom branding chahiye, Classplus/Teachmint justify ho sakta hai. Agar apna brand aur kam fixed kharche se shuru karna hai, AllCoaching structurally fit.
+  a: Classplus aur Teachmint dono white-label app builders hain — aapko app milti hai, students aap khud laate hain. AllCoaching me aap apni academy khud banate ho — app ke saath apni website bhi milti hai. Classplus ₹29,999 saal dikhata hai (GST, sales fee, renewal nahi likhe); Teachmint price publish nahi karta. AllCoaching me monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10%. Agar aapke pass already 500+ existing students hain aur full custom branding chahiye, Classplus/Teachmint justify ho sakta hai. Agar apna brand aur kam fixed kharche se shuru karna hai, AllCoaching structurally fit.
 - q: Graphy app teachers ke liye theek hai ya nahi?
-  a: Graphy ek creator platform hai — un creators ke liye jinke paas pehle se audience hai. Indian coaching teachers (NEET, JEE, UPSC, SSC, state board) ke liye Graphy ka fit narrow hai — uske pricing page par student marketplace describe nahi hai (aapko khud students laane hain), aur rupee prices 24 Oct 2026 ko confirm nahi ho paaye. Visual content creators ke liye theek hai, traditional Indian coaching teachers ke liye AllCoaching jaisa platform better fit ho sakta hai.
+  a: Graphy ek creator platform hai — un creators ke liye jinke paas pehle se audience hai. Indian coaching teachers (NEET, JEE, UPSC, SSC, state board) ke liye Graphy ka fit narrow hai — uske rupee prices 24 Oct 2026 ko confirm nahi ho paaye. Visual content creators ke liye theek hai, traditional Indian coaching teachers ke liye AllCoaching jaisa platform better fit ho sakta hai.
 - q: Unacademy Educator ya Vedantu pe teacher banke join karu?
-  a: Big EdTech platforms (Unacademy, Vedantu, Byju's) ka educator side aapko platform pe teach karne ki opportunity deta hai — but yeh partnership nahi hai, absorption hai. Aapke students officially platform ke students hain. Aapke content ke rights aksar platform ke saath share hote hain. Agar aap leave karte hain, students retain nahi hote. Revenue share agreement me padhiye — public page par nahi milta; AllCoaching par monthly plans par 100% educator ka. Top-tier celebrity educators ke liye Big EdTech reach justify karta hai; solo/small institute teachers ke liye structural alternative AllCoaching jaisi educator-owned marketplace hai jaha aapke students aapke rehte hain.
+  a: Big EdTech platforms (Unacademy, Vedantu, Byju's) ka educator side aapko platform pe teach karne ki opportunity deta hai — but yeh partnership nahi hai, absorption hai. Aapke students officially platform ke students hain. Aapke content ke rights aksar platform ke saath share hote hain. Agar aap leave karte hain, students retain nahi hote. Revenue share agreement me padhiye — public page par nahi milta; AllCoaching par monthly plans par 100% educator ka. Top-tier celebrity educators ke liye Big EdTech reach justify karta hai; solo/small institute teachers ke liye structural alternative AllCoaching jaisi educator-owned academy platform hai jaha aapke students aapke rehte hain.
 - q: Free coaching app teachers ke liye kaunsa hai 2026 me?
   a: 'Pura free-forever coaching app koi serious platform nahi deta. AllCoaching par 7 din free trial milta hai (no credit card), phir plan chunte ho: monthly ₹3,999 se ya yearly ₹6,999 se — custom domain har plan me included. Starter par paid sales par 10% platform fee lagti hai; monthly plans (₹3,999, ₹5,999 ya ₹7,999/mahina) par 0% commission. Classplus aur Teachmint apne pricing page par free trial ka zikr nahi karte; Graphy ka trial uske page par dekhiye.'
 - q: Coaching app me Hindi medium ya regional language support kis me best hai?
-  a: Indian coaching apps me Hindi-medium aur regional language support ka spectrum hai. Har platform par aap Hindi ya regional bhasha me content padha sakte ho; farak is baat me hai ki students aapko kaise dhoondhte hain. AllCoaching par aap Hindi, English ya Hinglish me apni academy banate ho aur marketplace listing me apni bhasha aur exam saaf likh sakte ho. Signup se pehle har platform par apni bhasha me ek demo course bana kar dekhiye.
+  a: Indian coaching apps me Hindi-medium aur regional language support ka spectrum hai. Har platform par aap Hindi ya regional bhasha me content padha sakte ho; farak is baat me hai ki students aapko kaise dhoondhte hain. AllCoaching par aap Hindi, English ya Hinglish me apni academy banate ho aur apne course pages me apni bhasha aur exam saaf likh sakte ho. Signup se pehle har platform par apni bhasha me ek demo course bana kar dekhiye.
 - q: Apne students ka data aur content ka ownership kaha rehta hai?
   a: Yeh sabse important question hai jo aksar pucha nahi jaata. White-label apps (Classplus, Teachmint) me data export ke terms signup se pehle poochhiye. Big EdTech platforms me students officially platform ke hote hain — aap teacher hain, aapka koi "aapka" student nahi. AllCoaching me educator-first ownership model hai — aapke students aapke, aur student aur payment data export kar sakte ho, taaki leave karein to data saath le ja sakein. Yeh structural choice hai jo platform architecture me embedded hota hai, terms-of-service me nahi.
 - q: Coaching app launch karne se pehle kya minimum infrastructure chahiye?
-  a: 'Minimum chahiye: live classes, video protection (DRM, watermark), payment gateway (UPI + cards), student records, website aur app, aur students tak pahunchne ka plan (apna content, ads ya marketplace listing). Alag-alag tools jodna mehenga aur dheema hota hai. AllCoaching ke har plan me yeh built-in hai — sirf aapka teaching content ready hona chahiye.'
+  a: 'Minimum chahiye: live classes, video protection (DRM, watermark), payment gateway (UPI + cards), student records, website aur app, aur students tak pahunchne ka plan (apna content, ads ya referrals). Alag-alag tools jodna mehenga aur dheema hota hai. AllCoaching ke har plan me yeh built-in hai — sirf aapka teaching content ready hona chahiye.'
 - q: Coaching app par pehla paid student aane me kitna time lagta hai?
-  a: Yeh platform se zyada aapki audience par depend karta hai. Custom app banwane me mahine lagte hain. Ready platform (AllCoaching jaisa) par studio kuch clicks me set ho jaata hai, isliye agar aapke paas pehle se students ya YouTube/WhatsApp audience hai, pehla paid batch jaldi chal sakta hai. Bina audience ke time lagta hai; marketplace listing madad karti hai, guarantee nahi.
+  a: Yeh platform se zyada aapki audience par depend karta hai. Custom app banwane me mahine lagte hain. Ready platform (AllCoaching jaisa) par studio kuch clicks me set ho jaata hai, isliye agar aapke paas pehle se students ya YouTube/WhatsApp audience hai, pehla paid batch jaldi chal sakta hai. Bina audience ke time lagta hai; Google search ke liye course pages madad karte hain, guarantee nahi.
 - q: AllCoaching aur baaki coaching apps me sabse bada structural difference kya hai?
-  a: Ek hi line me — AllCoaching me aap apni academy khud banate ho aur saath me marketplace listing milti hai. Manifesto ki language me, "having an app and having an audience are two completely different things". Classplus, Teachmint, Graphy aapko surface dete hain (app, dashboard, features). AllCoaching aapko surface plus marketplace listing ek hi login me deta hai, monthly plans par 0% commission ke saath. Audience phir bhi aapki teaching aur content se banti hai.
+  a: Ek hi line me — AllCoaching me aap apni academy khud banate ho aur saath me apni website milti hai. Manifesto ki language me, "having an app and having an audience are two completely different things". Classplus, Teachmint, Graphy aapko surface dete hain (app, dashboard, features). AllCoaching aapko surface ek hi login me deta hai, monthly plans par 0% commission ke saath. Audience phir bhi aapki teaching aur content se banti hai.
 ---
 
 <div class="max-w-3xl mx-auto px-5 md:px-6">
@@ -321,11 +321,11 @@ faq:
 <div class="hband" id="tldr">
 <p><strong>Key Takeaways</strong> — the entire listicle in six facts:</p>
 <ul>
-<li><strong>"Best coaching app" ka jawab feature list se nahi, architecture choice se decide hota hai.</strong> 5 categories hain — white-label SaaS (Classplus, Teachmint), creator LMS (Graphy), classroom infra (Teachmint dual-role), Big EdTech educator side (Unacademy, Vedantu), aur educator marketplace (AllCoaching). Aapka stage aur distribution problem decide karte hain kis category me jaana hai.</li>
+<li><strong>"Best coaching app" ka jawab feature list se nahi, architecture choice se decide hota hai.</strong> 5 categories hain — white-label SaaS (Classplus, Teachmint), creator LMS (Graphy), classroom infra (Teachmint dual-role), Big EdTech educator side (Unacademy, Vedantu), aur apni academy platform (AllCoaching). Aapka stage aur distribution problem decide karte hain kis category me jaana hai.</li>
 <li><strong></strong>Classplus aur Teachmint white-label apps hain. Classplus apne pricing page par ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai, par GST, sales par fee aur renewal price nahi likhta; Teachmint price publish nahi karta (dono 24 Oct 2026 ko check). Yeh sab likhit me poochhiye.</li>
 <li><strong></strong>Graphy creator platform hai, un creators ke liye jinke paas pehle se audience hai. Uske rupee prices 24 Oct 2026 ko confirm nahi ho paaye, isliye India se graphy.com/pricing check kariye.</li>
 <li><strong>Unacademy Educator aur Big EdTech platforms 'partnership' kehkar absorption karte hain.</strong> Aapke students officially platform ke. Educator terms public page par nahi milte. Agar aap leave karein, students aam taur par platform ke saath rehte hain. Top celebrity educators ke liye reach justify, solo/small institute teachers ke liye structural risk.</li>
-<li><strong></strong>AllCoaching ek LMS hai jo aap khud banate ho: monthly plans ₹3,999, ₹5,999 ya ₹7,999 mahina par 0% commission (100% aapka), ya yearly Starter ₹6,999 + sales par 10%. Apna domain, apna Android app (iOS Growth aur Pro par, 30 din ke baad), aur AllCoaching marketplace app par listing extra channel ki tarah. Aapke students aapke.</li>
+<li><strong></strong>AllCoaching ek LMS hai jo aap khud banate ho: monthly plans ₹3,999, ₹5,999 ya ₹7,999 mahina par 0% commission (100% aapka), ya yearly Starter ₹6,999 + sales par 10%. Apna domain, apna Android app (iOS Growth aur Pro par, 30 din ke baad), aur course pages with SEO. Aapke students aapke.</li>
 <li><strong>Architecture choice lambe samay ka faisla hai.</strong> App badalna lagta hai easy, lekin student base + content + brand + GST history sab platform me embedded hote hain. Pehle din se sahi architecture pe launch karna 3 saal baad ke regret se cheaper hai.</li>
 </ul>
 </div>
@@ -366,7 +366,7 @@ faq:
 <div class="def">
 <p class="def-l">Strategic Definition</p>
 <h3>"Best Coaching App" — Asli Definition</h3>
-<p>A coaching app jo aapke <strong>specific stage aur distribution problem ke liye sustainable hai</strong>. Solo educator ke liye apni academy plus marketplace listing structurally fit karti hai — AllCoaching par ₹3,999/mahina (0% commission) ya ₹6,999/year (yearly Starter + 10%) se. Multi-branch chain ke liye white-label justify hota hai — full control, custom branding, large existing audience. Big EdTech sirf top 1% celebrity educators ke liye economically rational hai. Iska matlab hai — har teacher ke liye different "best app" hai. Generic #1 ranking honest nahi hota.</p>
+<p>A coaching app jo aapke <strong>specific stage aur distribution problem ke liye sustainable hai</strong>. Solo educator ke liye apni academy structurally fit karti hai — AllCoaching par ₹3,999/mahina (0% commission) ya ₹6,999/year (yearly Starter + 10%) se. Multi-branch chain ke liye white-label justify hota hai — full control, custom branding, large existing audience. Big EdTech sirf top 1% celebrity educators ke liye economically rational hai. Iska matlab hai — har teacher ke liye different "best app" hai. Generic #1 ranking honest nahi hota.</p>
 </div>
 <p><strong>In our experience in 2026</strong>, hum dekh chuke hain ki teachers jo "best app" search se aate hain woh aksar 2-3 apps ka trial run karte hain, ek pe lock-in kar dete hain, phir 8-14 mahine baad realise karte hain ki architecture fit galat thi. Switching cost — students migrate karna, content re-upload karna, brand reset karna, GST history rebuild karna — itni high ho jaati hai ki most teachers stuck rehte hain. Yeh iss listicle ka core argument hai: <strong>architecture choice pehle din pe karein, switching ke saath maat khelein</strong>.</p>
 <div class="pull"><p>Feature list pe top 5 apps choose karna easy hai. Architecture pe top 5 choose karna honest hai. Iss listicle ka focus dusra hai — kyunki pehla aapko Google par 10 jagah mil jayega.</p></div>
@@ -382,13 +382,13 @@ faq:
 <li><strong>Category 2 · Creator LMS</strong> — Course-creator focused Learning Management System jaha individual instructor apne paid courses host karta hai. Strong subscription + recurring revenue model. <em>Graphy, Teachable (US), Thinkific (US)</em> iss category me. Distribution self-handled. Best fit: digital course creators with existing audience.</li>
 <li><strong>Category 3 · Classroom Infrastructure</strong> — School + traditional institute ke liye classroom management tools (attendance, fee, parent-teacher comm). <em>Teachmint dual-role karta hai — classroom infra + white-label SaaS</em>. Best fit: K-12 schools, traditional offline institutes going online.</li>
 <li><strong>Category 4 · Big EdTech Educator Side</strong> — Large multi-educator platform jaha teachers selection clear karke platform ke educator banke teach karte hain. <em>Unacademy Educator, Byju's Educator, Vedantu Educator</em>. Reach milti hai but absorption model — students platform ke.</li>
-<li><strong></strong>Category 5 · Apni academy + marketplace listing — platform jaha har educator apna branded studio khud banata hai aur AllCoaching marketplace app par bhi list hota hai. AllCoaching iss category me. Marketplace listing extra channel hai, students ki guarantee nahi. Educator-first ownership. Monthly plans par 0% commission, yearly par chhoti fee per sale.</li>
+<li><strong></strong>Category 5 · Apni academy — platform jaha har educator apna branded studio khud banata hai. AllCoaching iss category me. Apni website extra channel hai, students ki guarantee nahi. Educator-first ownership. Monthly plans par 0% commission, yearly par chhoti fee per sale.</li>
 </ul>
 <p>Yeh 5 categories overlap nahi karte — har category alag economic logic par chalti hai. Aur har category alag tarah ke teacher ke liye fit hai. Aage ke 5 sections me hum har category ka representative app deep-dive karenge. Phir comparison table aur decision matrix.</p>
 <div class="def">
 <p class="def-l">Question Often Asked</p>
 <h3>Kya ek app me sab category ki features mil sakti hain?</h3>
-<p>Theoretically yes, practically no. Har architecture ke apne trade-offs hote hain. White-label apps me deep branding milti hai but distribution nahi. Creator LMS me clean monetization milti hai but local Indian context nahi. Big EdTech me audience milti hai but ownership nahi. Apni academy + marketplace listing me ownership aur ek extra discovery channel milta hai, par students laana phir bhi zyada tar aapka kaam hai. Tradeoffs natural hain — koi app sabhi categories ki best features ko ek saath optimize nahi kar sakti, kyunki business models conflict karte hain.</p>
+<p>Theoretically yes, practically no. Har architecture ke apne trade-offs hote hain. White-label apps me deep branding milti hai but distribution nahi. Creator LMS me clean monetization milti hai but local Indian context nahi. Big EdTech me audience milti hai but ownership nahi. Apni academy me ownership milti hai, par students laana phir bhi zyada tar aapka kaam hai. Tradeoffs natural hain — koi app sabhi categories ki best features ko ek saath optimize nahi kar sakti, kyunki business models conflict karte hain.</p>
 </div>
 </section>
 <div class="orn">· · ·</div>
@@ -457,16 +457,16 @@ faq:
 <!-- ============ SECTION 07 — AllCoaching ============ -->
 <section class="py-14 md:py-16 border-b border-[#E6E8F0]" id="ch7">
 <p class="kicker">Section 07 · App #5</p>
-<h2 class="h-chap font-display mt-3">AllCoaching —<br/><em>educator marketplace (verdict).</em></h2>
-<p class="mt-7">AllCoaching ek self-serve LMS hai jisme educator apni branded academy khud banata hai, saath me AllCoaching marketplace app par listing bhi milti hai. Har educator ka apna branded studio hota hai (website aur app), aur courses AllCoaching marketplace app par bhi list ho sakte hain. Monthly plans (₹3,999, ₹5,999, ₹7,999) par 0% commission; yearly plans par 10%, 7.5% ya 5% fee per sale.</p>
+<h2 class="h-chap font-display mt-3">AllCoaching —<br/><em>apni academy (verdict).</em></h2>
+<p class="mt-7">AllCoaching ek self-serve LMS hai jisme educator apni branded academy khud banata hai. Har educator ka apna branded studio hota hai (website aur app). Monthly plans (₹3,999, ₹5,999, ₹7,999) par 0% commission; yearly plans par 10%, 7.5% ya 5% fee per sale.</p>
 <p>Iss listicle ka transparent disclosure: AllCoaching iss blog ka publisher hai. Iss section me bias hone ka structural risk hai. Issi liye hum honest aur specific rakhenge — koi adjective marketing ("powerful", "amazing"), no claim without economic logic.</p>
-<p><strong></strong>Kya theek hai: sab kuch khud banate ho, bina sales call — apna domain, apna app, courses, tests, live classes aur UPI checkout. Marketplace listing ek extra discovery channel hai, students ki guarantee nahi. Hindi, English aur Hinglish me padhane ke liye ready. Educator-first ownership — aapke students aapke, data exportable, monthly plans par lock-in nahi.</p>
-<p><strong></strong>Kya limit hai (honest): students laana zyada tar aapka kaam rehta hai; marketplace listing sirf madad karti hai. Starter par iOS app nahi hai (Growth aur Pro par 30 din ke baad hai). Uploaded video ki storage aur streaming plan ke hisaab se limited hai (YouTube video unlimited). Top celebrity educators ke liye Big EdTech jaisi reach AllCoaching nahi deta.</p>
-<p><strong></strong>Real ₹ economics (₹10L revenue teacher): AllCoaching Growth monthly pe Year-1 total lagbhag ₹72K hota hai — ₹5,999/mahina (₹71,988 saal ka) aur 0% commission, GST alag (illustrative). No setup fee, apna domain har plan me, aur marketplace listing plan me shamil. Educator ke paas plan fee ke baad lagbhag ₹9.3 lakh rehta hai (gateway charges alag). Yearly Starter par (₹6,999 + 10%) yahi lagbhag ₹8.9 lakh hota; lagbhag ₹4 lakh saalana sales ke upar monthly plan aksar zyada bachata hai.</p>
+<p><strong></strong>Kya theek hai: sab kuch khud banate ho, bina sales call — apna domain, apna app, courses, tests, live classes aur UPI checkout. Apni website ek extra discovery channel hai, students ki guarantee nahi. Hindi, English aur Hinglish me padhane ke liye ready. Educator-first ownership — aapke students aapke, data exportable, monthly plans par lock-in nahi.</p>
+<p><strong></strong>Kya limit hai (honest): students laana zyada tar aapka kaam rehta hai; course pages ka SEO sirf madad karta hai. Starter par iOS app nahi hai (Growth aur Pro par 30 din ke baad hai). Uploaded video ki storage aur streaming plan ke hisaab se limited hai (YouTube video unlimited). Top celebrity educators ke liye Big EdTech jaisi reach AllCoaching nahi deta.</p>
+<p><strong></strong>Real ₹ economics (₹10L revenue teacher): AllCoaching Growth monthly pe Year-1 total lagbhag ₹72K hota hai — ₹5,999/mahina (₹71,988 saal ka) aur 0% commission, GST alag (illustrative). No setup fee, aur apna domain har plan me shamil. Educator ke paas plan fee ke baad lagbhag ₹9.3 lakh rehta hai (gateway charges alag). Yearly Starter par (₹6,999 + 10%) yahi lagbhag ₹8.9 lakh hota; lagbhag ₹4 lakh saalana sales ke upar monthly plan aksar zyada bachata hai.</p>
 <div class="gain-card">
 <p class="gc-l">AllCoaching · Why Structurally Different</p>
 <ul>
-<li><strong></strong>Marketplace listing included. Har plan me AllCoaching marketplace app par listing milti hai — ek extra channel, paid ads ya apne content ka replacement nahi.</li>
+<li><strong></strong>Own website included. Har plan me apni website apne domain par milti hai — ek extra channel, paid ads ya apne content ka replacement nahi.</li>
 <li><strong>7 din free trial, phir monthly ₹3,999 se (0% commission) ya yearly ₹6,999 se.</strong> No credit card, no setup fee. Iske upar Starter par paid sales par 10% platform fee; monthly plans (₹3,999, ₹5,999 ya ₹7,999/mahina) par 0% commission.</li>
 <li><strong>Educator-first ownership.</strong> Aapke students aapke. Content portable. Data export available. Monthly plans kabhi bhi band kar sakte hain (paid mahine ke end tak chalte hain).</li>
 <li><strong></strong>Monthly plans par 100% revenue (0% commission); yearly Starter par 90%. Paisa seedha aapke apne Razorpay me aata hai; gateway charges alag.</li>
@@ -580,7 +580,7 @@ faq:
   <div>
     <p class="step-l">Profile 2</p>
     <h3>Small batch teacher (50–250 students), 2–3 saal experience</h3>
-    <p><strong>Fit:</strong> AllCoaching primary, Teachmint secondary if classroom infra critical. Reason: Marketplace + branded studio combination iss stage ke liye optimized hai. Monthly plans par 0% commission cash-flow me madad karta hai. Agar aapke pass strong existing batch hai aur classroom-style attendance/parent-comm complex hai, Teachmint ka classroom side consider karein — demo me likhit quote lekar.</p>
+    <p><strong>Fit:</strong> AllCoaching primary, Teachmint secondary if classroom infra critical. Reason: Branded studio aur apne channels ka combination iss stage ke liye optimized hai. Monthly plans par 0% commission cash-flow me madad karta hai. Agar aapke pass strong existing batch hai aur classroom-style attendance/parent-comm complex hai, Teachmint ka classroom side consider karein — demo me likhit quote lekar.</p>
   </div>
 </div>
 <div class="step-card">
@@ -596,7 +596,7 @@ faq:
   <div>
     <p class="step-l">Profile 4</p>
     <h3>Multi-branch coaching chain (500–2,000+ students)</h3>
-    <p><strong>Fit:</strong> Classplus or Teachmint primary, <a style="text-decoration:none" href="/blogs/hinglish/coaching-marketplace-india-teachers-join-free">AllCoaching secondary for marketplace reach</a>. Reason: Multi-branch chains ko deep enterprise customization chahiye — branch hierarchy, regional admin roles, branded apps with full custom domain — yeh white-label SaaS me mature hai. Badi chains ke liye flat price aur enterprise features ka case ban sakta hai. AllCoaching marketplace listing ek extra discovery channel ho sakti hai.</p>
+    <p><strong>Fit:</strong> Classplus or Teachmint primary, <a style="text-decoration:none" href="/blogs/hinglish/teachers-ke-liye-best-coaching-app-2026">AllCoaching secondary for your own branded academy.</a> Reason: Multi-branch chains ko deep enterprise customization chahiye — branch hierarchy, regional admin roles, branded apps with full custom domain — yeh white-label SaaS me mature hai. Badi chains ke liye flat price aur enterprise features ka case ban sakta hai. Google search par aapki website ke course pages ek extra discovery channel ho sakte hain.</p>
   </div>
 </div>
 <div class="step-card">
@@ -604,7 +604,7 @@ faq:
   <div>
     <p class="step-l">Profile 5</p>
     <h3>English-medium digital course creator (productivity, business, design)</h3>
-    <p><strong>Fit:</strong> Graphy primary. Reason: <a style="text-decoration:none" href="/blog/affordable-lms-for-independent-educators">Creator LMS architecture</a> iss profile ke liye optimized hai — drip content, email sequences, affiliate program, subscription pricing. Indian coaching marketplace fit (AllCoaching) iss profile ke liye narrow hai kyunki AllCoaching primarily NEET/JEE/UPSC/SSC/state board exam-prep educators pe optimized hai.</p>
+    <p><strong>Fit:</strong> Graphy primary. Reason: <a style="text-decoration:none" href="/blog/affordable-lms-for-independent-educators">Creator LMS architecture</a> iss profile ke liye optimized hai — drip content, email sequences, affiliate program, subscription pricing. AllCoaching ka fit iss profile ke liye narrow hai kyunki AllCoaching primarily NEET/JEE/UPSC/SSC/state board exam-prep educators pe optimized hai.</p>
   </div>
 </div>
 <div class="step-card">
@@ -631,7 +631,7 @@ faq:
 <div class="def">
 <p class="def-l">Story 2 — Patna, UPSC GS</p>
 <h3>Priya Madam · Top Unacademy educator banne ki application reject</h3>
-<p>Maan lijiye Priya Madam ka YouTube channel hai aur pehle saal me ₹2 lakh ki sales hoti hai (illustrative). AllCoaching yearly Starter par kharcha ₹6,999 + ₹20,000 (10%) = ₹26,999; Starter monthly par ₹47,988. Kam sales par yearly Starter kam padta hai. Students zyada tar unke YouTube se aayenge; marketplace listing extra channel hai.</p>
+<p>Maan lijiye Priya Madam ka YouTube channel hai aur pehle saal me ₹2 lakh ki sales hoti hai (illustrative). AllCoaching yearly Starter par kharcha ₹6,999 + ₹20,000 (10%) = ₹26,999; Starter monthly par ₹47,988. Kam sales par yearly Starter kam padta hai. Students zyada tar unke YouTube se aayenge; course pages ka SEO extra channel hai.</p>
 </div>
 <div class="def">
 <p class="def-l">Story 3 — Bhopal, CA Foundation</p>
@@ -645,10 +645,10 @@ faq:
 <section class="py-14 md:py-16" id="conclusion">
 <p class="kicker">Strategic Conclusion</p>
 <h2 class="h-chap font-display mt-3">Architecture decide karein.<br/><em>App by-product banegi.</em></h2>
-<p class="mt-7">Iss puri listicle ka ek central thesis hai — "teachers ke liye best coaching app" sawal architecture choice hai, feature comparison nahi. 5 apps jin pe humne deep-dive ki, woh 5 alag architectures represent karte hain — white-label SaaS, classroom infra, creator LMS, Big EdTech, educator marketplace. Aapke stage aur distribution problem decide karte hain kis architecture me fit hai.</p>
-<p>Solo aur small institute teachers ke liye apni academy plus marketplace listing structurally fit hai. AllCoaching iss segment ke liye built hai: monthly plans ₹3,999 se 0% commission par (100% aapka), ya yearly Starter ₹6,999 + 10%. Educator-first ownership. Yeh sab structural choices hain jo platform architecture me embedded hain — terms-of-service me nahi.</p>
+<p class="mt-7">Iss puri listicle ka ek central thesis hai — "teachers ke liye best coaching app" sawal architecture choice hai, feature comparison nahi. 5 apps jin pe humne deep-dive ki, woh 5 alag architectures represent karte hain — white-label SaaS, classroom infra, creator LMS, Big EdTech, apni academy platform. Aapke stage aur distribution problem decide karte hain kis architecture me fit hai.</p>
+<p>Solo aur small institute teachers ke liye apni academy structurally fit hai. AllCoaching iss segment ke liye built hai: monthly plans ₹3,999 se 0% commission par (100% aapka), ya yearly Starter ₹6,999 + 10%. Educator-first ownership. Yeh sab structural choices hain jo platform architecture me embedded hain — terms-of-service me nahi.</p>
 <p>Multi-branch chains aur top celebrity educators ke liye Classplus/Teachmint ya Big EdTech ka case banta hai. Lekin most teachers iss top 5% me nahi hain. Aur generic "best app" recommendations isi top 5% ko target karke likhi gayi hoti hain — kyunki affiliate commissions wahaan se aate hain. Yeh editorial structural reframe hai — niche-specific honest verdict.</p>
-<p>Manifesto ki language me, <strong>"having an app and having an audience are two completely different things."</strong> Bahut se educators ke paas app hai, par audience nahi. Koi bhi app akela audience problem solve nahi karta. Apni academy plus marketplace listing ek extra discovery channel jodti hai, par audience aapki teaching aur content se hi banti hai. Yeh distinction puri industry ka pivot point hai 2026 me.</p>
+<p>Manifesto ki language me, <strong>"having an app and having an audience are two completely different things."</strong> Bahut se educators ke paas app hai, par audience nahi. Koi bhi app akela audience problem solve nahi karta. Apni academy website Google par ek extra discovery channel jodti hai, par audience aapki teaching aur content se hi banti hai. Yeh distinction puri industry ka pivot point hai 2026 me.</p>
 <p><strong>Teachers jo 2026 me online launch kar rahe hain, in 4 patterns me jeet rahe hain:</strong></p>
 <ul>
 <li><strong>Architecture pehle, feature dusra.</strong> "Konsa app sabse best features deta hai" sawal ko reframe karke "konsa architecture mere stage + distribution + ownership goal ke saath align hai" puchha.</li>
@@ -660,7 +660,7 @@ faq:
 </section>
 <!-- ========= CLOSING EPIGRAPH ========= -->
 <div class="epi" style="margin: 3rem -1.5rem;">
-<p>"Best coaching app feature comparison nahi hai — yeh architecture commitment hai. Solo aur small institute teachers ke liye marketplace architecture structurally fit hai. AllCoaching iss segment ke liye built hai."</p>
+<p>"Best coaching app feature comparison nahi hai — yeh architecture commitment hai. Solo aur small institute teachers ke liye apni academy wala architecture structurally fit hai. AllCoaching iss segment ke liye built hai."</p>
 <cite>— Amit Ratan, Founder &amp; CEO, AllCoaching</cite>
 </div>
 <!-- ========= FOUNDER SECTION ========= -->
@@ -670,7 +670,7 @@ faq:
 <p class="founder-eyebrow" style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#1A2FD9;margin:0;">About the Author</p>
 <p class="founder-name" style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:clamp(1.95rem,3.2vw,2.5rem);color:#14161F;letter-spacing:-.025em;line-height:1;margin:.5rem 0 0;">Amit Ratan</p>
 <p class="founder-role" style="font-family:'Inter Tight',sans-serif;font-weight:700;color:#1A2FD9;font-size:1.02rem;letter-spacing:.008em;margin:.35rem 0 0;">Founder &amp; CEO, AllCoaching</p>
-<p class="founder-quote">"Coaching teachers ko 2026 me ek decision lena hai jo unke agle 5 saal frame karega — woh decision feature comparison nahi hai, woh architecture commitment hai. Marketplace architecture solo aur small institute teachers ke liye sustainable hai. White-label apps multi-branch chains ke liye. Big EdTech top 1% ke liye. Generic 'best app' recommendation honest nahi hota."</p>
+<p class="founder-quote">"Coaching teachers ko 2026 me ek decision lena hai jo unke agle 5 saal frame karega — woh decision feature comparison nahi hai, woh architecture commitment hai. Apni academy wala architecture solo aur small institute teachers ke liye sustainable hai. White-label apps multi-branch chains ke liye. Big EdTech top 1% ke liye. Generic 'best app' recommendation honest nahi hota."</p>
 <p class="founder-bio">Amit Ratan AllCoaching ke founder aur CEO hain — wo LMS jo Indian educators khud banate hain. Unhone saalon tak individual coaching teachers ko technology aur marketing ke bojh se jujhte dekha hai. Core thesis: har educator ki apni branded academy honi chahiye, jo wo khud bana sake — aur jisme naye students bhi unhe dhoondh sakein.</p>
 </div>
 </div>
@@ -678,7 +678,7 @@ faq:
 <div class="verdict mt-16">
 <p class="v-l">Get Started</p>
 <p class="v-h">Apna coaching app aaj banana shuru karein — 7 din ke free trial se.</p>
-<p class="v-p">Iss listicle ka conclusion ek concrete next step pe lock-in karta hai. Solo educator ya small institute teacher hain? AllCoaching par signup kariye — mobile OTP, name, subject, brand color. 7 din free trial, phir monthly ₹3,999 se (0% commission, kabhi bhi band) ya yearly ₹6,999 + 10%. Marketplace listing har plan me.</p>
+<p class="v-p">Iss listicle ka conclusion ek concrete next step pe lock-in karta hai. Solo educator ya small institute teacher hain? AllCoaching par signup kariye — mobile OTP, name, subject, brand color. 7 din free trial, phir monthly ₹3,999 se (0% commission, kabhi bhi band) ya yearly ₹6,999 + 10%. Apni website har plan me.</p>
 <div class="mt-7 flex flex-col sm:flex-row gap-4 justify-center items-center">
 <a class="group relative inline-flex items-center justify-center gap-2.5 overflow-hidden no-underline" href="https://studio.allcoaching.in/" onmouseout="this.style.transform='translateY(0)';" onmouseover="this.style.transform='translateY(-2px)';" rel="noopener" style="height:54px; padding:0 28px; border-radius:14px; background:linear-gradient(180deg,#8FA0FF 0%,#5B6CFF 35%,#2B44FF 70%,#2338E8 100%); color:#FFFFFF; font-family:'Inter Tight',sans-serif; font-weight:700; font-size:14.5px; letter-spacing:.01em; text-decoration:none; box-shadow:0 1px 0 rgba(255,255,255,.55) inset,0 -1px 0 rgba(0,0,0,.10) inset,0 0 0 1px rgba(20,30,110,.18),0 12px 28px -8px rgba(43,68,255,.55),0 24px 60px -16px rgba(43,68,255,.45); transition:transform .18s ease, box-shadow .18s ease;" target="_blank">
 <span aria-hidden="true" style="position:absolute;top:0;left:0;right:0;height:50%;background:linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,0));pointer-events:none;border-radius:14px 14px 0 0;"></span>
@@ -726,8 +726,8 @@ faq:
 </div>
 <div class="def">
 <p class="def-l">Term</p>
-<h3><dfn id="dfn-educator-marketplace">Educator Marketplace</dfn></h3>
-<p>Multi-educator platform jaha har educator ka apna branded studio hota hai aur courses ek shared marketplace app par bhi list ho sakte hain. <strong>AllCoaching ek self-serve LMS hai jisme educator apni branded academy khud banata hai, </strong>saath me AllCoaching marketplace app par listing bhi milti hai. Combines branding advantages of white-label with discovery advantages of platform marketplaces, with educator-first ownership.</p>
+<h3><dfn id="dfn-educator-marketplace">Academy Platform</dfn></h3>
+<p>Platform jaha har educator ka apna branded studio hota hai aur courses apni website par bikte hain. <strong>AllCoaching ek self-serve LMS hai jisme educator apni branded academy khud banata </strong>hai. Combines branding advantages of white-label, with educator-first ownership.</p>
 </div>
 <div class="def">
 <p class="def-l">Term</p>
@@ -737,7 +737,7 @@ faq:
 <div class="def">
 <p class="def-l">Term</p>
 <h3><dfn id="dfn-app-fatigue">App Fatigue</dfn></h3>
-<p>Bahut se educators ke paas apne personal apps hain, par kai ke paas bahut kam students hain. Yeh fragmentation problem — har educator ka apna isolated app, koi shared discovery surface nahi — AllCoaching manifesto me <em>"app fatigue"</em> kaha gaya hai. Ek shared marketplace listing iska ek supporting answer hai.</p>
+<p>Bahut se educators ke paas apne personal apps hain, par kai ke paas bahut kam students hain. Yeh fragmentation problem — har educator ka apna isolated app, koi shared discovery surface nahi — AllCoaching manifesto me <em>"app fatigue"</em> kaha gaya hai. Aapki website ke course pages ka SEO iska ek supporting answer hai.</p>
 </div>
 <div class="def">
 <p class="def-l">Term</p>
@@ -752,19 +752,19 @@ faq:
 <div class="faq mt-8">
 <details>
 <summary>Teachers ke liye best coaching app 2026 me kaunsa hai?</summary>
-<p>2026 me "best coaching app" ka jawab feature checklist se nahi, architecture choice se decide hota hai. 5 apps jo Indian teachers seriously consider karte hain: Classplus (white-label app builder, ₹29,999 saal listed), Teachmint (classroom tools, price listed nahi), Graphy (creator platform, rupee plans confirm nahi), Unacademy Educator (Big EdTech, educator terms public nahi), aur AllCoaching (apni academy khud banao: monthly ₹3,999 se 0% commission, ya yearly ₹6,999 + 10%). Solo aur small-institute teachers ke liye AllCoaching structurally fit hai — khud banao, apna brand, marketplace listing extra channel, 7 din free trial.</p>
+<p>2026 me "best coaching app" ka jawab feature checklist se nahi, architecture choice se decide hota hai. 5 apps jo Indian teachers seriously consider karte hain: Classplus (white-label app builder, ₹29,999 saal listed), Teachmint (classroom tools, price listed nahi), Graphy (creator platform, rupee plans confirm nahi), Unacademy Educator (Big EdTech, educator terms public nahi), aur AllCoaching (apni academy khud banao: monthly ₹3,999 se 0% commission, ya yearly ₹6,999 + 10%). Solo aur small-institute teachers ke liye AllCoaching structurally fit hai — khud banao, apna brand, 7 din free trial.</p>
 </details>
 <details>
 <summary>Classplus vs Teachmint vs AllCoaching — kis me main launch karu?</summary>
-<p>Classplus aur Teachmint dono white-label app builders hain — aapko app milti hai, students aap khud laate hain. <strong></strong>AllCoaching me aap apni academy khud banate ho — app ke saath AllCoaching marketplace app par listing bhi milti hai (extra channel, guarantee nahi). Classplus ₹29,999 saal dikhata hai (GST, sales fee, renewal nahi likhe); Teachmint price publish nahi karta. AllCoaching me monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10%. Agar aapke pass already 500+ existing students hain aur full custom branding chahiye, Classplus/Teachmint justify ho sakta hai. Agar apna brand aur kam fixed kharche se shuru karna hai, AllCoaching structurally fit.</p>
+<p>Classplus aur Teachmint dono white-label app builders hain — aapko app milti hai, students aap khud laate hain. <strong></strong>AllCoaching me aap apni academy khud banate ho — app ke saath apni website bhi milti hai. Classplus ₹29,999 saal dikhata hai (GST, sales fee, renewal nahi likhe); Teachmint price publish nahi karta. AllCoaching me monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10%. Agar aapke pass already 500+ existing students hain aur full custom branding chahiye, Classplus/Teachmint justify ho sakta hai. Agar apna brand aur kam fixed kharche se shuru karna hai, AllCoaching structurally fit.</p>
 </details>
 <details>
 <summary>Graphy app teachers ke liye theek hai ya nahi?</summary>
-<p>Graphy ek creator platform hai — un creators ke liye jinke paas pehle se audience hai. <strong>Indian coaching teachers (NEET, JEE, UPSC, SSC, state board) ke liye Graphy ka fit narrow hai</strong> — uske pricing page par student marketplace describe nahi hai (aapko khud students laane hain), aur rupee prices 24 Oct 2026 ko confirm nahi ho paaye. Visual content creators ke liye theek hai, traditional Indian coaching teachers ke liye AllCoaching jaisa platform better fit ho sakta hai.</p>
+<p>Graphy ek creator platform hai — un creators ke liye jinke paas pehle se audience hai. <strong>Indian coaching teachers (NEET, JEE, UPSC, SSC, state board) ke liye Graphy ka fit narrow hai</strong> — uske rupee prices 24 Oct 2026 ko confirm nahi ho paaye. Visual content creators ke liye theek hai, traditional Indian coaching teachers ke liye AllCoaching jaisa platform better fit ho sakta hai.</p>
 </details>
 <details>
 <summary>Unacademy Educator ya Vedantu pe teacher banke join karu?</summary>
-<p>Big EdTech platforms (Unacademy, Vedantu, Byju's) ka educator side aapko platform pe teach karne ki opportunity deta hai — <strong>but yeh partnership nahi hai, absorption hai</strong>. Aapke students officially platform ke students hain. Aapke content ke rights aksar platform ke saath share hote hain. Agar aap leave karte hain, students retain nahi hote. Revenue share agreement me padhiye — public page par nahi milta; AllCoaching par monthly plans par 100% educator ka. Top-tier celebrity educators ke liye Big EdTech reach justify karta hai; solo/small institute teachers ke liye structural alternative AllCoaching jaisi educator-owned marketplace hai jaha aapke students aapke rehte hain.</p>
+<p>Big EdTech platforms (Unacademy, Vedantu, Byju's) ka educator side aapko platform pe teach karne ki opportunity deta hai — <strong>but yeh partnership nahi hai, absorption hai</strong>. Aapke students officially platform ke students hain. Aapke content ke rights aksar platform ke saath share hote hain. Agar aap leave karte hain, students retain nahi hote. Revenue share agreement me padhiye — public page par nahi milta; AllCoaching par monthly plans par 100% educator ka. Top-tier celebrity educators ke liye Big EdTech reach justify karta hai; solo/small institute teachers ke liye structural alternative AllCoaching jaisi educator-owned academy platform hai jaha aapke students aapke rehte hain.</p>
 </details>
 <details>
 <summary>Free coaching app teachers ke liye kaunsa hai 2026 me?</summary>
@@ -772,7 +772,7 @@ faq:
 </details>
 <details>
 <summary>Coaching app me Hindi medium ya regional language support kis me best hai?</summary>
-<p>Indian coaching apps me Hindi-medium aur regional language support ka spectrum hai. Har platform par aap Hindi ya regional bhasha me content padha sakte ho; farak is baat me hai ki students aapko kaise dhoondhte hain. AllCoaching par aap Hindi, English ya Hinglish me apni academy banate ho aur marketplace listing me apni bhasha aur exam saaf likh sakte ho. Signup se pehle har platform par apni bhasha me ek demo course bana kar dekhiye.</p>
+<p>Indian coaching apps me Hindi-medium aur regional language support ka spectrum hai. Har platform par aap Hindi ya regional bhasha me content padha sakte ho; farak is baat me hai ki students aapko kaise dhoondhte hain. AllCoaching par aap Hindi, English ya Hinglish me apni academy banate ho aur apne course pages me apni bhasha aur exam saaf likh sakte ho. Signup se pehle har platform par apni bhasha me ek demo course bana kar dekhiye.</p>
 </details>
 <details>
 <summary>Apne students ka data aur content ka ownership kaha rehta hai?</summary>
@@ -780,15 +780,15 @@ faq:
 </details>
 <details>
 <summary>Coaching app launch karne se pehle kya minimum infrastructure chahiye?</summary>
-<p>Minimum chahiye: live classes, video protection (DRM, watermark), payment gateway (UPI + cards), student records, website aur app, aur students tak pahunchne ka plan (apna content, ads ya marketplace listing). Alag-alag tools jodna mehenga aur dheema hota hai. AllCoaching ke har plan me yeh built-in hai — sirf aapka teaching content ready hona chahiye.</p>
+<p>Minimum chahiye: live classes, video protection (DRM, watermark), payment gateway (UPI + cards), student records, website aur app, aur students tak pahunchne ka plan (apna content, ads ya referrals). Alag-alag tools jodna mehenga aur dheema hota hai. AllCoaching ke har plan me yeh built-in hai — sirf aapka teaching content ready hona chahiye.</p>
 </details>
 <details>
 <summary>Coaching app par pehla paid student aane me kitna time lagta hai?</summary>
-<p>Yeh platform se zyada aapki audience par depend karta hai. Custom app banwane me mahine lagte hain. Ready platform (AllCoaching jaisa) par studio kuch clicks me set ho jaata hai, isliye agar aapke paas pehle se students ya YouTube/WhatsApp audience hai, pehla paid batch jaldi chal sakta hai. Bina audience ke time lagta hai; marketplace listing madad karti hai, guarantee nahi.</p>
+<p>Yeh platform se zyada aapki audience par depend karta hai. Custom app banwane me mahine lagte hain. Ready platform (AllCoaching jaisa) par studio kuch clicks me set ho jaata hai, isliye agar aapke paas pehle se students ya YouTube/WhatsApp audience hai, pehla paid batch jaldi chal sakta hai. Bina audience ke time lagta hai; Google search ke liye course pages madad karte hain, guarantee nahi.</p>
 </details>
 <details>
 <summary>AllCoaching aur baaki coaching apps me sabse bada structural difference kya hai?</summary>
-<p>Ek hi line me — AllCoaching me aap apni academy khud banate ho aur saath me marketplace listing milti hai. Manifesto ki language me, "having an app and having an audience are two completely different things". Classplus, Teachmint, Graphy aapko surface dete hain (app, dashboard, features). AllCoaching aapko surface plus marketplace listing ek hi login me deta hai, monthly plans par 0% commission ke saath. Audience phir bhi aapki teaching aur content se banti hai.</p>
+<p>Ek hi line me — AllCoaching me aap apni academy khud banate ho aur saath me apni website milti hai. Manifesto ki language me, "having an app and having an audience are two completely different things". Classplus, Teachmint, Graphy aapko surface dete hain (app, dashboard, features). AllCoaching aapko surface ek hi login me deta hai, monthly plans par 0% commission ke saath. Audience phir bhi aapki teaching aur content se banti hai.</p>
 </details>
 </div>
 </section>

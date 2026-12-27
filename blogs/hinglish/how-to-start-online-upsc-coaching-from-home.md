@@ -22,7 +22,7 @@ Income ki guarantee koi platform nahi deta, aur aspirants aapko khud laane honge
 - **Zaruri tools:** PDF notes, mock tests, live classes (YouTube Live ya Zoom), answer-writing feedback aur paid access control.
 - **Income ki koi guarantee nahi:** pehle mahine aksar audience banane me jaate hain.
 - **Pricing funnel:** free sample (PYQ analysis, editorial), phir paid test series ya course, phir premium mentorship.
-- **Students laana sabse mushkil hai:** YouTube, Telegram, referrals aur marketplace listing — sab time maangte hain.
+- **Students laana sabse mushkil hai:** YouTube, Telegram, referrals aur Google search — sab time maangte hain.
 - **AllCoaching par:** 7 din ka free trial (card nahi), phir monthly ₹3,999 se 0% commission ya yearly ₹6,999 + 10% per sale (GST alag).
 
 ## "Online UPSC coaching from home" — asli sawal kya hai?
@@ -100,7 +100,7 @@ Yeh illustrative (kaalpanik) udaharan hain, asli log nahi: ek Sociology optional
 
 ## Online UPSC coaching from home — asli answer.
 
-Ek stage chuniye, ek free sample aur ek paid product banaiye, aur har hafte regular free content dijiye. Apni academy me padhaiye taaki brand, students aur data aapke rahein, aur har channel ko — marketplace bhi — mahino me banne wali cheez maaniye. AllCoaching par: 7 din ka free trial (card nahi), phir monthly ₹3,999 se 0% commission ya yearly ₹6,999 + 10% per sale (GST alag).
+Ek stage chuniye, ek free sample aur ek paid product banaiye, aur har hafte regular free content dijiye. Apni academy me padhaiye taaki brand, students aur data aapke rahein, aur har channel ko mahino me banne wali cheez maaniye. AllCoaching par: 7 din ka free trial (card nahi), phir monthly ₹3,999 se 0% commission ya yearly ₹6,999 + 10% per sale (GST alag).
 
 Build your own academy. Try it free for 7 days.
 
@@ -175,7 +175,7 @@ Free sample se shuru kariye, phir entry paid product, core course aur premium me
 
 **Kya AllCoaching par UPSC aspirants mentors ko discover karte hain?**
 
-Aapke courses AllCoaching marketplace app par list ho sakte hain. Yeh ek extra channel hai; students ki guarantee nahi. Zyada tar aspirants aapke apne content aur referrals se aayenge.
+Aapke courses aapki apni website par dikh sakte hain. Yeh ek extra channel hai; students ki guarantee nahi. Zyada tar aspirants aapke apne content aur referrals se aayenge.
 
 **AllCoaching ka kharcha kya hai?**
 

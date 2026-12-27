@@ -19,7 +19,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 ## When AllCoaching is not the fit
 
 - **You have not sold anything yet.** If every video is free, YouTube already does the job. Come back when the first students ask to pay you.
-- **You want a platform to find students for you.** AllCoaching gives you your own academy; your YouTube channel brings the students. The marketplace listing is an extra channel, not the main one.
+- **You want a platform to find students for you.** AllCoaching gives you your own academy; your YouTube channel brings the students.
 - **You want someone to build and run it for you.** You set up the academy yourself in the studio. There is no agency doing it on your behalf.
 - **You need an iPhone app from day one.** The iOS app is on Growth and Pro, after 30 days on the plan, not on Starter.
 

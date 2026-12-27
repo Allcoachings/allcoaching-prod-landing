@@ -23,7 +23,7 @@ Naya educator yearly Starter le (₹6,999/saal + har sale par 10%). Agar iOS app
 - **PW ki success ka formula:** strong teaching + ek bada YouTube audience (saalon me bana) + affordability + consistency. App ne us trust ko scale kiya, banaya nahi.
 - **Bade apps ki tech simple hai:** live streaming infra, test engine, aur app+payments+CRM. Pehle isme crores aur team lagti thi; ab no-code studio me built-in.
 - **DIY cost vs ₹6,999/saal:** PW-scale platform crores ka kaam hai, aur custom app agency se banwana bhi kaafi mehenga hai; AllCoaching par core stack ₹3,999/mahina (0% commission, 100% educator ko) ya ₹6,999/year (yearly Starter, 10% fee per sale, 90% educator ko) se.
-- **Audience ka starting engine — apna content.** PW ke paas Alakh Pandey ka YouTube audience tha; ek naye educator ke liye apna content aur marketplace listing do extra raaste hain, guarantee nahi.
+- **Audience ka starting engine — apna content.** PW ke paas Alakh Pandey ka YouTube audience tha; ek naye educator ke liye apna content aur apni website do extra raaste hain, guarantee nahi.
 
 ## Asli sawal — tech nahi, audience.
 
@@ -71,7 +71,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 3. **Live classes on karein** YouTube Live ya Zoom par unlimited live classes chalayein, ya built-in live classroom ke monthly hours use karein — wahi real-time teaching jo bade apps dete hain, bina alag streaming setup ke.
 4. **Test series banayein (PYQ + mocks)** Auto-graded test series aur mocks with ranks add karein — exam-prep apps ka sabse zaroori aur sabse zyada bikne wala product.
 5. **Payments on karein, 90% aapko** UPI/card payment enable karein. Students direct enroll aur pay karte hain; monthly plans par 0% commission (100% aapka), yearly Starter par 90% aapka.
-6. **Marketplace listing on karein (extra)** AllCoaching marketplace listing on karein taaki students subject/exam search karke bhi aapko dhoondh sakein — ek extra discovery channel, guarantee nahi.
+6. **Course pages saaf rakhein (extra)Apne course pages par subject/exam saaf likhein** taaki students search karke bhi aapko dhoondh sakein — ek extra discovery channel, guarantee nahi.
 
 ## Jo tech nahi de sakti.
 
@@ -89,11 +89,11 @@ AllCoaching is poore cost ko hata deta hai: **core stack ₹6,999/year (Starter 
 
 Maan lijiye aapka PW-jaisa app ban gaya. Ab asli sawal: students PW ki tarah aayenge kaise? PW ke paas Alakh Pandey ka pehle se bana hua bada YouTube audience tha; ek naye educator ke paas woh nahi hota. **Yahi woh jagah hai jaha zyaadatar aspiring educators atak jaate hain — app to ban jaata hai, par khaali rehta hai.**
 
-Audience ke do practical levers hain. **Pehla, apna content:** YouTube/Telegram par free lessons aur shorts se trust aur reach banayein, bilkul jaise PW ne shuru me kiya. **Doosra, extra raasta:** AllCoaching par aapki academy AllCoaching marketplace app par bhi list hoti hai, jaha students subject/exam/bhasha search karke aapko dhoondh sakte hain — yeh extra channel hai, students ki guarantee nahi. Detail ke liye padhein: [AllCoaching marketplace listing kaise kaam karti hai](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+Audience ke do practical levers hain. **Pehla, apna content:** YouTube/Telegram par free lessons aur shorts se trust aur reach banayein, bilkul jaise PW ne shuru me kiya. **Doosra, extra raasta:** aapki academy ke apne course pages, jaha subject/exam/bhasha saaf likhi ho, taaki students search karke aapko dhoondh sakein — yeh extra channel hai, students ki guarantee nahi.
 
 ## Asli answer.
 
-To "PhysicsWallah jaise coaching app kaise banaye" ka honest jawab: **PW jaisa app ka core tech aaj ek annual plan me, bina coding ke, ek din me ban jaata hai — woh ab koi rukavat nahi.** Asli kaam tech ke baad shuru hota hai: PW jaisi clear teaching, aur PW jaisa trust apne niche me banana, jo saalon ki consistency se aata hai. App us journey ka amplifier hai, foundation nahi. Aur audience shuru karne ke liye, jab aapke paas Alakh Pandey jaisa YouTube following na ho, YouTube shorts, WhatsApp groups aur referrals aapka starting engine hain; marketplace listing sirf extra hai.
+To "PhysicsWallah jaise coaching app kaise banaye" ka honest jawab: **PW jaisa app ka core tech aaj ek annual plan me, bina coding ke, ek din me ban jaata hai — woh ab koi rukavat nahi.** Asli kaam tech ke baad shuru hota hai: PW jaisi clear teaching, aur PW jaisa trust apne niche me banana, jo saalon ki consistency se aata hai. App us journey ka amplifier hai, foundation nahi. Aur audience shuru karne ke liye, jab aapke paas Alakh Pandey jaisa YouTube following na ho, YouTube shorts, WhatsApp groups aur referrals aapka starting engine hain.
 
 Aapko crores ya tech team ka intezaar nahi karna. Mobile lijiye, studio.allcoaching.in par jaayein, kuch clicks me aapka branded studio set ho jaayega — phir asli kaam, teaching aur audience, aaj se shuru karein.
 
@@ -142,9 +142,9 @@ Branded Studio
 
 Educator ke apne naam aur logo wala platform jo website aur mobile app dono ki tarah chalta hai. **AllCoaching par yeh Starter plan par bhi white-labeled hai**.
 
-Marketplace Discovery
+Own-Brand Discovery
 
-AllCoaching ka marketplace app jaha students subject/exam/bhasha search karke educators ko dhoondh sakte hain — **ek extra raasta, par naye educator ke liye audience banana phir bhi apne content se hota hai**.
+Aapke apne course pages aur app — **par naye educator ke liye audience banana phir bhi apne content se hota hai**.
 
 Revenue Share Model
 
@@ -158,7 +158,7 @@ Ek education-technology company jiski valuation ₹8,000 crore se zyada ho. **Ph
 
 **PhysicsWallah jaise coaching app kaise banaye?**
 
-PW jaise app ka core technology stack — branded app, live classes, recorded courses, test series, payments — aaj ek individual educator ko AllCoaching par ₹3,999/mahina (0% commission) ya ₹6,999/year (yearly Starter + 10%) ke plan me milta hai, bina coding ke. Studio kuch clicks me set hota hai. Par yaad rakhein, PW jaisa app banana aur PW jaisa brand banana do alag cheezein hain: tech ab aasaan hai, asli mehnat audience aur trust banane me hai — jiske liye marketplace listing ek extra channel ho sakti hai.
+PW jaise app ka core technology stack — branded app, live classes, recorded courses, test series, payments — aaj ek individual educator ko AllCoaching par ₹3,999/mahina (0% commission) ya ₹6,999/year (yearly Starter + 10%) ke plan me milta hai, bina coding ke. Studio kuch clicks me set hota hai. Par yaad rakhein, PW jaisa app banana aur PW jaisa brand banana do alag cheezein hain: tech ab aasaan hai, asli mehnat audience aur trust banane me hai — jiske liye aapka apna course page ek extra channel ho sakta hai.
 
 **Kya ek akela educator PhysicsWallah jaisa app bana sakta hai?**
 
@@ -182,7 +182,7 @@ Haan, core features milte hain — live class infrastructure (chat, polls, atten
 
 **App to ban jayega, par students PW ki tarah kaise aayenge?**
 
-Yahi asli sawal hai. PW ke paas Alakh Pandey ka bada YouTube audience tha; ek naye educator ke paas woh nahi hota. Isliye discovery ke do levers — apna content (YouTube/Telegram par free lessons) aur AllCoaching marketplace listing, jaha students subject/exam search karke aapko dhoondh sakte hain (guarantee nahi). App students nahi laata; teaching plus discovery laata hai.
+Yahi asli sawal hai. PW ke paas Alakh Pandey ka bada YouTube audience tha; ek naye educator ke paas woh nahi hota. Isliye discovery ke do levers — apna content (YouTube/Telegram par free lessons) aur apne course pages, jinhe students subject/exam search karke dhoondh sakte hain (guarantee nahi). App students nahi laata; teaching plus discovery laata hai.
 
 **PhysicsWallah jaisa app banane me kitna time lagta hai?**
 

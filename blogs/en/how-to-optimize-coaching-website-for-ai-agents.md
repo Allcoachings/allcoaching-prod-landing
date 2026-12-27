@@ -23,7 +23,7 @@ Plans start from ₹6,999 a year plus 10% per sale. AllCoaching does not write t
 - **Nothing guarantees a citation.** Anyone selling a guaranteed "AI rank" is overstating what can be measured.
 - **Allow the AI crawlers** you want to be cited by (GPTBot, ClaudeBot, PerplexityBot, Google-Extended) in robots.txt.
 - **Recognition takes months:** mentions, reviews and links from other sites build slowly.
-- **On AllCoaching:** your own website on your own domain, with a page builder, blog and Google Analytics and Tag Manager plugins; your courses can also be listed on the AllCoaching marketplace app. 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
+- **On AllCoaching:** your own website on your own domain, with a page builder, blog and Google Analytics and Tag Manager plugins. 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
 
 ## The discovery surface changed — from ranking to citation.
 
@@ -64,7 +64,7 @@ AI engines tend to cite sources that are already recognised: mentioned on other 
 
 ## Where to put your effort.
 
-If you already have a site, add the six layers first; they are mostly a few days of work. If you are starting from nothing, choose a platform that gives you your own website on your own domain, so every course page, FAQ and blog post builds your brand rather than someone else’s. On AllCoaching you get your own website (page builder up to 100 pages, blog up to 300 posts), your own domain, plugins for Google Analytics, Tag Manager and Meta Pixel, and a listing on the AllCoaching marketplace app as an extra channel. Check what structured data and settings any platform exposes before you rely on it.
+If you already have a site, add the six layers first; they are mostly a few days of work. If you are starting from nothing, choose a platform that gives you your own website on your own domain, so every course page, FAQ and blog post builds your brand rather than someone else’s. On AllCoaching you get your own website (page builder up to 100 pages, blog up to 300 posts), your own domain and plugins for Google Analytics, Tag Manager and Meta Pixel. Check what structured data and settings any platform exposes before you rely on it.
 
 Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
@@ -157,7 +157,7 @@ They weigh whether a page can be parsed, whether the source is recognised, wheth
 
 **Should I build my own website or rely on a marketplace for AI discovery?**
 
-Build your own website and domain first, so your content builds your brand, and use marketplaces and other profiles as extra channels. On AllCoaching you get both: your own website and a listing on the AllCoaching marketplace app.
+Build your own website and domain first, so your content builds your brand, and use marketplaces and other profiles as extra channels. On AllCoaching you get your own website and your own Android app.
 
 **How long does it take to make a coaching website AI-citable?**
 

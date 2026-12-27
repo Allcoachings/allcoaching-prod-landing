@@ -327,7 +327,7 @@ Yes. Upload your course videos and notes to your new academy, keep current membe
 
 **Does a Kajabi alternative help me find students?**
 
-Mostly no; finding students stays your job on any of these tools. AllCoaching also lists your courses on the AllCoaching marketplace app, which helps discovery, but your own YouTube, Instagram, WhatsApp and website remain the main ways students find you.
+Mostly no; finding students stays your job on any of these tools. Your own YouTube, Instagram, WhatsApp and website remain the main ways students find you.
 
 ## Sources
 

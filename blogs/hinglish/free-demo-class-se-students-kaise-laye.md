@@ -14,7 +14,7 @@ Start your online academy today. **7 days free.**
 
 Free demo class se students laane ka tareeka seedha hai: ek chhoti, complete demo do jo ek asli problem solve kare (poora course nahi), end me ek clear paid next step do, aur demo ke baad jaldi follow-up karo. Demo trust banati hai, follow-up convert karta hai. AllCoaching par demo lesson aur paid course ek hi website aur app me hote hain, to convince hua student wahin pay karke turant access le leta hai. Yeh guide isi ka 6-step framework deti hai.
 
-Plan Starter yearly Rs 6,999 + har sale par 10% se shuru hote hain, 7 din free trial ke baad. Par demo tak students aapko khud laane honge; AllCoaching students nahi laata, marketplace listing sirf extra darwaza hai.
+Plan Starter yearly Rs 6,999 + har sale par 10% se shuru hote hain, 7 din free trial ke baad. Par demo tak students aapko khud laane honge; AllCoaching students nahi laata.
 
 ## Key takeaways
 
@@ -23,7 +23,7 @@ Plan Starter yearly Rs 6,999 + har sale par 10% se shuru hote hain, 7 din free t
 - **Demo me poora course free dena sabse badi galti hai.** Demo ek taste hai, poora meal nahi; ek chhota, complete win dein.
 - **Ek clear CTA ke bina achhe demo bhi convert nahi hote.** Demo ke ant me ek single, value-framed next step dein.
 - **Follow-up conversion ka sabse bada lever hai.** Demo ke baad timely recap plus offer plus soft urgency wapas laata hai.
-- **AllCoaching par free demo aur paid course ek hi app me hote hain.** Convince hote hi student ek tap me convert; marketplace listing ek extra darwaza hai, guarantee nahi.
+- **AllCoaching par free demo aur paid course ek hi app me hote hain.** Convince hote hi student ek tap me convert.
 
 ## Demo bechne ka nahi, trust banane ka tool hai.
 
@@ -88,7 +88,7 @@ Agar aap sab kuch free de denge, to haan; isiliye demo ko ek **taste** rakhna za
 Yeh woh exact sequence hai jo ek free demo ko paid students me badalta hai:
 
 1. **Demo ka ek clear outcome decide karein** Tay karein ki demo me student kya seekhega, ek chhota par real value, jaise ek tough concept clear karna ya ek useful trick. Demo ek taste hai, poora course nahi.
-2. **Demo ko promote karein** WhatsApp, Instagram, YouTube aur AllCoaching marketplace par demo announce karein, ek clear date, time aur ek strong hook ke saath. Zyada aur sahi log register karenge, to zyada convert honge.
+2. **Demo ko promote karein** WhatsApp, Instagram aur YouTube par demo announce karein, ek clear date, time aur ek strong hook ke saath. Zyada aur sahi log register karenge, to zyada convert honge.
 3. **Demo me apna best teaching dikhayein** Apna asli teaching style aur clarity dikhayein, taaki student soche "agar free me itna acha hai, to paid kitna hoga". Engagement, doubt-solving aur ek real win demo ko strong banate hain.
 4. **Ek clear next step (CTA) dein** Demo ke ant me ek single, clear CTA: paid course ka link, price, aur ek reason ki abhi join kyun karein. Bina CTA ke, achhe demo bhi convert nahi hote.
 5. **Demo ke baad follow-up karein** Demo ke turant baad registered logon ko ek follow-up message bhejein, recap, offer, aur ek soft urgency (jaise early-bird seats) ke saath. Follow-up conversion ka sabse bada lever hai.
@@ -113,9 +113,9 @@ Lagbhag hamesha iska jawab **follow-up** hota hai. Ek demo achhi jaana zaroori h
 
 ## Demo ko promote kaise karein.
 
-Ek demo utni hi achhi hai jitne sahi log usme aate hain, isliye promotion uska aadha kaam hai. Apne free channels par demo announce karein: **WhatsApp status aur groups, Instagram reels aur stories, YouTube, aur AllCoaching marketplace listing**. Har announcement me ek clear date, time aur ek **strong hook** dein, jaise "is free demo me [tough topic] ko sirf 30 minute me clear karenge". Ek strong, specific hook generic invite se kahin zyada register karaata hai.
+Ek demo utni hi achhi hai jitne sahi log usme aate hain, isliye promotion uska aadha kaam hai. Apne free channels par demo announce karein: **WhatsApp status aur groups, Instagram reels aur stories, aur** YouTube. Har announcement me ek clear date, time aur ek **strong hook** dein, jaise "is free demo me [tough topic] ko sirf 30 minute me clear karenge". Ek strong, specific hook generic invite se kahin zyada register karaata hai.
 
-Aapke apne channels sirf un logon tak pahunchte hain jo already aapko jaante hain, par **AllCoaching ka marketplace listing kuch aise students ko bhi aapki demo dikha sakta hai** jo aapke followers nahi the, exam ya subject search ke through. Yeh ek extra hai, guarantee nahi; demo audience ka bada hissa aapke apne channels se hi aata hai. Yeh wahi distribution-first soch hai jo [free me paid students laane](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free) ke peeche hai, aur ise samajhne ke liye [AllCoaching ka marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) dekhein.
+Aapke apne channels sabse pehle un logon tak pahunchte hain jo already aapko jaante hain; naye logon ke liye YouTube, Google search aur referrals kaam aate hain. Yeh ek extra hai, guarantee nahi; demo audience ka bada hissa aapke apne channels se hi aata hai. Yeh wahi distribution-first soch hai jo [free me paid students laane](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free) ke peeche hai.
 
 ## Live vs recorded demo.
 
@@ -134,7 +134,7 @@ Yaad rakhne layak chaar baatein:
 - **Taste do, poora course nahi**, demo paid value badhaye, kam na kare.
 - **Ek clear CTA**, taaki convinced student ka next step clear ho.
 - **Follow-up karo**, conversion ka sabse bada lever.
-- **Marketplace listing on**, ek extra darwaze ki tarah, guarantee nahi.
+- Demo ka link apne channels par share karein.
 
 studio.allcoaching.in par apna branded app banayein, ek free demo aur paid course set karein, aur ek strong demo announce karein. Iske liye ad spend zaroori nahi.
 
@@ -191,15 +191,15 @@ Hook
 
 Demo ko promote karte waqt diya gaya ek strong, specific reason ki student kyun attend kare (jaise "is tough topic ko 30 minute me clear karenge"). Ek strong hook **zyada aur sahi log register karaata hai**.
 
-Marketplace Discovery
+Own-Brand Discovery
 
-AllCoaching ka marketplace app jaha students subject ya language search karke educators ko dhoondh sakte hain. Yeh un students tak pahunchne ka extra raasta deta hai jo educator ke followers nahi the, guarantee nahi.
+Aapki apni website, jahan students free demo lesson dekh sakte hain. Yeh un students tak pahunchne ka extra raasta deta hai jo educator ke followers nahi the, guarantee nahi.
 
 ## Frequently asked questions
 
 **Free demo class se students kaise laye?**
 
-Ek clear outcome wali demo plan karein, use WhatsApp, Instagram, YouTube aur marketplace par promote karein, demo me apna best teaching dikhayein, ant me ek clear CTA (paid course ka link aur reason) dein, demo ke baad follow-up karein, aur app par seamless paid signup rakhein. Demo ka asli kaam poora course free dena nahi, trust banakar student ko paid me convert karna hai. AllCoaching par free demo aur paid course ek hi app me hote hain, isliye conversion smooth hoti hai.
+Ek clear outcome wali demo plan karein, use WhatsApp, Instagram aur YouTube par promote karein, demo me apna best teaching dikhayein, ant me ek clear CTA (paid course ka link aur reason) dein, demo ke baad follow-up karein, aur app par seamless paid signup rakhein. Demo ka asli kaam poora course free dena nahi, trust banakar student ko paid me convert karna hai. AllCoaching par free demo aur paid course ek hi app me hote hain, isliye conversion smooth hoti hai.
 
 **Free demo class itni effective kyun hoti hai?**
 
@@ -223,7 +223,7 @@ Dono kaam karte hain. Live demo zyada powerful hai kyunki usme real interaction,
 
 **Demo class ko promote kaise karein?**
 
-Apne free channels par: WhatsApp status aur groups, Instagram reels aur stories, YouTube, aur AllCoaching marketplace listing. Ek clear date, time aur ek strong hook dein. Existing followers ko personally invite karein. Marketplace listing ek extra hai: kuch naye students wahan se bhi demo dekh sakte hain, par guarantee nahi, isliye apne channels par promotion hi main kaam hai.
+Apne free channels par: WhatsApp status aur groups, Instagram reels aur stories, aur YouTube. Ek clear date, time aur ek strong hook dein. Existing followers ko personally invite karein. Apne channels par promotion hi main kaam hai.
 
 **Kitne demo ke baad student convert hota hai?**
 
@@ -235,7 +235,7 @@ Agar aap sab kuch free de denge, to haan; isiliye demo ko ek taste rakhna zaroor
 
 **AllCoaching free demo me kaise madad karta hai?**
 
-AllCoaching par aap ek hi branded app me free demo class ya free chapter aur paid course, dono rakh sakte hain, isliye jab student demo se convince hota hai to woh ek tap me paid me convert ho jaata hai, payment-to-access automatic. Student CRM aapko registered demo attendees track karne aur follow-up karne deta hai, aur marketplace listing naye students tak pahunchne ka ek extra raasta deti hai. Yeh sab Rs 6,999/year (Starter plan), educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai.
+AllCoaching par aap ek hi branded app me free demo class ya free chapter aur paid course, dono rakh sakte hain, isliye jab student demo se convince hota hai to woh ek tap me paid me convert ho jaata hai, payment-to-access automatic. Student CRM aapko registered demo attendees track karne aur follow-up karne deta hai. Yeh sab Rs 6,999/year (Starter plan), educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai.
 
 ## Sources
 

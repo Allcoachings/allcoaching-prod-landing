@@ -198,7 +198,7 @@ The table sets out each path. "Not published" means the official page did not sa
 
 |  | Testbook Partner Faculty | Your own test series (AllCoaching) | Both |
 | --- | --- | --- | --- |
-| Who brings aspirants | Testbook ("marketing, promotions & technology") | You, plus a marketplace listing | Both |
+| Who brings aspirants | Testbook ("marketing, promotions & technology") | You, through your own channels | Both |
 | How students pay | Testbook Pass or Testbook's products | Your price, by UPI or card | Each its own |
 | Your income | Not published | Your sales minus plan price, with 0% fee on monthly plans (10%, 7.5% or 5% on yearly) | Both incomes |
 | Cost to start | None published; you apply | 7-day free trial, then from ₹3,999 a month at 0% commission, or ₹6,999 a year + 10% (+ GST) | Same as your own |
@@ -310,7 +310,7 @@ It depends on your agreement, which decides who owns questions you write for the
 
 **How do aspirants find my test series without a big brand?**
 
-Through your own channels: YouTube, Instagram, WhatsApp and search, usually starting with a free mock. AllCoaching also lists your courses on its marketplace app for discovery.
+Through your own channels: YouTube, Instagram, WhatsApp and search, usually starting with a free mock.
 
 **How much does it cost to sell my own test series?**
 

@@ -23,7 +23,7 @@ Abhi shuru kar rahe ho aur sales ₹20,000/mahina se kam hai, to yearly Starter 
 - **Instagram sirf ek clickable link deta hai, link-in-bio.** Use waste mat karo; bio link aur har Reel/Story CTA ko ek hi destination, aapke app, par point karo.
 - **App par payment event hi access event hai.** Student pay karta hai to access turant milta hai; lapse hote hi auto-expire. Koi DM UPI verify, koi Google Drive link manually bhejna nahi.
 - **Owned app par aap yearly Starter par 90% aur monthly plans par 100% revenue rakhte hain.** AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%.
-- **Sirf algorithm par dependent mat raho.** YouTube, WhatsApp aur apni student list bhi banao; AllCoaching marketplace listing sirf ek extra channel hai, guarantee nahi.
+- **Sirf algorithm par dependent mat raho.** YouTube, WhatsApp aur apni student list bhi banao; aapki website ek extra channel hai, guarantee nahi.
 
 ## Asli problem reels nahi, reach-to-sale gap hai.
 
@@ -59,7 +59,7 @@ Sale ko "ya Instagram ya app" ki tarah sochna sabse badi galti hai. Sahi mental 
 
 Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
-Isliye Instagram band mat kijiye; Reels aur doubt clips aapka discovery engine hain. Bas bio ka link aur har Reel ka CTA ab ek **clear destination** ki taraf ishaara karta hai: aapka owned app, jaha course aur checkout rehta hai. Yeh wahi distribution-first soch hai jo [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) ke peeche hai. Same shift WhatsApp aur Telegram teachers ke liye bhi kaam karti hai, jaise [WhatsApp group se paid course bechna](https://allcoaching.in/blogs/hinglish/whatsapp-group-se-paid-course-kaise-beche) me detail me dekha gaya hai.
+Isliye Instagram band mat kijiye; Reels aur doubt clips aapka discovery engine hain. Bas bio ka link aur har Reel ka CTA ab ek **clear destination** ki taraf ishaara karta hai: aapka owned app, jaha course aur checkout rehta hai. Yeh wahi distribution-first soch hai jo [AllCoaching](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app)ki student discovery guide ke peeche hai. Same shift WhatsApp aur Telegram teachers ke liye bhi kaam karti hai, jaise [WhatsApp group se paid course bechna](https://allcoaching.in/blogs/hinglish/whatsapp-group-se-paid-course-kaise-beche) me detail me dekha gaya hai.
 
 ## Pay karo, access apne aap milta hai.
 
@@ -76,7 +76,7 @@ Yeh woh exact sequence hai jo reach ko sale me convert karta hai, koi reach loss
 3. **Payment gateway on karein, access automate karein** UPI, card aur net-banking checkout on karein. Ab pay karte hi access turant milta hai aur lapse hote hi access auto-expire ho jaata hai. Koi DM UPI verify nahi, koi manual Drive-link nahi.
 4. **Link-in-bio ko ek hi destination par point karein** Bio link aur har Reel ya Story ka CTA ek hi jagah bhejein: aapka owned app. Ek clickable link Instagram deta hai, use waste nahi karna, use sale ki taraf point karna.
 5. **Existing buyers ko migrate karein** Jo log already aapse DM par course khareed chuke hain, unke liye ek early-bird ya bonus launch offer announce karein. Yeh sabse aasaan first automated batch hai.
-6. **Apni student list banayein** Har buyer ka contact app me rakhein aur WhatsApp aur YouTube par bhi audience banayein, taaki sirf Instagram algorithm par dependency na rahe; marketplace listing sirf ek extra hai.
+6. **Apni student list banayein** Har buyer ka contact app me rakhein aur WhatsApp aur YouTube par bhi audience banayein, taaki sirf Instagram algorithm par dependency na rahe.
 
 ## Kya Instagram par rakhein, kya app par le jaaye.
 
@@ -116,7 +116,7 @@ Owned app par equation badal jaati hai: collection ka time **zero** ho jaata hai
 
 "Agar algorithm ne reach kam kar di to?" Yeh valid dar hai. Ek isolated personal app bhi iska poora ilaaj nahi, kyunki usme apni discovery nahi hoti. Yahi reason hai ki [India ki app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) itni real hai: bahut saare alag-alag personal apps, jinke baare me students ko kisi ne bataya hi nahi.
 
-Algorithm par dependency kam karne ka asli tareeka hai **apni student list, WhatsApp aur YouTube banana**. Aapki academy AllCoaching marketplace app par bhi list hoti hai, jahan exam, subject ya language search me dikh sakti hai, par yeh ek extra channel hai, students ki guarantee nahi. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
+Algorithm par dependency kam karne ka asli tareeka hai **apni student list, WhatsApp aur YouTube banana**. Aapki academy ki apni website bhi hoti hai, jo exam, subject ya language search me dikh sakti hai, par yeh ek extra channel hai, students ki guarantee nahi. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
 
 ## Sale ka asli answer.
 
@@ -184,9 +184,9 @@ Payment Gateway
 
 Woh checkout layer (UPI, card, net-banking, EMI) jo payment ko seedha access provisioning se jodta hai. App par yeh Razorpay-powered hota hai, isliye **successful payment turant entitlement bana deta hai**, manual confirmation ke bina.
 
-Marketplace Listing
+Your Own Website
 
-AllCoaching ka marketplace app jaha aapke courses extra listing ke roop me dikh sakte hain; **yeh ek extra raasta hai**, naye students ki guarantee nahi.
+Aapki apni website ke course pages jaha students aapke courses dekh sakte hain; **yeh ek extra raasta hai**, naye students ki guarantee nahi.
 
 ## Frequently asked questions
 
@@ -224,7 +224,7 @@ AllCoaching par branded paid app ke saath plan Rs 3,999/mahina (0% commission) y
 
 **Instagram audience ko app par kaise laaye?**
 
-Teen levers se: bio link aur har Reel/Story me ek single clear CTA jo app par jaata hai; existing buyers ke liye ek launch offer (early-bird ya bonus) taaki woh aasaani se shift ho jaayein; aur app par woh structure aur value jo Instagram de hi nahi sakta, jaise organized course, live classes, test series with ranks. Plus AllCoaching ka marketplace listing un students tak pahunchne ka ek extra raasta hai jo aapke followers nahi the (guarantee nahi).
+Teen levers se: bio link aur har Reel/Story me ek single clear CTA jo app par jaata hai; existing buyers ke liye ek launch offer (early-bird ya bonus) taaki woh aasaani se shift ho jaayein; aur app par woh structure aur value jo Instagram de hi nahi sakta, jaise organized course, live classes, test series with ranks. Plus aapki apni website un students tak pahunchne ka ek extra raasta hai jo aapke followers nahi the (guarantee nahi).
 
 **Instagram se app par shift karne me kitna time lagta hai?**
 

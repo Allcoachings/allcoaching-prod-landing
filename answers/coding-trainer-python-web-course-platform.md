@@ -18,7 +18,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 
 ## When AllCoaching is not the fit
 
-- **You want a marketplace's ready buyers.** Udemy-style marketplaces put your course in front of their own audience, on their pricing and revenue-share terms. On AllCoaching students come from your own YouTube, GitHub, LinkedIn and community; the marketplace listing is only an extra channel.
+- **You want a marketplace's ready buyers.** Udemy-style marketplaces put your course in front of their own audience, on their pricing and revenue-share terms. On AllCoaching students come from your own YouTube, GitHub, LinkedIn and community.
 - **You have no audience yet.** Free tutorials on YouTube and open code on GitHub build trust at no platform cost. Start a paid academy when people ask you for a structured course.
 - **You need students to write and run code inside the course.** The studio's tests are objective questions; it does not run or grade code. Projects go out as briefs and come back as GitHub links you review.
 - **Students need an accredited certificate.** The certificate is your academy's completion proof, not a university, government or vendor certification.

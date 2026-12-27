@@ -77,7 +77,7 @@ Briefly, positively, and without a villain. Students do not need the fee grievan
 
 The single biggest practical risk in any platform switch is the overlap — the weeks when both homes exist. On a paid destination, that overlap means double fees, which pressures educators to rush the move and cut the pilot. On AllCoaching, the first 7 days are a free trial, and after that the overlap costs one known plan price — ₹6,999 a year on Starter, or a monthly plan from ₹3,999 that you can stop any month — not a per-student bill. You rebuild at leisure, pilot properly, and time the cutover to the old plan's lapse date. Monthly plans take 0% commission (keep 100%); yearly Starter takes a 10% fee on paid sales (keep 90%); and granting your existing students their already-paid access adds nothing, because no plan charges per student.
 
-The destination also removes the frictions that make batch moves leak. Students join on the **web, with no install, or in your own app** — no hunting for a new private app to install, the adoption argument made in full in [what to do when no one downloads your coaching app](https://allcoaching.in/blog/coaching-app-no-downloads-what-to-do). Your studio stays under **your own name, with your students and content owned by you and no lock-in**. And after the batch is home, **growth still comes from your own channels**, YouTube, WhatsApp and referrals, with a marketplace listing only as an extra.
+The destination also removes the frictions that make batch moves leak. Students join on the **web, with no install, or in your own app** — no hunting for a new private app to install, the adoption argument made in full in [what to do when no one downloads your coaching app](https://allcoaching.in/blog/coaching-app-no-downloads-what-to-do). Your studio stays under **your own name, with your students and content owned by you and no lock-in**. And after the batch is home, **growth still comes from your own channels**, YouTube, WhatsApp and referrals.
 
 Question Often Asked
 
@@ -195,7 +195,7 @@ The rebuild is realistically a weekend — your courses, notes and test series a
 
 **What does it cost to move to AllCoaching?**
 
-Every plan starts with a 7-day free trial, no card needed. After that, Starter is Rs 6,999 a year or a monthly plan from Rs 3,999, one known price, which is what makes the parallel-run method safe: you can rebuild, pilot and migrate without a per-student bill. Monthly plans (Rs 3,999, Rs 5,999 or Rs 7,999 a month) charge 0% commission, so the educator keeps 100% of every sale (90% on yearly Starter, which carries a 10% fee on paid sales), and granting your existing students their already-paid access costs nothing. After the move, new students still come from your own channels; a listing on the AllCoaching marketplace app is an extra, not a guarantee.
+Every plan starts with a 7-day free trial, no card needed. After that, Starter is Rs 6,999 a year or a monthly plan from Rs 3,999, one known price, which is what makes the parallel-run method safe: you can rebuild, pilot and migrate without a per-student bill. Monthly plans (Rs 3,999, Rs 5,999 or Rs 7,999 a month) charge 0% commission, so the educator keeps 100% of every sale (90% on yearly Starter, which carries a 10% fee on paid sales), and granting your existing students their already-paid access costs nothing. After the move, new students still come from your own channels.
 
 **What if some students refuse to move to the new app?**
 

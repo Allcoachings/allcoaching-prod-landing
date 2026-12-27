@@ -20,7 +20,7 @@ To sell a banking exam test series online, start with one exam (IBPS PO or SBI C
 - **Start with one exam** (IBPS PO or SBI Clerk prelims) and expand once the first series sells.
 - **Build the question bank yourself,** from the latest notified pattern and previous papers; AI tools can help draft questions, but every question needs checking by you.
 - **Price in tiers:** a free sample mock, a paid series and a full-year pass. Your prices are your call.
-- **Distribution is the hard part:** YouTube, Telegram or WhatsApp communities and a listing on a marketplace are channels, not guarantees.
+- **Distribution is the hard part:** YouTube and Telegram or WhatsApp communities are channels, not guarantees.
 - **On AllCoaching:** tests, courses, your own website and app, UPI checkout. 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
 
 ## A test series is a product, not a PDF dump.
@@ -56,7 +56,7 @@ The test as a student sees it: countdown timer, question palette and marks for e
 
 - **YouTube:** short solution videos and strategy sessions that link to your free mock.
 - **Telegram and WhatsApp:** a daily question or quiz in a community you run, linking to the paid series.
-- **Marketplace listing:** on AllCoaching your courses can also be listed on the AllCoaching marketplace app. It is an extra channel; it does not guarantee students.
+- **Course pages:** on AllCoaching your courses also get pages on your own website. It is an extra channel; it does not guarantee students.
 
 None of these is instant. Plan for months of consistent posting before the series sells steadily.
 
@@ -77,7 +77,7 @@ Creating a test series in the AllCoaching studio (Hindi, with an English audio t
 
 ## Banking test series — the short answer.
 
-Pick one exam, write original mocks in the latest pattern, check every question, price in tiers and publish on a schedule. Put the series in your own academy so you keep the brand, students and data, and treat every distribution channel, marketplace included, as something you build over months. On AllCoaching: 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
+Pick one exam, write original mocks in the latest pattern, check every question, price in tiers and publish on a schedule. Put the series in your own academy so you keep the brand, students and data, and treat every distribution channel as something you build over months. On AllCoaching: 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
 
 Build your own academy. Try it free for 7 days.
 
@@ -144,7 +144,7 @@ IBPS PO, SBI PO, IBPS Clerk and SBI Clerk prelims. Add mains, IBPS RRB and RBI e
 
 **How do I reach students without paid ads?**
 
-Post useful free content on YouTube, Telegram and WhatsApp that links to a free mock, and list your courses on a marketplace. These channels take months to build and none guarantees sales.
+Post useful free content on YouTube, Telegram and WhatsApp that links to a free mock, and publish course pages on your own website. These channels take months to build and none guarantees sales.
 
 **Can a solo educator sell banking test series?**
 

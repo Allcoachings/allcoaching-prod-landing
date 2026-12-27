@@ -22,7 +22,7 @@ Par headline price poora kharcha nahi hai: sales fee, GST, Google Play ($25 ek b
 - **Headline price poora kharcha nahi batata.** Sales par fee, GST, renewal price, Google Play ($25 ek baar) aur Apple ($99 saal) developer accounts, aur domain (lagbhag ₹600–1,200 saal) bhi jodiye.
 - **Competitors ke published prices dekhiye.** Classplus ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai; GST, sales fee aur renewal page par nahi likhe. Teachmint price publish nahi karta (dono 24 Oct 2026 ko check).
 - **Sales badhe to monthly plan dekhiye.** Monthly plans ₹3,999, ₹5,999 aur ₹7,999 mahina par 0% commission hain; lagbhag ₹4 lakh saalana sales ke upar monthly plan aksar yearly Starter se zyada bachata hai (illustrative, GST se pehle).
-- **App students nahi laata.** Students aapke YouTube, WhatsApp, Instagram aur offline batch se aate hain; AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.
+- **App students nahi laata.** Students aapke YouTube, WhatsApp, Instagram aur offline batch se aate hain.
 - **Monthly plan kabhi bhi band kar sakte hain.** Plan band karne par academy paid period ke end me offline hoti hai, aur 30 din tak content aur data export kar sakte hain (ya wapas aa sakte hain).
 
 ## "₹10,000 ke under branded app" — asli question yeh hai.
@@ -84,7 +84,7 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 - **Courses, tests aur notes** — unlimited courses, tests aur students; DRM aur watermarking.
 - **Payments** — UPI aur card checkout, paisa seedha aapke apne Razorpay me (90% yearly Starter par; gateway charges alag).
 - **Team** — 3 team seats; 6 ready landing pages; page builder aur blog.
-- **Marketplace listing** — AllCoaching marketplace app par listing, ek extra channel.
+- **Apni website** — aapke apne domain par, aapka apna channel.
 
 **Kya nahi milta ya limited hai (honest):**
 
@@ -146,7 +146,7 @@ Safe tareeka hai dono platform saath chalana: current students apne batch ke end
 
 "Branded mobile app for tutors under ₹10,000" ka seedha jawab: haan, fixed fee ₹10,000 se kam me mil sakta hai — AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Iske upar store accounts, domain aur gateway charges jodiye.
 
-Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata hai. Aur kisi bhi platform par, students laana aapka kaam rehta hai — marketplace listing sirf ek extra channel hai.
+Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata hai. Aur kisi bhi platform par, students laana aapka kaam rehta hai.
 
 Shuru karne ka sabse kam-risk tareeka: 7 din ke free trial me ek course bana kar apne existing students ko dikhaiye, phir plan chuniye.
 
@@ -223,7 +223,7 @@ Classplus apne pricing page par ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhat
 
 **Hindi-medium tutor ke liye AllCoaching fit hai?**
 
-Haan. Aap Hindi, English ya Hinglish me apni academy bana aur padha sakte ho, aur marketplace listing me apni bhasha aur exam saaf likh sakte ho. Students zyada tar aapke apne channels se aayenge; listing ek extra raasta hai.
+Haan. Aap Hindi, English ya Hinglish me apni academy bana aur padha sakte ho, aur apni website par apni bhasha aur exam saaf likh sakte ho. Students aapke apne channels se aayenge.
 
 **Kya AllCoaching par lock-in hai? Leave karne par data ka kya hota hai?**
 
@@ -235,7 +235,7 @@ Haan. Har plan me free.allcoaching.in address milta hai. Apna domain (jaise your
 
 **Mera app Play Store par alag se list hota hai?**
 
-Haan. Aapka apna Android app aapke Google Play Console account par publish hota hai, aur iOS app Growth aur Pro par, 30 din ke baad App Store par. Saath me aapke courses AllCoaching marketplace app par bhi list ho sakte hain.
+Haan. Aapka apna Android app aapke Google Play Console account par publish hota hai, aur iOS app Growth aur Pro par, 30 din ke baad App Store par.
 
 **Classplus ya Teachmint se migrate kaise karoon?**
 

@@ -22,7 +22,7 @@ Starter yearly at ₹6,999 + 10% per sale (+ GST) suits an app that is not selli
 - **Stop leading with a download ask** — an app install is the highest-friction thing you can request from a student who hasn't seen you teach yet.
 - **Promotion has a ceiling** — it only reaches people who already follow you, and still routes them through the same install wall.
 - **Remove the install wall** — let students buy on your academy website, with no install, and willing students stop stalling.
-- **Add discovery** — post on YouTube, WhatsApp and Instagram, set up your Google Business Profile and ask for referrals; a listing on the AllCoaching marketplace app is an optional extra, not a promise.
+- **Add discovery** — post on YouTube, WhatsApp and Instagram, set up your Google Business Profile and ask for referrals.
 - **From ₹3,999/mo or ₹6,999/yr on AllCoaching** — your own academy on your own domain with your own Android app, no setup fee, 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, keep 90% or 100%.
 
 ## What to do first: separate the two problems.
@@ -75,7 +75,7 @@ Yes — web checkout is how students reach you with low friction, and what they 
 
 ## The fix: your own academy, no install needed.
 
-AllCoaching is built to make the download optional. **You get an academy website on your own domain, where students can buy and study in any browser without installing anything, and your own branded Android app for students who want one** (an iOS app too on Growth and Pro, after 30 days on the plan) — so a willing student never has to install your app before buying. A listing on the AllCoaching marketplace app is an optional extra that may help some searchers find you; it is not a promise of students. It does not remove the need to market; it removes the install step that was stopping the students you already reach. The economics behind why this beats a paid or "zero-commission" tool are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
+AllCoaching is built to make the download optional. **You get an academy website on your own domain, where students can buy and study in any browser without installing anything, and your own branded Android app for students who want one** (an iOS app too on Growth and Pro, after 30 days on the plan) — so a willing student never has to install your app before buying. It does not remove the need to market; it removes the install step that was stopping the students you already reach. The economics behind why this beats a paid or "zero-commission" tool are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
 
 The model, stated plainly: **0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or yearly plans from ₹6,999 a year plus a 10%, 7.5% or 5% fee per sale**. If your current app also charges you while getting no downloads, you stop paying to keep an app no one is installing. Your own custom domain, courses, tests, notes, student logins and your own Android app are on every plan, and the no-install front door is part of every plan, Starter included.
 
@@ -83,7 +83,7 @@ Question Often Asked
 
 ### What's the catch — how does the platform make money?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). **What does not exist: a setup fee, a sales limit, or any claim on your students and content.** The marketplace listing is an optional extra; it is not a promise of students or sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). **What does not exist: a setup fee, a sales limit, or any claim on your students and content.**
 
 ## Your this-week action plan.
 
@@ -96,7 +96,7 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 3. **Move your teaching onto your own academy website** Rebuild your courses in your own academy on your own domain, so every link you share opens a page where students can buy without hunting for and installing a private app.
 4. **Remove the install wall** Let students reach your courses on your academy website in the browser, with no install, so the sale no longer depends on a separate download.
 5. **Publish a free demo as the first thing a student sees** Release one free class, chapter or mock so a student experiences your teaching before any commitment — turning interest into enrolment instead of losing it at an install prompt.
-6. **Convert your existing contacts first, then build discovery** Move your current students and warm contacts across in the first week for early momentum, then build discovery on your own channels: YouTube, Instagram, your Google Business Profile and referrals, with the marketplace listing as an optional extra.
+6. **Convert your existing contacts first, then build discovery** Move your current students and warm contacts across in the first week for early momentum, then build discovery on your own channels: YouTube, Instagram, your Google Business Profile and referrals.
 
 For the full cold-start sequence once your studio is live, the step-by-step is in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app). And if your app cost you lakhs to build, the honest accounting of what that bought is in [the white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
 
@@ -153,7 +153,7 @@ Buying and studying on an educator's own academy website in the browser, with no
 
 Owned Reach
 
-Channels the educator controls and can point at their own academy — a YouTube channel, WhatsApp groups, Instagram, a Google Business Profile, referrals and SEO pages — **the main source of new students; a marketplace listing can add to it but does not replace it.**
+Channels the educator controls and can point at their own academy — a YouTube channel, WhatsApp groups, Instagram, a Google Business Profile, referrals and SEO pages — **the main source of new students.**
 
 Owned Studio
 
@@ -199,7 +199,7 @@ Plans from Rs 3,999 a month or Rs 6,999 a year, renewing annually — no separat
 
 **How do I get my first students this week?**
 
-Move your existing contacts across first, then build discovery. In the first week, rebuild one course on your own academy website, publish a free demo, and invite your current students and warm contacts to a front door that needs no separate install — that converts the people already inclined to join. Then build discovery on your own channels — YouTube, Instagram, your Google Business Profile and referrals — with the AllCoaching marketplace listing as an optional extra, not a promise. Early momentum comes from your network; durable growth comes from channels you own.
+Move your existing contacts across first, then build discovery. In the first week, rebuild one course on your own academy website, publish a free demo, and invite your current students and warm contacts to a front door that needs no separate install — that converts the people already inclined to join. Then build discovery on your own channels — YouTube, Instagram, your Google Business Profile and referrals. Early momentum comes from your network; durable growth comes from channels you own.
 
 ## Sources
 

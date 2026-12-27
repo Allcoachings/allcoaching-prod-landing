@@ -2,6 +2,13 @@
 
 Newest first. A newer line always overrides an older one. Add a dated line whenever the owner confirms or changes something, then update `SKILL.md`, the matching reference file and `CLAUDE.md`.
 
+## 2026-12-28
+- **No marketplace anywhere (owner):** "marketplace kahi bhi nahi dikhna chahiye koi vibe nahi", then "Haan, hata do" for the brochure and the website. AllCoaching is never described as, or as having, a marketplace, a marketplace listing or marketplace discovery, not even "as an extra". General talk about other marketplaces (Udemy, Superprof) stays. The legal pages say "AllCoaching app" where they covered the listing. Two posts retired with 301s: `how-allcoaching-marketplace-model-solves-discovery` and `coaching-marketplace-india-teachers-join-free`. `facts_check.py` rule `own-marketplace` blocks it from coming back.
+- **Lead line: "Your own website and app, live in 10 minutes" (owner):** any educator can launch both. Why it is true: the website is live on a free `.allcoaching.in` address at sign-up, and the studio builds the Android app in "about 10 minutes" (AppPage.tsx), installable from a link. Always say near it, or in the FAQ, that Google's Play Store review is separate and a custom domain usually takes up to an hour. Never say "on the Play Store in 10 minutes".
+- **0% commission is the stronger hook (owner):** lead ads, WhatsApp and social with it, always tied to monthly plans. WhatsApp shows only the two starting plans (₹3,999 a month, ₹6,999 a year) and links to /pricing for the rest.
+- **Brochure v4:** same 17 pages without the marketplace lines (`video-studio/brochure/allcoaching-educator-brochure-v4.html`).
+- **WhatsApp Business (owner):** address there is only "Jhunsi, Prayagraj, Uttar Pradesh 211019".
+
 ## 2026-12-11
 - **Team seats are 3 / 5 / 7 on every billing (owner):** Starter 3, Growth 5, Pro 7, owner included, the same on yearly and monthly, matching the backend (`allcoachingAdmin/institute/plans.py`). Replaces yearly 1 / 3 / 5 and monthly 5 / 10 / 20 (22 Nov terms, the 2026-12-04 sweep). Seats no longer decide yearly vs monthly; above 7 logins, ask the owner and never promise extra seats. `x_plans.py`, `facts_check.py`, pricing, FAQ, educator agreement, answers, blogs, llms.txt and the brochure swept; the studio plan picker (`allcoaching-educator-preact` `Onboarding/v3/helpers.ts` SEAT_TABLE) was changed to match on 2026-12-12 (educator-preact PR #73, deployed to Firebase allcoaching-edu).
 - **Brochure v3 Complete edition live at /brochure.pdf (owner):** 17 pages; adds 12-layer protection, a StillWatch spotlight and an On demand page (watch-time limits, hardware-level DRM, SCORM, simulators, WhatsApp automation, brochure lead forms, B2B sales). Built by `video-studio/brochure/build_v3.py`.

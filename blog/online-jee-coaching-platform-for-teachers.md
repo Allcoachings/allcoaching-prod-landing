@@ -64,7 +64,7 @@ YouTube is excellent for reach and trust, and you should keep it. But it cannot 
 
 There are three routes. YouTube gives reach but no paid structure, no access control and no ownership; your audience is rented and your revenue is ad-shaped. A custom-built app gives ownership but costs far more in year one, takes months, and leaves you with hosting and updates for good. A ready educator platform gives you the same owned, branded academy and app without the build, from Rs 3,999 a month or Rs 6,999 a year. In every route, finding students stays your job.
 
-For a JEE teacher, aspirants search exam-specifically: someone preparing types "JEE Physics online" or "JEE Advanced test series", so free YouTube content and course pages built around those exact queries are how you get found, and a marketplace listing is only an extra. Where that listing fits is in [the AllCoaching marketplace listing, explained](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery), and the honest cost comparison for building your own is in [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india). If you would rather avoid the build entirely, [an online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding) is the same idea applied end to end.
+For a JEE teacher, aspirants search exam-specifically: someone preparing types "JEE Physics online" or "JEE Advanced test series", so free YouTube content and course pages built around those exact queries are how you get found. The honest cost comparison for building your own is in [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india). If you would rather avoid the build entirely, [an online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding) is the same idea applied end to end.
 
 ## How to set up your JEE coaching: 6 steps.
 
@@ -75,7 +75,7 @@ Once the platform choice is made, starting is fast. This is the exact sequence f
 3. **Structure PCM content into a course** Organise chapter-wise lectures, concept notes and worked examples into a proper course or batch, so students get a clear path through the syllabus rather than scattered videos.
 4. **Add problem sets and ranked test series** Build topic-wise problem sets, full mocks and PYQ sets with auto-evaluation, rank and percentile. For JEE, this is the part aspirants pay for most.
 5. **Switch on payments, automate access** Turn on UPI, card and net-banking checkout. Payment becomes access: pay and access is instant, no manual collection. You keep 90% on yearly Starter or 100% on monthly plans.
-6. **Share free demo content** Post free demo lectures and a free mock on YouTube, Instagram and WhatsApp to build a first batch; a marketplace listing is only an extra.
+6. **Share free demo content** Post free demo lectures and a free mock on YouTube, Instagram and WhatsApp to build a first batch.
 
 ## Beyond lectures: problem sets and ranks.
 
@@ -113,7 +113,7 @@ On the cost side, the start is small and predictable: after a 7-day free trial, 
 
 Every new JEE educator hits the same wall: "the app is built, but where do the students come from?" This is where most solo educators stall, and it is the real reason a personal app alone is not enough — **no app brings students on its own**. You can build the best JEE coaching in your city and still be invisible, because nobody is searching your name. This is the structural cause of [India's edtech app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue): lakhs of personal apps, each waiting for students who were never told about it.
 
-The answer is **your own channels**. Free demo lectures, a free chapter or a free mock, and a YouTube or Instagram funnel pointing to the app are how aspirants who never knew your name find you, and with steady effort a first batch becomes a realistic goal for the first cycle, though no platform can promise it. AllCoaching can also list your courses on its marketplace app, but that is an extra, not a source of students you can count on.
+The answer is **your own channels**. Free demo lectures, a free chapter or a free mock, and a YouTube or Instagram funnel pointing to the app are how aspirants who never knew your name find you, and with steady effort a first batch becomes a realistic goal for the first cycle, though no platform can promise it.
 
 ## The verdict.
 
@@ -174,15 +174,15 @@ Revenue-Share Model
 
 A pricing model in which the platform takes a share of each paid sale. On AllCoaching the yearly plans add a fee per sale to their plan price (10% on Starter, 7.5% on Growth, 5% on Pro), while the monthly plans charge 0% commission, so the educator keeps 100%.
 
-Marketplace Listing
+Your Own Website
 
-An optional listing of your courses on the AllCoaching marketplace app, where students can browse by exam, subject or language. For a JEE teacher it is an extra on top of your own channels, not a promise of students or sales.
+Course pages on your own website that state the exam, subject and language. For a JEE teacher it is an extra on top of your own channels, not a promise of students or sales.
 
 ## Frequently asked questions
 
 **What is the best online JEE coaching platform for an independent teacher?**
 
-The best platform for an independent JEE teacher is not the one with the longest feature list but the one that solves the two things a solo educator cannot solve alone: structure and distribution. Practically, that means an owned branded app where live classes, recorded Physics-Chemistry-Maths lessons, problem sets and ranked test series live together, payment-to-access is automated, and your own channels bring new aspirants, with a marketplace listing only as an extra. On AllCoaching this comes from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with the educator keeping 90%.
+The best platform for an independent JEE teacher is not the one with the longest feature list but the one that solves the two things a solo educator cannot solve alone: structure and distribution. Practically, that means an owned branded app where live classes, recorded Physics-Chemistry-Maths lessons, problem sets and ranked test series live together, payment-to-access is automated, and your own channels bring new aspirants. On AllCoaching this comes from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with the educator keeping 90%.
 
 **How much does it cost to start online JEE coaching on a platform?**
 
@@ -210,7 +210,7 @@ Payment is the access event: a student pays through UPI, card or net-banking and
 
 **How will JEE aspirants discover my coaching?**
 
-Through two levers: free demo content and a free chapter or test that build trust; and your own channels like YouTube or Instagram pointing to the app. The marketplace listing is an extra: it may help a few students who were never in your contact list find you, but it is not a guarantee.
+Through two levers: free demo content and a free chapter or test that build trust; and your own channels like YouTube or Instagram pointing to the app. Your own course pages are an extra door: they may help a few students who were never in your contact list find you, but it is not a guarantee.
 
 **How much can a JEE teacher earn online?**
 

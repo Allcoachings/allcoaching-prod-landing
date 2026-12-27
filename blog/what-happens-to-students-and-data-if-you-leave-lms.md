@@ -196,7 +196,7 @@ AllCoaching is not the right fit if you need a permanently free plan, a refund g
 - **You need a free plan.** There is a 7-day free trial, then paid plans. There is no free tier.
 - **You want a money-back period after paying.** We do not offer one. The trial comes before payment, not after.
 - **You want your uploaded videos stored after you stop.** They are deleted 30 days after the paid period ends.
-- **You expect the platform to bring students or guarantee income.** Your courses are also listed on the AllCoaching app, but that is a supporting extra, not a promise.
+- **You expect the platform to bring students or guarantee income.**
 - **You need AI-generated questions or tests.** Not offered.
 - **You need school ERP.** Modules such as transport and payroll are not part of the product.
 

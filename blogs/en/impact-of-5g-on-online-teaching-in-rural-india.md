@@ -304,7 +304,7 @@ Educators should design for the lowest common denominator of device and network,
 
 **How can an educator reach rural students online?**
 
-By designing for the device and network students actually have: short videos, downloadable PDF notes, live classes that work on 4G, and teaching in Hindi or the local language. Test every course on an entry-level Android phone over a weak connection. Then solve discovery: share through WhatsApp groups, YouTube and local schools, and list where learners search by subject, exam and language — on AllCoaching every plan includes a marketplace listing as an extra channel, not a guarantee — so the focus stays on teaching and being found, while the platform handles the device, bandwidth, language, and distribution realities of rural India.
+By designing for the device and network students actually have: short videos, downloadable PDF notes, live classes that work on 4G, and teaching in Hindi or the local language. Test every course on an entry-level Android phone over a weak connection. Then solve discovery: share through WhatsApp groups, YouTube and local schools, and publish course pages that name your subject, exam and language — so the focus stays on teaching and being found, while the platform handles the device, bandwidth, language, and distribution realities of rural India.
 
 ## Sources
 

@@ -71,9 +71,9 @@ schema_extra:
   '@type': SoftwareApplication
   name: AllCoaching — build your own online academy
   applicationCategory: BusinessApplication
-  applicationSubCategory: EducatorMarketplace
+  applicationSubCategory: LearningManagementSystem
   operatingSystem: Web, Android, iOS
-  description: 'AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes, UPI checkout and a listing on the AllCoaching marketplace app. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).'
+  description: 'AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes and UPI checkout. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).'
   url: https://studio.allcoaching.in/
   image: https://allcoaching-store.b-cdn.net/blog-images/role-of-ai-in-personalized-learning-for-coaching.webp
   offers:
@@ -167,7 +167,7 @@ schema_extra:
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
   - 'Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager'
   - UPI and card checkout with payments into your own Razorpay
-  - Listing on the AllCoaching marketplace app
+  - Course pages with SEO
   - 7-day free trial, no card needed
   provider:
     '@id': https://allcoaching.in/#organization
@@ -436,14 +436,14 @@ faq:
           <div class="blog-card-cta">Read guide</div>
         </div>
       </a>
-      <a style="text-decoration:none" href="/blogs/en/graphy-alternative-with-organic-marketplace-traffic" class="blog-card" aria-label="Read: Graphy Alternative with Organic Marketplace Traffic">
+      <a style="text-decoration:none" href="/blogs/en/graphy-alternative-with-organic-marketplace-traffic" class="blog-card" aria-label="Read: Graphy Alternative With Your Own Organic Traffic">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cover.webp?v=20261204" alt="Graphy Alternative with Organic Marketplace Traffic — AllCoaching own-academy platform 2026" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cover.webp?v=20261204" alt="Graphy Alternative With Your Own Organic Traffic — AllCoaching own-academy platform 2026" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">Platforms · 2026</span>
-          <h3>Graphy Alternative with Organic Marketplace Traffic</h3>
-          <p>How a marketplace listing and your own website work together for Indian educators.</p>
+          <h3>Graphy Alternative With Your Own Organic Traffic</h3>
+          <p>How your own website and channels help Indian educators get found.</p>
           <div class="blog-card-meta">
             <span>By Amit Ratan</span><span class="dot"></span><span>22 min read</span>
           </div>

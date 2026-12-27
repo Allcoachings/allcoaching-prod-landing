@@ -22,8 +22,8 @@ Students aapko khud laane honge; platform Hindi students apne aap nahi laata. Au
 - **Sahi platform me chahiye:** Hindi/Hinglish-friendly interface, Hindi aur Devanagari content support, Hindi me communication, affordable cost, mobile-first design, aur sabse zaroori, YouTube aur WhatsApp par share karne layak Hindi course listing.
 - **Hindi heartland (UP, Bihar, MP, Rajasthan, Jharkhand) me demand huge aur supply kam hai.** Achhe Hindi-medium teacher ke liye yeh ek bada, underserved opportunity hai, NEP 2020 ka mother-tongue emphasis ise aur badhata hai.
 - **Heartland-friendly pricing volume laati hai:** usually monthly batch Rs 200-1,200, full course Rs 799-3,999. Affordable fees zyada students aur zyada total earning deti hai.
-- **AllCoaching Hindi-medium teacher ke liye bana hai:** Hindi-friendly studio, regional-language support, extra ke roop me marketplace listing, Rs 6,999/year (Starter plan) se, har monthly plan par 0% commission.
-- **Students laana aapka kaam hai.** Personal app me Hindi students apne aap nahi aate; WhatsApp, YouTube aur referrals asli kaam karte hain, marketplace listing sirf ek extra hai.
+- **AllCoaching Hindi-medium teacher ke liye bana hai:** Hindi-friendly studio, regional-language support, Rs 6,999/year (Starter plan) se, har monthly plan par 0% commission.
+- **Students laana aapka kaam hai.** Personal app me Hindi students apne aap nahi aate; WhatsApp, YouTube aur referrals asli kaam karte hain.
 
 ## Asli sawal platform nahi, sahi platform hai.
 
@@ -80,14 +80,14 @@ Doubts: every student question is tied to the lesson and the minute in the video
 2. **Hindi branded studio launch karein (60 sec)** studio.allcoaching.in par mobile OTP se apna branded studio set karein: naam, logo, subject. No coding; 7-din ka free trial, phir plans ₹6,999/saal se.
 3. **Hindi content banayein (video + Devanagari notes)** Apne lessons Hindi me record karein aur notes ya PDF Devanagari me daalein, taaki Hindi-medium students ko apni bhasha me clear samajh aaye, translate karne ki zaroorat na pade.
 4. **Heartland-friendly pricing set karein** Affordable fees rakhein taaki students ke liye accessible rahe (apne area ki fees dekh kar tay karein). Launch par ek discount initial reviews aur momentum deta hai.
-5. **Hindi-medium students laayein** Pehle students apne WhatsApp aur local circle se laayein, aur Hindi YouTube videos aur referrals se aage badhein; AllCoaching marketplace listing sirf ek extra hai.
+5. **Hindi-medium students laayein** Pehle students apne WhatsApp aur local circle se laayein, aur Hindi YouTube videos aur referrals se aage badhein.
 6. **Hindi me support aur community se retention banayein** Students se Hindi me baat karein, doubts Hindi me solve karein, aur ek WhatsApp ya Telegram community banayein, taaki students bane rahein aur naye students refer karein.
 
 ## AllCoaching, Hindi-medium teacher ke liye.
 
 Content side par aap Hindi me video aur Devanagari me notes daal sakte hain, aur regional bhasha (Bhojpuri-belt Hindi, Maithili, Marwari) me bhi padha sakte hain. Built-in live classroom me Hindi captions bhi milte hain.
 
-Lekin ek baat saaf rahe: **students laana aapka hi kaam rehta hai**. AllCoaching marketplace app par aapki listing ek extra ho sakti hai, par **Hindi students aapke WhatsApp, YouTube aur referrals se hi aate hain**, kisi bhi app ki tarah. Aur economics teacher ke favour me hai: Rs 6,999/year (Starter plan) se, har monthly plan par 0% commission.
+Lekin ek baat saaf rahe: **students laana aapka hi kaam rehta hai**. **Hindi students aapke WhatsApp, YouTube aur referrals se hi aate hain**, kisi bhi app ki tarah. Aur economics teacher ke favour me hai: Rs 6,999/year (Starter plan) se, har monthly plan par 0% commission.
 
 **100%** Monthly plans par revenue educator ke paas (yearly Starter par 90%)
 
@@ -105,7 +105,7 @@ Yahi par ek upfront-heavy platform Hindi-medium teacher ko sabse zyada hurt kart
 
 Discovery wahi jagah hai jaha zyaadatar Hindi-medium teachers atak jaate hain. Ek isolated personal app ki sabse badi kamzori yeh hai ki usme apni koi discovery nahi hoti, aur English-first platforms ki discovery Hindi search ko nahi samajhti. Sequence sahi yeh hai: **pehle 3-5 students apne WhatsApp aur local circle se laao, ek strong demo class do, aur unke reviews ko apna pehla proof banao**.
 
-Iske baad sirf circle par dependency kam karne ke liye next lever **Hindi YouTube content aur referrals** hona chahiye, aur marketplace listing ek extra. AllCoaching par jab koi student apne exam, subject ya bhasha ko Hindi me search karta hai, aapki listing AllCoaching marketplace app par dikh sakti hai; yeh extra channel hai, guarantee nahi. Matlab **naye Hindi-medium students laane ka asli kaam aapke apne channels ka hi rehta hai**. Iski honest tasveer [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) wali guide me hai.
+Iske baad sirf circle par dependency kam karne ke liye next lever **Hindi YouTube content aur referrals** hona chahiye. AllCoaching par jab koi student apne exam, subject ya bhasha ko Hindi me search karta hai, aapki website ka course page dikh sakta hai; yeh extra channel hai, guarantee nahi. Matlab **naye Hindi-medium students laane ka asli kaam aapke apne channels ka hi rehta hai**. Iski honest tasveer [AllCoaching](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app)ki student discovery wali guide me hai.
 
 > Koi platform Hindi student ko apne aap aap tak nahi laata. Hindi me aapka free content usko aap tak laata hai.
 
@@ -164,9 +164,9 @@ Branded Studio
 
 Educator ke apne naam aur logo wala online teaching platform (web plus mobile) jaha classes, payments aur students manage hote hain. White-label studio par **students ko teacher ka brand dikhta hai, AllCoaching engine ki tarah neeche chalta hai**.
 
-Marketplace Listing
+Your Own Website
 
-AllCoaching ka marketplace app jaha aapke courses extra listing ke roop me dikh sakte hain. **Yeh ek extra channel hai**, naye students ki guarantee nahi.
+Aapki apni website ke course pages jaha students aapke courses dekh sakte hain. **Yeh ek extra channel hai**, naye students ki guarantee nahi.
 
 Regional Language Support
 
@@ -196,7 +196,7 @@ Sirf teen cheezein: ek subject jo aap Hindi me padha sakte hain, ek smartphone y
 
 **Kya Hindi medium teacher online padha kar achhi kamayi kar sakta hai?**
 
-Haan. Hindi heartland (UP, Bihar, MP, Rajasthan, Jharkhand) me Hindi-medium students ki demand bahut zyada aur supply kam hai, isliye ek achha Hindi-medium teacher apne channels se students tak pahunch sakta hai. AllCoaching par educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai; income subject, batch size aur fees par depend karti hai, aur naye students aapke apne channels se aate hain; marketplace listing sirf ek extra hai.
+Haan. Hindi heartland (UP, Bihar, MP, Rajasthan, Jharkhand) me Hindi-medium students ki demand bahut zyada aur supply kam hai, isliye ek achha Hindi-medium teacher apne channels se students tak pahunch sakta hai. AllCoaching par educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai; income subject, batch size aur fees par depend karti hai, aur naye students aapke apne channels se aate hain.
 
 **Hindi medium online platform par fees kitni rakhe?**
 
@@ -208,7 +208,7 @@ AllCoaching Hindi aur Hinglish-friendly hai aur Hindi-medium educators ke liye b
 
 **Hindi medium students mujhe online kaise dhoondenge?**
 
-Do tarah se: pehle aap apne WhatsApp aur local circle se students laate hain, phir Hindi YouTube videos aur referrals se naye students aate hain. AllCoaching marketplace app par aapki listing AllCoaching marketplace app par dikh sakti hai; yeh extra channel hai, guarantee nahi.
+Do tarah se: pehle aap apne WhatsApp aur local circle se students laate hain, phir Hindi YouTube videos aur referrals se naye students aate hain. Aapki website ke course pages Google search me dikh sakte hain; yeh extra channel hai, guarantee nahi.
 
 **Coaching app banane ka cost kya hai Hindi medium teacher ke liye?**
 
@@ -216,7 +216,7 @@ AllCoaching par plan Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly St
 
 **Kya regional language (Bhojpuri, Maithili, Marwari) me bhi padha sakte hain?**
 
-Haan. AllCoaching regional-language teaching support karta hai. Aap apne lessons jis bhasha me students best samajhte hain usme de sakte hain, jaise Hindi, Bhojpuri-belt Hindi, Maithili, ya Marwari. Niche, regional-language teaching me competition kam hota hai. Marketplace listing ek extra channel hai, students ki guarantee nahi.
+Haan. AllCoaching regional-language teaching support karta hai. Aap apne lessons jis bhasha me students best samajhte hain usme de sakte hain, jaise Hindi, Bhojpuri-belt Hindi, Maithili, ya Marwari. Niche, regional-language teaching me competition kam hota hai. Google search ek extra channel hai, students ki guarantee nahi.
 
 **Hindi medium teacher ko apni website aur app dono chahiye?**
 

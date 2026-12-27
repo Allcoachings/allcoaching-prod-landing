@@ -108,7 +108,7 @@ Free trial
 
 Check
 
-Finding students is your job. Your courses can also be discovered on the AllCoaching app, but local word of mouth, YouTube and WhatsApp usually matter more.
+Finding students is your job. Local word of mouth, YouTube and WhatsApp usually matter most.
 
 Best for
 
@@ -183,7 +183,7 @@ The table sets the published facts next to each other. "Not stated" means the of
 | Whose brand families see | The franchisor's | Yours | Yours | Yours |
 | Published cost | Not published; see your agreement | ₹27,000 a year + 10% (Launcher) | ₹29,999 a year | ₹6,999 a year + 10% (Starter) |
 | Fee on sales | Not published | 10% on Launcher; 0% on monthly plans | Not stated | 0% on monthly plans; 10%, 7.5% or 5% on yearly plans, only when you sell |
-| Who finds students | Depends on your agreement | You | You | You, plus marketplace discovery |
+| Who finds students | Depends on your agreement | You | You | You, on your own channels |
 | Own app | Not applicable | Branded Android from Premium; Android and iOS from Business, under Learnyst's developer account | Android app listed; iOS not listed | Own Android app (iOS app on Growth and Pro, after 30 days), every plan |
 | Free trial | Not applicable | "Get started for free" | Not mentioned | 7 days, no card |
 

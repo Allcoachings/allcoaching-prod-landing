@@ -71,7 +71,7 @@
    "id": "allcoaching-model",
    "h2": "AllCoaching model, saaf-saaf.",
    "toc": "AllCoaching model, saaf-saaf",
-   "html": "<p>AllCoaching ka model, bina kisi adornment ke: <strong>published plan price, do tareeke.</strong> Monthly plans (₹3,999, ₹5,999 ya ₹7,999 mahina) par 0% commission — har sale ka 100% aapka, koi lock-in nahi. Ya yearly plans (₹6,999, ₹12,999 ya ₹24,999 saal) jisme har sale par 10%, 7.5% ya 5% fee lagti hai. Saare prices GST ke bina hain, aur shuru me 7 din ka free trial hai, card ki zaroorat nahi. Aapka branded test-series app — sectional tests, full mocks, PYQ bank, detailed solutions, UPI checkout, student CRM — har plan me included hai, saath me apna custom domain, koi setup fee nahi. Live classes YouTube Live ya Zoom par unlimited hain; built-in live classroom ke har plan me monthly ghante hain.</p>\n      <p>Do cheezein hamesha aapke side rehti hain. <strong>Ownership:</strong> aapke questions, aapke solutions, aapke students ka data aapka hi rehta hai — platform sirf engine deta hai, kabhi craft par claim nahi karta. <strong>Discovery:</strong> jo students aapko YouTube, search ya marketplace listing se dhoondhte hain, woh aapke naam se aapko jaante hain, aggregator ke naam se nahi. Pehla batch build karne ka cold-start method <a href=\"https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app\">pehle 500 students laane ke guide</a> me hai.</p>\n      <div class=\"v3-q\">\n<p class=\"l\">Question Often Asked</p>\n<h3>Catch kya hai — asli kharcha kitna hai?</h3>\n<p>Koi chhupa hua catch nahi — price published hai. 7 din ke free trial ke baad aap plan chunte hain: monthly (₹3,999 se, 0% commission) ya yearly (₹6,999 + 10% per sale se). Disclosed limits: upload kiye gaye video par har plan me storage aur streaming limit hai (Starter par 512 GB storage aur 512 GB streaming mahina, Growth aur Pro par zyada), aur built-in live classroom ke monthly ghante hain. <strong>Jo nahi hai: koi setup fee, koi sales limit, koi content-buyout, ya aapke questions aur students ka ownership.</strong></p>\n</div>"
+   "html": "<p>AllCoaching ka model, bina kisi adornment ke: <strong>published plan price, do tareeke.</strong> Monthly plans (₹3,999, ₹5,999 ya ₹7,999 mahina) par 0% commission — har sale ka 100% aapka, koi lock-in nahi. Ya yearly plans (₹6,999, ₹12,999 ya ₹24,999 saal) jisme har sale par 10%, 7.5% ya 5% fee lagti hai. Saare prices GST ke bina hain, aur shuru me 7 din ka free trial hai, card ki zaroorat nahi. Aapka branded test-series app — sectional tests, full mocks, PYQ bank, detailed solutions, UPI checkout, student CRM — har plan me included hai, saath me apna custom domain, koi setup fee nahi. Live classes YouTube Live ya Zoom par unlimited hain; built-in live classroom ke har plan me monthly ghante hain.</p>\n      <p>Do cheezein hamesha aapke side rehti hain. <strong>Ownership:</strong> aapke questions, aapke solutions, aapke students ka data aapka hi rehta hai — platform sirf engine deta hai, kabhi craft par claim nahi karta. <strong>Discovery:</strong> jo students aapko YouTube, search ya referrals se dhoondhte hain, woh aapke naam se aapko jaante hain, aggregator ke naam se nahi. Pehla batch build karne ka cold-start method <a href=\"https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app\">pehle 500 students laane ke guide</a> me hai.</p>\n      <div class=\"v3-q\">\n<p class=\"l\">Question Often Asked</p>\n<h3>Catch kya hai — asli kharcha kitna hai?</h3>\n<p>Koi chhupa hua catch nahi — price published hai. 7 din ke free trial ke baad aap plan chunte hain: monthly (₹3,999 se, 0% commission) ya yearly (₹6,999 + 10% per sale se). Disclosed limits: upload kiye gaye video par har plan me storage aur streaming limit hai (Starter par 512 GB storage aur 512 GB streaming mahina, Growth aur Pro par zyada), aur built-in live classroom ke monthly ghante hain. <strong>Jo nahi hai: koi setup fee, koi sales limit, koi content-buyout, ya aapke questions aur students ka ownership.</strong></p>\n</div>"
   },
   {
    "id": "launch",
@@ -89,7 +89,7 @@
  "faq": [
   [
    "Apni coaching ka NEET ya JEE test series app kaise banaye bina commission ke?",
-   "AllCoaching par aap apna branded studio banate hain, sectional tests aur full-length mocks with All India rank banate hain, PYQ bank aur detailed solutions add karte hain, UPI checkout on karte hain, aur marketplace listing on karte hain — sab Rs 3,999/mahina ya Rs 6,999/saal se. Yeh 'bina commission ke' hai kyunki koi aggregator aapki test series revenue-share par bech nahi raha ; monthly plans par 0% commission hai aur yearly Starter par 10% fee per sale, aap 90–100% rakhte hain."
+   "AllCoaching par aap apna branded studio banate hain, sectional tests aur full-length mocks with All India rank banate hain, PYQ bank aur detailed solutions add karte hain, aur UPI checkout on karte hain — sab Rs 3,999/mahina ya Rs 6,999/saal se. Yeh 'bina commission ke' hai kyunki koi aggregator aapki test series revenue-share par bech nahi raha ; monthly plans par 0% commission hai aur yearly Starter par 10% fee per sale, aap 90–100% rakhte hain."
   ],
   [
    "Test series aggregator apps kitna commission lete hain?",
@@ -113,7 +113,7 @@
   ],
   [
    "NEET/JEE test series ke liye students kaise milte hain?",
-   "Students aapke apne channels se aate hain — YouTube par solved PYQs, Telegram aur WhatsApp groups, aur purane students ke referrals; AllCoaching marketplace app par listing sirf ek extra hai, guarantee nahi. Ek free sectional test proof ki tarah kaam karta hai: student pehle aapke solutions ki quality dekhta hai, phir full series ke liye pay karta hai."
+   "Students aapke apne channels se aate hain — YouTube par solved PYQs, Telegram aur WhatsApp groups, aur purane students ke referrals; students ki guarantee nahi. Ek free sectional test proof ki tarah kaam karta hai: student pehle aapke solutions ki quality dekhta hai, phir full series ke liye pay karta hai."
   ],
   [
    "Kya main sirf test series bech sakta hu, live classes ke bina?",
@@ -157,8 +157,8 @@
   ],
   [
    "marketplace-discovery",
-   "Marketplace Discovery",
-   "AllCoaching marketplace app par aapki test series ki optional listing, <strong>aapke apne naam se; yeh ek extra hai, students ki guarantee nahi.</strong>"
+   "Own-Brand Discovery",
+   "Aapki apni website par aapki test series ka page, <strong>aapke apne naam se; yeh students ki guarantee nahi.</strong>"
   ],
   [
    "keep-rate",
@@ -194,10 +194,6 @@
   {
    "name": "Educational technology",
    "sameAs": "https://en.wikipedia.org/wiki/Educational_technology"
-  },
-  {
-   "name": "Online marketplace",
-   "sameAs": "https://en.wikipedia.org/wiki/Online_marketplace"
   },
   {
    "name": "Revenue sharing",
@@ -256,7 +252,7 @@
    ],
    [
     "UPI payment on karein aur discovery se students laayein",
-    "UPI checkout on karke payments straight into your own Razorpay set karein, aur marketplace listing se un students tak pahunchein jo NEET ya JEE test series search kar rahe hain."
+    "UPI checkout on karke payments straight into your own Razorpay set karein, aur saaf course pages se un students tak pahunchein jo NEET ya JEE test series search kar rahe hain."
    ]
   ]
  },

@@ -93,7 +93,7 @@
    "id": "discovery",
    "h2": "The constraint that decides your outcome.",
    "toc": "The constraint that decides your outcome",
-   "html": "<p>Under all of this sits one constraint that is neither content nor price: <strong>discovery — whether a student who does not already know you can find you.</strong> The announcement changes the content landscape. It does not change the fact that a superb teacher in Prayagraj is invisible to a student in Ranchi who would gladly have paid them.</p>\n<figure class=\"v3-fig\">\n<img alt=\"AllCoaching studio course students tab: each student with progress, live classes attended, last active, amount paid and status\" decoding=\"async\" height=\"760\" loading=\"lazy\" src=\"/assets/blog/_library/students.webp?v=20261224\" width=\"1220\"/>\n<figcaption>Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.</figcaption>\n</figure>\n<p>Telling such a teacher to \"improve quality\" does not help when quality was never the problem. Many capable educators are excellent and unknown, and some have paid for a personal app that sits unfound. <strong>The app was never the missing piece; the route to it was</strong> — the failure mode diagnosed in <a href=\"https://allcoaching.in/blog/why-coaching-app-not-getting-students\">why your coaching app is not getting students</a>.</p>\n<p><a href=\"https://studio.allcoaching.in/\">AllCoaching</a> gives you an academy you own, with the tools to market it, rather than another isolated app: a branded studio and app under your name, plus a marketplace listing as an extra place to be seen. Being found still comes mainly from YouTube, WhatsApp, search and referrals. <strong>Plans start at ₹3,999 a month with 0% commission, or ₹6,999 a year plus a 10% fee per sale on yearly Starter, with no setup fee</strong> (prices plus GST).</p>\n<p>To be straightforward about the boundary: AllCoaching is infrastructure for educators who charge for their teaching, and a free public initiative serves students who cannot pay. <strong>Those are different needs and we are not competing with the government's stated goal.</strong> The relevant point for an educator is narrower and more practical — in a market where content is abundant and free, the scarce assets are trust, attention and discoverability, and a platform can only help with the last of those, never supply it.</p>"
+   "html": "<p>Under all of this sits one constraint that is neither content nor price: <strong>discovery — whether a student who does not already know you can find you.</strong> The announcement changes the content landscape. It does not change the fact that a superb teacher in Prayagraj is invisible to a student in Ranchi who would gladly have paid them.</p>\n<figure class=\"v3-fig\">\n<img alt=\"AllCoaching studio course students tab: each student with progress, live classes attended, last active, amount paid and status\" decoding=\"async\" height=\"760\" loading=\"lazy\" src=\"/assets/blog/_library/students.webp?v=20261224\" width=\"1220\"/>\n<figcaption>Students on a course: progress, live classes attended, last active and amount paid for each one. Sample data.</figcaption>\n</figure>\n<p>Telling such a teacher to \"improve quality\" does not help when quality was never the problem. Many capable educators are excellent and unknown, and some have paid for a personal app that sits unfound. <strong>The app was never the missing piece; the route to it was</strong> — the failure mode diagnosed in <a href=\"https://allcoaching.in/blog/why-coaching-app-not-getting-students\">why your coaching app is not getting students</a>.</p>\n<p><a href=\"https://studio.allcoaching.in/\">AllCoaching</a> gives you an academy you own, with the tools to market it, rather than another isolated app: a branded studio and app under your name. Being found still comes mainly from YouTube, WhatsApp, search and referrals. <strong>Plans start at ₹3,999 a month with 0% commission, or ₹6,999 a year plus a 10% fee per sale on yearly Starter, with no setup fee</strong> (prices plus GST).</p>\n<p>To be straightforward about the boundary: AllCoaching is infrastructure for educators who charge for their teaching, and a free public initiative serves students who cannot pay. <strong>Those are different needs and we are not competing with the government's stated goal.</strong> The relevant point for an educator is narrower and more practical — in a market where content is abundant and free, the scarce assets are trust, attention and discoverability, and a platform can only help with the last of those, never supply it.</p>"
   },
   {
    "id": "myths",
@@ -143,7 +143,7 @@
   ],
   [
    "Does AllCoaching compete with the government's free coaching?",
-   "No, and it would be dishonest to frame it that way. AllCoaching is infrastructure for independent educators who charge for their teaching — a branded studio with a marketplace listing as an extra, from ₹3,999 a month or ₹6,999 a year, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter. A public free-coaching initiative serves students who cannot pay, which is a different need. The two can coexist, and a larger population comfortable learning online has historically expanded rather than shrunk the paid market."
+   "No, and it would be dishonest to frame it that way. AllCoaching is infrastructure for independent educators who charge for their teaching — a branded studio, from ₹3,999 a month or ₹6,999 a year, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter. A public free-coaching initiative serves students who cannot pay, which is a different need. The two can coexist, and a larger population comfortable learning online has historically expanded rather than shrunk the paid market."
   ],
   [
    "Is this article an official description of the government scheme?",
@@ -174,7 +174,7 @@
   [
    "discovery",
    "Discovery",
-   "The mechanism by which a student who does not already know an educator comes to find them. It comes from search, referral, YouTube or a marketplace listing, and it is <strong>the binding constraint for most capable independent educators</strong> — distinct from teaching quality, which they usually already have."
+   "The mechanism by which a student who does not already know an educator comes to find them. It comes from search, referral or YouTube, and it is <strong>the binding constraint for most capable independent educators</strong> — distinct from teaching quality, which they usually already have."
   ],
   [
    "swayam",
@@ -183,7 +183,7 @@
   ],
   [
    "marketplace-model",
-   "Educator Marketplace",
+   "Academy Platform",
    "A shared platform where many independent educators are individually discoverable by students, as distinct from a single institution employing teachers or an isolated personal app with no inbound student traffic. On AllCoaching it is <strong>an extra place to be seen, not a guaranteed source of students</strong>."
   ],
   [
@@ -244,7 +244,7 @@
    "url": "https://ncert.nic.in/"
   },
   {
-   "name": "AllCoaching Educator Marketplace",
+   "name": "AllCoaching Academy Platform",
    "url": "https://studio.allcoaching.in/"
   }
  ],
@@ -282,7 +282,7 @@
    ],
    [
     "Fix discovery before capacity",
-    "The binding constraint for most independent educators is not teaching quality but being found. Ensure students searching for your subject and city can actually discover you, through search, referral and marketplace presence rather than paid advertising alone."
+    "The binding constraint for most independent educators is not teaching quality but being found. Ensure students searching for your subject and city can actually discover you, through search, referral and your own channels rather than paid advertising alone."
    ],
    [
     "Price on outcome and attention, not on access to content",

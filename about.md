@@ -85,9 +85,9 @@ Educators who build and sell their courses on AllCoaching today.
 
 Talk to the team, in Hindi or English, when you need help.
 
-**Listed in the AllCoaching app**
+**Course pages with SEO**
 
-Your courses can also be listed in the AllCoaching student app, as an extra, not a guarantee.
+Each course gets its own page on your website, ready for Google, with no promise of students.
 
 Built on AllCoaching
 

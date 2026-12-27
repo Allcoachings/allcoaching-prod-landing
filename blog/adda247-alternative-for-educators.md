@@ -110,7 +110,7 @@ Free trial
 
 Check
 
-You find aspirants yourself and recreate your content fresh. The AllCoaching marketplace listing helps discovery but your YouTube, Instagram and WhatsApp do most of the work.
+You find aspirants yourself and recreate your content fresh. Your YouTube, Instagram and WhatsApp do most of the work.
 
 Best for
 
@@ -198,7 +198,7 @@ The table sets out each path. "Not published" means Adda247's website did not sa
 
 |  | Teach for Adda247 | Your own academy (AllCoaching) | Both |
 | --- | --- | --- | --- |
-| Who brings aspirants | Adda247, through its brand | You, plus a marketplace listing | Both |
+| Who brings aspirants | Adda247, through its brand | You, through your own channels | Both |
 | Name aspirants see | Adda247 | Yours, on your domain and app | Both |
 | Your income | Not published | Your sales minus plan price (0% commission on monthly plans; 10%, 7.5% or 5% on yearly) | Both incomes |
 | Content you made | Governed by your contract | Yours, exportable | Keep them separate |
@@ -318,7 +318,7 @@ Every monthly plan (Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month) tak
 
 **How do aspirants find me without the company's app?**
 
-Through your own YouTube, Instagram, WhatsApp and search, usually starting with a free mock. AllCoaching also lists your courses on its marketplace app for discovery.
+Through your own YouTube, Instagram, WhatsApp and search, usually starting with a free mock.
 
 ## Sources
 

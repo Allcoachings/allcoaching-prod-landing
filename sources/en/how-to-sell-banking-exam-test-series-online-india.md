@@ -76,9 +76,9 @@ schema_extra:
   '@type': SoftwareApplication
   name: AllCoaching — build your own online academy
   applicationCategory: BusinessApplication
-  applicationSubCategory: EducatorMarketplace
+  applicationSubCategory: LearningManagementSystem
   operatingSystem: Web, Android, iOS
-  description: 'AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes, UPI checkout and a listing on the AllCoaching marketplace app. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).'
+  description: 'AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes and UPI checkout. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).'
   url: https://studio.allcoaching.in/
   image: https://allcoaching-store.b-cdn.net/blog-images/how-to-sell-banking-exam-test-series-online-india.webp
   offers:
@@ -172,7 +172,7 @@ schema_extra:
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
   - 'Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager'
   - UPI and card checkout with payments into your own Razorpay
-  - Listing on the AllCoaching marketplace app
+  - Course pages with SEO
   - 7-day free trial, no card needed
   provider:
     '@id': https://allcoaching.in/#organization
@@ -248,7 +248,7 @@ faq:
 - q: Which banking exams should I cover first?
   a: IBPS PO, SBI PO, IBPS Clerk and SBI Clerk prelims. Add mains, IBPS RRB and RBI exams once the first series sells.
 - q: How do I reach students without paid ads?
-  a: Post useful free content on YouTube, Telegram and WhatsApp that links to a free mock, and list your courses on a marketplace. These channels take months to build and none guarantees sales.
+  a: Post useful free content on YouTube, Telegram and WhatsApp that links to a free mock, and publish course pages on your own website. These channels take months to build and none guarantees sales.
 - q: Can a solo educator sell banking test series?
   a: Yes, if you can write and check questions in the current pattern and publish on schedule. Building an audience is usually the hardest part.
 - q: What does AllCoaching cost for selling test series?
@@ -268,7 +268,7 @@ faq:
 <li><strong>Start with one exam</strong> (IBPS PO or SBI Clerk prelims) and expand once the first series sells.</li>
 <li><strong>Build the question bank yourself,</strong> from the latest notified pattern and previous papers; AI tools can help draft questions, but every question needs checking by you.</li>
 <li><strong>Price in tiers:</strong> a free sample mock, a paid series and a full-year pass. Your prices are your call.</li>
-<li><strong>Distribution is the hard part:</strong> YouTube, Telegram or WhatsApp communities and a listing on a marketplace are channels, not guarantees.</li>
+<li><strong>Distribution is the hard part:</strong> YouTube and Telegram or WhatsApp communities are channels, not guarantees.</li>
 <li><strong>On AllCoaching:</strong> tests, courses, your own website and app, UPI checkout. 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).</li>
 </ul>
 </div>
@@ -327,7 +327,7 @@ faq:
 <section class="py-14 md:py-16 border-b border-[#E6E8F0]" id="ch6">
 <p class="kicker">Section 06</p>
 <h2 class="h-chap font-display mt-3">Reaching aspirants<br/><em>without paid ads.</em></h2>
-<ul class="mt-7"><li><strong>YouTube:</strong> short solution videos and strategy sessions that link to your free mock.</li><li><strong>Telegram and WhatsApp:</strong> a daily question or quiz in a community you run, linking to the paid series.</li><li><strong>Marketplace listing:</strong> on AllCoaching your courses can also be listed on the AllCoaching marketplace app. It is an extra channel; it does not guarantee students.</li></ul><p>None of these is instant. Plan for months of consistent posting before the series sells steadily.</p>
+<ul class="mt-7"><li><strong>YouTube:</strong> short solution videos and strategy sessions that link to your free mock.</li><li><strong>Telegram and WhatsApp:</strong> a daily question or quiz in a community you run, linking to the paid series.</li><li><strong>Course pages:</strong> on AllCoaching your courses also get pages on your own website. It is an extra channel; it does not guarantee students.</li></ul><p>None of these is instant. Plan for months of consistent posting before the series sells steadily.</p>
 </section>
 <div class="orn">· · ·</div>
 
@@ -351,7 +351,7 @@ faq:
 <section class="py-14 md:py-16 border-b border-[#E6E8F0]" id="conclusion">
 <p class="kicker">Strategic Conclusion</p>
 <h2 class="h-chap font-display mt-3">Banking test series —<br/><em>the short answer.</em></h2>
-<p class="mt-7">Pick one exam, write original mocks in the latest pattern, check every question, price in tiers and publish on a schedule. Put the series in your own academy so you keep the brand, students and data, and treat every distribution channel, marketplace included, as something you build over months. On AllCoaching: 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).</p>
+<p class="mt-7">Pick one exam, write original mocks in the latest pattern, check every question, price in tiers and publish on a schedule. Put the series in your own academy so you keep the brand, students and data, and treat every distribution channel as something you build over months. On AllCoaching: 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).</p>
 </section>
 
 <!-- ========= CLOSING EPIGRAPH ========= -->
@@ -508,7 +508,7 @@ faq:
 </details>
 <details>
 <summary>How do I reach students without paid ads?</summary>
-<p>Post useful free content on YouTube, Telegram and WhatsApp that links to a free mock, and list your courses on a marketplace. These channels take months to build and none guarantees sales.</p>
+<p>Post useful free content on YouTube, Telegram and WhatsApp that links to a free mock, and publish course pages on your own website. These channels take months to build and none guarantees sales.</p>
 </details>
 <details>
 <summary>Can a solo educator sell banking test series?</summary>

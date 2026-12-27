@@ -54,7 +54,7 @@ Counted from the slugs: "business" 147, "how-to" 132, "AI" 95, "marketing" 79, "
 - "Let Shopify handle the complex so you can focus on growing your business."
 - Free trial is the constant next step.
 
-**AllCoaching mirror:** the academy platform for educators. Own your academy (website on your domain + your own Android and iOS app). Teach and sell everywhere from one studio: website, app, live classes, YouTube, Instagram, WhatsApp, plus discovery on the AllCoaching marketplace. "Focus on teaching. We handle the tech."
+**AllCoaching mirror:** the academy platform for educators. Own your academy (website on your domain + your own Android and iOS app). Teach and sell everywhere from one studio: website, app, live classes, YouTube, Instagram, WhatsApp. "Focus on teaching. We handle the tech."
 
 ---
 
@@ -83,7 +83,6 @@ Priority: P1 = next 30 days, P2 = 31–90 days, P3 = later. "Exists" = already o
 | `/sell-courses` | online course selling platform india | P1 |
 | `/marketing-tools` | Meta Pixel + GTM for course website | P2 |
 | `/themes` (from `landing/themes`) | coaching website templates | P2 |
-| `/marketplace` | sell courses on AllCoaching marketplace (supporting) | P3 |
 | `/analytics`, `/free-content`, `/community`, `/discounts` | only after the owner confirms these Studio v5 modules are live | P3 |
 
 **Use-case pages ("Sell X online")** — one per educator type, same product told their way. Reuse `landing/jee-neet.html`, `landing/growth-upsc.html`, `landing/skills.html`.

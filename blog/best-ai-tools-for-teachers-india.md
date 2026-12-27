@@ -80,7 +80,7 @@ If AI tools are the create layer, an **academy you own is the deliver-and-sell l
 
 Courses in the studio: each card shows its status, students, revenue and price. Sample data.
 
-But the decisive word is **own**. Your academy is yours: your brand, your domain, your app and your student list, and finding students stays your job, through YouTube, WhatsApp and your existing batch. A [listing on the AllCoaching marketplace app](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) is an extra on top: students searching by exam, subject and language may find your course there, but it is not a guarantee. And AllCoaching gives AI-drafted questions a home — **test series** you build in the studio and sell where your students already are.
+But the decisive word is **own**. Your academy is yours: your brand, your domain, your app and your student list, and finding students stays your job, through YouTube, WhatsApp and your existing batch. Students searching by exam, subject and language may find your own course pages, but it is not a guarantee. And AllCoaching gives AI-drafted questions a home — **test series** you build in the studio and sell where your students already are.
 
 ## The AI-to-income workflow.
 
@@ -91,7 +91,7 @@ Here is the whole thing as one workflow — from a blank page to a paid student 
 3. **Add the judgement AI cannot** Review for accuracy, localise to the exam and syllabus, strip generic phrasing, add your exam-craft. This is what makes it worth paying for.
 4. **Structure it into a product** Shape the material into a structured course, ranked test series or notes package with a clear outcome — not a loose pile of files.
 5. **Host & sell on an owned studio** Put it on a branded AllCoaching studio with UPI payments and your own students, so the value AI helped you make becomes income you keep.
-6. **Add a marketplace listing** List on the AllCoaching marketplace so students searching your exam, subject and language can find your AI-made content — an extra to your own marketing.
+6. **Share it** on your own channels Share your academy link on YouTube, WhatsApp and Telegram so students can find your AI-made content.
 
 Run that loop and AI stops being a pile of impressive tools and becomes an income engine — because it is finally connected to an academy where teaching gets paid.
 
@@ -152,7 +152,7 @@ A workflow where AI produces a draft and a human reviews, corrects and approves 
 
 AI-Driven Discovery
 
-Students using AI search and assistants to find a teacher by exam, subject and language — which rewards clear, specific course pages. **On AllCoaching, students can also browse the marketplace app** by exam, subject and language; it is an extra channel next to your own academy, not a promise of students.
+Students using AI search and assistants to find a teacher by exam, subject and language — which rewards clear, specific course pages.
 
 EdTech Marketplace
 
@@ -186,15 +186,15 @@ Only if you let AI do the part that should stay human. Used well, AI removes the
 
 **How do I turn AI-created content into income?**
 
-AI helps you create content fast, but a folder of AI-made notes or questions earns nothing on its own — income requires delivering, selling and being found. The workflow is: use AI to draft, add your judgement, structure the result into a sellable course or test series, host it on an owned studio where you take payments, and add a marketplace listing as an extra. AllCoaching provides that delivery-and-distribution layer from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year plus 10% per sale (keep 90%), which is what converts AI productivity into actual earnings.
+AI helps you create content fast, but a folder of AI-made notes or questions earns nothing on its own — income requires delivering, selling and being found. The workflow is: use AI to draft, add your judgement, structure the result into a sellable course or test series, host it on an owned studio where you take payments, and share it on your own channels. AllCoaching provides that delivery-and-distribution layer from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year plus 10% per sale (keep 90%), which is what converts AI productivity into actual earnings.
 
 **Does AllCoaching generate questions with AI?**
 
-No. AllCoaching does not generate questions with AI; it is the place to sell what you make rather than an AI writing tool. You draft questions with a general AI assistant such as ChatGPT, Gemini or Claude, review every question yourself, then upload them and build the test series in the studio's test portal and sell it, with a marketplace listing where students can find you by exam, subject and language. So AllCoaching is the delivery layer for content you create with external AI tools — from Rs 3,999 a month at 0% commission, or Rs 6,999 a year with 90% kept.
+No. AllCoaching does not generate questions with AI; it is the place to sell what you make rather than an AI writing tool. You draft questions with a general AI assistant such as ChatGPT, Gemini or Claude, review every question yourself, then upload them and build the test series in the studio's test portal and sell it through your own website and app. So AllCoaching is the delivery layer for content you create with external AI tools — from Rs 3,999 a month at 0% commission, or Rs 6,999 a year with 90% kept.
 
 **How does AllCoaching help teachers who use AI tools?**
 
-AllCoaching is where the productivity of AI tools becomes a business. General AI tools make you fast at creating; AllCoaching gives you a branded app to host courses and test series, payments to sell them, an owned student relationship, test series to sell, and a marketplace listing — all from ₹3,999 a month or ₹6,999 a year with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter and 90% or 100% kept on yearly Starter or 100% on monthly plans. In short, AI tools solve creation; AllCoaching solves delivery, selling and distribution, which is where the income is.
+AllCoaching is where the productivity of AI tools becomes a business. General AI tools make you fast at creating; AllCoaching gives you a branded app to host courses and test series, payments to sell them, an owned student relationship and test series to sell — all from ₹3,999 a month or ₹6,999 a year with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter and 90% or 100% kept on yearly Starter or 100% on monthly plans. In short, AI tools solve creation; AllCoaching solves delivery, selling and distribution, which is where the income is.
 
 **Which AI tool should a teacher start with?**
 

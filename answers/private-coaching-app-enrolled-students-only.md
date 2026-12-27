@@ -29,7 +29,7 @@ Inside a course you see only the students you added: progress, live attendance a
 
 1. **Your list, not a checkout** Bulk-import your enrolled students from Excel or a Google Sheet and add each one to their batch course. Access comes from you adding them, so nobody has to find or buy anything.
 2. **Closed to the public** Preferences in the studio has an access lock, and crawl settings for Google, Bing and AI crawlers. Before launch, use the 7-day free trial to check on a phone that is not a student's what the website and app show.
-3. **The marketplace is not the point** Listing on the AllCoaching marketplace is an extra channel, never the reason for the plan. If you want your courses kept off it, ask us on WhatsApp at +91 98899 77262 before you publish.
+3. **Public selling is not the point** Public selling is optional and never the reason for the plan. If you want your courses kept off it, ask us on WhatsApp at +91 98899 77262 before you publish.
 4. **Batches, tests and notes in one app** Your own Android app on your own Play Console, with batches and attendance, tests with rank and percentile, notes and recordings in a DRM player with watermarks, and push notifications. Starter has the Android app; yearly Growth adds your own iOS app after 30 days.
 
 ## Logins first, then cost
@@ -47,9 +47,9 @@ Inside a course you see only the students you added: progress, live attendance a
 
 Turn on the access lock in Preferences and switch off search-engine crawling in the crawl settings. Then use the 7-day free trial to check what a visitor who is not your student sees on the website and in the app before you invite the batch.
 
-**Will my courses appear on the AllCoaching marketplace?**
+**Will my courses be listed publicly?**
 
-The marketplace listing is an extra channel on every plan, not something your academy needs. If you do not want your courses listed there, ask us on WhatsApp at +91 98899 77262 before you publish.
+Your academy has its own website and app under your own brand. If you do not want your courses listed there, ask us on WhatsApp at +91 98899 77262 before you publish.
 
 **How do I add 200 students without each one signing up?**
 
@@ -69,7 +69,7 @@ Seats include the owner and are the same on yearly and monthly plans: Starter ha
 - How do I make a private app for my coaching institute's students?
 - Sirf apne coaching ke students ke liye private app chahiye, public me courses nahi bechne
 - सिर्फ अपनी कोचिंग के छात्रों के लिए प्राइवेट ऐप कैसे बनाएं?
-- Closed student app for an offline institute, without a marketplace listing
+- Closed student app for an offline institute
 
 **Set it up yourself. **Try it free for 7 days.****
 

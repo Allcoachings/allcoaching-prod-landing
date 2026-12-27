@@ -66,7 +66,7 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 
 ## Asli chhupa cost: students kaha se?
 
-App ban jaane se students nahi aate. YouTube, Instagram, Telegram ya WhatsApp par regular content, purane students ke referrals, aur marketplace listing — yeh sab mehnat aur time maangte hain. AllCoaching par aapke courses AllCoaching marketplace app par bhi list ho sakte hain; yeh ek extra channel hai, students ki guarantee nahi.
+App ban jaane se students nahi aate. YouTube, Instagram, Telegram ya WhatsApp par regular content aur purane students ke referrals — yeh sab mehnat aur time maangte hain.
 
 ## Kitna paisa lagta hai — asli answer.
 
@@ -145,7 +145,7 @@ Har plan 7 din ke free trial se shuru hota hai, card nahi chahiye. Phir monthly 
 
 **App banane ke baad students kaha se aayenge?**
 
-YouTube, Instagram, Telegram ya WhatsApp par regular content, referrals aur marketplace listing se. Yeh time leta hai; koi bhi channel students ki guarantee nahi deta.
+YouTube, Instagram, Telegram ya WhatsApp par regular content aur referrals se. Yeh time leta hai; koi bhi channel students ki guarantee nahi deta.
 
 **Video hosting aur streaming ka cost zyada kyun hota hai?**
 

@@ -25,7 +25,7 @@ Agar aapka channel poora free hai aur aap paise lena hi nahi chahte, to app ki z
 - **App par payment event hi access event hai.** Student pay karta hai to access turant milta hai; subscription lapse hote hi access auto-expire ho jaata hai. Koi screenshot, koi manual add-remove nahi.
 - **Owned app par aap yearly Starter par 90% aur monthly plans par 100% revenue rakhte hain.** AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%, manual UPI tracking ke ulta.
 - **Telegram invite link forward hona = leakage; app login-gated hai.** App par content paid account se bandha hota hai, ek shareable link nahi, isliye ek member ka access kai free riders tak nahi pahunchta.
-- **AllCoaching ka marketplace listing ek extra darwaza hai.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
+- **Apni academy website ek extra darwaza hai.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
 
 ## Asli problem teaching nahi, manual payment treadmill hai.
 
@@ -59,7 +59,7 @@ Question Often Asked
 
 Shift ko "ya Telegram ya app" ki tarah sochna sabse badi galti hai. Sahi mental model ek **funnel** hai. Telegram top-of-funnel hai, jaha aap free clips, announcements aur community ke through reach aur trust banate hain. App bottom-of-funnel hai, jaha serious students structure, automation aur depth ke liye paisa dete hain, aur payment-to-access aapke control me automatic chalta hai.
 
-Isliye Telegram band mat kijiye; free teasers aur doubt clips wahi aapka discovery engine hain. Bas har post ab ek **clear destination** ki taraf ishaara kare: aapka owned app, jaha paid content aur payment rehta hai. Marketplace listing iske upar sirf ek extra hai, jaise [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) me samjhaya hai. Agar aapka free Telegram channel bada hai aur aap ek paid course theek se bechna chahte hain, to dekhiye [bade Telegram channel wale teacher ke liye paid course ka sahi platform aur plan](https://allcoaching.in/answers/telegram-teacher-paid-course-platform).
+Isliye Telegram band mat kijiye; free teasers aur doubt clips wahi aapka discovery engine hain. Bas har post ab ek **clear destination** ki taraf ishaara kare: aapka owned app, jaha paid content aur payment rehta hai. Agar aapka free Telegram channel bada hai aur aap ek paid course theek se bechna chahte hain, to dekhiye [bade Telegram channel wale teacher ke liye paid course ka sahi platform aur plan](https://allcoaching.in/answers/telegram-teacher-paid-course-platform).
 
 ## Pay karo, access apne aap milta hai.
 
@@ -82,7 +82,7 @@ Yeh woh exact sequence hai jo shift ko safe banata hai, koi reach loss nahi, sir
 3. **Payment gateway on karein, access automate karein** UPI, card aur net-banking checkout on karein. Ab pay karte hi access turant milta hai aur lapse hote hi access auto-expire ho jaata hai. Koi screenshot verify nahi, koi manual add-remove nahi.
 4. **Telegram ko free funnel banayein** Telegram band nahi karna. Use free clips, announcements aur community ke liye chalaayein, aur har post me ek single clear CTA dein: full paid course aur live classes app par.
 5. **Existing paid members ko migrate karein** Apne current paying Telegram members ke liye ek early-bird ya bonus launch offer announce karein. Yeh log already pay kar rahe hain, sabse aasaan first automated batch yahi se banta hai.
-6. **Marketplace listing on karein** AllCoaching marketplace listing ek extra ki tarah on rakhein; naye students exam ya subject search karke aapko dekh sakte hain, par yeh guarantee nahi.
+6. **Academy link share karein** Apni website ke course pages ko ek extra ki tarah kaam me lein; naye students Google par exam ya subject search karke aapko dekh sakte hain, par yeh guarantee nahi.
 
 ## Kya Telegram par rakhein, kya app par le jaaye.
 
@@ -123,7 +123,7 @@ Shift ke baad har teacher ka asli dar yeh hota hai: "App par to sirf woh log aay
 
 Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.
 
-AllCoaching me iska ek chhota supporting answer marketplace listing hai: aapki academy AllCoaching marketplace app par bhi list hoti hai, aur exam, subject ya language search karne wale students ko aapki listing dikh sakti hai. Yeh ek extra channel hai, students ki guarantee nahi; growth phir bhi aapke Telegram, YouTube, WhatsApp aur referrals se hi aati hai. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
+AllCoaching me iska ek chhota supporting answer aapki apni academy website hai: uske course pages SEO ke saath bante hain, aur Google par exam, subject ya language search karne wale students ko aapka course page dikh sakta hai. Yeh ek extra channel hai, students ki guarantee nahi; growth phir bhi aapke Telegram, YouTube, WhatsApp aur referrals se hi aati hai. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
 
 ## Shift ka asli answer.
 
@@ -134,7 +134,7 @@ Jo Telegram teachers smoothly shift karte hain, unka pattern saaf hai:
 - **Telegram reach ke liye, app payment aur access ke liye**, donon, ek nahi.
 - **Pay karte hi access, lapse hote hi expiry**, sab automatic.
 - **Login-gated content**, taaki ek member ka access leak na ho.
-- **Marketplace listing on**, ek extra darwaze ki tarah, guarantee nahi.
+- Demo ka link apne channels par share karein.
 
 Aapko apna business kal nahi badalna, aaj shuru ho sakta hai. Mobile lijiye, studio.allcoaching.in par jaayein, kuch clicks me apna branded studio set ho jaayega, aur pehla automated paid batch isi hafte chal sakta hai, bina ek bhi screenshot dekhe.
 
@@ -191,9 +191,9 @@ Payments straight into your own Razorpay
 
 Settlement model jaha student ka payment seedha educator ke apne Razorpay me aata hai (monthly plans par 100%, yearly Starter par 90%). Manual UPI ke ulta, jisme educator khud track karta hai ki kisne diya, yaha cash-flow automatic aur educator ke saath rehta hai.
 
-Marketplace Discovery
+Own-Brand Discovery
 
-AllCoaching ka marketplace app jaha students exam, subject ya language search karke educators ko dhoondh sakte hain, **educator ke Telegram member base par dependency kam karta hai** aur naye students tak pahunchne ka ek extra raasta deta hai, guarantee nahi.
+Apni academy website ke course pages, jo exam, subject ya language ke Google search me dikh sakte hain, **educator ke Telegram member base par dependency kam karte hain** aur naye students tak pahunchne ka ek extra raasta dete hain, guarantee nahi.
 
 ## Frequently asked questions
 
@@ -227,7 +227,7 @@ AllCoaching par branded paid app Rs 3,999/mahina (0% commission) ya Rs 6,999/yea
 
 **Telegram members ko app par kaise laaye?**
 
-Teen levers se: har Telegram post, pinned message aur announcement me ek single clear CTA; existing paying members ke liye ek launch offer (early-bird ya bonus) taaki woh aasaani se shift ho jaayein; aur app par woh structure aur value jo Telegram de hi nahi sakta, jaise organized course, live classes, test series with ranks. Plus AllCoaching ka marketplace listing un students tak pahunchne ka ek extra raasta hai jo aapke Telegram member nahi the (guarantee nahi).
+Teen levers se: har Telegram post, pinned message aur announcement me ek single clear CTA; existing paying members ke liye ek launch offer (early-bird ya bonus) taaki woh aasaani se shift ho jaayein; aur app par woh structure aur value jo Telegram de hi nahi sakta, jaise organized course, live classes, test series with ranks. Plus Google search par aapki website un students tak pahunchne ka ek extra raasta hai jo aapke Telegram member nahi the (guarantee nahi).
 
 **Kya AllCoaching par payments straight into your own Razorpay aur apni branding milti hai?**
 

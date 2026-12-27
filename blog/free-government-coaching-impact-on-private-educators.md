@@ -134,7 +134,7 @@ Students on a course: progress, live classes attended, last active and amount pa
 
 Telling such a teacher to "improve quality" does not help when quality was never the problem. Many capable educators are excellent and unknown, and some have paid for a personal app that sits unfound. **The app was never the missing piece; the route to it was** — the failure mode diagnosed in [why your coaching app is not getting students](https://allcoaching.in/blog/why-coaching-app-not-getting-students).
 
-[AllCoaching](https://studio.allcoaching.in/) gives you an academy you own, with the tools to market it, rather than another isolated app: a branded studio and app under your name, plus a marketplace listing as an extra place to be seen. Being found still comes mainly from YouTube, WhatsApp, search and referrals. **Plans start at ₹3,999 a month with 0% commission, or ₹6,999 a year plus a 10% fee per sale on yearly Starter, with no setup fee** (prices plus GST).
+[AllCoaching](https://studio.allcoaching.in/) gives you an academy you own, with the tools to market it, rather than another isolated app: a branded studio and app under your name. Being found still comes mainly from YouTube, WhatsApp, search and referrals. **Plans start at ₹3,999 a month with 0% commission, or ₹6,999 a year plus a 10% fee per sale on yearly Starter, with no setup fee** (prices plus GST).
 
 To be straightforward about the boundary: AllCoaching is infrastructure for educators who charge for their teaching, and a free public initiative serves students who cannot pay. **Those are different needs and we are not competing with the government's stated goal.** The relevant point for an educator is narrower and more practical — in a market where content is abundant and free, the scarce assets are trust, attention and discoverability, and a platform can only help with the last of those, never supply it.
 
@@ -210,13 +210,13 @@ The process by which a product becomes indistinguishable across providers and co
 
 Discovery
 
-The mechanism by which a student who does not already know an educator comes to find them. It comes from search, referral, YouTube or a marketplace listing, and it is **the binding constraint for most capable independent educators** — distinct from teaching quality, which they usually already have.
+The mechanism by which a student who does not already know an educator comes to find them. It comes from search, referral or YouTube, and it is **the binding constraint for most capable independent educators** — distinct from teaching quality, which they usually already have.
 
 SWAYAM
 
 A Government of India online platform hosting free courses from school through higher education. It is one of several long-standing free public education offerings, alongside DIKSHA and NCERT material, **whose existence explains why free supply alone has not displaced paid coaching**.
 
-Educator Marketplace
+Academy Platform
 
 A shared platform where many independent educators are individually discoverable by students, as distinct from a single institution employing teachers or an isolated personal app with no inbound student traffic. On AllCoaching it is **an extra place to be seen, not a guaranteed source of students**.
 
@@ -260,7 +260,7 @@ Audit how much of your offering is pure information rather than accountability, 
 
 **Does AllCoaching compete with the government's free coaching?**
 
-No, and it would be dishonest to frame it that way. AllCoaching is infrastructure for independent educators who charge for their teaching — a branded studio with a marketplace listing as an extra, from ₹3,999 a month or ₹6,999 a year, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter. A public free-coaching initiative serves students who cannot pay, which is a different need. The two can coexist, and a larger population comfortable learning online has historically expanded rather than shrunk the paid market.
+No, and it would be dishonest to frame it that way. AllCoaching is infrastructure for independent educators who charge for their teaching — a branded studio, from ₹3,999 a month or ₹6,999 a year, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter. A public free-coaching initiative serves students who cannot pay, which is a different need. The two can coexist, and a larger population comfortable learning online has historically expanded rather than shrunk the paid market.
 
 **Is this article an official description of the government scheme?**
 

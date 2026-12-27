@@ -23,7 +23,7 @@ Starter yearly Rs 6,999 + har sale par 10% se shuru hai (GST alag, 7 din free tr
 - **Sirf lectures se aage badhein.** NEET aspirants test series aur PYQ ke liye pay karte hain; auto-evaluated tests with ranks aksar consistent revenue laate hain.
 - **App par payment event hi access event hai.** Student pay karta hai to access turant milta hai, lapse hote hi expire, koi manual collection nahi.
 - **Owned app par aap yearly Starter par 90% aur monthly plans par 100% revenue rakhte hain.** AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%.
-- **Naye NEET aspirants aapke apne channels se aate hain.** YouTube, Instagram, WhatsApp aur referrals asli kaam karte hain; AllCoaching marketplace listing sirf ek extra hai, guarantee nahi.
+- **Naye NEET aspirants aapke apne channels se aate hain.** YouTube, Instagram, WhatsApp aur referrals asli kaam karte hain; students ki guarantee nahi.
 
 ## Asli rukawat Biology nahi, structure aur distribution hai.
 
@@ -67,9 +67,9 @@ Haan. **Aapko sirf ek subject ki strong command aur ek structured app chahiye**;
 
 ## YouTube, apna app, ya marketplace.
 
-Sabse bada decision yeh hai ki aapki NEET coaching kahan "rahe". Teen common raste hain, aur har ek ka apna trade-off hai. **YouTube** reach deta hai par paid structure aur ownership nahi, students rented hain aur access control nahi hota. Apna custom app agency se banwana ownership deta hai par kaafi kharcha, mahino ka time aur maintenance maangta hai. AllCoaching aapko ek owned branded app aur academy deta hai, marketplace listing sirf extra ke roop me, monthly Rs 3,999 (0% commission) ya yearly Rs 6,999 + 10% se.
+Sabse bada decision yeh hai ki aapki NEET coaching kahan "rahe". Teen common raste hain, aur har ek ka apna trade-off hai. **YouTube** reach deta hai par paid structure aur ownership nahi, students rented hain aur access control nahi hota. Apna custom app agency se banwana ownership deta hai par kaafi kharcha, mahino ka time aur maintenance maangta hai. AllCoaching aapko ek owned branded app aur academy deta hai, monthly Rs 3,999 (0% commission) ya yearly Rs 6,999 + 10% se.
 
-NEET teacher ke liye yeh distinction khaas hai kyunki aspirants exam-specific search karte hain ("NEET Biology online"), isliye usi search ke hisaab se YouTube par free content aur saaf course pages banana kaam aata hai; marketplace listing sirf ek extra hai. Iski honest tasveer [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) wali guide me hai, aur agar aap bina coding ke shuru karna chahte hain to [bina coding ke online coaching academy](https://allcoaching.in/blog/online-coaching-academy-without-coding) banane ka tareeqa bhi dekhein.
+NEET teacher ke liye yeh distinction khaas hai kyunki aspirants exam-specific search karte hain ("NEET Biology online"), isliye usi search ke hisaab se YouTube par free content aur saaf course pages banana kaam aata hai. Agar aap bina coding ke shuru karna chahte hain to [bina coding ke online coaching academy](https://allcoaching.in/blog/online-coaching-academy-without-coding) banane ka tareeqa dekhein.
 
 Question Often Asked
 
@@ -86,7 +86,7 @@ Yeh woh exact sequence hai jo ek NEET teacher ko ghar se ek live, paid online co
 3. **Content ko ek structured course me banayein** Syllabus ke hisaab se chapters, recorded lectures, NCERT-based notes aur topic-wise content ko ek proper course/batch me organize karein, taaki student ko ek clear path mile, bikhre videos nahi.
 4. **Test series aur PYQ add karein** Topic-wise tests, full mock tests aur PYQ sets banayein with auto-evaluation aur ranks, taaki aapka offering sirf lectures se aage badhe aur consistent revenue laaye.
 5. **Payment gateway on karein, access automate karein** UPI, card aur net-banking checkout on karein. Student pay karta hai to access turant milta hai aur lapse hote hi expire, koi manual collection nahi. Monthly plans par 100%, yearly Starter par 90% revenue educator ko.
-6. **Free demo share karein, pehla batch banayein** Free demo clips aur ek free chapter YouTube, Instagram aur WhatsApp par share karke apna pehla batch banayein; AllCoaching marketplace listing sirf ek extra hai.
+6. **Free demo share karein, pehla batch banayein** Free demo clips aur ek free chapter YouTube, Instagram aur WhatsApp par share karke apna pehla batch banayein.
 
 ## Lectures se aage, test series aur PYQ.
 
@@ -126,7 +126,7 @@ Har naye NEET educator ka sabse bada dar: "App to ban jaayega, par students kaha
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
-AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi aspirant "NEET Biology coaching" ya apne subject ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Yeh ek extra hai, **naye students ki guarantee nahi**. Asli kaam aapke apne channels karte hain: free demo clips, ek free chapter, aur YouTube ya Instagram se app par CTA bhej kar apna pehla batch bana sakte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
+AllCoaching me iska ek supporting answer aapki apni website hai. Aapki academy ke course pages aapke apne domain par hote hain. Jab koi aspirant "NEET Biology coaching" ya apne subject ke liye search karta hai, to Google par aapka course page bhi dikh sakta hai. Yeh ek extra hai, **naye students ki guarantee nahi**. Asli kaam aapke apne channels karte hain: free demo clips, ek free chapter, aur YouTube ya Instagram se app par CTA bhej kar apna pehla batch bana sakte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
 
 ## Shuruaat ka asli answer.
 
@@ -194,9 +194,9 @@ Revenue-Share Model
 
 Pricing model jisme platform educator ki har sale ka ek hissa leta hai. AllCoaching ke yearly plans par plan fee ke saath 10%, 7.5% ya 5% fee per sale hai; monthly plans par 0% commission. AllCoaching par monthly plans par 0% commission hai (educator 100% rakhta hai), aur yearly Starter par 10% fee per sale (educator 90% rakhta hai).
 
-Marketplace Listing
+Your Own Website
 
-AllCoaching ka marketplace app jaha students exam, subject ya language search karke educators ko dhoondh sakte hain. NEET aspirants tak pahunchne ka yeh ek extra channel hai, guarantee nahi.
+Aapke apne course pages, jinhe students exam, subject ya language search karke Google par dhoondh sakte hain. NEET aspirants tak pahunchne ka yeh ek extra channel hai, guarantee nahi.
 
 ## Frequently asked questions
 
@@ -226,7 +226,7 @@ App me payment event hi access event hai. Student UPI ya card se checkout karta 
 
 **Pehle NEET students kaise milenge?**
 
-Do levers se: free demo clips aur ek free chapter jo trust banate hain; aur YouTube, Instagram ya WhatsApp jaise free channels jo app par CTA bhejte hain. Marketplace listing ek extra channel hai jo naye students tak pahunchne me madad kar sakta hai, sirf aapke purane contacts par dependency nahi rehti.
+Do levers se: free demo clips aur ek free chapter jo trust banate hain; aur YouTube, Instagram ya WhatsApp jaise free channels jo app par CTA bhejte hain. Google search ek extra channel hai jo naye students tak pahunchne me madad kar sakta hai, sirf aapke purane contacts par dependency nahi rehti.
 
 **NEET padha kar online kitna kama sakte hain?**
 
@@ -234,7 +234,7 @@ Earning aapke students ki sankhya, course price aur offering par depend karti ha
 
 **Kya mujhe NEET coaching ke liye apna app banwana chahiye ya ready platform use karna chahiye?**
 
-Solo teacher ya chhoti team ke liye ready platform behtar hai. Apna custom app agency se banwane me kaafi kharcha, mahino ka time, aur hosting aur maintenance ka bojh aata hai. Ek ready educator platform par yeh Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%) se milta hai, plus marketplace listing. Custom app sirf tab samajhdaari hai jab aap bohot bade scale aur budget par ho.
+Solo teacher ya chhoti team ke liye ready platform behtar hai. Apna custom app agency se banwane me kaafi kharcha, mahino ka time, aur hosting aur maintenance ka bojh aata hai. Ek ready educator platform par yeh Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%) se milta hai. Custom app sirf tab samajhdaari hai jab aap bohot bade scale aur budget par ho.
 
 **NEET online coaching shuru karne me kitna time lagta hai?**
 

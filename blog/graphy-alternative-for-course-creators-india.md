@@ -110,7 +110,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes and UPI checkout in one studio. Courses can also be discovered on the AllCoaching marketplace app.
+An academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes and UPI checkout in one studio.
 
 Published price
 
@@ -334,7 +334,7 @@ Yes. Exly's Starter plan has no upfront fee and takes a 10% commission, and TagM
 
 **How is AllCoaching different from Graphy?**
 
-AllCoaching includes a website on your own domain and your own white-label Android app (iOS app on Growth and Pro, after 30 days) on every plan, with unlimited live classes and UPI checkout, set up yourself in the studio. Its prices are published in rupees, and courses can also be discovered on the AllCoaching marketplace app.
+AllCoaching includes a website on your own domain and your own white-label Android app (iOS app on Growth and Pro, after 30 days) on every plan, with unlimited live classes and UPI checkout, set up yourself in the studio. Its prices are published in rupees.
 
 **Can I move my courses and students from Graphy without losing them?**
 
@@ -346,7 +346,7 @@ A new educator usually does best with a low fixed cost and a trial, so they can 
 
 **Do Graphy alternatives bring you students?**
 
-Mostly no; finding students stays your job on most platforms. AllCoaching also lists your courses on its marketplace app, which helps discovery, but your own website, YouTube, Instagram and WhatsApp remain the main ways students find you.
+Mostly no; finding students stays your job on most platforms. Your own website, YouTube, Instagram and WhatsApp remain the main ways students find you.
 
 ## Sources
 

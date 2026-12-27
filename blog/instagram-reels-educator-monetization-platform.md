@@ -21,7 +21,7 @@ Start your online academy today. **7 days free.**
 - **The link-in-bio is the handoff** — point it at one clear destination so a viewer who just watched a Reel has exactly one obvious next step into your app.
 - **Capture, do not just reach** — a free lead magnet turns a fleeting viewer into a named student in a system you control, converting rented reach into an owned audience.
 - **Stop selling in DMs** — manual DM-and-UPI selling does not scale and lives inside an app that can shadowban or ban you overnight; an owned app automates checkout, access and records.
-- **Set up the owned platform on a 7-day free trial** — on AllCoaching the branded app and course hosting come in every plan, from ₹3,999 a month or ₹6,999 a year, you keep 90% of sales on yearly Starter or 100% on monthly plans, and a marketplace listing adds one more place to be found.
+- **Set up the owned platform on a 7-day free trial** — on AllCoaching the branded app and course hosting come in every plan, from ₹3,999 a month or ₹6,999 a year, you keep 90% of sales on yearly Starter or 100% on monthly plans, and your own website adds one more place to be found.
 
 ## The reframe: Instagram is not the platform.
 
@@ -79,7 +79,7 @@ One app for the student: buy the course, join the live class and read the notes.
 | Discovery to non-followers | ✓ | Listing (extra) | Reels reach; a listing is only an extra |
 | Survives an account ban | ✕ | ✓ | Your asset must outlive the feed |
 
-The owned app does not replace Reels for reach. It can add a small extra alongside them — **a marketplace listing, where students browsing your subject may come across your studio** — but your income still depends on your own posting, so build a steady habit rather than chasing virality. Why a listing helps but never replaces your own reach is explained in [how the AllCoaching marketplace listing fits in](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+The owned app does not replace Reels for reach. It can add a small extra alongside them — **your own website, where students searching your subject may come across your studio** — but your income still depends on your own posting, so build a steady habit rather than chasing virality. Why your own website helps but never replaces your own reach is explained in [the AllCoaching](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app)student discovery guide.
 
 ## The Reels-to-sale funnel.
 
@@ -219,9 +219,9 @@ If your audience lives only on Instagram, yes — a ban or a quiet shadowban can
 
 On AllCoaching a branded app and course hosting start at ₹3,999 a month or ₹6,999 a year — no setup fee. The platform cost is the plan price, with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the educator keeps 90% or 100% of what Reels viewers pay. That removes the usual reason educators delay leaving Instagram for an owned platform.
 
-**How do Reels and a marketplace listing work together?**
+**How do Reels and your own website work together?**
 
-Reels bring followers to your app through your own effort; a marketplace listing is a small extra place where students browsing your subject may come across you, never a guaranteed source of buyers. Most sales will still come from your Reels, link in bio and WhatsApp follow-up. Owning the app is what lets every route feed the same student list.
+Reels bring followers to your app through your own effort; your own website is a small extra place where students searching your subject may come across you, never a guaranteed source of buyers. Most sales will still come from your Reels, link in bio and WhatsApp follow-up. Owning the app is what lets every route feed the same student list.
 
 ## Sources
 

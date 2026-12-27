@@ -177,7 +177,7 @@ faq:
 - q: Which course selling app costs the least to start?
   a: On published prices, Exly Starter and TagMango Basic have no upfront fee and take 10% of each sale, so they cost least before your first sale. AllCoaching starts with a 7-day free trial with no card, then 0% commission on every monthly plan from ₹3,999 a month, or ₹6,999 a year plus 10% of sales on yearly Starter.
 - q: Which course selling app brings me students?
-  a: Mostly you bring your own students, whichever app you choose. Udemy has its own global learner base, and AllCoaching lists your courses on its marketplace app as an extra, but YouTube, Instagram, WhatsApp and search stay the main channels.
+  a: Mostly you bring your own students, whichever app you choose. Udemy has its own global learner base; with AllCoaching, YouTube, Instagram, WhatsApp and search stay the main channels.
 - q: Should I use Udemy as an Indian educator?
   a: Use it as one channel next to your own academy, not instead of it. Udemy's instructor revenue-share page could not be retrieved on 24 Oct 2026, so check the current share on Udemy's own site.
 - q: Are Kajabi, Teachable and Thinkific worth it for Indian educators?
@@ -291,7 +291,7 @@ faq:
       <div class="v3-q">
         <p class="l">Question educators ask</p>
         <h3>Which course selling app brings me students?</h3>
-        <p>Mostly, you bring your own students from YouTube, Instagram, WhatsApp and search, whichever app you choose. Udemy has its own global learner base. AllCoaching also lists your courses on the AllCoaching marketplace app, which helps discovery, but your own channels remain the main way students find you.</p>
+        <p>Mostly, you bring your own students from YouTube, Instagram, WhatsApp and search, whichever app you choose. Udemy has its own global learner base. Your own channels remain the main way students find you.</p>
       </div>
     </section>
 
@@ -358,7 +358,7 @@ faq:
       <h2>Frequently asked questions</h2>
       <details open><summary>What is the best course selling app in India in 2026?</summary><p>It depends on what you sell. We do not rank our own platform, but AllCoaching fits educators who want their own website and app built themselves, with 0% commission on every monthly plan; Learnyst suits test series, Exly suits selling with nothing upfront, Edmingle suits training businesses with branches and Classplus suits institutes that want one flat yearly price.</p></details>
       <details open><summary>Which course selling app costs the least to start?</summary><p>On published prices, Exly Starter and TagMango Basic have no upfront fee and take 10% of each sale, so they cost least before your first sale. AllCoaching starts with a 7-day free trial with no card, then 0% commission on every monthly plan from ₹3,999 a month, or ₹6,999 a year plus 10% of sales on yearly Starter.</p></details>
-      <details open><summary>Which course selling app brings me students?</summary><p>Mostly you bring your own students, whichever app you choose. Udemy has its own global learner base, and AllCoaching lists your courses on its marketplace app as an extra, but YouTube, Instagram, WhatsApp and search stay the main channels.</p></details>
+      <details open><summary>Which course selling app brings me students?</summary><p>Mostly you bring your own students, whichever app you choose. Udemy has its own global learner base; with AllCoaching, YouTube, Instagram, WhatsApp and search stay the main channels.</p></details>
       <details open><summary>Should I use Udemy as an Indian educator?</summary><p>Use it as one channel next to your own academy, not instead of it. Udemy's instructor revenue-share page could not be retrieved on 24 Oct 2026, so check the current share on Udemy's own site.</p></details>
       <details open><summary>Are Kajabi, Teachable and Thinkific worth it for Indian educators?</summary><p>They suit educators selling mainly abroad. They are priced in US dollars: Teachable from $29, Thinkific from $82 and Kajabi from $143 a month billed annually, before Indian GST.</p></details>
       <details open><summary>Which course selling app is best for a small coaching institute?</summary><p>Look for separate teacher logins, batches and your own brand. AllCoaching includes these with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales; Classplus lists one flat ₹29,999 a year; Edmingle suits larger training businesses.</p></details>

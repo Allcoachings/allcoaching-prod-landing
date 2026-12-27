@@ -220,7 +220,7 @@ Question educators ask
 
 ### Is a marketplace app the answer to app fatigue?
 
-It can help a little with discovery, because a student who already has one app can browse many teachers. AllCoaching courses can also be discovered on the AllCoaching app. But students still decide based on a teacher they trust, and most of your students will come from your own YouTube, Instagram and WhatsApp. Build your own academy as the base; treat any marketplace listing as a bonus.
+It can help a little with discovery, because a student who already has one app can browse many teachers. But students still decide based on a teacher they trust, and most of your students will come from your own YouTube, Instagram and WhatsApp. Build your own academy as the base; treat any marketplace listing as a bonus.
 
 For the full launch plan, from course outline to first paid batch, continue with [how to start an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps).
 

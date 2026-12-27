@@ -69,7 +69,7 @@ Structural point yeh hai: **aapka kharcha published hai — yearly plan par chho
 
 AllCoaching ka model, bina kisi adornment ke: **published plan price, do tareeke.** Monthly plans (₹3,999, ₹5,999 ya ₹7,999 mahina) par 0% commission — har sale ka 100% aapka, koi lock-in nahi. Ya yearly plans (₹6,999, ₹12,999 ya ₹24,999 saal) jisme har sale par 10%, 7.5% ya 5% fee lagti hai. Saare prices GST ke bina hain, aur shuru me 7 din ka free trial hai, card ki zaroorat nahi. Aapka branded test-series app — sectional tests, full mocks, PYQ bank, detailed solutions, UPI checkout, student CRM — har plan me included hai, saath me apna custom domain, koi setup fee nahi. Live classes YouTube Live ya Zoom par unlimited hain; built-in live classroom ke har plan me monthly ghante hain.
 
-Do cheezein hamesha aapke side rehti hain. **Ownership:** aapke questions, aapke solutions, aapke students ka data aapka hi rehta hai — platform sirf engine deta hai, kabhi craft par claim nahi karta. **Discovery:** jo students aapko YouTube, search ya marketplace listing se dhoondhte hain, woh aapke naam se aapko jaante hain, aggregator ke naam se nahi. Pehla batch build karne ka cold-start method [pehle 500 students laane ke guide](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) me hai.
+Do cheezein hamesha aapke side rehti hain. **Ownership:** aapke questions, aapke solutions, aapke students ka data aapka hi rehta hai — platform sirf engine deta hai, kabhi craft par claim nahi karta. **Discovery:** jo students aapko YouTube, search ya referrals se dhoondhte hain, woh aapke naam se aapko jaante hain, aggregator ke naam se nahi. Pehla batch build karne ka cold-start method [pehle 500 students laane ke guide](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) me hai.
 
 Question Often Asked
 
@@ -151,9 +151,9 @@ Branded Test Series
 
 Ek test series jo educator ke apne naam aur brand ke saath bikti hai, na ki kisi aggregator ya marketplace ke naam se — **student seedha educator ko trust karta hai.**
 
-Marketplace Listing
+Your Own Website
 
-AllCoaching marketplace app par aapki test series ki optional listing, **aapke apne naam se; yeh ek extra hai, students ki guarantee nahi.**
+Aapki apni website par aapki test series ka page, **aapke apne naam se; yeh students ki guarantee nahi.**
 
 Keep-Rate
 
@@ -163,7 +163,7 @@ Har sale me se educator ka hissa platform fee ke baad. **AllCoaching par yeh mon
 
 **Apni coaching ka NEET ya JEE test series app kaise banaye bina commission ke?**
 
-AllCoaching par aap apna branded studio banate hain, sectional tests aur full-length mocks with All India rank banate hain, PYQ bank aur detailed solutions add karte hain, UPI checkout on karte hain, aur marketplace listing on karte hain — sab Rs 3,999/mahina ya Rs 6,999/saal se. Yeh 'bina commission ke' hai kyunki koi aggregator aapki test series revenue-share par bech nahi raha; monthly plans par 0% commission hai aur yearly Starter par 10% fee per sale, aap 90–100% rakhte hain.
+AllCoaching par aap apna branded studio banate hain, sectional tests aur full-length mocks with All India rank banate hain, PYQ bank aur detailed solutions add karte hain, aur UPI checkout on karte hain — sab Rs 3,999/mahina ya Rs 6,999/saal se. Yeh 'bina commission ke' hai kyunki koi aggregator aapki test series revenue-share par bech nahi raha; monthly plans par 0% commission hai aur yearly Starter par 10% fee per sale, aap 90–100% rakhte hain.
 
 **Test series aggregator apps kitna commission lete hain?**
 
@@ -187,7 +187,7 @@ Rs 3,999/mahina (monthly Starter, 0% commission) ya Rs 6,999/saal (yearly Starte
 
 **NEET/JEE test series ke liye students kaise milte hain?**
 
-Students aapke apne channels se aate hain — YouTube par solved PYQs, Telegram aur WhatsApp groups, aur purane students ke referrals; AllCoaching marketplace app par listing sirf ek extra hai, guarantee nahi. Ek free sectional test proof ki tarah kaam karta hai: student pehle aapke solutions ki quality dekhta hai, phir full series ke liye pay karta hai.
+Students aapke apne channels se aate hain — YouTube par solved PYQs, Telegram aur WhatsApp groups, aur purane students ke referrals; students ki guarantee nahi. Ek free sectional test proof ki tarah kaam karta hai: student pehle aapke solutions ki quality dekhta hai, phir full series ke liye pay karta hai.
 
 **Kya main sirf test series bech sakta hu, live classes ke bina?**
 

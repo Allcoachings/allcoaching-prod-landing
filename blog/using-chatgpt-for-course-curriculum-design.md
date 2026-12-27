@@ -23,7 +23,7 @@ This guide covers the **six AI tools Indian educators use in 2026**, a curriculu
 - **The 5-step curriculum workflow** — Claude defines learning outcomes → ChatGPT generates outline and quizzes → Perplexity verifies citation-grade facts → NotebookLM synthesises private syllabus PDFs → AllCoaching publishes and distributes.
 - **Hallucination is the single largest risk** in AI-assisted curriculum design — LLMs generate fluent, confident, factually-wrong content that mid-confidence reviewers miss. The 5-point verification checklist is the structural mitigation, not an optional polish step.
 - **Saved drafting time should go into checking** — educators using the AI-curriculum workflow can publish more courses a year than on manual workflows, without sacrificing factual quality, because the saved time gets reinvested into verification and pedagogical refinement.
-- **The publish-and-grow layer matters as much as the design layer** — AllCoaching puts the finished course on your own academy, with a marketplace listing as an extra, so design, selling and delivery sit in one educator login.
+- **The publish-and-grow layer matters as much as the design layer** — AllCoaching puts the finished course on your own academy, so design, selling and delivery sit in one educator login.
 
 ## Why AI changed curriculum design in 2026.
 
@@ -62,7 +62,7 @@ This is the full workflow most efficient educators converge on. Each step uses t
 2. **Step 2: ChatGPT: expand into module structure** Hand the outcomes to ChatGPT. Ask it to expand each outcome into a module with topics, subtopics, time estimates, and prerequisites. **Output a complete course-level structural map in under an hour.**
 3. **Step 3: Perplexity: fact-check and source-ground** For every numerical claim, formula, date, or exam-pattern detail in the draft, run a Perplexity query. **Save the cited source for every check.** This is the single highest-leverage step — it is where AI hallucinations are caught before students see them.
 4. **Step 4: NotebookLM: combine your own sources** Upload your existing notes, the official syllabus PDF, previous-year papers, and your textbook references into NotebookLM. Ask it to **generate a unified curriculum draft using only your sources** — this eliminates hallucination risk because the model is grounded to documents you trust.
-5. **Step 5: AllCoaching: distribute the finished course** Upload the verified curriculum to your own AllCoaching academy, and share it on YouTube, WhatsApp and your other channels; it can also appear in the marketplace app as an extra. **You designed it with AI. Finding students is still your work.**
+5. **Step 5: AllCoaching: distribute the finished course** Upload the verified curriculum to your own AllCoaching academy, and share it on YouTube, WhatsApp and your other channels. **You designed it with AI. Finding students is still your work.**
 
 ## What AI gets wrong — 5-point verification.
 
@@ -110,7 +110,7 @@ Design curriculum manually over 40 hours → upload to personal app → spend �
 
 #### New AI workflow (2026)
 
-Design curriculum with AI in a few hours → publish on your own AllCoaching academy, also listed on the marketplace → students searching your exam and subject can find it → grow with your own channels, reviews and, if you choose, ads. The drafting end of the workflow is AI-accelerated; finding students still takes work.
+Design curriculum with AI in a few hours → publish on your own AllCoaching academy → students searching your exam and subject can find it → grow with your own channels, reviews and, if you choose, ads. The drafting end of the workflow is AI-accelerated; finding students still takes work.
 
 Build your own academy. Try it free for 7 days.
 

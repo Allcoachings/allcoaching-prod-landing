@@ -77,7 +77,7 @@ Courses in the studio: each card shows its status, students, revenue and price. 
 3. **Let each teacher own their batches** Assign each teacher their own courses, batches, recorded lessons and test series. Roles apply to the whole studio, so agree who edits what; the institute keeps one branded student experience.
 4. **Set prices and take payments** Set course and batch prices and collect fees through UPI and card checkout. Payments go straight into the institute's own Razorpay.
 5. **Keep up to 100%, settle teacher payments yourself** On a monthly plan the institute keeps 100% of each sale; on a yearly plan, 90–95%. How the institute pays its teachers is its own internal arrangement.
-6. **Switch on your marketplace listing** Turn on the AllCoaching marketplace listing so students browsing by exam, subject or language can find your courses — an extra channel alongside the institute's own marketing.
+6. **Share your course pages** Publish clear course pages so students searching by exam, subject or language can find your courses — an extra channel alongside the institute's own marketing.
 
 Here is how teachers are added in the AllCoaching studio:
 
@@ -99,18 +99,18 @@ Often, yes. **On a yearly plan the fee per sale applies only when students pay**
 
 ## Discovery, per teacher, not just the institute.
 
-Pricing decides what an institute keeps; discovery decides whether there is anything to keep. On a standalone app, individual teachers stay invisible behind the brand. With **course pages per teacher and a marketplace listing, students can find the course for the exact exam, subject or language they need** — a strong physics teacher and a strong history teacher are each found by the aspirants looking for them.
+Pricing decides what an institute keeps; discovery decides whether there is anything to keep. On a standalone app, individual teachers stay invisible behind the brand. With **course pages per teacher, students can find the course for the exact exam, subject or language they need** — a strong physics teacher and a strong history teacher are each found by the aspirants looking for them.
 
-An institute that depends only on its own ad budget caps its growth at what it can spend. Adding search-friendly course pages, teacher-led YouTube content and a marketplace listing gives it more routes to students — none of them guaranteed, all of them building over time. The broader argument is in [how the AllCoaching marketplace listing fits in](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+An institute that depends only on its own ad budget caps its growth at what it can spend. Adding search-friendly course pages, teacher-led YouTube content and referrals gives it more routes to students — none of them guaranteed, all of them building over time. The broader argument is in [how student discovery fits in](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
 
 ## The verdict.
 
-So what is the best multi-teacher coaching platform on revenue share? **It is the one whose cost tracks your sales rather than your headcount** — on AllCoaching, a monthly plan at 0% commission or a yearly plan with a fee per sale, team seats included by plan, and a marketplace listing as an extra. The feature lists look similar across platforms; the economics do not.
+So what is the best multi-teacher coaching platform on revenue share? **It is the one whose cost tracks your sales rather than your headcount** — on AllCoaching, a monthly plan at 0% commission or a yearly plan with a fee per sale, and team seats included by plan. The feature lists look similar across platforms; the economics do not.
 
 - **Pay on sales, not per seat** — choose monthly 0% or yearly fee-per-sale by your sales level.
 - **Count your seats** — 3, 5 or 7 on Starter, Growth and Pro, yearly or monthly; move up a plan as the faculty grows, and ask AllCoaching first above 7.
 - **Keep faculty economics in-house** — payments go into the institute's own Razorpay; the institute pays teachers on its own terms.
-- **Build discovery per teacher** — course pages, teacher content and a marketplace listing.
+- **Build discovery per teacher** — course pages, teacher content and referrals.
 
 You can start today. Set up your branded studio on studio.allcoaching.in with a 7-day free trial, add your teachers under one institute brand, and choose the plan that fits your sales — from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale.
 
@@ -167,9 +167,9 @@ Payments straight into your own Razorpay
 
 A model where each student payment goes straight into the institute's own Razorpay account, rather than being paid out by the platform on a monthly cycle. **It keeps cash flow with the institute as fees are collected across all teachers.**
 
-Marketplace Discovery
+Own-Brand Discovery
 
-AllCoaching's marketplace listing, where students browse by exam, subject or language and can find an institute's courses. **An extra channel alongside the institute's own marketing, not a promise of students.**
+Course pages with SEO, where students searching by exam, subject or language can find an institute's courses. **An extra channel alongside the institute's own marketing, not a promise of students.**
 
 ## Frequently asked questions
 
@@ -207,7 +207,7 @@ Within your plan's seats (3, 5 or 7 on Starter, Growth and Pro, yearly or monthl
 
 **Can students discover individual teachers, or only the institute?**
 
-Both. Course pages by teacher and the AllCoaching marketplace listing let students browsing by exam, subject or language find a specific teacher's course, not just the institute name. It is an extra route to students, not a promise of sales, and is especially useful when different teachers cover different exams.
+Both. Course pages by teacher let students searching by exam, subject or language find a specific teacher's course, not just the institute name. It is an extra route to students, not a promise of sales, and is especially useful when different teachers cover different exams.
 
 **Do we keep our own branding with multiple teachers?**
 

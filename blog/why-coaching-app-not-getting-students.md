@@ -14,7 +14,7 @@ Start your online academy today. **7 days free.**
 
 Your coaching app is not getting new students because a personal app has no traffic of its own: it holds the students you send it, but nothing on the internet sends it strangers. The fix is to bring people from channels you own, YouTube, WhatsApp, Instagram, Google Business Profile and referrals, to a website where they can pay without installing anything first. AllCoaching gives you that website on your own domain alongside your Android app, from ₹6,999 a year + 10% per sale (+ GST).
 
-If what you want is a platform that supplies students, AllCoaching is not it, and no academy software is; our marketplace listing is an extra, not a promise. Here is the real reason, and the fix.
+If what you want is a platform that supplies students, AllCoaching is not it, and no academy software is; SEO on your course pages is an extra, not a promise. Here is the real reason, and the fix.
 
 ## Key takeaways
 
@@ -22,7 +22,7 @@ If what you want is a platform that supplies students, AllCoaching is not it, an
 - **It is not your fault, and not your effort** — better features, more marketing, a lower price and more patience all fail, because none of them adds distribution.
 - **The download wall leaks interest** — every step between hearing your name and reaching your course loses a share of students, so word of mouth rarely converts.
 - **Ads rent reach, they don't build it** — the students stop the moment you stop paying, and still hit the same download wall.
-- **Owned reach plus a no-install checkout is the structural fix** — your own channels (YouTube, WhatsApp, Instagram, Google Business Profile, referrals) find students, and your academy website lets them buy without a download; a marketplace listing is an optional extra.
+- **Owned reach plus a no-install checkout is the structural fix** — your own channels (YouTube, WhatsApp, Instagram, Google Business Profile, referrals) find students, and your academy website lets them buy without a download.
 - **From ₹3,999/mo or ₹6,999/yr on AllCoaching — your own academy on your own domain with your own Android app, 0% commission on monthly plans or a 10% fee per sale on yearly Starter,** keep 90% on yearly Starter or 100% on monthly plans.
 
 ## The one-line diagnosis.
@@ -95,7 +95,7 @@ Paid traffic also hits the same download wall: you pay for the click, and most p
 
 ## What actually brings new students in 2026.
 
-Being findable where students already search, through channels you own, is what actually brings new students. Students search YouTube for your topic, Google and Google Maps for coaching near them, and ask in WhatsApp groups and among friends. This is the fix that adds distribution rather than polishing storage. **A YouTube channel, a Google Business Profile, SEO pages on your own academy site and a referral habit put you in front of those searches, and unlike ads they keep working after you build them**, so reach builds over time instead of resetting to zero each month. A listing on the AllCoaching marketplace app can sit on top as an optional extra that may help some searchers find you; it is not a guarantee of students, as explained in [how the AllCoaching marketplace listing works](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+Being findable where students already search, through channels you own, is what actually brings new students. Students search YouTube for your topic, Google and Google Maps for coaching near them, and ask in WhatsApp groups and among friends. This is the fix that adds distribution rather than polishing storage. **A YouTube channel, a Google Business Profile, SEO pages on your own academy site and a referral habit put you in front of those searches, and unlike ads they keep working after you build them**, so reach builds over time instead of resetting to zero each month. Course pages with SEO on your own website are an extra that may help some searchers find you on Google; they are not a guarantee of students.
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
@@ -109,15 +109,15 @@ Start with search, not reputation: on YouTube or Google the first signal a stude
 
 ## The fix: your own academy, no install needed.
 
-AllCoaching is built to solve the half of this problem a platform can solve: the download wall. You get an academy website on your own domain, where students buy and study in the browser without installing anything, and your own Android app under your name for students who want one — your brand, your students, your content. Finding students stays your job, and your website gives every YouTube video, WhatsApp message and Google listing a page that converts; a listing on the AllCoaching marketplace app is an optional extra on top, not a promise. This is the whole design: not another empty app, but an academy your channels can send students to, argued from the economics side in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
+AllCoaching is built to solve the half of this problem a platform can solve: the download wall. You get an academy website on your own domain, where students buy and study in the browser without installing anything, and your own Android app under your name for students who want one — your brand, your students, your content. Finding students stays your job, and your website gives every YouTube video, WhatsApp message and Google listing a page that converts. This is the whole design: not another empty app, but an academy your channels can send students to, argued from the economics side in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
 
-An empty app that also bills you is a double loss. Moving to your own academy on AllCoaching replaces that bill with one plan that also removes the download wall. Your own domain, courses, tests, notes, student logins and your own Android app are included in every plan; the marketplace listing has no separate charge.
+An empty app that also bills you is a double loss. Moving to your own academy on AllCoaching replaces that bill with one plan that also removes the download wall. Your own domain, courses, tests, notes, student logins and your own Android app are included in every plan.
 
 Question Often Asked
 
 ### What's the catch — how does the platform make money?
 
-From the plan you pick, stated openly. Yearly Starter is ₹6,999 a year plus a 10% fee on paid sales, so part of the platform's income grows only when you sell; monthly plans are a fixed fee from ₹3,999 a month with 0% commission, so you keep 100% of every sale. What does not exist: a separate charge for the marketplace listing, or any claim on your students and content. The marketplace listing is an optional extra that may help some searchers find you; it is not a promise of students or sales.
+From the plan you pick, stated openly. Yearly Starter is ₹6,999 a year plus a 10% fee on paid sales, so part of the platform's income grows only when you sell; monthly plans are a fixed fee from ₹3,999 a month with 0% commission, so you keep 100% of every sale. What does not exist: any claim on your students and content. SEO on your course pages may help some searchers find you; it is not a promise of students or sales.
 
 ## How to fix it without starting over.
 
@@ -128,7 +128,7 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 1. **Diagnose it as a distribution problem** Accept the real cause: your app stores students well but has no traffic of its own, so no new features or patience will make it find strangers.
 2. **Stop paying for an app that brings no one** An empty app that also charges you a monthly or annual fee is a double loss — a single annual plan replaces the monthly bill while you fix discovery.
 3. **Rebuild your academy on your own domain** Set up your own academy website and Android app under your name, so every link you share opens a page students can buy on in the browser, not a download wall.
-4. **Build your own discovery channels** Post on YouTube, set up your Google Business Profile, share in WhatsApp and Instagram and ask current students for referrals, all linking to your academy; add the optional marketplace listing as an extra, not a promise.
+4. **Build your own discovery channels** Post on YouTube, set up your Google Business Profile, share in WhatsApp and Instagram and ask current students for referrals, all linking to your academy.
 5. **Publish a free demo as proof** Release one free class, chapter or mock so a student who discovers you can experience your teaching before paying — the step that converts discovery into enrolment.
 6. **Bring your existing students across** Announce the move on your own channels and migrate your current batch, so you keep the students you have while your channels work on the ones you have not reached yet.
 
@@ -185,9 +185,9 @@ Owned vs Rented Reach
 
 Rented reach (paid ads) stops the moment payment stops; owned reach — a YouTube channel, WhatsApp groups, a Google Business Profile, referrals, SEO pages on your own domain — keeps bringing students without per-click cost. **An educator without owned reach has to rent it forever to stay visible.**
 
-Marketplace Listing
+Your Own Website
 
-An optional listing of an educator's courses on the AllCoaching marketplace app, where some students searching an exam, subject or language may find them — **a supporting extra on top of the educator's own channels, not a guarantee of students.**
+An educator's own academy website with course pages built for SEO, where some students searching an exam, subject or language on Google may find them — **a supporting extra on top of the educator's own channels, not a guarantee of students.**
 
 No-Install Checkout
 
@@ -217,15 +217,15 @@ Ads can bring students to your app, but they do not fix the underlying problem �
 
 **What actually brings new students to a coaching app in 2026?**
 
-Being findable where students already search brings new students — YouTube videos on your subject, a Google Business Profile, SEO pages on your own academy site, WhatsApp groups and referrals from current students. Unlike paid ads, these keep working after you build them. Send that traffic to your own academy website so a student can buy without installing anything, and let a free demo class show your teaching before they pay. A listing on the AllCoaching marketplace app is an optional extra, not a guarantee of students.
+Being findable where students already search brings new students — YouTube videos on your subject, a Google Business Profile, SEO pages on your own academy site, WhatsApp groups and referrals from current students. Unlike paid ads, these keep working after you build them. Send that traffic to your own academy website so a student can buy without installing anything, and let a free demo class show your teaching before they pay. Course pages with SEO are an extra, not a guarantee of students.
 
 **How is a coaching marketplace different from my own coaching app?**
 
-A coaching app is storage; distribution is a separate job. Your own app holds your courses and serves the students you personally bring to it, but it has no audience of its own — it is a shop with no street outside it. A marketplace lists many educators in one place and may help some students find you, but it does not replace your own channels and it does not guarantee students. The model that works keeps ownership with you — your own academy on your own domain, with no install needed to buy — and builds the street yourself through YouTube, Google, WhatsApp and referrals, with a marketplace listing as an optional extra.
+A coaching app is storage; distribution is a separate job. Your own app holds your courses and serves the students you personally bring to it, but it has no audience of its own — it is a shop with no street outside it. A marketplace lists many educators in one place and may help some students find you, but it does not replace your own channels and it does not guarantee students. The model that works keeps ownership with you — your own academy on your own domain, with no install needed to buy — and builds the street yourself through YouTube, Google, WhatsApp and referrals.
 
 **Will I have to give up my own brand if I move to a platform like AllCoaching?**
 
-No — on AllCoaching you keep your own academy, your own domain and app, your name, your students and your content; an optional marketplace listing sits on top rather than replacing your identity. Students reach you by name and enrol under your brand, and the relationship stays yours. This is the difference between renting an audience on a big platform that owns the student, and owning your brand while your own channels bring new students to it.
+No — on AllCoaching you keep your own academy, your own domain and app, your name, your students and your content. Students reach you by name and enrol under your brand, and the relationship stays yours. This is the difference between renting an audience on a big platform that owns the student, and owning your brand while your own channels bring new students to it.
 
 **What does it cost to move my coaching to a platform like AllCoaching?**
 

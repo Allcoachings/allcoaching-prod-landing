@@ -23,7 +23,7 @@ It costs ₹6,999 a year plus 10% per sale while sales are under about ₹20,000
 - **Illustrative estimate: a white-label personal app can cost ₹25,000–₹1.5 lakh per year** recurring, plus ₹6–18 lakh in self-funded marketing. Buys a branded container but not the conversion infrastructure or audience.
 - **Subscriber-to-paid conversion depends on trust, not on the app** — sample lessons, clear refunds, familiar payment methods and real reviews matter more than audience size or app polish.
 - **The hybrid playbook suits most YouTube teaching creators** — keep YouTube as the free top-of-funnel discovery engine, move structured paid offerings into a branded academy you own, bridge with consistent CTAs.
-- **AllCoaching gives you your own app without the build** — 7-day free trial, then from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, with your own branded app, website and a marketplace listing as an extra.
+- **AllCoaching gives you your own app without the build** — 7-day free trial, then from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, with your own branded app and website.
 
 ## Why YouTube Pays Teaching Channels Pennies for Pedagogical Gold
 
@@ -98,7 +98,7 @@ This is not inherently bad. Shared infrastructure can be more reliable than a so
 The trap is in what they leave to you:
 
 - **Discovery is still your problem.** The white-label provider gives you a container; it does not give you traffic. Every install must come from your YouTube audience, your social channels, or your ad spend. Across hundreds of other white-label educators on the same underlying platform, none of them lend you any audience either.
-- **Conversion is still your problem.** The same trust gap that YouTube subscribers face when crossing to a paid product persists inside the white-label app — your name on the door does not, by itself, produce the trust signals (ratings, reviews from other educators' students, marketplace validation) that close paid-conversion friction.
+- **Conversion is still your problem.** The same trust gap that YouTube subscribers face when crossing to a paid product persists inside the white-label app — your name on the door does not, by itself, produce the trust signals (ratings and reviews from other educators' students) that close paid-conversion friction.
 - **Marketing is still your problem.** The budget a custom build needed to get installs does not disappear; it just points at a cheaper container.
 
 > "White-label apps solve the build problem. They do not solve the conversion problem. For a YouTube creator whose actual bottleneck is converting subscribers into paid students, renting a cheaper container does not unblock the bottleneck — it just lowers the cost of being stuck in the same place."
@@ -119,7 +119,7 @@ For a YouTube creator monetizing for the first time, this path changes three thi
 
 - **Capital risk.** Instead of fronting lakhs to find out whether your audience will pay, you start with a 7-day free trial and then a plan from ₹3,999 a month at 0% commission (or ₹6,999 a year plus a 10% fee per sale).
 - **Time to launch.** Your academy can be live the same week, so you can test a first paid offer while the audience is warm.
-- **One extra channel.** Every plan also lists your courses in the AllCoaching student app, where students browse by exam, subject and language — an extra route to students beyond YouTube, not a promise of sales.
+- **One extra channel.** Every plan also gives each course its own page that Google can show — another route to students beyond YouTube, not a promise of sales.
 
 ## The Conversion Problem No Container Alone Can Solve
 
@@ -141,7 +141,7 @@ Yes — and you should. Start with your first batch: ask every student for hones
 
 ## How AllCoaching Fits a YouTube Educator
 
-AllCoaching is an LMS you build yourself — your own academy and app, ready-made — with a marketplace listing as a supporting extra.
+AllCoaching is an LMS you build yourself — your own academy and app, ready-made.
 
 Your Own App
 
@@ -157,9 +157,9 @@ YouTube subscribers are heterogeneous: some pay for full courses, some for chapt
 
 Reach Beyond Your Audience
 
-### A Marketplace Listing as an Extra
+### Course Pages Google Can Find
 
-Your courses are also listed in the AllCoaching student app, where students browse by exam category, subject and language. It can bring students who have never seen your channel; it is a supporting channel, not a promise of sales.
+Each course gets its own page on your website, ready for Google. It can bring students who have never seen your channel; it is a supporting channel, not a promise of sales.
 
 Published Pricing
 
@@ -178,7 +178,7 @@ In the student app: the timed test, the result with rank and percentile, and the
 1. **Top of Funnel. Keep YouTube Free, Audience-Building, Pedagogically Generous** YouTube is unrivalled for discovery — search, recommendations and reach all work in your favour while the content is free. **Do not paywall or gate YouTube videos, and do not push paid content inside the watch experience.** Use YouTube to build the audience and show how you teach.
 2. **Structured Paid Layer. Move Structured Paid Offerings to Your Academy** Full courses, test series, mock test bundles, chapter-wise PDF revision packs, MCQ banks, live doubt sessions, weekend masterclasses, exam-day strategy intensives — these belong on AllCoaching, not on YouTube. **Structured paid offerings convert best inside an academy built for paid learning** — with UPI checkout, a clear refund policy, reviews and course progress — none of which YouTube offers.
 3. **Funnel Bridge. Bridge YouTube to AllCoaching with Clean, Consistent Calls-to-Action** Pinned comment with your academy link. End-screen card pointing to the paid offering. Video description with structured CTAs. Community tab posts featuring new courses, test series, and mock test releases. YouTube Shorts that highlight student outcomes from your paid courses. **The bridge is the part most creators under-engineer** — and it is the part that determines whether your top-of-funnel reach becomes paid revenue or just stays free entertainment for ad-revenue pennies.
-4. **An Extra Route. Add a Marketplace Listing as an Extra** Your courses are also listed in the AllCoaching student app, where students search by subject and exam category — some of whom never saw your channel. **It is reach you do not pay extra for**, though how much it adds varies by subject and is never guaranteed.
+4. **An Extra Route. Add Course Pages Google Can Find** Your course pages are built with SEO, so students who search by subject and exam category can find them — some of whom never saw your channel. **It is reach you do not pay extra for**, though how much it adds varies by subject and is never guaranteed.
 5. **Outcome Loop. Use Student Outcomes to Feed Back into YouTube Content** Real student outcomes — selection in NEET, JEE, UPSC, SSC, banking exams; score improvements; topper testimonials — become the most powerful YouTube content you can produce. Outcome videos attract exactly the subscriber who is ready to buy.
 
 > "YouTube is the best free reach engine a teacher has. An academy you own is where that reach becomes income. Pair them correctly and reach feeds sales, outcomes feed new videos, and the system improves with every cycle."
@@ -196,7 +196,7 @@ Here is the structured comparison to review before committing to a monetization 
 | Upfront capital | ₹5–25 lakh | ₹25K–₹1.5L/yr | 7-day free trial, then from ₹3,999/mo or ₹6,999/yr |
 | Fee on your sales | None (you pay costs) | Varies by provider | 0% monthly; 10%, 7.5% or 5% yearly |
 | Own branded app | Yes | Yes | Android every plan; iOS on Growth and Pro, after 30 days |
-| Reach beyond YouTube | Your marketing only | Your marketing only | Your marketing + marketplace listing |
+| Reach beyond YouTube | Your marketing only | Your marketing only | Your marketing + Google search |
 | Time to launch | 3–9 months | 3–6 weeks | Days, self-serve |
 | Operational overhead | Heavy (you run a software project) | Moderate | Light (platform runs hosting, payments, apps) |
 | Brand ownership | Total | Branded shell | Your domain, your app, your students |
@@ -241,7 +241,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 At the start we asked: how do I monetize my YouTube teaching channel via a personal app? The precise answer: **yes, with your own app — but do not build it from scratch before you have proven that your audience will pay.** Use YouTube as the free reach engine, put structured paid offerings in a branded academy and app you own, and connect the two with clear calls to action.
 
-AllCoaching is built to be that academy for Indian educators: your own app and website at a published price, with 0% commission on every monthly plan and a marketplace listing as an extra.
+AllCoaching is built to be that academy for Indian educators: your own app and website at a published price, with 0% commission on every monthly plan.
 
 Why educators choose AllCoaching
 
@@ -280,9 +280,9 @@ Subscriber-to-Paid Conversion Rate
 
 The percentage of YouTube subscribers who convert into paying students within 12 months of a paid offering launch. **Commonly well under 1–2% in the first year (illustrative)**, driven mainly by trust, offer design and follow-up rather than audience size. It is the single largest variable in YouTube-to-paid economics.
 
-Marketplace Conversion
+Search Conversion
 
-Sales that come from students who find an educator through a multi-educator marketplace listing rather than the educator's own channels. An extra source of students alongside your own audience, not a guaranteed one.
+Sales that come from students who find an educator through Google search rather than the educator's YouTube channel. An extra source of students alongside your own audience, not a guaranteed one.
 
 Trust Aggregation
 
@@ -290,13 +290,13 @@ The way trust signals — reviews, clear refund policies, familiar payment metho
 
 Hybrid Funnel (YouTube on Top + Your Academy Underneath)
 
-A practical 2026 architecture for YouTube teaching creators in India: YouTube serves as the free top-of-funnel discovery layer; an academy and app the educator owns serves as the paid layer, with a marketplace listing as an extra; clear call-to-action bridges connect them.
+A practical 2026 architecture for YouTube teaching creators in India: YouTube serves as the free top-of-funnel discovery layer; an academy and app the educator owns serves as the paid layer; clear call-to-action bridges connect them.
 
 ## Frequently asked questions
 
 **How do I monetize my YouTube teaching channel via a personal app in India?**
 
-There are three honest paths. You can build a personal app from scratch (an agency build costs lakhs upfront, plus yearly maintenance and your own marketing; get written quotes). You can rent a white-label app from a service (a recurring fee, and still entirely your job to drive conversions). Or you can use a self-serve academy platform like AllCoaching, which gives you your own branded app and website ready-made for a published plan price (from ₹3,999 a month at 0% commission), plus a marketplace listing. For most YouTube educators, that removes the build risk while keeping the brand.
+There are three honest paths. You can build a personal app from scratch (an agency build costs lakhs upfront, plus yearly maintenance and your own marketing; get written quotes). You can rent a white-label app from a service (a recurring fee, and still entirely your job to drive conversions). Or you can use a self-serve academy platform like AllCoaching, which gives you your own branded app and website ready-made for a published plan price (from ₹3,999 a month at 0% commission). For most YouTube educators, that removes the build risk while keeping the brand.
 
 **Why do my YouTube subscribers not convert into paying students when I launch a course?**
 
@@ -312,7 +312,7 @@ A white-label app is a pre-built app template rented to you with your branding o
 
 **How does AllCoaching help YouTube teaching channels monetize better than a personal app?**
 
-AllCoaching gives you the personal app without the build. First, your own branded app and website on every plan (iOS on Growth and Pro, after 30 days), ready within days. Second, multi-format content (PDFs, test series, recorded courses, live classes) in one academy with UPI checkout, and payments straight into your own Razorpay. Third, a marketplace listing in the AllCoaching student app as an extra route to students beyond your YouTube audience.
+AllCoaching gives you the personal app without the build. First, your own branded app and website on every plan (iOS on Growth and Pro, after 30 days), ready within days. Second, multi-format content (PDFs, test series, recorded courses, live classes) in one academy with UPI checkout, and payments straight into your own Razorpay. Third, course pages that Google can find, as an extra route to students beyond your YouTube audience.
 
 **Can I use YouTube as top-of-funnel and AllCoaching for paid conversion at the same time?**
 
@@ -320,7 +320,7 @@ This is the recommended hybrid playbook for YouTube teaching creators. Keep your
 
 **How much does it cost to monetize a YouTube teaching channel via AllCoaching?**
 
-Plans start at ₹3,999 a month or ₹6,999 a year. Monthly plans (₹3,999, ₹5,999 or ₹7,999) take 0% commission; yearly plans (₹6,999, ₹12,999 or ₹24,999) take a 10%, 7.5% or 5% fee per sale; all exclude GST, after a 7-day free trial. Your branded app, hosting, payments and a marketplace listing are included. That removes the upfront capital risk of building an app from scratch.
+Plans start at ₹3,999 a month or ₹6,999 a year. Monthly plans (₹3,999, ₹5,999 or ₹7,999) take 0% commission; yearly plans (₹6,999, ₹12,999 or ₹24,999) take a 10%, 7.5% or 5% fee per sale; all exclude GST, after a 7-day free trial. Your branded app, hosting and payments are included. That removes the upfront capital risk of building an app from scratch.
 
 **How quickly can I start selling to my YouTube audience after joining AllCoaching?**
 

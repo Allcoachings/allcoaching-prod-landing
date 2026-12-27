@@ -21,7 +21,7 @@ Excel aur Google Form se app par shift karne ka tareeka simple hai: pehle studen
 - **App par enrollment, payment aur access ek hi step me complete hote hain.** Student enroll karke pay karta hai aur access turant milta hai, fees ledger khud update hota hai, koi manual reconciliation nahi.
 - **Aapka purana data dobara enter nahi karna padta.** Existing Excel ya Google Sheet ki student list bulk import ho jaati hai ek owned student CRM me.
 - **Owned app par aap yearly Starter par 90% aur monthly plans par 100% revenue rakhte hain.** AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%.
-- **AllCoaching marketplace listing ek extra raasta hai, apne contacts aur sharing ka replacement nahi.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
+- **Aapki apni website ek extra raasta hai, apne contacts aur sharing ka replacement nahi.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
 
 ## Asli problem teaching nahi, duct-tape stack chalana hai.
 
@@ -74,7 +74,7 @@ Yeh woh exact sequence hai jo shift ko safe banata hai, koi data loss nahi, sirf
 3. **Content ko Drive se structured course me badlein** Google Drive ke bikhre folders aur PDF links se nikaal kar apne notes, recorded lessons aur test series ko app par ek proper course, batch ya subscription ki tarah organize karein.
 4. **Payment gateway on karein, fees aur access automate karein** UPI, card aur net-banking checkout on karein. Ab pay karte hi access turant milta hai aur fees ledger khud update hota hai. Koi manual Excel reconciliation nahi.
 5. **Google Form ko app enrollment se replace karein** Naye students ke liye Google Form ki jagah app ka direct enroll-aur-pay flow use karein, taaki admission, payment aur access ek hi step me complete ho jaaye, alag-alag Form aur sheet ke bina.
-6. **Marketplace listing on karein (extra)** App ka AllCoaching marketplace listing extra raaste ki tarah on rakhein; naye students exam ya subject search karke aapko dekh sakte hain, par main reach aapke contacts, WhatsApp aur YouTube se hi aayegi.
+6. **Course page publish karein (extra)Apni website par course page publish** rakhein; Google search se kuch naye students aapko dekh sakte hain, par main reach aapke contacts, WhatsApp aur YouTube se hi aayegi.
 
 ## Kya Sheet par rakhein, kya app par le jaaye.
 
@@ -114,7 +114,7 @@ Spreadsheet stack ki ek aur chhupi kamzori yeh hai: **uska apna koi discovery na
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.
 
-AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi student apne exam, subject ya language ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Matlab, aapko sirf apne purane contacts ko form bhejne par depend nahi karna padta; **naye students bhi aapko dhoondh sakte hain jo kabhi aapke list me the hi nahi**. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
+AllCoaching me iska ek supporting answer aapki apni website hai. Aapki academy ke course pages aapke apne domain par hote hain. Jab koi student apne exam, subject ya language ke liye search karta hai, to Google par aapka course page bhi dikh sakta hai. Matlab, aapko sirf apne purane contacts ko form bhejne par depend nahi karna padta; **naye students bhi aapko dhoondh sakte hain jo kabhi aapke list me the hi nahi**. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain. Pehla paid funnel banane ke liye [PDF notes aur test series bechne ka best platform](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) bhi ek accha starting point hai.
 
 ## Shift ka asli answer.
 
@@ -175,9 +175,9 @@ Payment Gateway
 
 Woh checkout layer (UPI, card, net-banking, EMI) jo payment ko seedha access provisioning aur fees ledger se jodta hai. App par yeh Razorpay-powered hota hai, isliye **successful payment turant entitlement bana deta hai aur ledger update karta hai**, manual reconciliation ke bina.
 
-Marketplace Discovery
+Own-Brand Discovery
 
-AllCoaching ka marketplace app jaha students exam, subject ya language search karke educators ko dhoondh sakte hain, **educator ko purane contacts ke alawa ek extra jagah dikhata hai** aur naye students tak pahunchne ka ek extra raasta deta hai, guarantee nahi.
+Aapki apni website, jahan naye students free demo lesson dekh sakte hain; yeh **purane contacts ke alawa ek extra** raasta hai, guarantee nahi.
 
 ## Frequently asked questions
 
@@ -215,7 +215,7 @@ AllCoaching par branded app ke saath plan Rs 3,999/mahina (0% commission) ya Rs 
 
 **Naye students ko app par kaise laaye, Form ki jagah?**
 
-App ka direct enroll-aur-pay link share karein jaha student naam-number daal kar pay karta hai aur turant access pa jaata hai, ek hi step me. Existing students ko unki imported list se onboard karein, aur AllCoaching ka marketplace listing on rakhein, ek extra raaste ki tarah (guarantee nahi).
+App ka direct enroll-aur-pay link share karein jaha student naam-number daal kar pay karta hai aur turant access pa jaata hai, ek hi step me. Existing students ko unki imported list se onboard karein, aur naye students ke liye apni website ka link share karein.
 
 **Excel/Form se app par shift karne me kitna time lagta hai?**
 

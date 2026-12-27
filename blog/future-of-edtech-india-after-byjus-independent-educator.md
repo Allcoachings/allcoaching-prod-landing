@@ -55,7 +55,7 @@ The survivors were **vertical** (deep in one segment), **value-for-money** (pric
 
 The deepest change of the post-Byju's era is not which company is on top — it is that the centre of gravity has moved from a few large companies to thousands of independent educators. The next decade looks like **education fragmenting into thousands of vertical, owned-brand educators**, each serving a niche and running a small profitable business on shared infrastructure.
 
-When the tools to teach online cost crores, only a giant could afford them. **Now that they cost a monthly plan, power moves to whoever has the knowledge and the trust** — the educator. Media (networks to creators) and commerce (chains to independent sellers) went the same way. Where a marketplace listing fits, and what it cannot do, is covered in [the AllCoaching marketplace listing, explained](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+When the tools to teach online cost crores, only a giant could afford them. **Now that they cost a monthly plan, power moves to whoever has the knowledge and the trust** — the educator. Media (networks to creators) and commerce (chains to independent sellers) went the same way.
 
 ## Why the independent educator wins now.
 
@@ -73,7 +73,7 @@ Each once needed serious capital. An educator no longer commissions a [custom wh
 
 What the educator now gets at a plan price
 
-A branded app under their own name · course, live-class and test-series hosting · UPI payments and an owned student relationship · your own domain, with a marketplace listing as an extra. The giant's toolkit, without the giant.
+A branded app under their own name · course, live-class and test-series hosting · UPI payments and an owned student relationship · your own domain. The giant's toolkit, without the giant.
 
 ## What this means for you.
 
@@ -103,7 +103,7 @@ The educators making the most of it:
 - **Own their brand and students** — on infrastructure they use, not a platform that owns them.
 - **Grow through trust and discovery** — not through ad budgets they cannot sustain.
 
-Go to studio.allcoaching.in and start the 7-day free trial: a branded studio, payments and a marketplace listing as an extra, from Rs 3,999 a month or Rs 6,999 a year (plus GST), keeping 90–100% of every sale.
+Go to studio.allcoaching.in and start the 7-day free trial: a branded studio and payments, from Rs 3,999 a month or Rs 6,999 a year (plus GST), keeping 90–100% of every sale.
 
 Build your own academy. Try it free for 7 days.
 

@@ -73,7 +73,7 @@ The infrastructure a subscription used to buy — branded app, hosting, payments
 
 ## The fee that arrives after the income.
 
-On AllCoaching's yearly Starter plan you pay ₹6,999 a year plus 10% on paid sales only, so you keep 90%. Beyond the annual fee there is no further fixed cost, and a slow month adds no platform fee. It buys the same infrastructure a subscription buys — your own academy website, your own Android app, checkout and test series; finding students stays your job, and the marketplace listing is an extra, not a promise (the economics are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india)). When sales are high and steady, monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) charge 0% commission; above about ₹4 lakh of yearly sales, a monthly plan usually leaves you more than yearly Starter (illustrative, before GST).
+On AllCoaching's yearly Starter plan you pay ₹6,999 a year plus 10% on paid sales only, so you keep 90%. Beyond the annual fee there is no further fixed cost, and a slow month adds no platform fee. It buys the same infrastructure a subscription buys — your own academy website, your own Android app, checkout and test series; finding students stays your job (the economics are in [the best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india)). When sales are high and steady, monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) charge 0% commission; above about ₹4 lakh of yearly sales, a monthly plan usually leaves you more than yearly Starter (illustrative, before GST).
 
 One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
@@ -193,7 +193,7 @@ At high, steady revenue, arithmetically yes — 10% of Rs 50,000 in monthly sale
 
 **What does AllCoaching cost compared to a monthly-fee coaching app?**
 
-Starter is Rs 6,999/year, renewing annually, with a 10% fee only on actual sales, so the educator keeps 90% and a month with no sales adds no platform fee. Monthly plans (Rs 3,999, Rs 5,999 or Rs 7,999 a month) charge 0% commission, so the educator keeps 100% of every sale. Every plan starts with a 7-day free trial, no card needed. Connecting your own custom domain is included in every plan, along with courses, tests, notes, student logins and an installable phone app — and an optional marketplace listing is an extra, not a promise of students.
+Starter is Rs 6,999/year, renewing annually, with a 10% fee only on actual sales, so the educator keeps 90% and a month with no sales adds no platform fee. Monthly plans (Rs 3,999, Rs 5,999 or Rs 7,999 a month) charge 0% commission, so the educator keeps 100% of every sale. Every plan starts with a 7-day free trial, no card needed. Connecting your own custom domain is included in every plan, along with courses, tests, notes, student logins and an installable phone app.
 
 **How do I move without losing the students I already have?**
 

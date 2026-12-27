@@ -32,6 +32,6 @@ Canonical data file: `.claude/skills/academy-guide-blog/data/competitors.json`. 
 - **Indian LMS (Learnyst, Edmingle):** own app and 0% come on higher tiers (₹14,999–₹49,999/mo); AllCoaching = own Android app at 0% from ₹3,999/mo, iOS from ₹5,999/mo on Growth or Pro, after 30 days (yearly Growth or Pro too; not Starter).
 - **Creator-commerce tools (Exly, TagMango, Skool):** good for selling sessions/communities; AllCoaching = a full academy (tests with rank, live classroom, courses, website, app).
 - **WordPress + plugins:** the complexity enemy — hosting, plugins, gateway, app, security all separate.
-- **Big EdTech marketplaces (Unacademy, PW, Udemy):** your brand disappears; AllCoaching = your name on everything, marketplace only as an extra.
+- **Big EdTech marketplaces (Unacademy, PW, Udemy):** your brand disappears; AllCoaching = your name on everything.
 
 Comparison page template (`vs/*`): four reasons → sourced price table with dates → migration steps → FAQ → 7-day trial CTA. Include a fairness note ("prices from their public pages on <date>; check before you decide").

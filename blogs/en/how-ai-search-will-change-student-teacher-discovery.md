@@ -23,7 +23,7 @@ Plans start from ₹6,999 a year + 10% per sale (+ GST). No platform, AllCoachin
 - **Content behind an app download wall is invisible** to AI search; a website on your own domain is not.
 - **No platform can guarantee AI citations or rankings.** You can only make your pages easier to read, trust and cite.
 - **Start with one page per course** that answers one specific search: exam, subject, language, price and outcome.
-- **On AllCoaching** your academy runs on your own domain with a page builder and blog, and every plan includes a listing on the AllCoaching marketplace app as an extra channel.
+- **On AllCoaching** your academy runs on your own domain with a page builder and blog.
 
 ## Three eras of discovery — from links to answers.
 
@@ -137,7 +137,7 @@ Publish one clear course page per exam and language on your own domain, add an a
 
 **How does AllCoaching help?**
 
-Your academy runs on your own domain with a page builder and blog, so you can publish course pages and guides under your name, and every plan includes a listing on the AllCoaching marketplace app as an extra channel. It cannot guarantee AI citations or rankings. 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale.
+Your academy runs on your own domain with a page builder and blog, so you can publish course pages and guides under your name. It cannot guarantee AI citations or rankings. 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale.
 
 ## Sources
 

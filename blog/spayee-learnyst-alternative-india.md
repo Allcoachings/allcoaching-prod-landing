@@ -85,7 +85,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, test series, PDF notes, unlimited live classes and UPI checkout in one studio. Courses can also be discovered on the AllCoaching marketplace app.
+An academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, test series, PDF notes, unlimited live classes and UPI checkout in one studio.
 
 Published price
 
@@ -336,7 +336,7 @@ Yes. Export your content and student list, build your new academy during the 7-d
 
 **Do Spayee or Learnyst alternatives bring students?**
 
-Most are tools, so finding students stays your job. AllCoaching also lists your courses on the AllCoaching marketplace app, which helps discovery, but your own website, YouTube, Instagram and WhatsApp remain the main ways students find you.
+Most are tools, so finding students stays your job. Your own website, YouTube, Instagram and WhatsApp are the main ways students find you.
 
 ## Sources
 

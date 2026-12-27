@@ -486,7 +486,7 @@ Coupons & lead forms
 
 Plugins YouTube, Zoom, WhatsApp, Meta Pixel, Tag Manager
 
-Marketplace discovery
+Course pages with SEO Ready for Google, created for you
 
 Student payments Your own Razorpay, instant settlement available
 
@@ -571,15 +571,15 @@ No. You sign up, choose a plan, upload a course, connect your domain, set up pay
 
 **Where will students find and use my courses?**
 
-Students can buy from your own website and study in your own white-label Android app (and iOS app on Growth and Pro, after 30 days), or on the web. Your courses can also be discovered on the AllCoaching marketplace by students searching for your exam or subject.
+Students can buy from your own website and study in your own white-label Android app (and iOS app on Growth and Pro, after 30 days), or on the web. Your own course pages can also be found by students searching for your exam or subject.
 
 **What happens if I upgrade, downgrade or don't renew?**
 
 An upgrade takes effect as soon as payment clears, and what you already paid is credited. On a monthly plan you can stop any month, and the plan runs to the end of the month you paid for. To move a yearly plan to a lower one, contact support and it applies from your next renewal. If you don't renew, your academy goes offline to students; you then have 30 days to export your content and data, after which uploaded videos are deleted.
 
-**Is marketplace discovery included on every plan?**
+**Does AllCoaching bring students to me?**
 
-Yes. Every plan lists your courses in the AllCoaching app, where students search by exam, subject, language and city. It is not an upgrade. It is extra discovery on top of your own marketing, not a promise of students or sales.
+No. AllCoaching is software for your own academy, and it does not send you students. Every plan gives you a website on your own domain, course pages ready for Google, landing pages, coupons and lead forms, so your own channels work harder. We do not promise students or sales.
 
 **Are live classes limited?**
 
@@ -595,7 +595,7 @@ Students pay straight into your own Razorpay account. Instant settlement is avai
 
 **Are there any other charges?**
 
-Prices exclude GST, which is added at checkout, and the yearly platform fee is plus GST. Payment-gateway charges on student payments are separate and shown to you. If you need more storage, it can be extended on any plan. There is no setup fee and no separate charge for your domain connection or marketplace listing.
+Prices exclude GST, which is added at checkout, and the yearly platform fee is plus GST. Payment-gateway charges on student payments are separate and shown to you. If you need more storage, it can be extended on any plan. There is no setup fee and no separate charge for your domain connection.
 
 ## Build your LMS tonight.
 

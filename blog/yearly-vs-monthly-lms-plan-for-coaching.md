@@ -202,7 +202,7 @@ Two overrides to the table. If you need more than 3 team seats or more than 10 b
 **AllCoaching is not the right fit if you need a permanently free plan, expect the platform to bring you students, need AI-generated questions or tests, or need school ERP features.** Better to know that before you run any maths.
 
 - **You need a free plan.** There is a 7-day free trial with no card, then paid plans. If you are not selling yet and cannot pay a yearly price, our guide to [selling courses without a monthly subscription](https://allcoaching.in/blog/sell-online-courses-without-monthly-subscription) covers the options.
-- **You want the platform to find your students.** The marketplace listing is a supporting extra, not a promise of students or income. Your sales come from your own audience.
+- **You want the platform to find your students.** Your sales come from your own audience.
 - **You need AI question or test generation.** It is not offered.
 - **You run a school and need ERP.** Timetable, transport and payroll are not part of the product.
 - **You want a refund option after paying.** Paid plans are not refunded; the 7-day trial is there for you to decide. Only duplicate or failed payments are refunded.

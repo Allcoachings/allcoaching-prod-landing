@@ -1,6 +1,6 @@
 # AllCoaching FAQ 2026 — 0% Commission Plans, 39 Answers
 
-> AllCoaching FAQ: yearly plans from ₹6,999 or monthly with 0% commission from ₹3,999, a 7-day free trial, plus platform, GST/DPDP, marketplace, payments and data.
+> AllCoaching FAQ: yearly plans from ₹6,999 or monthly with 0% commission from ₹3,999, a 7-day free trial, plus platform, GST/DPDP, payments and data.
 
 Source: https://allcoaching.in/faq · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
@@ -48,7 +48,7 @@ Compliance & Tax
 
 05
 
-Marketplace
+Finding students
 
 3 questions
 
@@ -94,11 +94,11 @@ Full details · [Pricing page](https://allcoaching.in/pricing)
 
 **What does the platform fee include?**
 
-**Monthly plans take 0% commission; only the yearly plans have a platform fee per sale (10% on Starter, 7.5% on Growth, 5% on Pro, plus GST).** Every plan covers the UPI and card checkout, secure video streaming with watermarking, DRM and piracy protection, refund processing, data storage, your marketplace listing and ongoing platform engineering. Payment-gateway charges on student payments are separate, at the gateway's rate; AllCoaching adds no markup on top.
+**Monthly plans take 0% commission; only the yearly plans have a platform fee per sale (10% on Starter, 7.5% on Growth, 5% on Pro, plus GST).** Every plan covers the UPI and card checkout, secure video streaming with watermarking, DRM and piracy protection, refund processing, data storage and ongoing platform engineering. Payment-gateway charges on student payments are separate, at the gateway's rate; AllCoaching adds no markup on top.
 
 **Is there a setup fee or onboarding cost?**
 
-**No setup fee.** Unlike white-label app builders, which commonly charge a separate setup fee plus monthly software, AllCoaching has no setup fee on any plan — monthly plans with 0% commission from ₹3,999 a month, or yearly plans from ₹6,999 a year. The branded app, academy website, marketplace listing, payment infrastructure and onboarding are included in every plan; only the yearly plans add a small platform fee (10%, 7.5% or 5%) when you make a sale.
+**No setup fee.** Unlike white-label app builders, which commonly charge a separate setup fee plus monthly software, AllCoaching has no setup fee on any plan — monthly plans with 0% commission from ₹3,999 a month, or yearly plans from ₹6,999 a year. The branded app, academy website, payment infrastructure and onboarding are included in every plan; only the yearly plans add a small platform fee (10%, 7.5% or 5%) when you make a sale.
 
 **Are there any hidden fees?**
 
@@ -118,7 +118,7 @@ On a yearly plan, when a student is refunded, AllCoaching **reverses its platfor
 
 **What features does AllCoaching include?**
 
-Branded **Android app + website** on every plan (own iOS app on Growth and Pro, after 30 days), **live classes** (unlimited on YouTube Live or Zoom, plus monthly hours in the built-in live classroom), a listing in the AllCoaching marketplace, UPI and card payments, watermarking, DRM and piracy protection, test series + mock tests + PDFs, a drag-and-drop page builder and blog, coupons and lead forms, **0% commission on every monthly plan** (keep 100%; 90–95% on yearly plans), a student list and separate team logins.
+Branded **Android app + website** on every plan (own iOS app on Growth and Pro, after 30 days), **live classes** (unlimited on YouTube Live or Zoom, plus monthly hours in the built-in live classroom), UPI and card payments, watermarking, DRM and piracy protection, test series + mock tests + PDFs, a drag-and-drop page builder and blog, coupons and lead forms, **0% commission on every monthly plan** (keep 100%; 90–95% on yearly plans), a student list and separate team logins.
 
 **Can I use my own custom domain?**
 
@@ -198,23 +198,23 @@ AllCoaching acts on reported misconduct, including removing content and suspendi
 
 05
 
-## Marketplace & Discovery
+## Finding students
 
-**How does the AllCoaching marketplace discovery actually work?**
+**Does AllCoaching bring students to me?**
 
-Every plan lists your courses in the **AllCoaching student app** (Android, iOS and web). Students browse and search by exam, subject and language, and can find and buy your courses there as well as on your own website and app. It is **extra discovery on top of your own marketing**, not a promise of students or sales.
+**No.** AllCoaching is software for your own academy, and it does not send you students. It gives you a website on your own domain, course pages ready for Google, landing pages, coupons and lead forms, so your own channels work harder. We do not promise students or sales.
 
-Deep dive · [EdTech marketplace India: ending app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue)
+Deep dive · [EdTech app fatigue: why students skip one more app](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue)
 
-**Will students actually find me on the marketplace?**
+**Where will my students come from?**
 
-Some may, but we can't promise it. How visible you are depends on your subject, how many educators teach it, and how complete and useful your courses are. Treat the marketplace as a bonus channel; **your own audience, YouTube, WhatsApp and ads are what you control**.
+**From your own channels:** current and past students, YouTube, WhatsApp, Instagram, Google search and referrals. Start with people who already know your teaching, share a free lesson, and send them to your website or app.
 
 Deep dive · [First 500 students playbook](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app)
 
-**Is featured placement available for new educators?**
+**How fast can I launch my own website and app?**
 
-**There is no paid placement.** You can't buy a higher position on the marketplace, and we don't promise any particular position or boost. Every plan gets the same listing; what a student sees depends on what they search for.
+**In about 10 minutes.** Sign up, add your academy name and logo, and your website is on a free AllCoaching address. In the studio, type your app's name and press Build: the Android app is ready in about 10 minutes, and students can install it from your link. Connecting your own domain usually takes up to an hour, and the Play Store needs Google's own review, which takes longer.
 
 06
 
@@ -260,7 +260,7 @@ Where the device supports DRM, protected video usually shows up black in screen 
 
 **How does AllCoaching compare to Classplus, Graphy, and Teachmint?**
 
-They are separate companies with their own plans: Classplus, for example, lists ₹29,999 for 1 year on its own site (classplusapp.com/new-web, checked 24 October 2026; its fee on sales is not stated). AllCoaching is a **self-serve LMS**: your own website, Android app and domain, built and changed by you, plus a listing in the AllCoaching marketplace. On monthly plans you keep 100% of every sale. Illustrative Year 1 for an educator selling ₹10 lakh: **about ₹56,600 on monthly Starter** (₹3,999 × 12 = ₹47,988 + 18% GST, 0% commission), before payment-gateway charges.
+They are separate companies with their own plans: Classplus, for example, lists ₹29,999 for 1 year on its own site (classplusapp.com/new-web, checked 24 October 2026; its fee on sales is not stated). AllCoaching is a **self-serve LMS**: your own website, Android app and domain, built and changed by you. On monthly plans you keep 100% of every sale. Illustrative Year 1 for an educator selling ₹10 lakh: **about ₹56,600 on monthly Starter** (₹3,999 × 12 = ₹47,988 + 18% GST, 0% commission), before payment-gateway charges.
 
 Deep dive · [Classplus vs Graphy vs AllCoaching](https://allcoaching.in/blog/classplus-vs-graphy-vs-allcoaching)
 

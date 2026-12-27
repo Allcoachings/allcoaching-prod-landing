@@ -4,7 +4,7 @@
 - [ ] Prices/% exactly as `02-pricing.md`; monthly 0% vs yearly fee not mixed; "+ GST" nearby.
 - [ ] Trial = "7-day free trial, no card needed"; no free plan language.
 - [ ] Nothing from the FALSE list; nothing UNVERIFIED stated as fact (`04-voice-and-claims.md`).
-- [ ] Lead with own academy / full control; marketplace only as extra.
+- [ ] Lead with own academy / full control. No marketplace word or vibe about AllCoaching (owner, 2026-12-28).
 - [ ] educator / studio; no "!"; no hype or banned words; illustrative numbers marked.
 - [ ] CTA → Start free trial (studio.allcoaching.in) or /pricing; no demo links.
 - [ ] Competitor facts sourced with date.

@@ -1,6 +1,6 @@
 # AllCoaching Blog — Hinglish Guides | Indian Teachers ke liye
 
-> Founder-written long-form Hinglish guides — coaching app banane se lekar marketplace economics tak, sab kuch one-place pe.
+> Founder-written long-form Hinglish guides — coaching app banane se lekar platform economics tak, sab kuch one-place pe.
 
 Source: https://allcoaching.in/blogs/hinglish/ · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
@@ -325,16 +325,6 @@ Platforms & Tools · 2026
 Teachers ke liye best coaching app 2026 kaunsa hai? Classplus, Teachmint, Graphy, Unacademy aur AllCoaching ka seedha comparison: fees, apna brand aur students.
 
 By Amit Ratan 25 min read
-
-Read guide
-
-Getting Started · 2026
-
-### Coaching Marketplace India for Teachers — Free Join (2026 Honest Guide)
-
-Coaching marketplace India for teachers: how a listing works, what it costs on AllCoaching (7-day free trial, then a plan), and why it is an extra channel, not a guarantee.
-
-By Amit Ratan 10 min read
 
 Read guide
 

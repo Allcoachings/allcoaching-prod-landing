@@ -103,7 +103,7 @@ AppX column: only what its own website lists. AllCoaching column: what every pla
 | **Setup** | Done for you: "under 48 hours" or "3-5 days", as stated | Built by you, in a few clicks |
 | **Website and app** | Custom website and app, as described | Website on your own domain and your own Android app (iOS app on Growth and Pro, after 30 days) |
 | **Maintenance** | Included as "ongoing support", as described | Included in every plan |
-| **Finding students** | Not stated | Your own channels, plus a marketplace listing as an extra |
+| **Finding students** | Not stated | Your own channels |
 
 AppX: [appx.co.in](https://appx.co.in/), checked 27 November 2026 · AllCoaching: [/pricing](https://allcoaching.in/pricing)
 
@@ -139,7 +139,7 @@ AllCoaching suits you when
 - You want to **see the price before any call**.
 - You want to **build and change it yourself**, without waiting on a vendor.
 - You want to **try it free for 7 days** with no card.
-- You want **an academy of your own**, with a marketplace listing as an extra.
+- You want **an academy of your** own.
 
 Switching, step by step
 
@@ -199,7 +199,7 @@ AppX's site gives two figures: "under 48 hours" in its demo pop-up and "3-5 days
 
 **How is AllCoaching different from AppX?**
 
-AppX is set up for you after a demo, at a quoted price. AllCoaching is an LMS you build yourself in a few clicks, with every plan priced on its website, a 7-day free trial, your own domain and app, and a listing on the AllCoaching marketplace.
+AppX is set up for you after a demo, at a quoted price. AllCoaching is an LMS you build yourself in a few clicks, with every plan priced on its website, a 7-day free trial and your own domain and app.
 
 **What should I ask AppX before paying?**
 

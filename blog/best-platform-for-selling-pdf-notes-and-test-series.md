@@ -20,7 +20,7 @@ Start your online academy today. **7 days free.**
 - **Traditional LMS platforms are tools, not ecosystems.** They ship infrastructure (hosting, dashboards, payments) but no built-in audience. Every student you find through an LMS is a student you paid to acquire — leaving the educator with the marketing burden the LMS quietly externalises.
 - **Marketing is the hidden cost of an independent LMS** — Meta Ads, Google Ads, content production, lead-gen tools. This is the line item most "LMS vs Marketplace" comparisons skip because it sits outside the LMS subscription.
 - **Personal apps are LMS plus higher capital risk.** You pay for build and maintenance as well as marketing, with no audience included, so they make sense only once you have a large, proven paying audience.
-- **AllCoaching gives you an academy you own plus the tools to market it** — your domain, your Android app (iOS on Growth and Pro, after 30 days), pages, coupons, lead forms and tracking plug-ins, with a marketplace listing as an extra. 0% commission on every monthly plan from ₹3,999.
+- **AllCoaching gives you an academy you own plus the tools to market it** — your domain, your Android app (iOS on Growth and Pro, after 30 days), pages, coupons, lead forms and tracking plug-ins. 0% commission on every monthly plan from ₹3,999.
 - **Clear, specific pages win in 2026 search.** Google and AI search engines (ChatGPT, Perplexity, Gemini, AI Overviews) favour pages that answer a precise question — a syllabus-mapped test series page on your own domain can earn that as well as any listing.
 
 ## Why Traditional LMS Platforms Are Limited
@@ -90,7 +90,7 @@ Putting a PDF in front of a student who is searching for exactly what it teaches
 What educators selling notes and tests need:
 
 - **Clear course pages** that tell students searching by exam, subject, language, level, and price exactly what they get
-- **A marketplace listing** as one extra place to be found — never a replacement for their own marketing
+- Their own website as one place to be found — never a replacement for their own marketing
 - **Proof that converts** — free samples, ratings and results that build trust as students engage
 - **Channels they own** — YouTube, Telegram, WhatsApp — where visibility builds with every post
 - **Search-engine and AI-search visibility** from clear, specific pages
@@ -99,7 +99,7 @@ None of these is a storage feature, and most LMS platforms and personal apps wer
 
 ## How AllCoaching Approaches Notes and Test Series
 
-AllCoaching is an LMS you build yourself — it works like Shopify for coaching. You sign up, choose a plan, upload your notes and tests, connect your domain and start selling, and the platform runs payments, access, apps and hosting underneath. The distribution argument above still holds: no platform removes the need to market. What the right platform does is give you an academy you own plus the tools to market it, and a marketplace listing as an extra.
+AllCoaching is an LMS you build yourself — it works like Shopify for coaching. You sign up, choose a plan, upload your notes and tests, connect your domain and start selling, and the platform runs payments, access, apps and hosting underneath. The distribution argument above still holds: no platform removes the need to market. What the right platform does is give you an academy you own plus the tools to market it.
 
 Test rules: time limit, marks, negative marking, attempts, explanations and a public leaderboard.
 
@@ -127,13 +127,13 @@ Landing pages and a page builder, a blog, coupons and lead forms, and plug-ins f
 
 Supporting Extra
 
-### A Marketplace Listing
+### Your Own Website
 
-Every plan also lists your courses in the AllCoaching student app, where students browse by exam, subject and language. **It is an extra route for students to find you, not a promise of sales** — your own channels remain the main engine.
+Every plan also gives each course its own page, ready for Google and easy to share. **It is an extra route for students to find you, not a promise of sales** — your own channels remain the main engine.
 
 ## Where Students Actually Find Notes and Test Series
 
-Students preparing for NEET, JEE, UPSC, SSC or banking exams find notes and mocks in a few predictable places: YouTube explanations, Telegram and WhatsApp groups, Instagram reels, Google and AI search answers, and recommendations from friends. A marketplace listing adds one more place. The educators who grow are usually the ones who show up in two or three of these places consistently, and send that attention to one checkout they own.
+Students preparing for NEET, JEE, UPSC, SSC or banking exams find notes and mocks in a few predictable places: YouTube explanations, Telegram and WhatsApp groups, Instagram reels, Google and AI search answers, and recommendations from friends. Your own website adds one more place. The educators who grow are usually the ones who show up in two or three of these places consistently, and send that attention to one checkout they own.
 
 Question Often Asked
 
@@ -164,7 +164,7 @@ Adding PDF notes and selling them from the AllCoaching studio (Hindi, with an En
 
 Large exam-prep marketplaces bring traffic but keep the student relationship, the brand and often a large share of each sale. A standalone website keeps everything but starts with no audience. The practical answer for most educators selling notes and test series is to own the academy — your domain, your app, your student list — and treat marketplace listings as an extra channel.
 
-That is the balance AllCoaching is built around: the academy is yours, and the AllCoaching marketplace listing is included on every plan as a supporting route to new students.
+That is the balance AllCoaching is built around: the academy is yours.
 
 ## What to Check Before You Choose
 
@@ -174,7 +174,7 @@ That is the balance AllCoaching is built around: the academy is yours, and the A
 - **Test-series fit.** Timed tests, negative marking and sections that match your exam.
 - **Marketing tools.** Pages, coupons, lead forms and tracking pixels you control.
 
-## Professional Comparison: LMS · Apps · Hosting · Marketplace
+## Professional Comparison: LMS · Apps · Hosting · AllCoaching
 
 The comparison below focuses on what drives long-term outcomes: discoverability, marketing dependency and growth.
 
@@ -182,14 +182,14 @@ The comparison below focuses on what drives long-term outcomes: discoverability,
 
 | Dimension | Traditional LMS | Personal App | Course Hosting Tool | AllCoaching |
 | --- | --- | --- | --- | --- |
-| Built-in Discoverability | None | None | None | Marketplace listing (extra) |
+| Built-in Discoverability | None | None | None | Your own website |
 | Own Domain & Branded App | Often add-on | Yes | No | Every plan |
 | Marketing Dependency | Total | Total | Total | Still yours; marketing tools included |
 | Growth Potential | Linear with ad spend | Capped without marketing | Limited | Grows with your channels |
 | Student Acquisition Cost | Very High (self-funded) | Extremely High | Very High | Depends on your channels |
 | Scalability | Tool-bound | Audience-bound | Limited | No sales limit |
-| Network Effects | None | None | None | Marketplace listing |
-| Ecosystem Leverage | Tool only | Container only | Storage only | Academy + marketplace listing |
+| Network Effects | None | None | None | Course pages with SEO |
+| Ecosystem Leverage | Tool only | Container only | Storage only | Academy + own channels |
 | Operational Simplicity | Moderate | Complex | Simple | Unified & simple |
 
 On cost: a custom app means a build quote plus maintenance, hosting and marketing, all funded by you. AllCoaching is a published plan price — 0% commission on monthly plans (₹3,999, ₹5,999 or ₹7,999 a month), or 10%, 7.5% or 5% per sale on yearly plans (₹6,999, ₹12,999 or ₹24,999 a year), prices excluding GST — with hosting and maintenance included. Marketing spend is your decision on every platform.
@@ -226,7 +226,7 @@ In practice the educators who grow have:
 - **Used free mocks and sample notes** to earn trust before asking for a sale
 - **Stayed consistent** on two or three channels for months, not weeks
 
-AllCoaching gives you an academy under your own brand, the tools to market it and a marketplace listing as an extra, at a published price, with 0% commission on every monthly plan.
+AllCoaching gives you an academy under your own brand and the tools to market it, at a published price, with 0% commission on every monthly plan.
 
 Why educators choose AllCoaching
 
@@ -281,7 +281,7 @@ The system property that determines whether students searching for educator cont
 
 **What is the best platform for selling PDF notes and test series in India?**
 
-The best platform is the one that lets you sell notes and test series under your own brand at a known price, and helps you market them. Most tools handle hosting well; discovery is the harder problem and stays with the educator on any platform. AllCoaching gives you your own academy — website on your domain, branded app, UPI checkout and marketing tools — with a marketplace listing as an extra, from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale.
+The best platform is the one that lets you sell notes and test series under your own brand at a known price, and helps you market them. Most tools handle hosting well; discovery is the harder problem and stays with the educator on any platform. AllCoaching gives you your own academy — website on your domain, branded app, UPI checkout and marketing tools, from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale.
 
 **Can I sell handwritten notes, PDFs, and test series on the same platform?**
 
@@ -289,7 +289,7 @@ Yes. AllCoaching supports the full educator content stack — scanned handwritte
 
 **How does AllCoaching help sellers of PDFs and test series with marketing?**
 
-AllCoaching includes the tools to market your own academy — landing pages, a blog, coupons, lead forms and plug-ins for YouTube, WhatsApp, Google Analytics, Meta Pixel and Tag Manager — plus a listing in the AllCoaching student app where students browse by exam, subject and language. The listing is an extra route to students, not a promise of sales; your own channels remain the main engine.
+AllCoaching includes the tools to market your own academy — landing pages, a blog, coupons, lead forms and plug-ins for YouTube, WhatsApp, Google Analytics, Meta Pixel and Tag Manager. These pages help students find you, but they are not a promise of sales; your own channels remain the main engine.
 
 **Why do most traditional LMS platforms struggle for individual educators selling notes and test series?**
 
@@ -297,11 +297,11 @@ Traditional LMS platforms are infrastructure tools — they provide hosting, das
 
 **Is AllCoaching better than building my own personal app for selling notes and test series?**
 
-For most educators, yes. A custom-built app costs lakhs before the first sale and needs ongoing maintenance. On AllCoaching you get your own branded Android app on every plan (iOS on Growth and Pro, after 30 days), published on your own Play Console and App Store accounts, plus a website and a marketplace listing, for a published plan price. A custom build makes sense only once you need something no platform offers.
+For most educators, yes. A custom-built app costs lakhs before the first sale and needs ongoing maintenance. On AllCoaching you get your own branded Android app on every plan (iOS on Growth and Pro, after 30 days), published on your own Play Console and App Store accounts, plus a website, for a published plan price. A custom build makes sense only once you need something no platform offers.
 
-**How does the AllCoaching marketplace listing work?**
+**How do students find courses on my AllCoaching academy?**
 
-Every plan lists your courses in the AllCoaching student app, where students browse by exam category (NEET, JEE, UPSC, SSC, banking, state board), subject and language. It is a supporting extra included in the plan price: it can add students who would not otherwise have found you, but it does not replace your own marketing and is not a promise of sales.
+Every plan gives each course its own page on your website, with SEO and schema and a link you can share. It is a supporting extra included in the plan price: it can add students who would not otherwise have found you, but it does not replace your own marketing and is not a promise of sales.
 
 **What types of educational content can I sell on AllCoaching?**
 
@@ -321,7 +321,7 @@ The future belongs to educators who own their academy and are easy to find. As A
 
 **Which platforms are best for creating and selling test series for competitive exams in India?**
 
-The best platform for creating and selling test series for Indian competitive exams is one that offers exam-format, timed, ranked mock tests, sells them directly with payments, and helps students find them. General quiz tools create questions but do not sell or distribute them. AllCoaching is built for this: it provides timed test series, UPI checkout, your own branded app and a marketplace listing — from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, with the educator keeping 90–100% of every sale.
+The best platform for creating and selling test series for Indian competitive exams is one that offers exam-format, timed, ranked mock tests, sells them directly with payments, and helps students find them. General quiz tools create questions but do not sell or distribute them. AllCoaching is built for this: it provides timed test series, UPI checkout and your own branded app — from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale, with the educator keeping 90–100% of every sale.
 
 ## Sources
 

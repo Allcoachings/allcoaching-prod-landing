@@ -21,7 +21,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 - **Your QBank needs a custom-test builder.** Here the QBank is tests you build: subject-wise and topic-wise sets with solutions. If students must assemble their own tests by subject and difficulty, or most questions are image-based, check both in the 7-day free trial before you announce anything.
 - **You need the anti-cheat lock on website tests.** The screen lock works in your app, not on the website test. Ask students to take grand tests in the app.
 - **Your contract with a platform or institute limits private teaching.** Read your agreement before you sell under your own name. The software cannot settle that for you.
-- **You want students handed to you.** Buyers come from your Telegram, YouTube, Instagram and past batches; the marketplace listing is only an extra channel.
+- **You want students handed to you.** Buyers come from your Telegram, YouTube, Instagram and past batches.
 
 Setting up a test: time, marks, the wrong-answer penalty, attempt limits, explanations after the test and a public leaderboard.
 

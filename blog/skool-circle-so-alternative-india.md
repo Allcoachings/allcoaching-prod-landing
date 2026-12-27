@@ -301,7 +301,7 @@ Yes. Every AllCoaching plan includes unlimited live classes through YouTube Live
 
 **Do I need my own audience before starting a paid study group?**
 
-Mostly yes. Members usually come from your YouTube, Instagram, Telegram or WhatsApp following. AllCoaching also lists your courses on the AllCoaching marketplace app, which helps discovery, but your own channels remain the main source.
+Mostly yes. Members usually come from your YouTube, Instagram, Telegram or WhatsApp following. Your own channels remain the main source of students.
 
 **How do I move my community without losing members?**
 

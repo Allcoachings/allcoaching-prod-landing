@@ -21,7 +21,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 - **Your students do not need an iPhone app.** Then monthly Starter, ₹3,999 a month at 0%, costs less at your size, with the same Android app, tests and batches.
 - **You need a full school ERP.** AllCoaching runs teaching, tests, batches and fees; it does not handle transport, hostel or school report cards.
 - **Your offline students will never open an app.** If their tests and notes stay on paper, put only your online batch on the academy for now.
-- **You expect the platform to bring new students.** Your students come from your classroom, parents and referrals; the marketplace listing is only an extra channel.
+- **You expect the platform to bring new students.** Your students come from your classroom, parents and referrals.
 
 Batches with attendance: present, late or absent, marked from time in the live class or by hand.
 

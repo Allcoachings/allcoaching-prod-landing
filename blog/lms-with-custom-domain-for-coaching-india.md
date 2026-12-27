@@ -194,7 +194,7 @@ Route D · Your own academy on AllCoaching
 
 ### What every plan actually covers
 
-One thing worth stating plainly, because burying it would be the dishonest move: **every plan covers the whole academy.** Starter at ₹6,999 a year and the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) all cover the studio, your academy website, the student app on your own domain, recorded courses, PDF notes, test series, live classes, checkout and the marketplace listing. There is no per-hour meter on live video and no tier that unlocks the custom domain later; Growth and Pro add more video storage, streaming and the iOS app (after 30 days).
+One thing worth stating plainly, because burying it would be the dishonest move: **every plan covers the whole academy.** Starter at ₹6,999 a year and the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) all cover the studio, your academy website, the student app on your own domain, recorded courses, PDF notes, test series, live classes and checkout. There is no per-hour meter on live video and no tier that unlocks the custom domain later; Growth and Pro add more video storage, streaming and the iOS app (after 30 days).
 
 Question Often Asked
 
@@ -297,7 +297,7 @@ Everything above gives you a shop that works perfectly. None of it brings anyone
 
 **No website, standalone or hosted, brings visitors by itself.** Every visitor is brought by you: a reel, an ad, a WhatsApp forward, a hoarding. What gets cheaper over time is attention you own, such as subscribers, a WhatsApp list and referrals from students you taught well. Paid attention rises in price with competition; owned attention compounds.
 
-A marketplace listing on AllCoaching adds a little, and only a little: students browsing by exam, subject or language may come across you, but it is an extra route, not a guarantee of students and not a traffic source to plan around. For an educator with no audience, building one through YouTube, WhatsApp and referrals is still the difference between a live site and a business. The longer form of this argument sits in [what app fatigue means for educators in India](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) and [the four real alternatives to a personal coaching app](https://allcoaching.in/blog/personal-coaching-app-alternative).
+Google search, YouTube, WhatsApp and referrals are the routes to plan around, and none of them is a guarantee of students. For an educator with no audience, building one through YouTube, WhatsApp and referrals is still the difference between a live site and a business. The longer form of this argument sits in [what app fatigue means for educators in India](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) and [the four real alternatives to a personal coaching app](https://allcoaching.in/blog/personal-coaching-app-alternative).
 
 The test
 

@@ -23,7 +23,7 @@ It costs ₹6,999 a year + 10% per sale (+ GST), after a 7-day free trial, which
 - It costs from ₹3,999 a month (0% commission, no lock-in) or ₹6,999 a year (plus a 10% fee per sale) on AllCoaching, after a 7-day free trial. No setup fee — so the risk of testing the idea is small and known.
 - **The 6-step playbook:** pick one subject you already teach, launch your own branded studio, package one evening or weekend offering, price it, bring first students, then let a recorded course compound.
 - **Stay compliant:** check your employment terms, do not coach your own school's current students for private fees, and keep your side brand separate. Compliance is non-negotiable.
-- **You do not have to build an audience first.** Start with your own circle — ex-students, parents, local groups — and add a marketplace listing as an extra, not a guarantee.
+- **You do not have to build an audience first.** Start with your own circle — ex-students, parents, local groups — and share your course page link as an extra, not a guarantee.
 
 ## The real question — salary vs owned income.
 
@@ -63,7 +63,7 @@ The myth
 
 The reality
 
-**None of it.** A phone, internet, your subject, and a few spare hours. A no-code studio with a 7-day free trial, and a marketplace that can help students find you.
+**None of it.** A phone, internet, your subject, and a few spare hours. A no-code studio with a 7-day free trial, and course pages that students searching your subject can find.
 
 You do not need to **quit your job** — evenings and weekends are the model. You do not need to code or buy a studio setup; a no-code branded studio launches in a few clicks. You do not need a big following; ex-students and parents are enough to begin. And you do not need big capital: from ₹3,999 a month or ₹6,999 a year after a 7-day free trial. More in [launching an online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding).
 
@@ -75,7 +75,7 @@ This is the exact sequence that takes a working teacher from idea to first paid 
 2. **Launch your own branded studio (a few clicks)** Sign up on studio.allcoaching.in with a mobile OTP and set your name, logo, and subject. No coding, no card for the 7-day trial — and it is separate from your school job.
 3. **Package one evening or weekend offering** Build one tight product that fits your spare hours: a short recorded mini-course, a weekly live doubt-solving batch, or a test series. Start with one, not ten.
 4. **Price it and turn on payments** Set a fair price (a monthly batch ₹300–1,500 or a recorded course ₹999–4,999) and enable UPI or card. Students enrol and pay directly; you keep 90% on yearly Starter or 100% on monthly plans.
-5. **Bring your first students** Start with your wider circle beyond your own school — relatives, neighbours, ex-students, local groups — and turn on your AllCoaching marketplace listing as an extra, not a guarantee.
+5. **Bring your first students** Start with your wider circle beyond your own school — relatives, neighbours, ex-students, local groups — and share your course page link as an extra, not a guarantee.
 6. **Keep it sustainable and let it compound** Protect your evenings, collect reviews, and reuse a recorded course so income grows without more hours. Reinvest only once the side income is real.
 
 ## Models that fit a working teacher.
@@ -109,7 +109,7 @@ This is the section most "side hustle" pitches skip, and it matters most. A side
 
 The biggest fear for a teacher starting out is "I am not an influencer — who will buy from me?" A standalone website or app gives you a place to teach but no students, and building an audience or buying ads takes time and money a working teacher rarely has.
 
-On AllCoaching, your courses can also be listed on the AllCoaching marketplace app, where some students searching for your subject, exam, or language may find you, but that is an extra. In practice, new teachers usually get their first students from their own circle — ex-students, parents, neighbours, a free demo class — not from a social-media audience they do not have. This is the same structural idea explained in [how the marketplace listing fits in](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) — as an extra, not the plan.
+On AllCoaching, your courses also get their own pages, where some students searching for your subject, exam, or language may find you, but that is an extra. In practice, new teachers usually get their first students from their own circle — ex-students, parents, neighbours, a free demo class — not from a social-media audience they do not have.
 
 ## The case for starting this month.
 
@@ -162,9 +162,9 @@ Test Series
 
 A paid set of practice tests and mock exams that checks student preparation and gives ranks. Sold alongside a course or batch, it **raises per-student earnings**, especially for competitive exams.
 
-Marketplace Discovery
+Own-Brand Discovery
 
-AllCoaching's multi-educator marketplace where students can search by exam, subject, or language — **an extra place to be found, not a guarantee of students**.
+Your own course pages that state the exam, subject or language — **an extra place to be found, not a guarantee of students**.
 
 Revenue Share Model
 
@@ -202,7 +202,7 @@ As little as a few hours a week if you choose a time-light model. A recorded min
 
 **Do I need a big following or audience to start?**
 
-No. Any website or app needs you to bring the audience; a marketplace listing can add a few searchers on top, but it is not a guarantee. On AllCoaching, your own circle of ex-students and parents is where the first students usually come from, so you can start without a big following or ads.
+No. Any website or app needs you to bring the audience; your course pages can add a few searchers on top, but it is not a guarantee. On AllCoaching, your own circle of ex-students and parents is where the first students usually come from, so you can start without a big following or ads.
 
 **What does it cost a teacher to start online coaching?**
 
@@ -210,7 +210,7 @@ On AllCoaching it starts with a 7-day free trial, then ₹6,999 a year plus a 10
 
 **How will students find my coaching if I am new?**
 
-Two ways: first, your own wider circle beyond your school — relatives, neighbours, former students, local WhatsApp groups; and second, a free demo class, short YouTube lessons and your AllCoaching marketplace listing as an extra. The listing can add a few searchers, but it is not a guarantee of students.
+Two ways: first, your own wider circle beyond your school — relatives, neighbours, former students, local WhatsApp groups; and second, a free demo class, short YouTube lessons and your own course pages as an extra. Course pages on Google can add a few searchers, but they are not a guarantee of students.
 
 **How soon can the side income start coming in?**
 

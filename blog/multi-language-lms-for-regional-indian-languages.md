@@ -18,7 +18,7 @@ If you teach in Hindi, Tamil, Telugu, Bengali, Marathi or another Indian languag
 
 - **The "multi-language LMS" category solves UI translation, not content discovery** — Moodle, Canvas, Teachable, Thinkific, Graphy, Classplus all translate menus but leave educators and students to handle language-matching manually.
 - **India has 22 scheduled languages under the Eighth Schedule of the Constitution** — Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Urdu, Kannada, Odia, Malayalam, Punjabi, Assamese plus 10 more — all endorsed by NEP 2020 as mediums of instruction.
-- **On AllCoaching you teach in your own language** — Hindi, Tamil, Telugu, Bengali, Marathi or another Indian language, or Hinglish — on your own academy and app, with a marketplace listing where students browse by language as an extra.
+- **On AllCoaching you teach in your own language** — Hindi, Tamil, Telugu, Bengali, Marathi or another Indian language, or Hinglish — on your own academy and app.
 - **Regional-language courses can convert well** with students who prefer that language — lower comprehension friction, higher cultural fit and less crowded competition all help, though results vary.
 - **NEP 2020's mother-tongue mandate creates structural demand** for regional-language online teaching content — the policy explicitly prioritises mother-tongue instruction till at least Grade 5 (preferably Grade 8) and endorses regional-language education through higher education.
 
@@ -60,7 +60,7 @@ Here is the honest 2026 landscape of multi-language LMS options for Indian educa
 
 **Graphy (Unacademy-owned).** Indian white-label app builder. Hindi UI is the main regional-language support; Tamil, Telugu, Bengali, Marathi interface availability varies. Multi-language is a UI feature, not a discovery feature. Educator brings their own students through external marketing. Best fit: Hindi-medium educators with existing audiences who want a branded app.
 
-**Classplus.** Indian coaching-institute-focused platform. Hindi UI strong, regional language interface support narrower than Graphy. Multi-language UI but no marketplace discovery. Designed for institutes that already have student cohorts moving from offline to online — not for individual educators acquiring students from open market.
+**Classplus.** Indian coaching-institute-focused platform. Hindi UI strong, regional language interface support narrower than Graphy. Multi-language UI only. Designed for institutes that already have student cohorts moving from offline to online — not for individual educators acquiring students from open market.
 
 Question Often Asked
 
@@ -100,11 +100,11 @@ Capability 03 · Your Own Brand
 
 Every plan includes a website on your own domain and your own branded Android app (iOS on Growth and Pro, after 30 days), so students find and remember you, in their language.
 
-Capability 04 · Marketplace Listing
+Capability 04 · Course Pages with SEO
 
 ### An extra place to be found
 
-Your courses are also listed in the AllCoaching student app, where students browse by exam, subject and language. It is a supporting channel, not a promise of students — your own YouTube, WhatsApp and search presence in your language stays the main engine.
+Each course gets its own page on your website, so students searching in their language can find it on Google. It is a supporting channel, not a promise of students — your own YouTube, WhatsApp and search presence in your language stays the main engine.
 
 ## How regional-language discovery actually works.
 
@@ -114,7 +114,7 @@ Regional-language students find teachers through three main routes, and a good s
 
 **Route 2 — YouTube and community groups.** Short free lessons in your language on YouTube, and regular updates in regional WhatsApp and Telegram groups, reach students who prefer your medium — and send them to your academy.
 
-**Route 3 — Marketplace browsing.** In the AllCoaching student app, students can browse by exam, subject and language; your listing is one more place they can find you.
+**Route 3 — Referrals.** Course pages in your language give students one more way to find you on Google.
 
 Question Often Asked
 
@@ -142,7 +142,7 @@ LMS hosting and maintenance, payment gateway and reconciliation, page builder, p
 
 #### AllCoaching — your own academy
 
-Monthly Starter at 0% commission: **₹3,999 × 12 = ₹47,988** a year (or yearly Growth: ₹12,999 + 7.5% of ₹12L = ₹1,02,999). Includes hosting, your own domain and app, UPI checkout, pages and a marketplace listing. **Marketing in your language is still needed** — but you are no longer paying for an LMS, a page builder and gateway integration separately. 100% of each sale stays with you on a monthly plan.
+Monthly Starter at 0% commission: **₹3,999 × 12 = ₹47,988** a year (or yearly Growth: ₹12,999 + 7.5% of ₹12L = ₹1,02,999). Includes hosting, your own domain and app, UPI checkout and pages. **Marketing in your language is still needed** — but you are no longer paying for an LMS, a page builder and gateway integration separately. 100% of each sale stays with you on a monthly plan.
 
 The saving comes from not assembling and maintaining the LMS, page and payment stack yourself. The SEO and marketing line does not disappear on any platform — **what changes is that your marketing effort goes into content in your language rather than into keeping software running**.
 
@@ -162,7 +162,7 @@ Operational sequence for setting up regional-language teaching on AllCoaching fr
 2. **Step 2: Choose your teaching language and the students you serve** Pick your main teaching language (and a second one if you teach in two), and the exams, boards and regions you serve. Say this clearly on every course page.
 3. **Step 3: Video, audio, PDF, text — any language, any script** Upload lectures, PDFs and tests in the language you teach. Code-mixed Hinglish or Tanglish teaching is fine — say so in the course description so students know what to expect.
 4. **Step 4: One sentence per course, in your teaching language** The highest-leverage discovery field. Write it in your native script — Devanagari, Tamil script, Bengali script — for the language-preferring buyer query you want to rank on. Example (Tamil): "NEET 2026 உயிரியல் தமிழ் வழியில் — 90 நாள் crash course, தினசரி DPP, full syllabus, ₹4,999."
-5. **Step 5: Publish, list, and share in your language** Publish the course, switch on your marketplace listing, and share free lessons in your language on YouTube and in the WhatsApp and Telegram groups your students use. Paid ads are optional; consistent free content in your language is what compounds.
+5. **Step 5: Publish and share in your language** Publish the course and share free lessons in your language on YouTube and in the WhatsApp and Telegram groups your students use. Paid ads are optional; consistent free content in your language is what compounds.
 
 **An honest expectation.** How soon the first students arrive depends on your existing audience and how consistently you publish in your language; no platform can promise a date. Each additional lecture, PDF or test in your language gives students one more way to find and trust you.
 
@@ -172,7 +172,7 @@ For a worked example in one language, see [Kerala PSC coaching in Malayalam on y
 
 The "multi-language LMS for regional Indian languages" question is the wrong question for most independent regional-language educators. The right question is — where will students who prefer my language and live in my region actually find me? The answer is an academy in your own language, plus visibility where students who prefer it search.
 
-On AllCoaching: your own academy and app, content and course pages in your language, UPI and card checkout, and a marketplace listing, from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale (excluding GST). Illustratively, the same Tamil-medium ₹12 lakh educator pays ₹47,988 a year on monthly Starter (0% commission), instead of paying separately for an LMS, gateway stack and page builder; marketing in Tamil is still needed either way.
+On AllCoaching: your own academy and app, content and course pages in your language, and UPI and card checkout, from ₹3,999 a month at 0% commission or ₹6,999 a year plus 10% per sale (excluding GST). Illustratively, the same Tamil-medium ₹12 lakh educator pays ₹47,988 a year on monthly Starter (0% commission), instead of paying separately for an LMS, gateway stack and page builder; marketing in Tamil is still needed either way.
 
 Use a standalone multi-language LMS if — (1) you run an institutional program with a captive student cohort that does not need external discovery, (2) you have a large marketing budget you specifically want to allocate to regional-language paid acquisition, (3) you want bespoke architectural control over the UI translation chrome. For most other Indian regional-language educators, a ready-made academy in their own language ships faster and frees them to do the work only they can do: teach in their language.
 
@@ -247,19 +247,19 @@ Writing words from one script in the characters of another — **"namaste" writt
 
 **What is the best multi-language LMS for regional Indian languages in 2026?**
 
-The question itself is the wrong frame. Traditional multi-language LMSes (Moodle, Canvas, Teachable, Thinkific, Graphy, Classplus) treat 'multi-language' as a UI translation problem — they translate the LMS menus and buttons into multiple languages, then leave the educator to translate course content manually and let students manually filter by language. The real bottleneck for Indian regional-language educators is content discovery — how does a Tamil-medium NEET aspirant find a Tamil-medium teacher? On AllCoaching you teach in your own language on your own academy and app, with a marketplace listing where students can browse by language as an extra — discovery in your language still comes mainly from your own content and channels.
+The question itself is the wrong frame. Traditional multi-language LMSes (Moodle, Canvas, Teachable, Thinkific, Graphy, Classplus) treat 'multi-language' as a UI translation problem — they translate the LMS menus and buttons into multiple languages, then leave the educator to translate course content manually and let students manually filter by language. The real bottleneck for Indian regional-language educators is content discovery — how does a Tamil-medium NEET aspirant find a Tamil-medium teacher? On AllCoaching you teach in your own language on your own academy and app — discovery in your language still comes mainly from your own content and channels.
 
-**How do regional-language students find a teacher on AllCoaching?**
+**How do regional-language students find my academy?**
 
-Mostly through the educator's own channels — search, YouTube and community groups in their language — landing on the educator's academy and app. Every plan also lists courses in the AllCoaching student app, where students browse by exam, subject and language. Writing course titles and descriptions in your teaching language (and in transliteration) helps on every one of these surfaces.
+Mostly through the educator's own channels — search, YouTube and community groups in their language — landing on the educator's academy and app. Every plan also gives each course its own page, which you can write in your language. Writing course titles and descriptions in your teaching language (and in transliteration) helps on every one of these surfaces.
 
 **Which Indian languages does AllCoaching support for teaching content?**
 
-AllCoaching is language-agnostic on content. Educators can upload video, audio, PDF, text, and live class material in any of the 22 scheduled languages — Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Urdu, Kannada, Odia, Malayalam, Punjabi, Assamese, Maithili, Santali, Kashmiri, Nepali, Sindhi, Dogri, Konkani, Manipuri, Bodo, Sanskrit — plus Hinglish, English, regional dialects like Bhojpuri, Magahi, Chhattisgarhi, Haryanvi, Rajasthani, and code-mixed combinations. Your marketplace listing and course pages can be in whichever language you teach.
+AllCoaching is language-agnostic on content. Educators can upload video, audio, PDF, text, and live class material in any of the 22 scheduled languages — Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Urdu, Kannada, Odia, Malayalam, Punjabi, Assamese, Maithili, Santali, Kashmiri, Nepali, Sindhi, Dogri, Konkani, Manipuri, Bodo, Sanskrit — plus Hinglish, English, regional dialects like Bhojpuri, Magahi, Chhattisgarhi, Haryanvi, Rajasthani, and code-mixed combinations. Your course pages can be in whichever language you teach.
 
 **How much does a multi-language LMS cost for an Indian educator in 2026?**
 
-Honest 2026 costs — Moodle (open source, self-hosted) ₹24,000–₹3,00,000/year hosting + plugin maintenance. Moodle Cloud hosted ₹50K–₹3L/year. Canvas LMS ₹50K–₹2L+/year institutional. Teachable ₹42,000+/year basic. Thinkific ₹33,600–₹1,92,000/year. Graphy and Classplus in India ₹35K–₹3L+/year. AllCoaching is from ₹3,999 a month at 0% commission, or ₹6,999 a year plus a 10% fee per sale, excluding GST — content in any language, your own app and a marketplace listing included, with no per-language fee.
+Honest 2026 costs — Moodle (open source, self-hosted) ₹24,000–₹3,00,000/year hosting + plugin maintenance. Moodle Cloud hosted ₹50K–₹3L/year. Canvas LMS ₹50K–₹2L+/year institutional. Teachable ₹42,000+/year basic. Thinkific ₹33,600–₹1,92,000/year. Graphy and Classplus in India ₹35K–₹3L+/year. AllCoaching is from ₹3,999 a month at 0% commission, or ₹6,999 a year plus a 10% fee per sale, excluding GST — content in any language and your own app included, with no per-language fee.
 
 **Do I need to translate my course content to reach regional-language students?**
 
@@ -275,7 +275,7 @@ Moodle's plugin translates the LMS interface chrome only — menu labels, button
 
 **Can students learn in their preferred regional language on AllCoaching?**
 
-Yes. Students learn in whatever language the educator teaches, on the educator's own academy and app, and can browse the AllCoaching marketplace by language. The educator chooses the teaching language; a Tamil-medium NEET aspirant chooses a Tamil-medium course.
+Yes. Students learn in whatever language the educator teaches, on the educator's own academy and app. The educator chooses the teaching language; a Tamil-medium NEET aspirant chooses a Tamil-medium course.
 
 **What is the conversion impact of teaching in regional language on AllCoaching?**
 
@@ -283,7 +283,7 @@ With students who prefer that language, regional-language courses often convert 
 
 **How do I set up my regional language teaching on AllCoaching?**
 
-Five-step setup. (1) Start the 7-day free trial at studio.allcoaching.in and write your name and bio in your teaching language. (2) Decide your teaching language and the exams and regions you serve. (3) Upload course content in that language — video, PDFs, tests. (4) Write each course description in your teaching language. (5) Publish, switch on your marketplace listing and share free lessons on YouTube and in regional groups. Setup takes a few clicks after the 7-day free trial starts.
+Five-step setup. (1) Start the 7-day free trial at studio.allcoaching.in and write your name and bio in your teaching language. (2) Decide your teaching language and the exams and regions you serve. (3) Upload course content in that language — video, PDFs, tests. (4) Write each course description in your teaching language. (5) Publish and share free lessons on YouTube and in regional groups. Setup takes a few clicks after the 7-day free trial starts.
 
 ## Sources
 

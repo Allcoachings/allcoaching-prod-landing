@@ -81,9 +81,9 @@ schema_extra:
   '@type': SoftwareApplication
   name: AllCoaching — build your own online academy
   applicationCategory: BusinessApplication
-  applicationSubCategory: EducatorMarketplace
+  applicationSubCategory: LearningManagementSystem
   operatingSystem: Web, Android, iOS
-  description: 'AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes, UPI checkout and a listing on the AllCoaching marketplace app. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).'
+  description: 'AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes and UPI checkout. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).'
   url: https://studio.allcoaching.in/
   image: https://allcoaching-store.b-cdn.net/blog-images/future-ready-features-for-online-teaching-apps.webp
   offers:
@@ -177,7 +177,7 @@ schema_extra:
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
   - 'Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager'
   - UPI and card checkout with payments into your own Razorpay
-  - Listing on the AllCoaching marketplace app
+  - Course pages with SEO
   - 7-day free trial, no card needed
   provider:
     '@id': https://allcoaching.in/#organization
@@ -234,7 +234,7 @@ schema_extra:
     description: 'Mature: Students and payments exportable; ask what happens if you stop.'
   - '@type': ListItem
     position: 10
-    name: Discovery or marketplace listing
+    name: Own-brand discovery
     description: 'Varies: A place where students can find you; never a guarantee of students.'
   - '@type': ListItem
     position: 11
@@ -255,8 +255,8 @@ schema_extra:
     description: A teaching app that keeps the educator’s brand, students and data with them, works on students’ phones and languages, and can add new tools without forcing a move.
   - '@type': DefinedTerm
     '@id': '#dfn-marketplace-discovery'
-    name: Marketplace listing
-    description: A place where students can search and find educators; on AllCoaching, a listing on the AllCoaching marketplace app on every plan. An extra channel, not a guarantee.
+    name: Course page
+    description: A page where students can find your course; on AllCoaching, course pages with SEO on your own domain on every plan. An extra channel, not a guarantee.
   - '@type': DefinedTerm
     '@id': '#dfn-drm'
     name: DRM and watermarking
@@ -275,10 +275,10 @@ faq:
 - q: Which features matter most for Indian educators?
   a: Your own website and app, UPI checkout with automatic access, live classes, tests, content protection, Hindi or regional language support and data export are mature and matter most. AI drafting tools and predictive analytics are earlier and vary by vendor.
 - q: What does AllCoaching offer today?
-  a: Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, UPI and card checkout with payments into your own Razorpay, and a listing on the AllCoaching marketplace app.
+  a: Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, and UPI and card checkout with payments into your own Razorpay.
 - q: How much does AllCoaching cost?
   a: Every plan starts with a 7-day free trial, no card needed. Then monthly plans are ₹3,999, ₹5,999 or ₹7,999 at 0% commission, or yearly plans are ₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5% per sale. Prices exclude GST; there is no setup fee.
-- q: Does a marketplace listing guarantee students?
+- q: Do course pages with SEO guarantee students?
   a: No. It is a place where students can find you, and it helps most when your niche is specific. Your own content and channels still bring most students.
 - q: Should I switch platforms now?
   a: Switch if you cannot own your domain, app or data, or if payments and access are still manual. Stay if your platform meets your needs. If you are mid-contract, test a new platform near the end of your term and move at renewal.
@@ -296,7 +296,7 @@ faq:
 <li><strong>Future-ready means ownership and fit:</strong> your own brand, domain, app and exportable data, on the phones your students use.</li>
 <li><strong>Twelve features are worth checking</strong> — from your own app and payments to AI tools and analytics — but they are not equally mature.</li>
 <li><strong>Ask every vendor to show, not tell:</strong> run one course, one live class and one payment in a trial before you decide.</li>
-<li><strong>AllCoaching today:</strong> own website and Android app on every plan (iOS on Growth and Pro, after 30 days), courses, tests, live classes on YouTube Live or Zoom plus a built-in live classroom, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, and a marketplace listing.</li>
+<li><strong>AllCoaching today:</strong> own website and Android app on every plan (iOS on Growth and Pro, after 30 days), courses, tests, live classes on YouTube Live or Zoom plus a built-in live classroom, DRM and watermarking, and plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager.</li>
 <li><strong>Pricing:</strong> 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).</li>
 <li><strong>Discovery helps but is not guaranteed</strong> — your own content and channels still bring most students.</li>
 </ul>
@@ -337,7 +337,7 @@ faq:
 <div class="cmp-r4"><span>7. Hindi, Hinglish and regional content</span><span>Mature</span><span>Text and video in your language render correctly on a phone.</span><span></span></div>
 <div class="cmp-r4"><span>8. WhatsApp and analytics plugins</span><span>Mature</span><span>WhatsApp, Google Analytics, Meta Pixel and Tag Manager connect without code.</span><span></span></div>
 <div class="cmp-r4"><span>9. Data export</span><span>Mature</span><span>Students and payments exportable; ask what happens if you stop.</span><span></span></div>
-<div class="cmp-r4"><span>10. Discovery or marketplace listing</span><span>Varies</span><span>A place where students can find you; never a guarantee of students.</span><span></span></div>
+<div class="cmp-r4"><span>10. Own-brand discovery</span><span>Varies</span><span>A place where students can find you; never a guarantee of students.</span><span></span></div>
 <div class="cmp-r4"><span>11. AI drafting tools (questions, notes)</span><span>Early</span><span>Useful with a human review step; check whether the vendor offers them or you use your own AI tool.</span><span></span></div>
 <div class="cmp-r4"><span>12. Predictive analytics and AI tutoring</span><span>Early</span><span>Promising but uneven; ask for a live demo on your own content.</span><span></span></div>
 </div></div>
@@ -355,7 +355,7 @@ faq:
 <li>Unlimited live classes on YouTube Live or Zoom, plus a built-in live classroom with monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly).</li>
 <li>DRM and watermarking; coupons and lead forms; page builder and blog.</li>
 <li>Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager, Play Console and App Store Connect.</li>
-<li>UPI and card checkout with payments into your own Razorpay; a listing on the AllCoaching marketplace app.</li>
+<li>UPI and card checkout with payments into your own Razorpay.</li>
 </ul>
 <p>Pricing: 7-day free trial (no card), then monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale; GST extra. For anything not on this list — such as specific AI tools — ask us and test it in the trial before relying on it.</p>
 </section>
@@ -365,8 +365,8 @@ faq:
 <section class="py-14 md:py-16 border-b border-[#E6E8F0]" id="ch4">
 <p class="kicker">Section 04</p>
 <h2 class="h-chap font-display mt-3">Discovery —<br/><em>useful, but not a promise.</em></h2>
-<p class="mt-7">Discovery is the feature that can bring new students, which is why vendors talk about it most. Be precise about what it is: a place where students can search and find you. On AllCoaching every plan includes a listing on the AllCoaching marketplace app, where students can search by subject, exam and language.</p>
-<p>What it cannot do is guarantee students. Your own content (YouTube, Instagram), your WhatsApp groups, Google search on your own domain and your existing students remain the main channels. Treat a marketplace listing as one more door.</p>
+<p class="mt-7">Discovery is the feature that can bring new students, which is why vendors talk about it most. Be precise about what it is: a place where students can search and find you. On AllCoaching every plan includes course pages with SEO on your own domain.</p>
+<p>What it cannot do is guarantee students. Your own content (YouTube, Instagram), your WhatsApp groups, Google search on your own domain and your existing students remain the main channels. Treat search as one more door.</p>
 </section>
 <div class="orn">· · ·</div>
 
@@ -482,8 +482,8 @@ faq:
 </div>
 <div class="def">
 <p class="def-l">Term</p>
-<h3><dfn id="dfn-marketplace-discovery">Marketplace listing</dfn></h3>
-<p>A place where students can search and find educators; on AllCoaching, a listing on the AllCoaching marketplace app on every plan. An extra channel, not a guarantee.</p>
+<h3><dfn id="dfn-marketplace-discovery">Course pages with SEO</dfn></h3>
+<p>A page where students can find your course; on AllCoaching, course pages with SEO on your own domain on every plan. An extra channel, not a guarantee.</p>
 </div>
 <div class="def">
 <p class="def-l">Term</p>
@@ -510,14 +510,14 @@ faq:
     <p class="kicker">More from AllCoaching Blog</p>
     <h2 class="h-chap font-display mt-3">Continue <em>reading</em></h2>
     <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-      <a style="text-decoration:none" href="/blogs/en/graphy-alternative-with-organic-marketplace-traffic" class="blog-card" aria-label="Read: Graphy Alternative with Organic Marketplace Traffic">
+      <a style="text-decoration:none" href="/blogs/en/graphy-alternative-with-organic-marketplace-traffic" class="blog-card" aria-label="Read: Graphy Alternative With Your Own Organic Traffic">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cover.webp?v=20261204" alt="Graphy Alternative with Organic Marketplace Traffic — AllCoaching own-academy platform 2026" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/graphy-alternative-with-organic-marketplace-traffic/cover.webp?v=20261204" alt="Graphy Alternative With Your Own Organic Traffic — AllCoaching own-academy platform 2026" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">Platforms · 2026</span>
-          <h3>Graphy Alternative with Organic Marketplace Traffic</h3>
-          <p>How a marketplace listing and your own website work together for Indian educators.</p>
+          <h3>Graphy Alternative With Your Own Organic Traffic</h3>
+          <p>How your own website and channels help Indian educators get found.</p>
           <div class="blog-card-meta">
             <span>By Amit Ratan</span><span class="dot"></span><span>22 min read</span>
           </div>
@@ -575,7 +575,7 @@ faq:
 
         <details>
           <summary>What does AllCoaching offer today?</summary>
-          <p>Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, UPI and card checkout with payments into your own Razorpay, and a listing on the AllCoaching marketplace app.</p>
+          <p>Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, and UPI and card checkout with payments into your own Razorpay.</p>
         </details>
 
         <details>
@@ -584,7 +584,7 @@ faq:
         </details>
 
         <details>
-          <summary>Does a marketplace listing guarantee students?</summary>
+          <summary>Do course pages with SEO guarantee students?</summary>
           <p>No. It is a place where students can find you, and it helps most when your niche is specific. Your own content and channels still bring most students.</p>
         </details>
 

@@ -18,7 +18,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 
 ## When AllCoaching is not the fit
 
-- **You want a marketplace to sell your course for you.** AllCoaching is your own academy; you bring the students. The marketplace listing is only an extra channel.
+- **You want a marketplace to sell your course for you.** AllCoaching is your own academy; you bring the students.
 - **You sell one short course a few times a year.** A payment link and a shared drive may be enough until sales grow.
 - **Your library is far bigger than 512 GB.** Storage can be extended on any plan, or Growth gives 1 TB and Pro up to 3 TB on yearly billing.
 

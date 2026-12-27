@@ -11,7 +11,7 @@
     "private lms for offline coaching"
   ],
   "situation": "Private app, own students only",
-  "question": "I run an offline coaching and want an app only for the students already enrolled with me. <b>Can I keep it private, with no public selling and no marketplace listing, and which plan do I need?</b>",
+  "question": "I run an offline coaching and want an app only for the students already enrolled with me. <b>Can I keep it private, with no public selling, and which plan do I need?</b>",
   "who": [
     "Offline coaching centre",
     "About 200 enrolled students",
@@ -57,8 +57,8 @@
       "Preferences in the studio has an access lock, and crawl settings for Google, Bing and AI crawlers. Before launch, use the 7-day free trial to check on a phone that is not a student's what the website and app show."
     ],
     [
-      "The marketplace is not the point",
-      "Listing on the AllCoaching marketplace is an extra channel, never the reason for the plan. If you want your courses kept off it, ask us on WhatsApp at +91 98899 77262 before you publish."
+      "Public selling is not the point",
+      "Public selling is optional and never the reason for the plan. If you want your courses kept off it, ask us on WhatsApp at +91 98899 77262 before you publish."
     ],
     [
       "Batches, tests and notes in one app",
@@ -113,8 +113,8 @@
       "Turn on the access lock in Preferences and switch off search-engine crawling in the crawl settings. Then use the 7-day free trial to check what a visitor who is not your student sees on the website and in the app before you invite the batch."
     ],
     [
-      "Will my courses appear on the AllCoaching marketplace?",
-      "The marketplace listing is an extra channel on every plan, not something your academy needs. If you do not want your courses listed there, ask us on WhatsApp at +91 98899 77262 before you publish."
+      "Will my courses be listed publicly?",
+      "Your academy has its own website and app under your own brand. If you do not want your courses listed there, ask us on WhatsApp at +91 98899 77262 before you publish."
     ],
     [
       "How do I add 200 students without each one signing up?",
@@ -148,7 +148,7 @@
     ],
     [
       "en",
-      "Closed student app for an offline institute, without a marketplace listing"
+      "Closed student app for an offline institute"
     ]
   ],
   "next": [

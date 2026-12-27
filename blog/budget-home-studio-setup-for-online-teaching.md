@@ -120,7 +120,7 @@ Spend heavily on premium studio gear. Upload to a personal app or YouTube. Spend
 
 #### 2026 approach
 
-Build ₹15,000 working studio. Publish 10 posts + 10 video classes on your own academy and share them where your students are, with a marketplace listing as an extra. **No ad spend is required to start**; how fast the studio pays for itself depends on your audience.
+Build ₹15,000 working studio. Publish 10 posts + 10 video classes on your own academy and share them where your students are. **No ad spend is required to start**; how fast the studio pays for itself depends on your audience.
 
 Question Often Asked
 
@@ -213,7 +213,7 @@ Almost everything you need is free. OBS Studio for recording and live streaming,
 
 **How do I get started with online teaching after setting up the studio?**
 
-Setting up the studio is the easy half. The harder half — getting students — comes from publishing where students already search: YouTube, community groups, Google and marketplaces. AllCoaching gives you your own academy and app plus a marketplace listing as an extra, with no ad budget required to start — though no platform can promise when students arrive.
+Setting up the studio is the easy half. The harder half — getting students — comes from publishing where students already search: YouTube, community groups, Google and marketplaces. AllCoaching gives you your own academy and app, with no ad budget required to start — though no platform can promise when students arrive.
 
 ## Sources
 

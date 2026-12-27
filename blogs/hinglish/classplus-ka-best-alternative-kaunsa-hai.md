@@ -325,7 +325,7 @@ Chhote institute ke liye aam taur par kam fixed kharcha aur free trial best reht
 
 **Kya koi Classplus alternative students bhi laata hai?**
 
-Zyada tar alternatives tools hain; students dhoondhna aapka hi kaam rehta hai. AllCoaching aapke courses AllCoaching marketplace app par bhi list karta hai, jisse discovery mein madad milti hai, par aapki apni website, YouTube, Instagram aur WhatsApp hi students tak pahunchne ke main raaste rehte hain.
+Zyada tar alternatives tools hain; students dhoondhna aapka hi kaam rehta hai. Aapki apni website, YouTube, Instagram aur WhatsApp hi students tak pahunchne ke main raaste hain.
 
 ## Sources
 

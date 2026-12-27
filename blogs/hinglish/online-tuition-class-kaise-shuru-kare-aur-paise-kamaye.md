@@ -23,7 +23,7 @@ Agar abhi sirf 2-4 bachche padhate hain, to WhatsApp aur UPI kaafi hai, platform
 - **Online tuition class bina investment shuru ho sakti hai.** Sirf ek subject me expertise, smartphone ya laptop, aur internet chahiye. AllCoaching par kuch clicks me branded studio set hota hai, bina coding, plan Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%) se.
 - **Paise kamaane ke 5 models hain:** monthly live batch fee, ek baar wala recorded course, test series, notes PDF, aur premium 1-on-1 mentorship. Beginner ek model se shuru karke baaki add karta hai.
 - **Beginner fees ranges (illustrative):** monthly batch usually Rs 300-1,500, full course Rs 999-4,999, subject aur level par depend. School subjects ki fees competitive exams se kam hoti hai.
-- **Sabse bada bottleneck students hain, content nahi.** Pehle 3-5 students apne circle se, phir free demo, YouTube aur referrals se; AllCoaching marketplace listing ek extra hai, guarantee nahi.
+- **Sabse bada bottleneck students hain, content nahi.** Pehle 3-5 students apne circle se, phir free demo, YouTube aur referrals se; apne course pages ek extra hain, guarantee nahi.
 - **Educator yearly Starter par 90% aur monthly plans par 100% revenue rakhta hai.** Student ka payment seedha aapke apne Razorpay account me aata hai.
 - **Home tuition online le jaane par teaching style wahi rehta hai.** Badalte hain reach (mohalle se aage), structure (live batch, tests, notes ek jagah) aur fees (pay karte hi access, chasing nahi). Board classes me parents live batch ke saath tests aur doubt-solving ke liye pay karte hain.
 - **Consistent income 2-3 batches ke baad build hoti hai** jab reviews aur word-of-mouth chalte hain. Retention (students ka bane rehna) long-term earning ki asli chaabi hai.
@@ -87,7 +87,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 3. **Pehla course ya live batch banayein** Ek chhota structured course ya weekly live batch design karein, syllabus, schedule, aur 2-3 sample lessons ke saath, taaki student ko clear pata ho woh kya seekhega.
 4. **Beginner-friendly pricing set karein** Shuru me monthly batch fee (Rs 300-1,500) ya full-course price (Rs 999-4,999) rakhein. Pehle batch ka launch discount initial reviews aur momentum deta hai.
 5. **Payment aur enrolment on karein** Studio me UPI ya card payment enable karein. Student turant join karta hai; platform fee (agar yearly plan hai) ke baad paisa seedha aapke apne Razorpay account me aata hai.
-6. **Pehle students laayein** Apna WhatsApp, family, aur local circle se pehle 3-5 students laayein, aur AllCoaching marketplace listing ko ek extra ki tarah on karein, guarantee nahi.
+6. **Pehle students laayein** Apna WhatsApp, family, aur local circle se pehle 3-5 students laayein, aur apne course page ka link share karein.
 7. **Feedback se improve aur scale karein** Pehle batch ke feedback se content sudhaarein, results aur testimonials collect karein, phir test series aur notes add karke per-student earning badhaayein.
 
 ## Live batch ke saath, tests aur doubt-solving.
@@ -142,9 +142,9 @@ Haan. **Demo students ka risk khatam karti hai aur aapki teaching ka direct proo
 
 Pehle 10 students laana sabse mushkil step hai. Sequence: **pehle 3-5 students apne circle (WhatsApp, family, local contacts) se laao, strong demo class do, aur unke results aur reviews ko apna pehla proof banao**.
 
-Apna circle jaldi khatam ho jaata hai, isliye next levers **free demo, YouTube aur referrals** hain. AllCoaching par aapki academy marketplace app par bhi list ho sakti hai, jaha students exam, subject ya language search karte hain; yeh extra channel hai, guarantee nahi, aur apne channels ki jagah nahi leta. Isi liye [zero-investment online teaching business](https://allcoaching.in/blogs/hinglish/zero-investment-online-teaching-business-india) me discovery sabse bada factor hai.
+Apna circle jaldi khatam ho jaata hai, isliye next levers **free demo, YouTube aur referrals** hain. AllCoaching par aapki academy ke course pages par exam, subject aur language saaf likhein; yeh extra channel hai, guarantee nahi, aur apne channels ki jagah nahi leta. Isi liye [zero-investment online teaching business](https://allcoaching.in/blogs/hinglish/zero-investment-online-teaching-business-india) me discovery sabse bada factor hai.
 
-> Apna circle aapko pehle 5 students deta hai. Agle 50 free demo, YouTube aur referrals se aate hain; marketplace listing sirf ek extra darwaza hai.
+> Apna circle aapko pehle 5 students deta hai. Agle 50 free demo, YouTube aur referrals se aate hain.
 
 ## Beginner galtiyaan, jo earning rok deti hain.
 
@@ -169,7 +169,7 @@ Pattern saaf hai:
 - **Narrow niche chuno**, general teacher banne ki koshish mat karo.
 - **Pehle students, phir investment**, studio se shuru karo.
 - **Live batch trust ke liye, recorded course scale ke liye**, dono stack karo.
-- **Marketplace listing on rakho**, ek extra darwaze ki tarah, guarantee nahi.
+- **Apna course page public rakho**, ek extra darwaze ki tarah, guarantee nahi.
 - **Retention par dhyan do**, purane students naye se zyada profitable hote hain.
 
 Aaj shuru karein: studio.allcoaching.in par 7-day free trial (bina card) lijiye, apna branded online tuition studio set kijiye, aur pehla batch launch kijiye.
@@ -219,9 +219,9 @@ Branded Studio
 
 Educator ke apne naam aur logo wala online tuition platform (web plus mobile) jaha classes, payments, aur students manage hote hain. White-label studio par **students ko tutor ka brand dikhta hai, AllCoaching engine ki tarah neeche chalta hai**.
 
-Marketplace Discovery
+Own-Brand Discovery
 
-AllCoaching ka marketplace app jaha students exam, subject ya language search karke tutors ko dhoondh sakte hain. **Yeh ek extra channel hai, guarantee nahi; pehle students apne circle se hi aate hain**.
+Aapke apne course pages, jaha students exam, subject ya language dekh sakte hain. **Yeh ek extra channel hai, guarantee nahi; pehle students apne circle se hi aate hain**.
 
 Home Tuition
 
@@ -267,7 +267,7 @@ Minimum: ek subject me solid expertise, ek smartphone ya laptop with camera, sta
 
 **Pehle online tuition students kaise laye bina ad budget ke?**
 
-Pehle 3-5 students apne WhatsApp, family aur local circle se laayein, aur AllCoaching marketplace listing on karein, jaha students exam ya subject search karke aapko dhoondh sakte hain. Ek free demo class aur initial students ke reviews trust build karte hain, jisse organic enrolment badhti hai, paid ads ki zaroorat ke bina.
+Pehle 3-5 students apne WhatsApp, family aur local circle se laayein, aur apne course pages par exam aur subject saaf likhein, taaki search karne wale students aapko dhoondh sakein. Ek free demo class aur initial students ke reviews trust build karte hain, jisse organic enrolment badhti hai, paid ads ki zaroorat ke bina.
 
 **Online tuition shuru karne me kitna time lagta hai?**
 
