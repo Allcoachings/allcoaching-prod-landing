@@ -157,7 +157,7 @@ What a board teacher gets from ₹3,999 a month or ₹6,999 a year
 - **Notes and test series sold behind a paywall**, not forwarded as loose files.
 - **Student records** holding batch, attendance and fee history together.
 - **Fee collection** by UPI and card.
-- **Marketplace listing** — an optional extra listing in the AllCoaching app, not a guarantee of students.
+- **Your own website** — course pages on your own domain, not a guarantee of students.
 
 **Plans have a published price**: monthly from ₹3,999 with 0% commission, or yearly from ₹6,999 plus a 10% fee per sale on Starter (prices plus GST), after a 7-day free trial. The fee per sale on yearly plans applies only to what you sell through your academy's checkout. Your own domain and Android app come on every plan.
 

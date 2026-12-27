@@ -115,7 +115,7 @@
       "id": "measure",
       "h2": "How do you track which free channel brings paying students?",
       "toc": "Tracking",
-      "html": "<p><strong>Tag every link you share with UTM labels, ask every new student where they found you, and compare enrolments by channel once a month.</strong> Without this, you end up making more of what gets views instead of what gets students.</p>\n      <ul>\n        <li><strong>UTM tags:</strong> utm_source=youtube, instagram, whatsapp or telegram; utm_medium=social; utm_campaign set to the batch name.</li>\n        <li><strong>One question at enrolment:</strong> \"How did you hear about us?\" with the channels as options.</li>\n        <li><strong>A monthly sheet:</strong> visitors, free sign-ups and paid enrolments per channel.</li>\n      </ul>\n      <p>AllCoaching lets you add your own Meta Pixel and Google Tag Manager to your academy, so the visitors your free content brings today are measured, and if you decide to run ads later you can reach them again. Our <a href=\"/blog/meta-ads-for-coaching-institutes\">Meta ads guide for coaching institutes</a> covers that step. Your courses can also be listed on the AllCoaching marketplace app as an extra place to be discovered; treat it as a bonus channel, not a promise of students.</p>"
+      "html": "<p><strong>Tag every link you share with UTM labels, ask every new student where they found you, and compare enrolments by channel once a month.</strong> Without this, you end up making more of what gets views instead of what gets students.</p>\n      <ul>\n        <li><strong>UTM tags:</strong> utm_source=youtube, instagram, whatsapp or telegram; utm_medium=social; utm_campaign set to the batch name.</li>\n        <li><strong>One question at enrolment:</strong> \"How did you hear about us?\" with the channels as options.</li>\n        <li><strong>A monthly sheet:</strong> visitors, free sign-ups and paid enrolments per channel.</li>\n      </ul>\n      <p>AllCoaching lets you add your own Meta Pixel and Google Tag Manager to your academy, so the visitors your free content brings today are measured, and if you decide to run ads later you can reach them again. Our <a href=\"/blog/meta-ads-for-coaching-institutes\">Meta ads guide for coaching institutes</a> covers that step. Your course pages can also be found on Google; treat it as a bonus channel, not a promise of students.</p>"
     },
     {
       "id": "mistakes",
@@ -189,8 +189,8 @@
       "You need a page where a student can read the syllabus, see the fee and pay. A course page on your own domain does this and can also rank on Google, so every free channel has a place to send people."
     ],
     [
-      "Can a marketplace listing replace my own marketing?",
-      "No. A marketplace listing is an extra place to be discovered, not a promise of students. Your own channels and course pages are what you control and build over time."
+      "Can a platform replace my own marketing?",
+      "No. A platform is a place to teach and sell, not a promise of students. Your own channels and course pages are what you control and build over time."
     ],
     [
       "How much does AllCoaching cost?",

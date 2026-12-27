@@ -73,13 +73,13 @@ Your branded coaching app — capped cohorts with pricing you control, VARC/DILR
 
 One order, line by line: what the student paid, each deduction and what is left for you. Sample data.
 
-Two things stay on your side of the line. **Ownership:** the cohort, the brand, the aspirant relationships and the percentile data remain yours — the platform supplies the engine and a marketplace listing as an extra, not a claim on your practice. **Discovery:** your own channels — YouTube, LinkedIn, Telegram and WhatsApp groups — bring most aspirants, a marketplace listing can add a few searching CAT and MBA entrance, and your free diagnostic mock converts interest into applications. The cold-start mechanics of turning first searches into a first full cohort are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
+Two things stay on your side of the line. **Ownership:** the cohort, the brand, the aspirant relationships and the percentile data remain yours — the platform supplies the engine, not a claim on your practice. **Discovery:** your own channels — YouTube, LinkedIn, Telegram and WhatsApp groups — bring most aspirants, and your free diagnostic mock converts interest into applications. The cold-start mechanics of turning first searches into a first full cohort are in [how to get your first 500 students for a coaching app](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app).
 
 Question Often Asked
 
 ### What's the catch — what do I actually pay to run high-ticket cohorts?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). **What does not exist: a setup fee, a sales limit, or any claim on your cohort and its data.** The marketplace listing is an extra that may help some students find you; it is not a promise of students or sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). **What does not exist: a setup fee, a sales limit, or any claim on your cohort and its data.**
 
 ## Launch your flagship cohort in a weekend.
 
@@ -90,7 +90,7 @@ Because the studio has a published plan price and your frameworks already exist,
 3. **Build the mock series with percentile feedback** VARC, DILR and QA sectionals plus full-length mocks, each returning a percentile — so every attempt tells the aspirant where they stand.
 4. **Schedule evening and weekend live sessions** Strategy classes and mock-analysis at hours working professionals can attend, every session recorded for catch-up.
 5. **Publish a free diagnostic mock as your funnel** Serious aspirants attempt it, see their percentile and your analysis quality, and apply for the paid cohort — proof before price.
-6. **Bring aspirants, then list** Share the free diagnostic mock in your own channels and list the cohort on the marketplace app as an extra — under your own brand, with results compounding on top.
+6. **Bring aspirants, then list** Share the free diagnostic mock in your own channels and list the cohort on your academy website — under your own brand, with results compounding on top.
 
 Moving an existing offline CAT batch online first? The zero-downtime sequence is in [migrating offline coaching online at zero cost](https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost).
 
@@ -149,7 +149,7 @@ WAT-PI Preparation
 
 Coaching for the Written Ability Test, group discussion and personal interview rounds that follow CAT results. **A second selling season**: every shortlisted aspirant needs it, including those who prepared elsewhere.
 
-Marketplace Discovery
+Own-Brand Discovery
 
 Aspirants finding a trainer by searching an exam or language on a shared platform. **It is an extra place to be found, not a guarantee; the trainer's own channels still bring most aspirants.**
 
@@ -161,7 +161,7 @@ The share of each sale the trainer keeps after the platform fee. **On AllCoachin
 
 **How can a CAT or MBA-entrance trainer launch their own coaching app with high-ticket batches?**
 
-On AllCoaching, a CAT or MBA-entrance trainer launches a high-ticket program by creating your own branded studio, designing a capped-seat flagship cohort at a premium price they set, building VARC/DILR/QA sectional and full-length mocks with percentile feedback, and running evening and weekend live mock-analysis sessions with recordings. The launch costs a plan fee from Rs 3,999 a month or Rs 6,999 a year — no setup fee — and the platform charges 0% commission on every monthly plan or 10% per sale on yearly Starter, so the trainer keeps 90% or 100% while a marketplace listing is an extra place where aspirants searching CAT and MBA entrance may find them.
+On AllCoaching, a CAT or MBA-entrance trainer launches a high-ticket program by creating your own branded studio, designing a capped-seat flagship cohort at a premium price they set, building VARC/DILR/QA sectional and full-length mocks with percentile feedback, and running evening and weekend live mock-analysis sessions with recordings. The launch costs a plan fee from Rs 3,999 a month or Rs 6,999 a year — no setup fee — and the platform charges 0% commission on every monthly plan or 10% per sale on yearly Starter, so the trainer keeps 90% or 100%.
 
 **Why does high-ticket pricing work for CAT coaching when cheap courses exist everywhere?**
 
@@ -181,7 +181,7 @@ They are the natural centre of it — a large share of serious MBA-entrance aspi
 
 **How do aspirants find my program if I am not a famous coaching brand?**
 
-Through your own channels first, and results-driven word-of-mouth after. YouTube, LinkedIn, Telegram and WhatsApp groups bring most aspirants, and on AllCoaching a marketplace listing can add a few searching CAT and MBA entrance, as an extra, not a guarantee. A free diagnostic mock is the honest funnel: serious aspirants attempt it, see their percentile and the quality of your analysis, and apply for the paid cohort. From there, MBA aspirants are unusually networked — percentile improvements and admits travel fast through college groups and office circles.
+Through your own channels first, and results-driven word-of-mouth after. YouTube, LinkedIn, Telegram and WhatsApp groups bring most aspirants. A free diagnostic mock is the honest funnel: serious aspirants attempt it, see their percentile and the quality of your analysis, and apply for the paid cohort. From there, MBA aspirants are unusually networked — percentile improvements and admits travel fast through college groups and office circles.
 
 **What does it cost to run a high-ticket CAT program on AllCoaching?**
 

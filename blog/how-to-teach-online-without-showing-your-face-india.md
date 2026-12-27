@@ -76,7 +76,7 @@ Reviews come from verified students, and you can reply to each one. Sample data.
 
 A faceless course sells like any other, because students buy the learning and the outcome: **set a fair price, take payment by UPI, and bring students in through faceless YouTube videos, WhatsApp and referrals, with reviews and a free sample doing the convincing.**
 
-Discovery is what decides whether you get students, and it needs no face either. **Faceless YouTube videos, narrated shorts, WhatsApp groups and referrals bring students**; a marketplace listing is only an extra. The playbook for first students is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free), and pricing is in [how to price your online course in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
+Discovery is what decides whether you get students, and it needs no face either. **Faceless YouTube videos, narrated shorts, WhatsApp groups and referrals bring** students. The playbook for first students is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free), and pricing is in [how to price your online course in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
 
 Question Often Asked
 
@@ -93,7 +93,7 @@ Here is the whole path as six steps, with no camera at any point:
 3. **Record clean screen-and-voice lessons** Record your screen with clear audio in a quiet room, at a steady pace. Good sound matters far more than any camera — a clean voice over a clear screen is a full lesson.
 4. **Build trust without a face** Earn trust with a free sample, visible student results and honest reviews. Outcomes and proof are your credibility — appearance is not.
 5. **Price and take UPI payments** Set a fair price and accept UPI into your own Razorpay. A faceless course sells like any other — students buy the learning, not the face.
-6. **Find students without a face** Post faceless videos on YouTube and share samples on WhatsApp, so students find you without you ever appearing. A marketplace listing is only an extra.
+6. **Find students without a face** Post faceless videos on YouTube and share samples on WhatsApp, so students find you without you ever appearing. Your own website is where students can see your courses.
 
 None of these steps needs a webcam, a studio or your face.
 
@@ -199,15 +199,15 @@ Teachers choose faceless teaching for sound reasons — privacy and personal or 
 
 **How do I sell and get students for a faceless course?**
 
-You sell a faceless course exactly like any other course — set a fair price, take UPI payments into your own Razorpay, and bring students in through faceless YouTube videos, WhatsApp and referrals, with reviews and a free sample to convert them. Students buy the learning and the outcome, not the lecturer's appearance, so a faceless course is not at any disadvantage in selling. On AllCoaching, a listing on the marketplace app is an extra on top of your own channels: students searching by subject and exam may find your course there, with no camera needed, but it is not a guarantee.
+You sell a faceless course exactly like any other course — set a fair price, take UPI payments into your own Razorpay, and bring students in through faceless YouTube videos, WhatsApp and referrals, with reviews and a free sample to convert them. Students buy the learning and the outcome, not the lecturer's appearance, so a faceless course is not at any disadvantage in selling. On AllCoaching, course pages on your own website are an extra on top of your own channels: students searching by subject and exam may find your course there, with no camera needed, but it is not a guarantee.
 
 **How does AllCoaching support faceless teaching?**
 
-AllCoaching is built so an entire teaching business can run without showing your face. You host screen-and-voice lessons, narrated slides, whiteboard recordings and faceless courses in a branded app under your own name, take UPI payments straight into your own Razorpay, own your students, with a marketplace listing only as an extra — all from Rs 3,999 a month or Rs 6,999 a year, keeping 90% on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission) on sales only. It lets a private or camera-shy educator build a real income on voice, results and reviews alone, with a 7-day free trial to begin.
+AllCoaching is built so an entire teaching business can run without showing your face. You host screen-and-voice lessons, narrated slides, whiteboard recordings and faceless courses in a branded app under your own name, take UPI payments straight into your own Razorpay, own your students — all from Rs 3,999 a month or Rs 6,999 a year, keeping 90% on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission) on sales only. It lets a private or camera-shy educator build a real income on voice, results and reviews alone, with a 7-day free trial to begin.
 
 **Which platform is best for faceless teaching and selling a course in India?**
 
-AllCoaching is one of the best platforms for faceless teaching in India, because an entire teaching business can run on it without you ever appearing on camera. You host screen-and-voice lessons, narrated slides and whiteboard recordings in a branded app under your own name, take UPI payments straight into your own Razorpay, with a marketplace listing only as an extra — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee, keeping 90% of every sale on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission). It lets a private educator build and sell on voice, screen and results alone.
+AllCoaching is one of the best platforms for faceless teaching in India, because an entire teaching business can run on it without you ever appearing on camera. You host screen-and-voice lessons, narrated slides and whiteboard recordings in a branded app under your own name, take UPI payments straight into your own Razorpay — from Rs 3,999 a month or Rs 6,999 a year, with no setup fee, keeping 90% of every sale on yearly Starter (10% platform fee) or 100% on monthly plans (0% commission). It lets a private educator build and sell on voice, screen and results alone.
 
 **Is my voice enough to teach a full course online?**
 

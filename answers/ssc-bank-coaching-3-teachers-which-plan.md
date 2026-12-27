@@ -20,7 +20,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 
 - **You want ready-made SSC and bank question banks.** AllCoaching gives you the test engine; your teachers write their own questions or import them from Word or CSV. It does not sell question banks or generate questions with AI.
 - **Your sales pass about ₹9.4 lakh a year.** Then monthly Growth, ₹5,999 a month at 0% commission with 5 seats, costs less than yearly Pro.
-- **You expect a marketplace to fill your batches.** Your students come from your own YouTube, Telegram and classroom; the marketplace listing is only an extra channel.
+- **You expect a marketplace to fill your batches.** Your students come from your own YouTube, Telegram and classroom.
 - **Your sales stay under about ₹4.8 lakh a year.** Then yearly Growth, ₹12,999 plus 7.5% per sale, costs less and still has 5 seats for the four of you.
 
 In the student app: the timed test, the result with rank and percentile, and the leaderboard.

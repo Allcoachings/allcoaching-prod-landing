@@ -86,7 +86,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes and UPI checkout in one studio. Courses can also be discovered on the AllCoaching marketplace app.
+An academy you build yourself, like Shopify for coaching: website on your own domain, your own Android app (iOS app on Growth and Pro, after 30 days), courses, tests, PDF notes, unlimited live classes and UPI checkout in one studio.
 
 Published price
 

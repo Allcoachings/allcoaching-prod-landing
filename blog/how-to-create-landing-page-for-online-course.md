@@ -181,7 +181,7 @@ Here is how a course page goes live on [AllCoaching](https://allcoaching.in/pric
 4. **Step 4 — Set pricing. Enter price + GST display** Course price in ₹, and whether it is shown inclusive or exclusive of 18% GST (agree this with your CA). UPI and card checkout is built in — no separate gateway onboarding step.
 5. **Step 5 — Write the page. Outcome, description, FAQ and a one-sentence meta description** Write the copy in the page builder; the meta description is one clear sentence for the buyer query you want to rank on (examples in the next section).
 6. **Step 6 — Preview and customise. Open the page preview on desktop and phone. Adjust hero image, brand colour, FAQ entries** Common tweaks: a course-specific banner, your brand colour, a few FAQ entries.
-7. **Step 7 — Publish. Click Publish. Page is live on your academy website** The page is live on your academy website with UPI and card checkout. The course can also be listed in the AllCoaching marketplace app as an extra. Share the URL on WhatsApp, social and email.
+7. **Step 7 — Publish. Click Publish. Page is live on your academy website** The page is live on your academy website with UPI and card checkout. The course also gets its own page on your website. Share the URL on WhatsApp, social and email.
 
 **The DIY workflow asks you to assemble 14 components, configure 6 SEO surfaces, connect a payment gateway and test a mobile layout.** The integrated workflow gives you the builder, hosting and checkout in one place, so your work is the course and the words on the page.
 

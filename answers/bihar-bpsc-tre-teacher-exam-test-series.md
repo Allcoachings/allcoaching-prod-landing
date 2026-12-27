@@ -19,7 +19,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 ## When AllCoaching is not the fit
 
 - **You need a ready-made TRE question bank.** The studio does not supply questions. You write them in Hindi and import them from Word or CSV.
-- **You want aspirants sent to you.** AllCoaching is software for your own academy; students come from your YouTube, Telegram and WhatsApp, and the marketplace listing is only an extra channel.
+- **You want aspirants sent to you.** AllCoaching is software for your own academy; students come from your YouTube, Telegram and WhatsApp.
 - **You need mocks to copy BPSC's option E scoring exactly.** The studio sets negative marking for wrong answers; check in the 7-day free trial whether a fifth "not attempted" option can be scored the way BPSC scores it. Either way, teach that rule in class and in the solutions.
 - **You run offline OMR tests at a centre.** The studio runs online tests on your website and app. Paper tests at a hall still need your own OMR process.
 

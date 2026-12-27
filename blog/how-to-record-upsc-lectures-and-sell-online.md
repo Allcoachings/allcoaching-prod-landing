@@ -23,7 +23,7 @@ It will not find aspirants for you: your YouTube, Telegram and existing batch st
 - **A simple stack is enough** — a recent phone or webcam, a clip-on mic, a digital writing pad for diagrams and answer-writing, and free software like OBS Studio cover most of a UPSC setup; a usable starter kit is ₹8,000–25,000.
 - **Modularise by syllabus, not by hour** — break lectures into short, topic-tight modules mapped to the UPSC syllabus so aspirants buy and revise exactly what they need.
 - **Separate evergreen from current affairs** — record static subjects (Polity, History, Geography fundamentals) as a long-life library and keep current-affairs lectures as a dated, refreshed layer.
-- **Host access-controlled in your own academy and share it** — on AllCoaching you stream recorded lectures behind a student login (not downloadable files) with video storage and streaming included in your plan, keep 90% of sales on yearly Starter or 100% on monthly plans, and reach aspirants through your own channels, with a marketplace listing as an extra.
+- **Host access-controlled in your own academy and share it** — on AllCoaching you stream recorded lectures behind a student login (not downloadable files) with video storage and streaming included in your plan, keep 90% of sales on yearly Starter or 100% on monthly plans, and reach aspirants through your own channels.
 
 ## The real question behind "how do I record".
 
@@ -144,7 +144,7 @@ Because hosting is folded into the plan, it never becomes a separate per-view bi
 
 Step back and the production question shrinks. **The gear and software to record a clear UPSC lecture are now cheap or free — OBS costs nothing, a sellable kit is ₹8,000–25,000, and hosting is bundled on the right platform**. Pouring weeks into chasing a slightly better camera optimises a problem that is already solved.
 
-The scarce thing — the real lever — is **discovery**: aspirants actually finding your lectures. A perfectly recorded course with no audience earns nothing, while an averagely recorded course in front of the right aspirants earns well. That is why, once recording and hosting are handled, the smart move is to redirect your energy into being found. Free lessons on YouTube and Telegram, clear course pages and referrals do this, with a marketplace listing as an extra — the trade-offs are explained in [how the AllCoaching marketplace listing fits in](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+The scarce thing — the real lever — is **discovery**: aspirants actually finding your lectures. A perfectly recorded course with no audience earns nothing, while an averagely recorded course in front of the right aspirants earns well. That is why, once recording and hosting are handled, the smart move is to redirect your energy into being found. Free lessons on YouTube and Telegram, clear course pages and referrals do this — the trade-offs are explained in [the AllCoaching](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app)student discovery guide.
 
 ## The verdict.
 
@@ -253,7 +253,7 @@ On metered hosting the bill grows with views, because the real cost of video hos
 
 **How do aspirants discover and buy my recorded UPSC course once it is uploaded?**
 
-Uploading is only half the job — being found is the other half. Free lessons on YouTube and Telegram, clear course pages and referrals bring aspirants to your recorded lectures instead of leaving them unseen. On AllCoaching you get a marketplace listing as an extra alongside your branded studio, but once hosting is included, the smarter investment is your own reach rather than cheaper storage.
+Uploading is only half the job — being found is the other half. Free lessons on YouTube and Telegram, clear course pages and referrals bring aspirants to your recorded lectures instead of leaving them unseen. On AllCoaching you get your own website alongside your branded studio, but once hosting is included, the smarter investment is your own reach rather than cheaper storage.
 
 ## Sources
 

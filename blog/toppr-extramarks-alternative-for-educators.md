@@ -95,7 +95,7 @@ Free trial
 
 Check
 
-Finding students is your job. Your courses can also be discovered on the AllCoaching app, but your school network, YouTube and WhatsApp will bring most admissions.
+Finding students is your job. Your school network, YouTube and WhatsApp will bring most admissions.
 
 Best for
 
@@ -188,7 +188,7 @@ The table sets the published facts next to each other. "Not stated" means the of
 | How you earn | Paid by the platform | Not an earning route for independent teachers | Students pay you | Students pay you |
 | What you pay | No plan; you apply to teach | Not listed | ₹29,999 a year | ₹6,999 a year + 10% (Starter) |
 | Whose brand | Vedantu's | Extramarks and your school's | Yours | Yours |
-| Who finds students | The platform | Your school | You | You, plus marketplace discovery |
+| Who finds students | The platform | Your school | You | You, on your own channels |
 | Own website and app | No | No | Website and Android app listed; iOS not listed | Own domain and Android app (iOS app on Growth and Pro, after 30 days), every plan |
 | Free trial | Not applicable | Not stated | Not mentioned | 7 days, no card |
 

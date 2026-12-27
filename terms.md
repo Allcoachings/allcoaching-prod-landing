@@ -1,6 +1,6 @@
 # Terms of Service — AllCoaching | Educator + Student Agreement
 
-> AllCoaching's Terms of Service — rules governing educators, students, and all users of our LMS and marketplace platform.
+> AllCoaching's Terms of Service — rules governing educators, students, and all users of our LMS platform.
 
 Source: https://allcoaching.in/terms · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 

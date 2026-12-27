@@ -1,6 +1,6 @@
 # AllCoaching Blog — Online Teaching Guides for Indian Educators
 
-> Long-form guides on educator infrastructure, marketplace economics, AI workflows, compliance, and the future of online teaching in India.
+> Long-form guides on educator infrastructure, platform economics, AI workflows, compliance, and the future of online teaching in India.
 
 Source: https://allcoaching.in/blog/ · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 

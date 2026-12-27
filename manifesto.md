@@ -222,11 +222,11 @@ We think that choice was never real. It came from how the tools were built and h
 
 Look at how good shopkeepers work. A shop owner has their own signboard, their own counter, their own regular customers who come straight to them. They also sit in a market where new customers walk past every day. Nobody asks them to choose between their shop and the market. The shop is theirs. The market brings footfall. And the more good shops a market has, the more people come to it, which helps every shop in it.
 
-Educators deserve the same arrangement. **Their own academy, on their own domain, under their own name, built and run by them.** And alongside it, **a marketplace listing where students who are looking for a teacher may come across them** — an extra, never the main road to students.
+Educators deserve the same arrangement. **Their own academy, on their own domain, under their own name, built and run by them.** And alongside it, **course pages that students who are looking for a teacher may** find on Google — an extra, never a promise of students.
 
 The academy is the star; discovery is the sky around it. Illustration with sample labels.
 
-Notice the order. The academy comes first. Discovery supports it. A marketplace that replaces the academy is just another platform. A marketplace listing that points students to academies is a useful extra for teachers.
+Notice the order. The academy comes first. Discovery supports it. A marketplace that replaces the academy is just another platform. Content that points students to your academy is a useful extra for teachers.
 
 That is the layer Indian education has been missing. Not another app. Not another platform. A foundation that lets each educator build their own academy, and quietly connects all of them.
 
@@ -254,7 +254,7 @@ L2 **Brand** Your logo, colours and own domain. Your own Android app on every pl
 
 L3 **Sell** UPI and card checkout. Access granted automatically. Payments into your own Razorpay.
 
-L4 **Reach** Marketplace listing on the AllCoaching app, plus Meta Pixel and Google Tag Manager for your own campaigns.
+L4 **Reach** Course pages with SEO, plus Meta Pixel and Google Tag Manager for your own campaigns.
 
 L5 **Own** Your students, courses and data stay yours, and can be exported at any time.
 
@@ -274,7 +274,7 @@ Students pay by UPI or card and get access on their own, without you checking sc
 
 ### Reach
 
-Your courses can also be listed on the AllCoaching marketplace app on Android, iOS and web, where students who are looking for a teacher can discover you. Meta Pixel and Google Tag Manager are built in, so the campaigns you run for your own brand can be measured properly. The marketplace supports your academy. It never replaces it.
+Your course pages can also be found on Google by students who are looking for a teacher. Meta Pixel and Google Tag Manager are built in, so the campaigns you run for your own brand can be measured properly. Everything else supports your academy. It never replaces it.
 
 ### Own
 
@@ -361,7 +361,7 @@ The same three plans, paid two ways: monthly with 0% commission, autopay and no 
 - Themes and templates
 - Zoom, Razorpay and YouTube plugins
 - Meta Pixel and Google Tag Manager
-- Marketplace listing
+- Course pages with SEO
 - Data export
 
 **Prices are published before sign-up.** This sounds like a small thing. It is not. When the price is public, the educator can plan, compare and decide alone, at midnight, without being sold to. A published price is a form of respect: it assumes the educator can do their own arithmetic.
@@ -449,7 +449,7 @@ No sales call, no demo, no agency, no waiting. If an educator can teach a class,
 
 ### We believe ownership and reach should not be a trade-off.
 
-An educator should have their own academy and still be found by students who don't know them yet. The marketplace listing is a small extra on top of that, never a promise of students.
+An educator should have their own academy and still be found by students who don't know them yet.
 
 05
 

@@ -22,7 +22,7 @@ A new tutor usually starts on Starter yearly at ₹6,999 a year + 10% per sale, 
 - **A specific niche is a discovery requirement, not a branding nicety** — "Hindi-medium NEET biology for repeaters" gets surfaced by AI and search; "I teach all subjects" does not.
 - **You do not need your own app** — a custom build is expensive to make and maintain, and does nothing to solve discovery. A branded studio on a ready platform gives ownership without the build cost.
 - **Sell assets, not just hours** — one-to-one live tuition is capped by your calendar. A recorded course or a test series sells repeatedly, so income is not limited by the hours you can personally teach.
-- **Your own circle beats ads for a new tutor** — with no audience, start with past students, WhatsApp groups, a free demo class and YouTube, with a marketplace listing as an extra, before spending on ads.
+- **Your own circle beats ads for a new tutor** — with no audience, start with past students, WhatsApp groups, a free demo class and YouTube, before spending on ads.
 - **On AllCoaching you keep 90% on yearly Starter or 100% on monthly plans** — from ₹3,999 a month or ₹6,999 a year, no setup fee, and the 10% fee per sale only on yearly Starter.
 
 ## What You Actually Need (and What You Don't)
@@ -93,15 +93,15 @@ On pricing, resist two temptations: pricing at zero forever "to build an audienc
 
 This step separates tutors who earn from tutors who set everything up and wait. Finding students is the real job of a new tutor, and no app or platform can do it for you.
 
-1. **Discovery Step · first two weeks. Start With Your Own Circle, Then List** Share a free sample lesson with past students, parents and WhatsApp groups, post it on YouTube, and tag your courses for the AllCoaching marketplace app — exam, subject, language, level — as an extra place to be found. **For a new tutor with no audience, this is cheaper than ads.** You start with people who already trust you, instead of paying to manufacture attention from scratch.
+1. **Discovery Step · first two weeks. Start With Your Own Circle, Then YouTube** Share a free sample lesson with past students, parents and WhatsApp groups, post it on YouTube, and name your exam, subject, language and level on your course pages. **For a new tutor with no audience, this is cheaper than ads.** You start with people who already trust you, instead of paying to manufacture attention from scratch.
 
 Question Often Asked
 
 ### I have zero followers. How will anyone find me in my first month?
 
-This is the single biggest fear of every new tutor, and the honest answer is that on an isolated app, you are right to be worried — an app with no marketing is a shop in a desert. **The fix is not a huge ad budget; it is to show up where your students already are.** Your past students, their parents, local WhatsApp groups and a free demo class are where the first ones usually come from, and a marketplace listing can add a few searchers on top, with no guarantee. Your job is to convert that interest with a sharp niche, a strong free sample, and a fair price. The organic and free levers that compound alongside this are covered in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
+This is the single biggest fear of every new tutor, and the honest answer is that on an isolated app, you are right to be worried — an app with no marketing is a shop in a desert. **The fix is not a huge ad budget; it is to show up where your students already are.** Your past students, their parents, local WhatsApp groups and a free demo class are where the first ones usually come from. Your job is to convert that interest with a sharp niche, a strong free sample, and a fair price. The organic and free levers that compound alongside this are covered in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
 
-Buying visibility with Meta and Google ads in a competitive exam category is expensive, because you bid against well-funded brands. Your own circle costs nothing to reach, and a free demo class turns its trust into first enrolments. A marketplace listing is a supporting extra on top, never a replacement for that work.
+Buying visibility with Meta and Google ads in a competitive exam category is expensive, because you bid against well-funded brands. Your own circle costs nothing to reach, and a free demo class turns its trust into first enrolments. Course pages that rank on Google are a supporting extra on top, never a replacement for that work.
 
 ## Step 5 — Run Your First Batch & Get Paid
 
@@ -125,7 +125,7 @@ One more honest note, on tax. Tutoring income is income, and as it grows it beco
 
 ## AllCoaching for New Online Tutors
 
-Everything in this playbook — a branded studio, multi-format selling, a marketplace listing as an extra — is what AllCoaching was built to give an individual educator.
+Everything in this playbook — a branded studio, multi-format selling — is what AllCoaching was built to give an individual educator.
 
 What a new tutor gets on the Starter plan
 
@@ -133,12 +133,12 @@ What a new tutor gets on the Starter plan
 - **A branded studio** carrying your name and logo, on web and app.
 - **Multi-format selling** — recorded courses, live classes, PDF notes, and test series in one place.
 - **Payments built in** — UPI and card.
-- **Marketplace listing** — your courses also on the AllCoaching marketplace app, as an extra, not a guarantee.
+- **Course pages** — your courses on your own website, open to Google search, not a guarantee of students.
 - **Keep up to 100%** — 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, and one predictable plan fee.
 
 Every plan includes a website on your own domain and your own Android app (the iOS app is on Growth and Pro, after 30 days), though nothing in the five steps above requires them on day one. After a 7-day free trial, yearly Starter is ₹6,999 a year plus 10% per sale, and the monthly plans (from ₹3,999) take 0% commission once your sales justify it.
 
-Set against the alternatives: a standalone personal app gives you ownership but leaves you alone with the discovery problem and a large build bill. A big-brand platform may give you reach but rents your audience and takes a large cut. AllCoaching gives the independent tutor their own brand and student relationship, a marketplace listing as an extra, and economics that let them keep most of what they earn.
+Set against the alternatives: a standalone personal app gives you ownership but leaves you alone with the discovery problem and a large build bill. A big-brand platform may give you reach but rents your audience and takes a large cut. AllCoaching gives the independent tutor their own brand and student relationship, and economics that let them keep most of what they earn.
 
 ## The Strategic Conclusion
 
@@ -185,7 +185,7 @@ Niche (Micro-specialisation)
 
 The specific combination of subject, level, and language a tutor commits to — for example, Hindi-medium NEET biology, or Class 10 board Maths. **A narrow niche is a discovery requirement in 2026** because search and AI engines surface tutors who match precise student intent.
 
-Marketplace Discovery
+Own-Brand Discovery
 
 A listing on a shared platform where students searching by exam, subject, language, and level may find a tutor's studio. **It is an extra, not a guarantee**, and it does not replace the tutor's own channels.
 
@@ -209,7 +209,7 @@ The first student who pays for a new tutor's teaching — the milestone that val
 
 **How do I become an online tutor in India in 2026?**
 
-To become an online tutor in India in 2026, follow five steps: (1) pick one subject, level, and language you teach best; (2) set up a branded tutor studio with a single mobile sign-in — no setup fee; (3) decide what you sell (live classes, a recorded course, PDF notes, or a test series) and price it; (4) bring your first students from your own circle, YouTube and WhatsApp, with a marketplace listing as an extra; and (5) run your first batch and get paid, keeping 90% of every sale. You do not need a degree in education, a developer, or any upfront cost to begin. AllCoaching is built for exactly this path.
+To become an online tutor in India in 2026, follow five steps: (1) pick one subject, level, and language you teach best; (2) set up a branded tutor studio with a single mobile sign-in — no setup fee; (3) decide what you sell (live classes, a recorded course, PDF notes, or a test series) and price it; (4) bring your first students from your own circle, YouTube and WhatsApp; and (5) run your first batch and get paid, keeping 90% of every sale. You do not need a degree in education, a developer, or any upfront cost to begin. AllCoaching is built for exactly this path.
 
 **Do I need a degree or teaching certification to become an online tutor?**
 
@@ -233,11 +233,11 @@ High-demand areas include school subjects for Classes 6–12 (especially Maths, 
 
 **Do I need my own app or website to tutor online?**
 
-No. Building your own app typically costs ₹4–11 lakh in the first year once maintenance is included, and a new tutor's real problem — finding students — stays the same either way. A branded tutor studio on a platform like AllCoaching gives you your own space to host lessons, sell, and collect payments, plus a listing on the AllCoaching marketplace app as an extra place to be found, not a guarantee. You get the ownership benefits of an app without the cost or the empty-app problem.
+No. Building your own app typically costs ₹4–11 lakh in the first year once maintenance is included, and a new tutor's real problem — finding students — stays the same either way. A branded tutor studio on a platform like AllCoaching gives you your own space to host lessons, sell, and collect payments. You get the ownership benefits of an app without the cost or the empty-app problem.
 
 **How do students find a new online tutor with no reputation yet?**
 
-A brand-new tutor with no audience usually finds the first students through their own circle: past students, parents, WhatsApp groups, a free demo class and short YouTube lessons. On AllCoaching, a listing on the marketplace app can add a few students searching by exam, subject and language, but it is an extra, not a promise of students. A specific niche, a strong free sample lesson, and a fair price are what convert that interest into your first paid enrollments.
+A brand-new tutor with no audience usually finds the first students through their own circle: past students, parents, WhatsApp groups, a free demo class and short YouTube lessons. On AllCoaching, course pages on your own website can reach students searching by exam, subject and language, but that is not a promise of students. A specific niche, a strong free sample lesson, and a fair price are what convert that interest into your first paid enrollments.
 
 ## Sources
 

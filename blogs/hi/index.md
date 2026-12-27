@@ -1,6 +1,6 @@
 # AllCoaching Blog — हिन्दी Guides | Indian Teachers ke liye
 
-> Indian teachers ke liye long-form हिन्दी guides — educator infrastructure, marketplace economics, AI workflows, EdTech compliance, aur online teaching ka future.
+> Indian teachers ke liye long-form हिन्दी guides — educator infrastructure, platform economics, AI workflows, EdTech compliance, aur online teaching ka future.
 
 Source: https://allcoaching.in/blogs/hi/ · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 

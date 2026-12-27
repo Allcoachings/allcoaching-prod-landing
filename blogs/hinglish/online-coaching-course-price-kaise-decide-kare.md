@@ -135,7 +135,7 @@ Price ko hamesha **value ke saath frame karein**, akela number na dikhayein. "19
 
 Sahi price **ek experiment se nikla number hota hai, formula se nahi**. Ek confident starting price set karein, ek batch chalayein, aur dekhein: kitne log demo se paid me convert hue, students kya feedback dete hain, kya price objection ban raha hai. Phir adjust karein: demand strong ho to thoda upar, conversion ruke to thoda neeche ya behtar framing.
 
-Iske liye **apna price khud control karne ki aazadi chahiye**. AllCoaching par aap apna price khud set karte hain, tiers banate hain, free demo offer karte hain, aur jab chahe price badal sakte hain, koi platform-wide forced discount nahi. Monthly plan par 0% commission hai, yearly plan par plan ke hisaab se 10%, 7.5% ya 5% fee per sale (plus GST), isliye baaki revenue aapka rehta hai. Reach ke liye aapke apne channels main hain, aur [AllCoaching ka marketplace listing](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) ek extra darwaza hai, guarantee nahi.
+Iske liye **apna price khud control karne ki aazadi chahiye**. AllCoaching par aap apna price khud set karte hain, tiers banate hain, free demo offer karte hain, aur jab chahe price badal sakte hain, koi platform-wide forced discount nahi. Monthly plan par 0% commission hai, yearly plan par plan ke hisaab se 10%, 7.5% ya 5% fee per sale (plus GST), isliye baaki revenue aapka rehta hai. Reach ke liye aapke apne channels hi main hain, guarantee nahi.
 
 ## Pricing ka asli answer.
 

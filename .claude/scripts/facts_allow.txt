@@ -7,3 +7,11 @@
 blog/separate-teacher-logins-for-coaching-institute.html|free-plan|you need a permanently free plan
 blog/separate-teacher-logins-for-coaching-institute.md|free-plan|you need a permanently free plan
 llms-full.txt|free-plan|you need a permanently free plan
+
+# Reviewed 2026-12-28: general marketplaces, the Zoom App Marketplace, and the legal text (kept until the owner has it reviewed)
+blog/sell-graphic-design-video-editing-course.html|own-marketplace|you want buyers from a marketplace
+blog/udemy-alternative-for-indian-instructors.html|own-marketplace|global course marketplace
+educator-agreement.html|own-marketplace|marketplace
+educator-agreement.md|own-marketplace|marketplace
+zoom-integration.html|own-marketplace|zoom app marketplace
+zoom-integration.md|own-marketplace|zoom app marketplace

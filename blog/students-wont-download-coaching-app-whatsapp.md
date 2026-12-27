@@ -23,7 +23,7 @@ If your course is a few free voice notes and PDFs for one batch, staying on What
 - **WhatsApp alone caps growth and leaks content** — no structured course, no protected paid video, no ranked tests, no discovery, and one forward shares your course free.
 - **Split it into two layers** — WhatsApp for reach and support; your academy website, which opens with no install (your own app is there for students who want it) for the course, tests and payment.
 - **Sell off a link, not an install** — share a course link in WhatsApp, student pays by UPI on the web, access is instant — no download.
-- On AllCoaching — your own academy website with no install wall, your own Android app (iOS on Growth and Pro, after 30 days), a marketplace listing as an extra, 0% commission on monthly plans (keep 100%) or a 10% fee per sale on yearly Starter (keep 90%).
+- On AllCoaching — your own academy website with no install wall, your own Android app (iOS on Growth and Pro, after 30 days), 0% commission on monthly plans (keep 100%) or a 10% fee per sale on yearly Starter (keep 90%).
 
 ## The answer: meet them on WhatsApp, sell off it.
 
@@ -61,7 +61,7 @@ In the student app: the timed test, the result with rank and percentile, and the
 | Protected paid video | Forwardable | Yes | Yes |
 | Ranked test series | No | Sometimes | Yes |
 | Payment tied to access | Manual | Yes | Yes |
-| Discovery of new students | No | No | Marketplace listing, an extra |
+| Discovery of new students | No | No | Your own channels |
 | You own brand, students, content | Contacts only | Yes | Yes |
 
 Read the table as one sentence: **WhatsApp wins the top rows and loses the bottom ones; a private app wins the bottom rows and loses the top; an academy website covers both.** That is the case for the split.
@@ -90,7 +90,7 @@ AllCoaching removes the install wall by design. **Students reach your academy on
 
 Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.
 
-The studio does not replace your reach; it turns the reach you already have into paid, tracked enrolments. **New students still come from your YouTube, WhatsApp, Instagram and referrals**, because a chat, an app or a studio can only reach the people you bring to it. A marketplace listing can add a few searchers on top, but it does not replace your own reach, the argument made in full in [the EdTech marketplace and app-fatigue essay](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue). Build your name on ground you own — the case for that is [a personal brand for educators in India](https://allcoaching.in/blog/personal-brand-for-educators-india).
+The studio does not replace your reach; it turns the reach you already have into paid, tracked enrolments. **New students still come from your YouTube, WhatsApp, Instagram and referrals**, because a chat, an app or a studio can only reach the people you bring to it. Being found on Google can add a few searchers on top, but it does not replace your own reach, the argument made in full in [the EdTech marketplace and app-fatigue essay](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue). Build your name on ground you own — the case for that is [a personal brand for educators in India](https://allcoaching.in/blog/personal-brand-for-educators-india).
 
 Question Often Asked
 
@@ -113,7 +113,7 @@ If your batch is currently spread across an old paid app as well as WhatsApp, an
 
 ## The verdict.
 
-**Stop selling the app and start selling the teaching, on a surface that needs no install.** Keep WhatsApp as the reach layer, move the course, tests and payment to an academy website, share a link instead of a download, and keep finding students yourself on YouTube, WhatsApp and referrals, with a marketplace listing only as an extra. The private-install requirement was the problem, and it is the one thing here you control.
+**Stop selling the app and start selling the teaching, on a surface that needs no install.** Keep WhatsApp as the reach layer, move the course, tests and payment to an academy website, share a link instead of a download, and keep finding students yourself on YouTube, WhatsApp and referrals. The private-install requirement was the problem, and it is the one thing here you control.
 
 If you could hand a student your course as a link inside the WhatsApp they already have, would you still make them download a separate app first? Open studio.allcoaching.in, set up your studio this weekend, and start sending links into the chat your batch already lives in.
 
@@ -170,9 +170,9 @@ Content Leak
 
 Paid material forwarded freely once it lives in a chat app with no access control. **The core risk of running a paid course on WhatsApp**, where sharing is effortless by design.
 
-Marketplace Listing
+Your Own Website
 
-An optional listing of an educator's courses on the AllCoaching marketplace app. **An extra on top of your own channels, not a guarantee of students.**
+An educator's own website, YouTube, WhatsApp and referrals, used to reach students. **An extra on top of your own channels, not a guarantee of students.**
 
 ## Frequently asked questions
 
@@ -206,7 +206,7 @@ No — students can buy and study on your academy website in the browser with no
 
 **What does it cost to move my WhatsApp-based coaching to AllCoaching?**
 
-Start with a 7-day free trial, then from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee per sale (keep 90%), so you can rebuild your course and start selling off a WhatsApp link the same week. After the move, a listing on the AllCoaching marketplace app is an extra that may help students who search your exam and subject find you; it is not a guarantee, and your own YouTube, WhatsApp and batch stay the main channels.
+Start with a 7-day free trial, then from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with a 10% fee per sale (keep 90%), so you can rebuild your course and start selling off a WhatsApp link the same week. After the move, your course pages are an extra that may help students who search your exam and subject on Google find you; it is not a guarantee, and your own YouTube, WhatsApp and batch stay the main channels.
 
 **Will I lose the personal WhatsApp connection with my students if I move the course elsewhere?**
 

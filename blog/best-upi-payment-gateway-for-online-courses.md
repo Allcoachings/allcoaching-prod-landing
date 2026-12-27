@@ -164,11 +164,11 @@ Not included · Tax
 
 AllCoaching does not issue GST tax invoices on your behalf or file returns. If you are GST-registered, keep your invoicing and filing set-up with your chartered accountant, using the exported records.
 
-Extra · Marketplace listing
+Extra · Your own website
 
 ### An extra place to be found
 
-Every plan also lists your courses in the AllCoaching student app. It is a supporting channel, not a replacement for your own marketing.
+Every plan also gives each course its own checkout page. It is a supporting channel, not a replacement for your own marketing.
 
 The right comparison is not 2% Razorpay vs AllCoaching — AllCoaching uses a gateway too. It is a gateway plus a website, course delivery, app and tools you assemble yourself versus one academy platform with checkout included. Illustratively, for ₹10 lakh of yearly sales the plan costs ₹47,988 on monthly Starter at 0% commission, or ₹1,06,999 on yearly Starter at 10% — before GST and gateway charges. For the wider argument, see [our analysis of "zero commission" claims in Indian EdTech](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india) and [the white-label coaching app cost breakdown](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india).
 
@@ -218,7 +218,7 @@ The "best UPI payment gateway for online courses" question is too narrow for mos
 
 On the standalone path: Razorpay, Cashfree, PhonePe Business, Paytm, Instamojo and Stripe India all process UPI at similar standard-plan rates, with differences in settlement timing, API maturity and brand recall. None of them deliver your course or run your academy.
 
-On the integrated path: AllCoaching gives you checkout through a gateway, course access on payment, payments straight into your own Razorpay, your own website and app and a marketplace listing, for a published plan — 0% commission on every monthly plan from ₹3,999, or a yearly plan from ₹6,999 plus a fee per sale. GST invoicing and filing stay with your CA either way.
+On the integrated path: AllCoaching gives you checkout through a gateway, course access on payment, payments straight into your own Razorpay, your own website and app, for a published plan — 0% commission on every monthly plan from ₹3,999, or a yearly plan from ₹6,999 plus a fee per sale. GST invoicing and filing stay with your CA either way.
 
 Use a standalone gateway if you only sell through payment links and run course delivery elsewhere. If you want the whole academy in one place under your own brand, an integrated platform is usually simpler.
 

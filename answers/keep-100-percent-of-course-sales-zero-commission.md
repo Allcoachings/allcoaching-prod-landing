@@ -19,7 +19,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 ## When AllCoaching is not the fit
 
 - **Your sales are under about ₹4 lakh a year.** Then yearly Starter, ₹6,999 plus 10% per sale, costs less than any monthly plan.
-- **Most of your students come from the old platform's marketplace.** On AllCoaching you bring students through your own channels; the marketplace listing is only an extra channel.
+- **Most of your students come from the old platform's marketplace.** On AllCoaching you bring students through your own channels.
 - **You need an iPhone app.** Monthly Starter has no iOS app; monthly Growth does, after 30 days.
 
 One order on a yearly plan, line by line. On a monthly plan the platform fee line is ₹0; the gateway charge stays.

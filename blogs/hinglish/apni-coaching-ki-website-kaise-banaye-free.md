@@ -21,9 +21,9 @@ Coaching ki website free me ban sakti hai: Google Sites, Wix ya WordPress ka fre
 - **Free coaching website banana aasaan hai; aisi website jo students laaye, woh mushkil hai.** Asli challenge pages banana nahi, balki discovery, payments aur content delivery ek saath laana hai.
 - **Free website ke teen honest options hain:** general builders (Wix, WordPress, Google Sites free tier), social bio link, aur ek integrated coaching studio. Pehle do sirf pages dete hain; teesra website + business deta hai.
 - **Coaching website me sirf pages kaafi nahi.** Course hosting, student login, payment gateway, live classes, content protection aur discovery chahiye, jo ek plain website me nahi hote.
-- AllCoaching par branded website kuch clicks me, bina coding banti hai, 7 din free trial ke baad Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%) se, aur usme payments, student login aur marketplace listing pehle se jude hote hain.
+- AllCoaching par branded website kuch clicks me, bina coding banti hai, 7 din free trial ke baad Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10%) se, aur usme payments aur student login pehle se jude hote hain.
 - **"Free" DIY website ka asli cost chhipa hota hai:** domain, hosting, SSL, payment plugin aur maintenance milakar (udaharan ke liye) Rs 10,000-50,000+ per saal tak ja sakta hai.
-- **Website akele students nahi laati.** Ek standalone website ko khud market karna padta hai; marketplace discovery se students exam ya subject search karke aapko dhoondh sakte hain (extra channel, guarantee nahi).
+- **Website akele students nahi laati.** Ek standalone website ko khud market karna padta hai.
 
 ## Asli sawal brochure nahi, business hai.
 
@@ -43,9 +43,9 @@ Free website ke teen practical raaste hain, aur "free" ka matlab har ek me alag 
 | --- | --- | --- | --- |
 | General builder (Wix, WordPress, Google Sites) | Basic pages, design | ± (paid plugins) | ✗ |
 | Social bio / Linktree | Ek link page | ✗ | ✗ |
-| Integrated coaching studio (AllCoaching) | Branded website + courses + login | ✓ built-in | ± marketplace listing (extra, guarantee nahi) |
+| Integrated coaching studio (AllCoaching) | Branded website + courses + login | ✓ built-in | + apne channels (guarantee nahi) |
 
-General builders aur social links coaching ke liye do jagah kamzor hain. **Pehla, woh sirf pages dete hain**; course delivery, student login, aur payment ke liye alag tools aur paid plugins jodne padte hain. **Doosra, woh discovery nahi dete.** Integrated coaching studio pehli problem ek jagah solve karta hai aur marketplace listing ek extra raasta deta hai; woh free nahi hai (7 din free trial ke baad plan), par coaching ke liye practical option hai.
+General builders aur social links coaching ke liye do jagah kamzor hain. **Pehla, woh sirf pages dete hain**; course delivery, student login, aur payment ke liye alag tools aur paid plugins jodne padte hain. **Doosra, woh discovery nahi dete.** Integrated coaching studio pehli problem ek jagah solve karta hai; woh free nahi hai (7 din free trial ke baad plan), par coaching ke liye practical option hai.
 
 ## Coaching website me sach me kya chahiye.
 
@@ -58,7 +58,7 @@ Ek restaurant ko sirf menu aur location chahiye, par coaching ko poora teaching 
 | Student login | Owned student relationship | ✗ | ✓ |
 | Payment gateway | Fees direct collect karna | ± | ✓ |
 | Content protection | Videos aur notes ki anti-piracy | ✗ | ✓ |
-| Student discovery | Marketplace listing (extra) | ✗ | ± extra, guarantee nahi |
+| Student discovery | Your own website | ✗ | ± extra, guarantee nahi |
 
 Question Often Asked
 
@@ -77,7 +77,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 3. **Courses ya batches add karein** Apne course, batch, ya ek demo lesson daalein, schedule aur description ke saath, taaki website par aate hi student ko clear value dikhe, khaali pages nahi.
 4. **Pricing aur payment on karein** Apni fees set karein aur UPI ya card payment enable karein. Student website se hi direct enroll aur pay kar sakta hai; paisa seedha aapke apne Razorpay me aata hai, aur instant settlement available hai.
 5. **Website publish karein** Publish dabate hi aapki coaching website turant live ho jaati hai, ek ready-to-share link ke saath, bina alag hosting, domain ya SSL setup ke.
-6. **Link share karein aur marketplace listing on rakhein** Website link WhatsApp, YouTube aur social par share karein; AllCoaching marketplace listing extra raaste ki tarah on rakhein, par naye students zyada tar aapke share se hi aayenge.
+6. **Link share karein** Website link WhatsApp, YouTube aur social par share karein; naye students zyada tar aapke share se hi aayenge.
 
 ## "Free" ka asli (hidden) cost.
 
@@ -97,7 +97,7 @@ AllCoaching par wahi studio web par aapki coaching website hai aur aapke apne An
 
 Sabse important baat: **website ban jaane se students nahi aate**. Website ek dukaan hai; sunsaan gali me ho to khaali rahegi. Standalone website ko khud market karna padta hai, time ya ad budget se.
 
-Yahan **marketplace listing** thodi madad kar sakti hai: AllCoaching par aapki academy marketplace app par bhi list ho sakti hai, jaha students exam, subject ya bhasha search karte hain. Yeh extra channel hai, guarantee nahi, aur apne promotion ka replacement nahi. Detail: [AllCoaching marketplace listing kaise kaam karti hai](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+Yeh extra channel hai, guarantee nahi, aur apne promotion ka replacement nahi.
 
 > Sabse sundar website bhi bekaar hai agar usse koi dhoondh nahi raha. Pehle discovery, phir design.
 
@@ -107,7 +107,7 @@ Students ab Google ke saath AI answer-engines (ChatGPT, Perplexity, Gemini) par 
 
 Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
-Teesra, domain authority: naye domain ko bharosa jeetne me mahine lagte hain, isliye clear, specific content rakhiye aur marketplace listing ko extra raasta samjhiye. Detail: [online courses ke liye SEO strategies](https://allcoaching.in/blog/seo-strategies-for-online-course-creators).
+Teesra, domain authority: naye domain ko bharosa jeetne me mahine lagte hain, isliye clear, specific content rakhiye. Detail: [online courses ke liye SEO strategies](https://allcoaching.in/blog/seo-strategies-for-online-course-creators).
 
 ## Sahi website ka asli answer.
 
@@ -118,7 +118,7 @@ Website jaldi live karke YouTube, WhatsApp aur referrals se share karein. Patter
 - **Website ko business banao, brochure nahi**, payments aur courses built-in ho.
 - **Jaldi launch karo**, perfection ka intezaar mat karo.
 - **Hidden costs se bacho**, DIY ke plugins aur maintenance ka total pehle jod lo.
-- **Link khud share karo**, website akele students nahi laati; marketplace listing sirf extra hai.
+- **Link khud share karo**, website akele students nahi laati.
 - **Clear, specific content**, taaki Google aur AI search me surface ho.
 
 Aaj shuru karein: studio.allcoaching.in par 7 din free trial (bina card) lijiye aur apni branded coaching website live kijiye. Student payments seedha aapke apne Razorpay me aate hain, aur instant settlement available hai.
@@ -168,9 +168,9 @@ Payment Gateway
 
 Woh system jisse students website se direct UPI, card ya net-banking se fees bharte hain. **AllCoaching par yeh built-in hai aur educator ko yearly Starter par 90% aur monthly plans par 100% revenue payments straight into your own Razorpay par deta hai**.
 
-Marketplace Discovery
+Own-Brand Discovery
 
-AllCoaching ka marketplace app jaha students exam, subject ya bhasha search karke teachers ko dhoondh sakte hain. Ek standalone website ke ulta, yeh ek extra discovery channel hai, guarantee nahi.
+Aapki apni website jaha students aapke courses dekh aur khareed sakte hain. Ek standalone website ke ulta, yeh ek extra discovery channel hai, guarantee nahi.
 
 Revenue Share Model
 
@@ -192,11 +192,11 @@ Haan. AllCoaching ek no-code platform hai, isliye aapko HTML, hosting, ya develo
 
 **Free coaching website aur paid me kya farak hai?**
 
-AllCoaching koi free plan nahi deta: 7 din free trial ke baad har plan (monthly Rs 3,999 se 0% commission, ya yearly Rs 6,999 + 10%) ek poori branded website plus courses, payments aur marketplace listing deta hai, aur har plan me apna custom domain (jaise aapkacoaching.in) connect kar sakte hain. General builders (Wix, WordPress) ka free plan sirf basic pages deta hai aur payments, course hosting ya discovery ke liye paid plugins aur subscriptions maangta hai.
+AllCoaching 7 din free trial deta hai, uske baad har plan (monthly Rs 3,999 se 0% commission, ya yearly Rs 6,999 + 10%) ek poori branded website plus courses aur payments deta hai, aur har plan me apna custom domain (jaise aapkacoaching.in) connect kar sakte hain. General builders (Wix, WordPress) ka free plan sirf basic pages deta hai aur payments, course hosting ya discovery ke liye paid plugins aur subscriptions maangta hai.
 
 **Sirf website banane se students aa jaayenge?**
 
-Nahi. Ek website apne aap students nahi laati, woh ek brochure hai jise pehle log dhoondhne chahiye. Asli kaam discovery hai. Isliye website ko YouTube, WhatsApp aur Google Business Profile se jodiye; marketplace listing ek extra raasta hai jaha students exam ya subject search karke aapko dekh sakte hain, students ki guarantee nahi.
+Nahi. Ek website apne aap students nahi laati, woh ek brochure hai jise pehle log dhoondhne chahiye. Asli kaam discovery hai. Isliye website ko YouTube, WhatsApp aur Google Business Profile se jodiye; students ki guarantee nahi.
 
 **Coaching website banane ka cost kya hai?**
 
@@ -220,7 +220,7 @@ Dono alag nahi hone chahiye. AllCoaching ek hi branded studio deta hai jo websit
 
 **Apni coaching website ko Google aur AI search me kaise laaye?**
 
-Website par clear, specific content rakhein (subject, exam, language), apne courses aur FAQ honestly likhein, aur ek marketplace par bhi list rahein. Google aur AI answer-engines me dikhne me time lagta hai; koi platform ranking ki guarantee nahi de sakta.
+Website par clear, specific content rakhein (subject, exam, language), aur apne courses aur FAQ honestly likhein. Google aur AI answer-engines me dikhne me time lagta hai; koi platform ranking ki guarantee nahi de sakta.
 
 **Kya AllCoaching website par mera apna branding rahega?**
 

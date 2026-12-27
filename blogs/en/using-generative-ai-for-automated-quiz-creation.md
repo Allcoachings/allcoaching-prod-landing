@@ -130,7 +130,7 @@ What to check in any platform before you publish AI-drafted questions
 - **Protection.** Content is behind a login, not a forwardable link.
 - **Reports.** Which results and analytics you get, and whether you can export them.
 
-Students still have to find your tests. Your YouTube, WhatsApp groups and existing batch are the main channels; on AllCoaching, a listing on the AllCoaching marketplace app is an extra one, not a guarantee.
+Students still have to find your tests. Your YouTube, WhatsApp groups and existing batch are the main channels; on AllCoaching, your course pages with SEO are an extra one, not a guarantee.
 
 ## The 7-day rollout playbook.
 

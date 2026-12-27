@@ -1,6 +1,6 @@
 # AllCoaching Blog — All Languages | EN · हिन्दी · Hinglish
 
-> Long-form, founder-written guides on educator infrastructure, marketplace economics, AI workflows, EdTech compliance, and the architecture of online teaching in India
+> Long-form, founder-written guides on educator infrastructure, platform economics, AI workflows, EdTech compliance, and the architecture of online teaching in India
 
 Source: https://allcoaching.in/blogs/ · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
@@ -1572,16 +1572,6 @@ By Amit Ratan 13 min read
 
 Read guide
 
-Marketplace & Distribution · 2026
-
-### How the AllCoaching Marketplace Model Solves Discovery
-
-How a marketplace listing helps educators get discovered next to their own academy, where students really come from, and what a marketplace cannot promise.
-
-By Amit Ratan 7 min read
-
-Read guide
-
 Future of Learning · 2026
 
 ### Impact of 5G on Online Teaching in Rural India
@@ -1776,7 +1766,7 @@ Compare · 2026
 
 ### Graphy Alternative With Organic Traffic: 4 Channels (2026)
 
-For educators who want students to find them: how a Graphy alternative helps via your own Google SEO, YouTube and a marketplace listing, with prices from official sites.
+For educators who want students to find them: how a Graphy alternative helps via your own Google SEO, YouTube and WhatsApp, with prices from official sites.
 
 By Amit Ratan 14 min read
 
@@ -1809,16 +1799,6 @@ Platforms & Tools · 2026
 Teachers ke liye best coaching app 2026 kaunsa hai? Classplus, Teachmint, Graphy, Unacademy aur AllCoaching ka seedha comparison: fees, apna brand aur students.
 
 By Amit Ratan 25 min read
-
-Read guide
-
-Getting Started · 2026
-
-### Coaching Marketplace India for Teachers — Free Join (2026 Honest Guide)
-
-Coaching marketplace India for teachers: how a listing works, what it costs on AllCoaching (7-day free trial, then a plan), and why it is an extra channel, not a guarantee.
-
-By Amit Ratan 10 min read
 
 Read guide
 

@@ -112,7 +112,7 @@ Free trial
 
 Check
 
-You find your own students and talk to parents yourself. The AllCoaching marketplace listing is an extra that can help discovery, but referrals, WhatsApp and local search do most of the work for tuition.
+You find your own students and talk to parents yourself. SEO on your course pages is an extra that can help discovery, but referrals, WhatsApp and local search do most of the work for tuition.
 
 Best for
 
@@ -200,7 +200,7 @@ The table sets out what each path involves. "Not published" means Vedantu's webs
 
 |  | Teach with Vedantu | Your own tuition (AllCoaching) | Both |
 | --- | --- | --- | --- |
-| Who finds students | Vedantu | You, plus a marketplace listing | Both |
+| Who finds students | Vedantu | You, through your own channels | Both |
 | Hours | Minimum 3 hours a day, 4–10 PM IST (its page) | Your own timetable | Must fit both |
 | Fee students pay | Not published for teachers | Set by you | Each sets its own |
 | Your income | Vedantu's claims: ₹25,000+ to ₹75,000+ a month | Your fees minus plan price, with 0% fee on monthly plans (10%, 7.5% or 5% on yearly) | Both incomes |
@@ -316,7 +316,7 @@ Set a fee for each batch and let students or parents pay by UPI or card at check
 
 **How will parents find my tuition without a big brand?**
 
-Mostly through referrals, WhatsApp groups and local search for your subject and class. AllCoaching also lists your courses on its marketplace app, which helps discovery.
+Mostly through referrals, WhatsApp groups and local search for your subject and class. Your AllCoaching course pages come with SEO, which helps discovery.
 
 **Can I teach for Vedantu and run my own tuition?**
 

@@ -26,7 +26,7 @@ One thing we could not do is compare Graphy's rupee prices: graphy.com/pricing s
 - **AllCoaching publishes 0% commission on every monthly plan (from ₹3,999 a month),** so you keep 100% of every sale, and Starter at ₹6,999 a year plus 10% of sales, GST extra.
 - **On published prices, AllCoaching costs less than Classplus up to about ₹2.3 lakh of sales a year;** above that, Classplus's listed price is lower on paper.
 - **Every AllCoaching plan includes your own domain and your own Android app (iOS app on Growth and Pro, after 30 days);** on Classplus the plan card lists an Android app, and on Graphy, ask which plan includes which app.
-- **None of the three replaces your own marketing.** AllCoaching also lists your courses on its marketplace app as a supporting extra, not a source of students to count on.
+- **None of the three replaces your own marketing.**
 
 ## Classplus vs Graphy vs AllCoaching: the short answer
 
@@ -163,7 +163,7 @@ The table puts the published facts next to each other. "Not stated" means the of
 | Free trial | Not mentioned | 14 days | 7 days, no card |
 | Website | Yes | Website builder | Yes, on your own domain |
 | Apps | Android app listed; iOS not listed | Branded apps; ask which plan | Your own Android app (iOS app on Growth and Pro, after 30 days) on every plan |
-| Student discovery | "A.I. Powered Leads" listed | AI sales agents described | Courses also listed on the AllCoaching marketplace app |
+| Student discovery | "A.I. Powered Leads" listed | AI sales agents described | Course pages with SEO |
 
 For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus) and [AllCoaching vs Graphy](https://allcoaching.in/vs/graphy). For more options beyond these three, read our [Classplus alternatives guide](https://allcoaching.in/blog/classplus-alternative-for-coaching-institutes) and [Graphy alternatives guide](https://allcoaching.in/blog/graphy-alternative-for-course-creators-india).
 
@@ -199,7 +199,7 @@ Mostly no: all three are tools for selling your own teaching, and your first stu
 
 - **Classplus** lists "A.I. Powered Leads" on its plan. Ask what that includes and where the leads come from.
 - **Graphy** describes AI sales and support agents, aimed at converting an audience you already have. No built-in student marketplace is described on its pricing page.
-- **AllCoaching** also lists your courses on the AllCoaching marketplace app on Android, iOS and the web. It helps discovery; it is not a replacement for your own marketing.
+- **AllCoaching** gives every course its own page with SEO, ready for Google. It does not promise students.
 
 We have watched this closely with the 500+ educators selling on AllCoaching: the ones who grow treat their own YouTube channel, Instagram and WhatsApp as the main road, and their academy website as the place those roads lead. Our guide to [getting your first 500 students](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) covers that.
 
@@ -256,7 +256,7 @@ Custom domain
 
 Your own web address, such as youracademy.in, connected to your academy website.
 
-Marketplace discovery
+Course pages with SEO
 
 Students finding your course while browsing one app that lists many educators, in addition to your own channels.
 
@@ -284,7 +284,7 @@ On published prices, AllCoaching costs less up to about ₹2.3 lakh of sales a y
 
 **Which platform helps educators find students?**
 
-All three are mainly tools, so your own YouTube, Instagram and WhatsApp stay the main source of students. Classplus lists A.I. Powered Leads, Graphy describes AI sales agents, and AllCoaching also lists your courses on its marketplace app.
+All three are mainly tools, so your own YouTube, Instagram and WhatsApp stay the main source of students. Classplus lists A.I. Powered Leads, Graphy describes AI sales agents, and AllCoaching gives you course pages with SEO.
 
 **Can I use AllCoaching alongside Classplus or Graphy?**
 

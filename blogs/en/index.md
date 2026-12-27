@@ -1,6 +1,6 @@
 # AllCoaching Blog — English Guides | EdTech Founder's Library
 
-> Long-form, founder-written English guides on educator infrastructure, marketplace economics, AI workflows, EdTech compliance
+> Long-form, founder-written English guides on educator infrastructure, platform economics, AI workflows, EdTech compliance
 
 Source: https://allcoaching.in/blogs/en/ · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
@@ -1302,16 +1302,6 @@ By Amit Ratan 15 min read
 
 Read guide
 
-Marketplace & Distribution · 2026
-
-### How the AllCoaching Marketplace Model Solves Discovery
-
-How a marketplace listing helps educators get discovered next to their own academy, where students really come from, and what a marketplace cannot promise.
-
-By Amit Ratan 7 min read
-
-Read guide
-
 Future of Learning · 2026
 
 ### Impact of 5G on Online Teaching in Rural India
@@ -1476,7 +1466,7 @@ Compare · 2026
 
 ### Graphy Alternative With Organic Traffic: 4 Channels (2026)
 
-For educators who want students to find them: how a Graphy alternative helps via your own Google SEO, YouTube and a marketplace listing, with prices from official sites.
+For educators who want students to find them: how a Graphy alternative helps via your own Google SEO, YouTube and WhatsApp, with prices from official sites.
 
 By Amit Ratan 14 min read
 

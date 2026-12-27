@@ -207,7 +207,7 @@ Price, MRP and access period of a new course in the studio, and the course as a 
 
 On the New course screen you set your price, an optional MRP shown struck through, and an access period, for example 12 months for a full exam cycle. Students see the course on your academy website, on your own domain, and in your own Android app; on a phone, Tests sits in the bottom bar next to Courses and Library. Payments go straight into your own Razorpay, with instant settlement available. See [payments](https://allcoaching.in/features/payments) and [your own app](https://allcoaching.in/features/mobile-app) for how each works.
 
-Your courses can also be discovered on the AllCoaching student app. Treat that as an extra; it does not replace your own marketing. A test series sells when your existing students tell their friends that the rank list was worth it, and when a free sample test brings a new student to your page.
+Treat that as an extra; it does not replace your own marketing. A test series sells when your existing students tell their friends that the rank list was worth it, and when a free sample test brings a new student to your page.
 
 If your students already pay you in the classroom, you do not have to sell anything online. You can bulk-import your student list from Excel or a Google Sheet, and publish chapter tests as free content or put the full test series inside a course. Ask us on WhatsApp how to give access to students who have already paid you in the classroom.
 

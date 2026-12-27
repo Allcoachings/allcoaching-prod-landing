@@ -21,7 +21,7 @@ An offline coaching teacher can move online at low cost by recording lessons on 
 - **The hybrid pricing model works well** — keep the offline tier at full price and add an online tier at a lower price. It protects existing revenue while adding online reach.
 - **Digitising a lesson takes a phone and a few hours** when the teaching content already exists. No studio, no professional camera, no editor needed to start.
 - **Parent communication is the under-budgeted task** — parents adopt more slowly than students. Regular WhatsApp updates and simple progress reports smooth the move.
-- **Students come from your network first** — your existing parents and students, then YouTube, WhatsApp and search, with a marketplace listing as an extra. No platform can promise students by a date.
+- **Students come from your network first** — your existing parents and students, then YouTube, WhatsApp and search. No platform can promise students by a date.
 
 ## The Four Fears Every Offline Educator Faces
 
@@ -51,7 +51,7 @@ Fear 03 · Students
 
 ### "Students kaise milenge?"
 
-Your first online students usually come from people who already know you — current students, their parents and their friends. After that, students find you through YouTube, WhatsApp and Telegram groups, Google, and marketplace listings. On AllCoaching every plan lists your courses in the AllCoaching student app, where students browse by subject, exam and language — **an extra channel, not a promise of students**.
+Your first online students usually come from people who already know you — current students, their parents and their friends. After that, students find you through YouTube, WhatsApp and Telegram groups, and Google. On AllCoaching every plan gives each course its own page, ready for Google — **not a promise of students**.
 
 Fear 04 · Marketing
 
@@ -85,7 +85,7 @@ Illustrative ranges. After spending all of this, the educator still has to find 
 | Website, own domain, branded Android app | Included | iOS app on Growth and Pro, after 30 days |
 | Video hosting | Included | 512 GB to 3 TB depending on plan; YouTube video unlimited |
 | Live classes | Included | YouTube Live or Zoom unlimited; built-in classroom has monthly hours |
-| Marketplace listing | Included | An extra channel, not a promise of students |
+| Course pages with SEO | Included | An extra channel, not a promise of students |
 | Setup fee | None | Payment-gateway charges apply to student payments |
 
 The traditional way says: build everything yourself, then go find students. The smart way says: use ready infrastructure, and spend your effort on teaching and reaching students. The saving is the lakhs of build cost and the months of waiting — not the work of finding students, which stays yours either way.
@@ -153,13 +153,13 @@ Landing pages, a blog, coupons, lead forms and plug-ins for YouTube, WhatsApp, G
 
 Advantage 05
 
-### A Marketplace Listing
+### Your Own Website
 
-Your courses also appear in the AllCoaching student app, where students browse by subject, exam and language — an extra route to new students, not a replacement for your own channels.
+Your course pages are ready for Google, so new students can find you there — an addition to your own channels, not a replacement.
 
 ## Why Distribution Matters More Than Content Alone
 
-Online, great teaching that nobody sees earns nothing. Plan your distribution as carefully as your syllabus: your existing parents and students first, then short free lessons on YouTube, regular updates in WhatsApp and Telegram groups, clear course pages that Google can find, and a marketplace listing. Each channel compounds slowly; together they fill batches.
+Online, great teaching that nobody sees earns nothing. Plan your distribution as carefully as your syllabus: your existing parents and students first, then short free lessons on YouTube, regular updates in WhatsApp and Telegram groups, and clear course pages that Google can find. Each channel compounds slowly; together they fill batches.
 
 ## How AllCoaching Supports the Transition
 
@@ -207,7 +207,7 @@ In most subjects and languages, the online space is still far less crowded than 
 | --- | --- | --- | --- | --- |
 | Initial cost | ₹50K (rent + setup) | ₹3–15L build | ₹50K–3L/year | From ₹3,999/mo or ₹6,999/yr; no setup fee |
 | Tech required | None | Very high | Moderate | None (WhatsApp-level) |
-| Reach | City-level | Your audience only | Your audience only | Your audience + marketplace listing |
+| Reach | City-level | Your audience only | Your audience only | Your audience + Google search |
 | Own brand and app | — | Yes | Often add-on | Every plan (iOS on Growth and Pro, after 30 days) |
 | Share of each sale kept | 100% | 100% (minus costs) | Varies | 100% monthly; 90–95% yearly |
 
@@ -260,9 +260,9 @@ Parent Communication Migration
 
 The operational shift where offline parent-teacher communication is replaced by structured digital communication (WhatsApp updates, app notifications, video progress reports). **The most under-budgeted operational task** in offline-to-online migration; parents are slower to adopt than students.
 
-Marketplace Discoverability
+Search Discoverability
 
-Being findable by students who browse a marketplace (such as the AllCoaching student app) by subject and exam — **an extra channel alongside the educator's own marketing**, which a standalone personal app does not have.
+Being findable by students who search Google by subject and exam — **an extra channel alongside the educator's own** marketing.
 
 Fear Tax (Transition Cost)
 
@@ -280,7 +280,7 @@ Absolutely. Modern academy platforms are designed for educators, not engineers. 
 
 **How will students find me online when I am completely new on a platform?**
 
-Start with people who already know you — current students, parents and their friends — then publish short free lessons on YouTube and in WhatsApp or Telegram groups, and keep clear course pages that Google can find. On AllCoaching your courses are also listed in the student app, where students browse by subject, exam and language. That listing is an extra channel that needs no ad budget, not a promise of students.
+Start with people who already know you — current students, parents and their friends — then publish short free lessons on YouTube and in WhatsApp or Telegram groups, and keep clear course pages that Google can find. On AllCoaching every course gets its own page on your website, which students can find on Google or open from your link. These pages need no ad budget, but they are not a promise of students.
 
 **What equipment do I need to record online classes?**
 
@@ -300,7 +300,7 @@ No — they complement each other. Many educators use online presence to fill th
 
 **Why should I choose a ready academy platform instead of building my own teaching app?**
 
-You do not have to choose. A custom-built app costs ₹3–8 lakh upfront plus maintenance. On AllCoaching you get your own branded app and website plus a marketplace listing for a published plan price, so you keep your brand and still have an extra place to be found. A custom build only makes sense once you need something no platform offers.
+You do not have to choose. A custom-built app costs ₹3–8 lakh upfront plus maintenance. On AllCoaching you get your own branded app and website for a published plan price, so you keep your brand. A custom build only makes sense once you need something no platform offers.
 
 **What is the early adopter advantage on online platforms?**
 
@@ -308,7 +308,7 @@ Educators who start earlier face fewer competitors in their subject and language
 
 **What if I want to grow beyond a ready-made platform later?**
 
-On AllCoaching you already have your own academy — your website on your own domain and your own branded app — with the marketplace listing as an extra. Growing means adding courses, a higher plan or more team seats, not moving platforms. Your content and student data stay yours: export them any time while your plan runs, and for 30 days after you stop.
+On AllCoaching you already have your own academy — your website on your own domain and your own branded app. Growing means adding courses, a higher plan or more team seats, not moving platforms. Your content and student data stay yours: export them any time while your plan runs, and for 30 days after you stop.
 
 **How do I get started on AllCoaching today?**
 

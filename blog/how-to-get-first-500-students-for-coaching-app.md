@@ -29,13 +29,13 @@ Starter yearly at ₹6,999 + 10% per sale (+ GST) keeps costs tied to sales whil
 
 Every educator I speak to opens this conversation the same way — how do I market my coaching app to get my first 500 students? The assumption buried inside the question is that 500 students must be bought through ads. Usually they are not bought; **they are found — in the places students already gather and search, by an educator who shows up there consistently.**
 
-The demand is structural, not seasonal — the government's own data shows that **27% of students in India take private coaching** (rising to 30.7% in urban areas)[3], so in almost every subject and exam category there is already a large, self-identifying pool of students looking for what you teach. Buying 500 students through paid ads can cost lakhs of rupees over several months. The other path — publishing useful, specific content where those students already look (YouTube, Telegram and WhatsApp groups, Google, and marketplace listings) and sending them to an academy you own — costs time rather than money. It is not a seven-day trick: **how fast it works depends on your subject, your consistency and the trust you build**, and no platform can promise a number.
+The demand is structural, not seasonal — the government's own data shows that **27% of students in India take private coaching** (rising to 30.7% in urban areas)[3], so in almost every subject and exam category there is already a large, self-identifying pool of students looking for what you teach. Buying 500 students through paid ads can cost lakhs of rupees over several months. The other path — publishing useful, specific content where those students already look (YouTube, Telegram and WhatsApp groups and Google) and sending them to an academy you own — costs time rather than money. It is not a seven-day trick: **how fast it works depends on your subject, your consistency and the trust you build**, and no platform can promise a number.
 
 ## Owned and borrowed channels — discovery, not only acquisition.
 
-On your own academy — your website and branded app — you own the student relationship, but nobody arrives unless something sends them. Borrowed channels are where students already gather: YouTube search, Telegram and WhatsApp groups, Instagram, Google and marketplace listings. **The working pattern is to be visible on borrowed channels and convert on the owned one.**
+On your own academy — your website and branded app — you own the student relationship, but nobody arrives unless something sends them. Borrowed channels are where students already gather: YouTube search, Telegram and WhatsApp groups, Instagram and Google. **The working pattern is to be visible on borrowed channels and convert on the owned one.**
 
-A marketplace listing is one of those borrowed channels. On AllCoaching every plan lists your courses in the AllCoaching student app, where students browse by exam, subject and language. It can add students who would not otherwise have found you; it does not replace your own publishing.
+YouTube is one of those borrowed channels. On AllCoaching every course gets its own page on your website, ready for Google and easy to share. It can add students who would not otherwise have found you; it does not replace your own publishing.
 
 **The strategic reframe.** The first 500 students are mostly a publishing outcome, not an ad outcome. Publish enough relevant, specific content where students already look, make the next step easy, and your audience grows without buying every student.
 
@@ -47,8 +47,8 @@ In the student app: the timed test, the result with rank and percentile, and the
 
 1. **Step 1: Publish 10 high-intent subject posts** Write 10 short focused posts or PDFs answering the questions your students actually ask — **chapter explanations, exam strategy notes, doubt-clearing summaries, formula sheets, common-mistake breakdowns**. Put them on your academy's blog or as free content, and share them in the groups your students use.
 2. **Step 2: Record 10 short focused video classes** Each video **15–30 minutes covering one chapter or one concept** — not 2-hour marathon lectures. Short classes match search intent more precisely and are more likely to be watched to the end. Put free samples on YouTube and the full versions in your academy. Smartphone camera plus clear audio is enough.
-3. **Step 3: Describe everything precisely** State the subject, exam (NEET / JEE / UPSC / SSC / banking / state board), language and level for every item. **One strong description per item** — who it is for and what they will be able to do — matters on YouTube, on Google and in the marketplace alike.
-4. **Step 4: Share with your network, then list** Send the free content to your existing students, contacts and the community groups you belong to, and switch on your marketplace listing. Then keep a steady cadence — one or two new items a week — and watch which topics bring enquiries.
+3. **Step 3: Describe everything precisely** State the subject, exam (NEET / JEE / UPSC / SSC / banking / state board), language and level for every item. **One strong description per item** — who it is for and what they will be able to do — matters on YouTube, on Google and on your course page alike.
+4. **Step 4: Share with your network** Send the free content to your existing students, contacts and the community groups you belong to, and share your course page links. Then keep a steady cadence — one or two new items a week — and watch which topics bring enquiries.
 
 Here is how free content is set up in the AllCoaching studio:
 
@@ -56,7 +56,7 @@ Setting up free content in the AllCoaching studio to attract students (Hindi, wi
 
 ## How AllCoaching fits this playbook.
 
-Students you want are already online: India's edtech market was valued at **₹64,875 crore (US$ 7.5 billion) in 2024 and is projected to reach US$ 29 billion by 2030**[1], and the country crossed **1,002.85 million internet subscribers by June 2025**[2]. AllCoaching gives you the place to convert them: an academy on your own domain, your own branded Android app (iOS on Growth and Pro, after 30 days), UPI and card checkout, free-content sections, a blog, coupons, lead forms and tracking plug-ins, plus the marketplace listing as an extra. For the organic side in depth, see [SEO strategies for online course creators](https://allcoaching.in/blog/seo-strategies-for-online-course-creators).
+Students you want are already online: India's edtech market was valued at **₹64,875 crore (US$ 7.5 billion) in 2024 and is projected to reach US$ 29 billion by 2030**[1], and the country crossed **1,002.85 million internet subscribers by June 2025**[2]. AllCoaching gives you the place to convert them: an academy on your own domain, your own branded Android app (iOS on Growth and Pro, after 30 days), UPI and card checkout, free-content sections, a blog, coupons, lead forms and tracking plug-ins. For the organic side in depth, see [SEO strategies for online course creators](https://allcoaching.in/blog/seo-strategies-for-online-course-creators).
 
 The pricing is published: a 7-day free trial, then monthly plans from ₹3,999 at 0% commission (keep 100% of each sale) or yearly plans from ₹6,999 plus a 10%, 7.5% or 5% fee per sale, excluding GST.
 
@@ -68,7 +68,7 @@ The pricing is published: a 7-day free trial, then monthly plans from ₹3,999 a
 
 **Day 4–5** Day 4–5 Record + upload 10 video classes (15–30 min each)
 
-**Day 6–7** Day 6–7 Share with your network · switch on marketplace listing
+**Day 6–7** Day 6–7 Share with your network · publish course pages
 
 By the end of the first week your catalog is live and shared. After that, growth comes from cadence: new items each week, replies to every enquiry, and reusing what works on YouTube, Telegram and search.
 
@@ -82,7 +82,7 @@ Question Often Asked
 
 ### What's the fastest way to reach 500+ students in your campus within 24 hours?
 
-Name the specific channel: **the largest existing batch or hostel WhatsApp/Telegram community on that campus, reached through its admin** — a single forward into a 1,000-member batch group out-distributes a day of posters, stories and cold DMs combined, because the aggregation already exists and the admin's forward carries peer trust. That is the honest 24-hour answer, and it teaches the deeper principle this whole playbook runs on: **speed comes from borrowing a channel where your audience already gathers, never from building one from zero under deadline.** The limitation is just as instructive — a borrowed group reaches students once; it does not enrol, collect fees, or bring the next 500. That is what your own academy is for, with a marketplace listing as one more place students can find you.
+Name the specific channel: **the largest existing batch or hostel WhatsApp/Telegram community on that campus, reached through its admin** — a single forward into a 1,000-member batch group out-distributes a day of posters, stories and cold DMs combined, because the aggregation already exists and the admin's forward carries peer trust. That is the honest 24-hour answer, and it teaches the deeper principle this whole playbook runs on: **speed comes from borrowing a channel where your audience already gathers, never from building one from zero under deadline.** The limitation is just as instructive — a borrowed group reaches students once; it does not enrol, collect fees, or bring the next 500. That is what your own academy is for, with Google search as one more place students can find you.
 
 ## Habits of educators who grow faster.
 
@@ -100,7 +100,7 @@ Habit 02 Tight topics
 
 ### Pick narrow chapters, not broad subjects
 
-"Rotational Motion for JEE Mains — Chapter 8 Part 3" is easier to find than "Physics for JEE". **Narrow, exam-aligned, chapter-specific content matches what students type** — on YouTube, Google and marketplaces alike.
+"Rotational Motion for JEE Mains — Chapter 8 Part 3" is easier to find than "Physics for JEE". **Narrow, exam-aligned, chapter-specific content matches what students type** — on YouTube and Google alike.
 
 Habit 03 Strong descriptions
 
@@ -112,7 +112,7 @@ Question Often Asked
 
 ### I tried a 7-day content push before and it didn't work — why would this be different?
 
-A week of content rarely shows results by itself; what changes the outcome is **consistency over months, a narrow niche, and a clear path from free content to a paid course** on an academy you own. A marketplace listing can add reach, but it is not a substitute for those three. If the earlier attempt stopped after a few weeks, that is the most likely reason it stalled.
+A week of content rarely shows results by itself; what changes the outcome is **consistency over months, a narrow niche, and a clear path from free content to a paid course** on an academy you own. Borrowed channels can add reach, but they are not a substitute for those three. If the earlier attempt stopped after a few weeks, that is the most likely reason it stalled.
 
 Build your own academy. Try it free for 7 days.
 
@@ -139,13 +139,13 @@ Free to leave: export your data any time. If you stop, you get 30 days to export
 
 ## Glossary
 
-Marketplace Student Discovery
+Own-Brand Student Discovery
 
 The way students searching by exam, subject, language or level on a multi-educator platform find relevant educators. **An extra channel alongside your own publishing**, not a replacement for it.
 
 Organic Student Acquisition
 
-Student enrollment that arrives without per-student paid marketing spend — sourced via marketplace listings, organic search, AI-search surfaces, word-of-mouth, and creator-content discovery. **The opposite economic shape of paid acquisition** — organic compounds while paid decays without continued spend.
+Student enrollment that arrives without per-student paid marketing spend — sourced via organic search, AI-search surfaces, word-of-mouth, and creator-content discovery. **The opposite economic shape of paid acquisition** — organic compounds while paid decays without continued spend.
 
 10 Posts + 10 Videos (Launch Strategy)
 
@@ -161,7 +161,7 @@ The first 30 days after launch, when early students, first reviews and your publ
 
 Niche Tagging
 
-The discipline of tagging published content rigorously by exam category (NEET, JEE, UPSC, SSC, banking, state board), subject, language, level, and location — **so the marketplace can show it to the exact-right student segments**. The 30-minute task with the highest return-per-minute in the entire launch sequence.
+The discipline of tagging published content rigorously by exam category (NEET, JEE, UPSC, SSC, banking, state board), subject, language, level, and location — **so the exact-right student segments can find it.** The 30-minute task with the highest return-per-minute in the entire launch sequence.
 
 Trust Signal Accumulation
 
@@ -175,11 +175,11 @@ The operational milestone at which an online coaching business typically becomes
 
 **How do I get my first 500 students for a coaching app in India?**
 
-Launch your academy and publish 10 short subject posts and 10 video classes within the first week, share them with your existing network and the groups your students use, and list your courses on a marketplace such as the AllCoaching student app as an extra channel. Then publish steadily; reaching 500 usually takes months, not days.
+Launch your academy and publish 10 short subject posts and 10 video classes within the first week, share them with your existing network and the groups your students use, and publish course pages on your own website. Then publish steadily; reaching 500 usually takes months, not days.
 
 **Do I need to do marketing to get 500 students on AllCoaching?**
 
-Yes — marketing is still your job, but it does not have to mean paid ads. AllCoaching gives you an academy you own, marketing tools (pages, blog, coupons, lead forms, tracking plug-ins) and a marketplace listing as an extra channel. Your own content on YouTube, Telegram, WhatsApp and search is usually the main engine.
+Yes — marketing is still your job, but it does not have to mean paid ads. AllCoaching gives you an academy you own, marketing tools (pages, blog, coupons, lead forms, tracking plug-ins). Your own content on YouTube, Telegram, WhatsApp and search is usually the main engine.
 
 **How long does it take to reach 500 students on a coaching app?**
 
@@ -195,11 +195,11 @@ Each video class should be 15–30 minutes focused on a single chapter, formula,
 
 **Why does organic discovery work better than ads for many educators?**
 
-Paid ads buy attention from people who were not searching for you. Search, YouTube, community groups and marketplaces put you in front of people who are already looking for content in your subject and exam category. The intent is stronger, and the content keeps working after you stop paying — though it takes longer to build.
+Paid ads buy attention from people who were not searching for you. Search, YouTube and community groups put you in front of people who are already looking for content in your subject and exam category. The intent is stronger, and the content keeps working after you stop paying — though it takes longer to build.
 
 **What is the best way to find students for a new online coaching institute in India?**
 
-The best way to find students for a new online coaching institute in India is to be discoverable where students are already searching, rather than buying every student with ads. That means a clear niche, visible proof of outcomes, and presence where learners already search — YouTube, Google, Telegram groups and, as an extra, a marketplace. AllCoaching is built for this — an academy under your own brand plus a marketplace listing where students search by exam and subject, from ₹3,999 a month at 0% commission or ₹6,999 a year plus a fee per sale, keeping 90–100% of every sale.
+The best way to find students for a new online coaching institute in India is to be discoverable where students are already searching, rather than buying every student with ads. That means a clear niche, visible proof of outcomes, and presence where learners already search — YouTube, Google and Telegram groups. AllCoaching is built for this — an academy under your own brand, from ₹3,999 a month at 0% commission or ₹6,999 a year plus a fee per sale, keeping 90–100% of every sale.
 
 ## Sources
 

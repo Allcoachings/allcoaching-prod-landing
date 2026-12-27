@@ -21,7 +21,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 - **Your edge is SSB interview and physical training.** Group tasks, interviews and fitness happen in person; the studio covers the written exam: classes, notes and tests.
 - **No one on your team will teach on camera.** Online batches need someone to take live classes or record lectures every week.
 - **Your aspirants only use Android.** Then you do not need a plan with iOS, and at ₹9 lakh of sales monthly Starter, ₹3,999 a month at 0%, costs less.
-- **You expect the app to bring students.** Students come from your YouTube, Instagram and past selections; the marketplace listing is only an extra channel.
+- **You expect the app to bring students.** Students come from your YouTube, Instagram and past selections.
 
 An online batch timetable: subject, days, time and teacher, with its live classes.
 

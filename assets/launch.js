@@ -191,8 +191,8 @@
 
   /* ── Scene 1 · choose a plan ───────────────────────────── */
   var PLANS = [
-    {n:'Starter', p:'6,999', f:'10', k:'90', l:['Your own domain', 'Live classes · 5 hrs/month', 'Marketplace discovery']},
-    {n:'Growth', p:'12,999', f:'7.5', k:'92.5', l:['Your own domain', 'Live classes · 10 hrs/month', 'Marketplace discovery']},
+    {n:'Starter', p:'6,999', f:'10', k:'90', l:['Your own domain', 'Live classes · 5 hrs/month', 'Course pages with SEO']},
+    {n:'Growth', p:'12,999', f:'7.5', k:'92.5', l:['Your own domain', 'Live classes · 10 hrs/month', 'Course pages with SEO']},
     {n:'Pro', p:'24,999', f:'5', k:'95', l:['Your own domain', 'Live classes · 15 hrs/month', 'Premium website template']}
   ];
   var GLOGO = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
@@ -288,7 +288,7 @@
         '<span class="lx-lbl mt">Lessons</span><div class="lx-drop" id="cD"><div class="lx-dropz">' + ic('upload') + 'Drop videos &amp; PDFs, or <u>browse</u></div><div id="cF"></div></div>' +
         '<div class="lx-2"><div><span class="lx-lbl mt">Price</span><div class="lx-in" id="cP"><span class="cur">₹</span><span class="v ph">0</span></div></div>' +
         '<div><span class="lx-lbl mt">Access</span><div class="lx-in">12 months</div></div></div>' +
-        '<div class="lx-tg mt"><span>List on the AllCoaching marketplace</span><span class="lx-sw" id="cS"></span></div>' +
+        '<div class="lx-tg mt"><span>Show on your academy website</span><span class="lx-sw" id="cS"></span></div>' +
         '<div class="lx-btn acc lx-cpub">Publish course</div>' +
       '</div>' +
       '<div class="lx-card lx-pvcard"><span class="lx-lbl">Student preview</span>' +
@@ -338,7 +338,7 @@
     await h.wait(1100);
     pubs.forEach(function(b){ b.className = b.className.replace('acc', 'ok'); b.innerHTML = ic('check') + 'Published'; });
     var s = q('#cSt'); s.textContent = 'Published'; s.classList.add('ok');
-    h.toast('Course published', 'Live in your studio and on the marketplace', 'book', true);
+    h.toast('Course published', 'Live on your website and in your app', 'book', true);
     await h.wait(2200);
   }
 
@@ -406,7 +406,7 @@
           '<div class="lx-lhero"><div><span class="lx-leb">Course · JEE Main</span><h4>' + TITLE + '</h4>' +
             '<div class="lx-lby"><span class="lx-av">NS</span><div><b>Neha Sharma</b><span>Physics · Sharma Physics</span></div></div>' +
             '<div class="lx-lmeta"><span>3 lessons</span><span>Formula sheet</span><span>12 months access</span></div></div>' +
-            '<div class="lx-buy"><div class="pr">₹4,999</div><span class="s">12 months access · also on the AllCoaching app</span>' +
+            '<div class="lx-buy"><div class="pr">₹4,999</div><span class="s">12 months access · also in your own app</span>' +
             '<div class="lx-btn acc" id="lB">Enrol now</div><span class="s2">' + ic('lock') + 'Secure checkout · UPI &amp; cards</span></div></div>' +
           '<div class="lx-lsec"><span class="lx-lbl">Course content</span>' +
             FILES.map(function(f, i){ return '<div class="lx-less"><span class="pl">' + ic(i < 2 ? 'play' : 'file') + '</span><b>' + f[1].replace(/\.(mp4|pdf)$/, '') + '</b><span>' + (i < 2 ? ['42:10', '55:36'][i] : 'PDF') + '</span></div>'; }).join('') +
@@ -490,7 +490,7 @@
     {t:11500, run:scPlan, cap:'<b>Sign in with Google, then pay.</b> One tap to log in, pick a plan at its real price and pay by UPI or card. Active the moment it clears.'},
     {t:15500, run:scCourse, cap:'<b>Create your course.</b> Name it, upload lessons, set your price and publish. The student preview updates as you type.'},
     {t:10500, run:scDomain, cap:'<b>Connect your domain.</b> Type a domain you own. Verification and the HTTPS certificate are tracked right in the studio.'},
-    {t:21000, run:scSell, cap:'<b>Start selling.</b> Students find your course on the AllCoaching app (Android, iOS, web) or your own domain, and pay by UPI. The sale lands in your studio.'}
+    {t:21000, run:scSell, cap:'<b>Start selling.</b> Students open your course in your own app or on your own domain, and pay by UPI. The sale lands in your studio.'}
   ];
 
   /* ── chapters / progress ───────────────────────────────── */

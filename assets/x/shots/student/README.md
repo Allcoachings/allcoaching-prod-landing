@@ -12,7 +12,7 @@ Captured 2026-12-01 from the actual student web app (`allcoaching-student-web`, 
 - Course and video thumbnails, the lesson clip (a 24-second still slide) and the PDF are local placeholders made for this capture. The player therefore shows 00:23 total while the page text says "45 min".
 - The avatar initials ("D", "S", "Y") and their tan colour are the app's own fallback when no logo or photo is uploaded.
 - The login side panel is gold in the app itself; it does not take the academy's brand colour.
-- `test-card-states-*` come from the AllCoaching marketplace host (learn.allcoaching.in view), cropped to the content area, because on an academy's own site the test list builds its cards from free content only (see below).
+- `test-card-states-*` come from the AllCoaching app host (learn.allcoaching.in view), cropped to the content area, because on an academy's own site the test list builds its cards from free content only (see below).
 - The course page sidebar prints "Lifetime access" and "DRM protected · non-shareable" in the real UI. These are app strings, not claims approved for marketing copy (the claims register bans "lifetime").
 
 ## CBT / online test screens
@@ -21,7 +21,7 @@ Captured 2026-12-01 from the actual student web app (`allcoaching-student-web`, 
 |---|---|---|
 | `test-list-d.webp` | 3200×2000 | Demo Academy "Test series" page: Level (All/Easy/Medium/Hard) and Price (All/Free/Paid) filters, four free test cards with type tag, Free tag, questions, duration and attempts; app sidebar and search bar. |
 | `test-list-m.webp` | 780×1688 | Same test series page on a phone with the filter card, test cards and the bottom tab bar (Home, Courses, Tests, Library, You). |
-| `test-card-states-d.webp` | 2700×1578 | Six test cards showing every card state: Free, Paid (lock), Enrolled, Attempted, difficulty tags, and for attempted tests the score, rank out of total, date, a "View results" link and a percentile bar. Marketplace view, content area only. |
+| `test-card-states-d.webp` | 2700×1578 | Six test cards showing every card state: Free, Paid (lock), Enrolled, Attempted, difficulty tags, and for attempted tests the score, rank out of total, date, a "View results" link and a percentile bar. AllCoaching app view, content area only. |
 | `test-card-states-m.webp` | 780×1688 | Phone view of the same card states (Free + Attempted, Enrolled + Attempted, Paid). |
 | `test-instructions-d.webp` | 3200×2000 | Test start screen: tags (Competitive · Full mock, Medium, English, "Proctored · secure"), stat tiles 100 questions / 60 min / 200 marks / +2 / −0.5 / Avg / Top, the Instructions list (timer, marking, mark for review, palette, shuffle, retake, secure session) and the "Ready?" panel with Start test and Attempt later. |
 | `test-instructions-m.webp` | 780×1688 | Phone start screen: tags, test title, academy byline with attempts and followers, description and stat tiles. |
@@ -73,7 +73,7 @@ Captured 2026-12-01 from the actual student web app (`allcoaching-student-web`, 
 
 - **Full-screen lock / tab-switch warning in the test runner:** not in the code. `TestRunner.tsx` has no `requestFullscreen`, no visibility or blur handling and no violation counter. What the runner really has is the SECURE chip, the leave guard dialog and the site-wide ContentGuard listed below. Do not caption any image as a full-screen lock.
 - **Section tabs inside the runner:** not in the code. The runner is one continuous 1 to N palette; sections appear only after submission (Solutions filter, Analysis section cards).
-- **Paid / attempted tags on an academy's own `/tests` page:** not shown there. `testCardFromResp` in `Cards.tsx` hard-codes `is_free: true`, `attempted: ""` and drops the attempt, so that page lists free tests with "0 attempts". The states exist on the marketplace feed cards (`test-card-states-*`).
+- **Paid / attempted tags on an academy's own `/tests` page:** not shown there. `testCardFromResp` in `Cards.tsx` hard-codes `is_free: true`, `attempted: ""` and drops the attempt, so that page lists free tests with "0 attempts". The states exist on the AllCoaching app feed cards (`test-card-states-*`).
 
 ## Test-engine features seen in the code
 

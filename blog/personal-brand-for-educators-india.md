@@ -23,7 +23,7 @@ It is not a shortcut to followers. No platform, ours included, builds the audien
 - **Five assets compound into a brand** — a nameable niche, a body of work, proof of outcomes, an owned home, and discoverability.
 - **Proof of outcomes is the strongest brand asset** — the first ten honest reviews matter more than any marketing copy.
 - **A brand is the cheapest distribution an educator owns** — it turns student acquisition from recurring ad spend into a compounding asset.
-- **On AllCoaching the brand compounds from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year (keep 90%) — an owned branded studio plus a marketplace listing as an extra.**
+- **On AllCoaching the brand compounds from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year (keep 90%) — an owned branded studio.**
 
 ## A brand is not reach.
 
@@ -56,7 +56,7 @@ The difference is not philosophical; it is structural, and it shows up on the da
 | Who controls access | The platform | You | No third-party off switch |
 | What you own | A profile | App, students, reviews | Portable, exportable equity |
 | How it grows | Algorithm-fed | Compounds with trust | Stable, not at the mercy of a feed |
-| Discovery | Until the rules change | Marketplace + search | Found by name, not just shown |
+| Discovery | Until the rules change | Your website + search | Found by name, not just shown |
 | If the platform changes | Reach can vanish | Brand intact | Sovereignty over your livelihood |
 
 The honest reading is not "social media is bad." It is that **borrowed reach and an owned brand do different jobs, and most educators invest everything in the first and nothing in the second**. Use the borrowed channel to be discovered; build the brand somewhere it cannot be taken from you. The educators who get this right treat reach as a feeder and the owned home as the bank.
@@ -83,9 +83,9 @@ A branded app or studio under your own name where the courses, students and revi
 
 5. Discoverability
 
-A way for new students to find you by searching — a marketplace, a search engine, an AI engine. A brand nobody can find is a secret, not an asset.
+A way for new students to find you by searching — a search engine or an AI engine. A brand nobody can find is a secret, not an asset.
 
-**The compounding happens at the joins.** A nameable niche makes your body of work memorable; the body of work earns outcomes; the outcomes become proof; the proof lives on an owned home; the home is made discoverable; and discovery brings new students whose results deepen the proof. Each turn of that loop makes the next student cheaper to win — which is the entire economic case for building a brand instead of renting reach. The discovery layer specifically is covered in [where the AllCoaching marketplace listing fits](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+**The compounding happens at the joins.** A nameable niche makes your body of work memorable; the body of work earns outcomes; the outcomes become proof; the proof lives on an owned home; the home is made discoverable; and discovery brings new students whose results deepen the proof. Each turn of that loop makes the next student cheaper to win — which is the entire economic case for building a brand instead of renting reach.
 
 ## How a student trusts you before the first class.
 
@@ -103,7 +103,7 @@ A brand only becomes an asset when it is discoverable — when new students can 
 
 The reason discoverability compounds is that the signals a brand generates — reviews, outcomes, completion rates, search-by-name demand — are the same signals that search engines, AI engines and marketplaces use to decide who to surface. Every satisfied student who leaves a review or searches your name makes you marginally easier for the next student to find, which brings more students, which deepens the signal. **Reach you buy resets to zero the moment you stop paying; discoverability you build keeps working while you sleep.** The mechanics of structuring your content so engines can find and recommend you are in [SEO strategies for online course creators](https://allcoaching.in/blog/seo-strategies-for-online-course-creators).
 
-This is also why an isolated app is a weak home for an educator's brand. On any site or app, you are responsible for bringing most visitors — your brand can be strong and still starve if nobody links to the shop. [A platform with structured course pages](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) makes your owned, branded home easy for search and AI engines to read, and a marketplace listing adds one more door as an extra. You keep the ownership of a standalone home, and finding students stays your own work.
+This is also why an isolated app is a weak home for an educator's brand. On any site or app, you are responsible for bringing most visitors — your brand can be strong and still starve if nobody links to the shop. [A platform with structured course pages](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series) makes your owned, branded home easy for search and AI engines to read. You keep the ownership of a standalone home, and finding students stays your own work.
 
 ## How to build it, in 6 steps.
 
@@ -113,7 +113,7 @@ Building a brand is not mysterious; it is a sequence done consistently. This is 
 2. **Claim a home you own** Set up a branded studio or app under your own name and identity. Your courses, students and reviews should live somewhere a policy change cannot take from you — not only on a borrowed profile.
 3. **Publish a consistent body of work** Teach in public, regularly — recorded lessons, notes, doubt answers, short explainers. The body of work proves you know your subject; consistency is what makes it compound.
 4. **Collect visible proof of outcomes** Gather and display student results, reviews and testimonials from day one. The first ten honest reviews build more trust than any marketing copy — proof is the brand's strongest asset.
-5. **Become discoverable** Share your work on YouTube, WhatsApp and Instagram, structure your content so search and AI engines can recommend you, and add a marketplace listing as an extra. A brand that cannot be found is a secret.
+5. **Become discoverable** Share your work on YouTube, WhatsApp and Instagram, and structure your content so search and AI engines can recommend you. A brand that cannot be found is a secret.
 6. **Stay consistent so it compounds** Keep the name, niche, quality and home stable over years. Brand equity compounds only when it is not reset — consistency is the cheapest growth lever an educator has.
 
 For an educator moving from an offline or chat-group setup, the practical, low-cost version of steps two through five is laid out in [migrating offline coaching online at zero cost](https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost).
@@ -209,7 +209,7 @@ Visible evidence — student outcomes, reviews, ratings and testimonials — tha
 
 Discoverability
 
-How easily new students can find an educator by searching — on a marketplace, a search engine or an AI engine. A brand nobody can find is a secret; **discoverability turns brand equity into new enrolments**.
+How easily new students can find an educator by searching — on a search engine or an AI engine. A brand nobody can find is a secret; **discoverability turns brand equity into new enrolments**.
 
 Niche Authority
 
@@ -227,7 +227,7 @@ A personal brand for an educator is the sum of what students believe about you b
 
 **How do I build a personal brand as a teacher in India?**
 
-You build a personal brand as a teacher in India by making three things compound: a specific, nameable promise (one subject, exam, language or outcome you stand for), a consistent body of work that proves you know it, and a home you own where your courses, students and reviews live. Then make it discoverable through search and your own channels, with a marketplace listing as an extra. The six-step build is: choose a niche, claim an owned home, publish consistently, collect proof of outcomes, become discoverable, and stay consistent so the brand compounds.
+You build a personal brand as a teacher in India by making three things compound: a specific, nameable promise (one subject, exam, language or outcome you stand for), a consistent body of work that proves you know it, and a home you own where your courses, students and reviews live. Then make it discoverable through search and your own channels. The six-step build is: choose a niche, claim an owned home, publish consistently, collect proof of outcomes, become discoverable, and stay consistent so the brand compounds.
 
 **Is a personal brand the same as having lots of followers?**
 
@@ -255,7 +255,7 @@ Build trust with specificity and proof, not claims. Teach one thing well and vis
 
 **Does AllCoaching help educators build their brand?**
 
-Yes. AllCoaching gives an educator a branded studio and app under their own name and identity — an owned home where courses, students, reviews and data live — plus a listing on the AllCoaching marketplace app as an extra, not a guarantee. So the educator gets an owned home where brand equity compounds, while YouTube, WhatsApp and search stay the main ways students find them. It starts at ₹3,999 a month or ₹6,999 a year, with a 10% platform fee on yearly Starter or 0% commission on every monthly plan on paid sales only, the educator keeping 90% on yearly Starter or 100% on monthly plans.
+Yes. AllCoaching gives an educator a branded studio and app under their own name and identity — an owned home where courses, students, reviews and data live. So the educator gets an owned home where brand equity compounds, while YouTube, WhatsApp and search stay the main ways students find them. It starts at ₹3,999 a month or ₹6,999 a year, with a 10% platform fee on yearly Starter or 0% commission on every monthly plan on paid sales only, the educator keeping 90% on yearly Starter or 100% on monthly plans.
 
 **Can I charge more if I have a strong personal brand?**
 

@@ -103,7 +103,7 @@ Free trial
 
 Check
 
-Finding students is mostly your job; AllCoaching also lists your courses on its marketplace app, but that is a supporting extra, not a replacement for Udemy's global audience.
+Finding students is mostly your job; AllCoaching course pages with SEO are a supporting extra, not a replacement for Udemy's global audience.
 
 Best for
 
@@ -210,7 +210,7 @@ The table puts the published facts next to each other. "Not verified" means we c
 | Who sets the student price | Check Udemy's pricing and promotions rules | You | You | You |
 | Own domain website | Not applicable; courses are listed on Udemy | Custom website add-on from ₹60,000/yr | Ask | Yes, every plan |
 | Own Android app (iOS app on Growth and Pro, after 30 days) | Not applicable (marketplace) | Add-on from ₹60,000/yr | Branded Android from Premium, under Learnyst's developer account | Yes, every plan |
-| Built-in audience | Yes, Udemy's learners | Not stated | Not stated | Marketplace discovery as a supporting extra |
+| Built-in audience | Yes, Udemy's learners | Not stated | Not stated | Your own channels and course pages with SEO |
 
 Graphy is covered in its option card above; for the plan-by-plan page see [AllCoaching vs Graphy](https://allcoaching.in/vs/graphy).
 
@@ -314,7 +314,7 @@ Yes, on your own academy you set every price and discount yourself. On Udemy, pr
 
 **Will I lose discovery if I leave Udemy?**
 
-If you leave completely, you lose Udemy's built-in audience, so most instructors keep Udemy and add their own academy. AllCoaching also lists your courses on its marketplace app, which helps discovery, but it does not replace Udemy's global reach.
+If you leave completely, you lose Udemy's built-in audience, so most instructors keep Udemy and add their own academy. AllCoaching gives your courses pages with SEO on your own website, which helps discovery, but it does not replace Udemy's global reach.
 
 **Can I move my Udemy course to my own academy?**
 

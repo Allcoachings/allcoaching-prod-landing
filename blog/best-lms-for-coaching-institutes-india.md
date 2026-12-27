@@ -463,7 +463,7 @@ Learnyst is built around test series and mock tests. You can also run chapter an
 
 **Will an LMS bring me more students?**
 
-Mostly no. An LMS runs your courses; finding students stays your job through YouTube, Instagram, WhatsApp and search. AllCoaching also lists your courses on its marketplace app for discovery, but that supports your own marketing rather than replacing it.
+Mostly no. An LMS runs your courses; finding students stays your job through YouTube, Instagram, WhatsApp and search.
 
 ## Sources
 

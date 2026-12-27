@@ -14,15 +14,15 @@ Start your online academy today. **7 days free.**
 
 No serious coaching app is free to run, and none can promise you students. Free tools such as YouTube, WhatsApp and Google Forms cost nothing but find no one for you; hosted platforms charge a plan, a fee per sale, or both. Most of a tutor's traffic comes from their own YouTube, Instagram, WhatsApp and offline batch. AllCoaching is a paid platform with a 7-day free trial and no card.
 
-After the trial, a new tutor usually starts on Starter yearly, ₹6,999 + 10% per sale (GST extra), and the marketplace listing it includes is an extra door, not a promise. If you need a plan that stays free, AllCoaching is not the fit. This guide separates free tools, free trials and paid platforms.
+After the trial, a new tutor usually starts on Starter yearly, ₹6,999 + 10% per sale (GST extra). If you need a plan that stays free, AllCoaching is not the fit. This guide separates free tools, free trials and paid platforms.
 
 ## Key takeaways
 
 - **No serious coaching app is free to run.** Free tools (YouTube, WhatsApp, Telegram, Google Forms) cost nothing; hosted platforms charge a plan, a fee per sale, or both.
 - **AllCoaching starts with a 7-day free trial, no card needed.** After that you choose a plan: monthly from ₹3,999 at 0% commission, or yearly Starter at ₹6,999 plus a 10% fee per sale (GST extra). A trial is not a free tier.
 - **Student traffic mostly comes from you:** YouTube, Instagram, WhatsApp, Google search and your offline batch. No platform can guarantee students.
-- **A marketplace listing is an extra door.** Every AllCoaching plan includes a listing on the AllCoaching marketplace app, where students can search by subject, exam and language.
-- **A specific niche** (subject + exam + language) helps both search and marketplace discovery.
+- Every AllCoaching plan includes course pages with SEO on your own domain, so students can find you through Google search.
+- **A specific niche** (subject + exam + language) helps your course pages get found in search.
 - **Your academy stays yours:** own domain, own Android app (iOS on Growth and Pro, after 30 days), and student data you can export while your plan runs and for 30 days after you stop.
 
 ## The "free coaching app" misconception — hosting is the easy part.
@@ -46,12 +46,12 @@ Students on a course: progress, live classes attended, last active and amount pa
 - **Your existing audience** — past students, parents, WhatsApp groups, your offline batch. Usually the first paying students.
 - **YouTube and Instagram** — free lessons build trust; the link in the description sends viewers to your academy.
 - **Google search** — pages on your own domain that answer a specific search can rank over time; it is slow work.
-- **Marketplace listings** — places where students already browse, such as the AllCoaching marketplace app. An extra source, rarely the main one.
+- **Telegram and study groups** — places where you can share your course links. An extra source, rarely the main one.
 - **Paid ads** — optional; test them once you know which course converts.
 
-## How a marketplace listing helps — and its limits.
+## How your own website helps — and its limits.
 
-On AllCoaching, every plan lists your courses on the AllCoaching marketplace app on Android, iOS and web. Students can search by subject, exam and language and find your academy there, alongside other educators.
+On AllCoaching, every plan gives you course pages with SEO on your own domain. Students searching by subject, exam and language can find those pages on Google.
 
 What helps a listing: a specific niche ("NEET Biology, Hindi medium"), a clear course page with price and outcome, a free demo lesson, and honest reviews from real students. What it cannot do: guarantee visits, enrolments or income. Treat it as one more door next to your own channels.
 
@@ -64,7 +64,7 @@ What helps a listing: a specific niche ("NEET Biology, Hindi medium"), a clear c
 | Cost | ₹0 | Check limits and fee per sale | 7-day free trial, then ₹3,999/mo (0%) or ₹6,999/yr + 10% |
 | Payments and access | Manual | Varies | Automatic checkout and access; payments into your own Razorpay |
 | Own brand | Channel or group name | Often the platform's | Own domain and Android app; iOS on Growth and Pro |
-| Where students come from | Your channels | Your channels | Your channels + marketplace listing |
+| Where students come from | Your channels | Your channels | Your channels + course pages with SEO |
 
 Some platforms advertise a free plan; read the limits and the fee taken on each sale before you build on it. AllCoaching has no free plan: the trial is for building and testing, and the plan starts after it.
 
@@ -74,11 +74,11 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 
 Three illustrative tutors (hypothetical; figures are examples, not promises):
 
-**A Hindi-medium NEET Biology tutor** with 40 offline students moves them to her own academy first, then adds YouTube clips. Her marketplace listing names her exam and language exactly. At low sales, yearly Starter (₹6,999 + 10%) costs her least.
+**A Hindi-medium NEET Biology tutor** with 40 offline students moves them to her own academy first, then adds YouTube clips. Her course page names her exam and language exactly. At low sales, yearly Starter (₹6,999 + 10%) costs her least.
 
 **A spoken-English teacher on Instagram** sends reel viewers to a one-tap UPI checkout on his own domain. When his sales pass about ₹4 lakh a year, a monthly plan at 0% commission (from ₹3,999) leaves him more.
 
-**A CA Foundation tutor with no audience** starts with free lessons on YouTube and a WhatsApp group, builds her academy during the trial, and keeps the listing on as an extra channel while her audience grows.
+**A CA Foundation tutor with no audience** starts with free lessons on YouTube and a WhatsApp group, builds her academy during the trial, and keeps posting while her audience grows.
 
 ## 7-day setup playbook — from signup to first course.
 
@@ -87,7 +87,7 @@ Three illustrative tutors (hypothetical; figures are examples, not promises):
 3. **Day 2 — brand it**: logo, colours, free.allcoaching.in address (connect your own domain any time).
 4. **Day 3–4 — upload one course** with a free demo lesson and PDF notes.
 5. **Day 5 — run a demo class** on YouTube Live, Zoom or the built-in live classroom.
-6. **Day 6 — share the link** with your existing students, groups and followers; turn on your marketplace listing.
+6. **Day 6 — share the link** with your existing students, groups and followers.
 7. **Day 7 — choose a plan**: yearly Starter (₹6,999 + 10%) at low sales, or monthly from ₹3,999 at 0% commission. Your own Android app is published on your Google Play Console account; Google reviews it.
 
 ## Decision framework — which route fits your tutoring?
@@ -99,7 +99,7 @@ Three illustrative tutors (hypothetical; figures are examples, not promises):
 
 ## The honest answer — free tools, a trial, and your own channels.
 
-There is no free coaching app that brings students on its own. Free tools are a fine start; a hosted academy saves time once you sell; and student traffic comes mainly from your own content and channels, with a marketplace listing as an extra door. On AllCoaching you can build everything in a 7-day free trial, then choose a published plan.
+There is no free coaching app that brings students on its own. Free tools are a fine start; a hosted academy saves time once you sell; and student traffic comes mainly from your own content and channels. On AllCoaching you can build everything in a 7-day free trial, then choose a published plan.
 
 Build your own academy. Try it free for 7 days.
 
@@ -136,11 +136,11 @@ A set period to build before paying. AllCoaching gives 7 days with no card; it i
 
 Student traffic
 
-People who could buy your course arriving at your academy, mostly from your own audience, YouTube, Instagram, WhatsApp, search and marketplace listings.
+People who could buy your course arriving at your academy, mostly from your own audience, YouTube, Instagram, WhatsApp and search.
 
-Marketplace listing
+Course pages with SEO
 
-Your courses listed on the AllCoaching marketplace app, where students can search by subject, exam and language. An extra channel, not a guarantee.
+Course pages on your own domain that Google can index, for students who search by subject, exam and language. An extra channel, not a guarantee.
 
 Niche
 
@@ -154,7 +154,7 @@ The share of each sale a platform keeps. AllCoaching takes 0% on monthly plans a
 
 **Is there a free coaching app for tutors with student traffic?**
 
-No hosted coaching app is free to run, and none can guarantee students. Free tools such as YouTube, WhatsApp and Telegram cost nothing but keep payments manual. AllCoaching gives a 7-day free trial with no card, then a plan: monthly from ₹3,999 at 0% commission, or yearly Starter at ₹6,999 plus 10% per sale (GST extra). Every plan includes a listing on the AllCoaching marketplace app.
+No hosted coaching app is free to run, and none can guarantee students. Free tools such as YouTube, WhatsApp and Telegram cost nothing but keep payments manual. AllCoaching gives a 7-day free trial with no card, then a plan: monthly from ₹3,999 at 0% commission, or yearly Starter at ₹6,999 plus 10% per sale (GST extra). Every plan includes your own website and Android app.
 
 **Is AllCoaching free?**
 
@@ -162,11 +162,11 @@ No. Every plan starts with a 7-day free trial and no card is needed; after that 
 
 **Will AllCoaching bring me students?**
 
-It can help, but it cannot promise students. Your listing on the AllCoaching marketplace app lets students searching by subject, exam and language find you. Most students still come from your own channels — your existing students, YouTube, Instagram, WhatsApp and search.
+It can help, but it cannot promise students. Most students still come from your own channels — your existing students, YouTube, Instagram, WhatsApp and search.
 
 **Where does student traffic come from?**
 
-Mostly from your existing audience, YouTube and Instagram, WhatsApp groups, Google search on your own domain, and marketplace listings. Paid ads are optional and best tested once a course converts.
+Mostly from your existing audience, YouTube and Instagram, WhatsApp groups and Google search on your own domain. Paid ads are optional and best tested once a course converts.
 
 **How long until my first paid student?**
 

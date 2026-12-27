@@ -1,6 +1,6 @@
 # Educator-growth content roadmap (v3 guides, English only)
 
-Updated 2026-10-24 on the owner's direction: the 20-blog list from the Search Console review, **all posts in English**, positioning = Shopify for educators (own academy first, marketplace secondary).
+Updated 2026-10-24 on the owner's direction: the 20-blog list from the Search Console review, **all posts in English**, positioning = Shopify for educators (own academy; no marketplace).
 
 How the list was made:
 - The owner's 20 titles, with every Hinglish title rewritten in English.

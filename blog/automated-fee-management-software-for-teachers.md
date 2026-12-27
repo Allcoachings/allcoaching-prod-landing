@@ -259,7 +259,7 @@ The structured comparison every Indian institute should run before committing. T
 | Defaulter Workflow | Memory | Configurable | Configurable | Pay before access (online sales) |
 | Audit Trail | None | Limited | Full | Transactions list + export |
 | Annual Escalation | None (it's free) | 15–25% | 10–20% | None |
-| Student Discovery Included | No | No | No | Marketplace listing (extra) |
+| Student Discovery Included | No | No | No | Your own website |
 | Multi-Batch Support | Manual tabs | Built-in | Built-in | Built-in |
 | Scales to 1000+ Students | Breaks | With tier upgrade | Yes | Yes |
 | Best Fit For | Under 50 students | 50–400 students, fees-only need | K-12 schools, large multi-branch | 50–1000+, coaching/test-series |
@@ -339,7 +339,7 @@ A service that processes online payments between a student's bank and the instit
 
 Checkout-Integrated Fees
 
-Fee management embedded within a selling platform such as AllCoaching, where fee collection, GST invoicing, content hosting, a marketplace listing, and payments into your own Razorpay all live in one system. Contrasts with standalone fee management software, which handles only fees and leaves discovery, hosting, and marketing to the educator's own budget and operational time.
+Fee management embedded within a selling platform such as AllCoaching, where fee collection, GST invoicing, content hosting, and payments into your own Razorpay all live in one system. Contrasts with standalone fee management software, which handles only fees and leaves discovery, hosting, and marketing to the educator's own budget and operational time.
 
 ## Frequently asked questions
 
@@ -365,7 +365,7 @@ Technically yes for a small batch. Practically no once the batch grows. Excel an
 
 **How does AllCoaching's automated fee management work for teachers and coaching institutes?**
 
-On AllCoaching, fee collection is built into selling: you set a price on each course, batch or test series, the student pays by UPI or card on your own website or app, access opens automatically once the payment clears, and payments go straight into your own Razorpay, with instant settlement available. The transactions are listed in your studio and can be exported. The same login includes content hosting, live classes and a marketplace listing. It is not a standalone ledger for offline cash, cheque or instalment fees — keep those in your own records.
+On AllCoaching, fee collection is built into selling: you set a price on each course, batch or test series, the student pays by UPI or card on your own website or app, access opens automatically once the payment clears, and payments go straight into your own Razorpay, with instant settlement available. The transactions are listed in your studio and can be exported. The same login includes content hosting and live classes. It is not a standalone ledger for offline cash, cheque or instalment fees — keep those in your own records.
 
 **What features should automated fee management software for teachers include in 2026?**
 
@@ -381,7 +381,7 @@ For anything sold online on AllCoaching, there is no defaulter to chase: the stu
 
 **Why is integrated fee management better than standalone fee management software for Indian coaching institutes?**
 
-Three reasons. First, cost — standalone fee management software is a separate Year-1 outflow (subscription, setup and message credits), while on an integrated platform like AllCoaching online collection is part of the plan price (0% commission on every monthly plan, or a 10%, 7.5% or 5% fee per sale on yearly plans), with no separate subscription. Second, data — student records, payment history, and content access live in one system rather than being synced across separate tools that drift apart over time. Third, distribution — an integrated platform puts fee collection next to your courses, app and a marketplace listing, so you are not paying for fee software in one silo and a website in another.
+Three reasons. First, cost — standalone fee management software is a separate Year-1 outflow (subscription, setup and message credits), while on an integrated platform like AllCoaching online collection is part of the plan price (0% commission on every monthly plan, or a 10%, 7.5% or 5% fee per sale on yearly plans), with no separate subscription. Second, data — student records, payment history, and content access live in one system rather than being synced across separate tools that drift apart over time. Third, distribution — an integrated platform puts fee collection next to your courses and app, so you are not paying for fee software in one silo and a website in another.
 
 **What should a coaching institute fee receipt include in India?**
 

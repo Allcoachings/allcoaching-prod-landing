@@ -68,7 +68,7 @@ schema_extra:
   - '@type': HowToStep
     position: 6
     name: Link share kariye
-    text: Apne contacts, 3-5 relevant WhatsApp groups aur Instagram story par link bhejiye; marketplace listing on rakhiye (extra channel).
+    text: Apne contacts, 3-5 relevant WhatsApp groups aur Instagram story par link bhejiye; apni website ka link bhi lagaiye (extra channel).
     url: https://studio.allcoaching.in/
   - '@type': HowToStep
     position: 7
@@ -94,7 +94,7 @@ schema_extra:
   applicationCategory: BusinessApplication
   applicationSubCategory: EducationLaunchPlatform
   operatingSystem: Web, Android, iOS
-  description: 'Self-serve LMS where Indian teachers build their own academy from a phone: 7-day free trial, then yearly Starter ₹6,999 a year + 10% per sale or monthly plans from ₹3,999 at 0% commission (GST extra). Includes course hosting, live classes, UPI and card checkout, payments into your own Razorpay and a listing on the AllCoaching marketplace app.'
+  description: 'Self-serve LMS where Indian teachers build their own academy from a phone: 7-day free trial, then yearly Starter ₹6,999 a year + 10% per sale or monthly plans from ₹3,999 at 0% commission (GST extra). Includes course hosting, live classes, UPI and card checkout, payments into your own Razorpay and your own website on your domain.'
   url: https://studio.allcoaching.in/
   image: https://allcoaching-store.b-cdn.net/blog-images/zero-investment-online-teaching-business-india.webp
   offers:
@@ -187,7 +187,7 @@ schema_extra:
   - Mobile-first studio
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
   - Payments into your own Razorpay (100% on monthly plans, 90% on yearly Starter; gateway charges separate)
-  - Listing on the AllCoaching marketplace app
+  - Course pages with SEO
   - Own Android app on every plan; iOS on Growth and Pro, after 30 days
   provider:
     '@id': https://allcoaching.in/#organization
@@ -218,8 +218,8 @@ schema_extra:
     description: Har sale ka woh percentage jo platform rakhta hai. AllCoaching par monthly plans par 0%, yearly Starter, Growth ya Pro par 10%, 7.5% ya 5%.
   - '@type': DefinedTerm
     '@id': '#dfn-marketplace-listing'
-    name: Marketplace Listing
-    description: AllCoaching marketplace app par aapke courses ki listing, jaha students subject, exam ya bhasha search kar sakte hain. Ek extra channel, students ki guarantee nahi.
+    name: Apni Website
+    description: Apni website par aapke courses ke pages, jo Google par subject, exam ya bhasha search me dikh sakte hain. Ek extra channel, students ki guarantee nahi.
   - '@type': DefinedTerm
     '@id': '#dfn-first-paid-student'
     name: First Paid Student
@@ -250,7 +250,7 @@ faq:
 - q: GST registration zaroori hai?
   a: Services par GST registration ek turnover threshold ke baad zaroori hota hai. Apni situation apne CA se confirm kariye. AllCoaching ke plan prices GST se pehle hain (18% GST alag).
 - q: Pehla paid student aane me kitna time lagta hai?
-  a: Yeh aapki niche aur audience par depend karta hai. Jinke paas pehle se students ya YouTube/WhatsApp audience hai, unhe jaldi mil sakta hai; bina audience ke hafte ya mahine lag sakte hain. Marketplace listing madad karti hai, guarantee nahi.
+  a: Yeh aapki niche aur audience par depend karta hai. Jinke paas pehle se students ya YouTube/WhatsApp audience hai, unhe jaldi mil sakta hai; bina audience ke hafte ya mahine lag sakte hain. Course pages ka SEO madad karta hai, guarantee nahi.
 - q: Sabse common failure pattern kya hai?
   a: Generic positioning ("sab padha sakta hu"), "pehle laptop aur studio" wali soch, aur pehle kuch dheere mahino me chhod dena.
 ---
@@ -346,7 +346,7 @@ faq:
 <div class="cmp-r4"><span>Payment aur access</span><span>Manual (UPI screenshot)</span><span>Manual</span><span class="cmp-acc">Automatic checkout aur access</span></div>
 <div class="cmp-r4"><span>Content protection</span><span>Links forward ho sakte hain</span><span>Files forward ho sakti hain</span><span class="cmp-acc">Login-based access, DRM aur watermark</span></div>
 <div class="cmp-r4"><span>Apna brand</span><span>Channel ka naam</span><span>Group ka naam</span><span class="cmp-acc">Apni website aur Android app (iOS Growth aur Pro par)</span></div>
-<div class="cmp-r4"><span>Naye students</span><span>YouTube search aur recommendations</span><span>Aapke contacts</span><span class="cmp-acc">Aapke channels + marketplace listing (extra)</span></div>
+<div class="cmp-r4"><span>Naye students</span><span>YouTube search aur recommendations</span><span>Aapke contacts</span><span class="cmp-acc">Aapke channels + apni website (extra)</span></div>
 </div>
 </div>
 <p class="mt-7">Har raasta apni jagah sahi hai. 10–20 students ka closed batch Telegram + UPI se chal sakta hai. YouTube trust aur reach banata hai. Jab students badhte hain aur payment, access aur records manually sambhalna mushkil ho jaata hai, tab ready platform ka kharcha justify hota hai. Kai educators YouTube ko free funnel rakhte hain aur paid course apni academy me bechte hain.</p>
@@ -364,7 +364,7 @@ faq:
 <li><strong>Ek exam ya level</strong> — "Physics" ki jagah "JEE Mains Physics" ya "Class 11 Physics".</li>
 <li><strong>Ek bhasha</strong> — Hindi, English ya Hinglish; jisme aap natural padhate ho.</li>
 </ol>
-<p>Output ek line hona chahiye: "NEET Biology, Hindi medium, Botany focus" ya "CA Foundation Accounts, Hinglish". Yahi line aapki website, YouTube description aur marketplace listing par dikhni chahiye, taaki sahi students aapko pehchaan sakein.</p>
+<p>Output ek line hona chahiye: "NEET Biology, Hindi medium, Botany focus" ya "CA Foundation Accounts, Hinglish". Yahi line aapki website, YouTube description aur course pages par dikhni chahiye, taaki sahi students aapko pehchaan sakein.</p>
 <div class="hband"><p><strong>Check:</strong> (1) kya aap apni positioning 10 second me bol sakte ho, (2) kya yeh kisi student ki search se match karti hai, (3) kya yeh doosre teachers se alag hai? Teeno haan hain to niche theek hai.</p></div>
 </section>
 <div class="orn">· · ·</div>
@@ -380,7 +380,7 @@ faq:
 <li><strong>Ek chhota course upload kariye</strong> — 5–10 lessons, ek "mushkil topic" par, PDF notes aur short videos mobile se.</li>
 <li><strong>Ek free demo live class rakhiye</strong> — YouTube Live, Zoom ya built-in live classroom par.</li>
 <li><strong>Link apne logon tak bhejiye</strong> — WhatsApp status, 3–5 relevant groups, Instagram story. Spam nahi, sahi log.</li>
-<li><strong>Marketplace listing on rakhiye</strong> — AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.</li>
+<li><strong>Course pages taiyar rakhiye</strong> — apni website ek extra channel hai, guarantee nahi.</li>
 <li><strong>Trial ke andar plan chuniye</strong> — yearly Starter ₹6,999 + 10% (kam sales par) ya monthly ₹3,999 se 0% commission. Pehle student ka payment seedha aapke apne Razorpay me aata hai (gateway charges alag).</li>
 </ol>
 </section>
@@ -409,7 +409,7 @@ faq:
 <ul>
 <li><strong>"Pehle laptop le lo"</strong> — mobile se shuru ho sakta hai.</li>
 <li><strong>"Pehle studio banao"</strong> — natural light aur phone mic kaafi hai.</li>
-<li><strong>"Platform students laayega"</strong> — nahi; students aapke content aur channels se aate hain, marketplace listing sirf madad karti hai.</li>
+<li><strong>"Platform students laayega"</strong> — nahi; students aapke content aur channels se aate hain, course pages ka SEO sirf madad karta hai.</li>
 <li><strong>"Pehle mahine ads chalao"</strong> — pehle organic test kariye, phir ads.</li>
 <li><strong>"Pehle 1,000 free students"</strong> — chhote paid offer se validation jaldi milti hai.</li>
 <li><strong>"Sab subjects padhaunga"</strong> — ek niche se shuru kariye.</li>
@@ -505,8 +505,8 @@ faq:
 </div>
 <div class="def">
 <p class="def-l">Term</p>
-<h3><dfn id="dfn-marketplace-listing">Marketplace Listing</dfn></h3>
-<p>AllCoaching marketplace app par aapke courses ki listing, jaha students subject, exam ya bhasha search kar sakte hain. Ek extra channel, students ki guarantee nahi.</p>
+<h3><dfn id="dfn-marketplace-listing">Your Own Website</dfn></h3>
+<p>Apni website par aapke courses ke pages, jo Google par subject, exam ya bhasha search me dikh sakte hain. Ek extra channel, students ki guarantee nahi.</p>
 </div>
 <div class="def">
 <p class="def-l">Term</p>
@@ -547,14 +547,14 @@ faq:
           <div class="blog-card-cta">Read guide</div>
         </div>
       </a>
-      <a style="text-decoration:none" href="/blogs/hinglish/coaching-marketplace-india-teachers-join-free" class="blog-card" aria-label="Read: Coaching Marketplace India for Teachers">
+      <a style="text-decoration:none" href="/blogs/hinglish/teachers-ke-liye-best-coaching-app-2026" class="blog-card" aria-label="Read: Coaching Marketplace India for Teachers">
         <div class="blog-card-img">
-          <img src="https://allcoaching.in/assets/blog/coaching-marketplace-india-teachers-join-free/cover.webp?v=20261204" alt="Coaching Marketplace India for Teachers — Free Join Hinglish guide AllCoaching 2026" loading="lazy" width="1600" height="900" decoding="async" />
+          <img src="https://allcoaching.in/assets/blog/teachers-ke-liye-best-coaching-app-2026/cover.webp?v=20261204" alt="Online Coaching for Teachers — Hinglish guide AllCoaching 2026" loading="lazy" width="1600" height="900" decoding="async" />
         </div>
         <div class="blog-card-body">
           <span class="blog-card-tag">Platform Economics · Hinglish</span>
-          <h3>Coaching Marketplace India — Teachers Kaise Join Karein</h3>
-          <p>Self-serve LMS aur marketplace — kyu join karein, kaise karein, aur kya farak hai LMS platforms se.</p>
+          <h3>Coaching Platform India — Teachers Kaise Join Karein</h3>
+          <p>Self-serve LMS — kyu join karein, kaise karein, aur kya farak hai LMS platforms se.</p>
           <div class="blog-card-meta">
             <span>By Amit Ratan</span><span class="dot"></span><span>16 min read</span>
           </div>
@@ -628,7 +628,7 @@ faq:
 
         <details>
           <summary>Pehla paid student aane me kitna time lagta hai?</summary>
-          <p>Yeh aapki niche aur audience par depend karta hai. Jinke paas pehle se students ya YouTube/WhatsApp audience hai, unhe jaldi mil sakta hai; bina audience ke hafte ya mahine lag sakte hain. Marketplace listing madad karti hai, guarantee nahi.</p>
+          <p>Yeh aapki niche aur audience par depend karta hai. Jinke paas pehle se students ya YouTube/WhatsApp audience hai, unhe jaldi mil sakta hai; bina audience ke hafte ya mahine lag sakte hain. Course pages ka SEO madad karta hai, guarantee nahi.</p>
         </details>
 
         <details>

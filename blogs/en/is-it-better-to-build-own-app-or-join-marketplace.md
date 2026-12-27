@@ -16,7 +16,7 @@ For most independent educators, it is better to build your own academy first, wi
 
 Starting out, yearly Starter at ₹6,999 + 10% per sale (+ 18% GST) costs least. If you are new, have no audience and want to test demand before paying for anything, a marketplace alone is the better first step, and this guide says when.
 
-We are AllCoaching, an academy platform that also lists courses on its own marketplace app, so read this knowing who wrote it. Every competitor figure below comes from that company's own website, with the link and the date we checked it.
+We are AllCoaching, an academy platform, so read this knowing who wrote it. Every competitor figure below comes from that company's own website, with the link and the date we checked it.
 
 ## Key takeaways
 
@@ -26,7 +26,7 @@ We are AllCoaching, an academy platform that also lists courses on its own marke
 - **Udemy's instructor revenue share could not be checked on its official page** on 24 Oct 2026, so we do not quote a percentage.
 - **Building no longer needs developers:** AllCoaching has 0% commission on every monthly plan (from ₹3,999 a month), or yearly Starter at ₹6,999 a year plus a 10% fee on sales, with your own domain and Android app (iOS app on Growth and Pro, after 30 days) on every plan; 7-day free trial, no card.
 - **A marketplace alone suits you** if you are new, have no audience yet and want to test demand before building anything.
-- **You can do both:** run your own academy and still be discovered on a marketplace; on AllCoaching, your courses can also appear on the AllCoaching app.
+- **You can do both:** run your own academy and still be discovered on a marketplace.
 
 ## The short answer: own academy first, marketplace as extra reach
 
@@ -34,12 +34,12 @@ The right path depends on what you want to own and how much marketing you are re
 
 | If you | Pick | Why |
 | --- | --- | --- |
-| You want your own brand, prices and student list | **Own academy (AllCoaching)** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, plus marketplace discovery |
+| You want your own brand, prices and student list | **Own academy (AllCoaching)** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, plus course pages with SEO |
 | You are new and have no audience yet | **A marketplace first** | Test demand on someone else's audience, then build your own |
 | You want income without doing marketing | **Teach for a big platform** | The platform sets the terms; check if you may run your own academy |
 | Large institute, big budget, custom features | **App built for you** | Done-for-you setup; ask the yearly cost and who can change the app |
 
-Many educators end up with a mix: their own academy as home, with YouTube, Instagram, WhatsApp and a marketplace listing as ways in. The question is which one is the foundation.
+Many educators end up with a mix: their own academy as home, with YouTube, Instagram and WhatsApp as ways in. The question is which one is the foundation.
 
 ## How we compared building your own app and joining a marketplace
 
@@ -52,7 +52,7 @@ We compared three paths an Indian educator can take in 2026, using six questions
 5. **Who brings new students**: you, the platform, or both.
 6. **What happens if you leave**: do your students and content come with you?
 
-**Disclosure:** AllCoaching publishes this guide. We sell an academy platform and also run a marketplace app, so we have a view on this question. Competitor figures link to official pages and carry the date we checked them (24 Oct 2026). Where a company does not publish its educator terms, we say so instead of guessing. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. We sell an academy platform, so we have a view on this question. Competitor figures link to official pages and carry the date we checked them (24 Oct 2026). Where a company does not publish its educator terms, we say so instead of guessing. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## The three paths, explained in plain words
 
@@ -76,9 +76,9 @@ Question educators ask
 
 Because the students belong to the platform's brand, not yours. If the platform changes its terms or its ranking, your income changes with it. Your own academy is the one place where the student relationship, the price and the brand stay with you.
 
-### Path 3: Your own academy, plus marketplace discovery
+### Path 3: Your own academy, plus extra reach
 
-This is the Shopify model applied to coaching. Your academy is your home: your domain, your app, your prices. A marketplace listing is one more doorway into it. On AllCoaching, your courses can also be discovered on the AllCoaching app, while your own website and app stay the main place you sell.
+This is the Shopify model applied to coaching. Your academy is your home: your domain, your app, your prices. Your YouTube, WhatsApp and Instagram are more doorways into it. On AllCoaching, your own website and app are the place you sell.
 
 Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
@@ -92,7 +92,7 @@ Our platform · disclosure
 
 Good at
 
-An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Your own Android app (iOS app on Growth and Pro, after 30 days), unlimited live classes on YouTube Live or Zoom, UPI checkout and marketplace discovery on the AllCoaching app are on every plan.
+An academy you build yourself, like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Your own Android app (iOS app on Growth and Pro, after 30 days), unlimited live classes on YouTube Live or Zoom, UPI checkout and course pages with SEO are on every plan.
 
 Published price
 
@@ -104,7 +104,7 @@ Free trial
 
 Check
 
-You still bring most of your students yourself; marketplace discovery helps, but it is not a guarantee of sales.
+You still bring most of your students yourself; search and social content help, but they are not a guarantee of sales.
 
 Best for
 
@@ -174,7 +174,7 @@ The table shows how the paths differ on the things that decide your long-term in
 | Who sets the price | You | You | Not published | Not published (check Udemy's terms) |
 | What you pay first | ₹3,999 a month at 0% (Starter monthly) or ₹6,999 a year + 10% (Starter yearly), GST extra, after a 7-day trial | Classplus ₹29,999 a year; AppX not listed | Nothing; you are hired or partnered | Publishing is not a paid plan |
 | Fee or share on sales | 0% on monthly plans · 10%, 7.5% or 5% on yearly | Not stated | Not published | Not verified |
-| Who brings students | Mostly you, plus marketplace discovery | You | The platform | Udemy's learner base, and you |
+| Who brings students | Mostly you, through your own channels | You | The platform | Udemy's learner base, and you |
 | Own Android app (iOS app on Growth and Pro, after 30 days) | Yes, every plan | Ask (Classplus lists an Android app) | Not in published terms | Not offered |
 
 For how big platforms compare with your own academy in more detail, see our [Udemy alternative for Indian instructors](https://allcoaching.in/blog/udemy-alternative-for-indian-instructors) and [Unacademy alternative for independent educators](https://allcoaching.in/blog/unacademy-alternative-for-independent-educators) guides.
@@ -236,7 +236,7 @@ Start on a platform or marketplace, learn what students want, and build your own
 
 ### Exam educator worried that a new app will not get downloads
 
-Give students a website first and the app as an option, and use marketplace discovery as an extra doorway. Read [why a coaching app may not be getting students](https://allcoaching.in/blog/why-coaching-app-not-getting-students) before you build.
+Give students a website first and the app as an option, and use YouTube and WhatsApp as extra doorways. Read [why a coaching app may not be getting students](https://allcoaching.in/blog/why-coaching-app-not-getting-students) before you build.
 
 ## How to start your own academy without leaving a marketplace
 
@@ -249,7 +249,7 @@ Your own academy grows while your current income continues.
 1. **Build your academy** Start the 7-day trial, connect your domain and upload one complete course with a free demo lesson.
 2. **Keep teaching where you are** Continue on your current platform; ask whether your agreement allows you to run your own academy too.
 3. **Bring your own audience home** Put your academy and app link in YouTube descriptions, Instagram bio and WhatsApp groups.
-4. **Add a marketplace listing** Let your courses also appear on the AllCoaching marketplace app, as an extra, not a guarantee.
+4. **Add your own discovery channels** Share your courses on YouTube, Instagram and WhatsApp too, as an extra way in, not a guarantee.
 
 Treat the marketplace as a shop window and your own academy as the shop. If you later move fully from one platform to another, follow our checklist on [switching coaching apps without losing students](https://allcoaching.in/blog/switch-coaching-apps-without-losing-students).
 
@@ -267,9 +267,9 @@ White-label app
 
 An Android or iOS app that carries your institute's name and logo, built on a platform's technology.
 
-Marketplace discovery
+Course pages with SEO
 
-Being listed in a marketplace app or site used by many educators, where some students browsing may find your courses, as an extra to your own website and app.
+Ways some students browsing may find your courses, such as Google search and YouTube, as an extra to your own website and app.
 
 Revenue share
 
@@ -295,11 +295,11 @@ When you are new, have no audience, do not want to do marketing, or want to test
 
 **Can I have my own app and still be on a marketplace?**
 
-Yes. On AllCoaching, your academy has its own website and Android app (iOS app on Growth and Pro, after 30 days), and your courses can also be discovered on the AllCoaching marketplace app. If you teach for another platform, check whether your agreement allows it.
+Yes. On AllCoaching, your academy has its own website and Android app (iOS app on Growth and Pro, after 30 days). If you teach for another platform, check whether your agreement allows it.
 
-**Will I lose brand control on a platform that also has a marketplace?**
+**Will I lose brand control on an academy platform?**
 
-Not if your academy runs on your own domain and app. On AllCoaching, students who buy through your website or app see your brand; the marketplace listing is an extra way to be found.
+Not if your academy runs on your own domain and app. On AllCoaching, students who buy through your website or app see your brand.
 
 **How much do teachers earn on platforms like Vedantu?**
 

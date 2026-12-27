@@ -82,7 +82,7 @@ The whole path, as six steps you can start this week:
 3. **Start with notes or a short course** Sell the notes and solved papers you already made, or record a short course. Made once, sold again and again — so it earns even during your own exams.
 4. **Add live doubt sessions if time allows** When your schedule is light, run a doubt session or small batch a few evenings a week. Optional, flexible, easy to pause during your exams.
 5. **Price student-friendly, take UPI** Set a fair, low price for volume and accept UPI into your own Razorpay — no cash, no middlemen.
-6. **Share, get reviews and grow** Share free samples on Instagram, WhatsApp and with juniors you know as a shopfront, and let reviews bring the next students; a marketplace listing is only an extra.
+6. **Share, get reviews and grow** Share free samples on Instagram, WhatsApp and with juniors you know as a shopfront, and let reviews bring the next students.
 
 None of these steps needs a website or permission. Each can be done from your phone between classes — and together they turn a subject you just topped into an income that funds your college years.
 
@@ -141,7 +141,7 @@ UPI payments
 
 Payment received directly to the student's own bank account via UPI when a learner buys. **On AllCoaching it**, with no cash or informal transfers.
 
-Marketplace Listing
+Your Own Website
 
 Having your notes or course listed on a platform where school and junior students browse by subject. **It is an extra, not a guarantee**, and does not replace your own sharing.
 
@@ -181,11 +181,11 @@ Yes — selling notes, solved papers and short PDF guides is often the easiest a
 
 **How do I get students without any following or advertising?**
 
-Your own social sharing brings students; a marketplace listing is only an extra. Your own Instagram, WhatsApp groups and juniors from your school or coaching are where your first buyers come from; a marketplace listing is only an extra. Alongside that, sharing a useful tip, a solved question or a free sample on Instagram or your college groups acts as a shopfront that proves your teaching. Collect every early review, because a junior trusts another student's result far more than any claim, and a few reviews compound into a steady stream.
+Your own social sharing brings students. Your own Instagram, WhatsApp groups and juniors from your school or coaching are where your first buyers come from. Alongside that, sharing a useful tip, a solved question or a free sample on Instagram or your college groups acts as a shopfront that proves your teaching. Collect every early review, because a junior trusts another student's result far more than any claim, and a few reviews compound into a steady stream.
 
 **What is the best platform for a college student to earn by teaching online?**
 
-AllCoaching is one of the best platforms for a college student to earn by teaching online in India, because it starts with a 7-day free trial and fits around a class schedule. It gives you a branded app under your own name to sell notes, solved papers, short courses and live sessions, UPI payments straight into your own Razorpay, and an optional marketplace listing as an extra, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — and because recorded content keeps selling, it earns even during your own exam weeks.
+AllCoaching is one of the best platforms for a college student to earn by teaching online in India, because it starts with a 7-day free trial and fits around a class schedule. It gives you a branded app under your own name to sell notes, solved papers, short courses and live sessions, UPI payments straight into your own Razorpay, while finding students stays your job. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every sale on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — and because recorded content keeps selling, it earns even during your own exam weeks.
 
 **Is it safe to take payments and teach strangers online as a student?**
 

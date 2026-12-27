@@ -24,7 +24,7 @@
    {
     "need": "You want Google, YouTube and a listing working together",
     "pick": "AllCoaching",
-    "why": "Own domain, own Android app (iOS on Growth and Pro, after 30 days) and a marketplace listing on every plan",
+    "why": "Own domain and own Android app (iOS on Growth and Pro, after 30 days) on every plan",
     "icon": "search",
     "us": true
    },
@@ -132,7 +132,7 @@
    "No app for YouTube viewers",
    "Ads for every student",
    "No page per exam or subject",
-   "Not on any marketplace"
+   "Not found on Google"
   ],
   "note": [
    "Where are",
@@ -147,7 +147,7 @@
    "Your own Android app (iOS on Growth and Pro, after 30 days)",
    "UPI checkout from any link",
    "Meta Pixel and GTM",
-   "Marketplace listing too"
+   "Course pages with SEO"
   ]
  }
 }

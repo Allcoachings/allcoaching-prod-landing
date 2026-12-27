@@ -18,10 +18,10 @@ Local tuition teacher ki online presence teen cheezon se banti hai: reviews wala
 
 - **Online presence ka matlab account khol lena nahi hai.** Asli presence woh hai jisse ek ajnabi student aapko khud dhoondh le, reviews dekh kar bharosa kare, aur enroll kar le.
 - **Local tutor ke liye Google Business Profile sabse bada free lever hai.** "[area] tuition near me" searches me yeh aapko top par laata hai aur offline word-of-mouth ko online discovery se jodta hai.
-- **Online presence ke 6 building blocks:** Google Business Profile, WhatsApp Business, ek branded aur enrollable studio, short-video content, reviews, aur extra ke roop me ek marketplace listing.
+- **Online presence ke 6 building blocks:** Google Business Profile, WhatsApp Business, ek branded aur enrollable studio, short-video content, reviews, aur purane students ke referrals.
 - **Sirf social accounts se naye students nahi aate.** Woh tab kaam karte hain jab presence discoverable (Google search aur apne channels) aur enrollable (fees plus classes ek jagah) ho.
 - **AllCoaching par branded studio aur payments ki suvidha Rs 6,999/year (Starter plan) se milti hai** — monthly plans par 0% commission (100% aapka), yearly Starter par 10% fee per sale (90% aapka). Yeh offline ko replace nahi, multiply karti hai.
-- **"Free" DIY presence ka hidden cost (udaharan ke liye, andaza) Rs 10,000-50,000+ per saal tak ja sakta hai:** alag-alag website, ads aur agency ka kharcha plus khud-marketing; integrated marketplace listing ek extra channel hai, guarantee nahi.
+- **"Free" DIY presence ka hidden cost (udaharan ke liye, andaza) Rs 10,000-50,000+ per saal tak ja sakta hai:** alag-alag website, ads aur agency ka kharcha plus khud-marketing.
 
 ## Asli sawal account nahi, dhoonde jaana hai.
 
@@ -56,9 +56,9 @@ Ek local tutor ki online presence alag-alag tukdo se banti hai: koi discovery de
 | Social (Insta / YouTube) | Content aur trust | ✓ | ± slow |
 | Branded studio / page | Enroll, fees, delivery | 7 din free trial, phir plan | ✗ akele |
 | Reviews / reputation | Bharosa aur conversion | ✓ | ✗ |
-| Marketplace listing | Extra listing | Plan me included | ± extra, guarantee nahi |
+| Course pages with SEO | Extra listing | Plan me included | ± extra, guarantee nahi |
 
-Google Business Profile sabse seedha naye local students laata hai, social content dheere-dheere; marketplace listing sirf ek extra hai. Baaki blocks alag kaam ke liye zaroori hain: WhatsApp communication ke liye, reviews conversion ke liye, aur branded studio enrollment aur padhaai ke liye.
+Google Business Profile sabse seedha naye local students laata hai, social content dheere-dheere. Baaki blocks alag kaam ke liye zaroori hain: WhatsApp communication ke liye, reviews conversion ke liye, aur branded studio enrollment aur padhaai ke liye.
 
 Question Often Asked
 
@@ -78,7 +78,7 @@ Students on a course: progress, live classes attended, last active and amount pa
 4. **Ek branded studio banayein** studio.allcoaching.in par mobile OTP se sign up karein, apna naam aur logo set karein, ek course ya batch add karein aur UPI payment on karein. Aapko ek shareable studio link milta hai jo website aur app dono ki tarah kaam karta hai, jaha student enroll aur pay kar sakta hai.
 5. **Pehla content daalein (demo plus doubt-solving)** Ek short demo lesson ya doubt-solving clip aur kuch photos daalein. Yeh content ek ajnabi student ko aapki teaching ka proof deta hai aur bharosa banata hai, bina aapse mile.
 6. **Reviews aur testimonials maangein** Apne current students aur parents se Google review aur ek chhota testimonial maangein. Honest reviews ek dhoonde gaye profile ko enrolment me badalte hain, kyunki ek naya parent bharosa doosron ke experience se karta hai.
-7. **Studio link share karein, listing extra rakhein** Apna studio link WhatsApp, Google Business Profile aur social par share karein, aur purane students se referral maangein; AllCoaching marketplace listing sirf ek extra channel hai, guarantee nahi.
+7. **Studio link share karein, referral maangein** Apna studio link WhatsApp, Google Business Profile aur social par share karein, aur purane students se referral maangein.
 
 ## Aapke area ke students aapko Google par kaise dhoondein.
 
@@ -108,7 +108,7 @@ Agar aapke paas pehle se YouTube ya social audience hai, to usse serious learner
 
 Google Business Profile, WhatsApp Business aur social accounts sach me free hain, aur har local tutor ko yeh banane chahiye. Hidden cost tab shuru hota hai jab aap enrollment aur website wala hissa DIY route se banate ho: domain, hosting, SSL, payment plugin ki fees aur maintenance judte jaate hain, aur ads ya agency lagao to kharcha aur badhta hai, aapka time alag.
 
-Upar se, standalone website ya akela social page apne aap students nahi laata. Ek integrated studio me hosting, payments aur delivery pehle se included hote hain: monthly plan Rs 3,999 se (0% commission, 100% aapka) ya yearly Starter Rs 6,999 + 10% fee per sale (90% aapka), sab + GST, aur marketplace listing ek extra channel hai (guarantee nahi). Pehle 7 din free trial hai aur kharcha published hai.
+Upar se, standalone website ya akela social page apne aap students nahi laata. Ek integrated studio me hosting, payments aur delivery pehle se included hote hain: monthly plan Rs 3,999 se (0% commission, 100% aapka) ya yearly Starter Rs 6,999 + 10% fee per sale (90% aapka), sab + GST. Pehle 7 din free trial hai aur kharcha published hai.
 
 **7 din** Free trial, card nahi chahiye
 
@@ -124,9 +124,9 @@ Question Often Asked
 
 ### Maine sab accounts bana liye, phir bhi naye students nahi aa rahe, kyun?
 
-Kyunki accounts **presence** dete hain, **discovery** nahi. Ek profile tab tak khaali rehta hai jab tak usse koi dhoondh na le. Iska seedha ilaaj apne discovery channels on karna hai: Google Business Profile (local searches ke liye) aur **YouTube, Instagram aur referrals** (subject aur exam ke liye). Marketplace listing ek extra hai, par naye students laane ka kaam aapke apne channels hi karte hain.
+Kyunki accounts **presence** dete hain, **discovery** nahi. Ek profile tab tak khaali rehta hai jab tak usse koi dhoondh na le. Iska seedha ilaaj apne discovery channels on karna hai: Google Business Profile (local searches ke liye) aur **YouTube, Instagram aur referrals** (subject aur exam ke liye). Naye students laane ka kaam aapke apne channels hi karte hain.
 
-AllCoaching par aapki academy AllCoaching marketplace app par bhi list hoti hai, jaha students subject, exam ya bhasha search karke educators dhoondh sakte hain; yeh ek aur darwaza hai, guarantee nahi. Iski honest tasveer [AllCoaching ke marketplace model wali guide](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) me hai. Students ab Google ke saath ChatGPT, Perplexity aur Gemini par bhi teachers dhoondte hain, isliye apne studio par saaf, specific content aur honest reviews rakhein. Pehla naya student aane ke baad [aage ke students](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) reviews aur word-of-mouth se aate hain.
+AllCoaching par aapki academy aapki apni website par hoti hai, jiske course pages Google search me mil sakte hain; yeh guarantee nahi. Iski honest tasveer [AllCoaching ki student discovery wali guide](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) me hai. Students ab Google ke saath ChatGPT, Perplexity aur Gemini par bhi teachers dhoondte hain, isliye apne studio par saaf, specific content aur honest reviews rakhein. Pehla naya student aane ke baad [aage ke students](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) reviews aur word-of-mouth se aate hain.
 
 ## Sahi online presence ka asli answer.
 
@@ -183,9 +183,9 @@ Branded Studio
 
 Educator ke apne naam aur logo wala platform jo website (web) aur app (mobile) dono ki tarah kaam karta hai, jaha content, payments aur students manage hote hain. **White-label studio par students ko teacher ka brand dikhta hai, kisi generic platform ka nahi**.
 
-Marketplace Listing
+Your Own Website
 
-AllCoaching ka marketplace app jaha aapki academy extra listing ke roop me dikh sakti hai. **Yeh ek extra channel hai, naye students ki guarantee nahi; asli kaam aapke apne channels karte hain**.
+Aapki apni website, jaha aapki academy Google search se mil sakti hai. **Yeh ek extra channel hai, naye students ki guarantee nahi; asli kaam aapke apne channels karte hain**.
 
 Digital Literacy
 
@@ -195,7 +195,7 @@ Online tools (search, social, payments, studio) ko apne kaam ke liye samajhne au
 
 **Local tuition teacher online presence kaise banaye?**
 
-Online presence banane ka sabse aasaan tareeka teen cheezein ek saath karna hai: ek free Google Business Profile banayein taaki aapke area ke parents "tuition near me" search par aapko dhoondein; ek branded studio ya page banayein jaha courses, fees aur enroll ek jagah ho; aur YouTube, WhatsApp aur referrals se apna studio link share karein; marketplace listing sirf ek extra hai. Sirf social account kaafi nahi, presence ko discoverable aur enrollable banana asli kaam hai.
+Online presence banane ka sabse aasaan tareeka teen cheezein ek saath karna hai: ek free Google Business Profile banayein taaki aapke area ke parents "tuition near me" search par aapko dhoondein; ek branded studio ya page banayein jaha courses, fees aur enroll ek jagah ho; aur YouTube, WhatsApp aur referrals se apna studio link share karein. Sirf social account kaafi nahi, presence ko discoverable aur enrollable banana asli kaam hai.
 
 **Online presence banane ke liye kya Instagram account kaafi hai?**
 
@@ -211,7 +211,7 @@ Aapko offline band karne ki zaroorat nahi, best tareeka hybrid hai. Apne current
 
 **Online presence banane me kitna kharcha aata hai?**
 
-Bahut kam, agar sahi tareeke se karein. Google Business Profile, WhatsApp Business aur social accounts free hain. Ek DIY website me domain, hosting aur payment plugin ka saalana kharcha alag se lagta hai; apne domain aur hosting provider ka current rate check kar lein. AllCoaching par branded studio, payments aur marketplace listing ka plan Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10% fee per sale) se hai.
+Bahut kam, agar sahi tareeke se karein. Google Business Profile, WhatsApp Business aur social accounts free hain. Ek DIY website me domain, hosting aur payment plugin ka saalana kharcha alag se lagta hai; apne domain aur hosting provider ka current rate check kar lein. AllCoaching par branded studio aur payments ka plan Rs 3,999/mahina (0% commission) ya Rs 6,999/year (yearly Starter + 10% fee per sale) se hai.
 
 **Bina website ke online presence ban sakti hai?**
 
@@ -219,7 +219,7 @@ Haan. Ek local tutor bina paid website ke bhi strong presence bana sakta hai, Go
 
 **Naye students online se kaise aate hain?**
 
-Do tareeke se, local discovery aur apne content channels se. Google Business Profile plus reviews aapko aapke area ke "near me" searches me laate hain; YouTube aur Instagram par aapka content un students tak pahunchta hai jo aapke subject ya exam ko search karte hain, chahe woh aapko jaante na ho; marketplace listing sirf ek extra hai. Sirf accounts banane se nahi, discoverable hone se naye students aate hain.
+Do tareeke se, local discovery aur apne content channels se. Google Business Profile plus reviews aapko aapke area ke "near me" searches me laate hain; YouTube aur Instagram par aapka content un students tak pahunchta hai jo aapke subject ya exam ko search karte hain, chahe woh aapko jaante na ho. Sirf accounts banane se nahi, discoverable hone se naye students aate hain.
 
 **WhatsApp se students kaise laaye aur manage kare?**
 

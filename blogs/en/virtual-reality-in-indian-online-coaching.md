@@ -136,7 +136,7 @@ Here is the part no headset fixes. You can build the most vivid, pedagogically p
 
 It is the same bottleneck as every other layer of an educator's business. The scarce resource is not production value, it is attention: being found by students who are actually searching. An educator who pours months into VR while their discovery problem goes unsolved has built a beautiful room with no door.
 
-Immersive content is most valuable inside a context that already has an audience. A 3D model inside a course with students (your batch, your YouTube audience, your academy's visitors) gets used; the same module on an anonymous standalone site reaches almost no one. Pair selective immersion with a real plan for being found: your own channels first, with a marketplace listing as an extra door. VR does not solve enrolment on its own; use it to improve the experience of students you already reach.
+Immersive content is most valuable inside a context that already has an audience. A 3D model inside a course with students (your batch, your YouTube audience, your academy's visitors) gets used; the same module on an anonymous standalone site reaches almost no one. Pair selective immersion with a real plan for being found: your own channels first. VR does not solve enrolment on its own; use it to improve the experience of students you already reach.
 
 None of this argues against immersion; it argues for sequencing. Treat VR as the last polish on a business whose reach, reputation and retention already work. This is also why many educators are rethinking [where their content and effort actually compound](https://allcoaching.in/blogs/en/why-educators-are-leaving-subscription-platforms).
 

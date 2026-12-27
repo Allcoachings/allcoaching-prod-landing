@@ -57,7 +57,7 @@ data = {
     ],
     'not_a_fit': [
         'Someone who needs a permanently free plan (there is a 7-day free trial, then paid plans)',
-        'Someone who wants the platform to bring students: the marketplace listing is a supporting extra, not a promise of students or income',
+        'Someone who wants the platform to bring students: AllCoaching is software for the educator\'s own academy and does not promise students or income',
         'Someone who needs AI-generated questions or tests (not offered)',
         'A school that needs ERP features such as timetable, transport or payroll',
     ],

@@ -37,7 +37,7 @@
   "<strong>Headline price poora kharcha nahi batata.</strong> Sales par fee, GST, renewal price, Google Play ($25 ek baar) aur Apple ($99 saal) developer accounts, aur domain (lagbhag ₹600–1,200 saal) bhi jodiye.",
   "<strong>Competitors ke published prices dekhiye.</strong> Classplus ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai; GST, sales fee aur renewal page par nahi likhe. Teachmint price publish nahi karta (dono 24 Oct 2026 ko check).",
   "<strong>Sales badhe to monthly plan dekhiye.</strong> Monthly plans ₹3,999, ₹5,999 aur ₹7,999 mahina par 0% commission hain; lagbhag ₹4 lakh saalana sales ke upar monthly plan aksar yearly Starter se zyada bachata hai (illustrative, GST se pehle).",
-  "<strong>App students nahi laata.</strong> Students aapke YouTube, WhatsApp, Instagram aur offline batch se aate hain; AllCoaching marketplace app par listing ek extra channel hai, guarantee nahi.",
+  "<strong>App students nahi laata.</strong> Students aapke YouTube, WhatsApp, Instagram aur offline batch se aate hain.",
   "<strong>Monthly plan kabhi bhi band kar sakte hain.</strong> Plan band karne par academy paid period ke end me offline hoti hai, aur 30 din tak content aur data export kar sakte hain (ya wapas aa sakte hain)."
  ],
  "sections": [
@@ -63,7 +63,7 @@
    "id": "ch4",
    "h2": "AllCoaching Starter plan — kya milta hai, kya nahi (honest disclosure).",
    "toc": "AllCoaching Starter plan — kya milta hai, kya nahi (honest disclosure)",
-   "html": "<p>Har AllCoaching plan 7 din ke free trial se shuru hota hai (card nahi chahiye). Yeh free plan nahi hai — trial ke baad aap plan chunte ho. Yearly Starter (₹6,999/saal + 10% fee per sale) me kya milta hai:</p>\n      {{fig:_library/app-build|AllCoaching studio app page: your app in four steps, the app build ready to download and the Google Play account step|Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.}}\n      <ul>\n<li><strong>Branded academy</strong> — apna logo, colors, website; free .allcoaching.in address aur apna domain connect karna (domain aap registrar se khareedte hain).</li>\n<li><strong>Apna Android app</strong> — aapke apne Google Play Console account par. iOS app Starter par nahi hai; Growth aur Pro par 30 din baad milta hai.</li>\n<li><strong>Video</strong> — 512 GB storage aur 512 GB streaming mahina, 1080p; YouTube video unlimited (branded player).</li>\n<li><strong>Live classes</strong> — YouTube Live ya Zoom par unlimited; built-in live classroom 5 ghante mahina.</li>\n<li><strong>Courses, tests aur notes</strong> — unlimited courses, tests aur students; DRM aur watermarking.</li>\n<li><strong>Payments</strong> — UPI aur card checkout, paisa seedha aapke apne Razorpay me (90% yearly Starter par; gateway charges alag).</li>\n<li><strong>Team</strong> — 3 team seats; 6 ready landing pages; page builder aur blog.</li>\n<li><strong>Marketplace listing</strong> — AllCoaching marketplace app par listing, ek extra channel.</li>\n</ul>\n      <p><strong>Kya nahi milta ya limited hai (honest):</strong></p>\n      <ul>\n<li><strong>Students ki guarantee nahi.</strong> Students laana aapka kaam rehta hai.</li>\n<li><strong>Uploaded video limited hai.</strong> Storage aur streaming plan ke hisaab se; bade plan me zyada (Pro yearly me 3 TB + 3 TB, 4K).</li>\n<li><strong>Starter par iOS app nahi.</strong> Starter me iOS app nahi hai; Growth aur Pro (monthly ya yearly) me 30 din ke baad milta hai.</li>\n<li><strong>Store review Google/Apple ka hai.</strong> Approval ya timeline ki guarantee koi platform nahi de sakta.</li>\n</ul>\n      <p>Agar ₹6,999 me itna kuch milta hai, catch kya hai?</p>\n      <p>Catch nahi, trade-off hai: yearly Starter par har sale par 10% fee lagti hai. Kam sales par yeh sabse kam kharcha hai; sales badhe to monthly plan (0% commission) zyada bachata hai. Lagbhag ₹4 lakh saalana sales is crossover ka rough point hai (illustrative, GST se pehle).</p>"
+   "html": "<p>Har AllCoaching plan 7 din ke free trial se shuru hota hai (card nahi chahiye). Yeh free plan nahi hai — trial ke baad aap plan chunte ho. Yearly Starter (₹6,999/saal + 10% fee per sale) me kya milta hai:</p>\n      {{fig:_library/app-build|AllCoaching studio app page: your app in four steps, the app build ready to download and the Google Play account step|Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.}}\n      <ul>\n<li><strong>Branded academy</strong> — apna logo, colors, website; free .allcoaching.in address aur apna domain connect karna (domain aap registrar se khareedte hain).</li>\n<li><strong>Apna Android app</strong> — aapke apne Google Play Console account par. iOS app Starter par nahi hai; Growth aur Pro par 30 din baad milta hai.</li>\n<li><strong>Video</strong> — 512 GB storage aur 512 GB streaming mahina, 1080p; YouTube video unlimited (branded player).</li>\n<li><strong>Live classes</strong> — YouTube Live ya Zoom par unlimited; built-in live classroom 5 ghante mahina.</li>\n<li><strong>Courses, tests aur notes</strong> — unlimited courses, tests aur students; DRM aur watermarking.</li>\n<li><strong>Payments</strong> — UPI aur card checkout, paisa seedha aapke apne Razorpay me (90% yearly Starter par; gateway charges alag).</li>\n<li><strong>Team</strong> — 3 team seats; 6 ready landing pages; page builder aur blog.</li>\n<li><strong>Apni website</strong> — aapke apne domain par, aapka apna channel.</li>\n</ul>\n      <p><strong>Kya nahi milta ya limited hai (honest):</strong></p>\n      <ul>\n<li><strong>Students ki guarantee nahi.</strong> Students laana aapka kaam rehta hai.</li>\n<li><strong>Uploaded video limited hai.</strong> Storage aur streaming plan ke hisaab se; bade plan me zyada (Pro yearly me 3 TB + 3 TB, 4K).</li>\n<li><strong>Starter par iOS app nahi.</strong> Starter me iOS app nahi hai; Growth aur Pro (monthly ya yearly) me 30 din ke baad milta hai.</li>\n<li><strong>Store review Google/Apple ka hai.</strong> Approval ya timeline ki guarantee koi platform nahi de sakta.</li>\n</ul>\n      <p>Agar ₹6,999 me itna kuch milta hai, catch kya hai?</p>\n      <p>Catch nahi, trade-off hai: yearly Starter par har sale par 10% fee lagti hai. Kam sales par yeh sabse kam kharcha hai; sales badhe to monthly plan (0% commission) zyada bachata hai. Lagbhag ₹4 lakh saalana sales is crossover ka rough point hai (illustrative, GST se pehle).</p>"
   },
   {
    "id": "ch5",
@@ -87,7 +87,7 @@
    "id": "conclusion",
    "h2": "\"Branded app under ₹10,000\" — seedha jawab.",
    "toc": "\"Branded app under ₹10,000\" — seedha jawab",
-   "html": "<p>\"Branded mobile app for tutors under ₹10,000\" ka seedha jawab: haan, fixed fee ₹10,000 se kam me mil sakta hai — AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Iske upar store accounts, domain aur gateway charges jodiye.</p>\n      <p>Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata hai. Aur kisi bhi platform par, students laana aapka kaam rehta hai — marketplace listing sirf ek extra channel hai.</p>\n      <p>Shuru karne ka sabse kam-risk tareeka: 7 din ke free trial me ek course bana kar apne existing students ko dikhaiye, phir plan chuniye.</p>\n      {{cta}}"
+   "html": "<p>\"Branded mobile app for tutors under ₹10,000\" ka seedha jawab: haan, fixed fee ₹10,000 se kam me mil sakta hai — AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, apna Android app included (iOS app Growth aur Pro par, 30 din ke baad). Iske upar store accounts, domain aur gateway charges jodiye.</p>\n      <p>Sales badhe to monthly plan (₹3,999 mahina se, 0% commission) zyada bachata hai. Aur kisi bhi platform par, students laana aapka kaam rehta hai.</p>\n      <p>Shuru karne ka sabse kam-risk tareeka: 7 din ke free trial me ek course bana kar apne existing students ko dikhaiye, phir plan chuniye.</p>\n      {{cta}}"
   }
  ],
  "faq": [
@@ -113,7 +113,7 @@
   ],
   [
    "Hindi-medium tutor ke liye AllCoaching fit hai?",
-   "Haan. Aap Hindi, English ya Hinglish me apni academy bana aur padha sakte ho, aur marketplace listing me apni bhasha aur exam saaf likh sakte ho. Students zyada tar aapke apne channels se aayenge; listing ek extra raasta hai."
+   "Haan. Aap Hindi, English ya Hinglish me apni academy bana aur padha sakte ho, aur apni website par apni bhasha aur exam saaf likh sakte ho. Students aapke apne channels se aayenge."
   ],
   [
    "Kya AllCoaching par lock-in hai? Leave karne par data ka kya hota hai?",
@@ -125,7 +125,7 @@
   ],
   [
    "Mera app Play Store par alag se list hota hai?",
-   "Haan. Aapka apna Android app aapke Google Play Console account par publish hota hai, aur iOS app Growth aur Pro par, 30 din ke baad App Store par. Saath me aapke courses AllCoaching marketplace app par bhi list ho sakte hain."
+   "Haan. Aapka apna Android app aapke Google Play Console account par publish hota hai, aur iOS app Growth aur Pro par, 30 din ke baad App Store par. "
   ],
   [
    "Classplus ya Teachmint se migrate kaise karoon?",
@@ -248,7 +248,7 @@
    ],
    [
     "Students kahan se aayenge, yeh plan banaiye",
-    "App students nahi laata. Apna YouTube, WhatsApp, Instagram aur offline batch main raaste hain; marketplace listing ek extra channel hai."
+    "App students nahi laata. Apna YouTube, WhatsApp, Instagram aur offline batch main raaste hain."
    ],
    [
     "7 din ka free trial chalaiye",

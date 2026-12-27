@@ -181,7 +181,7 @@ If you want a deeper walk-through of the page itself, see [how to create a landi
 
 Question educators ask
 
-### Can I copy my course description to the marketplace, YouTube and my website?
+### Can I copy my course description to YouTube and my website?
 
 Reusing the same text everywhere makes the pages compete with each other and leaves Google to choose which one to show. Keep the full, detailed description on the course page on your own domain, and write a shorter, different summary for YouTube and any listing elsewhere that links back to it. That way your own page stays the main one Google ranks.
 
@@ -318,7 +318,7 @@ Foundation, content, authority. Expect the first steady clicks after weeks, not 
 
 SEO is not a trick. It is the habit of making your academy the clearest, most useful answer for the students you want to teach, on a website you own. Start with one exam, one course page and one pillar guide. When that cluster brings students, repeat it for the next exam.
 
-If you do not have an academy website yet, AllCoaching works like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Payments, student access, your own Android app (iOS on Growth and Pro, after 30 days) and hosting run on their own, and your courses can also be discovered on the AllCoaching marketplace. Start with the 7-day free trial; no card is needed.
+If you do not have an academy website yet, AllCoaching works like Shopify for coaching: sign up, choose a plan, upload your course, connect your domain and start selling. Payments, student access, your own Android app (iOS on Growth and Pro, after 30 days) and hosting run on their own, and your courses get their own pages on your academy. Start with the 7-day free trial; no card is needed.
 
 Build your own LMS. Then make Google send you students.
 
@@ -398,7 +398,7 @@ It depends on position: the first organic result averages about 27.6% according 
 
 **Does AllCoaching help with SEO?**
 
-AllCoaching gives every plan an academy website on your own connected domain, free customizable templates, your own Android app (iOS on Growth and Pro, after 30 days), Google Tag Manager and Meta Pixel, and marketplace discovery on the AllCoaching app. The keyword research, course page writing and content in this guide are still yours to do, and the guide shows how.
+AllCoaching gives every plan an academy website on your own connected domain, free customizable templates, your own Android app (iOS on Growth and Pro, after 30 days), and Google Tag Manager and Meta Pixel. The keyword research, course page writing and content in this guide are still yours to do, and the guide shows how.
 
 ## References
 

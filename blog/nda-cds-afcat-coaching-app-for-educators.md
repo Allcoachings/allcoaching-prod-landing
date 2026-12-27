@@ -77,7 +77,7 @@ Question Often Asked
 
 ### What's the catch — what do I actually pay to run a niche exam like this?
 
-There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). **What does not exist: a setup fee, a sales limit, or any claim on your question bank and students.** The marketplace listing is an extra that can add students; it is not a promise of sales.
+There is no hidden catch, and the price is published. After a 7-day free trial you pick a plan: monthly at 0% commission (₹3,999, ₹5,999 or ₹7,999 a month, stop any month), or yearly with a fee per sale (₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5%), all excluding GST. The disclosed limits: uploaded video has storage and streaming limits on each plan (512 GB of storage and 512 GB of streaming a month on Starter, more on Growth and Pro), the built-in live classroom has monthly hours, and each plan has a set number of team seats (3, 5 or 7 on Starter, Growth and Pro, the same on yearly and monthly plans). **What does not exist: a setup fee, a sales limit, or any claim on your question bank and students.**
 
 ## Launch your practice in a weekend.
 
@@ -147,9 +147,9 @@ All India Rank
 
 A comparative rank generated when a coach's test-series students attempt the same full-length mock, **showing where each aspirant stands relative to peers.**
 
-Marketplace Listing
+Your Own Website
 
-An optional listing of a coach's courses on the AllCoaching marketplace app, **an extra on top of the coach's own channels, not a guarantee of aspirants.**
+Clear course pages for a coach's courses that Google can find, **an extra on top of the coach's own channels, not a guarantee of aspirants.**
 
 Keep-Rate
 
@@ -159,7 +159,7 @@ The share of each sale the coach keeps after the platform fee. **On AllCoaching 
 
 **How can a defence exam (NDA/CDS/AFCAT) coach start selling their own courses online in India?**
 
-A defence exam coach starts by building a practice for both halves of the exam under their own brand: a written test engine — sectional drills and full-length mocks with negative marking and all-India ranks — and a live SSB-preparation layer — psychological-test practice plus mock interviews and group-discussion sessions. On AllCoaching this starts at ₹3,999 a month or ₹6,999 a year, with 0% commission on monthly plans or 10% per sale on yearly Starter, so the coach keeps 90% on yearly Starter or 100% on monthly plans while finding aspirants stays the coach's job, with a marketplace listing only as an extra.
+A defence exam coach starts by building a practice for both halves of the exam under their own brand: a written test engine — sectional drills and full-length mocks with negative marking and all-India ranks — and a live SSB-preparation layer — psychological-test practice plus mock interviews and group-discussion sessions. On AllCoaching this starts at ₹3,999 a month or ₹6,999 a year, with 0% commission on monthly plans or 10% per sale on yearly Starter, so the coach keeps 90% on yearly Starter or 100% on monthly plans while finding aspirants stays the coach's job.
 
 **What is the difference between the written stage and the SSB stage of a defence exam?**
 
@@ -179,7 +179,7 @@ NDA aspirants are typically 16 to 19 years old, appearing straight after class 1
 
 **How do aspirants find my defence coaching without a big brand?**
 
-Through your own channels first and results second. A YouTube channel on NDA, CDS and AFCAT questions, Telegram and WhatsApp groups and referrals from past aspirants bring the first enquiries; a listing on the AllCoaching marketplace app is only an extra. A free full-length written mock converts that interest into proof: the aspirant experiences your question quality and explanation depth before paying. Defence-aspirant circles are tight-knit and word travels fast through coaching hubs and alumni networks once a coach's SSB recommendations start showing results.
+Through your own channels first and results second. A YouTube channel on NDA, CDS and AFCAT questions, Telegram and WhatsApp groups and referrals from past aspirants bring the first enquiries. A free full-length written mock converts that interest into proof: the aspirant experiences your question quality and explanation depth before paying. Defence-aspirant circles are tight-knit and word travels fast through coaching hubs and alumni networks once a coach's SSB recommendations start showing results.
 
 **What does it cost to run a defence-exam coaching practice on AllCoaching?**
 

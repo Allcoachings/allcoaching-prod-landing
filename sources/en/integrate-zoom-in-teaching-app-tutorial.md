@@ -67,9 +67,9 @@ schema_extra:
   '@type': SoftwareApplication
   name: AllCoaching — build your own online academy
   applicationCategory: BusinessApplication
-  applicationSubCategory: EducatorMarketplace
+  applicationSubCategory: LearningManagementSystem
   operatingSystem: Web, Android, iOS
-  description: 'AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes, UPI checkout and a listing on the AllCoaching marketplace app. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).'
+  description: 'AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes and UPI checkout. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).'
   url: https://studio.allcoaching.in/
   image: https://allcoaching-store.b-cdn.net/blog-images/integrate-zoom-in-teaching-app-tutorial.webp
   offers:
@@ -163,7 +163,7 @@ schema_extra:
   - Unlimited live classes on YouTube Live or Zoom, plus built-in live classroom hours
   - 'Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager'
   - UPI and card checkout with payments into your own Razorpay
-  - Listing on the AllCoaching marketplace app
+  - Course pages with SEO
   - 7-day free trial, no card needed
   provider:
     '@id': https://allcoaching.in/#organization

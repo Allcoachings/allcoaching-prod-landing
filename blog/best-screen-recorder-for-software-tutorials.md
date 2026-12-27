@@ -190,7 +190,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 
 - **Free channel only.** If YouTube ad income is your model, a recorder plus YouTube is all you need.
 - **You need a free plan.** There is none. Every plan starts with a 7-day free trial, no card needed, and then it is paid.
-- **You want students supplied.** Your courses can also be discovered on the AllCoaching app, but buyers come mainly from your own YouTube, Instagram, WhatsApp and search traffic.
+- **You want students supplied.** Buyers come mainly from your own YouTube, Instagram, WhatsApp and search traffic.
 
 It is the right fit when you want the paid course under your own name: your domain, your Android app on your own Play Console, your student list, exportable any time. To protect lessons further, read [how to protect course content from piracy](https://allcoaching.in/blog/protect-course-content-from-piracy-for-free).
 

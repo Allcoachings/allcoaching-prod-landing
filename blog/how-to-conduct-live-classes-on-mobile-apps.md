@@ -19,7 +19,7 @@ To run live classes on a phone, go live free on **YouTube, Meet or Zoom** for op
 - **Three paths for mobile live classes in India 2026** — consumer apps (YouTube/Meet/Zoom), custom-built coaching apps, and purpose-built educator platforms like AllCoaching. Each has a real cost and a real fit-band.
 - **Consumer apps work below 50 students but break above it** — no payment gating, no automated attendance, no integration with course content or fee management. The operational overhead falls entirely on the educator.
 - **Custom-built coaching apps mean a large upfront build** plus yearly maintenance and monthly infrastructure costs. They make sense mainly for very large institutes.
-- **Purpose-built educator platforms go live once your first course is ready** with payment-gated access, live classes through YouTube Live, Zoom or a built-in room, batches with attendance, and a marketplace listing as an extra — from ₹3,999 a month or ₹6,999 a year.
+- **Purpose-built educator platforms go live once your first course is ready** with payment-gated access, live classes through YouTube Live, Zoom or a built-in room, and batches with attendance — from ₹3,999 a month or ₹6,999 a year.
 - **Stage-based decision matrix** — Stage 1 (trying out, under 50 students): consumer apps. Stage 2 (growing, 50–500): purpose-built platform. Stage 3 (established, 500+): purpose-built or custom build with specific reasons.
 - **AllCoaching's setup walkthrough** — sign up, create your academy, set up a batch, schedule a live class and share the link with enrolled students, all inside one studio login.
 
@@ -79,7 +79,7 @@ Install, sign in, tap **"Go Live"**. The studio handles live classes, payments a
 2. **Feature · 02. Native payment integration** UPI and cards — students pay inside the app. **Payments go straight into your own Razorpay, with instant settlement available.** No payment-gateway integration to build and no payment-link copying; gateway charges apply to student payments. This is not a fringe channel either — UPI alone processed transactions worth **₹21.55 lakh crore in November 2024**[2], so for an Indian student paying for a live class, the UPI rail is simply the default, and choosing the [best UPI payment gateway for online courses](https://allcoaching.in/blog/best-upi-payment-gateway-for-online-courses) stops being a project you manage and starts being a layer the platform already owns.
 3. **Feature · 03. Analytics** See students, sales and content activity in the studio's analytics. **No Google Sheets for the basics.**
 4. **Feature · 04. Auto-recording + replay** Classes in the built-in live classroom are recorded, so students who missed one can watch it later. **No separate Drive folder to manage.**
-5. **Feature · 05. Marketplace listing (extra)** Your courses can also be listed on the AllCoaching marketplace app — **students browsing by subject and exam category may come across them**. It is an extra place to be seen; sharing the class link on WhatsApp, Telegram and YouTube still brings most students.
+5. **Feature · 05. Your own website (extra)** Your courses also get pages on your own website, where **students searching by subject and exam category may come across them**. It is an extra place to be seen; sharing the class link on WhatsApp, Telegram and YouTube still brings most students.
 
 ## Side-by-side comparison.
 
@@ -92,7 +92,7 @@ All three paths on one chart:
 | Payment-gated access | No, separate gateway and links | If you build it | Yes |
 | Attendance | Manual | If you build it | Recorded in the built-in classroom |
 | Recordings | Depends on tool and tier | If you build and host it | Yes, in the built-in classroom |
-| Finding students | Your channels | Your channels | Your channels; marketplace listing is an extra |
+| Finding students | Your channels | Your channels | Your channels |
 
 Question Often Asked
 
@@ -120,7 +120,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 
 1. **Step 01 · Install. Download the AllCoaching Educator app** Available on Play Store. Sign up with phone number and OTP. Add your institute name, profile photo, exam category, language, and subject.
 2. **Step 02 · Create class. Tap "Go Live" and fill the class details** Enter class title, chapter, subject tags, target exam, language. Set the price (or free). Choose whether the class is for enrolled students, paid attendees, or open to all.
-3. **Step 03 · Share access. Auto-generated invite link** The app generates a shareable link instantly. Send via WhatsApp, Telegram, or the AllCoaching student community. **Sharing the link is what fills the class** — a marketplace listing is only an extra.
+3. **Step 03 · Share access. Auto-generated invite link** The app generates a shareable link instantly. Send via WhatsApp, Telegram, or the AllCoaching student community. **Sharing the link is what fills the** class.
 4. **Step 04 · Start broadcast. Tap "Start Live"** The app handles encoding, streaming, chat moderation and recording. **You just teach.** Switch between camera, screen share, and whiteboard with one tap.
 5. **Step 05 · End class. Recording auto-publishes** End the class. The recording is saved. Attendance is recorded for you. **Payments go straight into your own Razorpay, with instant settlement available.**
 
@@ -169,7 +169,7 @@ A coaching application developed from scratch by a dedicated agency. **₹3–8 
 
 Purpose-Built Educator Platform
 
-A platform like AllCoaching designed specifically for online educators — bundling live class infrastructure with content hosting, fee management, payments, student CRM, and a marketplace listing (extra) in one login. **Often live the same day, from ₹3,999/mo at 0% commission or ₹6,999/yr plus 10% per sale.**
+A platform like AllCoaching designed specifically for online educators — bundling live class infrastructure with content hosting, fee management, payments, and student CRM in one login. **Often live the same day, from ₹3,999/mo at 0% commission or ₹6,999/yr plus 10% per sale.**
 
 Payment-Gated Live Access
 
@@ -195,7 +195,7 @@ The framework for picking a live-class architecture based on the educator's curr
 
 **What is the best way for an Indian teacher to conduct live classes on a mobile app?**
 
-For most Indian educators, the AllCoaching educator app is the fastest path — go live the same day you sign up, typically, with built-in payments and recording, plus a marketplace listing as an extra. The built-in live classroom has monthly hours per plan (20, 50 or 90 on the monthly plans), and classes on YouTube Live or Zoom are unlimited. YouTube and Zoom work as general tools but lack payments, access control, and student management. Custom mobile apps cost ₹3–8 lakh to build and require ongoing developer support — economically rational only after you cross ₹2 lakh per month in live-class revenue.
+For most Indian educators, the AllCoaching educator app is the fastest path — go live the same day you sign up, typically, with built-in payments and recording. The built-in live classroom has monthly hours per plan (20, 50 or 90 on the monthly plans), and classes on YouTube Live or Zoom are unlimited. YouTube and Zoom work as general tools but lack payments, access control, and student management. Custom mobile apps cost ₹3–8 lakh to build and require ongoing developer support — economically rational only after you cross ₹2 lakh per month in live-class revenue.
 
 **Can I use Zoom or Google Meet for paid online classes?**
 
@@ -211,7 +211,7 @@ Most educators install the AllCoaching Educator app, set up their institute prof
 
 **What features should a good live class app for teachers have?**
 
-The essentials in 2026 are — HD video streaming with low latency on Indian 4G networks, two-way chat and Q&A, screen and whiteboard sharing, attendance tracking, automatic recording with cloud storage, payment integration (UPI + cards), access control for paid vs free attendees, replay availability, and a plan to bring students to the class. AllCoaching ships the platform features as defaults; bringing students stays your job, with a marketplace listing as an extra.
+The essentials in 2026 are — HD video streaming with low latency on Indian 4G networks, two-way chat and Q&A, screen and whiteboard sharing, attendance tracking, automatic recording with cloud storage, payment integration (UPI + cards), access control for paid vs free attendees, replay availability, and a plan to bring students to the class. AllCoaching ships the platform features as defaults; bringing students stays your job.
 
 **Can I use YouTube Live for paid online classes?**
 

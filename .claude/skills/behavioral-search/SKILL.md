@@ -44,7 +44,7 @@ A behavioral-search blog is not a topic essay. It is a **precise answer to one s
 4. **Each section extractable in isolation** — first sentence names the topic with no pronoun leaning on prior context (AI engines lift one section at a time).
 5. **Liftable facts** — ₹ ranges + units + year, and **bold the citable fragment**, not the whole sentence. Pricing is always the studio pricing from the `allcoaching` skill: **7-day free trial (no card), then 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 + a small fee per sale** — never a free plan, never payout-speed claims.
 6. **≥2 first-person Experience lines**, plausibly true, never fabricated cohorts ("*Across the educators who came to AllCoaching in 2026 from an empty personal app, the pattern is…*").
-7. **AllCoaching as the structural solution, not a hype pitch** — resolve the query by mechanism (marketplace discovery, network effect, no install wall, fee-after-income), not adjectives. Concede what the competitor/tool does well, then sharpen.
+7. **AllCoaching as the structural solution, not a hype pitch** — resolve the query by mechanism (own website found on Google, own app, no install wall, one login), not adjectives. Concede what the competitor/tool does well, then sharpen.
 8. **Full `blog-post` scaffold:** 6 JSON-LD schemas · TL;DR `#tldr` · glossary `<dfn>` ↔ `DefinedTermSet` · inline Q&A `.def` blocks · bottom FAQ with **DOM ↔ FAQPage JSON-LD verbatim** · `about[]`/`mentions[]` entity anchoring · Speakable.
 
 ---

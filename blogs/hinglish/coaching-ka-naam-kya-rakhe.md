@@ -255,7 +255,7 @@ Apna domain: registrar par dikhaye gaye DNS records daaliye, academy usi domain 
 
 Plan kaunsa? Shuruaat me, jab saal ki bikri lagbhag ₹4 lakh se kam ho, yearly Starter ₹6,999/saal + 10% per sale aam taur par sabse kam padta hai; bikri badhne par monthly plan (₹3,999/mahina se, 0% commission) zyada bachata hai (illustrative, GST aur gateway charges se pehle). Apna iOS app Growth aur Pro par milta hai, plan par 30 din ke baad. Har plan 7 din free trial se shuru hota hai, card nahi chahiye. Raasta wahi hai: sign up, plan chuniye, course upload kijiye, domain connect kijiye aur bechna shuru kijiye.
 
-AllCoaching kab fit nahi hai: agar aapko sirf offline mohalla tuition chalani hai aur online kuch nahi bechna, to naam, signboard aur Google Business Profile kaafi hai. Aur koi bhi platform students laakar nahi deta; marketplace listing sirf ek extra jagah hai.
+AllCoaching kab fit nahi hai: agar aapko sirf offline mohalla tuition chalani hai aur online kuch nahi bechna, to naam, signboard aur Google Business Profile kaafi hai. Aur koi bhi platform students laakar nahi deta.
 
 Build your own academy. Try it free for 7 days.
 

@@ -22,7 +22,7 @@ No app, ours included, brings aspirants to you. If you need something that costs
 - **State PSC is fragmented across UPPSC, BPSC, RAS, MPPSC, MPSC and more** — each with its own syllabus, pattern and dominant study language, so a one-size national app rarely fits.
 - **Vernacular support is essential, not optional.** Most UPPSC, BPSC and RAS aspirants study in Hindi or a regional language, so an English-first app reaches a fraction of your students.
 - **The state-PSC products that earn are the PYQ test series, state GK and current affairs, and mains answer-writing** — plain video is the least differentiated product.
-- **AllCoaching gives a state-PSC educator their own academy and app** with Hindi and regional content and the full product stack, plus a marketplace listing as an extra, at ₹6,999/year (Starter plan).
+- **AllCoaching gives a state-PSC educator their own academy and app** with Hindi and regional content and the full product stack, at ₹6,999/year (Starter plan).
 - **The economics must fit a regional educator: from ₹3,999 a month or ₹6,999 a year, 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, 90% or 100% kept,** — not a several-lakh white-label fee or a heavy monthly subscription.
 
 ## The real question behind "best app".
@@ -64,7 +64,7 @@ Question Often Asked
 
 ### How will a UPPSC or BPSC aspirant actually find my coaching on an app?
 
-On any app, they mostly will not by themselves — you have to drive aspirants to it with your own reach. **A marketplace listing adds one more place to be seen: aspirants browsing by state exam and language can come across your studio.** So a BPSC aspirant in Patna browsing in Hindi may find the educator teaching BPSC in Hindi — as an extra to your own YouTube, Telegram and WhatsApp reach. Why a listing helps but never replaces your own marketing is explained in [how the AllCoaching marketplace listing fits in](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery).
+On any app, they mostly will not by themselves — you have to drive aspirants to it with your own reach. **Your own website adds one more place to be seen: aspirants searching by state exam and language can come across your course pages.** So a BPSC aspirant in Patna browsing in Hindi may find the educator teaching BPSC in Hindi — as an extra to your own YouTube, Telegram and WhatsApp reach.
 
 This is also where a state niche flips from a disadvantage to an advantage. On the open internet, "RAS in Hindi" is too small for a big institute to bother and too specific for a generic app to surface. **On your own pages, videos and listing, that same specificity is exactly what makes you easy to find** — the aspirant searching for precisely what you teach recognises your course at once. Being the narrow, obvious choice for one state exam beats being a forgettable option for all of them.
 
@@ -109,9 +109,9 @@ The 6-step sequence below takes a state-PSC educator from "which app?" to a live
 1. **Pin your exact state-PSC niche by exam and language** Decide the precise exam and language you teach — for example UPPSC GS in Hindi, BPSC mains answer-writing, or RAS in Hindi and English. A precise state-and-language niche is what aspirants actually search for, and it is what you will judge every app against.
 2. **Check vernacular (Hindi or regional) support** Confirm the app supports your teaching language for video, notes and tests, and that the student-facing experience works in that language. Most state-PSC aspirants study in Hindi or a regional language, so an English-only app cuts your reach.
 3. **Check the state-PSC product stack** Make sure the app supports a PYQ-based test series, state GK and current-affairs delivery, and descriptive mains answer-writing or evaluation — the products state-PSC aspirants pay for, beyond plain video.
-4. **Plan how aspirants will find you** Ask the decisive question: how will aspirants searching for your exam find you? Plan your YouTube, Telegram and WhatsApp reach first; a marketplace listing by state exam and language is an extra, not the plan.
+4. **Plan how aspirants will find you** Ask the decisive question: how will aspirants searching for your exam find you? Plan your YouTube, Telegram and WhatsApp reach first.
 5. **Check the economics** Avoid a heavy upfront subscription or white-label fee a regional educator cannot justify. Prefer a published plan price with a small or zero fee per sale, so you keep the larger share.
-6. **Launch your own branded studio and share it** Sign up on studio.allcoaching.in with a mobile OTP, set your state-PSC branding, add a course and a PYQ test series, enable UPI payments, switch on your marketplace listing for your state exam and language, and share the link with your aspirants.
+6. **Launch your own branded studio and share it** Sign up on studio.allcoaching.in with a mobile OTP, set your state-PSC branding, add a course and a PYQ test series, enable UPI payments, and share the link with your aspirants.
 
 Teaching in Malayalam? Read [Kerala PSC coaching in Malayalam on your own app](https://allcoaching.in/blog/kerala-psc-coaching-malayalam-own-app), with the Commission's OMR pattern and bilingual questions.
 
@@ -176,9 +176,9 @@ Mains Answer Writing
 
 Descriptive answer practice and evaluation for the written (mains) stage of a state PSC exam. **Structured answer-writing with feedback is a high-value, recurring product that plain video cannot replace.**
 
-Marketplace Discovery
+Own-Brand Discovery
 
-The AllCoaching marketplace app, where aspirants can browse educators by exam, subject or language. **It is an extra place to be seen, not a source of guaranteed aspirants.**
+Your own academy website, where aspirants can see your courses. **It is an extra place to be seen, not a source of guaranteed aspirants.**
 
 Branded Studio
 
@@ -192,7 +192,7 @@ A monetisation model where the platform takes a percentage of each sale, instead
 
 **What is the best app for state PSC coaching educators?**
 
-For a state-PSC educator the best app is not the one with the longest feature list, but the one that serves aspirants of your specific exam in their language, supports the products state-PSC aspirants pay for (a PYQ test series, state GK and current affairs, mains answer-writing), and does not charge a heavy upfront fee. AllCoaching fits this because it gives you your own academy and app with a marketplace listing as an extra, supports Hindi and regional content, and is from ₹3,999 a month or ₹6,999 a year with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the educator keeps 90% or 100%.
+For a state-PSC educator the best app is not the one with the longest feature list, but the one that serves aspirants of your specific exam in their language, supports the products state-PSC aspirants pay for (a PYQ test series, state GK and current affairs, mains answer-writing), and does not charge a heavy upfront fee. AllCoaching fits this because it gives you your own academy and app, supports Hindi and regional content, and is from ₹3,999 a month or ₹6,999 a year with 0% commission on every monthly plan or a 10% fee per sale on yearly Starter, so the educator keeps 90% or 100%.
 
 **Why isn't a generic national coaching app best for state PSC teachers?**
 
@@ -220,7 +220,7 @@ Yes. On a single branded studio you can run separate courses and test series for
 
 **How will state PSC aspirants find my coaching app?**
 
-Two ways: your own reach (a free PYQ PDF or sectional test shared on Telegram and YouTube, plus your network), and, as an extra, a marketplace listing where aspirants browsing your state exam and language may come across your studio. No app brings aspirants on its own, so your own reach does most of the work.
+Two ways: your own content (a free PYQ PDF or sectional test shared on Telegram and YouTube), and your own network and referrals. No app brings aspirants on its own, so your own reach does most of the work.
 
 **Is a PYQ test series important for state PSC?**
 

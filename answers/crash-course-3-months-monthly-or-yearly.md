@@ -21,7 +21,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 - **Students need the recordings after the exam.** Droppers and repeat attempts often want to revise later. Once a monthly plan stops, the academy goes offline, so keep it open on a yearly plan instead.
 - **You need an iOS app for the crash batch.** Starter has none. Growth adds iOS only after 30 days on the plan, and Apple's review comes on top, which leaves little of a 3-month window.
 - **You do not want to set up again every season.** 30 days after the academy goes offline, uploaded videos are deleted. Re-upload each season, keep lectures on YouTube in the branded player, or stay on a yearly plan.
-- **You expect the platform to fill the batch.** Finding students is your job. The marketplace listing is an extra channel, not a promise of admissions.
+- **You expect the platform to fill the batch.** Finding students is your job.
 
 Before a monthly plan ends, export your orders, student list and ranks as CSV so the next season starts with your own records. Studio preview · sample data.
 

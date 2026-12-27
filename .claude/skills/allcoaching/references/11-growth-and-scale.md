@@ -24,7 +24,7 @@ North-star: **paying academies** (and their monthly recurring revenue, ex-GST). 
 4. **Product-led** — 7-day trial that gets the educator to a live branded academy fast; onboarding lands in Own branding; in-studio checklists (theme → course → domain → app); upgrade prompts at storage/live-hour/seat limits.
 5. **Referrals and showcase** — referral programme (details only once the owner confirms terms), showcase academies with permission.
 6. **Partnerships** — educator-YouTubers, exam communities, coaching associations, domain registrars, Razorpay ecosystem; theme designers (premium themes).
-7. **Marketplace flywheel** — more academies listed → more student discovery in the AllCoaching app → extra channel for educators (supporting message only).
+7. **Referral flywheel** — educators with a live academy bring other educators (referral programme in the studio).
 
 ## Activation and retention playbook (plan)
 - Day 0: academy name + theme + logo applied; free `.allcoaching.in` live.

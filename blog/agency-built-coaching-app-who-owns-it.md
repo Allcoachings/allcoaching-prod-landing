@@ -137,7 +137,7 @@ Plan thresholds are approximate, before 18% GST and payment-gateway charges. Pla
 
 - **You need a permanently free plan.** There is a 7-day free trial, then paid plans.
 - **You want to own the source code.** The software stays AllCoaching's. Your brand, domain, app listing, students and data are in your name.
-- **You expect the platform to bring you students.** The AllCoaching marketplace listing is a supporting extra, not a promise.
+- **You expect the platform to bring you students.**
 - **You need AI-generated questions or tests,** or school ERP features such as timetable, transport or payroll.
 - **You want us to move your old app across.** We cannot transfer an app out of another developer account; you publish a fresh one.
 

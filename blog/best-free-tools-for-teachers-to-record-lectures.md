@@ -269,9 +269,9 @@ Recorded lectures live alongside **PDFs, handwritten notes, chapter-wise test se
 
 Discovery
 
-### Marketplace Listing — An Extra
+### Your Own Website
 
-Every plan includes a listing in the AllCoaching marketplace, where students browse by exam category and language. **It is an extra route for students to find your courses**, alongside your own YouTube, WhatsApp and search traffic — not a replacement for it.
+Every plan includes a website on your own domain, under your own brand. **It is an extra route for students to find your courses**, alongside your own YouTube, WhatsApp and search traffic — not a replacement for it.
 
 Analytics
 
@@ -386,19 +386,19 @@ Free editors are more than enough for 99% of teaching content. DaVinci Resolve i
 
 **Where should I host my recorded lectures so students can pay for them?**
 
-Free recording tools solve production. They do not solve hosting, payments, access control, or student discovery — which is where most teachers get stuck. YouTube is free but offers no payment mechanism, no access control, and no student discovery for paid courses. Google Drive can host files but cannot collect payments or manage enrollments. WhatsApp groups leak content and create access chaos. AllCoaching is built specifically for this — secure lecture hosting, payment-linked enrollment, multi-format catalog (recorded videos + PDFs + test series + live classes), an optional marketplace listing, and payments straight into your own Razorpay, all from one educator login.
+Free recording tools solve production. They do not solve hosting, payments, access control, or student discovery — which is where most teachers get stuck. YouTube is free but offers no payment mechanism, no access control, and no student discovery for paid courses. Google Drive can host files but cannot collect payments or manage enrollments. WhatsApp groups leak content and create access chaos. AllCoaching is built specifically for this — secure lecture hosting, payment-linked enrollment, multi-format catalog (recorded videos + PDFs + test series + live classes), and payments straight into your own Razorpay, all from one educator login.
 
 **Can I sell my recorded lectures on AllCoaching?**
 
-Yes. AllCoaching is built specifically for educators who want to sell recorded lectures — along with PDFs, test series, mock tests, MCQ banks, and live classes — under a unified educator profile. The platform handles secure video streaming, piracy protection, payment processing, automatic course unlock on payment, batch management, student communication, and an optional marketplace listing. Plans start at ₹3,999 a month or ₹6,999 a year. Educators keep 90–100% of revenue, to their accounts.
+Yes. AllCoaching is built specifically for educators who want to sell recorded lectures — along with PDFs, test series, mock tests, MCQ banks, and live classes — under a unified educator profile. The platform handles secure video streaming, piracy protection, payment processing, automatic course access on payment, batch management, and student communication. Plans start at ₹3,999 a month or ₹6,999 a year. Educators keep 90–100% of revenue, to their accounts.
 
 **Why is AllCoaching better than YouTube for hosting paid lectures?**
 
-YouTube is built for free advertising-supported content, not for paid courses. It offers no per-student access control, no payment integration for course pricing, no protection against unauthorized downloads, no integration with PDFs or test series, and no course storefront for educators specifically. AllCoaching is built end-to-end for paid course delivery — secure streaming, payment-linked enrollment, multi-format catalogs, an optional marketplace listing, and educator-first economics. YouTube remains useful as a free promotional channel; AllCoaching is where the actual teaching business runs.
+YouTube is built for free advertising-supported content, not for paid courses. It offers no per-student access control, no payment integration for course pricing, no protection against unauthorized downloads, no integration with PDFs or test series, and no course storefront for educators specifically. AllCoaching is built end-to-end for paid course delivery — secure streaming, payment-linked enrollment, multi-format catalogs and educator-first economics. YouTube remains useful as a free promotional channel; AllCoaching is where the actual teaching business runs.
 
 **How long does it take to set up lecture hosting on AllCoaching?**
 
-Most educators sign up, upload their first recorded lecture, set pricing, and have a course ready to sell on their own academy in 30 to 60 minutes. There is no developer setup, no LMS configuration, no integration work. The platform ships secure streaming, payment processing, course access control, and marketplace listing as default infrastructure. The full setup — multi-format catalog, pricing tiers, batch structure, and welcome flows — typically takes one to three working days for a focused educator launching their first course.
+Most educators sign up, upload their first recorded lecture, set pricing, and have a course ready to sell on their own academy in 30 to 60 minutes. There is no developer setup, no LMS configuration, no integration work. The platform ships secure streaming, payment processing, and course access control as default infrastructure. The full setup — multi-format catalog, pricing tiers, batch structure, and welcome flows — typically takes one to three working days for a focused educator launching their first course.
 
 ## Sources
 

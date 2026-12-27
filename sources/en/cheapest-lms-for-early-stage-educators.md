@@ -51,7 +51,7 @@ schema_about:
   name: Educational Technology in India
   sameAs: https://en.wikipedia.org/wiki/Education_in_India
 - '@type': Thing
-  name: Online Marketplace
+  name: Online learning
   sameAs: https://en.wikipedia.org/wiki/Online_marketplace
 - '@type': Place
   name: India

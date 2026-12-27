@@ -19,7 +19,7 @@ The features that make a teaching app future-ready in 2026 are mostly about owne
 - **Future-ready means ownership and fit:** your own brand, domain, app and exportable data, on the phones your students use.
 - **Twelve features are worth checking** — from your own app and payments to AI tools and analytics — but they are not equally mature.
 - **Ask every vendor to show, not tell:** run one course, one live class and one payment in a trial before you decide.
-- **AllCoaching today:** own website and Android app on every plan (iOS on Growth and Pro, after 30 days), courses, tests, live classes on YouTube Live or Zoom plus a built-in live classroom, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, and a marketplace listing.
+- **AllCoaching today:** own website and Android app on every plan (iOS on Growth and Pro, after 30 days), courses, tests, live classes on YouTube Live or Zoom plus a built-in live classroom, DRM and watermarking, and plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager.
 - **Pricing:** 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).
 - **Discovery helps but is not guaranteed** — your own content and channels still bring most students.
 
@@ -46,7 +46,7 @@ Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager
 | 7. Hindi, Hinglish and regional content | Mature | Text and video in your language render correctly on a phone. |  |
 | 8. WhatsApp and analytics plugins | Mature | WhatsApp, Google Analytics, Meta Pixel and Tag Manager connect without code. |  |
 | 9. Data export | Mature | Students and payments exportable; ask what happens if you stop. |  |
-| 10. Discovery or marketplace listing | Varies | A place where students can find you; never a guarantee of students. |  |
+| 10. Own-brand discovery | Varies | A place where students can find you; never a guarantee of students. |  |
 | 11. AI drafting tools (questions, notes) | Early | Useful with a human review step; check whether the vendor offers them or you use your own AI tool. |  |
 | 12. Predictive analytics and AI tutoring | Early | Promising but uneven; ask for a live demo on your own content. |  |
 
@@ -59,15 +59,15 @@ AllCoaching is an LMS you build yourself, like Shopify for coaching. On every pl
 - Unlimited live classes on YouTube Live or Zoom, plus a built-in live classroom with monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly).
 - DRM and watermarking; coupons and lead forms; page builder and blog.
 - Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager, Play Console and App Store Connect.
-- UPI and card checkout with payments straight into your own Razorpay; a listing on the AllCoaching marketplace app.
+- UPI and card checkout with payments straight into your own Razorpay.
 
 Pricing: 7-day free trial (no card), then monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale; GST extra. For anything not on this list — such as specific AI tools — ask us and test it in the trial before relying on it.
 
 ## Discovery — useful, but not a promise.
 
-Discovery is the feature that can bring new students, which is why vendors talk about it most. Be precise about what it is: a place where students can search and find you. On AllCoaching every plan includes a listing on the AllCoaching marketplace app, where students can search by subject, exam and language.
+Discovery is the feature that can bring new students, which is why vendors talk about it most. Be precise about what it is: a place where students can search and find you. On AllCoaching every plan includes course pages with SEO on your own domain.
 
-What it cannot do is guarantee students. Your own content (YouTube, Instagram), your WhatsApp groups, Google search on your own domain and your existing students remain the main channels. Treat a marketplace listing as one more door.
+What it cannot do is guarantee students. Your own content (YouTube, Instagram), your WhatsApp groups, Google search on your own domain and your existing students remain the main channels. Treat search as one more door.
 
 ## Language and mobile — the India-specific layer.
 
@@ -129,9 +129,9 @@ Future-ready teaching app
 
 A teaching app that keeps the educator’s brand, students and data with them, works on students’ phones and languages, and can add new tools without forcing a move.
 
-Marketplace listing
+Course pages with SEO
 
-A place where students can search and find educators; on AllCoaching, a listing on the AllCoaching marketplace app on every plan. An extra channel, not a guarantee.
+A page where students can find your course; on AllCoaching, course pages with SEO on your own domain on every plan. An extra channel, not a guarantee.
 
 DRM and watermarking
 
@@ -157,13 +157,13 @@ Your own website and app, UPI checkout with automatic access, live classes, test
 
 **What does AllCoaching offer today?**
 
-Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, UPI and card checkout with payments straight into your own Razorpay, and a listing on the AllCoaching marketplace app.
+Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, and UPI and card checkout with payments straight into your own Razorpay.
 
 **How much does AllCoaching cost?**
 
 Every plan starts with a 7-day free trial, no card needed. Then monthly plans are ₹3,999, ₹5,999 or ₹7,999 at 0% commission, or yearly plans are ₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5% per sale. Prices exclude GST; there is no setup fee.
 
-**Does a marketplace listing guarantee students?**
+**Do course pages with SEO guarantee students?**
 
 No. It is a place where students can find you, and it helps most when your niche is specific. Your own content and channels still bring most students.
 

@@ -182,7 +182,7 @@ On Android with Widevine L1 and on iOS with FairPlay Hardware-Backed Keys, **mos
 
 ## Layer 6 & 7 — Monitoring & Takedown Enforcement
 
-Layers one through five are technical — they protect the video at the platform level. Layers six and seven are operational — they detect and respond to piracy that escapes the technical layers. **This is where individual educators and small LMS vendors structurally cannot compete with marketplace-scale platforms**, because operational enforcement requires sustained monitoring infrastructure, automated content fingerprinting, legal capacity, and DMCA process — all of which have fixed-cost economics that only amortise across all its educators.
+Layers one through five are technical — they protect the video at the platform level. Layers six and seven are operational — they detect and respond to piracy that escapes the technical layers. **This is where individual educators and small LMS vendors structurally cannot compete with large platforms**, because operational enforcement requires sustained monitoring infrastructure, automated content fingerprinting, legal capacity, and DMCA process — all of which have fixed-cost economics that only amortise across all their educators.
 
 Layer 6
 
@@ -202,7 +202,7 @@ Layer 7
 
 This is the layer where scale matters most. A platform serving many educators is positioned to share monitoring, fingerprinting and legal costs that a single institute would carry alone, and the same infrastructure that finds one leaked channel can find others. Ask any platform exactly what it runs here, and treat vague answers as a no.
 
-The honesty principle applies here too: even marketplace-scale enforcement does not catch everything. Some piracy slips through. Some persistent operators reupload faster than takedowns can clear. The realistic goal is fast enough detection and removal that piracy stops being a convenient substitute for paid enrollment — students who have to hunt for fresh copies weekly mostly give up and pay. Anything more is overpromise.
+The honesty principle applies here too: even large-platform enforcement does not catch everything. Some piracy slips through. Some persistent operators reupload faster than takedowns can clear. The realistic goal is fast enough detection and removal that piracy stops being a convenient substitute for paid enrollment — students who have to hunt for fresh copies weekly mostly give up and pay. Anything more is overpromise.
 
 ## What AllCoaching Includes for Video Security
 
@@ -236,7 +236,7 @@ Your part
 
 Searching for leaks and filing takedown notices still matters. Use the detection habits and notice templates in this guide, act the day you find a copy, and share leak links with the platform so takedowns do not depend on you alone. We do not promise a monitoring service, detection rate or takedown time.
 
-## Professional Comparison: DIY · LMS · Marketplace
+## Professional Comparison: DIY · LMS · AllCoaching
 
 Below is the structured comparison every Indian institute should run before committing to a video hosting decision. The dimensions are the seven security layers documented in this article; the columns are the three architectures available in 2026. The pattern reveals which architecture actually delivers what each one claims.
 
@@ -321,9 +321,9 @@ The Analog Hole
 
 The fundamental physical loophole that no software security layer can close: **a student can always point a second physical camera at the screen and record a degraded copy** of the video. Affects every platform on the internet equally, including Netflix, Disney+, and Amazon Prime. Any vendor claiming to close this hole is either misunderstanding their own product or misleading the buyer.
 
-Marketplace-Pooled Takedown Enforcement
+Platform-Pooled Takedown Enforcement
 
-DMCA takedown operations pooled across all educators on a marketplace platform, sharing monitoring infrastructure, automated content fingerprinting, legal capacity, and DMCA process. **At platform scale it can detect and remove leaks faster than a standalone institute could economically sustain.**
+DMCA takedown operations pooled across all educators on one platform, sharing monitoring infrastructure, automated content fingerprinting, legal capacity, and DMCA process. **At platform scale it can detect and remove leaks faster than a standalone institute could economically sustain.**
 
 ## Frequently asked questions
 
@@ -359,9 +359,9 @@ Credential sharing is a different threat from technical piracy and requires diff
 
 On a DIY infrastructure stack (AWS CloudFront + AWS Elemental MediaPackage + Bitmovin or VdoCipher + Widevine licenses + custom watermarking), the Year 1 cost depends on student count and video volume, and most of it is operational, not just licensing; get quotes for your own volume. On a white-label LMS, security often sits behind tier-locked premium plans or paid add-ons. On AllCoaching, access-controlled streaming, DRM and watermarking are included on every plan, with no add-on tier and no separately billed security service.
 
-**Why is marketplace-level enforcement more effective than individual educator monitoring?**
+**Why is platform-level enforcement more effective than individual educator monitoring?**
 
-A single educator monitoring Telegram, YouTube, and piracy domains alone catches only a part of redistribution — the workload is full-time and the legal cost per takedown is high. A marketplace pools monitoring, automated content fingerprinting, legal capacity, and DMCA infrastructure across all its educators, producing dramatically higher detection rates and faster takedowns at a fraction of the per-educator cost. This is the structural advantage no individual or small LMS vendor can match — and it is the layer of security most platforms underinvest in because the cost is real and the educator value is hard to see until piracy actually happens.
+A single educator monitoring Telegram, YouTube, and piracy domains alone catches only a part of redistribution — the workload is full-time and the legal cost per takedown is high. A large platform pools monitoring, automated content fingerprinting, legal capacity, and DMCA infrastructure across all its educators, producing dramatically higher detection rates and faster takedowns at a fraction of the per-educator cost. This is the structural advantage no individual or small LMS vendor can match — and it is the layer of security most platforms underinvest in because the cost is real and the educator value is hard to see until piracy actually happens.
 
 **What should I look for when choosing a secure video hosting platform for my coaching institute?**
 

@@ -110,7 +110,7 @@ Free trial
 
 Check
 
-Your own academy does not come with an audience. You bring students through your channels; the AllCoaching marketplace listing helps discovery but does not replace them.
+Your own academy does not come with an audience. You bring students through your channels; your course pages help discovery but do not replace them.
 
 Best for
 
@@ -198,7 +198,7 @@ Here are the paths next to each other. "Not published" means Unacademy's website
 
 |  | Teach on Unacademy | Your own academy (AllCoaching) | Both |
 | --- | --- | --- | --- |
-| Reach on day one | The platform's audience | Your own followers, plus a marketplace listing | Both |
+| Reach on day one | The platform's audience | Your own followers, plus your own website | Both |
 | Brand on the app | Unacademy | Yours, on your domain and app | Both |
 | Price of a course | Not published | Set by you | Each sets its own |
 | Your income | Not published | Your sales minus plan price, with 0% fee on monthly plans (10%, 7.5% or 5% on yearly) | Both incomes |
@@ -310,7 +310,7 @@ It depends on your agreement. Read it for exclusivity and content-ownership clau
 
 **Will I lose reach if I teach independently?**
 
-At first, usually yes. Your own academy starts with your own followers. You grow it through YouTube, Instagram, WhatsApp and search, and AllCoaching also lists your courses on its marketplace app for discovery.
+At first, usually yes. Your own academy starts with your own followers. You grow it through YouTube, Instagram, WhatsApp and search, and your course pages with SEO help discovery.
 
 **Can I bring my YouTube followers to my own app?**
 

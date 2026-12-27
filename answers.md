@@ -15,7 +15,7 @@ URL: https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-pla
 **Not the fit when:**
 
 - You have not sold anything yet. If every video is free, YouTube already does the job. Come back when the first students ask to pay you.
-- You want a platform to find students for you. AllCoaching gives you your own academy; your YouTube channel brings the students. The marketplace listing is an extra channel, not the main one.
+- You want a platform to find students for you. AllCoaching gives you your own academy; your YouTube channel brings the students. 
 - You want someone to build and run it for you. You set up the academy yourself in the studio. There is no agency doing it on your behalf.
 - You need an iPhone app from day one. The iOS app is on Growth and Pro, after 30 days on the plan, not on Starter.
 
@@ -216,7 +216,7 @@ URL: https://allcoaching.in/answers/keep-100-percent-of-course-sales-zero-commis
 **Not the fit when:**
 
 - Your sales are under about ₹4 lakh a year. Then yearly Starter, ₹6,999 plus 10% per sale, costs less than any monthly plan.
-- Most of your students come from the old platform's marketplace. On AllCoaching you bring students through your own channels; the marketplace listing is only an extra channel.
+- Most of your students come from the old platform's marketplace. On AllCoaching you bring students through your own channels.
 - You need an iPhone app. Monthly Starter has no iOS app; monthly Growth does, after 30 days.
 
 **Also asked as:** "Course platform with zero commission on sales in India" · "How do I stop paying a percentage of every course sale?" · "Har sale pe platform cut leta hai, 0% commission wala app kaunsa hai?" · "हर बिक्री पर कमीशन नहीं देना, कौन सा प्लेटफॉर्म लूं?" · "Fixed monthly price LMS instead of revenue share"
@@ -243,7 +243,7 @@ URL: https://allcoaching.in/answers/sell-recorded-courses-only-simplest-setup
 
 **Not the fit when:**
 
-- You want a marketplace to sell your course for you. AllCoaching is your own academy; you bring the students. The marketplace listing is only an extra channel.
+- You want a marketplace to sell your course for you. AllCoaching is your own academy; you bring the students. 
 - You sell one short course a few times a year. A payment link and a shared drive may be enough until sales grow.
 - Your library is far bigger than 512 GB. Storage can be extended on any plan, or Growth gives 1 TB and Pro up to 3 TB on yearly billing.
 
@@ -388,7 +388,7 @@ URL: https://allcoaching.in/answers/ssc-bank-coaching-3-teachers-which-plan
 
 - You want ready-made SSC and bank question banks. AllCoaching gives you the test engine; your teachers write their own questions or import them from Word or CSV. It does not sell question banks or generate questions with AI.
 - Your sales pass about ₹9.4 lakh a year. Then monthly Growth, ₹5,999 a month at 0% commission with 5 seats, costs less than yearly Pro.
-- You expect a marketplace to fill your batches. Your students come from your own YouTube, Telegram and classroom; the marketplace listing is only an extra channel.
+- You expect a marketplace to fill your batches. Your students come from your own YouTube, Telegram and classroom.
 - Your sales stay under about ₹4.8 lakh a year. Then yearly Growth, ₹12,999 plus 7.5% per sale, costs less and still has 5 seats for the four of you.
 
 **Also asked as:** "Platform for SSC and bank exam coaching with mock tests and rank" · "Which LMS plan for an SSC coaching with 3 teachers?" · "SSC bank coaching hai, 3 teacher hain, mock test aur recorded class ke liye kaunsa plan lu?" · "एसएससी और बैंक कोचिंग के लिए मॉक टेस्ट और रिकॉर्डेड क्लास वाला प्लान कौन सा लें?" · "Online test series platform for a bank PO and clerk coaching institute"
@@ -621,7 +621,7 @@ URL: https://allcoaching.in/answers/class-11-12-physics-tutor-100-students
 - Your students do not need an iPhone app. Then monthly Starter, ₹3,999 a month at 0%, costs less at your size, with the same Android app, tests and batches.
 - You need a full school ERP. AllCoaching runs teaching, tests, batches and fees; it does not handle transport, hostel or school report cards.
 - Your offline students will never open an app. If their tests and notes stay on paper, put only your online batch on the academy for now.
-- You expect the platform to bring new students. Your students come from your classroom, parents and referrals; the marketplace listing is only an extra channel.
+- You expect the platform to bring new students. Your students come from your classroom, parents and referrals.
 
 **Also asked as:** "App for a physics tutor with 100 students online and offline" · "Platform for Class 11 and 12 physics coaching with tests and attendance" · "11th 12th physics ke 100 bachche hain, offline aur online, kaunsa plan lu?" · "11वीं-12वीं फिजिक्स ट्यूशन के लिए कौन सा ऐप और प्लान लें?" · "Hybrid physics tuition app that works on iPhone and Android"
 
@@ -764,7 +764,7 @@ URL: https://allcoaching.in/answers/gate-faculty-sell-test-series-alone
 **Not the fit when:**
 
 - Your mocks must copy GATE's exact screen. The tests have a timer, question palette and negative marking; check numerical-answer and multiple-select questions and any calculator need in the free trial before you promise an identical GATE interface.
-- You want students handed to you. Buyers come from your YouTube, Telegram and college contacts; the marketplace listing is only an extra channel.
+- You want students handed to you. Buyers come from your YouTube, Telegram and college contacts.
 - You sell one PDF a year. A UPI link is enough for that.
 - You plan to hire more than two teachers soon. Yearly Starter has 3 logins, owner included; for a bigger team, look at Growth (5 seats) or Pro (7 seats).
 
@@ -882,7 +882,7 @@ URL: https://allcoaching.in/answers/skill-course-completion-certificates-platfor
 - Students need a graded music exam certificate. An AllCoaching certificate is your academy's completion proof, not a Trinity, ABRSM, government or university qualification.
 - You want to judge each student's playing before certifying. The certificate follows course completion, so build your practical check into the course, for example a final test or a live review before the last lesson.
 - You teach only live one-to-one lessons. Certificates here follow a course; for pure one-to-one teaching a calendar and UPI may be all you need.
-- You expect a marketplace to find students for you. Students come through your own Instagram, YouTube and referrals; the marketplace listing is only an extra channel.
+- You expect a marketplace to find students for you. Students come through your own Instagram, YouTube and referrals.
 
 **Also asked as:** "Online course platform that gives certificates in my academy's name" · "How do I give completion certificates for my guitar course?" · "Students certificate maangte hain, apni academy ke naam se certificate kaise dun?" · "अपने म्यूज़िक कोर्स के लिए अपनी अकादमी के नाम से सर्टिफिकेट कैसे दें?" · "LMS with automatic completion certificates for skill courses in India"
 
@@ -940,7 +940,7 @@ URL: https://allcoaching.in/answers/nda-defence-coaching-online-batches
 - Your edge is SSB interview and physical training. Group tasks, interviews and fitness happen in person; the studio covers the written exam: classes, notes and tests.
 - No one on your team will teach on camera. Online batches need someone to take live classes or record lectures every week.
 - Your aspirants only use Android. Then you do not need a plan with iOS, and at ₹9 lakh of sales monthly Starter, ₹3,999 a month at 0%, costs less.
-- You expect the app to bring students. Students come from your YouTube, Instagram and past selections; the marketplace listing is only an extra channel.
+- You expect the app to bring students. Students come from your YouTube, Instagram and past selections.
 
 **Also asked as:** "Online platform for NDA and CDS coaching with live classes and mock tests" · "Defence coaching app for Android and iPhone under our own brand" · "NDA coaching ke liye online batch aur test series wala app kaunsa hai?" · "NDA और CDS कोचिंग के लिए ऑनलाइन बैच, टेस्ट और ऐप कैसे शुरू करें?" · "AFCAT and CDS online coaching platform for a defence academy"
 
@@ -1377,7 +1377,7 @@ URL: https://allcoaching.in/answers/neet-pg-faculty-qbank-test-series
 - Your QBank needs a custom-test builder. Here the QBank is tests you build: subject-wise and topic-wise sets with solutions. If students must assemble their own tests by subject and difficulty, or most questions are image-based, check both in the 7-day free trial before you announce anything.
 - You need the anti-cheat lock on website tests. The screen lock works in your app, not on the website test. Ask students to take grand tests in the app.
 - Your contract with a platform or institute limits private teaching. Read your agreement before you sell under your own name. The software cannot settle that for you.
-- You want students handed to you. Buyers come from your Telegram, YouTube, Instagram and past batches; the marketplace listing is only an extra channel.
+- You want students handed to you. Buyers come from your Telegram, YouTube, Instagram and past batches.
 
 **Also asked as:** "Best platform for NEET PG faculty to sell their own QBank" · "How to sell an INI-CET test series under my own name" · "NEET PG ka apna QBank aur test series kaise bechu, kaunsa platform lu?" · "नीट पीजी फैकल्टी अपना क्यूबैंक और टेस्ट सीरीज़ ऑनलाइन कैसे बेचे?" · "Own app for medical PG test series with rank and percentile"
 
@@ -1520,7 +1520,7 @@ URL: https://allcoaching.in/answers/bihar-bpsc-tre-teacher-exam-test-series
 **Not the fit when:**
 
 - You need a ready-made TRE question bank. The studio does not supply questions. You write them in Hindi and import them from Word or CSV.
-- You want aspirants sent to you. AllCoaching is software for your own academy; students come from your YouTube, Telegram and WhatsApp, and the marketplace listing is only an extra channel.
+- You want aspirants sent to you. AllCoaching is software for your own academy; students come from your YouTube, Telegram and WhatsApp.
 - You need mocks to copy BPSC's option E scoring exactly. The studio sets negative marking for wrong answers; check in the 7-day free trial whether a fifth "not attempted" option can be scored the way BPSC scores it. Either way, teach that rule in class and in the solutions.
 - You run offline OMR tests at a centre. The studio runs online tests on your website and app. Paper tests at a hall still need your own OMR process.
 
@@ -1548,7 +1548,7 @@ URL: https://allcoaching.in/answers/coding-trainer-python-web-course-platform
 
 **Not the fit when:**
 
-- You want a marketplace's ready buyers. Udemy-style marketplaces put your course in front of their own audience, on their pricing and revenue-share terms. On AllCoaching students come from your own YouTube, GitHub, LinkedIn and community; the marketplace listing is only an extra channel.
+- You want a marketplace's ready buyers. Udemy-style marketplaces put your course in front of their own audience, on their pricing and revenue-share terms. On AllCoaching students come from your own YouTube, GitHub, LinkedIn and community.
 - You have no audience yet. Free tutorials on YouTube and open code on GitHub build trust at no platform cost. Start a paid academy when people ask you for a structured course.
 - You need students to write and run code inside the course. The studio's tests are objective questions; it does not run or grade code. Projects go out as briefs and come back as GitHub links you review.
 - Students need an accredited certificate. The certificate is your academy's completion proof, not a university, government or vendor certification.
@@ -1681,7 +1681,7 @@ URL: https://allcoaching.in/answers/abacus-vedic-maths-teacher-own-app
 
 **I am starting with only a few children. Which plan then?** Below about ₹2.4 lakh of yearly fees, yearly Starter at ₹6,999 a year plus 10% per sale costs less. It has 3 logins and no iOS app. You can upgrade any time, with the unused value of your plan credited.
 
-## I run an offline coaching and want an app only for the students already enrolled with me. Can I keep it private, with no public selling and no marketplace listing, and which plan do I need?
+## I run an offline coaching and want an app only for the students already enrolled with me. Can I keep it private, with no public selling, and which plan do I need?
 
 URL: https://allcoaching.in/answers/private-coaching-app-enrolled-students-only
 
@@ -1698,11 +1698,11 @@ URL: https://allcoaching.in/answers/private-coaching-app-enrolled-students-only
 - Each parent needs a separate login. Courses, tests and notices reach the student's account. Check in the 7-day free trial whether that works for your families.
 - You want the app to bring you new admissions. This setup keeps the academy closed. If you want strangers to find and buy courses, leave the access lock off and publish course pages instead.
 
-**Also asked as:** "Coaching app only for my enrolled students, not for public sale" · "How do I make a private app for my coaching institute's students?" · "Sirf apne coaching ke students ke liye private app chahiye, public me courses nahi bechne" · "सिर्फ अपनी कोचिंग के छात्रों के लिए प्राइवेट ऐप कैसे बनाएं?" · "Closed student app for an offline institute, without a marketplace listing"
+**Also asked as:** "Coaching app only for my enrolled students, not for public sale" · "How do I make a private app for my coaching institute's students?" · "Sirf apne coaching ke students ke liye private app chahiye, public me courses nahi bechne" · "सिर्फ अपनी कोचिंग के छात्रों के लिए प्राइवेट ऐप कैसे बनाएं?" · "Closed student app for an offline institute"
 
 **Will people who are not my students see or buy my courses?** Turn on the access lock in Preferences and switch off search-engine crawling in the crawl settings. Then use the 7-day free trial to check what a visitor who is not your student sees on the website and in the app before you invite the batch.
 
-**Will my courses appear on the AllCoaching marketplace?** The marketplace listing is an extra channel on every plan, not something your academy needs. If you do not want your courses listed there, ask us on WhatsApp at +91 98899 77262 before you publish.
+**Will my courses be listed publicly?** Your academy has its own website and app under your own brand. If you do not want your courses listed there, ask us on WhatsApp at +91 98899 77262 before you publish.
 
 **How do I add 200 students without each one signing up?** Bulk-import them from Excel or a Google Sheet, then add them to the right batch and course. Export the student list as CSV whenever you need it.
 
@@ -1725,7 +1725,7 @@ URL: https://allcoaching.in/answers/crash-course-3-months-monthly-or-yearly
 - Students need the recordings after the exam. Droppers and repeat attempts often want to revise later. Once a monthly plan stops, the academy goes offline, so keep it open on a yearly plan instead.
 - You need an iOS app for the crash batch. Starter has none. Growth adds iOS only after 30 days on the plan, and Apple's review comes on top, which leaves little of a 3-month window.
 - You do not want to set up again every season. 30 days after the academy goes offline, uploaded videos are deleted. Re-upload each season, keep lectures on YouTube in the branded player, or stay on a yearly plan.
-- You expect the platform to fill the batch. Finding students is your job. The marketplace listing is an extra channel, not a promise of admissions.
+- You expect the platform to fill the batch. Finding students is your job. 
 
 **Also asked as:** "Which LMS plan for a 3-month JEE or NEET crash course?" · "Pay monthly only during exam season or take a yearly LMS plan?" · "Sirf 3 mahine ka crash course chalata hu, monthly plan lu ya yearly?" · "तीन महीने के क्रैश कोर्स के लिए मंथली प्लान लूं या ईयरली?" · "Board exam crash batch online: do I need a platform for the whole year?"
 

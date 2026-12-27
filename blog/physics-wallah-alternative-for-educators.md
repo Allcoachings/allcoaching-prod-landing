@@ -110,7 +110,7 @@ Free trial
 
 Check
 
-You find your own students. The platform runs the technology, but marketing your academy is your job; the marketplace listing helps discovery but is not a replacement for your own channels.
+You find your own students. The platform runs the technology, but marketing your academy is your job.
 
 Best for
 
@@ -198,7 +198,7 @@ The table puts the paths next to each other. "Not published" means the official 
 
 |  | Teach for PW | Your own academy (AllCoaching) | Both |
 | --- | --- | --- | --- |
-| Who brings students | PW, through its own brand | You, through your channels, plus a marketplace listing | Both, separately |
+| Who brings students | PW, through its own brand | You, through your channels | Both, separately |
 | Price students pay | Set by PW | Set by you | Each sets its own |
 | Your income | Not published; set in your offer | Your sales minus plan price, with 0% fee on monthly plans (10%, 7.5% or 5% on yearly) | Both incomes |
 | Cost to start | None published; you apply | 7-day free trial, then from ₹3,999 a month at 0% commission, or ₹6,999 a year + 10% (+ GST) | Same as your own academy |
@@ -315,7 +315,7 @@ On AllCoaching, your own website and Android app (iOS app on Growth and Pro, aft
 
 **How do students find my academy if I am not famous?**
 
-Mostly through your own channels: YouTube, Instagram, WhatsApp and search. AllCoaching also lists your courses on its marketplace app, which helps discovery, but your own content remains the main way students find you.
+Mostly through your own channels: YouTube, Instagram, WhatsApp and search. Your own content remains the main way students find you.
 
 **Can I use my PW lectures on my own academy?**
 

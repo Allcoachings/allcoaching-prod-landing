@@ -1,18 +1,18 @@
-# AllCoaching — Your Own Online Academy, from ₹6,999 a Year
+# AllCoaching — Your Own Online Academy in 10 Minutes
 
-> Your own online academy: your website on your domain and your own Android app. Yearly plans from ₹6,999, or monthly with 0% commission. 7-day free trial, no card.
+> Launch your own academy website and Android app in 10 minutes, with no developer. 0% commission on monthly plans, or yearly from ₹6,999. 7-day free trial, no card.
 
 Source: https://allcoaching.in/ · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
 7-day free trial · no card needed
 
-# Your own online academy. Built by you.
+# Your own website and app. Live in 10 minutes.
 
-Your website, your app and UPI payments, in your name. Upload a course today. No developer, no agency.
+Any educator can launch an academy with their own name and logo, and no developer. Sell courses, live classes and tests, with 0% commission on monthly plans.
 
 [Start free trial](https://studio.allcoaching.in/) See how it works
 
-Plans from ₹6,999 a year 500+ educators
+Plans from ₹6,999 a year 500+ educators Google’s Play Store review is separate
 
 **yourname.in** Your domain · Connected
 
@@ -56,7 +56,7 @@ How it works
 
 1. 01 Sign up and set up your studio Add your name, logo and colours in your studio. Your academy website is ready, and you can connect your own domain.
 2. 02 Upload a course. It goes on your website. Videos, PDFs, tests and live classes. Set your price, and the course appears on your academy website with its own page.
-3. 03 Students learn in your app. You get paid. Share the link on WhatsApp or Instagram. Students pay by UPI and learn in your own app, on your website and on the AllCoaching marketplace.
+3. 03 Students learn in your app. You get paid. Share the link on WhatsApp or Instagram. Students pay by UPI and learn in your own app and on your website.
 
 [Start your 7-day free trial](https://studio.allcoaching.in/)
 

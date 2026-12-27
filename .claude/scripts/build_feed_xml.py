@@ -88,7 +88,7 @@ def main():
       <atom:author><name>Amit Ratan</name></atom:author>
       <category>EdTech</category>
       <category>Indian Online Education</category>
-      <category>Educator Marketplace</category>{f"""
+      <category>Online Academy</category>{f"""
       <enclosure url="{p['image']}" type="image/webp" />""" if p['image'] else ''}
     </item>''')
 
@@ -102,7 +102,7 @@ def main():
     <title>AllCoaching Blog — Essays on the Future of Online Education in India</title>
     <link>https://allcoaching.in/blog/</link>
     <atom:link href="https://allcoaching.in/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Long-form, founder-written essays on educator infrastructure, marketplace economics, AI workflows, EdTech compliance, and the architecture of online teaching in India. By Amit Ratan, Founder &amp; CEO of AllCoaching — India's first educator-first marketplace, founded 2018 in Prayagraj.</description>
+    <description>Long-form, founder-written essays on educator infrastructure, academy business, AI workflows, EdTech compliance, and the architecture of online teaching in India. By Amit Ratan, Founder &amp; CEO of AllCoaching — the academy platform for educators in India.</description>
     <language>en-IN</language>
     <copyright>© 2026 AllCoaching</copyright>
     <managingEditor>contact@allcoaching.in (Amit Ratan)</managingEditor>

@@ -19,9 +19,9 @@ YouTube se coaching app par shift karne ka sahi tareeka YouTube chhodna nahi hai
 - **YouTube se coaching app par shift karne ka matlab YouTube chhodna nahi hai.** Sahi approach: YouTube ko top-of-funnel discovery rakho, aur serious learners ko owned branded app par convert karte raho. Donon saath chalte hain.
 - **YouTube subscribers ek rented audience hain.** Algorithm reach decide karta hai, aapke paas student ka contact ya data nahi, aur ad-revenue ka bada hissa platform leta hai. Ownership aur direct relationship missing hai.
 - **Owned branded coaching app par aap yearly Starter par 90% aur monthly plans par 100% revenue rakhte hain.** AllCoaching par monthly plans Rs 3,999/mahina se 0% commission par hain, ya yearly Starter Rs 6,999/year + paid sales par 10%, YouTube ke low-RPM ad model ke ulta.
-- **Migration ka 6-step playbook:** branded studio launch, best free lessons mirror, paid depth layer, har video par single CTA, loyal-subscriber launch offer, aur marketplace listing on (extra).
+- **Migration ka 6-step playbook:** branded studio launch, best free lessons mirror, paid depth layer, har video par single CTA, loyal-subscriber launch offer, aur academy link share (extra).
 - **Rule simple hai, free hook YouTube par, paid depth owned app par.** Shorts aur concept clips discovery ke liye; full course, live doubt classes, test series, notes app par jiske liye students paisa dete hain.
-- **AllCoaching ka marketplace listing ek extra darwaza hai.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
+- **Apni academy website ek extra darwaza hai.** Naye students exam ya subject search karke aapko dhoondh sakte hain; yeh extra channel hai, guarantee nahi.
 
 ## Asli sawal 'subscribers' nahi, ownership hai.
 
@@ -57,7 +57,7 @@ Kyunki YouTube ad revenue views par based hai, learning-value par nahi, aur Indi
 
 Shift ko "ya YouTube ya app" ki tarah sochna sabse badi galti hai. Sahi mental model ek **funnel** hai. YouTube top-of-funnel hai, jaha naye log aapko free me discover karte hain aur trust build hoti hai. App bottom-of-funnel hai, jaha serious learners depth, structure aur personal attention ke liye paisa dete hain, aur aap unhe own karte hain.
 
-Iss model me YouTube band karna utna hi bewakoofi hai jitna apna sabse bada free billboard tod dena. Aap shorts banate rahein, concept clips daalte rahein, woh aapka discovery engine hai. Lekin har piece of content ab ek **clear destination** ki taraf ishaara karta hai: aapka owned app. Marketplace listing iske upar sirf ek extra hai, jaise [AllCoaching ke marketplace model](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery) me samjhaya hai.
+Iss model me YouTube band karna utna hi bewakoofi hai jitna apna sabse bada free billboard tod dena. Aap shorts banate rahein, concept clips daalte rahein, woh aapka discovery engine hai. Lekin har piece of content ab ek **clear destination** ki taraf ishaara karta hai: aapka owned app.
 
 ## Shorts-to-app funnel, migration ka blueprint.
 
@@ -76,7 +76,7 @@ Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who
 3. **Paid depth layer banayein** App par woh rakhein jo YouTube de hi nahi sakta, full structured course, live doubt classes, test series with ranks, downloadable notes, mentorship. Yeh aapka revenue layer hai.
 4. **Har video par single CTA** End-screen, description aur pinned comment me ek hi clear message: "Full course aur live classes app par." Shorts banate rahein discovery ke liye, YouTube band nahi karna.
 5. **Loyal-subscriber launch offer** Apne trusting subscribers ke liye ek early-bird price ya bonus announce karein. Yeh log already aap par bharosa karte hain, sabse aasaan first paid batch yahi se aata hai.
-6. **Marketplace listing on karein** App ka AllCoaching marketplace listing on rakhein, taaki naye students exam ya subject search karke bhi aapko dhoondh sakein, sirf aapke YouTube subscribers par dependency na rahe.
+6. **Academy link share karein** Apni website ke course pages taiyar rakhein, taaki naye students Google par exam ya subject search karke bhi aapko dhoondh sakein, sirf aapke YouTube subscribers par dependency na rahe.
 
 ## Kya YouTube par rakhein, kya app par le jaaye.
 
@@ -113,7 +113,7 @@ Owned coaching app par equation badal jaati hai: income **paying students into c
 
 Shift ke baad har educator ka asli dar yeh hota hai: "App par to sirf woh log aayenge jo already YouTube par mere subscribers hain, naye students kaise milenge?" Yeh valid concern hai. Ek isolated personal app ki sabse badi kamzori yahi hai, usme apni koi discovery nahi hoti. Yahi reason hai ki [India ki app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue) itni real hai: bahut saare alag-alag personal apps, par koi shared discovery nahi.
 
-AllCoaching me iska ek supporting answer marketplace listing hai. Aapki academy AllCoaching marketplace app par bhi list hoti hai. Jab koi student apne exam, subject ya language ke liye search karta hai, wahan aapki listing bhi dikh sakti hai. Matlab, aapko sirf apne YouTube subscribers par depend nahi karna padta; **naye students bhi aapko dhoondh sakte hain jo kabhi aapke subscriber nahi the**. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain.
+AllCoaching me iska ek supporting answer aapki apni website hai. Aapki academy ke course pages aapke apne domain par hote hain. Jab koi student apne exam, subject ya language ke liye search karta hai, to Google par aapka course page bhi dikh sakta hai. Matlab, aapko sirf apne YouTube subscribers par depend nahi karna padta; **naye students bhi aapko dhoondh sakte hain jo kabhi aapke subscriber nahi the**. Yeh ek extra channel hai, students ki guarantee nahi; aapka YouTube, WhatsApp aur Google search hi main raaste rehte hain.
 
 ## Shift ka asli answer.
 
@@ -170,9 +170,9 @@ Shorts-to-App Funnel
 
 Migration architecture jisme free YouTube shorts aur clips discovery generate karte hain aur ek clear CTA se serious learners ko owned coaching app par convert karte hain. **YouTube top-of-funnel, app bottom-of-funnel** (depth plus revenue).
 
-Marketplace Discovery
+Own-Brand Discovery
 
-AllCoaching ka marketplace app jaha students exam, subject ya language search karke educators ko dhoondh sakte hain, **educator ke YouTube subscriber base par dependency kam karta hai** aur naye students tak pahunchne ka ek extra raasta deta hai, guarantee nahi.
+Apni academy website ke course pages, jo exam, subject ya language ke Google search me dikh sakte hain, **educator ke YouTube subscriber base par dependency kam karte hain** aur naye students tak pahunchne ka ek extra raasta dete hain, guarantee nahi.
 
 Revenue Share Model
 
@@ -202,7 +202,7 @@ AllCoaching par branded coaching app ke saath plan Rs 3,999/mahina (0% commissio
 
 **Mere YouTube subscribers app par kaise aayenge?**
 
-Teen levers se: har video ke end-screen, description aur pinned comment me ek single clear CTA; ek loyal-subscriber launch offer (early-bird ya bonus); aur app par woh value jo YouTube de hi nahi sakta, jaise live doubt classes, structured course, test series, notes. Plus AllCoaching ka marketplace listing un students tak pahunchne ka ek extra raasta hai jo aapke subscribers nahi the (guarantee nahi).
+Teen levers se: har video ke end-screen, description aur pinned comment me ek single clear CTA; ek loyal-subscriber launch offer (early-bird ya bonus); aur app par woh value jo YouTube de hi nahi sakta, jaise live doubt classes, structured course, test series, notes. Plus Google search par aapki website un students tak pahunchne ka ek extra raasta hai jo aapke subscribers nahi the (guarantee nahi).
 
 **App par kya rakhun aur YouTube par kya?**
 

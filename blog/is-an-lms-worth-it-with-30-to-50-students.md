@@ -178,7 +178,7 @@ You are not locked to the first pick. You can upgrade at any time and the unexpi
 AllCoaching is not the right fit if you need a permanently free plan, expect the platform to bring you students, need AI-generated questions, need a cash fee ledger with reminders, or run a school that needs ERP. Better to know now than after you pay.
 
 - **You need a free plan.** There is none. There is a 7-day free trial with no card, then paid plans.
-- **You want the platform to find students for you.** Your courses can also be listed on the AllCoaching app, but that is a supporting extra, not a promise of students or income. With 30 students, your next 30 will come from your own teaching and word of mouth. [How to get your first 500 students online](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) is the plan for that.
+- **You want the platform to find students for you.** AllCoaching does not promise students or income. With 30 students, your next 30 will come from your own teaching and word of mouth. [How to get your first 500 students online](https://allcoaching.in/blog/how-to-get-first-500-students-for-coaching-app) is the plan for that.
 - **You need AI question or test generation.** It is not offered.
 - **You mainly need to track cash fees.** Instalment tracking and automatic reminders for cash dues are not on the studio's feature list.
 - **You need school ERP.** Timetable, transport and payroll are not part of the product.
@@ -332,7 +332,7 @@ Paid plans are not refunded, which is why the 7-day free trial comes first. If y
 
 **Will an LMS bring me more students if I only have 30 now?**
 
-No. An LMS runs your academy; it does not fill it. Your courses can also be listed on the AllCoaching app, but that is a supporting extra, not a promise of students or income. New students come from your teaching, referrals and your own marketing.
+No. An LMS runs your academy; it does not fill it. AllCoaching does not promise students or income. New students come from your teaching, referrals and your own marketing.
 
 ## Sources
 

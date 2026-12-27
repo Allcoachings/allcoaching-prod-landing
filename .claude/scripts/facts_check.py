@@ -75,6 +75,8 @@ RULES = [
     ('stat-industry', 'ERROR', r'industry (experience|data) (places|puts|shows|suggests)|over 90% of (indian )?(mock|coaching app)', 'any'),
     ('shared-app', 'ERROR', r'\b(web|browser)\b[^.]{0,10}\b(or|plus|and) (through )?(one |a |the )?(single )?shared (student )?app|one shared student app', 'any'),
     ('free-start', 'ERROR', r'single rupee of investment|you have paid nothing|risks? nothing to begin|provided free by (educator )?platforms|free ho chuka|free-tier (me )?included', 'any'),
+    # Owner, 2026-12-28: no marketplace word about AllCoaching, not even as an extra.
+    ('own-marketplace', 'ERROR', r"(?<![/@.])\ballcoaching(?!\.in)(\W?s)?[^.?!]{0,60}(?<![-/#])\bmarketplace\b(?![-/])|\b(the|your|our|optional) marketplace (listing|discovery)\b|(?<![-/#])\bmarketplace\b(?![-/])[^.?!/]{0,40}\b(?<!/)allcoaching(?!\.in)|marketplace listing (included|\(extra\)|on karein)", 'own_mkt'),
     ('marketplace-promise', 'ERROR', r'marketplace-backed (studio|platform)|studio (that lives )?inside a (student |shared )?marketplace|marketplace[^.]{0,40}\b(brings?|supplies|routes) (you )?(new )?students|marketplace discovery is included', 'any'),
     # --- not found in code, owner decision pending (references/04 UNVERIFIED) ---
     # certificates, random order and student export: owner-confirmed 2026-12-05 (item 11), rules removed.
@@ -129,7 +131,7 @@ def scan(path, allow):
                     continue
                 if not OUR.search(s):
                     continue
-            if mode == 'ours_pos' and NEGR.search(s[max(0, m.start() - 90):m.end() + 40]):
+            if mode in ('ours_pos', 'own_mkt') and NEGR.search(s[max(0, m.start() - 90):m.end() + 40]):
                 continue
             snip = s[max(0, m.start() - 70):m.end() + 50].strip()
             if any((a == path or a == '*') and a_r == rid and a_s in s.lower() for a, a_r, a_s in allow):

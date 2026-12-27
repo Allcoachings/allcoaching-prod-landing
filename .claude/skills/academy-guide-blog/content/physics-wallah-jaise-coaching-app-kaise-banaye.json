@@ -37,7 +37,7 @@
   "<strong>PW ki success ka formula:</strong> strong teaching + ek bada YouTube audience (saalon me bana) + affordability + consistency. App ne us trust ko scale kiya, banaya nahi.",
   "<strong>Bade apps ki tech simple hai:</strong> live streaming infra, test engine, aur app+payments+CRM. Pehle isme crores aur team lagti thi; ab no-code studio me built-in.",
   "<strong>DIY cost vs ₹6,999/saal:</strong> PW-scale platform crores ka kaam hai, aur custom app agency se banwana bhi kaafi mehenga hai; AllCoaching par core stack ₹3,999/mahina (0% commission, 100% educator ko) ya ₹6,999/year (yearly Starter, 10% fee per sale, 90% educator ko) se.",
-  "<strong>Audience ka starting engine — apna content.</strong> PW ke paas Alakh Pandey ka YouTube audience tha; ek naye educator ke liye apna content aur marketplace listing do extra raaste hain, guarantee nahi."
+  "<strong>Audience ka starting engine — apna content.</strong> PW ke paas Alakh Pandey ka YouTube audience tha; ek naye educator ke liye apna content aur apni website do extra raaste hain, guarantee nahi."
  ],
  "sections": [
   {
@@ -68,7 +68,7 @@
    "id": "ch5",
    "h2": "6-step — core stack ek published plan me.",
    "toc": "6-step — core stack ek published plan me",
-   "html": "<p>Bade brands jaisa core feature stack zero se setup karne ka exact sequence, bina coding aur capital ke:</p>\n<figure class=\"v3-fig\">\n<img alt=\"AllCoaching studio new live class form: title, when it streams, and the choice of YouTube, the AllCoaching classroom or Zoom\" decoding=\"async\" height=\"860\" loading=\"lazy\" src=\"/assets/blog/_library/new-live.webp?v=20261224\" width=\"1220\"/>\n<figcaption>Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.</figcaption>\n</figure>\n<ol class=\"v3-steps\" data-total-time=\"P7D\" id=\"howto-steps\"><li><b>Branded studio launch karein (60 sec)</b><span>studio.allcoaching.in par mobile OTP se apna branded studio (web + app) banayein — logo, naam, subject. No coding, plans ₹6,999/saal se. Yeh aapka PW-jaisa app base hai.</span></li><li><b>Recorded course aur notes daalein</b><span>Apne best lessons recorded course ki tarah daalein aur notes/PDF add karein — yahi scalable content layer hai jo ek baar banao, baar baar becho.</span></li><li><b>Live classes on karein</b><span>YouTube Live ya Zoom par unlimited live classes chalayein, ya built-in live classroom ke monthly hours use karein — wahi real-time teaching jo bade apps dete hain, bina alag streaming setup ke.</span></li><li><b>Test series banayein (PYQ + mocks)</b><span>Auto-graded test series aur mocks with ranks add karein — exam-prep apps ka sabse zaroori aur sabse zyada bikne wala product.</span></li><li><b>Payments on karein, 90% aapko</b><span>UPI/card payment enable karein. Students direct enroll aur pay karte hain; monthly plans par 0% commission (100% aapka), yearly Starter par 90% aapka.</span></li><li><b>Marketplace listing on karein (extra)</b><span>AllCoaching marketplace listing on karein taaki students subject/exam search karke bhi aapko dhoondh sakein — ek extra discovery channel, guarantee nahi.</span></li></ol>"
+   "html": "<p>Bade brands jaisa core feature stack zero se setup karne ka exact sequence, bina coding aur capital ke:</p>\n<figure class=\"v3-fig\">\n<img alt=\"AllCoaching studio new live class form: title, when it streams, and the choice of YouTube, the AllCoaching classroom or Zoom\" decoding=\"async\" height=\"860\" loading=\"lazy\" src=\"/assets/blog/_library/new-live.webp?v=20261224\" width=\"1220\"/>\n<figcaption>Scheduling a live class: choose YouTube, the built-in classroom or Zoom, and who can watch.</figcaption>\n</figure>\n<ol class=\"v3-steps\" data-total-time=\"P7D\" id=\"howto-steps\"><li><b>Branded studio launch karein (60 sec)</b><span>studio.allcoaching.in par mobile OTP se apna branded studio (web + app) banayein — logo, naam, subject. No coding, plans ₹6,999/saal se. Yeh aapka PW-jaisa app base hai.</span></li><li><b>Recorded course aur notes daalein</b><span>Apne best lessons recorded course ki tarah daalein aur notes/PDF add karein — yahi scalable content layer hai jo ek baar banao, baar baar becho.</span></li><li><b>Live classes on karein</b><span>YouTube Live ya Zoom par unlimited live classes chalayein, ya built-in live classroom ke monthly hours use karein — wahi real-time teaching jo bade apps dete hain, bina alag streaming setup ke.</span></li><li><b>Test series banayein (PYQ + mocks)</b><span>Auto-graded test series aur mocks with ranks add karein — exam-prep apps ka sabse zaroori aur sabse zyada bikne wala product.</span></li><li><b>Payments on karein, 90% aapko</b><span>UPI/card payment enable karein. Students direct enroll aur pay karte hain; monthly plans par 0% commission (100% aapka), yearly Starter par 90% aapka.</span></li><li><b>Course pages saaf rakhein (extra)Apne course pages par subject/exam saaf likhein </b><span>taaki students search karke bhi aapko dhoondh sakein — ek extra discovery channel, guarantee nahi.</span></li></ol>"
   },
   {
    "id": "ch6",
@@ -86,19 +86,19 @@
    "id": "ch8",
    "h2": "Audience kaise — discovery.",
    "toc": "Audience kaise — discovery",
-   "html": "<p>Maan lijiye aapka PW-jaisa app ban gaya. Ab asli sawal: students PW ki tarah aayenge kaise? PW ke paas Alakh Pandey ka pehle se bana hua bada YouTube audience tha; ek naye educator ke paas woh nahi hota. <strong>Yahi woh jagah hai jaha zyaadatar aspiring educators atak jaate hain — app to ban jaata hai, par khaali rehta hai.</strong></p>\n<p>Audience ke do practical levers hain. <strong>Pehla, apna content:</strong> YouTube/Telegram par free lessons aur shorts se trust aur reach banayein, bilkul jaise PW ne shuru me kiya. <strong>Doosra, extra raasta:</strong> AllCoaching par aapki academy AllCoaching marketplace app par bhi list hoti hai, jaha students subject/exam/bhasha search karke aapko dhoondh sakte hain — yeh extra channel hai, students ki guarantee nahi. Detail ke liye padhein: <a href=\"https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery\">AllCoaching marketplace listing kaise kaam karti hai</a>.</p>"
+   "html": "<p>Maan lijiye aapka PW-jaisa app ban gaya. Ab asli sawal: students PW ki tarah aayenge kaise? PW ke paas Alakh Pandey ka pehle se bana hua bada YouTube audience tha; ek naye educator ke paas woh nahi hota. <strong>Yahi woh jagah hai jaha zyaadatar aspiring educators atak jaate hain — app to ban jaata hai, par khaali rehta hai.</strong></p>\n<p>Audience ke do practical levers hain. <strong>Pehla, apna content:</strong> YouTube/Telegram par free lessons aur shorts se trust aur reach banayein, bilkul jaise PW ne shuru me kiya. <strong>Doosra, extra raasta:</strong> aapki academy ke apne course pages, jaha subject/exam/bhasha saaf likhi ho, taaki students search karke aapko dhoondh sakein — yeh extra channel hai, students ki guarantee nahi. </p>"
   },
   {
    "id": "conclusion",
    "h2": "Asli answer.",
    "toc": "Asli answer",
-   "html": "<p>To \"PhysicsWallah jaise coaching app kaise banaye\" ka honest jawab: <strong>PW jaisa app ka core tech aaj ek annual plan me, bina coding ke, ek din me ban jaata hai — woh ab koi rukavat nahi.</strong> Asli kaam tech ke baad shuru hota hai: PW jaisi clear teaching, aur PW jaisa trust apne niche me banana, jo saalon ki consistency se aata hai. App us journey ka amplifier hai, foundation nahi. Aur audience shuru karne ke liye, jab aapke paas Alakh Pandey jaisa YouTube following na ho, YouTube shorts, WhatsApp groups aur referrals aapka starting engine hain; marketplace listing sirf extra hai.</p>\n<p>Aapko crores ya tech team ka intezaar nahi karna. Mobile lijiye, studio.allcoaching.in par jaayein, kuch clicks me aapka branded studio set ho jaayega — phir asli kaam, teaching aur audience, aaj se shuru karein.</p>\n<div class=\"v3-cta\">\n<p class=\"t\">Build your own academy. <em>Try it free for 7 days.</em></p>\n<p class=\"s\">Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).</p>\n<div class=\"row\"><a class=\"v3-btn\" href=\"https://studio.allcoaching.in/\">Start free trial</a><a class=\"v3-btn ghost\" href=\"/pricing\">See plans</a></div>\n<small>No card needed · Cancel anytime in the trial · Export your data any time</small>\n</div>"
+   "html": "<p>To \"PhysicsWallah jaise coaching app kaise banaye\" ka honest jawab: <strong>PW jaisa app ka core tech aaj ek annual plan me, bina coding ke, ek din me ban jaata hai — woh ab koi rukavat nahi.</strong> Asli kaam tech ke baad shuru hota hai: PW jaisi clear teaching, aur PW jaisa trust apne niche me banana, jo saalon ki consistency se aata hai. App us journey ka amplifier hai, foundation nahi. Aur audience shuru karne ke liye, jab aapke paas Alakh Pandey jaisa YouTube following na ho, YouTube shorts, WhatsApp groups aur referrals aapka starting engine hain.</p>\n<p>Aapko crores ya tech team ka intezaar nahi karna. Mobile lijiye, studio.allcoaching.in par jaayein, kuch clicks me aapka branded studio set ho jaayega — phir asli kaam, teaching aur audience, aaj se shuru karein.</p>\n<div class=\"v3-cta\">\n<p class=\"t\">Build your own academy. <em>Try it free for 7 days.</em></p>\n<p class=\"s\">Website on your own domain, your own Android app, unlimited live classes and UPI checkout on every plan. Yearly plans from ₹6,999 plus a small fee per sale, or monthly from ₹3,999 a month at 0% commission (excl. GST).</p>\n<div class=\"row\"><a class=\"v3-btn\" href=\"https://studio.allcoaching.in/\">Start free trial</a><a class=\"v3-btn ghost\" href=\"/pricing\">See plans</a></div>\n<small>No card needed · Cancel anytime in the trial · Export your data any time</small>\n</div>"
   }
  ],
  "faq": [
   [
    "PhysicsWallah jaise coaching app kaise banaye?",
-   "PW jaise app ka core technology stack — branded app, live classes, recorded courses, test series, payments — aaj ek individual educator ko AllCoaching par ₹3,999/mahina (0% commission) ya ₹6,999/year (yearly Starter + 10%) ke plan me milta hai, bina coding ke. Studio kuch clicks me set hota hai. Par yaad rakhein, PW jaisa app banana aur PW jaisa brand banana do alag cheezein hain : tech ab aasaan hai, asli mehnat audience aur trust banane me hai — jiske liye marketplace listing ek extra channel ho sakti hai."
+   "PW jaise app ka core technology stack — branded app, live classes, recorded courses, test series, payments — aaj ek individual educator ko AllCoaching par ₹3,999/mahina (0% commission) ya ₹6,999/year (yearly Starter + 10%) ke plan me milta hai, bina coding ke. Studio kuch clicks me set hota hai. Par yaad rakhein, PW jaisa app banana aur PW jaisa brand banana do alag cheezein hain : tech ab aasaan hai, asli mehnat audience aur trust banane me hai — jiske liye aapka apna course page ek extra channel ho sakta hai."
   ],
   [
    "Kya ek akela educator PhysicsWallah jaisa app bana sakta hai?",
@@ -122,7 +122,7 @@
   ],
   [
    "App to ban jayega, par students PW ki tarah kaise aayenge?",
-   "Yahi asli sawal hai. PW ke paas Alakh Pandey ka bada YouTube audience tha; ek naye educator ke paas woh nahi hota. Isliye discovery ke do levers — apna content (YouTube/Telegram par free lessons) aur AllCoaching marketplace listing, jaha students subject/exam search karke aapko dhoondh sakte hain (guarantee nahi). App students nahi laata; teaching plus discovery laata hai ."
+   "Yahi asli sawal hai. PW ke paas Alakh Pandey ka bada YouTube audience tha; ek naye educator ke paas woh nahi hota. Isliye discovery ke do levers — apna content (YouTube/Telegram par free lessons) aur apne course pages, jinhe students subject/exam search karke dhoondh sakte hain (guarantee nahi). App students nahi laata; teaching plus discovery laata hai ."
   ],
   [
    "PhysicsWallah jaisa app banane me kitna time lagta hai?",
@@ -177,8 +177,8 @@
   ],
   [
    "marketplace-discovery",
-   "Marketplace Discovery",
-   "AllCoaching ka marketplace app jaha students subject/exam/bhasha search karke educators ko dhoondh sakte hain — <strong>ek extra raasta, par naye educator ke liye audience banana phir bhi apne content se hota hai</strong>."
+   "Own-Brand Discovery",
+   "Aapke apne course pages aur app — <strong>par naye educator ke liye audience banana phir bhi apne content se hota hai</strong>."
   ],
   [
    "revenue-share",
@@ -270,8 +270,8 @@
     "UPI/card payment enable karein. Students direct enroll aur pay karte hain; educator 90% rakhta hai."
    ],
    [
-    "Marketplace listing on karein (extra)",
-    "AllCoaching marketplace listing on karein taaki students subject/exam search karke bhi aapko dhoondh sakein — ek extra discovery channel, guarantee nahi."
+    "Course page publish karein",
+    "Apne course pages par subject/exam saaf likhein taaki students search karke bhi aapko dhoondh sakein — ek extra discovery channel, guarantee nahi."
    ]
   ]
  },

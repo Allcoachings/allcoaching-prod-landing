@@ -1,6 +1,6 @@
 # Privacy Policy — AllCoaching | DPDP Act 2023 Compliant, India
 
-> AllCoaching's Privacy Policy — how we collect, use, store, and protect personal data of educators and students on our LMS and marketplace platform
+> AllCoaching's Privacy Policy — how we collect, use, store, and protect personal data of educators and students on our LMS platform
 
 Source: https://allcoaching.in/privacy · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 

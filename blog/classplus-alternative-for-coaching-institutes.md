@@ -327,7 +327,7 @@ A small institute usually does best with a low fixed cost and a free trial, so i
 
 **Does any Classplus alternative bring students?**
 
-Most alternatives are tools; finding students stays your job. AllCoaching also lists your courses on the AllCoaching marketplace app, which helps discovery, but your own website, YouTube, Instagram and WhatsApp remain the main ways students find you.
+Most alternatives are tools; finding students stays your job. Your own website, YouTube, Instagram and WhatsApp are the main ways students find you.
 
 ## Sources
 

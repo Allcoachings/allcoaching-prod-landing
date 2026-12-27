@@ -91,7 +91,7 @@ The difference is concrete when you line the two up:
 | Exam-pattern scoring | ✕ | ✓ | Negative marking, timer, attempt limits |
 | Anti-cheat delivery | ✕ | ✓ | Screen lock in the app |
 | Results and leaderboard | ✕ | ✓ | Rank, percentile and solutions per attempt |
-| Student discovery | ✕ | Marketplace listing (extra) | One more place to be found, not a guarantee |
+| Student discovery | ✕ | Your own website | One more place to be found, not a guarantee |
 
 On AllCoaching, the reviewed questions go into a test portal, not a standalone toy. The portal **auto-grades with instant scores and ranks, applies exam-pattern scoring with negative marking, schedules timed attempts, runs on mobile, and shows analytics**. That is the difference between handing a student a PDF of questions and giving them a measured rehearsal of the real exam. The broader case for selling that practice material is in the [best platform for selling PDF notes and test series](https://allcoaching.in/blog/best-platform-for-selling-pdf-notes-and-test-series).
 
@@ -105,7 +105,7 @@ What is emerging — and should be described as emerging, not sold as shipped �
 
 An exam-pattern scoring engine, all-India ranking and results reports used to be software for large institutes. Now an individual educator can use the whole stack without building it.
 
-That is the model on AllCoaching: **the full test portal is included in every plan — no setup fee, no per-test charge** — with 0% commission on every monthly plan (from ₹3,999 a month, keep 100%) or a 10%, 7.5% or 5% fee per sale on the yearly plans. The plan price is the cost; there is no extra charge per mock you run. And because tooling alone does not bring students, the same platform adds **a marketplace listing as an extra, where aspirants can browse test series by exam and subject** — but the hours saved on authoring are best spent on getting found through your own channels, as explained in [where the AllCoaching marketplace listing fits](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery). For the wider pricing logic, see the [best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
+That is the model on AllCoaching: **the full test portal is included in every plan — no setup fee, no per-test charge** — with 0% commission on every monthly plan (from ₹3,999 a month, keep 100%) or a 10%, 7.5% or 5% fee per sale on the yearly plans. The plan price is the cost; there is no extra charge per mock you run. And because tooling alone does not bring students, the hours saved on authoring are best spent on getting found through your own channels. For the wider pricing logic, see the [best zero-commission teaching platform in India](https://allcoaching.in/blog/best-zero-commission-teaching-platform-india).
 
 **All-India** Rank and percentile on every test, with auto-grading
 
@@ -216,7 +216,7 @@ Yes. A mock is only useful if it mirrors the real exam's rules, so the portal su
 
 **How do students discover my AI-generated test series?**
 
-Generating great mocks is only half the problem; students still have to find them. AllCoaching's marketplace lists your test series in the AllCoaching student app, where aspirants browse by exam and subject, as an extra to your own marketing rather than a replacement for it. The time AI saves on authoring is best spent on the harder problem of getting found, through YouTube, Telegram and WhatsApp.
+Generating great mocks is only half the problem; students still have to find them. AllCoaching sells your test series through your own website and app, and your own marketing brings the aspirants. The time AI saves on authoring is best spent on the harder problem of getting found, through YouTube, Telegram and WhatsApp.
 
 ## Sources
 

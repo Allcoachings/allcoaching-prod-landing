@@ -21,7 +21,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 - **Students need a graded music exam certificate.** An AllCoaching certificate is your academy's completion proof, not a Trinity, ABRSM, government or university qualification.
 - **You want to judge each student's playing before certifying.** The certificate follows course completion, so build your practical check into the course, for example a final test or a live review before the last lesson.
 - **You teach only live one-to-one lessons.** Certificates here follow a course; for pure one-to-one teaching a calendar and UPI may be all you need.
-- **You expect a marketplace to find students for you.** Students come through your own Instagram, YouTube and referrals; the marketplace listing is only an extra channel.
+- **You expect a marketplace to find students for you.** Students come through your own Instagram, YouTube and referrals.
 
 Progress module by module, and the certificate issued on completion with your academy's name and a unique ID. Illustrative sample.
 

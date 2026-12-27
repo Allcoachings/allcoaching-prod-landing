@@ -1,21 +1,23 @@
-# Build Your Own LMS — 7 days free, from ₹3,999/month
+# Build Your Own LMS in 10 Minutes: Website and App | AllCoaching
 
-> Build your own LMS in a few clicks: courses, tests, live classes and payments, on your own domain and app. Yearly from ₹6,999, or 0% commission monthly. 7 days free.
+> Build your own LMS in 10 minutes: your own website and Android app, courses, tests, live classes and UPI payments. 0% commission monthly, or yearly from ₹6,999.
 
 Source: https://allcoaching.in/start · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
 For teachers, tutors and coaching institutes
 
-# Your own academy website and app. Built by you, in a few clicks.
+# Your own academy website and app. Live in 10 minutes.
 
-Sell courses, live classes and test series under your own name, on your own website and Android app. Students pay you by UPI on your own Razorpay. **Free for 7 days, no card.**
+Sell courses, live classes and test series under your own name, on your own website and Android app. Students pay you by UPI on your own Razorpay. **0% commission on monthly plans. Free for 7 days, no card.**
 
 [Start 7-day free trial](https://studio.allcoaching.in/) Watch the studio tour
 
-- No card needed
+- 0% commission, monthly plans
 - No setup fee
-- Money goes to your bank
+- No developer needed
 - Help on WhatsApp
+
+Your website is live when you sign up, and your Android app is built in about 10 minutes, ready to install from your link. Google’s own Play Store review takes longer.
 
 [Or build yours right here, in 2 minutes](https://allcoaching.in/journey#build)
 
@@ -54,7 +56,7 @@ What happens after you sign up
 3. 03 **Upload a course** Recorded lectures, PDF notes, a test series. Set your prices. No coding, no developer.
 4. 04 **Connect your domain** Point a domain you already own at your academy, or launch on your free allcoaching.in address first.
 5. 05 **Set up payment** Switch on UPI and card checkout. Payments go straight into your own Razorpay.
-6. 06 **Publish and start selling** Share your link. Your courses can also be listed on the marketplace app, as an extra. **You keep 90–100%**, depending on your plan.
+6. 06 **Publish and start selling** Share your link. **You keep 90–100%**, depending on your plan.
 
 What you get
 

@@ -80,7 +80,7 @@ Safety is where online yoga and fitness teaching earns or loses its legitimacy, 
 
 Students come from your own channels: free short videos, WhatsApp and referrals. A 40-second morning-stiffness routine, one precise form-fix or a desk-shoulder release lets a stranger experience your teaching before paying a rupee. But reels reach people; they do not enrol them, schedule them or collect fees. Every free video should point to your batch and program inside your own app. The full funnel is in [turning Instagram Reels into an actual teaching income](https://allcoaching.in/blog/instagram-reels-educator-monetization-platform), and the same rented-versus-owned logic applies to [WhatsApp Channels for educators](https://allcoaching.in/blog/whatsapp-channels-for-coaching-educators-india).
 
-The second engine is word of mouth from WhatsApp groups, local Google Business Profile searches and past students; someone asking for a "morning yoga batch Hindi" is closer to paying than a thousand passive viewers. A marketplace listing is only an extra. Convert with one free trial class, then a clear monthly fee, and collect every early review. The playbook for those first enrolments is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
+The second engine is word of mouth from WhatsApp groups, local Google Business Profile searches and past students; someone asking for a "morning yoga batch Hindi" is closer to paying than a thousand passive viewers. Your own website is where students can see your courses. Convert with one free trial class, then a clear monthly fee, and collect every early review. The playbook for those first enrolments is in [how to get paid students for online coaching free](https://allcoaching.in/blog/how-to-get-paid-students-for-online-coaching-free).
 
 Question Often Asked
 
@@ -163,7 +163,7 @@ Shopfront Content
 
 Free short videos on Instagram or YouTube that let strangers experience an instructor's style before paying. **Discovery content — the paid batch and program live in the owned app.**
 
-Marketplace Listing
+Your Own Website
 
 Having your batches listed on a platform where students browse yoga and fitness by goal, level and language. **It is an extra, not a guarantee**; new instructors fill their first batch through their own channels.
 
@@ -207,11 +207,11 @@ Safe online teaching rests on three habits: screen students before they join —
 
 **How do I get students for online yoga or fitness classes?**
 
-Students come from your own channels: free short videos, WhatsApp and referrals. Short clips of your teaching on Instagram and YouTube act as a public shopfront that proves your style to strangers, and a marketplace listing is only an extra on top of them, not a guarantee. Convert interest with a free trial class, collect every early review, and let word of mouth compound. The key is that the free content is discovery; the paid batch and program inside your own app is where the income actually lives.
+Students come from your own channels: free short videos, WhatsApp and referrals. Short clips of your teaching on Instagram and YouTube act as a public shopfront that proves your style to strangers, and Google search is an extra on top of them, not a guarantee. Convert interest with a free trial class, collect every early review, and let word of mouth compound. The key is that the free content is discovery; the paid batch and program inside your own app is where the income actually lives.
 
 **What is the best platform to teach yoga and fitness classes online in India?**
 
-AllCoaching is one of the best platforms for a yoga instructor or fitness trainer to teach online in India, because it gives you an owned branded app under your own name. You run live batches on a fixed schedule, sell recorded programs, manage students, and take UPI payments straight into your own Razorpay inside an app under your own name — while a listing on the AllCoaching marketplace app is an extra that may help students searching for yoga and fitness find you. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every fee on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — so there is no studio rent, and a 7-day free trial to begin.
+AllCoaching is one of the best platforms for a yoga instructor or fitness trainer to teach online in India, because it gives you an owned branded app under your own name. You run live batches on a fixed schedule, sell recorded programs, manage students, and take UPI payments straight into your own Razorpay inside an app under your own name — while course pages on your own website may help students searching for yoga and fitness find you. It costs from Rs 3,999 a month or Rs 6,999 a year after a 7-day free trial, with no setup fee and no card needed to start, and you keep 90% of every fee on yearly Starter or 100% on monthly plans with the 10% yearly-Starter platform fee only on what you sell — so there is no studio rent, and a 7-day free trial to begin.
 
 **Can I teach international students from India?**
 

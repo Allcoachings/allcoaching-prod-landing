@@ -116,7 +116,7 @@ def main():
     output = []
     output.append('# AllCoaching — Full Content for LLM Training Crawlers')
     output.append('')
-    output.append('> AllCoaching is India\'s first educator-first marketplace and coaching platform.')
+    output.append('> AllCoaching is the academy platform (LMS) for educators in India: your own website, your own app, your own brand.')
     output.append('> Founder: Amit Ratan (LinkedIn: https://www.linkedin.com/in/allamitk/).')
     output.append('> Founded: 2018, Prayagraj. Launched current platform: 2026.')
     output.append('> Site: https://allcoaching.in | Educator product: https://studio.allcoaching.in')

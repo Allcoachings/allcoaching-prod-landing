@@ -33,7 +33,7 @@
   "<strong>Future-ready means ownership and fit:</strong> your own brand, domain, app and exportable data, on the phones your students use.",
   "<strong>Twelve features are worth checking</strong> — from your own app and payments to AI tools and analytics — but they are not equally mature.",
   "<strong>Ask every vendor to show, not tell:</strong> run one course, one live class and one payment in a trial before you decide.",
-  "<strong>AllCoaching today:</strong> own website and Android app on every plan (iOS on Growth and Pro, after 30 days), courses, tests, live classes on YouTube Live or Zoom plus a built-in live classroom, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, and a marketplace listing.",
+  "<strong>AllCoaching today:</strong> own website and Android app on every plan (iOS on Growth and Pro, after 30 days), courses, tests, live classes on YouTube Live or Zoom plus a built-in live classroom, DRM and watermarking, and plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager.",
   "<strong>Pricing:</strong> 7-day free trial, then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).",
   "<strong>Discovery helps but is not guaranteed</strong> — your own content and channels still bring most students."
  ],
@@ -48,19 +48,19 @@
    "id": "ch2",
    "h2": "The twelve features — what to check, and how mature each is.",
    "toc": "The twelve features to check",
-   "html": "<p>Use this list in any trial. \"Mature\" means most serious platforms offer it in 2026; \"early\" means results vary and a demo on your own content matters.</p>\n      {{fig:_library/integrations|AllCoaching studio integrations page: connected tools such as YouTube, Zoom and a custom domain, and others to connect|Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.}}\n      <div class=\"v3-table\"><table><thead><tr><th>Feature</th><th>Maturity</th><th>What to check</th><th></th></tr></thead><tbody><tr><td>1. Own website and domain</td><td>Mature</td><td>Your academy on your own domain, with a free subdomain to start.</td><td></td></tr><tr><td>2. Own Android and iOS app</td><td>Mature</td><td>Published on your own developer accounts, not the vendor’s.</td><td></td></tr><tr><td>3. UPI and card checkout with automatic access</td><td>Mature</td><td>Payment and course access in one step; payments going straight into your own Razorpay.</td><td></td></tr><tr><td>4. Live classes</td><td>Mature</td><td>On YouTube Live or Zoom, or a built-in live classroom; check hours and recording.</td><td></td></tr><tr><td>5. Tests and test series</td><td>Mature</td><td>Exam patterns, negative marking, results students can see.</td><td></td></tr><tr><td>6. Content protection</td><td>Mature</td><td>DRM and watermarking for uploaded video; no forwardable links.</td><td></td></tr><tr><td>7. Hindi, Hinglish and regional content</td><td>Mature</td><td>Text and video in your language render correctly on a phone.</td><td></td></tr><tr><td>8. WhatsApp and analytics plugins</td><td>Mature</td><td>WhatsApp, Google Analytics, Meta Pixel and Tag Manager connect without code.</td><td></td></tr><tr><td>9. Data export</td><td>Mature</td><td>Students and payments exportable; ask what happens if you stop.</td><td></td></tr><tr><td>10. Discovery or marketplace listing</td><td>Varies</td><td>A place where students can find you; never a guarantee of students.</td><td></td></tr><tr><td>11. AI drafting tools (questions, notes)</td><td>Early</td><td>Useful with a human review step; check whether the vendor offers them or you use your own AI tool.</td><td></td></tr><tr><td>12. Predictive analytics and AI tutoring</td><td>Early</td><td>Promising but uneven; ask for a live demo on your own content.</td><td></td></tr></tbody></table></div>"
+   "html": "<p>Use this list in any trial. \"Mature\" means most serious platforms offer it in 2026; \"early\" means results vary and a demo on your own content matters.</p>\n      {{fig:_library/integrations|AllCoaching studio integrations page: connected tools such as YouTube, Zoom and a custom domain, and others to connect|Integrations: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager and more.}}\n      <div class=\"v3-table\"><table><thead><tr><th>Feature</th><th>Maturity</th><th>What to check</th><th></th></tr></thead><tbody><tr><td>1. Own website and domain</td><td>Mature</td><td>Your academy on your own domain, with a free subdomain to start.</td><td></td></tr><tr><td>2. Own Android and iOS app</td><td>Mature</td><td>Published on your own developer accounts, not the vendor’s.</td><td></td></tr><tr><td>3. UPI and card checkout with automatic access</td><td>Mature</td><td>Payment and course access in one step; payments going straight into your own Razorpay.</td><td></td></tr><tr><td>4. Live classes</td><td>Mature</td><td>On YouTube Live or Zoom, or a built-in live classroom; check hours and recording.</td><td></td></tr><tr><td>5. Tests and test series</td><td>Mature</td><td>Exam patterns, negative marking, results students can see.</td><td></td></tr><tr><td>6. Content protection</td><td>Mature</td><td>DRM and watermarking for uploaded video; no forwardable links.</td><td></td></tr><tr><td>7. Hindi, Hinglish and regional content</td><td>Mature</td><td>Text and video in your language render correctly on a phone.</td><td></td></tr><tr><td>8. WhatsApp and analytics plugins</td><td>Mature</td><td>WhatsApp, Google Analytics, Meta Pixel and Tag Manager connect without code.</td><td></td></tr><tr><td>9. Data export</td><td>Mature</td><td>Students and payments exportable; ask what happens if you stop.</td><td></td></tr><tr><td>10. Own-brand discovery</td><td>Varies</td><td>A place where students can find you; never a guarantee of students.</td><td></td></tr><tr><td>11. AI drafting tools (questions, notes)</td><td>Early</td><td>Useful with a human review step; check whether the vendor offers them or you use your own AI tool.</td><td></td></tr><tr><td>12. Predictive analytics and AI tutoring</td><td>Early</td><td>Promising but uneven; ask for a live demo on your own content.</td><td></td></tr></tbody></table></div>"
   },
   {
    "id": "ch3",
    "h2": "What AllCoaching offers — today, stated plainly.",
    "toc": "What AllCoaching offers today",
-   "html": "<p>AllCoaching is an LMS you build yourself, like Shopify for coaching. On every plan:</p>\n      <ul>\n<li>Website on your own domain (free .allcoaching.in address to start) and your own Android app; iOS app on Growth and Pro, after 30 days — on your own Google Play and App Store accounts.</li>\n<li>Unlimited courses, tests and students; PDF notes; unlimited YouTube video in a branded player; uploaded video with plan storage and streaming (512 GB to 3 TB).</li>\n<li>Unlimited live classes on YouTube Live or Zoom, plus a built-in live classroom with monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly).</li>\n<li>DRM and watermarking; coupons and lead forms; page builder and blog.</li>\n<li>Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager, Play Console and App Store Connect.</li>\n<li>UPI and card checkout with payments straight into your own Razorpay; a listing on the AllCoaching marketplace app.</li>\n</ul>\n      <p>Pricing: 7-day free trial (no card), then monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale; GST extra. For anything not on this list — such as specific AI tools — ask us and test it in the trial before relying on it.</p>"
+   "html": "<p>AllCoaching is an LMS you build yourself, like Shopify for coaching. On every plan:</p>\n      <ul>\n<li>Website on your own domain (free .allcoaching.in address to start) and your own Android app; iOS app on Growth and Pro, after 30 days — on your own Google Play and App Store accounts.</li>\n<li>Unlimited courses, tests and students; PDF notes; unlimited YouTube video in a branded player; uploaded video with plan storage and streaming (512 GB to 3 TB).</li>\n<li>Unlimited live classes on YouTube Live or Zoom, plus a built-in live classroom with monthly hours (20, 50 or 90 on monthly plans; 5, 10 or 15 on yearly).</li>\n<li>DRM and watermarking; coupons and lead forms; page builder and blog.</li>\n<li>Plugins: YouTube, Zoom, WhatsApp, Google Analytics, Meta Pixel, Tag Manager, Play Console and App Store Connect.</li>\n<li>UPI and card checkout with payments straight into your own Razorpay.</li>\n</ul>\n      <p>Pricing: 7-day free trial (no card), then monthly Starter ₹3,999, Growth ₹5,999 or Pro ₹7,999 at 0% commission, or yearly Starter ₹6,999 + 10%, Growth ₹12,999 + 7.5% or Pro ₹24,999 + 5% per sale; GST extra. For anything not on this list — such as specific AI tools — ask us and test it in the trial before relying on it.</p>"
   },
   {
    "id": "ch4",
    "h2": "Discovery — useful, but not a promise.",
    "toc": "Discovery — useful, but not a promise",
-   "html": "<p>Discovery is the feature that can bring new students, which is why vendors talk about it most. Be precise about what it is: a place where students can search and find you. On AllCoaching every plan includes a listing on the AllCoaching marketplace app, where students can search by subject, exam and language.</p>\n      <p>What it cannot do is guarantee students. Your own content (YouTube, Instagram), your WhatsApp groups, Google search on your own domain and your existing students remain the main channels. Treat a marketplace listing as one more door.</p>"
+   "html": "<p>Discovery is the feature that can bring new students, which is why vendors talk about it most. Be precise about what it is: a place where students can search and find you. On AllCoaching every plan includes course pages with SEO on your own domain.</p>\n      <p>What it cannot do is guarantee students. Your own content (YouTube, Instagram), your WhatsApp groups, Google search on your own domain and your existing students remain the main channels. Treat search as one more door.</p>"
   },
   {
    "id": "ch5",
@@ -104,14 +104,14 @@
   ],
   [
    "What does AllCoaching offer today?",
-   "Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, UPI and card checkout with payments straight into your own Razorpay, and a listing on the AllCoaching marketplace app."
+   "Your own website and domain, your own Android app (iOS on Growth and Pro, after 30 days), unlimited courses, tests and students, live classes on YouTube Live or Zoom plus a built-in live classroom with monthly hours, DRM and watermarking, plugins such as WhatsApp, Google Analytics, Meta Pixel and Tag Manager, and UPI and card checkout with payments straight into your own Razorpay."
   ],
   [
    "How much does AllCoaching cost?",
    "Every plan starts with a 7-day free trial, no card needed. Then monthly plans are ₹3,999, ₹5,999 or ₹7,999 at 0% commission, or yearly plans are ₹6,999 + 10%, ₹12,999 + 7.5% or ₹24,999 + 5% per sale. Prices exclude GST; there is no setup fee."
   ],
   [
-   "Does a marketplace listing guarantee students?",
+   "Do course pages with SEO guarantee students?",
    "No. It is a place where students can find you, and it helps most when your niche is specific. Your own content and channels still bring most students."
   ],
   [
@@ -131,8 +131,8 @@
   ],
   [
    "marketplace-discovery",
-   "Marketplace listing",
-   "A place where students can search and find educators; on AllCoaching, a listing on the AllCoaching marketplace app on every plan. An extra channel, not a guarantee."
+   "Course pages with SEO",
+   "A page where students can find your course; on AllCoaching, course pages with SEO on your own domain on every plan. An extra channel, not a guarantee."
   ],
   [
    "drm",
@@ -242,7 +242,7 @@
      {
       "@type": "ListItem",
       "position": 10,
-      "name": "Discovery or marketplace listing",
+      "name": "Own-brand discovery",
       "description": "Varies: A place where students can find you; never a guarantee of students."
      },
      {

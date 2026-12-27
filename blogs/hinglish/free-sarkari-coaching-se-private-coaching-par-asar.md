@@ -130,7 +130,7 @@ Students on a course: progress, live classes attended, last active and amount pa
 
 Yahin par bahut si acchi niyat wali salah educators ke kaam nahi aati. "Quality sudhariye" kehna us insaan ke liye bekaar hai jiski quality kabhi problem thi hi nahi — aur kai teachers ke liye quality problem hoti hi nahi. Wo acche hote hain par anjaan. Kai ne ek personal app par paisa kharch kiya jo ek jazeere jaisa ban gaya: bana hua, branded, par students ke liye dhoondhna mushkil. **App kabhi missing piece thi hi nahi. Uske bahar ki sadak thi** — wahi kharaabi jo [apna coaching app kaise banayein](https://allcoaching.in/blogs/hinglish/apna-coaching-app-kaise-banaye-free) wale guide mein khuli hai.
 
-Discovery ek din me hal nahi hoti: regular free content, referrals, community aur marketplaces — sab milkar kaam karte hain. [AllCoaching](https://studio.allcoaching.in/) par educator apni academy khud banata hai — apna branded website aur app, apne domain par — aur uske courses AllCoaching marketplace app par bhi list ho sakte hain, ek extra channel ki tarah; yeh students ki guarantee nahi hai. Pricing: **7 din ka free trial (card nahi), phir monthly ₹3,999 se 0% commission (100% aapka) ya yearly ₹6,999 + 10% per sale; GST alag, setup fee nahi**.
+Discovery ek din me hal nahi hoti: regular free content, referrals aur community — sab milkar kaam karte hain. [AllCoaching](https://studio.allcoaching.in/) par educator apni academy khud banata hai — apna branded website aur app, apne domain par. Pricing: **7 din ka free trial (card nahi), phir monthly ₹3,999 se 0% commission (100% aapka) ya yearly ₹6,999 + 10% per sale; GST alag, setup fee nahi**.
 
 Seema saaf-saaf kehna zaroori hai: AllCoaching un educators ke liye infrastructure hai jo apni padhai ke paise lete hain, aur ek public free initiative un students ke liye hai jo paise nahi de sakte. **Ye alag zaroortein hain aur hum sarkar ke bataye maqsad se compete nahi kar rahe.** Educator ke liye kaam ki baat isse chhoti aur zyada vyavaharik hai — aise bazaar mein jahan content bahut hai aur free hai, kami sirf teen cheezon ki hai: bharosa, dhyan aur dikhna — aur in mein se sirf aakhri cheez me koi platform madad kar sakta hai.
 
@@ -197,13 +197,13 @@ Wo prakriya jismein product har provider ke paas ek jaisa ho jata hai aur sirf p
 
 Discovery
 
-Wo tareeka jisse ek student jo aapko pehle se nahi jaanta, aap tak pahunchta hai. Yeh search, referral ya marketplace se aati hai, aur **zyadatar kaabil independent educators ki asli rukawat yehi hai** — padhane ki quality nahi, jo unke paas already hoti hai.
+Wo tareeka jisse ek student jo aapko pehle se nahi jaanta, aap tak pahunchta hai. Yeh search ya referral se aati hai, aur **zyadatar kaabil independent educators ki asli rukawat yehi hai** — padhane ki quality nahi, jo unke paas already hoti hai.
 
 SWAYAM
 
 Bharat sarkar ka online platform jismein school se lekar higher education tak ke free courses hain. Yeh un kayi purani free sarkari peshkash mein se ek hai, DIKSHA aur NCERT material ke saath, **jinka hona batata hai ki sirf free supply se paid coaching khatam nahi hoti**.
 
-Educator Marketplace
+Academy Platform
 
 Ek saanjha platform jahan bahut saare independent educators alag-alag students ko dikhte hain, na ki ek institution jo teachers ko naukri deta hai ya ek akela personal app jispar koi student aata hi nahi. Iski khaas baat yeh hai ki **student demand sab educators par milkar badhti hai**.
 
@@ -247,7 +247,7 @@ Audit kijiye ki aapki offering mein kitni information hai aur kitni accountabili
 
 **Kya AllCoaching sarkar ki free coaching se compete karta hai?**
 
-Nahi, aur aisa kehna galat hoga. AllCoaching un independent educators ke liye infrastructure hai jo apni padhai ke paise lete hain — apni branded academy aur marketplace listing; 7 din ke free trial ke baad monthly ₹3,999 se 0% commission ya yearly ₹6,999 + 10% per sale (GST alag). Ek public free-coaching initiative un students ke liye hai jo paise nahi de sakte, jo ek alag zaroorat hai. Dono saath reh sakte hain, aur itihaas batata hai ki online seekhne wale logon ki tadaad badhne se paid market ghata nahi, badha hai.
+Nahi, aur aisa kehna galat hoga. AllCoaching un independent educators ke liye infrastructure hai jo apni padhai ke paise lete hain — apni branded academy; 7 din ke free trial ke baad monthly ₹3,999 se 0% commission ya yearly ₹6,999 + 10% per sale (GST alag). Ek public free-coaching initiative un students ke liye hai jo paise nahi de sakte, jo ek alag zaroorat hai. Dono saath reh sakte hain, aur itihaas batata hai ki online seekhne wale logon ki tadaad badhne se paid market ghata nahi, badha hai.
 
 **Kya yeh article sarkari scheme ka official description hai?**
 

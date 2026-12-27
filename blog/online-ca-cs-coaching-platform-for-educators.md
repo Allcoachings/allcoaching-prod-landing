@@ -64,7 +64,7 @@ There are three routes. **YouTube** gives reach but no paid structure, no access
 
 Your own Android app: the studio builds it, and you publish it on your own Google Play Console account.
 
-For a CA, CS or Commerce educator, students search by paper and subject — someone types "CA Inter Costing online" or "CS Executive law classes" — so free YouTube lectures and course pages built around those exact queries are how you get found, and a marketplace listing is only an extra. Where that listing fits is in [the AllCoaching marketplace listing, explained](https://allcoaching.in/blogs/en/how-allcoaching-marketplace-model-solves-discovery), and the honest cost comparison for building your own is in [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india). If you would rather avoid the build entirely, [an online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding) is the same idea applied end to end.
+For a CA, CS or Commerce educator, students search by paper and subject — someone types "CA Inter Costing online" or "CS Executive law classes" — so free YouTube lectures and course pages built around those exact queries are how you get found. The honest cost comparison for building your own is in [white-label coaching app development cost in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india). If you would rather avoid the build entirely, [an online coaching academy without coding](https://allcoaching.in/blog/online-coaching-academy-without-coding) is the same idea applied end to end.
 
 Question Often Asked
 
@@ -81,7 +81,7 @@ The sequence from nothing to a live, paid CA/CS coaching:
 3. **Structure lectures and problem practice** Organise chapter-wise concept lectures, worked examples and problem practice into a proper course, so students get a clear path through a heavy syllabus rather than scattered videos.
 4. **Add test series and keep content updated** Build MCQ and descriptive test series, and revise lessons and tests each cycle for tax and law amendments. Updated, exam-pattern practice is the part students pay for most.
 5. **Switch on payments, automate access** Turn on UPI, card and net-banking checkout. Payment becomes access: pay and access is instant, no manual collection. You keep 90% on yearly Starter or 100% on monthly plans.
-6. **Share free demo content** Post free demo lectures and a free test on YouTube, Telegram and WhatsApp to build a first batch; a marketplace listing is only an extra.
+6. **Share free demo content** Post free demo lectures and a free test on YouTube, Telegram and WhatsApp to build a first batch.
 
 ## Beyond lectures: practice, tests and updates.
 
@@ -119,7 +119,7 @@ On the cost side, the start is small and predictable. After a 7-day free trial, 
 
 Every new CA/CS educator hits the same wall: "the app is built, but where do the students come from?" This is where most independent faculty stall, and it is the real reason a personal app alone is not enough — **no app brings students on its own**. This is the cause of [India's edtech app fatigue](https://allcoaching.in/blog/edtech-marketplace-india-app-fatigue): lakhs of personal apps, each waiting for students who were never told about it.
 
-The answer is **your own channels**. Free demo lectures, a free chapter or a free test, and a YouTube or Telegram funnel pointing to the app are how students who never knew your name find you, and with steady effort a first batch becomes a realistic goal for the first cycle, though no platform can promise it. AllCoaching can also list your courses on its marketplace app, but that is an extra, not a source of students you can count on.
+The answer is **your own channels**. Free demo lectures, a free chapter or a free test, and a YouTube or Telegram funnel pointing to the app are how students who never knew your name find you, and with steady effort a first batch becomes a realistic goal for the first cycle, though no platform can promise it.
 
 ## The verdict.
 
@@ -187,15 +187,15 @@ Revenue-Share Model
 
 A pricing model in which the platform takes a share of each paid sale. On AllCoaching the yearly plans add a fee per sale to their plan price (10% on Starter, 7.5% on Growth, 5% on Pro), while the monthly plans charge 0% commission, so the educator keeps 100%.
 
-Marketplace Listing
+Your Own Website
 
-An optional listing of your courses on the AllCoaching marketplace app, where students can browse by paper, subject or language. For a CA, CS or Commerce educator it is an extra on top of your own channels, not a promise of students or sales.
+Course pages for your courses, which students searching by paper, subject or language can find. For a CA, CS or Commerce educator it is an extra on top of your own channels, not a promise of students or sales.
 
 ## Frequently asked questions
 
 **What is the best online platform for CA, CS or Commerce coaching?**
 
-The best platform for an independent CA, CS or Commerce educator is not the one with the most features but the one that solves three things a solo educator cannot solve alone: structure for a heavy professional syllabus, keeping content updated for amendments, and distribution. Practically, that means an owned branded app where concept lectures, problem practice and test series live together, payment-to-access is automated, and a marketplace listing is an extra, not a guarantee of students. On AllCoaching this comes from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with the educator keeping 90%.
+The best platform for an independent CA, CS or Commerce educator is not the one with the most features but the one that solves three things a solo educator cannot solve alone: structure for a heavy professional syllabus, keeping content updated for amendments, and distribution. Practically, that means an owned branded app where concept lectures, problem practice and test series live together, and payment-to-access is automated. On AllCoaching this comes from Rs 3,999 a month at 0% commission (keep 100%) or Rs 6,999 a year with the educator keeping 90%.
 
 **How much does it cost to start online CA or CS coaching on a platform?**
 
@@ -223,7 +223,7 @@ Payment is the access event: a student pays through UPI, card or net-banking and
 
 **How will CA, CS and Commerce students discover my coaching?**
 
-Through two levers: free demo lectures and a free chapter or test that build trust; and your own channels like YouTube or Telegram pointing to the app. The marketplace listing is an extra: it may help a few students who were never in your batch find you, but it is not a guarantee.
+Through two levers: free demo lectures and a free chapter or test that build trust; and your own channels like YouTube or Telegram pointing to the app.
 
 **How much can a CA or CS educator earn online?**
 

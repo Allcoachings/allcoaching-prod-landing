@@ -38,7 +38,7 @@
   "<strong>Nothing guarantees a citation.</strong> Anyone selling a guaranteed \"AI rank\" is overstating what can be measured.",
   "<strong>Allow the AI crawlers</strong> you want to be cited by (GPTBot, ClaudeBot, PerplexityBot, Google-Extended) in robots.txt.",
   "<strong>Recognition takes months:</strong> mentions, reviews and links from other sites build slowly.",
-  "<strong>On AllCoaching:</strong> your own website on your own domain, with a page builder, blog and Google Analytics and Tag Manager plugins; your courses can also be listed on the AllCoaching marketplace app. 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra)."
+  "<strong>On AllCoaching:</strong> your own website on your own domain, with a page builder, blog and Google Analytics and Tag Manager plugins. 7-day free trial (no card), then monthly from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra)."
  ],
  "sections": [
   {
@@ -81,7 +81,7 @@
    "id": "ch7",
    "h2": "Where to put your effort.",
    "toc": "Where to put your effort",
-   "html": "<p>If you already have a site, add the six layers first; they are mostly a few days of work. If you are starting from nothing, choose a platform that gives you your own website on your own domain, so every course page, FAQ and blog post builds your brand rather than someone else’s. On AllCoaching you get your own website (page builder up to 100 pages, blog up to 300 posts), your own domain, plugins for Google Analytics, Tag Manager and Meta Pixel, and a listing on the AllCoaching marketplace app as an extra channel. Check what structured data and settings any platform exposes before you rely on it.</p>\n      {{fig:_library/domain|AllCoaching studio domain page: www.demoacademy.example with the DNS records to add at the registrar|Your own domain: add the DNS records shown at your registrar and the academy goes live on it.}}"
+   "html": "<p>If you already have a site, add the six layers first; they are mostly a few days of work. If you are starting from nothing, choose a platform that gives you your own website on your own domain, so every course page, FAQ and blog post builds your brand rather than someone else’s. On AllCoaching you get your own website (page builder up to 100 pages, blog up to 300 posts), your own domain and plugins for Google Analytics, Tag Manager and Meta Pixel. Check what structured data and settings any platform exposes before you rely on it.</p>\n      {{fig:_library/domain|AllCoaching studio domain page: www.demoacademy.example with the DNS records to add at the registrar|Your own domain: add the DNS records shown at your registrar and the academy goes live on it.}}"
   },
   {
    "id": "ch8",
@@ -127,7 +127,7 @@
   ],
   [
    "Should I build my own website or rely on a marketplace for AI discovery?",
-   "Build your own website and domain first, so your content builds your brand, and use marketplaces and other profiles as extra channels. On AllCoaching you get both: your own website and a listing on the AllCoaching marketplace app."
+   "Build your own website and domain first, so your content builds your brand, and use marketplaces and other profiles as extra channels. On AllCoaching you get your own website and your own Android app."
   ],
   [
    "How long does it take to make a coaching website AI-citable?",
@@ -247,7 +247,7 @@
      "@type": "Country",
      "name": "India"
     },
-    "description": "AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes, UPI checkout and a listing on the AllCoaching marketplace app. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).",
+    "description": "AllCoaching is a self-serve LMS where Indian educators build their own branded academy: website on their own domain, own Android app (iOS on Growth and Pro, after 30 days), courses, tests, notes, live classes and UPI checkout. 7-day free trial, then monthly plans from ₹3,999 at 0% commission or yearly from ₹6,999 + 10% per sale (GST extra).",
     "offers": [
      {
       "@type": "Offer",

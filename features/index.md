@@ -138,7 +138,7 @@ On every plan. The iOS app comes with Growth and Pro. Plans differ in price, fee
 - Receipt email with PDF
 - Coupons and discount codes
 - No sales limit, no setup fee
-- Marketplace listing
+- A share link for every course
 
 ### Leads
 

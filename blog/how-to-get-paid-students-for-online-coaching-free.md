@@ -244,7 +244,7 @@ Consistency beats volume. Three months of this routine on one exam will teach yo
 - **One question at enrolment:** "How did you hear about us?" with the channels as options.
 - **A monthly sheet:** visitors, free sign-ups and paid enrolments per channel.
 
-AllCoaching lets you add your own Meta Pixel and Google Tag Manager to your academy, so the visitors your free content brings today are measured, and if you decide to run ads later you can reach them again. Our [Meta ads guide for coaching institutes](https://allcoaching.in/blog/meta-ads-for-coaching-institutes) covers that step. Your courses can also be listed on the AllCoaching marketplace app as an extra place to be discovered; treat it as a bonus channel, not a promise of students.
+AllCoaching lets you add your own Meta Pixel and Google Tag Manager to your academy, so the visitors your free content brings today are measured, and if you decide to run ads later you can reach them again. Our [Meta ads guide for coaching institutes](https://allcoaching.in/blog/meta-ads-for-coaching-institutes) covers that step. Your course pages can also be found on Google; treat it as a bonus channel, not a promise of students.
 
 ## Common mistakes that waste free reach
 
@@ -325,9 +325,9 @@ Make the free class genuinely useful, end it with a short, clear offer for the p
 
 You need a page where a student can read the syllabus, see the fee and pay. A course page on your own domain does this and can also rank on Google, so every free channel has a place to send people.
 
-**Can a marketplace listing replace my own marketing?**
+**Can a platform replace my own marketing?**
 
-No. A marketplace listing is an extra place to be discovered, not a promise of students. Your own channels and course pages are what you control and build over time.
+No. A platform is a place to teach and sell, not a promise of students. Your own channels and course pages are what you control and build over time.
 
 **How much does AllCoaching cost?**
 

@@ -24,7 +24,7 @@ keywords:
 - classplus alternative india
 - teachmint alternative india
 - coaching platform pricing models 2026
-- educator marketplace vs subscription
+- revenue share vs subscriptionfor educators
 cover_image: why-educators-are-leaving-subscription-platforms.webp
 cover_image_alt: Why Educators Are Leaving Subscription Platforms in 2026 — The ₹4-11 Lakh Trap Behind Classplus, Teachmint & Graphy
 published: '2026-05-20'
