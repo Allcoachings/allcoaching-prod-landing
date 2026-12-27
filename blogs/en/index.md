@@ -14,6 +14,136 @@ Newest first
 
 Sell courses · 2026
 
+### Teach Singing Online in India: Sell Classes on Your Own App
+
+Singing teacher planning paid online classes? What to sell first, how to get clean sound on Zoom, how to handle song copyright, what to charge and which plan fits.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Teach Handwriting or Calligraphy Online: Batches and Fees
+
+Handwriting or calligraphy teacher? Plan a 30-day batch, print practice sheets, set the camera for kids, show parents progress and choose the plan that fits.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Teach Drawing Online: Sell Art Classes on Your Own App
+
+Art teacher selling drawing or painting classes? The overhead camera setup, a first course outline, how to review student artwork, fees and the plan that fits.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Teach Dance Online: Run Paid Batches on Your Own App
+
+Dance teacher moving classes online? How to film steps so students can follow, handle music rights, run paid batches, set fees and choose the plan that fits you.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Teach Tailoring or Fashion Design Online on Your Own App
+
+Tailoring, stitching or fashion design teacher? A first blouse or kurti course, filming cutting clearly, pattern PDFs, fees, and the plan that fits you.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Sell a Graphic Design, Video Editing or Photography Course
+
+Designer, editor or photographer planning a paid course? Project-based lessons, screen recording, asset licences, project reviews, fees and the plan that fits.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Sell Baking and Cooking Classes Online: Home Baker's Plan
+
+Home baker or chef who wants to teach? How to film recipes, sell workshops and recorded courses, what FSSAI covers, what to charge and which plan fits you.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Public Speaking Coach: Sell Your Course and Batches Online
+
+Public speaking or personality development trainer? Build speaking time into batches, give feedback, train companies, avoid job claims and choose the right plan.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Makeup Artist? Sell Your Makeup, Mehndi or Nail Course Online
+
+Makeup artist, mehndi or nail artist who wants to teach? What to sell first, how to film skin and detail, client photo consent, fees and which plan fits.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Excel Trainer: Sell Your Excel Course and Company Training
+
+Excel or data trainer selling online? Course by job role, practice files, tests, company batches, honest certificates, sample costs and which plan fits you.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Digital Marketing Trainer: Sell Your Course on Your Own Site
+
+Digital marketing trainer selling a course? Pick a niche, teach with live accounts, avoid job guarantee claims, track your own ads and choose the right plan.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Sell Crochet, Resin Art and Craft Classes Online
+
+Craft maker who wants to teach crochet, resin art or candles? Kits and materials, close-up filming, safety, workshop pricing and which plan suits a small seller.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Astrology or Vastu Teacher: Sell Your Course Online
+
+Teach astrology, vastu, numerology or tarot? Plan a level-wise course, know what ads the law bars, separate classes from consultations, and pick the right plan.
+
+By Amit Ratan 8 min read
+
+Read guide
+
+Sell courses · 2026
+
 ### Online Chess Classes: Run Kids' Batches on Your Own App
 
 Chess coach with kids' batches on Zoom and fees on WhatsApp? How to run levels, puzzles, attendance and parent payments on your own app, and which plan fits.

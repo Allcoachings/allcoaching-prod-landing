@@ -54,6 +54,24 @@ Gap check on 9 Dec 2026 against `blog/`, `blogs/en/`, `blogs/hinglish/` and `ans
 | 5 | Kannada / Malayalam medium state PSC coaching (KPSC, Kerala PSC) | `blog/kerala-psc-coaching-malayalam-own-app` (Kerala focus; KPSC site blocks automated checks, so KPSC pattern not stated) | **Live 2026-12-10** |
 | 6 | Foreign language teacher (German, Japanese, French) | `blog/german-language-classes-online-own-app` (German focus; JLPT site was down, so JLPT format not stated) | **Live 2026-12-10** |
 | 7 | Chess coach, kids' batches with parents | `blog/chess-coach-online-classes-own-app` | **Live 2026-12-23** |
-| 8 | Drawing / art teacher, recorded and live | — | Next |
-| 9 | Astrology / vastu teacher selling courses | — | Planned |
-| 10 | Agriculture exams (ICAR, IBPS AFO) coaching | — | Planned |
+| 8 | Drawing / art teacher, recorded and live | `blog/teach-drawing-art-online-own-app` | **Live 2026-12-27** |
+| 9 | Astrology / vastu teacher selling courses | `blog/astrology-vastu-teacher-sell-course` | **Live 2026-12-27** |
+| 10 | Agriculture exams (ICAR, IBPS AFO) coaching | — | Next |
+
+## Skill educators, Dec 2026 (owner, 27 Dec: a personalised blog for every skill)
+
+Teacher-side searches are tiny (about 10 a month each in Keyword Planner), so each post leads with the learner demand for that skill, which the educator can use for their own course page. Do not write a second post for a skill listed here or in `answers/` (yoga, guitar, Python, Tally, spoken English, abacus).
+
+- singing: `blog/teach-singing-online-own-app`
+- dance: `blog/teach-dance-online-own-app`
+- drawing and painting: `blog/teach-drawing-art-online-own-app`
+- baking and cooking: `blog/sell-baking-cooking-classes-online`
+- makeup, mehndi and nail art: `blog/makeup-artist-sell-course-online`
+- tailoring and fashion design: `blog/tailoring-fashion-design-classes-online`
+- graphic design, video editing and photography: `blog/sell-graphic-design-video-editing-course`
+- digital marketing: `blog/digital-marketing-trainer-sell-course`
+- Excel: `blog/excel-trainer-sell-course-online`
+- astrology and vastu: `blog/astrology-vastu-teacher-sell-course`
+- crochet, resin art and crafts: `blog/crochet-craft-resin-art-classes-online`
+- handwriting and calligraphy: `blog/teach-handwriting-calligraphy-online`
+- public speaking: `blog/public-speaking-coach-sell-course-online`

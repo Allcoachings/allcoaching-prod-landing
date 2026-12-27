@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/create-your-first-online-course-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 21 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 21 min read
 
 **On this page**
 
@@ -68,6 +68,8 @@ Question educators ask
 ### Should my first course be big or small?
 
 Small. A focused course of 20 to 40 short lessons that you can finish recording in two to four weeks beats a 200-lesson "complete" course that never launches. You can add a second course, a test series or a live batch once the first one sells.
+
+Skill teachers can see a full first-course outline for their field: [singing](https://allcoaching.in/blog/teach-singing-online-own-app), [dance](https://allcoaching.in/blog/teach-dance-online-own-app), [drawing and painting](https://allcoaching.in/blog/teach-drawing-art-online-own-app), [baking and cooking](https://allcoaching.in/blog/sell-baking-cooking-classes-online), [makeup, mehndi and nail art](https://allcoaching.in/blog/makeup-artist-sell-course-online), [tailoring and fashion design](https://allcoaching.in/blog/tailoring-fashion-design-classes-online), [graphic design, video editing and photography](https://allcoaching.in/blog/sell-graphic-design-video-editing-course), [Excel](https://allcoaching.in/blog/excel-trainer-sell-course-online), [handwriting and calligraphy](https://allcoaching.in/blog/teach-handwriting-calligraphy-online) and [public speaking](https://allcoaching.in/blog/public-speaking-coach-sell-course-online).
 
 ## What is a good course structure for an online course?
 
