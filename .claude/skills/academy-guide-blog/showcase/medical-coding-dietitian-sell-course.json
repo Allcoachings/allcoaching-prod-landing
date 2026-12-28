@@ -1,0 +1,130 @@
+{
+ "academy": "Pulse & Page",
+ "ini": "PP",
+ "domain": "pulseandpage.in",
+ "c": "#0B9E8A",
+ "c2": "#3D7BFF",
+ "light": "Teach health.",
+ "bold": "Own the course.",
+ "chips": [
+  "Your own health academy",
+  "Coding, nutrition, physio"
+ ],
+ "courses": [
+  {
+   "t": "Coding Exam Practice",
+   "s": "Timed sets of 25 questions"
+  },
+  {
+   "t": "Eight Weeks of Good Food",
+   "s": "Group class, one habit a week"
+  },
+  {
+   "t": "Knee Pain for New Physios",
+   "s": "Assess, progress, refer"
+  }
+ ],
+ "lesson": {
+  "t": "Code a visit when the note says probable",
+  "i": [
+   "Read the whole note first",
+   "Find the word you code from",
+   "Uncertain diagnosis, outpatient",
+   "Check the notes in the tabular list",
+   "Ten questions, 24 minutes"
+  ]
+ },
+ "test": {
+  "q": "Outpatient note: cough and fever, probable pneumonia. What do you report?",
+  "o": [
+   "Pneumonia",
+   "Cough and fever",
+   "All three",
+   "Nothing until the X-ray"
+  ],
+  "a": 1
+ },
+ "live": {
+  "t": "Case review: why was B right?",
+  "d": [
+   "The note said probable pneumonia.",
+   "Yes. For this visit, code what is certain."
+  ]
+ },
+ "pl": "One skill,",
+ "pb": "four products",
+ "path": [
+  [
+   "bolt",
+   "First lesson",
+   "One case, solved in ten minutes"
+  ],
+  [
+   "course",
+   "Skill course",
+   "Coding, food habits or one joint"
+  ],
+  [
+   "live",
+   "Live batch",
+   "Weekly review of wrong answers"
+  ],
+  [
+   "people",
+   "Workshop",
+   "Hands-on practice for juniors"
+  ]
+ ],
+ "now": [
+  [
+   "chat",
+   "WhatsApp group"
+  ],
+  [
+   "file",
+   "PDFs in a drive"
+  ],
+  [
+   "live",
+   "Zoom links"
+  ],
+  [
+   "pay",
+   "UPI screenshots"
+  ]
+ ],
+ "gl": "What a health class",
+ "gb": "really needs",
+ "grid": [
+  [
+   "test",
+   "Timed tests",
+   "Same pace as the real exam"
+  ],
+  [
+   "ok",
+   "Explained answers",
+   "Why each wrong option is wrong"
+  ],
+  [
+   "live",
+   "Live review",
+   "Cases discussed every week"
+  ],
+  [
+   "lock",
+   "Protected videos",
+   "Student name on screen"
+  ],
+  [
+   "pdf",
+   "PDF notes",
+   "Recipes, charts and checklists"
+  ],
+  [
+   "cert",
+   "Certificate",
+   "Of completion, from your academy"
+  ]
+ ]
+}

@@ -1,0 +1,8 @@
+{"academy":"Kaam Ki AI","ini":"KA","domain":"kaamkiai.in","c":"#6A3DF0","c2":"#1FA2F5","light":"Teach AI tools.","bold":"Own the course.","chips":["Your own AI academy","ChatGPT, Claude, automation"],
+"courses":[{"t":"AI for Office Work","s":"Emails and sheets in Hindi"},{"t":"Prompts for Accountants","s":"24 lessons"},{"t":"Build an AI Workflow","s":"Live batch"}],
+"lesson":{"t":"Turn a long email into three action points","i":["What an assistant can and cannot do","Give it a role, a task and a limit","Turn a long email into action points","Check every number it writes","Your own prompt library"]},
+"test":{"q":"The assistant gives a figure with no source. What do you do first?","o":["Use it as it is","Check it in the original file","Ask in capital letters","Change the font"],"a":1},
+"live":{"t":"Automate one weekly report","d":["Can I paste client data here?","Remove names first. I will show you how."]},
+"pl":"One path,","pb":"four products","path":[["bolt","One-task workshop","One office task, solved live"],["course","Role course","AI for accounts, HR or sales"],["live","Live build batch","Students build one workflow"],["people","Company batch","Their files, their team"]],
+"now":[["chat","WhatsApp group"],["file","Drive links"],["live","Zoom recordings"],["pay","UPI screenshots"]],
+"gl":"What an AI course","gb":"really needs","grid":[["course","Short lessons","Replace one when a tool changes"],["file","Prompt files","As a PDF with every module"],["test","Judgement tests","Spot the wrong answer"],["batch","Live batches","One build each week"],["lock","Protected videos","Student name on screen"],["cert","Certificate","From your academy"]]}

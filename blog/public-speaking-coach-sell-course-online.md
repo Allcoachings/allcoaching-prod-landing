@@ -188,7 +188,7 @@ For help with the fee itself, read [how to price an online course in India](http
 
 **It puts your courses, live classes, notes and fees under your own name, on your own domain and Android app.** Students pay by UPI or card straight into your own Razorpay, and the course opens for them. You set it up yourself, without a developer, and you can export your students and data at any time.
 
-Batches with attendance: present, late or absent, marked from time in the live class or by hand. Studio preview · sample data.
+Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand. Studio preview · sample data.
 
 - **Yearly plans (fixed fee, small fee per sale):** Starter ₹6,999 a year + 10% per sale, Growth ₹12,999 + 7.5%, Pro ₹24,999 + 5%.
 - **Monthly plans (0% commission):** Starter ₹3,999, Growth ₹5,999, Pro ₹7,999 a month.

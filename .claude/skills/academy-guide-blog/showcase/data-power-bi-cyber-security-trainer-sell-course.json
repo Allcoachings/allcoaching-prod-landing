@@ -1,0 +1,8 @@
+{"academy":"Query Kaksha","ini":"QK","domain":"querykaksha.in","c":"#0B7A75","c2":"#35C48D","light":"Teach data skills.","bold":"On your own app.","chips":["Your own data academy","Power BI, SQL, cyber security"],
+"courses":[{"t":"Sales Dashboards","s":"Power BI, with files"},{"t":"SQL for Office Data","s":"One sample shop"},{"t":"Web Security Lab","s":"Live weekend batch"}],
+"lesson":{"t":"Why a join doubled the sales total","i":["Load twelve monthly sales files","Fix dates that arrive as text","Why a join doubled the sales total","Write a measure, not a column","One page for the sales head"]},
+"test":{"q":"Sales doubled after you joined orders to payments. What is the likely reason?","o":["The database is slow","Some orders have two payments","SUM is a wrong function","The dates are in text"],"a":1},
+"live":{"t":"Find the slow step in a report","d":["My total differs from yours.","Check the relationship first. Share your screen."]},
+"pl":"One path,","pb":"four products","path":[["file","Report clinic","One messy file, fixed live"],["course","Job course","Power BI, SQL or web security"],["live","Weekend batch","Each student finishes one project"],["people","College or team batch","Their timetable, your lab"]],
+"now":[["file","Drive folders"],["live","Zoom recordings"],["chat","Telegram group"],["pay","UPI screenshots"]],
+"gl":"What a data course","gb":"really needs","grid":[["course","Short lessons","One question answered in each"],["file","File links","Placed inside the module PDF"],["test","Reasoning tests","Why is this total wrong?"],["batch","Weekend batches","Timetable and attendance"],["lock","Protected videos","Student name on screen"],["cert","Certificate","From your academy"]]}

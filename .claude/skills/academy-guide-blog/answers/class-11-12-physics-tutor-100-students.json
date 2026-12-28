@@ -45,7 +45,7 @@
   "figure": {
     "src": "/assets/blog/_library/attendance.webp",
     "alt": "AllCoaching studio batch attendance: classes by date and students marked present, late or absent",
-    "caption": "Batches with attendance: present, late or absent, marked from time in the live class or by hand."
+    "caption": "Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand."
   },
   "why": [
     [

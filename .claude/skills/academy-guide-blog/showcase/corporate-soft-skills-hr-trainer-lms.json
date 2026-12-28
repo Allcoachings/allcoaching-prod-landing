@@ -1,0 +1,8 @@
+{"academy":"Baatcheet Works","ini":"BW","domain":"baatcheetworks.in","c":"#0B6E75","c2":"#E08A2E","light":"Train the team.","bold":"Keep your name.","chips":["Your own training academy","Soft skills, sales, HR"],
+"courses":[{"t":"Difficult Talks at Work","s":"For first-time managers"},{"t":"HR Basics for Freshers","s":"Weekend live batch"},{"t":"Company Batch: Service","s":"For one client only"}],
+"lesson":{"t":"Give feedback without starting a fight","i":["What the other person hears first","Say the fact, then the effect","Give feedback without a fight","Role play: the late report","One sentence to use tomorrow"]},
+"test":{"q":"A teammate is late with a report for the third time. What do you say first?","o":["You are always careless","The last three came late","Everyone is complaining","Never mind, I will do it"],"a":1},
+"live":{"t":"Role play: the angry customer","d":["What if he keeps shouting?","Lower your voice. Then repeat his problem."]},
+"pl":"One training,","pb":"four buyers","path":[["people","Company batch","Own course for one client"],["course","Recorded course","The same training after you leave"],["live","Live role play","Small groups, everyone speaks"],["star","Train the trainer","Teach others to run your session"]],
+"now":[["file","Excel sheets"],["mic","Zoom recordings"],["chat","WhatsApp group"],["cert","PDF certificates"]],
+"gl":"What a company","gb":"asks you to show","grid":[["batch","Attendance","Who joined and for how long"],["chart","Progress","Percent complete for each learner"],["test","Before and after","A short test on both days"],["cert","Certificate","Your name, on completion"],["lock","Separate course","Only enrolled people open it"],["globe","Your own address","Your logo on the site and app"]]}

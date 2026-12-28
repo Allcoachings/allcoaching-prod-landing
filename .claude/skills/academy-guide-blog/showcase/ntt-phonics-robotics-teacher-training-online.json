@@ -1,0 +1,8 @@
+{"academy":"Akshar Angan","ini":"AA","domain":"aksharangan.in","c":"#E8590C","c2":"#F2A900","light":"Train teachers.","bold":"Teach children.","chips":["Your own training academy","Phonics, nursery, robotics"],
+"courses":[{"t":"Phonics for Teachers","s":"Sounds and blending"},{"t":"Nursery Class Skills","s":"Recorded and live"},{"t":"Robotics Level 1","s":"Weekend batch"}],
+"lesson":{"t":"Say the pure sound: mmm, not muh","i":["Six sounds: s a t p i n","Say the pure sound, not muh","Blend three sounds into a word","Two letters, one sound: sh ch","Tricky words that break the rule"]},
+"test":{"q":"A child reads s-a-t as suh-a-tuh. What should the teacher correct first?","o":["The letter names","The added uh sound","The handwriting","The meaning of sat"],"a":1},
+"live":{"t":"Practice class: teach us one sound","d":["My group says buh for b. What do I do?","Keep it short and quiet. Watch me once."]},
+"pl":"One teacher,","pb":"four products","path":[["home","Home batch","Children, twice a week"],["course","Recorded lessons","Parents replay the sounds"],["cert","Teacher course","Train others in your method"],["people","School batch","One school, one separate batch"]],
+"now":[["chat","Parent groups"],["file","Printed worksheets"],["live","Zoom links"],["pay","Fee notebook"]],
+"gl":"What this work","gb":"really needs","grid":[["batch","Separate batches","Children apart from teachers"],["mic","Sound videos","Your mouth, close to camera"],["live","Demo teaching","Trainees teach, you correct"],["people","Attendance","Date by date, for each batch"],["cert","Honest certificate","Course completed, nothing more"],["pay","Monthly fees","Reminder before the due date"]]}

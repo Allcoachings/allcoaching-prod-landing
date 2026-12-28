@@ -84,9 +84,9 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 
 ## Read next
 
+- [Read next An app in your own name under ₹15,000 a year](https://allcoaching.in/answers/own-name-app-under-15000-a-year)
 - [Full guide Yearly or monthly plan: which costs less?](https://allcoaching.in/blog/yearly-vs-monthly-lms-plan-for-coaching)
 - [Full guide Take offline coaching online on a small budget](https://allcoaching.in/blog/migrate-offline-coaching-to-online-zero-cost)
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
-- [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 5 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 28 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

@@ -1,0 +1,8 @@
+{"academy":"Agla Kadam","ini":"AK","domain":"aglakadam.in","c":"#8A3D73","c2":"#E5835F","light":"Coach a few.","bold":"Teach many.","chips":["Your own coaching academy","Life, NLP, career, executive"],
+"courses":[{"t":"Decide in Six Weeks","s":"For a career crossroads"},{"t":"After the Workshop","s":"30 days of NLP practice"},{"t":"Stream After Class 10","s":"For students and parents"}],
+"lesson":{"t":"Separate the fact from the story","i":["Write the decision in one line","Separate the fact from the story","Three options, not two","What would you regret in a year?","One small step this week"]},
+"test":{"q":"Which of these is a goal you can check next Sunday?","o":["Become more confident","Call two people in that field","Stop overthinking","Be a better person"],"a":1},
+"live":{"t":"Group call: week three","d":["I missed my step this week.","Good that you came. What got in the way?"]},
+"pl":"From one client","pb":"to a full course","path":[["chat","One-to-one","A few clients, in private"],["file","Workbook","The exercises you repeat"],["live","Group programme","Six weeks, one theme"],["course","Recorded course","For those who cannot wait"]],
+"now":[["chat","WhatsApp notes"],["file","PDF worksheets"],["pay","UPI screenshots"],["live","Zoom links"]],
+"gl":"What a coach's","gb":"course needs","grid":[["course","Short lessons","One idea and one exercise"],["file","Workbook","A PDF with each module"],["live","Group calls","A place to ask and be heard"],["lock","Private access","Only paid students get in"],["pay","UPI and card","Into your own Razorpay"],["globe","Your own address","Not a profile on another site"]]}

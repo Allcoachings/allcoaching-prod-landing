@@ -1,0 +1,8 @@
+{"academy":"Site Ready Studio","ini":"SR","domain":"sitereadystudio.in","c":"#0B6E7F","c2":"#19B394","light":"Teach CAD or SAP.","bold":"Own the batch.","chips":["Your own design academy","Drawings, models, SAP practice"],
+"courses":[{"t":"House Plan, Start to Sheet","s":"2D drafting, ten lessons"},{"t":"Building Model Basics","s":"Levels to schedules"},{"t":"Month-End for Finance","s":"Live SAP practice"}],
+"lesson":{"t":"Draw the walls of a 30 x 40 ft house","i":["Units, limits and layers","Centre lines and column grid","Walls with offset and trim","Doors and windows as blocks","Sheet, scale and PDF plot"]},
+"test":{"q":"A wall is 3,600 mm long. The plan is plotted at 1:100. Its length on paper?","o":["3.6 mm","36 mm","360 mm","3,600 mm"],"a":1},
+"live":{"t":"Mark-up review: six drawings","d":["Why is my text tiny on the sheet?","Your viewport scale is off. Watch here."]},
+"pl":"One path,","pb":"four products","path":[["file","One sample drawing","A title block and a ten-minute lesson"],["course","Recorded basics","Commands in the order of a real job"],["live","Weekend batch","Red-pen review of every drawing"],["people","Office training","One firm, its own drawing standard"]],
+"now":[["chat","WhatsApp doubts"],["file","Drive drawing links"],["live","Two-hour recordings"],["pay","UPI screenshots"]],
+"gl":"What a CAD course","gb":"really needs","grid":[["app","Readable lessons","Zoomed in, eight to twelve minutes"],["pdf","Sheet PDFs","With the drawing file link inside"],["test","Scale and code tests","Spot the wrong drawing"],["live","Red-pen reviews","Drawings marked in a live class"],["batch","Weekend batches","Timetable and attendance"],["cert","Certificate","In your academy's name"]]}

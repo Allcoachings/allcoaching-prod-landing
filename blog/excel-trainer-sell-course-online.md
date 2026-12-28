@@ -115,7 +115,7 @@ A sample test question: "The total shows 0, but the cells have numbers. What is 
 - **Teach a method that works in older versions too**, since many offices do not have the newest functions.
 - **Give a before file and an after file** with each lesson.
 
-Batches with attendance: present, late or absent, marked from time in the live class or by hand. Studio preview · sample data.
+Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand. Studio preview · sample data.
 
 ## How do I test Excel skills with multiple-choice questions?
 

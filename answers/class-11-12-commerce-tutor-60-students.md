@@ -27,7 +27,7 @@ Each batch gets a fixed timetable, one row per subject. Timetabled classes can r
 
 ## Why this pick
 
-1. **One batch, offline and online** Make an Accountancy batch and an Economics batch. Online students join the live class from the app, offline students sit in your room, and attendance is marked from time in the live class or by hand.
+1. **One batch, offline and online** Make an Accountancy batch and an Economics batch. Online students join the live class from the app, offline students sit in your room, and attendance is marked from time in the built-in live room, or by hand.
 2. **Chapter tests before boards** Objective chapter tests and case-based questions with a timer, attempt limits, random question order and solutions. Each student sees rank and percentile, and you export ranks and attendance as CSV for parent meetings.
 3. **Fees that follow up on their own** Sell each month as a course with a one-month access period. Fee reminders go out automatically, and access ends if a student does not renew. Students pay by UPI or card through Razorpay.
 4. **Room for a second teacher** Yearly Growth has 5 team seats, owner included, so an economics teacher and others get Editor logins. You also get your own Android app, your own iOS app after 30 days, and 10 built-in live classroom hours a month; Zoom or YouTube Live are unlimited.

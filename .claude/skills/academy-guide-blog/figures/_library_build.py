@@ -48,7 +48,7 @@ fig('reviews', 380, [win(380, 'course-reviews', 280, 305, 800), pill('Verified-s
     'Reviews come from verified students, and you can reply to each one. Sample data.', 'reviews trust brand marketing social proof personal brand testimonials')
 fig('attendance', 390, [win(390, 'batches-attendance', 508, 305, 1040), pill('Marked from time in the live class', 174, 343, 'blue')],
     'AllCoaching studio batch attendance: classes by date and students marked present, late or absent',
-    'Batches with attendance: present, late or absent, marked from time in the live class or by hand.', 'batches attendance offline hybrid centre institute schedule timetable classroom')
+    'Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand.', 'batches attendance offline hybrid centre institute schedule timetable classroom')
 fig('timetable', 340, [win(340, 'batches-create-timetable', 282, 142, 960), pill('A fixed timetable for every batch', 177, 293, 'blue')],
     'AllCoaching studio create batch timetable: subject, days, time, length and teacher, with live classes on the batch',
     'A batch timetable: subject, days, time and teacher, with its live classes.', 'timetable schedule batches routine planning institute')

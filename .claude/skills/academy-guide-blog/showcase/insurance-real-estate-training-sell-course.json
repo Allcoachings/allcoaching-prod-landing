@@ -1,0 +1,130 @@
+{
+ "academy": "Vachan Desk",
+ "ini": "VD",
+ "domain": "vachandesk.in",
+ "c": "#E0602B",
+ "c2": "#8A3FF0",
+ "light": "Train agents.",
+ "bold": "In your name.",
+ "chips": [
+  "Your own training academy",
+  "Insurance, funds, property"
+ ],
+ "courses": [
+  {
+   "t": "Insurance Exam in Hindi",
+   "s": "Ten classes and full mocks"
+  },
+  {
+   "t": "First 90 Days of Selling",
+   "s": "Calls, needs, objections"
+  },
+  {
+   "t": "Enquiry to Registration",
+   "s": "For property brokers"
+  }
+ ],
+ "lesson": {
+  "t": "The first call in forty seconds",
+  "i": [
+   "Whom to call first, and why",
+   "The first call in forty seconds",
+   "Five questions about the family",
+   "I will ask my brother",
+   "Role-play: write down each promise"
+  ]
+ },
+ "test": {
+  "q": "A customer asks you to hide an old illness in the form. What do you do?",
+  "o": [
+   "Leave it out",
+   "Write it only if asked",
+   "Write it and explain why",
+   "Take a blank signature"
+  ],
+  "a": 2
+ },
+ "live": {
+  "t": "Role-play: the flat is too costly",
+  "d": [
+   "Can I say the price will rise?",
+   "No. Show the cost sheet and compare."
+  ]
+ },
+ "pl": "Exam first,",
+ "pb": "field skill next",
+ "path": [
+  [
+   "bolt",
+   "First lesson",
+   "One call, heard and corrected"
+  ],
+  [
+   "test",
+   "Exam batch",
+   "Classes, chapter tests, full mocks"
+  ],
+  [
+   "course",
+   "Selling course",
+   "The first 90 days in the field"
+  ],
+  [
+   "people",
+   "Team batch",
+   "One branch, city or project"
+  ]
+ ],
+ "now": [
+  [
+   "chat",
+   "Branch group"
+  ],
+  [
+   "file",
+   "Forwarded PDFs"
+  ],
+  [
+   "live",
+   "Meeting links"
+  ],
+  [
+   "pay",
+   "UPI screenshots"
+  ]
+ ],
+ "gl": "What an agent batch",
+ "gb": "uses each week",
+ "grid": [
+  [
+   "test",
+   "Mock exams",
+   "Set to the real exam pattern"
+  ],
+  [
+   "live",
+   "Role-play class",
+   "Five people speak every time"
+  ],
+  [
+   "batch",
+   "City batches",
+   "Own timetable for each city"
+  ],
+  [
+   "pdf",
+   "PDF scripts",
+   "Calls, cost sheets and checklists"
+  ],
+  [
+   "ok",
+   "Attendance",
+   "Present, late or absent by class"
+  ],
+  [
+   "cert",
+   "Certificate",
+   "Of completion, from your academy"
+  ]
+ ]
+}
