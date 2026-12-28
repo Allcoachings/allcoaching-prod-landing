@@ -1,0 +1,318 @@
+{
+ "slug": "learnyst",
+ "name": "Learnyst",
+ "date": "28 December 2026",
+ "iso": "2026-12-28",
+ "title": "Learnyst Pricing 2026: Plans, 10% Fee and Own App Compared",
+ "description": "Learnyst costs ₹15,000 a year + 10% of sales, or from ₹8,099 a month at 0%. An own-name Android app needs Premium. See the sums next to AllCoaching.",
+ "og_description": "Learnyst plans, revenue share, DRM and own-app tier, read from its own site on 28 December 2026, next to AllCoaching.",
+ "keywords": [
+  "Learnyst pricing",
+  "Learnyst vs AllCoaching",
+  "Learnyst alternative",
+  "Learnyst revenue share",
+  "Learnyst branded app price",
+  "LMS with DRM India"
+ ],
+ "h1": [
+  "Learnyst or AllCoaching?",
+  "Protection, app, price."
+ ],
+ "sub": "Learnyst is a strong pick when <strong>control over screen recording</strong> decides everything. Its plans are <strong>₹15,000 a year + 10% of sales</strong>, or from ₹8,099 a month (yearly billing) at 0%. AllCoaching suits you when you want <strong>your own Android app from the first plan</strong>: ₹6,999 a year + 10% of sales, or ₹3,999 a month at 0%. GST is extra on both.",
+ "pub": [
+  [
+   "Launcher, yearly · 10% of sales",
+   "₹15,000/yr"
+  ],
+  [
+   "Professional · 0%, billed yearly",
+   "₹8,099/mo"
+  ],
+  [
+   "Premium · 0%, billed yearly, own Android app",
+   "₹13,499/mo"
+  ],
+  [
+   "Business · 0%, billed yearly, Android and iOS",
+   "₹44,999/mo"
+  ],
+  [
+   "Paid monthly",
+   "₹8,999 · ₹14,999 · ₹49,999"
+  ],
+  [
+   "Free trial",
+   "7 days, no card"
+  ]
+ ],
+ "pub_foot": "GST is extra. Enterprise is on request. The trial length is in its terms. A separate Learnyst page lists revenue-share plans at ₹26,997, ₹44,997 and ₹89,997 a year with a 10%, 7% and 7% fee; ask Learnyst which list applies to you.",
+ "keys": [
+  "<strong>Learnyst Launcher is ₹15,000 a year + 10% of sales.</strong> Its 0% plans, billed yearly, are ₹8,099, ₹13,499 and ₹44,999 a month (checked 28 December 2026, + GST).",
+  "<strong>AllCoaching is ₹6,999, ₹12,999 or ₹24,999 a year</strong> with a 10%, 7.5% or 5% fee on sales, or ₹3,999, ₹5,999 or ₹7,999 a month at 0% (+ 18% GST).",
+  "<strong>An Android app in your own name</strong> starts on Learnyst Premium with an annual commitment: ₹1,61,988 for 12 months at 0% on its pricing page, or ₹44,997 a year + 7% of sales on its separate revenue-share page. On AllCoaching it is on every plan.",
+  "<strong>Where Learnyst is stronger: video control.</strong> It can limit playback to chosen browsers or to apps only, and Business adds L1 DRM and a desktop app.",
+  "<strong>Learnyst also has more test and company features:</strong> typed and handwritten answers in mock tests, and SCORM on its higher plans. AllCoaching has neither.",
+  "<strong>At ₹10 lakh of sales a year,</strong> the lowest-cost plan is ₹97,188 on Learnyst (Professional) and ₹47,988 on AllCoaching (monthly Starter), before GST."
+ ],
+ "calc": {
+  "plans": [
+   [
+    "Launcher",
+    15000,
+    0.1
+   ],
+   [
+    "Professional, yearly billing",
+    97188,
+    0
+   ],
+   [
+    "Premium, yearly billing",
+    161988,
+    0
+   ],
+   [
+    "Business, yearly billing",
+    539988,
+    0
+   ]
+  ],
+  "how": "Learnyst total = Launcher ₹15,000 + 10% of sales, or 12 times the monthly price shown with yearly billing (₹8,099, ₹13,499, ₹44,999) at 0%. This picks the lowest price only: Learnyst's own-name Android app needs Premium: ₹1,61,988 at 0%, or ₹44,997 a year + 7% on the revenue-share page. The revenue-share page (₹26,997 and up) is left out of this sum because Launcher or Professional costs less at every amount shown."
+ },
+ "compare": [
+  [
+   "Plan prices",
+   "₹15,000 a year, or ₹8,099 · ₹13,499 · ₹44,999 a month billed yearly, + GST",
+   "₹6,999 · ₹12,999 · ₹24,999 a year, or ₹3,999 · ₹5,999 · ₹7,999 a month, + 18% GST",
+   "us"
+  ],
+  [
+   "Fee on your sales",
+   "10% on Launcher; 0% on Professional, Premium and Business",
+   "10% · 7.5% · 5% on yearly plans; 0% on monthly plans",
+   ""
+  ],
+  [
+   "Android app in your name",
+   "From Premium, with an annual commitment. Launcher and Professional list “Custom domain &amp; app”; a branded app is listed only from Premium",
+   "On every plan",
+   "us"
+  ],
+  [
+   "iPhone app in your name",
+   "Business, ₹44,999 a month billed yearly; or Premium+, ₹89,997 a year + 7%, on its revenue-share page",
+   "Growth and Pro, after 30 days on the plan (from ₹12,999 a year + 7.5%, or ₹5,999 a month)",
+   "us"
+  ],
+  [
+   "Whose Play Store account",
+   "The pricing page says “under Learnyst’s developer account”. Its help centre also has steps for using a school’s own Play Console, so ask in writing",
+   "Your own Google Play Console",
+   "us"
+  ],
+  [
+   "Video DRM",
+   "On every plan; L1 DRM and HD video on Business",
+   "Video DRM and a watermark on every plan",
+   "them"
+  ],
+  [
+   "Control over screen recording",
+   "Can limit web playback to Edge and Safari, or switch the web off and use apps only",
+   "No browser or apps-only switch for video. Anti-cheat screen lock for tests in the app",
+   "them"
+  ],
+  [
+   "Desktop app",
+   "On Business",
+   "Not offered; students use the website or the phone app",
+   "them"
+  ],
+  [
+   "Tests",
+   "Mock tests on every plan; typed essays and scanned handwritten answers, with paid AI marking",
+   "Multiple-choice tests with timer, negative marking, rank, percentile and solutions; no written answers",
+   "them"
+  ],
+  [
+   "Live classes",
+   "Included; its own Super Live room uses credits, and Zoom is supported",
+   "Unlimited on YouTube Live or Zoom, plus a built-in room with 5 to 15 hours a month on yearly plans and 20 to 90 on monthly plans",
+   ""
+  ],
+  [
+   "SCORM course files",
+   "SCORM and Tin Can on Business, and on Premium+ of its revenue-share page",
+   "Not supported",
+   "them"
+  ],
+  [
+   "Student payments",
+   "Your own gateway account (Razorpay, Cashfree, PayU and others), or LearnPe, which Learnyst manages",
+   "Your own Razorpay account",
+   ""
+  ],
+  [
+   "If you change your mind",
+   "Terms allow a refund request within 15 days of subscribing",
+   "No refund on paid plans; you test in the 7-day free trial",
+   "them"
+  ]
+ ],
+ "who": [
+  [
+   "“I teach CAT quant in Pune, 120 students at ₹8,000. My last batch’s videos went round on Telegram. Which platform stops that?”",
+   "<p><strong>Learnyst Professional, if stopping recordings matters more than the bill.</strong> Its help centre describes two stricter settings: play only on Edge and Safari, or only inside its apps. Ask which plan includes them. AllCoaching gives video DRM and a watermark, but not that switch.</p><p>Your fees are ₹9,60,000 a year. Learnyst Professional is ₹97,188 with yearly billing; AllCoaching monthly Starter is ₹47,988 for 12 months at 0%. Learnyst itself says no DRM provider can fully prevent screen capture on all browsers. Whichever you pick, put the student’s name on the video and answer doubts live, because a copied file cannot do that.</p>"
+  ],
+  [
+   "“I run UPSC mains answer writing in Delhi. 80 students, ₹12,000 each. They upload handwritten answers and I mark them.”",
+   "<p><strong>Learnyst.</strong> In its offline mock tests students write on paper and upload one scanned PDF. You mark it, or its AI Essay Grader does for 8 credits a script of up to 10 pages. AllCoaching tests are multiple choice only.</p><p>Fees are ₹9,60,000, so Professional at ₹97,188 costs less than Launcher at ₹15,000 + ₹96,000 = ₹1,11,000. Ask the price of a credit, and time yourself on ten copies before you promise a return date.</p>"
+  ],
+  [
+   "“I am a CA Foundation teacher in Jaipur with 35 students paying ₹6,000. I want an app with my name on it, not a big bill.”",
+   "<p><strong>AllCoaching yearly Starter.</strong> It includes your own Android app. Fees of ₹2,10,000 cost ₹6,999 + ₹21,000 = ₹27,999 for the year, + 18% GST.</p><p>Learnyst Launcher would be ₹15,000 + ₹21,000 = ₹36,000, and that has no branded app. The branded Android app starts on Premium: ₹59,697 on these fees by its revenue-share page (₹44,997 + 7%), or ₹1,61,988 at 0%. Put the full syllabus list on the course page. CA students compare chapter coverage before they look at an app.</p>"
+  ],
+  [
+   "“I teach bank exams in Patna, 600 students at ₹1,500. I do not want to give anyone a cut.”",
+   "<p><strong>AllCoaching monthly Starter, 0% commission.</strong> On ₹9,00,000 of fees you pay ₹47,988 for 12 months. Learnyst Professional is also 0% and costs ₹97,188 with yearly billing.</p><p>With low fees and many students, mocks bring people back. Fix a mock day each week and share the rank list the same evening. If you need more than three team logins, look at Growth.</p>"
+  ],
+  [
+   "“My NEET biology students in Kochi mostly use iPhones. 150 students, ₹10,000 each. What will an iPhone app cost me?”",
+   "<p><strong>AllCoaching monthly Growth.</strong> It is ₹71,988 for 12 months at 0% on fees of ₹15,00,000. The iPhone app comes after 30 days on the plan. Learnyst lists a branded iOS app on Business, ₹5,39,988 with yearly billing, which also brings L1 DRM and a dedicated team. Its revenue-share page lists one on Premium+, ₹89,997 a year + 7%, or ₹1,94,997 on these fees.</p><p>An Apple developer account costs US$99 a year, paid by you, and Apple reviews every app. Start with the website so that the batch does not wait for the review.</p>"
+  ],
+  [
+   "“I have not sold anything yet. I want to teach spoken English from Lucknow to maybe 15 people at ₹2,000.”",
+   "<p><strong>Neither, for the first batch.</strong> Teach it on a video call, take UPI, and write down every question. Fees would be ₹30,000. AllCoaching yearly Starter would take ₹9,999 of that and Learnyst Launcher ₹18,000.</p><p>When the second batch asks for recordings, start a trial. Both give 7 days without a card. By then you will know which lessons to record.</p>"
+  ]
+ ],
+ "asks": [
+  [
+   "Will the app sit in your Play Store account or mine?",
+   "Learnyst’s pricing page says its own developer account; its help centre has steps for a school’s account. AllCoaching: always your own Play Console."
+  ],
+  [
+   "Which price list applies to me?",
+   "Learnyst’s main page starts at ₹15,000 a year; a second page starts at ₹26,997. AllCoaching: one list, on /pricing."
+  ],
+  [
+   "Which DRM level is on my plan?",
+   "Learnyst lists L1 DRM on Business. AllCoaching: video DRM and a watermark on every plan, with no higher level to buy."
+  ],
+  [
+   "Which items use credits or cost extra?",
+   "Learnyst uses credits for course backup, Super Live and AI essay marking. AllCoaching: built-in live hours are fixed by plan; extra storage is an add-on."
+  ],
+  [
+   "What happens to my data if I stop?",
+   "Learnyst’s terms say data may be deleted 30 days after expiry. AllCoaching: offline at the end of the paid period, then 30 days to export or come back."
+  ],
+  [
+   "Who holds student payments?",
+   "Learnyst: your own gateway, or LearnPe, which it manages. Ask which one Launcher uses. AllCoaching: your own Razorpay account."
+  ]
+ ],
+ "fit_them": [
+  "You sell high-value recorded lectures and want <strong>browser-limited or apps-only playback</strong>, or L1 DRM and a desktop app on Business.",
+  "You mark <strong>written answers</strong>, such as UPSC mains or law, and need students to upload scanned copies inside a test.",
+  "You sell to companies that hand you <strong>SCORM</strong> files, and Business or Premium+ fits your budget.",
+  "You want a <strong>15-day refund window</strong> written in the terms, or phone support and up to 25 admins on Premium."
+ ],
+ "fit_us": [
+  "You want <strong>your own Android app from the first plan</strong>, in your own Play Console.",
+  "You want <strong>0% commission from ₹3,999 a month</strong>, with no yearly lock-in on monthly plans.",
+  "You want an <strong>iPhone app</strong> on Growth or Pro, after 30 days, without an enterprise-size bill.",
+  "Your tests are <strong>multiple choice</strong> and you need rank, percentile and negative marking.",
+  "Your yearly sales are still small and you want the lower fixed fee: ₹6,999 a year + 10% of sales."
+ ],
+ "move": {
+  "export": "Download learner, progress and score reports from Reports; Learnyst emails them as files. Keep your original videos, because its course backup uses credits.",
+  "keep": "Bulk-import your student list and share the new link. Keep Learnyst running until its paid term ends, so nobody loses a class."
+ },
+ "faq": [
+  [
+   "How much does Learnyst cost in India in 2026?",
+   "On 28 December 2026 Learnyst’s pricing page showed Launcher at ₹15,000 a year plus 10% of sales. With yearly billing, Professional is ₹8,099, Premium ₹13,499 and Business ₹44,999 a month, all at 0% revenue share. Paid month by month they are ₹8,999, ₹14,999 and ₹49,999. GST is extra, and Enterprise is priced on request."
+  ],
+  [
+   "Does Learnyst take a percentage of my course sales?",
+   "Only on revenue-share plans. Launcher takes 10% of sales on top of ₹15,000 a year. Professional, Premium and Business take 0%. AllCoaching works in a similar way: 10%, 7.5% or 5% on yearly plans from ₹6,999, and 0% on monthly plans from ₹3,999. Payment-gateway charges are separate on AllCoaching, and GST is extra on both platforms."
+  ],
+  [
+   "Which Learnyst plan gives me my own branded Android app?",
+   "Premium, at ₹13,499 a month with yearly billing, which is ₹1,61,988 for 12 months plus GST. Its separate revenue-share page lists a Premium with the app at ₹44,997 a year + 7% of sales, so ask which applies. Both need an annual commitment, and apps are published under Learnyst’s developer account. AllCoaching includes your own Android app on every plan, published in your own Play Console, from ₹6,999 a year + 10% of sales."
+  ],
+  [
+   "What is a good Learnyst alternative for a teacher who wants their own app?",
+   "AllCoaching fits a teacher who wants an own-name Android app without a large yearly bill. Yearly Starter is ₹6,999 + 10% of sales, or monthly Starter is ₹3,999 at 0%, + 18% GST. Stay with Learnyst if you need L1 DRM, apps-only video, a desktop app, SCORM or students uploading written answers, because AllCoaching does not offer those."
+  ],
+  [
+   "Can I move from Learnyst to AllCoaching without losing students?",
+   "Yes, if you run both for a short time. Download learner and progress reports from Learnyst, keep your original videos and PDFs, and build one course in the AllCoaching 7-day free trial. Bulk-import your students, then send the new link. Let the Learnyst plan run until its paid term ends. Old test scores stay in your downloaded reports."
+  ],
+  [
+   "वीडियो चोरी रोकने के लिए Learnyst लूँ या AllCoaching?",
+   "अगर रिकॉर्डिंग रोकना आपकी सबसे बड़ी ज़रूरत है, तो Learnyst देखिए। उसमें वीडियो को चुने हुए ब्राउज़र या ऐप तक सीमित कर सकते हैं, और Business प्लान में L1 DRM है। AllCoaching के हर प्लान में वीडियो DRM और वॉटरमार्क है, और अपना Android ऐप भी, ₹6,999 सालाना + बिक्री पर 10% से। GST अलग है। कोई भी DRM हर ब्राउज़र पर पूरी सुरक्षा नहीं देता।"
+  ],
+  [
+   "Learnyst में अपने नाम का ऐप कितने का पड़ता है?",
+   "28 दिसंबर 2026 को Learnyst के Premium प्लान में अपने नाम का Android ऐप था। सालाना बिलिंग पर यह ₹13,499 महीना, यानी साल का ₹1,61,988 है, GST अलग। उसके एक दूसरे पेज पर ₹44,997 सालाना + 7% भी लिखा है, इसलिए पूछ लीजिए कि कौन सा लागू है। AllCoaching में अपना Android ऐप हर प्लान में है: ₹6,999 सालाना + बिक्री पर 10%, या ₹3,999 महीना और 0% कमीशन।"
+  ],
+  [
+   "Main bank exam padhata hoon, 300 students hain, Learnyst sahi rahega ya AllCoaching?",
+   "Agar 300 students ₹1,500 dete hain to saal ki fees ₹4,50,000 hui. AllCoaching yearly Growth ₹46,749 padega, ya monthly Starter 12 mahine ka ₹47,988, 0% commission par. Android app aapke naam ka hai. Learnyst Launcher ₹15,000 + ₹45,000 = ₹60,000 padega. MCQ mock, rank aur negative marking ke liye AllCoaching theek hai. Video par sabse sakht control chahiye to Learnyst dekhiye. GST dono mein alag hai."
+  ],
+  [
+   "Learnyst ka 10% revenue share dena sahi hai ya 0% wala plan loon?",
+   "Learnyst par yearly billing mein hisaab lagbhag ₹8.2 lakh ki saalana sales par badalta hai. Usse kam sales ho to Launcher (₹15,000 + 10%) sasta padta hai, usse zyada ho to Professional (₹97,188, 0%). AllCoaching mein lagbhag ₹4.7 lakh ke baad monthly Starter, ₹47,988 for 12 months at 0%, sabse kam kharch wala plan hota hai. Sab par GST alag hai."
+  ]
+ ],
+ "related": [
+  [
+   "/blog/spayee-learnyst-alternative-india",
+   "Spayee and Learnyst alternatives"
+  ],
+  [
+   "/blog/video-drm-protection-for-indian-course-creators",
+   "Video DRM explained"
+  ],
+  [
+   "/vs/edmingle",
+   "Edmingle or AllCoaching"
+  ]
+ ],
+ "sources": [
+  [
+   "learnyst.com/pricing",
+   "https://www.learnyst.com/pricing"
+  ],
+  [
+   "revenue-share plans",
+   "https://www.learnyst.com/leap-pricing"
+  ],
+  [
+   "terms",
+   "https://www.learnyst.com/terms-and-conditions"
+  ],
+  [
+   "DRM guide",
+   "https://support.learnyst.com/learnyst-drm-protect-your-course-videos-from-screen-recording-and-piracy"
+  ],
+  [
+   "payment gateways",
+   "https://support.learnyst.com/configuring-payment-gateways"
+  ],
+  [
+   "Play Console steps",
+   "https://support.learnyst.com/-set-up-google-play-console-access-for-your-branded-mobile-app"
+  ],
+  [
+   "AI Essay Grader",
+   "https://support.learnyst.com/ai-essay-grader-overview"
+  ],
+  [
+   "Super Live credits",
+   "https://support.learnyst.com/super-live-credits-terms-and-conditions"
+  ]
+ ],
+ "index_line": "Lists ₹15,000 a year + 10% of sales, or ₹8,099 to ₹44,999 a month at 0%, with an own-name Android app from Premium. AllCoaching includes it from ₹6,999 a year + 10%, or ₹3,999 a month at 0%."
+}

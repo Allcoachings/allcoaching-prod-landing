@@ -1,6 +1,6 @@
 {
  "slug": "review-of-top-10-course-selling-apps-in-india",
- "checked": "24 Oct 2026; Learnyst 27 Nov 2026",
+ "checked": "28 Dec 2026 (cost block); other blocks 24 Oct 2026",
  "cover": {
   "eyebrow": "Ranked review",
   "lines": [
@@ -131,17 +131,17 @@
     "name": "Classplus",
     "plans": [
      [
-      29999,
+      19999,
       0
      ]
     ],
-    "note": "Classplus: listed price; fee on sales not stated"
+    "note": "Classplus: Starter, 1 year, + GST; fee on sales not stated"
    },
    {
     "name": "Learnyst",
     "plans": [
      [
-      27000,
+      15000,
       0.1
      ],
      [
@@ -149,7 +149,25 @@
       0
      ]
     ],
-    "note": "Learnyst: Launcher or Professional (annual), taxes extra"
+    "note": "Learnyst: Launcher or Professional billed yearly, + GST; own-name app not included"
+   },
+   {
+    "name": "Graphy",
+    "plans": [
+     [
+      24999,
+      0.1
+     ],
+     [
+      49999,
+      0.075
+     ],
+     [
+      99999,
+      0.05
+     ]
+    ],
+    "note": "Graphy: Launch, Grow or Rise; GST not stated"
    },
    {
     "name": "TagMango",
@@ -167,11 +185,21 @@
       0.035
      ],
      [
-      360000,
+      420000,
       0
      ]
     ],
-    "note": "TagMango: Basic (up to 200 students) to Ultimate, + GST; domain setup not included"
+    "note": "TagMango: Basic (up to 200 students) to Ultimate, + GST; domain and app not included"
+   },
+   {
+    "name": "SuperProfile",
+    "plans": [
+     [
+      4236,
+      0.05
+     ]
+    ],
+    "note": "SuperProfile: Basic yearly, ₹4,999 with GST, shown here without GST; own app not listed"
    }
   ]
  },

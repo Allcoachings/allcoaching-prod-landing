@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/best-zero-commission-teaching-platform-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -86,7 +86,7 @@ Each option is described as its own company describes it, with the 0% plan's pub
 
 Good at
 
-Courses, mock tests and live classes with test series and branded apps; it offers the "Features required to market and sell your content online across globe".[1]
+Courses, mock tests and live classes with test series and branded apps; it offers the "Features required to market and sell your content online".[1]
 
 Published 0% plan
 
@@ -94,11 +94,11 @@ Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction
 
 Free trial
 
-Not stated as a trial; buttons say "Get started for free".
+Listed on the 0% plans, no credit card needed; length not stated.
 
 Check
 
-Its Launcher plan (₹27,000/yr) takes 10% of sales, so 0% applies only to the monthly plans. Apps are published under Learnyst's developer account; a branded Android app starts from Premium.
+Its Launcher plan (₹15,000/yr) takes 10% of sales, so 0% applies only to the monthly plans. Apps are published under Learnyst's developer account; a branded Android app starts from Premium.
 
 Best for
 
@@ -248,7 +248,7 @@ The table puts the published facts next to each other. "Not stated" means the of
 
 | Platform | Lowest 0% plan | Billed annually | Other charges stated | Free trial |
 | --- | --- | --- | --- | --- |
-| Learnyst | Professional, ₹8,999 a month | ₹8,099 a month | Taxes extra | "Get started for free" |
+| Learnyst | Professional, ₹8,999 a month | ₹8,099 a month | Taxes extra | Free trial, no card; length not stated |
 | TagMango | Ultimate, ₹30,000 a month | Not stated | GST extra; gateway from 1.9% | Not stated |
 | Kajabi | Basic, $179 a month | $143 a month | Card processing fees | 14 days |
 | Thinkific | Start, $109 a month | $82 a month | Payment processing (2.9% via Thinkific Payments) | 30 days |
@@ -369,7 +369,7 @@ Yes. Exly Starter has no annual fee and TagMango Basic has no fixed fee, but bot
 
 **Is Learnyst zero commission?**
 
-Only on its monthly plans. Professional, Premium and Business list 0% transaction fees; the Launcher plan at ₹27,000 a year takes 10% of sales. Taxes are extra on all plans.
+Only on its monthly plans. Professional, Premium and Business list 0% transaction fees; the Launcher plan at ₹15,000 a year takes 10% of sales. Taxes are extra on all plans.
 
 **Should a new educator choose a zero-commission platform?**
 
@@ -377,7 +377,7 @@ Usually not at the start. A 0% plan's fixed fee is due before your first sale. A
 
 ## Sources
 
-1. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+1. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 2. TagMango pricing, [tagmango.com/pricing](https://tagmango.com/pricing), checked 24 Oct 2026.
 3. Kajabi pricing, [kajabi.com/pricing](https://www.kajabi.com/pricing-new), checked 24 Oct 2026.
 4. Thinkific pricing, [thinkific.com/pricing](https://www.thinkific.com/pricing/), checked 24 Oct 2026.

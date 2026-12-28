@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/teachable-thinkific-alternative-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -35,7 +35,7 @@ The right Teachable or Thinkific alternative depends mostly on one question: whe
 | If you | Pick | Why |
 | --- | --- | --- |
 | Your students are in India and pay by UPI | **AllCoaching** | Own domain, Android app (iOS on Growth and Pro, after 30 days) and UPI checkout on every plan, 0% commission monthly from ₹3,999 |
-| Your academy is mostly mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plans |
+| Your academy is mostly mock tests | **Learnyst** | Test-series focus; Launcher ₹15,000/yr + 10%, or 0% fee on monthly plans |
 | You run a training business with batches and branches | **Edmingle** | Plans from ₹7,499 a month billed annually, taxes extra |
 | Most of your buyers are abroad and pay in dollars | **Teachable or Thinkific (stay)** | Global payments; Teachable from US$29, Thinkific from US$82 a month billed annually |
 
@@ -122,11 +122,11 @@ Courses, mock tests and live classes with content protection and test series; it
 
 Published price
 
-Launcher ₹27,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; higher plans up to ₹49,999/month; taxes extra.[3]
+Launcher ₹15,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; higher plans up to ₹49,999/month; taxes extra.[3]
 
 Free trial
 
-Not stated as a trial; buttons say "Get started for free".
+Listed on the 0% plans, no credit card needed; length not stated.
 
 Check
 
@@ -210,11 +210,11 @@ The table puts the published facts next to each other. "Not stated" means the of
 
 |  | Teachable | Thinkific | Learnyst | AllCoaching |
 | --- | --- | --- | --- | --- |
-| Lowest published price | US$29 a month, billed annually (Starter) | US$82 a month, billed annually (Start) | ₹27,000 a year (Launcher) | ₹3,999 a month (Starter monthly, 0%) or ₹6,999 a year (Starter yearly, + 10%) |
+| Lowest published price | US$29 a month, billed annually (Starter) | US$82 a month, billed annually (Start) | ₹15,000 a year (Launcher) | ₹3,999 a month (Starter monthly, 0%) or ₹6,999 a year (Starter yearly, + 10%) |
 | Currency | US dollars | US dollars | Rupees | Rupees |
 | Fee on sales | 7.5% on Starter; 0% on Builder and Growth (processing fees separate) | No platform fee stated; payment processing fees apply | 10% on Launcher; 0% on monthly plans | 0% on monthly plans; 10%, 7.5% or 5% on yearly plans, only when you sell |
 | UPI checkout | Not stated on pricing page | Not stated on pricing page | Not stated on pricing page | Yes, UPI and card |
-| Free trial | 7 days + 30-day guarantee | 30 days | "Get started for free" | 7 days, no card |
+| Free trial | 7 days + 30-day guarantee | 30 days | Free trial, no card; length not stated | 7 days, no card |
 | Own branded app | Ask Teachable | US$199 a month add-on | Branded Android from Premium, under Learnyst's developer account | Android every plan; iOS on Growth and Pro, after 30 days |
 
 Edmingle and Graphy are covered in the option cards above. If you are also weighing an all-in-one marketing suite, see our [Kajabi alternative in India](https://allcoaching.in/blog/kajabi-alternative-india-for-educators) guide, built the same way.
@@ -227,10 +227,10 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst | Edmingle |
 | --- | --- | --- | --- |
-| ₹50,000 | ₹11,999 (Starter yearly) | ₹32,000 | ₹89,988 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹37,000 | ₹89,988 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹57,000 | ₹89,988 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹77,000 | ₹89,988 |
+| ₹50,000 | ₹11,999 (Starter yearly) | ₹20,000 | ₹89,988 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹25,000 | ₹89,988 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹45,000 | ₹89,988 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹65,000 | ₹89,988 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹89,988 |
 | ₹15 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹89,988 |
 
@@ -341,7 +341,7 @@ Upload your course to the new academy, keep existing students on the old platfor
 
 1. Teachable pricing, [teachable.com/pricing](https://www.teachable.com/pricing), checked 24 Oct 2026.
 2. Thinkific pricing, [thinkific.com/pricing](https://www.thinkific.com/pricing/), checked 24 Oct 2026.
-3. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+3. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 4. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.
 5. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing), checked 24 Oct 2026; the page showed non-Indian prices from our connection, so rupee plans are not quoted here.
 6. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).

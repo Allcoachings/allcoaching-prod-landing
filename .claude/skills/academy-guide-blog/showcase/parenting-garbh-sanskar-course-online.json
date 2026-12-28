@@ -1,0 +1,130 @@
+{
+ "academy": "Janani Path",
+ "ini": "JP",
+ "domain": "jananipath.in",
+ "c": "#8A3B6B",
+ "c2": "#E9A15B",
+ "light": "Calm classes",
+ "bold": "for new parents.",
+ "chips": [
+  "Your own parenting academy",
+  "Mothers, fathers, families"
+ ],
+ "courses": [
+  {
+   "t": "Garbh Sanskar Batch",
+   "s": "Three months, live"
+  },
+  {
+   "t": "Calm Parenting",
+   "s": "Five live weeks"
+  },
+  {
+   "t": "New Mothers' Circle",
+   "s": "Weekly, small group"
+  }
+ ],
+ "lesson": {
+  "t": "Rest from head to foot",
+  "i": [
+   "Danger signs: when to call a doctor",
+   "Rest from head to foot",
+   "A song your family knows",
+   "A letter to your baby",
+   "Who will help at home?"
+  ]
+ },
+ "test": {
+  "q": "Severe headache and blurred vision since morning. What do you do first?",
+  "o": [
+   "Play the relaxation lesson",
+   "Ask in the live class",
+   "Go to my doctor now",
+   "Drink water and sleep"
+  ],
+  "a": 2
+ },
+ "live": {
+  "t": "Evening circle: breathe and rest",
+  "d": [
+   "I missed three days. Is that all right?",
+   "Of course. Just start again today."
+  ]
+ },
+ "pl": "One family,",
+ "pb": "four steps",
+ "path": [
+  [
+   "mic",
+   "Free talk",
+   "At a clinic or a school"
+  ],
+  [
+   "live",
+   "Live batch",
+   "Small group, fixed dates"
+  ],
+  [
+   "lock",
+   "Recordings",
+   "Only for enrolled families"
+  ],
+  [
+   "heart",
+   "New mothers' circle",
+   "Support after the birth"
+  ]
+ ],
+ "now": [
+  [
+   "chat",
+   "WhatsApp groups"
+  ],
+  [
+   "web",
+   "YouTube links"
+  ],
+  [
+   "pay",
+   "UPI screenshots"
+  ],
+  [
+   "file",
+   "Paper lists"
+  ]
+ ],
+ "gl": "What this class",
+ "gb": "really needs",
+ "grid": [
+  [
+   "lock",
+   "Private recordings",
+   "Only the batch can open them"
+  ],
+  [
+   "people",
+   "Small circles",
+   "You know every name"
+  ],
+  [
+   "globe",
+   "Their language",
+   "Songs and lessons they understand"
+  ],
+  [
+   "bolt",
+   "Safety list",
+   "Danger signs in the first lesson"
+  ],
+  [
+   "ok",
+   "Clear consent",
+   "Ask before any photo or story"
+  ],
+  [
+   "home",
+   "Family tasks",
+   "Five minutes for the father"
+  ]
+ ]
+}

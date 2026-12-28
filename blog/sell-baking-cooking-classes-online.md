@@ -128,7 +128,7 @@ A short quiz works for baking science, such as why the cake cracked or which lea
 
 ## Do I need an FSSAI licence to teach baking?
 
-**FSSAI registration is about selling food. If you also sell cakes, you need it for that business.** From 1 April 2026, basic registration covers food businesses with a turnover up to ₹1.5 crore, raised from ₹12 lakh, according to a law firm's summary of the FSSAI order.2 If you ship ingredients or baked samples to students, ask FSSAI or your accountant before you begin.
+**FSSAI registration is about selling food. If you also sell cakes, you need it for that business.** From 1 April 2026, basic registration covers food businesses with a turnover up to ₹1.5 crore, raised from ₹12 lakh, under an FSSAI order of 13 March 2026.2 If you ship ingredients or baked samples to students, ask FSSAI or your accountant before you begin.
 
 Keep the two incomes apart. Cake orders and course fees are different businesses for your accounts, and a student's recipe question should not get lost among delivery messages. Do not promise that a student will earn a fixed amount from home baking.
 
@@ -278,7 +278,7 @@ Ye aapki saal ki kul kamai aur state par depend karta hai. Course ki fees aur ca
 ## Sources
 
 1. Google Keyword Planner, average monthly searches in India, Dec 2025 to Nov 2026. Google rounds these figures. [ads.google.com](https://ads.google.com/home/tools/keyword-planner/), checked 27 Dec 2026.
-2. S.S. Rana and Co., "FSSAI Raises Turnover Limits for Food Business Registration and Licensing", May 2026, [ssrana.in](https://ssrana.in/articles/fssai-raises-turnover-limits-for-food-business-registration-and-licensing/), checked 27 Dec 2026.
+2. FSSAI, [order on revised turnover thresholds](https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf), 13 March 2026, and [press release on the reforms](https://fssai.gov.in/upload/uploadfiles/files/Press%20Release_FSSAI%20Reforms_130326.pdf), checked 28 Dec 2026.
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

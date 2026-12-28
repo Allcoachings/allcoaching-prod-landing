@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/winuall-alternative-for-coaching-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 13 min read
 
 **On this page**
 
@@ -22,7 +22,7 @@ We are AllCoaching, so read this knowing who wrote it. We are one of the five op
 
 - **winuall.com now redirects to edify.club, an unrelated refurbished-laptop store** (checked 24 Oct 2026); no official Winuall page could be found.
 - **Secure five things first:** student list, payment records, original content files, your domain login and your app listing details.
-- **Classplus lists ₹29,999 for 1 year;** Learnyst lists ₹27,000 a year + 10% (Launcher); Edmingle starts at ₹7,499 a month billed annually; AppX lists no price.
+- **Classplus lists ₹29,999 for 1 year;** Learnyst lists ₹15,000 a year + 10% (Launcher); Edmingle starts at ₹7,499 a month billed annually; AppX lists no price.
 - **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission,** or Starter is ₹6,999 a year plus a 10% fee on sales; GST extra; 7-day free trial, no card.
 - **On published prices, AllCoaching costs less than Classplus up to about ₹2.3 lakh of sales a year;** above that, Classplus's listed price is lower on paper.
 - **Every AllCoaching plan includes your own domain, your own Android app (iOS app on Growth and Pro, after 30 days) and separate teacher logins,** so a multi-teacher institute can rebuild in one place.
@@ -36,7 +36,7 @@ Secure your data this week, then choose a platform by how you want to run the in
 | --- | --- | --- |
 | Rebuild your own website and app yourself | **AllCoaching** | Own domain, Android app (iOS on Growth and Pro, after 30 days) and teacher logins on every plan |
 | Established institute wanting a flat yearly price | **Classplus** | Lists ₹29,999 a year; ask about GST, fees on sales and renewal |
-| Your institute is mostly mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10% |
+| Your institute is mostly mock tests | **Learnyst** | Test-series focus; Launcher ₹15,000/yr + 10% |
 | You want someone to rebuild it for you | **AppX** | Done-for-you setup; price given after a free demo |
 
 If your Winuall app is still running, you have time to do this calmly. If it has stopped, start with the checklist in the next section today.
@@ -61,7 +61,7 @@ Of the five, the student list and the original files matter most. With those two
 
 ## How we compared Winuall alternatives
 
-We compared five platforms coaching institutes in India often shortlist: AllCoaching, Classplus, Learnyst, Edmingle and AppX. We checked each on its own website on 24 Oct 2026.
+We compared five platforms coaching institutes in India often shortlist: AllCoaching, Classplus, Learnyst, Edmingle and AppX. We checked each on its own website on 24 Oct 2026, and Learnyst again on 28 Dec 2026.
 
 1. **Price you can see before signing up**, from the official pricing page only.
 2. **Fee on your sales**, because a percentage changes the total as you grow.
@@ -129,11 +129,11 @@ Courses, mock tests and live classes with test series and content protection.
 
 Published price
 
-Launcher ₹27,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; taxes extra.[3]
+Launcher ₹15,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; taxes extra.[3]
 
 Free trial
 
-Buttons say "Get started for free"; trial length not stated.
+Listed on the 0% plans, no credit card needed; length not stated.
 
 Check
 
@@ -187,10 +187,10 @@ The table puts the published facts next to each other. "Not stated" means the of
 
 |  | Classplus | Learnyst | Edmingle | AllCoaching |
 | --- | --- | --- | --- | --- |
-| Lowest published price | ₹29,999 a year | ₹27,000 a year (Launcher) | ₹7,499 a month, billed annually (Core) | ₹6,999 a year (Starter) |
+| Lowest published price | ₹29,999 a year | ₹15,000 a year (Launcher) | ₹7,499 a month, billed annually (Core) | ₹6,999 a year (Starter) |
 | Fee on sales | Not stated | 10% on Launcher; 0% on monthly plans | Not stated | 0% on monthly plans · 10%, 7.5% or 5% on yearly |
 | Taxes | Not stated | Extra | Extra | 18% GST extra |
-| Free trial | Not mentioned | "Get started for free" | 7 days | 7 days, no card |
+| Free trial | Not mentioned | Free trial, no card; length not stated | 7 days | 7 days, no card |
 | Own domain website | Website included; ask about domain | Ask | Yes, from Core | Yes, every plan |
 | Branded Android and iOS app | Android app listed; iOS not listed | Branded Android from Premium; both from Business, under Learnyst's developer account | Branded Android from Prime; iOS from Power | Yes, every plan |
 | How you start | Sales conversation | Sign up | Free start | Self-serve sign-up |
@@ -205,10 +205,10 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Edmingle |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹27,000 | ₹89,988 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹37,000 | ₹89,988 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹57,000 | ₹89,988 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹77,000 | ₹89,988 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹15,000 | ₹89,988 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹25,000 | ₹89,988 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹45,000 | ₹89,988 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹65,000 | ₹89,988 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹97,188 | ₹89,988 |
 
 **The honest reading:** up to about ₹2.3 lakh of sales a year, AllCoaching costs less on published prices. Above that, Classplus's listed ₹29,999 is lower on paper, provided Classplus confirms there is no fee on sales. On AllCoaching, above about ₹4 lakh a year a monthly plan at 0% commission usually leaves you more than yearly Starter. Learnyst's Launcher costs more than AllCoaching at every level on the table, and Edmingle's Core plan starts at ₹89,988 a year billed annually. AppX is not on the table because it lists no price.
@@ -304,7 +304,7 @@ Probably, unless your old app was published under your own Google Play developer
 
 **Can a coaching institute run an app without any yearly fee?**
 
-Not among the platforms we checked for institutes. AllCoaching Starter is ₹6,999 a year plus 10% on sales (the monthly plans take 0% commission for ₹3,999, ₹5,999 or ₹7,999 a month), Learnyst Launcher is ₹27,000 a year plus 10%, and Classplus lists ₹29,999 a year.
+Not among the platforms we checked for institutes. AllCoaching Starter is ₹6,999 a year plus 10% on sales (the monthly plans take 0% commission for ₹3,999, ₹5,999 or ₹7,999 a month), Learnyst Launcher is ₹15,000 a year plus 10%, and Classplus lists ₹29,999 a year.
 
 **Can each teacher in my institute have their own login?**
 
@@ -322,7 +322,7 @@ It depends on how much content and how many batches you have. Building one cours
 
 1. Winuall website, [winuall.com](https://winuall.com/), checked 24 Oct 2026; redirects to edify.club. www.winuall.com did not respond.
 2. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
-3. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+3. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 4. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.
 5. AppX website and FAQ, [appx.co.in](https://appx.co.in/), checked 24 Oct 2026.
 6. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).

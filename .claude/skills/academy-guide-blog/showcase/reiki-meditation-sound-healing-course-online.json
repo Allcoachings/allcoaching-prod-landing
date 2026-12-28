@@ -1,0 +1,8 @@
+{"academy":"Shaant Dhyan","ini":"SD","domain":"shaantdhyan.in","c":"#2B7A78","c2":"#8C6BD9","light":"Teach calmly.","bold":"On your own app.","chips":["Your own practice academy","Reiki, meditation, sound"],
+"courses":[{"t":"Reiki Level 1","s":"Hands and self practice"},{"t":"Morning Meditation","s":"Ten quiet minutes a day"},{"t":"21 Days of Sound","s":"One short session each day"}],
+"lesson":{"t":"Hand positions, one to four","i":["What this course does not claim","Hand positions, one to four","Your own practice, ten minutes","Asking before you place a hand","When to say: see your doctor"]},
+"test":{"q":"A student wants to stop her BP tablets after your class. What do you say?","o":["Your body knows best","Please ask your doctor first","Take half for a week","Do one more session"],"a":1},
+"live":{"t":"Practice circle: Level 1","d":["My mind keeps wandering.","That is common. Note it, then return."]},
+"pl":"One practice,","pb":"four small steps","path":[["live","Open session","Twenty minutes, for anyone"],["course","Foundation","Short lessons, in order"],["batch","21-day batch","One practice and one check-in"],["people","Next level","For those who kept the practice"]],
+"now":[["live","Zoom recordings"],["chat","WhatsApp group"],["mic","Voice notes"],["pay","UPI screenshots"]],
+"gl":"What a practice","gb":"course needs","grid":[["course","Short lessons","One posture or one sound each"],["lock","Paid access","Recordings for enrolled students"],["live","Weekly circle","Practise together, ask questions"],["pdf","Practice sheet","One page, in large type"],["heart","Safety note","Who should ask a doctor first"],["cert","Certificate","Of completion, from your academy"]]}

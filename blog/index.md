@@ -10,6 +10,106 @@ Newest first
 
 94 published · Newest first
 
+Compare · 2026
+
+### Best LMS in India 2026: How AllCoaching Is Different
+
+Best LMS in India for people who teach: a ten-question test for any platform, dated prices for six, and what AllCoaching does differently, with proof and limits.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Gaming or Game Development Teacher: Your Own Course and App
+
+Teach Unity, Unreal, BGMI, Valorant or streaming? Get your own course and app for ₹8,259 a year with GST + 10% per sale, plus the rules on footage and minors.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Mobile Repair, Electrician or Solar Trainer: Go Online
+
+Teach mobile repairing, electrician work, AC, CCTV, solar or drones? See what to put online, what must stay at the bench, the licence rules and platform cost.
+
+By Amit Ratan 26 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Teach Reiki, Meditation or Sound Healing Online in India
+
+Teach reiki, meditation, sound healing or breathwork? How to keep recordings for paid students, what a course page must not claim, and which plan fits you.
+
+By Amit Ratan 27 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Mushroom, Dairy or Dog Trainer: Sell Your Course Online
+
+Teach mushroom growing, dairy, poultry, gardening or dog training? See which platform fits, whether a ₹299 course pays, and what you must never promise farmers.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Online Quran, Sanskrit & Gita Teachers: Your Own Academy App
+
+Run an online Quran academy or teach Sanskrit or the Gita? Six situations answered: teacher logins, UK and UAE slots, fees not donations, rules and your plan.
+
+By Amit Ratan 26 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Parenting or Garbh Sanskar Teacher: Sell Your Batch Online
+
+Parenting coach or garbh sanskar teacher? Sell a 5-week or 3-month batch from your own page, show recordings only to enrolled mothers, and avoid unsafe claims.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### E-commerce or Import Export Trainer: Sell Your Own Course
+
+Teach Amazon, Meesho, dropshipping or export papers? See which platform and plan fit your case, how to teach non-technical students, and the claims to avoid.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Teach Acting, Voice-Over or Anchoring Online on Your Own App
+
+Acting coach, voice-over artist or anchoring teacher? Six situations answered: a 3-month program, checking audio files, self-tapes, rights, fees and your plan.
+
+By Amit Ratan 26 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Computer Institute Software: Fees, Attendance, Online Class
+
+Own a computer institute or typing centre? See what one studio does for fees, attendance and online classes, what stays in your register, and which plan fits.
+
+By Amit Ratan 26 min read
+
+Read guide
+
 Sell courses · 2026
 
 ### AI Trainer: Sell Your ChatGPT, Claude or n8n Course
@@ -502,9 +602,9 @@ Read guide
 
 Sell courses · 2026
 
-### Astrology or Vastu Teacher: Sell Your Course Online
+### Sell an Astrology, Vastu, Tarot or Numerology Course Online
 
-Teach astrology, vastu, numerology or tarot? Plan a level-wise course, know what ads the law bars, separate classes from consultations, and pick the right plan.
+Astrology, vastu, tarot, numerology or palmistry teacher in India? Lesson outlines, sample tests, ad rules and which plan fits, in nine example situations.
 
 By Amit Ratan 8 min read
 

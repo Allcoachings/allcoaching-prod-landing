@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/testbook-alternative-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 13 min read
 
 **On this page**
 
@@ -26,7 +26,7 @@ We are AllCoaching, so read this knowing who wrote it. We quote Testbook only fr
 - **Your own test series means your name, price and student list,** and you find aspirants yourself through YouTube, WhatsApp and search.
 - **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission,** or Starter costs ₹6,999 a year + 10% on sales, GST extra, after a 7-day free trial with no card needed.
 - **Illustrative: a ₹499 SSC mock series sold to 200 aspirants is ₹99,800 of sales;** on Starter, the year costs ₹16,979 before GST.
-- **Test-focused platforms exist too:** Learnyst publishes Launcher at ₹27,000 a year + 10% of sales, taxes extra.
+- **Test-focused platforms exist too:** Learnyst publishes Launcher at ₹15,000 a year + 10% of sales, taxes extra.
 
 ## The short answer: partner, sell your own, or both
 
@@ -36,7 +36,7 @@ An educator looking for a Testbook alternative has three real options: partner w
 | --- | --- | --- |
 | You want to sell mocks under your own name | **Own academy** | AllCoaching: test series, own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day trial |
 | You write questions and want selling handled | **Testbook Partner** | Testbook says it handles marketing, promotions and technology; pay is not published |
-| Mock tests are almost your whole product | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10% of sales, taxes extra |
+| Mock tests are almost your whole product | **Learnyst** | Test-series focus; Launcher ₹15,000/yr + 10% of sales, taxes extra |
 | You want reach now and your own name too | **Do both** | Write for a brand and sell your own series on the side, if your agreement allows |
 
 SSC CGL, IBPS PO and RRB NTPC aspirants buy a lot of mocks, and they follow educators whose questions feel like the real paper. That is why so many educators want their own series.
@@ -160,11 +160,11 @@ Educators who teach in Hindi or a regional language and want a big audience. See
 
 Good at
 
-Courses, mock tests and live classes, with test series a core feature; it pitches "Features required to market and sell your content online across globe".[4]
+Courses, mock tests and live classes, with test series a core feature; it pitches "Features required to market and sell your content online".[4]
 
 Published price
 
-Launcher ₹27,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; taxes extra.[4]
+Launcher ₹15,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; taxes extra.[4]
 
 Check
 
@@ -325,7 +325,7 @@ Yes. On AllCoaching, test series, recorded courses, PDF notes and unlimited live
 1. Testbook Partner Faculty page, [testbook.com/teach](https://testbook.com/teach), checked 24 Oct 2026 (support described; no pay or revenue share published).
 2. Testbook Pass, [testbook.com/pass](https://testbook.com/pass), checked 24 Oct 2026.
 3. Adda247 website, [adda247.com](https://www.adda247.com/), checked 24 Oct 2026 (self-description; no educator programme page found).
-4. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+4. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**

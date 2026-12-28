@@ -1,0 +1,130 @@
+{
+ "academy": "Akshay Computers",
+ "ini": "AC",
+ "domain": "akshaycomputers.in",
+ "c": "#0F766E",
+ "c2": "#3BA7E0",
+ "light": "Your institute,",
+ "bold": "now online too.",
+ "chips": [
+  "Your own computer academy",
+  "Tally, DCA, CCC, typing"
+ ],
+ "courses": [
+  {
+   "t": "Tally with GST",
+   "s": "Lab batch and videos"
+  },
+  {
+   "t": "Excel for Shop Work",
+   "s": "For our old students"
+  },
+  {
+   "t": "DCA Morning Batch",
+   "s": "Notes, tests, live doubts"
+  }
+ ],
+ "lesson": {
+  "t": "Contra entry: cash to bank",
+  "i": [
+   "Create a company, set the year",
+   "Ledgers and groups made easy",
+   "Payment and receipt vouchers",
+   "Contra entry: cash to bank",
+   "Find five mistakes in the books"
+  ]
+ },
+ "test": {
+  "q": "The owner deposits ₹10,000 from the cash box in the shop's bank. Which voucher?",
+  "o": [
+   "Payment",
+   "Receipt",
+   "Contra",
+   "Journal"
+  ],
+  "a": 2
+ },
+ "live": {
+  "t": "Doubt class: GST on two bills",
+  "d": [
+   "Is this bill local or interstate?",
+   "Check the state on both addresses."
+  ]
+ },
+ "pl": "From one lab",
+ "pb": "to every student",
+ "path": [
+  [
+   "batch",
+   "Lab batch",
+   "Practice on real machines"
+  ],
+  [
+   "course",
+   "Online backup",
+   "Missed classes on the phone"
+  ],
+  [
+   "star",
+   "Old students",
+   "A short course for office work"
+  ],
+  [
+   "home",
+   "Second branch",
+   "Same lessons, its own batches"
+  ]
+ ],
+ "now": [
+  [
+   "file",
+   "Paper registers"
+  ],
+  [
+   "pay",
+   "Receipt book"
+  ],
+  [
+   "chat",
+   "WhatsApp groups"
+  ],
+  [
+   "tool",
+   "Pen drives"
+  ]
+ ],
+ "gl": "What an institute",
+ "gb": "can put together",
+ "grid": [
+  [
+   "batch",
+   "Lab batches",
+   "One batch for each time slot"
+  ],
+  [
+   "course",
+   "Recorded lessons",
+   "For the class a student missed"
+  ],
+  [
+   "test",
+   "Chapter tests",
+   "Timer, rank and solutions"
+  ],
+  [
+   "people",
+   "Attendance",
+   "By hand in the lab, then export"
+  ],
+  [
+   "cert",
+   "Honest certificate",
+   "Your course, in your name"
+  ],
+  [
+   "pay",
+   "Online fees",
+   "UPI and card, with a reminder"
+  ]
+ ]
+}

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/spayee-learnyst-alternative-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -16,13 +16,13 @@ If you are looking for a Spayee alternative, know first that spayee.com now redi
 
 We are AllCoaching, so read this knowing who wrote it. Every competitor price below comes from that company's own website, with the link and the date we checked it (24 Oct 2026), and we say where another platform fits better than ours.
 
-Learnyst publishes its prices: Launcher at ₹27,000 a year plus 10% of sales, and subscription plans from ₹8,999 a month (₹8,099 a month billed annually) with 0% transaction fees, taxes extra.[2] Spayee has no separate pricing any more; see Graphy below.
+Learnyst publishes its prices: Launcher at ₹15,000 a year plus 10% of sales, and subscription plans from ₹8,999 a month (₹8,099 a month billed annually) with 0% transaction fees, taxes extra.[2] Spayee has no separate pricing any more; see Graphy below. For a side-by-side with sums, see [Learnyst or AllCoaching](https://allcoaching.in/vs/learnyst); to test any platform, use the ten questions in [best LMS in India](https://allcoaching.in/blog/best-lms-in-india).
 
 ## Key takeaways
 
 - **spayee.com now redirects to graphy.com** (checked 24 Oct 2026). Treat a Spayee account as a Graphy account and compare Graphy's current plans.
 - **Graphy's rupee prices could not be confirmed on 24 Oct 2026,** because its pricing page shows prices by country; check graphy.com/pricing from India. It offers a 14-day free trial.
-- **Learnyst Launcher costs ₹27,000 a year + 10% of sales;** Professional costs ₹8,999 a month (₹8,099 billed annually) with 0% transaction fees; Premium and Business go up to ₹49,999 a month; taxes extra.
+- **Learnyst Launcher costs ₹15,000 a year + 10% of sales;** Professional costs ₹8,999 a month (₹8,099 billed annually) with 0% transaction fees; Premium and Business go up to ₹49,999 a month; taxes extra.
 - **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission**; **yearly plans start at ₹6,999 + 10% on sales (Starter)**; GST extra; 7-day free trial with no card.
 - **On published prices before taxes, AllCoaching's lowest-cost plan costs less than Learnyst's at every sales level;** above about ₹4.7 lakh a year that plan is Starter monthly at 0% commission, ₹47,988 a year (₹3,999 a month), against ₹97,188 for Learnyst Professional billed annually.
 - **Learnyst and Testpress advertise DRM content protection;** every AllCoaching plan also includes DRM and watermarking on uploaded course video, so compare how each handles tests and mocks.
@@ -35,7 +35,7 @@ There is no single best Spayee or Learnyst alternative. There is a best fit for 
 | If you | Pick | Why |
 | --- | --- | --- |
 | You want your own website and app, built yourself | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
-| Mock tests are your product and DRM matters | **Learnyst (stay)** | Test series with DRM; Launcher ₹27,000/yr + 10% |
+| Mock tests are your product and DRM matters | **Learnyst (stay)** | Test series with DRM; Launcher ₹15,000/yr + 10% |
 | Test-heavy academy wanting 0% fees on a flat plan | **Learnyst Professional** | 0% transaction fee, DRM, ₹8,099/month billed annually + taxes |
 | You were on Spayee and like the product | **Graphy** | spayee.com now redirects here; check its rupee plans |
 
@@ -61,7 +61,7 @@ When we visited spayee.com on 24 Oct 2026, it redirected to graphy.com.[1] Graph
 
 ### 2. The fixed cost before you earn
 
-Learnyst gives you two shapes of price. Launcher is ₹27,000 a year with 10% of sales and "No monthly fee". Professional is ₹8,999 a month, or ₹8,099 a month billed annually, which is ₹97,188 a year, with 0% transaction fees. The second is strong at high sales and heavy at low sales.
+Learnyst gives you two shapes of price. Launcher is ₹15,000 a year with 10% of sales and "No monthly bill". Professional is ₹8,999 a month, or ₹8,099 a month billed annually, which is ₹97,188 a year, with 0% transaction fees. The second is strong at high sales and heavy at low sales.
 
 Question educators ask
 
@@ -107,19 +107,19 @@ Exam and skill educators who want their own brand and app and want to set it up 
 
 Good at
 
-Courses, mock tests and live classes with DRM content protection and test series; it offers "features required to market and sell your content online across globe".
+Courses, mock tests and live classes with DRM content protection and test series; it offers "features required to market and sell your content online".
 
 Published price
 
-Launcher ₹27,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually), Premium ₹14,999/month (₹13,499), Business ₹49,999/month (₹44,999), all with 0% transaction fees; Enterprise on request; taxes extra.[2]
+Launcher ₹15,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually), Premium ₹14,999/month (₹13,499), Business ₹49,999/month (₹44,999), all with 0% transaction fees; Enterprise on request; taxes extra.[2]
 
 Free trial
 
-Not stated as a trial; the buttons say "Get started for free".
+Listed on the 0% plans, no credit card needed; length not stated.
 
 Check
 
-Professional includes a common Android and iOS app; branded Android from Premium; branded Android and iOS from Business, under Learnyst's developer account. A footnote says additional charges may apply.
+Launcher and Professional list "Custom domain & app"; branded Android from Premium; branded Android and iOS from Business, under Learnyst's developer account. A footnote says additional charges may apply.
 
 Best for
 
@@ -217,11 +217,11 @@ The table sets the published facts next to each other. "Not stated" means the of
 
 |  | Learnyst | Edmingle | Classplus | AllCoaching |
 | --- | --- | --- | --- | --- |
-| Lowest published price | ₹27,000 a year (Launcher) | ₹7,499 a month, billed annually (Core) | ₹29,999 a year | ₹3,999 a month (Starter monthly, 0%) or ₹6,999 a year (Starter yearly, + 10%) |
+| Lowest published price | ₹15,000 a year (Launcher) | ₹7,499 a month, billed annually (Core) | ₹29,999 a year | ₹3,999 a month (Starter monthly, 0%) or ₹6,999 a year (Starter yearly, + 10%) |
 | Fee on sales | 10% on Launcher; 0% on subscription plans | Not stated | Not stated | 0% on monthly plans; 10%, 7.5% or 5% on yearly plans |
 | Taxes | Extra | Extra | Not stated | GST extra |
-| Free trial | "Get started for free" | 7 days | Not mentioned | 7 days, no card |
-| Own Android app (iOS app on Growth and Pro, after 30 days) | Common app on Professional; branded Android from Premium; Android and iOS from Business, under Learnyst's developer account | Common app on Core; branded Android from Prime; iOS from Power | Android app listed; iOS not listed | Yes, every plan, on your own developer account |
+| Free trial | Free trial, no card; length not stated | 7 days | Not mentioned | 7 days, no card |
+| Own Android app (iOS app on Growth and Pro, after 30 days) | "Custom domain & app" on Launcher and Professional; branded Android from Premium; Android and iOS from Business, under Learnyst's developer account | Common app on Core; branded Android from Prime; iOS from Power | Android app listed; iOS not listed | Yes, every plan, on your own developer account |
 | DRM content protection | Advertised | Not stated | Not stated | Yes, DRM and watermarks on uploaded video |
 
 For more on the Classplus side, see the [Classplus alternative guide](https://allcoaching.in/blog/classplus-alternative-for-coaching-institutes) and the plan-by-plan [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus) page. For Graphy, see our [Graphy alternative](https://allcoaching.in/blog/graphy-alternative-for-course-creators-india) comparison.
@@ -234,13 +234,13 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst | Edmingle | Classplus |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹27,000 | ₹89,988 | ₹29,999 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹37,000 | ₹89,988 | ₹29,999 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹57,000 | ₹89,988 | ₹29,999 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹77,000 | ₹89,988 | ₹29,999 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,000 | ₹89,988 | ₹29,999 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹25,000 | ₹89,988 | ₹29,999 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹45,000 | ₹89,988 | ₹29,999 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹65,000 | ₹89,988 | ₹29,999 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹89,988 | ₹29,999 |
 
-**The honest reading:** Learnyst's Launcher plan costs ₹20,001 a year more than AllCoaching Starter at every sales level, because both take 10% and the yearly price differs. Learnyst's 0%-fee Professional plan (₹97,188 a year billed annually) does not cost less than AllCoaching at any level on these published prices: AllCoaching Starter monthly, also at 0% commission and with your own branded Android app, is ₹47,988 a year (₹3,999 a month), so above about ₹4.7 lakh of sales the gap is ₹49,200 a year. Classplus's flat listed price is lower on paper above about ₹2.3 lakh a year, provided it confirms there is no fee on sales. Edmingle Core (₹89,988) costs more than AllCoaching at every level on the table. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers.
+**The honest reading:** Learnyst's Launcher plan costs ₹8,001 a year more than AllCoaching Starter at every sales level, because both take 10% and the yearly price differs. Learnyst's 0%-fee Professional plan (₹97,188 a year billed annually) does not cost less than AllCoaching at any level on these published prices: AllCoaching Starter monthly, also at 0% commission and with your own branded Android app, is ₹47,988 a year (₹3,999 a month), so above about ₹4.7 lakh of sales the gap is ₹49,200 a year. Classplus's flat listed price is lower on paper above about ₹2.3 lakh a year, provided it confirms there is no fee on sales. Edmingle Core (₹89,988) costs more than AllCoaching at every level on the table. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers.
 
 Build your own academy. Try it free for 7 days.
 
@@ -316,11 +316,11 @@ Not as a separate product. On 24 Oct 2026, spayee.com redirected to graphy.com, 
 
 **How much does Learnyst cost in 2026?**
 
-Learnyst lists Launcher at ₹27,000 a year plus 10% of sales, Professional at ₹8,999 a month (₹8,099 billed annually), Premium at ₹14,999 a month and Business at ₹49,999 a month, with 0% transaction fees on the subscription plans and taxes extra (learnyst.com/pricing, checked 27 Nov 2026).
+Learnyst lists Launcher at ₹15,000 a year plus 10% of sales, Professional at ₹8,999 a month (₹8,099 billed annually), Premium at ₹14,999 a month and Business at ₹49,999 a month, with 0% transaction fees on the subscription plans and taxes extra (learnyst.com/pricing, checked 28 Dec 2026).
 
 **Is there a Learnyst alternative with no monthly fee?**
 
-Yes. AllCoaching Starter is ₹6,999 a year plus 10% on sales, with no monthly bill; yearly Growth (₹12,999 + 7.5%) and Pro (₹24,999 + 5%) also have no monthly bill. The monthly plans take 0% commission from ₹3,999 a month. Learnyst's own Launcher plan also has no monthly fee, at ₹27,000 a year plus 10% of sales.
+Yes. AllCoaching Starter is ₹6,999 a year plus 10% on sales, with no monthly bill; yearly Growth (₹12,999 + 7.5%) and Pro (₹24,999 + 5%) also have no monthly bill. The monthly plans take 0% commission from ₹3,999 a month. Learnyst's own Launcher plan also has no monthly fee, at ₹15,000 a year plus 10% of sales.
 
 **Does AllCoaching cost less than Learnyst?**
 
@@ -341,7 +341,7 @@ Most are tools, so finding students stays your job. Your own website, YouTube, I
 ## Sources
 
 1. Spayee website, [spayee.com](https://www.spayee.com/), checked 24 Oct 2026: redirects to graphy.com.
-2. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+2. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 3. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing), checked 24 Oct 2026; the page showed non-Indian prices from our connection, so rupee plans are not quoted here.
 4. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.
 5. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.

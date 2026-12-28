@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/best-platforms-for-individual-course-creators-vs-institutes · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 16 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 16 min read
 
 **On this page**
 
@@ -182,7 +182,7 @@ Courses, mock tests and live classes with content protection and test series.
 
 Published price
 
-Launcher ₹27,000/yr + 10%; Professional ₹8,999/month (₹8,099 billed annually), Premium ₹14,999/month, Business ₹49,999/month, all with 0% transaction fees; taxes extra.[5]
+Launcher ₹15,000/yr + 10%; Professional ₹8,999/month (₹8,099 billed annually), Premium ₹14,999/month, Business ₹49,999/month, all with 0% transaction fees; taxes extra.[5]
 
 Check
 
@@ -277,7 +277,7 @@ The table sets the published facts for the six rupee-priced platforms next to ea
 | AllCoaching | Academy you build yourself, like Shopify for coaching | 0% on monthly plans from ₹3,999/month; or ₹6,999/yr + 10% (Starter yearly) | Android every plan; iOS on Growth and Pro, after 30 days | Both |
 | Exly | "An all-in-one solution to all things business" | No upfront fee + 10% | Add-on from ₹60,000/yr | Solo |
 | TagMango | Courses, community and automation for coaches | No fixed fee + 10% | ₹74,999 + GST setup | Solo |
-| Learnyst | Courses, mock tests, test series | ₹27,000/yr + 10% | From Premium | Both |
+| Learnyst | Courses, mock tests, test series | ₹15,000/yr + 10% | From Premium | Both |
 | Classplus | "Your own brand's teaching app" | ₹29,999/yr | Android listed; iOS not listed | Institutes |
 | Edmingle | "Purpose-built for professional training and skilling businesses" | ₹7,499/month billed annually | Android from Prime; iOS from Power | Institutes |
 
@@ -401,7 +401,7 @@ Separate teacher logins, batches, how fees and instalments are handled, who owns
 2. Exly pricing, [exlyapp.com/pricing](https://exlyapp.com/pricing), checked 24 Oct 2026.
 3. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing), checked 24 Oct 2026; the page showed non-Indian prices from our connection, so rupee plans are not quoted here.
 4. TagMango pricing, [tagmango.com/pricing](https://tagmango.com/pricing), checked 24 Oct 2026.
-5. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+5. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 6. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
 7. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.
 8. AppX website and FAQ, [appx.co.in](https://appx.co.in/), checked 24 Oct 2026.
