@@ -23,7 +23,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 - **Your offline students will never open an app.** If their tests and notes stay on paper, put only your online batch on the academy for now.
 - **You expect the platform to bring new students.** Your students come from your classroom, parents and referrals.
 
-Batches with attendance: present, late or absent, marked from time in the live class or by hand.
+Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand.
 
 ## Why this pick
 

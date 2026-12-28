@@ -45,7 +45,7 @@ An online batch timetable: subject, days, time and teacher, with its live classe
 
 **Can we take attendance for online batches?**
 
-Yes. Attendance is marked from time in the live class or by hand, and exports as CSV.
+Yes. Attendance is marked from time in the built-in live room, or by hand, and exports as CSV.
 
 **Can students take mocks on the website too?**
 

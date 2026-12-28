@@ -86,7 +86,7 @@ The numbers are equal but the buyers are not. Handwriting is bought by a parent,
 
 Group children by class, not by quality. A Class 2 child and a Class 8 child need different sheets, even if both write badly.
 
-Batches with attendance: present, late or absent, marked from time in the live class or by hand. Studio preview · sample data.
+Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand. Studio preview · sample data.
 
 ### A 30-day handwriting batch, week by week
 

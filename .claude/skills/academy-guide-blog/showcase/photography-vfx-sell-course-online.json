@@ -1,0 +1,8 @@
+{"academy":"Golden Hour School","ini":"GH","domain":"goldenhourschool.in","c":"#B4430F","c2":"#F2A024","light":"Teach the shot.","bold":"Own the school.","chips":["Your own photo and film school","Weddings, products, VFX"],
+"courses":[{"t":"Wedding Day, Hour by Hour","s":"Haldi to vidaai, 12 lessons"},{"t":"Product Photos by Window","s":"With just a phone"},{"t":"Green Screen to Final","s":"Live VFX batch"}],
+"lesson":{"t":"Light a couple under a yellow mandap bulb","i":["Read the light before the couple comes","Where to stand during the pheras","Fixing mixed yellow and blue light","Family groups in ten minutes","Pick 400 frames from 4,000"]},
+"test":{"q":"The couple is sharp but the dancing guests are blurred. What do you change?","o":["A faster shutter speed","A lower ISO","A warmer white balance","A smaller file size"],"a":0},
+"live":{"t":"Portfolio review: five albums","d":["My mandap photos look orange. Why?","Two light sources. See this corner."]},
+"pl":"One path,","pb":"four products","path":[["cam","One open lesson","One photo, from setup to edit"],["course","Recorded course","One kind of shoot, start to end"],["live","Review batch","Student work discussed every week"],["star","Shoot day","In person, with written consent"]],
+"now":[["heart","Instagram DMs"],["file","Drive preset links"],["live","Zoom critiques"],["pay","UPI screenshots"]],
+"gl":"What a photo course","gb":"really needs","grid":[["cam","Behind the camera","Show where you stand and why"],["pdf","Shot lists","PDF, with preset links inside"],["live","Live critique","Five portfolios in an hour"],["test","Eye-training tests","Which setting caused this photo?"],["lock","Protected videos","Student name on screen"],["cert","Certificate","From your own school"]]}

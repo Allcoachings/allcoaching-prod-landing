@@ -1,6 +1,6 @@
-# Sell a Graphic Design, Video Editing or Photography Course
+# Sell Your Graphic Design or Video Editing Course Online
 
-> Designer, video editor or photographer? Six situations answered, from freelancers to wedding shooters: what to sell first, a 4-brief course and the plan that fits.
+> Designer or video editor? Six situations answered, from freelancers to wedding film editors: what to sell first, a 4-brief course and the plan that fits.
 
 Source: https://allcoaching.in/blog/sell-graphic-design-video-editing-course · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
@@ -106,7 +106,7 @@ For every brief give three things: the starting files, a one-page brief as PDF, 
 - **Enlarge the interface.** Many students watch on a phone.
 - **Show shortcut keys** on screen or say them.
 - **Give the starting files.** A student who begins from the same file can compare each step.
-- **For photography, film yourself shooting.** Show where you stand, where the light is, and the settings before the click.
+- **For photography, film yourself shooting** (more in our [photography and VFX guide](https://allcoaching.in/blog/photography-vfx-sell-course-online)). Show where you stand, where the light is, and the settings before the click.
 - **Name the software version**, because menus move.
 
 What students see in your app: your academy home, the lesson player and their library. Studio preview · sample data.

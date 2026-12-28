@@ -83,7 +83,7 @@ Ab nahi. Dono education technology hain, par Teachmint ki website classroom devi
 
 Koi bhi software khud students nahi laata. Chahe Teachmint ho, Classplus ho ya AllCoaching, aapke main raaste aapke YouTube, Instagram, WhatsApp groups, Google search aur offline batches hi rehte hain. Isliye platform chunte waqt dekhiye ki aapke brand ka naam kahan dikhta hai: aapke domain aur app par, ya platform ke.
 
-Batches with attendance: present, late or absent, marked from time in the live class or by hand.
+Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand.
 
 ## Teachmint, Classplus aur teesra option: ek-ek karke
 

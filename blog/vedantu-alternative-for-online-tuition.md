@@ -88,7 +88,7 @@ In one way, yes: a brand finds the students, and that is the hardest part. Your 
 
 A tutor with three batches often runs classes on a video app, notes in Drive, homework on WhatsApp and fees on UPI screenshots. It works until a parent asks for last month's receipt.
 
-Batches with attendance: present, late or absent, marked from time in the live class or by hand.
+Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand.
 
 ## 5 Vedantu alternatives for tutors, compared fairly
 

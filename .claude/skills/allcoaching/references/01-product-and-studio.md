@@ -50,3 +50,5 @@ Base `https://allcoaching-admin.b-cdn.net/v1/educator/`. Onboarding: `login/`, `
 - Confirm the studio no longer says "14 days" anywhere (fixed in the 29 Oct build; verify live).
 - Owner decision on the old live-classroom add-on plans shown in the studio.
 - Real Settings tab names and Analytics detail not documented; check the live studio before writing about them.
+
+**Checked in code, 28 Dec 2026:** batch attendance is automatic (with minutes) only for classes in the built-in live room; for Zoom and YouTube Live it is marked by hand. Course status is Draft, Published or Archived; there is no "private course" option. The Students tab shows progress in percent and finish date per student.

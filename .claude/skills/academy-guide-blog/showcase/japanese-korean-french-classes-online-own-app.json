@@ -1,0 +1,8 @@
+{"academy":"Teen Bhasha","ini":"TB","domain":"teenbhasha.in","c":"#D6336C","c2":"#7048E8","light":"Teach languages.","bold":"Your own app.","chips":["Your own language academy","Japanese, Korean, French"],
+"courses":[{"t":"Japanese N5 Batch","s":"Kana first, then grammar"},{"t":"Korean from Hangul","s":"Recorded and live"},{"t":"French A2 for Schools","s":"Evening batch"}],
+"lesson":{"t":"Particles: de, ni and o in one bus ride","i":["Hiragana in five rows","Numbers, dates and odd readings","Particles in one bus ride","Te-form with ten daily verbs","N5 listening: hear it twice"]},
+"test":{"q":"Watashi wa basu ___ gakkou e ikimasu. Which particle fits?","o":["ni","de","o","ga"],"a":1},
+"live":{"t":"Speaking hour: at the station","d":["Why de here, and not ni?","De marks how you travel. Say it once more."]},
+"pl":"One level,","pb":"four steps","path":[["bolt","Free script lesson","Read your first ten letters"],["live","Level batch","Fixed days, small group"],["test","Mock test month","Reading and grammar, timed"],["course","Next level","Same students, new batch"]],
+"now":[["chat","WhatsApp groups"],["file","Excel fee sheet"],["live","Meet links"],["pay","UPI screenshots"]],
+"gl":"What a language","gb":"class needs","grid":[["batch","Level batches","N5 and N4 kept apart"],["mic","Speaking hour","Live, everyone takes a turn"],["course","Grammar videos","Watch again before class"],["test","Timed tests","Vocabulary, grammar, reading"],["pdf","Kana and word sheets","PDF with your name on it"],["people","Attendance","See who is slipping away"]]}

@@ -207,7 +207,7 @@ If you also run ads, the same tagging tells you which channel brings enquiries. 
 
 **Your Google profile brings local students to your door; an online academy lets you keep teaching them between classes and reach students who cannot come to your city.** The profile and the academy should point to each other.
 
-Batches with attendance: present, late or absent, marked from time in the live class or by hand.
+Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand.
 
 From the map to the classroom to your academy. Studio preview · sample data.
 

@@ -201,3 +201,11 @@ Owner asked to optimise the site fully for AI bots and agents. Added: Content-Si
 - Each now opens with six example situations (students, fee, city or language) with the pick, the plan and the yearly cost, a lesson-by-lesson outline, first-month problems, where to sell and words to copy. FAQ in English, Hindi and Hinglish. The situations are examples and the pages say so.
 - `llms.txt` lists the situations for each post and has a "Skill and professional educators" block. The rule is in `academy-guide-blog` §0a, point 8.
 - **Plan page knows the 13 skills (owner, 2026-12-28: "Haan, jod do").** `/my-plan`, the MCP tool `recommend_plan` and `assets/webmcp.js` now accept singing, dance, art, baking, makeup, tailoring, design, marketing, excel, speaking, astrology, craft and handwriting, plus everyday words such as mehndi, silai and cooking (`PL_ALIAS`). Each answer names the skill, links its guide and says when another tool fits better (`PL_NOT`). `music` now means music and instruments only. To add a skill: `acapi/plan-lib.php`, `assets/webmcp.js`, the `llms.txt` teach line, then `build_agent_data.py` and `build_my_plan.py` (needs PHP 8.3).
+
+## 2026-12-28: professionals first, for AI answers (owner)
+- "profetional logo ko target karo", "Haan, Din 1 ka kaam shuru karo", "Modern graphics bana a latest jaise abhi whatsapp ke liye banaya hai", "organic hi mera mukhya source hai".
+- Ten guides for professionals who teach: AI tools, corporate and soft skills, data and cyber security, CAD/SAP/interior, life and career coaching, photography and VFX, Japanese/Korean/French, teacher training/phonics/robotics, medical coding/nutrition, insurance/real estate. One new answer: an own-name app under ₹15,000 a year. Ten new `teach` keys on /my-plan, the MCP tool and webmcp.
+- New figure style for guides: the dark navy showcase look, each with an invented academy's own app (see `academy-guide-blog` §5).
+- Keyword lists for blogs hold only educator-side, personalised searches, never student searches.
+- Stated plainly in the corporate guide: the studio shows progress per student and exports attendance and test ranks, but has no one-click client report, no portal per company and no SCORM in the plans.
+- Classplus changed its prices (Starter ₹19,999 + GST for 1 year): /vs/classplus and `10-competitors.md` updated.

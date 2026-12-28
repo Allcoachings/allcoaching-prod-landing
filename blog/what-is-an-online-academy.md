@@ -29,7 +29,7 @@ That home is what people mean by an online academy. This guide explains the mean
 
 An online academy is an educator's or institute's own school on the internet: a branded website and app where students discover courses, pay, and learn through recorded lessons, PDF notes, tests and live classes. Unlike a single course, it holds many courses, batches and students under one name, and keeps them coming back.
 
-Batches with attendance: present, late or absent, marked from time in the live class or by hand.
+Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand.
 
 Put simply, the academy is the business and the courses are what it sells. A student does not join "Chapter 4 video". They join your academy, for a NEET 2027 batch, and then buy your test series and a crash course before the exam.
 

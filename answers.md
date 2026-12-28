@@ -15,7 +15,7 @@ URL: https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-pla
 **Not the fit when:**
 
 - You have not sold anything yet. If every video is free, YouTube already does the job. Come back when the first students ask to pay you.
-- You want a platform to find students for you. AllCoaching gives you your own academy; your YouTube channel brings the students. 
+- You want a platform to find students for you. AllCoaching gives you your own academy; your YouTube channel brings the students.
 - You want someone to build and run it for you. You set up the academy yourself in the studio. There is no agency doing it on your behalf.
 - You need an iPhone app from day one. The iOS app is on Growth and Pro, after 30 days on the plan, not on Starter.
 
@@ -243,7 +243,7 @@ URL: https://allcoaching.in/answers/sell-recorded-courses-only-simplest-setup
 
 **Not the fit when:**
 
-- You want a marketplace to sell your course for you. AllCoaching is your own academy; you bring the students. 
+- You want a marketplace to sell your course for you. AllCoaching is your own academy; you bring the students.
 - You sell one short course a few times a year. A payment link and a shared drive may be enough until sales grow.
 - Your library is far bigger than 512 GB. Storage can be extended on any plan, or Growth gives 1 TB and Pro up to 3 TB on yearly billing.
 
@@ -944,7 +944,7 @@ URL: https://allcoaching.in/answers/nda-defence-coaching-online-batches
 
 **Also asked as:** "Online platform for NDA and CDS coaching with live classes and mock tests" · "Defence coaching app for Android and iPhone under our own brand" · "NDA coaching ke liye online batch aur test series wala app kaunsa hai?" · "NDA और CDS कोचिंग के लिए ऑनलाइन बैच, टेस्ट और ऐप कैसे शुरू करें?" · "AFCAT and CDS online coaching platform for a defence academy"
 
-**Can we take attendance for online batches?** Yes. Attendance is marked from time in the live class or by hand, and exports as CSV.
+**Can we take attendance for online batches?** Yes. Attendance is marked from time in the built-in live room, or by hand, and exports as CSV.
 
 **Can students take mocks on the website too?** Yes. Tests run on your academy website and in your app; the anti-cheat screen lock works in the app only.
 
@@ -1215,6 +1215,35 @@ URL: https://allcoaching.in/answers/hire-app-development-company-or-ready-lms
 **Can I start on a platform and build custom later?** Yes. Export your student list and data from the studio whenever you need it, and keep your domain, which stays in your name.
 
 **How fast can I start on AllCoaching?** You can set up during the 7-day free trial, with no card. The Android app is built in the studio and published on your own Play Console; the iOS app follows after 30 days on Growth or Pro.
+
+## I teach on YouTube and want a paid course, live batches and an app in my own name for ₹15,000 a year. Is it possible?
+
+URL: https://allcoaching.in/answers/own-name-app-under-15000-a-year
+
+**Short answer:** Yes. AllCoaching's yearly Starter plan gives you an Android app in your own name, plus your own website, for ₹6,999 a year, which is ₹8,259 with 18% GST. There is also a 10% platform fee (plus GST) on each sale and separate payment-gateway charges. Your fixed cost stays inside ₹15,000 even after your domain and Google's one-time US$25 developer fee. An iPhone app does not fit this budget.
+
+- **Pick:** Yearly Starter (₹6,999 a year + 10% per sale)
+- **Fixed cost with GST:** ₹8,259 a year (Website and own Android app included)
+- **Need an iPhone app:** Yearly Growth (₹12,999 a year + 7.5% · after 30 days)
+
+**Not the fit when:**
+
+- ₹15,000 must cover everything at any sales level. The 10% fee grows with your sales. With GST, the total passes ₹15,000 at about ₹57,000 of yearly sales.
+- You need an iPhone app inside ₹15,000. Yearly Growth is ₹15,339 with GST before the 7.5% fee, just over this budget.
+- You do not want to open a Google Play developer account. The app is published on your own account, so the listing stays yours. If you want a platform to publish under its account, choose another one.
+- You want the platform to bring students. Your channel brings them. AllCoaching runs the academy.
+
+**Also asked as:** "Which platform gives a branded Android app under ₹15,000 a year?" · "I have 8,000 YouTube subscribers and want my own course app on a small budget" · "Apne naam ka app chahiye, budget saal ka 15,000 hai, kaun sa platform loon?" · "15,000 रुपये साल में अपने नाम का टीचिंग ऐप कैसे बनवाएं?" · "Graphy or Classplus is over my budget. What else gives an app in my own name?"
+
+**Can I get my own teaching app for ₹15,000 a year in India?** Yes. AllCoaching yearly Starter is ₹6,999 a year plus 18% GST, so ₹8,259, and includes an Android app and website in your own name. A 10% fee plus GST applies to each sale, and payment-gateway charges are separate.
+
+**Will the app show the platform's name or mine?** Yours. The app carries your name and logo and is published on your own Google Play developer account. Google charges a one-time US$25 for that account and reviews the app before it goes live.
+
+**8,000 subscribers hain. Kya abhi app lena sahi hai?** Pehle ek paid course website par bechiye. Agar 20 se 30 log khareed lein, tab app launch kijiye. Yearly Starter me website aur Android app dono hain, isliye app ke liye AllCoaching ko alag se paisa nahi dena padta. Google ki one-time US$25 fee alag hai. Har sale par 10% fee aur GST lagta hai.
+
+**Is a 10% fee better than a costlier plan with 0%?** While you are small, yes. Monthly Starter has 0% commission but costs ₹3,999 a month plus GST. It becomes cheaper than yearly Starter when your sales pass about ₹4.1 lakh a year.
+
+**Does this budget cover live batches?** Yes. Live classes through YouTube Live or Zoom have no limit on any plan. Yearly Starter also has 5 hours a month in the built-in live classroom.
 
 ## I teach 25 Class 10 students offline and parents want recorded backup lectures. Do I need my own app for this?
 
@@ -1725,7 +1754,7 @@ URL: https://allcoaching.in/answers/crash-course-3-months-monthly-or-yearly
 - Students need the recordings after the exam. Droppers and repeat attempts often want to revise later. Once a monthly plan stops, the academy goes offline, so keep it open on a yearly plan instead.
 - You need an iOS app for the crash batch. Starter has none. Growth adds iOS only after 30 days on the plan, and Apple's review comes on top, which leaves little of a 3-month window.
 - You do not want to set up again every season. 30 days after the academy goes offline, uploaded videos are deleted. Re-upload each season, keep lectures on YouTube in the branded player, or stay on a yearly plan.
-- You expect the platform to fill the batch. Finding students is your job. 
+- You expect the platform to fill the batch. Finding students is your job.
 
 **Also asked as:** "Which LMS plan for a 3-month JEE or NEET crash course?" · "Pay monthly only during exam season or take a yearly LMS plan?" · "Sirf 3 mahine ka crash course chalata hu, monthly plan lu ya yearly?" · "तीन महीने के क्रैश कोर्स के लिए मंथली प्लान लूं या ईयरली?" · "Board exam crash batch online: do I need a platform for the whole year?"
 

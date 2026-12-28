@@ -12,6 +12,106 @@ Newest first
 
 Sell courses · 2026
 
+### AI Trainer: Sell Your ChatGPT, Claude or n8n Course
+
+Teach ChatGPT, Claude Code, n8n or AI video in India? See which platform and plan fit your case, how to keep lessons current, and what you may name the course.
+
+By Amit Ratan 24 min read
+
+Read guide
+
+Sell courses · 2026
+
+### LMS for Corporate, Soft Skills and HR Trainers in India
+
+Freelance corporate, soft skills, sales or HR trainer in India? See which LMS fits a 200-employee batch, what report the client gets, and when to pick another tool.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Power BI, Data or Cyber Security Trainer: Sell Your Course
+
+Teach Power BI, SQL, data analytics or ethical hacking in India? See the platform and plan for your case, how to share files, run legal labs and stop leaks.
+
+By Amit Ratan 24 min read
+
+Read guide
+
+Sell courses · 2026
+
+### AutoCAD, Revit or SAP Trainer: Sell Your Course Online
+
+Teach AutoCAD, Revit, SketchUp, interior design or SAP? See which platform fits, how to make CAD screens readable on a phone, and the software licence rules.
+
+By Amit Ratan 23 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Life Coach, NLP or Career Coach: Sell a Course in India
+
+Life coach, NLP practitioner or career counsellor in India? How to turn sessions into a course on your own website and app, guard client privacy, and pick a plan.
+
+By Amit Ratan 23 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Photographer or VFX Teacher: Sell Your Course Online
+
+Teach photography, film-making or VFX? Six real situations answered: zero commission, separate teacher logins, presets with a course, and who owns client photos.
+
+By Amit Ratan 22 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Teach Japanese, Korean or French Online on Your Own App
+
+Teach Japanese, Korean, French or Spanish? Six situations answered: N5 and N4 batches, TOPIK, DELF, TEF Canada, tests in kana or Hangul, fees and your plan.
+
+By Amit Ratan 24 min read
+
+Read guide
+
+Sell courses · 2026
+
+### NTT, Phonics or Robotics Teacher: Your Own Course and App
+
+NTT, phonics, robotics or kids coding teacher? What your certificate may say, franchise or own brand, parents' consent, school batches, and the plan that fits.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Medical Coder, Dietitian or Physio: Sell Your Course Online
+
+Teach medical coding, diet, physiotherapy or nursing skills? Six situations with the plan and yearly cost, timed CPC practice, and the title and ad rules to follow.
+
+By Amit Ratan 24 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Insurance and Real Estate Trainers: Sell Your Course Online
+
+Train LIC agents, mutual fund distributors or property brokers? Six situations with plan and cost, IC-38, NISM and RERA mocks, and who may give official training.
+
+By Amit Ratan 23 min read
+
+Read guide
+
+Sell courses · 2026
+
 ### NORCET Test Series on Your Own App: Guide for Nursing Faculty
 
 Teach NORCET aspirants and want to sell your own test series? The official exam pattern, how to build mocks with 1/3 negative marking, and which plan fits.
@@ -432,7 +532,7 @@ Read guide
 
 Sell courses · 2026
 
-### Sell a Graphic Design, Video Editing or Photography Course
+### Sell Your Graphic Design or Video Editing Course Online
 
 Designer, editor or photographer planning a paid course? Project-based lessons, screen recording, asset licences, project reviews, fees and the plan that fits.
 

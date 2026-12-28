@@ -87,7 +87,7 @@ Classplus · Published price (24 Oct 2026)
 
 Teachmint ka primary positioning K-12 schools aur traditional offline institutes ko digitize karne ka hai. White-label coaching app side ke saath classroom management — attendance, fee reminders, parent-teacher communication, time-table, syllabus tracking — bhi heavy duty integrate karta hai.
 
-Batches with attendance: present, late or absent, marked from time in the live class or by hand.
+Batches with attendance: present, late or absent, marked from time in the built-in live room, or by hand.
 
 **Kya theek hai:** School-grade infrastructure. Agar aap CBSE/ICSE board school ya 200+ student traditional coaching institute hain jaha attendance, fee, aur parent comm critical operational layers hain, Teachmint ka classroom infra side strong hai. Branded white-label app bhi available. Hindi-medium UI support reasonable. Multi-batch + multi-subject + multi-teacher orchestration mature.
 
