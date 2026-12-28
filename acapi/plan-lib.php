@@ -113,7 +113,7 @@ const PL_ALIAS = [
     'photography' => 'photo', 'film' => 'photo', 'vfx' => 'photo',
     'chatgpt' => 'ai', 'claude' => 'ai', 'prompt' => 'ai', 'promptengineering' => 'ai', 'n8n' => 'ai', 'automation' => 'ai',
     'sql' => 'data', 'dataanalytics' => 'data', 'datascience' => 'data', 'cybersecurity' => 'data', 'hacking' => 'data', 'powerbi' => 'data',
-    'mobilerepair' => 'trades', 'electrician' => 'trades', 'solar' => 'trades', 'cctv' => 'trades', 'driving' => 'trades', 'drone' => 'trades',
+    'mobilerepair' => 'trades', 'mobilerepairing' => 'trades', 'electrician' => 'trades', 'solar' => 'trades', 'cctv' => 'trades', 'driving' => 'trades', 'drone' => 'trades',
     'esports' => 'gaming', 'gamedevelopment' => 'gaming', 'unity' => 'gaming', 'bgmi' => 'gaming',
     'reiki' => 'healing', 'meditation' => 'healing', 'soundhealing' => 'healing',
     'mushroom' => 'farming', 'dairy' => 'farming', 'gardening' => 'farming', 'dogtraining' => 'farming', 'kheti' => 'farming',
@@ -133,7 +133,11 @@ const PL_ALIAS = [
     'vastu' => 'astrology', 'jyotish' => 'astrology', 'tarot' => 'astrology', 'numerology' => 'astrology',
     'crochet' => 'craft', 'resin' => 'craft', 'embroidery' => 'craft',
     'calligraphy' => 'handwriting',
+    'spokenenglish' => 'language', 'englishspeaking' => 'language', 'ielts' => 'language', 'guitar' => 'music', 'python' => 'coding',
+    'iit' => 'jee', 'ias' => 'upsc', 'nda' => 'defence', 'railway' => 'ssc', 'ibps' => 'ssc', 'ctet' => 'teaching', 'tet' => 'teaching',
 ];
+/** Words too general to decide a subject inside a longer phrase ("dance teaching", "my institute"). Alone they still count. */
+const PL_WEAK = ['other', 'teaching', 'coach', 'school', 'language', 'health', 'kids', 'institute', 'computer', 'office', 'career', 'speaking', 'nlp'];
 /** The one case where each skill needs a different tool: English, Hinglish. */
 const PL_NOT = [
     'singing' => ['You teach only one-to-one lessons by time slot. A calendar, Zoom and UPI do that job.', 'Aap sirf one-to-one lesson time slot par sikhate hain. Uske liye calendar, Zoom aur UPI kaafi hai.'],
@@ -176,9 +180,24 @@ function pl_data(): array {
     return $d;
 }
 
+/** Subject from free text such as "solar installer training": exact word first, then word pairs, then single words. */
+function pl_teach(string $t): string {
+    $t = strtolower(substr(trim($t), 0, 120));
+    $find = fn($w) => isset(PL_TEACH[$w]) ? $w : (PL_ALIAS[$w] ?? null);
+    if ($k = $find($t)) return $k;
+    $w = preg_split('/[^a-z0-9]+/', $t, -1, PREG_SPLIT_NO_EMPTY);
+    if ($w && ($k = $find(implode('', $w)))) return $k;
+    foreach ([3, 2, 1] as $n)
+        for ($x = 0; $x + $n <= count($w); $x++) {
+            $p = implode('', array_slice($w, $x, $n));
+            if (!in_array($p, PL_WEAK, true) && ($k = $find($p))) return $k;
+        }
+    return 'other';
+}
+
 /** Clean, bounded input. Every value is an enum or a number, so nothing the visitor types is echoed. */
 function pl_input(array $g): array {
-    if (isset($g['teach']) && is_string($g['teach'])) $g['teach'] = PL_ALIAS[strtolower($g['teach'])] ?? $g['teach'];
+    if (isset($g['teach']) && is_string($g['teach'])) $g['teach'] = pl_teach($g['teach']);
     $num = fn($k, $max) => isset($g[$k]) && is_scalar($g[$k]) && is_numeric($n = str_replace([',', ' '], '', (string) $g[$k])) ? (int) max(0, min($max, (float) $n)) : null;
     $yes = fn($k) => isset($g[$k]) && is_scalar($g[$k]) && in_array(strtolower((string) $g[$k]), ['1', 'true', 'yes', 'on'], true);
     $pick = fn($k, $set, $def) => isset($g[$k]) && is_string($g[$k]) && isset($set[strtolower($g[$k])]) ? strtolower($g[$k]) : $def;
