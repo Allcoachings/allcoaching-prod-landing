@@ -18,7 +18,7 @@
     "About 120 paying students",
     "Android app on Classplus"
   ],
-  "short_answer": "Before you renew, set up your academy on AllCoaching's <b>yearly Growth plan: ₹12,999 a year plus 7.5% per sale</b>. The website runs on your own domain, the Android app goes on your own Google Play Console, and the student list sits in your studio. At ₹2.5 lakh of yearly sales (illustrative) it costs about ₹31,749 a year before GST, close to Classplus's listed ₹29,999, whose page does not state GST or any fee per sale.",
+  "short_answer": "Before you renew, set up your academy on AllCoaching's <b>yearly Growth plan: ₹12,999 a year plus 7.5% per sale</b>. The website runs on your own domain, the Android app goes on your own Google Play Console, and the student list sits in your studio. At ₹2.5 lakh of yearly sales (illustrative) it costs about ₹31,749 a year before GST, about ₹15,750 more than the ₹15,999 + GST Classplus lists on one of its sites; another lists ₹29,999, and neither states a fee per sale. You pay the difference for owning the app listing, the domain and the student data.",
   "pick": [
     [
       "Pick",
@@ -37,7 +37,7 @@
     ]
   ],
   "not_fit": [
-    "<b>Price alone decides, and Classplus's written renewal quote is ₹29,999 all-in.</b> At ₹2.5 lakh of sales that is lower than any AllCoaching plan; move only if owning the app listing, the domain and the student data matters to you.",
+    "<b>Price alone decides, and Classplus's written renewal quote is ₹15,999 + GST, or even ₹29,999 all-in.</b> At ₹2.5 lakh of sales either is lower than any AllCoaching plan; move only if owning the app listing, the domain and the student data matters to you.",
     "<b>You want a team to set up and run the app for you.</b> In the studio you upload courses, set prices and publish the app yourself.",
     "<b>Your renewal date is days away and nothing is exported.</b> Get the student list and payment records from Classplus first; a rushed move loses students.",
     "<b>You cannot give the move a few hours a week in the first month.</b> Uploading courses, publishing the app and telling students all take your time."
@@ -110,7 +110,7 @@
       2,
       4
     ],
-    "caption": "Total AllCoaching platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue. For reference, Classplus lists ₹29,999 for 1 year (classplusapp.com/new-web, checked 27 Nov 2026); GST and any fee per sale are not stated there."
+    "caption": "Total AllCoaching platform cost for a year: plan price plus the per-sale fee, before 18% GST and payment-gateway charges. Sales figures are illustrative. Lowest cost in blue. For reference, Classplus lists ₹15,999 + GST for 1 year on classplusforcreators.co (the FAQ there says ₹19,999) and ₹29,999 on classplusapp.com/new-web, checked 28 Dec 2026. Its prices change often, and no page states a fee per sale."
   },
   "followups": [
     [
@@ -167,5 +167,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-11"
+  "date_modified": "2026-12-28"
 }

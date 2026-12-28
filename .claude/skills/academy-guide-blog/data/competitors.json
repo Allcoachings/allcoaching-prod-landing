@@ -8,6 +8,13 @@
       "published": true,
       "plans": [
         {
+          "name": "Starter (classplusforcreators.co, + GST; its FAQ says 19999; checked 28 Dec 2026)",
+          "price": 15999,
+          "period": "1 year",
+          "currency": "INR",
+          "fee_on_sales": "not stated"
+        },
+        {
           "name": "Classplus Plan - 1 Year",
           "price": 29999,
           "period": "1 year",

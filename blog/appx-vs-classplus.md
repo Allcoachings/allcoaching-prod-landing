@@ -1,10 +1,10 @@
 # AppX vs Classplus (2026): Prices, Fees and Which to Pick
 
-> AppX vs Classplus for coaching educators: Classplus lists ₹29,999 a year, AppX lists no price. What each offers, what to ask in the demo, and a third option.
+> AppX vs Classplus for coaching educators: Classplus lists from ₹15,999 + GST a year, AppX lists no price. What each offers, what to ask in the demo, and a third option.
 
 Source: https://allcoaching.in/blog/appx-vs-classplus · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -12,20 +12,20 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**AppX vs Classplus comes down to how you want your app built and how much you want to know about price before you talk to sales.** AppX sets up a branded website and app for you, which its site says is delivered in days, but it lists no price. Classplus lists ₹29,999 for one year and ₹39,999 for two years, but does not state GST, any fee on your sales or the renewal price. If you would rather build the academy yourself, with a published price and a free trial, AllCoaching is a third option worth comparing: Starter yearly is ₹6,999 a year + 10% per sale, or monthly plans start at ₹3,999 with 0% commission, plus GST. If you want someone else to set the app up for you, AppX's done-for-you model suits you better than AllCoaching, where you build it yourself in the studio.
+**AppX vs Classplus comes down to how you want your app built and how much you want to know about price before you talk to sales.** AppX sets up a branded website and app for you, which its site says is delivered in days, but it lists no price. Classplus lists from ₹15,999 + GST for one year on one of its sites (its FAQ there says ₹19,999) and ₹29,999 on another, so ask which applies. It states no fee on your sales. If you would rather build the academy yourself, with a published price and a free trial, AllCoaching is a third option worth comparing: Starter yearly is ₹6,999 a year + 10% per sale, or monthly plans start at ₹3,999 with 0% commission, plus GST. If you want someone else to set the app up for you, AppX's done-for-you model suits you better than AllCoaching, where you build it yourself in the studio.
 
-We are AllCoaching, so read this knowing who wrote it. Every AppX and Classplus fact below comes from that company's own website, with the link and the date we checked it (24 Oct 2026). Where the website is silent, we say so and turn it into a question you can ask in the demo.
+We are AllCoaching, so read this knowing who wrote it. Every AppX and Classplus fact below comes from that company's own website, with the link and the date we checked it (24 Oct 2026; Classplus 28 Dec 2026). Where the website is silent, we say so and turn it into a question you can ask in the demo.
 
 Both companies help Indian educators run coaching under their own name. The differences are in how you start, what you can see before you sign, and who controls the app once it is live.
 
 ## Key takeaways
 
-- **Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years** on classplusapp.com/new-web (checked 24 Oct 2026); GST, any fee on sales and the renewal price are not stated there.
+- **Classplus shows more than one 1-year price: from ₹15,999 + GST on one of its sites** (its FAQ there says ₹19,999) and ₹29,999 on another (checked 28 Dec 2026). No page states a fee on sales, and these prices change often, so ask which applies.
 - **AppX lists no price on its website** (appx.co.in, checked 24 Oct 2026); pricing starts with a free personalised demo.
 - **AppX's strength is a done-for-you setup:** its site says "Setup in under 48 hours" and that the finished app and website are delivered in 3-5 days.
-- **Neither site says how renewals are charged,** so ask both for a written yearly quote, renewal price and any fee on sales before you compare.
+- **AppX does not say how renewals are charged,** and Classplus's FAQ says renewal costs the same as the purchase price. Ask both for a written yearly quote, renewal price and any fee on sales before you compare.
 - **AllCoaching publishes its price:** 0% commission on every monthly plan (from ₹3,999 a month), so you keep 100% of every sale, or Starter ₹6,999 a year plus a 10% fee, GST extra, with a 7-day free trial and no card.
-- **On published prices, AllCoaching costs less than Classplus up to about ₹2.3 lakh of sales a year;** above that, Classplus's listed price is lower on paper.
+- **On published prices, AllCoaching costs less than Classplus up to about ₹90,000 of sales a year;** above that, Classplus's listed price is lower on paper.
 - **You can move later without losing students** by running the old and new platforms side by side until the current batch ends.
 
 ## AppX vs Classplus: the short answer
@@ -35,7 +35,7 @@ Pick AppX if you want a team to set up your app and website for you and you are 
 | If you | Pick | Why |
 | --- | --- | --- |
 | You want a team to set up your app for you | **AppX** | Says setup in under 48 hours; price given after a free demo |
-| You want a listed flat yearly price | **Classplus** | Lists ₹29,999 a year; ask about GST, fees on sales and renewal |
+| You want a listed flat yearly price | **Classplus** | Lists from ₹15,999 + GST for 1 year; ask which price applies, and about fees on sales and renewal |
 | You want to build your own website and app yourself | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
 | You are still unsure | **Ask for quotes** | Get year-one total, renewal and fees in writing from each |
 
@@ -51,7 +51,7 @@ We read each company's own website on 24 Oct 2026 and compared the five things a
 4. **What you get**: website, Android and iOS apps, live classes, courses and tests.
 5. **Who controls changes after launch**: you in a studio, or the vendor's team.
 
-**Disclosure:** AllCoaching publishes this guide and is a third option in the same decision. AppX and Classplus figures link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide and is a third option in the same decision. AppX and Classplus figures link to their official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## What AppX and Classplus each offer, in their own words
 
@@ -67,7 +67,7 @@ Its clearest strength is speed with little effort from you. The homepage says "S
 
 Classplus says: "Get your own brand's teaching app, create your own website & sell courses". Its plan lists an Android app, a website, an admin portal, unlimited recorded courses, live classes, student enrolments and storage, plus "A.I. Powered Leads".[1]
 
-Classplus is one of the better-known names in Indian coaching apps, and it now publishes its price: ₹29,999 for one year and ₹39,999 for two years, shown against struck-through prices of ₹34,999 and ₹44,999.
+Classplus is one of the better-known names in Indian coaching apps, and it now publishes its prices, though they differ by site: from ₹15,999 + GST for one year on classplusforcreators.co, and ₹29,999 for one year or ₹39,999 for two on classplusapp.com/new-web (checked 28 Dec 2026). They change often.
 
 Question educators ask
 
@@ -75,7 +75,7 @@ Question educators ask
 
 AppX does not say on its website. It lists no price and no plan table, and pricing starts with a free personalised demo. Ask in writing whether the quote is a one-time build fee, a yearly renewal or both, what the renewal costs, and what happens to your app and website if you stop paying.
 
-The same question applies to Classplus. Its pricing page has an FAQ titled "What are the renewal charges?", but the answer was not in the page when we checked. Ask for it.
+The same question applies to Classplus. The FAQ on classplusapp.com/new-web says renewal costs the same as the purchase price, but its plan cards show an offer price next to a higher struck-out one, so ask which of the two you renew at.
 
 Creating a course: title, description, banner, language, access period and price. The course page, web address and checkout are made automatically.
 
@@ -113,7 +113,7 @@ A branded teaching app plus website for coaching businesses, with unlimited reco
 
 Published price
 
-₹29,999 for 1 year, ₹39,999 for 2 years (checked 24 Oct 2026).[1]
+From ₹15,999 + GST for 1 year on classplusforcreators.co (its FAQ says ₹19,999); ₹29,999 for 1 year or ₹39,999 for 2 years on classplusapp.com/new-web (checked 28 Dec 2026). Prices change often.[1]
 
 Free trial
 
@@ -121,7 +121,7 @@ Not mentioned on the pricing page.
 
 Check
 
-GST, any fee on your sales, the renewal price, and whether an iOS app is included (the plan cards list Android).
+Which price applies, any fee on your sales (none is stated), the renewal price, and the cost of the iOS app, which is an add-on.
 
 Best for
 
@@ -145,7 +145,7 @@ Free trial
 
 Check
 
-You do the setup yourself in the studio, and the fee on sales adds up as you grow; above about ₹2.3 lakh a year, Classplus's listed price is lower on paper.
+You do the setup yourself in the studio, and the fee on sales adds up as you grow; above about ₹90,000 a year, Classplus's listed price is lower on paper.
 
 Best for
 
@@ -159,15 +159,15 @@ The table puts the published facts next to each other. "Not stated" means the of
 
 |  | AppX | Classplus | AllCoaching |
 | --- | --- | --- | --- |
-| Published price | Not listed; free demo first | ₹29,999 for 1 year; ₹39,999 for 2 years | Monthly at 0%: ₹3,999 · ₹5,999 · ₹7,999 · Yearly: ₹6,999 · ₹12,999 · ₹24,999 |
+| Published price | Not listed; free demo first | ₹15,999 + GST for 1 year; ₹29,999 on another of its sites | Monthly at 0%: ₹3,999 · ₹5,999 · ₹7,999 · Yearly: ₹6,999 · ₹12,999 · ₹24,999 |
 | Fee on sales | Not stated | Not stated | 0% on monthly plans · 10%, 7.5% or 5% on yearly |
-| GST | Not stated | Not stated | 18% GST extra |
+| GST | Not stated | Extra on the ₹15,999 plan; not stated for ₹29,999 | 18% GST extra |
 | Free trial | Not mentioned | Not mentioned | 7 days, no card |
 | How you start | Demo, then set up for you | Sales conversation | Self-serve sign-up |
 | Setup time stated | "Under 48 hours"; delivery in 3-5 days | Not stated | You build it in the studio |
 | Website | Yes | Yes | Yes, on your own domain |
-| Apps listed | Android, iOS, desktop | Android app listed; iOS not listed | Your own Android app (iOS app on Growth and Pro, after 30 days) on every plan |
-| Renewal price | Not stated | Not stated | Same published plan price |
+| Apps listed | Android, iOS, desktop | Android app listed; iOS is an add-on, price on request | Your own Android app (iOS app on Growth and Pro, after 30 days) on every plan |
+| Renewal price | Not stated | Its FAQ says the same as the purchase price | Same published plan price |
 
 For plan-by-plan detail, see [AllCoaching vs AppX](https://allcoaching.in/vs/appx) and [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus). If you are weighing more than these two, our [Classplus alternatives guide](https://allcoaching.in/blog/classplus-alternative-for-coaching-institutes) compares six platforms.
 
@@ -181,13 +181,13 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Classplus |
 | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,999 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹15,999 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹15,999 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹15,999 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹15,999 |
 
-**The honest reading:** up to about ₹2.3 lakh of sales a year, AllCoaching costs less on published prices, because its Starter plan is ₹6,999 and the fee applies only when you sell. Above that, Classplus's ₹29,999 is lower on paper than AllCoaching's lowest-cost plan (a yearly plan at lower sales, then Starter monthly at 0% commission, ₹47,988 a year), as long as Classplus confirms there is no fee on sales and tells you the renewal price. Classplus's two-year price of ₹39,999 lowers its yearly cost further if you are sure you will stay two years.
+**The honest reading:** up to about ₹90,000 of sales a year, AllCoaching costs less on published prices, because its Starter plan is ₹6,999 and the fee applies only when you sell. Above that, Classplus's ₹15,999 is lower on paper than AllCoaching's lowest-cost plan (a yearly plan at lower sales, then Starter monthly at 0% commission, ₹47,988 a year), as long as Classplus confirms there is no fee on sales and tells you the renewal price. The two-year price of ₹39,999 on its other site works out to about ₹20,000 a year. Against the ₹29,999 on Classplus's other site, AllCoaching costs less up to about ₹2.3 lakh a year; Classplus's prices change often, so check which one you are quoted.
 
 When AppX sends its quote, add any setup fee, the yearly or renewal amount and any fee on sales, then compare the total at your real sales level. Use our [plan finder](https://allcoaching.in/pricing#finder) for the AllCoaching side, and our guide to [white-label coaching app costs in India](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india) for the line items to ask about.
 
@@ -221,7 +221,7 @@ If you teach full time and do not want to learn any software, AppX's done-for-yo
 
 ### You are an established institute with steady sales
 
-If you already sell well above ₹2.3 lakh a year, Classplus's flat listed price can cost less than a percentage model. Confirm GST, fees on sales and renewal first. Our guide to the [best LMS for coaching institutes](https://allcoaching.in/blog/best-lms-for-coaching-institutes-india) covers more options at this size.
+If you already sell well above ₹90,000 a year, Classplus's flat listed price can cost less than a percentage model. Confirm GST, fees on sales and renewal first. Our guide to the [best LMS for coaching institutes](https://allcoaching.in/blog/best-lms-for-coaching-institutes-india) covers more options at this size.
 
 ### You are starting out or growing (under ₹2 lakh a year)
 
@@ -276,7 +276,7 @@ A percentage a platform keeps from each sale. AllCoaching's is 0% on every month
 
 **What is the main difference between AppX and Classplus?**
 
-AppX sets up a branded website and app for you and lists no price on its website, while Classplus lists ₹29,999 for one year and ₹39,999 for two years. Both give you a branded coaching app and website; they differ in how you start and what they publish before you sign.
+AppX sets up a branded website and app for you and lists no price on its website, while Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites). Both give you a branded coaching app and website; they differ in how you start and what they publish before you sign.
 
 **Is AppX a one-time payment?**
 
@@ -284,11 +284,11 @@ AppX does not say on its website, which lists no price and starts with a free pe
 
 **Which is cheaper, AppX or Classplus?**
 
-It cannot be compared from public information, because AppX publishes no price. Get AppX's written quote, including any setup fee, renewal and fee on sales, and compare it with Classplus's listed ₹29,999 a year after asking Classplus about GST and fees.
+It cannot be compared from public information, because AppX publishes no price. Get AppX's written quote, including any setup fee, renewal and fee on sales, and compare it with the Classplus price you are quoted: its sites show ₹15,999 + GST and ₹29,999 for 1 year. Ask Classplus about fees too.
 
 **How much does Classplus cost in 2026?**
 
-Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years on classplusapp.com/new-web (checked 24 Oct 2026). The page does not state GST, any fee on sales or the renewal price.
+It depends on the page. classplusforcreators.co shows ₹15,999 + GST for 1 year and ₹21,999 + GST for 9 years, while the FAQ on the same site still says ₹19,999 for 1 year. classplusapp.com/new-web lists ₹29,999 for 1 year and ₹39,999 for 2 years (all checked 28 Dec 2026). No page states a fee on sales, and these prices change often, so ask in writing which price applies to you.
 
 **Does AppX or Classplus bring students to my coaching?**
 
@@ -308,7 +308,7 @@ Yes. Build the new academy, keep current students on the old platform until thei
 
 ## Sources
 
-1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 2. AppX website and FAQ, [appx.co.in](https://appx.co.in/), checked 24 Oct 2026.
 3. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 

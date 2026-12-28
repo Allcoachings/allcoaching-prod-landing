@@ -1,44 +1,44 @@
 {
   "slug": "classplus-diy-or-own-academy-which-costs-less",
   "order": 13,
-  "title": "Classplus DIY ₹29,999 or Own Academy: Which Costs Less?",
-  "description": "Classplus DIY lists ₹29,999 a year. Is my own academy on AllCoaching cheaper at my sales? A table from ₹1 to ₹8 lakh, what is not stated, what to ask.",
+  "title": "Classplus DIY or Own Academy: Which Costs Less for Me?",
+  "description": "Classplus lists ₹15,999 + GST on one site and ₹29,999 on another. Is my own academy on AllCoaching cheaper at my sales? A table from ₹50,000 to ₹8 lakh.",
   "keywords": [
     "classplus diy price",
-    "classplus 29999 vs allcoaching",
+    "classplus 15999 vs allcoaching",
     "classplus diy cost comparison",
     "is classplus diy worth it",
     "classplus vs own lms cost"
   ],
   "situation": "Comparing Classplus DIY cost",
-  "question": "Classplus DIY costs ₹29,999 a year. <b>Is my own academy on AllCoaching cheaper at my sales?</b>",
+  "question": "Classplus shows me ₹15,999 + GST or ₹29,999 for a year. <b>Is my own academy on AllCoaching cheaper at my sales?</b>",
   "who": [
     "Educator holding a Classplus price",
-    "Sales of ₹1 to ₹8 lakh a year",
+    "Sales of ₹50,000 to ₹8 lakh a year",
     "Compares the total yearly cost",
     "Wants every fee in writing"
   ],
-  "short_answer": "Only at lower sales. Below about ₹2.3 lakh of yearly sales, <b>yearly Starter at ₹6,999 plus 10% per sale</b> costs less than Classplus's listed ₹29,999: ₹21,999 at ₹1.5 lakh (illustrative). Above that, Classplus's listed price is lower than every AllCoaching plan, but its page does not state GST, a fee per sale or a trial, so compare against a written quote, not the headline price.",
+  "short_answer": "Only at low sales. Below about ₹90,000 of yearly sales, <b>yearly Starter at ₹6,999 plus 10% per sale</b> costs less than the ₹15,999 + GST Classplus lists for 1 year: ₹11,999 at ₹50,000 (illustrative). Above that, Classplus is lower on paper than every AllCoaching plan. Its other site lists ₹29,999, where the point is about ₹2.3 lakh. No page states a fee per sale and the prices change often, so compare against a written quote.",
   "pick": [
     [
-      "Sales under ~₹2.3 lakh",
+      "Sales under ~₹90,000",
       "Yearly Starter",
       "₹6,999 a year + 10% per sale"
     ],
     [
-      "Sales above ~₹2.3 lakh",
+      "Sales above ~₹90,000",
       "Classplus lists less",
-      "Before GST and fees its page leaves out"
+      "₹15,999 + GST; fee per sale not stated"
     ],
     [
-      "Our lowest above ~₹4.1 lakh",
+      "Our lowest above ~₹4.7 lakh",
       "Monthly Starter",
       "₹47,988 a year · 0% commission"
     ]
   ],
   "not_fit": [
-    "<b>Your sales are above ₹2.3 lakh and the listed price is all you compare.</b> On listed prices Classplus is lower; AllCoaching makes sense only if your own developer account, your own domain or monthly billing is worth the difference to you.",
-    "<b>You are happy to pay two years up front.</b> Classplus lists ₹39,999 for 2 years, which works out to ₹19,999.50 a year.",
+    "<b>Your sales are above ₹90,000 and the listed price is all you compare.</b> On listed prices Classplus is lower; AllCoaching makes sense only if your own developer account, your own domain or monthly billing is worth the difference to you.",
+    "<b>You are happy to pay for many years up front.</b> Classplus lists a 9-year offer at ₹21,999 + GST, and ₹39,999 for 2 years on its other site.",
     "<b>You want the app built and delivered for you.</b> On AllCoaching you set up the academy and publish the app yourself.",
     "<b>You need an iPhone app on the lowest plan.</b> Starter, yearly or monthly, has no iOS app; it comes on Growth and Pro, after 30 days."
   ],
@@ -49,16 +49,16 @@
   },
   "why": [
     [
-      "Know which costs are missing",
-      "Classplus's pricing page lists ₹29,999 for 1 year and ₹39,999 for 2 years (checked 27 Nov 2026) and its FAQ said renewal costs the same as the purchase price (checked 6 Nov 2026), but the page does not state GST, a fee per sale or a trial. Each one changes the total."
+      "Know which price is yours",
+      "classplusforcreators.co shows ₹15,999 + GST for 1 year, while the FAQ on the same site says ₹19,999; classplusapp.com/new-web lists ₹29,999 for 1 year and says renewal costs the same as the purchase price (all checked 28 Dec 2026). No page states a fee per sale or a trial, and the prices change often. Each one changes the total."
     ],
     [
       "Low sales favour a yearly plan",
-      "On a yearly plan your cost grows with sales. Yearly Starter is ₹16,999 at ₹1 lakh and ₹26,999 at ₹2 lakh, both below the listed ₹29,999."
+      "On a yearly plan your cost grows with sales. Yearly Starter is ₹9,499 at ₹25,000 and ₹11,999 at ₹50,000, both below the listed ₹15,999. At ₹1 lakh it is ₹16,999, already above it."
     ],
     [
       "Higher sales favour a fixed bill",
-      "Monthly Starter is ₹47,988 a year at 0% whatever you sell. At ₹5 lakh of sales that is ₹17,989 more than Classplus's listed price, the same as a fee of about 3.6% of sales; if Classplus's written quote adds more than that, monthly Starter costs less."
+      "Monthly Starter is ₹47,988 a year at 0% whatever you sell. At ₹5 lakh of sales that is ₹31,989 more than Classplus's ₹15,999, the same as a fee of about 6.4% of sales; if Classplus's written quote adds more than that, monthly Starter costs less."
     ],
     [
       "What the difference buys",
@@ -76,36 +76,43 @@
     ],
     "rows": [
       [
+        "₹50,000",
+        "₹15,999",
+        "₹11,999",
+        "₹16,749",
+        "₹47,988"
+      ],
+      [
         "₹1 lakh",
-        "₹29,999",
+        "₹15,999",
         "₹16,999",
         "₹20,499",
         "₹47,988"
       ],
       [
         "₹2 lakh",
-        "₹29,999",
+        "₹15,999",
         "₹26,999",
         "₹27,999",
         "₹47,988"
       ],
       [
         "₹3 lakh (illustrative)",
-        "₹29,999",
+        "₹15,999",
         "₹36,999",
         "₹35,499",
         "₹47,988"
       ],
       [
         "₹5 lakh",
-        "₹29,999",
+        "₹15,999",
         "₹56,999",
         "₹50,499",
         "₹47,988"
       ],
       [
         "₹8 lakh",
-        "₹29,999",
+        "₹15,999",
         "₹86,999",
         "₹72,999",
         "₹47,988"
@@ -114,24 +121,25 @@
     "best": [
       2,
       2,
+      2,
       3,
       4,
       4
     ],
-    "caption": "Classplus: ₹29,999 for 1 year as listed on classplusapp.com/new-web, checked 27 Nov 2026; GST, any fee per sale and a trial are not stated there, so its total may be higher. AllCoaching: plan price plus the per-sale fee, before 18% GST; payment-gateway charges are separate. Sales figures are illustrative. Lowest AllCoaching cost in each row in blue."
+    "caption": "Classplus: ₹15,999 for 1 year as listed on classplusforcreators.co, before GST, checked 28 Dec 2026. The FAQ there says ₹19,999, and classplusapp.com/new-web lists ₹29,999. A fee per sale and a trial are not stated, so its total may be higher. AllCoaching: plan price plus the per-sale fee, before 18% GST; payment-gateway charges are separate. Sales figures are illustrative. Lowest AllCoaching cost in each row in blue."
   },
   "followups": [
     [
       "What should I ask Classplus in writing?",
-      "Ask five things: is ₹29,999 before or after GST; is any fee taken from each student payment; what does the second year cost; is there a free trial; and whose Google Play developer account publishes the app. Then put their numbers into the table."
+      "Ask five things: which of its listed prices applies to you, and is it before or after GST; is any fee taken from each student payment; what does the second year cost; is there a free trial; and whose Google Play developer account publishes the app. Then put their numbers into the table."
     ],
     [
       "Is Classplus's 2-year plan better value?",
-      "Per year, yes: ₹39,999 for 2 years is ₹19,999.50 a year on the listed price. You pay for both years up front, so check the same unstated items before you commit."
+      "Not against its lowest listing. ₹39,999 for 2 years on classplusapp.com/new-web is about ₹20,000 a year, more than the ₹15,999 + GST listed for 1 year on classplusforcreators.co. That site also shows a 9-year offer at ₹21,999 + GST. Before you pay for years up front, ask what happens if the price, the plan or your needs change."
     ],
     [
-      "At what sales does yearly Starter stop costing less than ₹29,999?",
-      "At about ₹2.3 lakh of yearly sales: ₹6,999 plus 10% of ₹2.3 lakh is ₹29,999. Above that, the 10% fee takes it past Classplus's listed price."
+      "At what sales does yearly Starter stop costing less than Classplus?",
+      "At about ₹90,000 of yearly sales against the ₹15,999 listing: ₹6,999 plus 10% of ₹90,000 is ₹15,999, both before GST. Against the ₹29,999 listing, it is about ₹2.3 lakh."
     ],
     [
       "Does AllCoaching add GST?",
@@ -145,19 +153,19 @@
   "variants": [
     [
       "en",
-      "Classplus DIY ₹29,999 vs AllCoaching, which costs less for my coaching?"
+      "Classplus DIY ₹15,999 vs AllCoaching, which costs less for my coaching?"
     ],
     [
       "en",
-      "Is Classplus DIY worth ₹29,999 a year for a small coaching?"
+      "Is Classplus DIY worth ₹15,999 a year for a small coaching?"
     ],
     [
       "en-Latn",
-      "Classplus DIY 29,999 ka hai, apni academy usse sasti padegi kya?"
+      "Classplus 15,999 ya 29,999 ka hai, apni academy usse sasti padegi kya?"
     ],
     [
       "hi",
-      "Classplus DIY ₹29,999 साल का है, क्या अपनी अकादमी इससे कम में पड़ेगी?"
+      "Classplus DIY ₹15,999 साल का है, क्या अपनी अकादमी इससे कम में पड़ेगी?"
     ],
     [
       "en",
@@ -175,5 +183,5 @@
     ]
   ],
   "date_published": "2026-12-05",
-  "date_modified": "2026-12-05"
+  "date_modified": "2026-12-28"
 }

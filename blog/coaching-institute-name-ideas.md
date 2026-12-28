@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/coaching-institute-name-ideas · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -250,6 +250,12 @@ Question educators ask
 ### Do I need to register a trade mark before I start teaching?
 
 Not to start. Many educators teach for a while under an unregistered name. Registration gives stronger and clearer legal protection, and IP India accepts applications for marks "proposed to be used". If the name matters to your business, speak to a trade mark agent or lawyer; this guide is not legal advice.
+
+Question educators ask
+
+### You picked a name. What next?
+
+Book the domain and the Instagram and YouTube handles the same day, before the logo. Then put the name on a website and one course page, so that students find something when they search it. If you want that website and an Android app in your name, [tell our plan page what you teach and how many students you have](https://allcoaching.in/my-plan): it names a plan and the cost for the year.
 
 ## Names to avoid: misleading, official-sounding or copied
 

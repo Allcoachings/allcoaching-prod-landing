@@ -14,15 +14,15 @@ Start your online academy today. **7 days free.**
 
 Classplus ka best alternative is baat par depend karta hai ki aap badalna kya chahte ho: kamaane se pehle diya jaane wala paisa, app aur website par aapka kitna control hai, ya aap kis tarah ki teaching karte ho. Agar aapko apni website aur apna app chahiye, sab bina sales call ke khud banana hai, to AllCoaching sabse close fit hai: shuruaat mein yearly Starter (₹6,999 saal + har sale par 10%), aur mahine ki sales lagbhag ₹39,000 se upar jaaye to ₹3,999/mahina wala monthly Starter, 0% commission par; GST alag. Test-series wali academy ke liye Learnyst strong hai, aur jiske paas pehle se YouTube ya Instagram audience hai, uske liye Graphy bana hai.
 
-Agar aap kabhi kuch pay nahi karna chahte, ya aapko koi team chahiye jo app bana kar aapke liye chalaye, to AllCoaching sahi fit nahi hai. Aur agar aapka institute saal ka lagbhag ₹2.3 lakh se zyada bech raha hai, to Classplus par hi rehna kaagaz par sasta pad sakta hai.
+Agar aap kabhi kuch pay nahi karna chahte, ya aapko koi team chahiye jo app bana kar aapke liye chalaye, to AllCoaching sahi fit nahi hai. Aur agar aapka institute saal ka lagbhag ₹90,000 se zyada bech raha hai, to Classplus par hi rehna kaagaz par sasta pad sakta hai.
 
-Hum AllCoaching hain, to yeh dhyaan mein rakh kar padhiye. Har competitor ka price usi company ki website se liya hai, link aur date ke saath; Classplus apni website par ₹29,999 ek saal aur ₹39,999 do saal ke liye dikhata hai; GST, sales fee aur renewal price us page par nahi likha.
+Hum AllCoaching hain, to yeh dhyaan mein rakh kar padhiye. Har competitor ka price usi company ki website se liya hai, link aur date ke saath; Classplus ek site par ₹15,999 + GST se (1 saal; wahin ke FAQ mein ₹19,999) aur doosri par ₹29,999 dikhata hai, sales fee nahi likhta, to poochhiye ki kaunsa price lagega.
 
 ## Key takeaways
 
-- **Classplus ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai** apne pricing page par (24 Oct 2026 ko check); GST, sales par fee aur renewal price wahan nahi likha.
+- **Classplus ek saal ke do alag price dikhata hai:** ek site par ₹15,999 + GST se (wahin ke FAQ mein ₹19,999), doosri par ₹29,999 (28 Dec 2026 ko check). Sales par fee kahin nahi likhi, aur price aksar badalte hain, to poochhiye ki kaunsa lagega.
 - **AllCoaching ke har monthly plan (₹3,999, ₹5,999 ya ₹7,999 mahina) par 0% commission hai,** yaani har sale ka 100% aapka; yearly plan ₹6,999 saal plus sales par 10% fee se shuru; GST alag, 7 din ka free trial, card nahi chahiye.
-- **Published prices par, saal ki lagbhag ₹2.3 lakh sales tak AllCoaching sasta padta hai;** usse upar Classplus ka flat price kaagaz par kam hai, us fee se pehle jo Classplus le sakta hai.
+- **Published prices par, saal ki lagbhag ₹90,000 sales tak AllCoaching sasta padta hai;** usse upar Classplus ka flat price kaagaz par kam hai, us fee se pehle jo Classplus le sakta hai.
 - **Learnyst ₹15,000 saal + 10% (Launcher) publish karta hai** aur 0% fee wale plans ₹8,099 mahina (annual billing) se; Edmingle ₹7,499 mahina (annual billing) se shuru; dono par tax alag.
 - **Teachmint aur AppX apni website par price nahi dikhate;** dono demo ya sales baat-cheet se shuru hote hain.
 - **AllCoaching ke har plan mein apna domain aur apna Android app hai (iOS app Growth aur Pro par, 30 din ke baad),** jo aap studio mein khud banate ho, saath mein YouTube Live ya Zoom par unlimited live classes aur UPI checkout.
@@ -35,7 +35,7 @@ Classplus ka koi ek best alternative nahi hai. Har tarah ke institute ke liye al
 | Aapki situation | Chuniye | Kyun |
 | --- | --- | --- |
 | Apni website aur app khud banana hai | **AllCoaching** | Har plan mein apna domain aur Android app (iOS Growth aur Pro par, 30 din baad), 7 din free trial |
-| Saal ki ₹2.3 lakh se zyada sales, flat price chahiye | **Classplus (rahiye)** | ₹29,999 saal listed; GST aur sales fee ke baare mein poochhiye |
+| Saal ki ₹90,000 se zyada sales, flat price chahiye | **Classplus (rahiye)** | ₹15,999 + GST se (1 saal), doosri site par ₹29,999; kaunsa price lagega aur sales fee poochhiye |
 | Aap creator ho, apni audience ko bechte ho | **Graphy** | Creator-focused selling; rupee plans graphy.com par check kariye |
 | Academy mein zyada tar mock tests hain | **Learnyst** | Test-series focus; Launcher ₹15,000/saal + 10%, ya monthly plans par 0% fee |
 
@@ -51,7 +51,7 @@ Humne woh chhe platforms liye jo India ke coaching institutes Classplus ke saamn
 4. **Shuru kaise hota hai**: khud signup karke, ya demo aur sales call se.
 5. **Kiske liye bana hai**: coaching institutes, test-series academy, creators ya training business.
 
-**Disclosure:** Yeh guide AllCoaching ne publish ki hai. Competitor ke figures unke official pages se link hain aur check karne ki date (24 Oct 2026) ke saath hain. Price badal sakte hain; faisla lene se pehle source zaroor dekhiye. Koi galti dikhe to contact@allcoaching.in par likhiye, hum theek karenge.
+**Disclosure:** Yeh guide AllCoaching ne publish ki hai. Competitor ke figures unke official pages se link hain aur check karne ki date (24 Oct 2026; Classplus 28 Dec 2026) ke saath hain. Price badal sakte hain; faisla lene se pehle source zaroor dekhiye. Koi galti dikhe to contact@allcoaching.in par likhiye, hum theek karenge.
 
 ## Coaching institutes Classplus ka alternative kyun dhoondhte hain
 
@@ -59,11 +59,11 @@ Classplus ek established platform hai jisne bahut institutes ko jaldi online aan
 
 ### 1. Pehli sale se pehle badi rakam dena
 
-Classplus ek saal ke ₹29,999 dikhata hai. Naye ya chhote institute ke liye, students ke paise aane se pehle itna commit karna bhaari lagta hai. Jin platforms ka saal ka price kam hai aur sales par percentage hai, wahan kharcha zyada tar tab aata hai jab aap sach mein kama rahe ho.
+Classplus ek saal ke ₹15,999 + GST se ₹29,999 tak dikhata hai, site ke hisaab se. Naye ya chhote institute ke liye, students ke paise aane se pehle itna commit karna bhaari lagta hai. Jin platforms ka saal ka price kam hai aur sales par percentage hai, wahan kharcha zyada tar tab aata hai jab aap sach mein kama rahe ho.
 
 ### 2. Pricing page par khule sawaal
 
-Classplus ke pricing page (24 Oct 2026 ko check) par GST, sales par fee hai ya nahi, aur renewal kitne ka hai, yeh nahi likha. Akele mein inmein se kuch bhi ajeeb nahi hai, par teeno milkar saal ka asli kharcha compare karna mushkil bana dete hain. Yeh sab likhit mein maangiye.
+Classplus ki do sites (28 Dec 2026 ko check) ek saal ke alag price dikhati hain, aur sales par fee hai ya nahi, yeh kahin nahi likha. Dono milkar saal ka asli kharcha compare karna mushkil bana dete hain. Yeh sab likhit mein maangiye.
 
 Question educators ask
 
@@ -99,7 +99,7 @@ Free trial
 
 Check kariye
 
-Yearly Starter par 10% sales ke saath badhta jaata hai. Saal ki lagbhag ₹2.3 lakh sales ke upar Classplus jaisa flat-price plan kaagaz par kam pad sakta hai, aur lagbhag ₹4 lakh ke upar AllCoaching ka monthly plan (0% commission) aksar zyada bachata hai.
+Yearly Starter par 10% sales ke saath badhta jaata hai. Saal ki lagbhag ₹90,000 sales ke upar Classplus jaisa flat-price plan kaagaz par kam pad sakta hai, aur lagbhag ₹4 lakh ke upar AllCoaching ka monthly plan (0% commission) aksar zyada bachata hai.
 
 Kiske liye best
 
@@ -207,12 +207,12 @@ Table mein published facts ek saath rakhe hain. "Nahi likha" ka matlab hai offic
 
 |  | Classplus | Learnyst | Edmingle | AllCoaching |
 | --- | --- | --- | --- | --- |
-| Sabse kam published price | ₹29,999 saal | ₹15,000 saal (Launcher) | ₹7,499 mahina, annual billing (Core) | ₹6,999 saal (Starter) |
+| Sabse kam published price | ₹15,999 + GST se (1 saal); doosri site par ₹29,999 | ₹15,000 saal (Launcher) | ₹7,499 mahina, annual billing (Core) | ₹6,999 saal (Starter) |
 | Sales par fee | Nahi likha | Launcher par 10%; monthly plans par 0% | Nahi likha | Monthly plans par 0%; yearly par 10%, 7.5% ya 5%, sirf jab aap bechte ho |
-| Tax | Nahi likha | Alag | Alag | 18% GST alag |
+| Tax | ₹15,999 plan par alag; ₹29,999 wale page par nahi likha | Alag | Alag | 18% GST alag |
 | Free trial | Zikr nahi | Free trial, card nahi; kitne din, likha nahi | 7 din | 7 din, card nahi |
 | Apne domain par website | Website included; domain ke baare mein poochhiye | Poochhiye | Haan, Core se | Haan, har plan mein |
-| Branded Android aur iOS app | Android app listed; iOS listed nahi | Branded Android Premium se; Android aur iOS Business se, Learnyst ke developer account par | Branded Android Prime se; iOS Power se | Android har plan mein, iOS Growth aur Pro par, 30 din ke baad; aapke apne developer account par |
+| Branded Android aur iOS app | Android app listed; iOS add-on hai, price poochhne par | Branded Android Premium se; Android aur iOS Business se, Learnyst ke developer account par | Branded Android Prime se; iOS Power se | Android har plan mein, iOS Growth aur Pro par, 30 din ke baad; aapke apne developer account par |
 
 Graphy, Teachmint aur AppX upar ke cards mein hain. English mein poora comparison [best Classplus alternative](https://allcoaching.in/blog/classplus-alternative-for-coaching-institutes) guide mein hai, aur plan-by-plan page [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus) par.
 
@@ -224,13 +224,13 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Edmingle |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹15,000 | ₹89,988 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹25,000 | ₹89,988 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹45,000 | ₹89,988 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹65,000 | ₹89,988 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹97,188 | ₹89,988 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,999 | ₹15,000 | ₹89,988 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹15,999 | ₹25,000 | ₹89,988 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹15,999 | ₹45,000 | ₹89,988 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹15,999 | ₹65,000 | ₹89,988 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹15,999 | ₹97,188 | ₹89,988 |
 
-**Seedhi baat:** agar aap shuru kar rahe ho ya saal ka lagbhag ₹2.3 lakh tak bech rahe ho, to published prices par AllCoaching sasta hai. Usse upar Classplus ka flat listed price kaagaz par kam hai, basharte Classplus confirm kare ki sales par koi fee nahi hai. Learnyst ka Launcher plan har sales level par AllCoaching Starter se saal ka lagbhag ₹8,000 zyada padta hai, aur uska 0% fee wala annual plan saal ka lagbhag ₹97,000 padta hai. AllCoaching ka Starter monthly 0% commission par ₹3,999 mahina (saal ka ₹47,988) hai, bina sales limit ke aur apne Android app ke saath; Growth (₹5,999) aur Pro (₹7,999 mahina) par 30 din baad iOS app bhi hai (GST se pehle). Graphy ko humne bahar rakha kyunki uske rupee prices confirm nahi ho paaye. Apne numbers ke liye hamara [plan finder](https://allcoaching.in/pricing#finder) chalaiye.
+**Seedhi baat:** agar aap shuru kar rahe ho ya saal ka lagbhag ₹90,000 tak bech rahe ho, to published prices par AllCoaching sasta hai. Usse upar Classplus ka flat listed price kaagaz par kam hai, basharte Classplus confirm kare ki sales par koi fee nahi hai. Learnyst ka Launcher plan har sales level par AllCoaching Starter se saal ka lagbhag ₹8,000 zyada padta hai, aur uska 0% fee wala annual plan saal ka lagbhag ₹97,000 padta hai. AllCoaching ka Starter monthly 0% commission par ₹3,999 mahina (saal ka ₹47,988) hai, bina sales limit ke aur apne Android app ke saath; Growth (₹5,999) aur Pro (₹7,999 mahina) par 30 din baad iOS app bhi hai (GST se pehle). Graphy ko humne bahar rakha kyunki uske rupee prices confirm nahi ho paaye. Apne numbers ke liye hamara [plan finder](https://allcoaching.in/pricing#finder) chalaiye. Classplus ki doosri site ke ₹29,999 ke saamne AllCoaching lagbhag ₹2.3 lakh saal tak kam padta hai; Classplus ke price aksar badalte hain, to dekhiye aapko kaunsa bataya gaya hai.
 
 Build your own academy. Try it free for 7 days.
 
@@ -297,11 +297,11 @@ Switch ke dauraan purana aur naya platform ek saath chalana, taaki current stude
 
 **Classplus ka best alternative kaunsa hai?**
 
-Yeh aapki zaroorat par depend karta hai. Apni website aur Android aur iOS app khud banane wale institutes ke liye AllCoaching fit hai: har monthly plan (₹3,999 mahina se) par 0% commission, ya yearly Starter ₹6,999 saal plus sales par 10%. Test-heavy academies ke liye Learnyst, audience wale creators ke liye Graphy, training business ke liye Edmingle, aur saal ki lagbhag ₹2.3 lakh se zyada sales ho to Classplus par rehna sasta pad sakta hai.
+Yeh aapki zaroorat par depend karta hai. Apni website aur Android aur iOS app khud banane wale institutes ke liye AllCoaching fit hai: har monthly plan (₹3,999 mahina se) par 0% commission, ya yearly Starter ₹6,999 saal plus sales par 10%. Test-heavy academies ke liye Learnyst, audience wale creators ke liye Graphy, training business ke liye Edmingle, aur saal ki lagbhag ₹90,000 se zyada sales ho to Classplus par rehna sasta pad sakta hai.
 
 **2026 mein Classplus ka kitna kharcha hai?**
 
-Classplus apne pricing page par ₹29,999 ek saal aur ₹39,999 do saal ke liye dikhata hai (classplusapp.com/new-web, 24 Oct 2026 ko check). Page par GST, sales par fee ya renewal price nahi likha, to yeh likhit mein poochhiye.
+Classplus ke price site ke hisaab se alag hain: classplusforcreators.co par ₹15,999 + GST ek saal ke liye (wahin ke FAQ mein ₹19,999), aur classplusapp.com/new-web par ₹29,999 ek saal, ₹39,999 do saal (28 Dec 2026 ko check). Sales par fee kahin nahi likhi aur price aksar badalte hain, to likhit mein poochhiye ki kaunsa lagega.
 
 **Kya koi Classplus alternative hai jiska price published ho?**
 
@@ -309,7 +309,7 @@ Haan. AllCoaching monthly plans 0% commission par (Starter ₹3,999, Growth ₹5
 
 **Kya AllCoaching Classplus se sasta hai?**
 
-Published prices par, saal ki lagbhag ₹2.3 lakh sales tak AllCoaching sasta hai, kyunki Starter ₹6,999 saal ka hai aur 10% fee sirf sales par lagti hai. Usse upar Classplus ka flat listed price kaagaz par kam hai, us fee se pehle jo Classplus le sakta hai.
+Published prices par, saal ki lagbhag ₹90,000 sales tak AllCoaching sasta hai, kyunki Starter ₹6,999 saal ka hai aur 10% fee sirf sales par lagti hai. Usse upar Classplus ka flat listed price kaagaz par kam hai, us fee se pehle jo Classplus le sakta hai.
 
 **Kya Classplus ke bina apna app aur domain mil sakta hai?**
 
@@ -329,7 +329,7 @@ Zyada tar alternatives tools hain; students dhoondhna aapka hi kaam rehta hai. A
 
 ## Sources
 
-1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 2. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing), checked 24 Oct 2026; page ne hamare connection se non-Indian prices dikhaye, isliye rupee plans yahan quote nahi kiye.
 3. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (Indian visitors ko ₹ mein price).
 4. Teachmint website, [teachmint.com](https://www.teachmint.com), checked 24 Oct 2026.

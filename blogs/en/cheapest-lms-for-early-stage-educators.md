@@ -22,7 +22,7 @@ This guide is for the first year: one course, a handful of students, and money y
 
 - **Start free, then pay:** Thinkific (30 days), Circle (14 days), and AllCoaching (7 days, no card), Kajabi, Teachable and Edmingle (7 days each) let you build before paying.
 - **No upfront fee is not free:** Exly Starter and TagMango Basic take 10% of each sale, so ₹1,000 of sales costs ₹100.
-- **On ₹50,000 of first-year sales,** Exly Starter costs ₹5,000, AllCoaching Starter ₹11,999, Learnyst Launcher ₹20,000 and Classplus ₹29,999 on published prices, before GST.
+- **On ₹50,000 of first-year sales,** Exly Starter costs ₹5,000, AllCoaching Starter ₹11,999, Classplus ₹15,999 and Learnyst Launcher ₹20,000 on published prices, before GST.
 - **Add-ons change the order:** Exly's app add-on starts at ₹60,000 a year and TagMango's custom-domain setup at ₹24,999 + GST a year; AllCoaching includes both domain and app.
 - **Every AllCoaching monthly plan takes 0% commission** (₹3,999, ₹5,999 or ₹7,999 a month), so you keep 100% of every sale with your own brand, domain and app; yearly Starter is ₹6,999 (GST extra) plus 10% only when you sell.
 - **Your lowest-risk first step** is one course and a free demo lesson, shown to ten students before you commit to any plan.
@@ -50,7 +50,7 @@ Early-stage educators carry a different risk from established ones: you do not y
 4. **What you would have to add later**: own domain, own app, taxes.
 5. **How easy it is to leave**: whether you can take your students and data with you.
 
-**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## What early-stage educators actually risk when choosing an LMS
 
@@ -242,7 +242,7 @@ A branded teaching app plus website for coaching businesses; its page says "Get 
 
 Before your first sale
 
-₹29,999 for 1 year or ₹39,999 for 2 years.[5]
+From ₹15,999 + GST for 1 year on classplusforcreators.co (its FAQ says ₹19,999); ₹29,999 for 1 year or ₹39,999 for 2 years on classplusapp.com/new-web (checked 28 Dec 2026). Prices change often.[5]
 
 After your first sale
 
@@ -250,7 +250,7 @@ A fee on sales is not stated on the page.
 
 Check
 
-GST, renewal price and whether a trial is offered; none is mentioned on the pricing page.
+Which price applies, what you renew at, and whether a trial is offered; its pages do not mention one.
 
 Best for
 
@@ -274,7 +274,7 @@ A free trial is the lowest-risk way to find out whether a platform suits you. Bu
 | Learnyst | On 0% plans, not on Launcher; length not stated | Not needed | ₹15,000/yr + 10% + taxes (Launcher) |
 | Exly | Not stated | Not stated | No upfront fee + 10% (Starter) |
 | TagMango | Not stated ("Book a Call") | Not stated | No fixed fee + 10% + GST (Basic) |
-| Classplus | Not mentioned | Not stated | ₹29,999 for 1 year |
+| Classplus | Not mentioned | Not stated | ₹15,999 + GST for 1 year; ₹29,999 on another of its sites |
 
 Use the trial for the work that takes time: upload your first course, set up checkout and look at it on a phone. Our guide to [starting an online academy in 5 steps](https://allcoaching.in/blog/how-to-start-online-academy-in-5-steps) covers what to build first.
 
@@ -286,15 +286,15 @@ Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each t
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Exly + app | Classplus |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹0 | ₹60,000 | ₹29,999 |
-| ₹25,000 | ₹9,499 (Starter yearly) | ₹2,500 | ₹62,500 | ₹29,999 |
-| ₹50,000 | ₹11,999 (Starter yearly) | ₹5,000 | ₹65,000 | ₹29,999 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹10,000 | ₹70,000 | ₹29,999 |
-| ₹2 lakh | ₹26,999 (Starter yearly) | ₹20,000 | ₹80,000 | ₹29,999 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹0 | ₹60,000 | ₹15,999 |
+| ₹25,000 | ₹9,499 (Starter yearly) | ₹2,500 | ₹62,500 | ₹15,999 |
+| ₹50,000 | ₹11,999 (Starter yearly) | ₹5,000 | ₹65,000 | ₹15,999 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹10,000 | ₹70,000 | ₹15,999 |
+| ₹2 lakh | ₹26,999 (Starter yearly) | ₹20,000 | ₹80,000 | ₹15,999 |
 
 **The honest reading:** if you only need a checkout page, a no-upfront-fee plan costs least in your first year. On ₹50,000 of sales, Exly Starter costs ₹5,000 against ₹11,999 on AllCoaching Starter, which is about 24% of what you sold. If your sales are that small, that difference matters, and we would rather you knew it.
 
-The order changes when you add your own app or domain. With Exly's app add-on, the same ₹50,000 of sales costs at least ₹65,000. With TagMango Basic plus its ₹24,999-a-year custom-domain setup, it is ₹29,999 + GST. Classplus lists ₹29,999 at any sales level. AllCoaching's ₹11,999 (yearly Starter) includes your own domain, your own Android app and unlimited live classes on YouTube Live or Zoom. Exly Starter stays lower until about ₹4.8 lakh of sales a year; above that, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less on published prices.
+The order changes when you add your own app or domain. With Exly's app add-on, the same ₹50,000 of sales costs at least ₹65,000. With TagMango Basic plus its ₹24,999-a-year custom-domain setup, it is ₹29,999 + GST. Classplus's ₹15,999 + GST is the same at any sales level, so on paper it is lower than AllCoaching above about ₹90,000 of sales a year, if it takes no fee on sales; another of its sites lists ₹29,999. AllCoaching's ₹11,999 (yearly Starter) includes your own domain, your own Android app and unlimited live classes on YouTube Live or Zoom. Exly Starter stays lower until about ₹4.8 lakh of sales a year; above that, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less on published prices.
 
 Build your own academy. Try it free for 7 days.
 
@@ -405,7 +405,7 @@ No. A mobile-friendly website with UPI checkout is enough for a first batch. An 
 2. Exly pricing, [exlyapp.com/pricing](https://exlyapp.com/pricing), checked 24 Oct 2026.
 3. TagMango pricing, [tagmango.com/pricing](https://tagmango.com/pricing), checked 24 Oct 2026.
 4. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
-5. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+5. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 6. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing), checked 24 Oct 2026; the page showed non-Indian prices from our connection, so rupee plans are not quoted here.
 7. Thinkific pricing, [thinkific.com/pricing](https://www.thinkific.com/pricing/), checked 24 Oct 2026 (US dollars).
 8. Kajabi pricing, [kajabi.com/pricing-new](https://www.kajabi.com/pricing-new), checked 24 Oct 2026 (US dollars).

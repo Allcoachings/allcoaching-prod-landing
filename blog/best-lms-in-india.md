@@ -140,7 +140,7 @@ On published prices, AllCoaching has the lowest fixed yearly price here that inc
 | --- | --- | --- | --- |
 | **AllCoaching**1 28 Dec 2026 | ₹6,999 a year + 10% (7.5% and 5% on higher yearly plans), + 18% GST | ₹3,999 a month, + 18% GST | Every plan, on your own Play Console |
 | **Graphy**2 28 Dec 2026 | ₹24,999 a year + 10% (or ₹10 a sale, if higher). GST not stated | Not listed; the lowest fee is 5% on Rise, ₹99,999 a year | Every plan |
-| **Classplus**3 28 Dec 2026 | ₹19,999 + GST for 1 year. Another of its pages lists ₹29,999 for 1 year. Fee on sales not stated | Not stated | Listed on the ₹19,999 plan. Ask whose Play account it uses |
+| **Classplus**3 28 Dec 2026 | ₹15,999 + GST for 1 year (the FAQ on that site says ₹19,999). Another of its sites lists ₹29,999 for 1 year. Fee on sales not stated | Not stated | Listed on the ₹15,999 plan. Ask whose Play account it uses |
 | **Learnyst**4 28 Dec 2026 | ₹15,000 a year + 10%, + GST | ₹8,999 a month, or ₹8,099 billed yearly, + GST | Premium, ₹14,999 a month or ₹13,499 billed yearly, with 0% fee; a second page lists ₹44,997 a year + 7%. Annual commitment for the app |
 | **Edmingle**5 28 Dec 2026 | ₹8,999 a month, or ₹7,499 billed yearly, + taxes. 0% fee, says its pricing article | The same plan | Prime, ₹14,999 a month billed yearly, 0% fee |
 | **TagMango**6 28 Dec 2026 | No fixed fee + 10%, up to 200 students; the Indian gateway charge is included | ₹35,000 a month + GST | Add-on: ₹74,999 one time + GST, for Android and iPhone |
@@ -197,7 +197,7 @@ Most people below start from the left side. An LMS is worth paying for when it r
 
 ### We run an SSC institute in Jaipur. 900 students at ₹1,200, and seven people need a login.
 
-**AllCoaching yearly Pro: ₹24,999 a year + 5% per sale, ₹78,999 on fees of ₹10,80,000.** Seven logins, the owner included, need Pro; monthly Pro at 0% is ₹95,988. Give accounts staff the view-only role, and keep content for the teachers who write the tests. Classplus Starter at ₹19,999 + GST is far lower on paper, so ask Classplus in writing about any fee on sales, the number of logins and whose Play account holds the app. [Open this answer](https://allcoaching.in/my-plan?teach=ssc&from=offline&students=900&fee=1200&team=7).
+**AllCoaching yearly Pro: ₹24,999 a year + 5% per sale, ₹78,999 on fees of ₹10,80,000.** Seven logins, the owner included, need Pro; monthly Pro at 0% is ₹95,988. Give accounts staff the view-only role, and keep content for the teachers who write the tests. Classplus Starter at ₹15,999 + GST is far lower on paper, so ask Classplus in writing about any fee on sales, the number of logins and whose Play account holds the app. [Open this answer](https://allcoaching.in/my-plan?teach=ssc&from=offline&students=900&fee=1200&team=7).
 
 ### Maine abhi tak ek bhi course nahi becha. Kya mujhe LMS lena chahiye?
 
@@ -220,12 +220,12 @@ Now the same four levels on the other published price lists, each with its lowes
 
 | Your sales in a year | AllCoaching | Graphy | Classplus | Learnyst | Edmingle | TagMango |
 | --- | --- | --- | --- | --- | --- | --- |
-| ₹1 lakh | ₹16,999 | ₹34,999 | ₹19,999 | ₹25,000 | ₹89,988 | ₹10,000 |
-| ₹3 lakh | ₹35,499 | ₹54,999 | ₹19,999 | ₹45,000 | ₹89,988 | ₹30,000 |
-| ₹6 lakh | ₹47,988 | ₹84,999 | ₹19,999 | ₹75,000 | ₹89,988 | ₹60,000 |
-| ₹15 lakh | ₹47,988 | ₹1,62,499 | ₹19,999 | ₹97,188 | ₹89,988 | ₹1,42,500 |
+| ₹1 lakh | ₹16,999 | ₹34,999 | ₹15,999 | ₹25,000 | ₹89,988 | ₹10,000 |
+| ₹3 lakh | ₹35,499 | ₹54,999 | ₹15,999 | ₹45,000 | ₹89,988 | ₹30,000 |
+| ₹6 lakh | ₹47,988 | ₹84,999 | ₹15,999 | ₹75,000 | ₹89,988 | ₹60,000 |
+| ₹15 lakh | ₹47,988 | ₹1,62,499 | ₹15,999 | ₹97,188 | ₹89,988 | ₹1,42,500 |
 
-**Read this table with care, because it compares prices and not the same product.** TagMango is lowest at ₹1 lakh and ₹3 lakh, and Classplus from ₹3 lakh is lower than we are if it takes nothing from sales. But add your own domain and app and the order changes: on TagMango they cost ₹24,999 a year and ₹74,999 one time, on Learnyst the app needs Premium at ₹1,61,988 a year (or ₹44,997 + 7% on its second list), and on Edmingle Prime at ₹1,79,988 at 0% commission.
+**Read this table with care, because it compares prices and not the same product.** TagMango is lowest at ₹1 lakh. If Classplus takes nothing from sales, its ₹15,999 plan is lower than we are in every row and the lowest from ₹3 lakh; we cost less than it only below about ₹90,000 of sales a year. Its prices change often, so ask which one applies. But add your own domain and app and the order changes: on TagMango they cost ₹24,999 a year and ₹74,999 one time, on Learnyst the app needs Premium at ₹1,61,988 a year (or ₹44,997 + 7% on its second list), and on Edmingle Prime at ₹1,79,988 at 0% commission.
 
 ### What changes between our Starter, Growth and Pro?
 
@@ -319,7 +319,7 @@ It depends on what you sell. For courses, batches and test series under your own
 
 **How is AllCoaching different from Graphy, Classplus and Learnyst?**
 
-On AllCoaching every plan includes your own Android app on your own Play Console, and student payments go into your own Razorpay. Prices are public, from ₹6,999 a year + 10% or ₹3,999 a month at 0%, plus GST. Graphy starts at ₹24,999 a year + 10%, Learnyst at ₹15,000 + 10%, and Classplus lists ₹19,999 + GST without stating a sales fee.
+On AllCoaching every plan includes your own Android app on your own Play Console, and student payments go into your own Razorpay. Prices are public, from ₹6,999 a year + 10% or ₹3,999 a month at 0%, plus GST. Graphy starts at ₹24,999 a year + 10%, Learnyst at ₹15,000 + 10%, and Classplus lists from ₹15,999 + GST without stating a sales fee.
 
 **Which LMS in India gives me my own app and takes no commission?**
 

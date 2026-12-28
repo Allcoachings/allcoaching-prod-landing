@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/hinglish/apna-coaching-app-kaise-banaye-free · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 24 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 24 min read
 
 **On this page**
 
@@ -17,7 +17,7 @@ Seedha jawab: 2026 me poori tarah free coaching app (hosting, payments aur Play 
 ## Key takeaways
 
 - 2026 me poori tarah free coaching app (hosting, payments, apps ke saath) koi serious platform nahi deta, par 7 din free trial par bina card ke banana shuru kar sakte hain. AllCoaching jaise self-serve LMS full app infrastructure — branded studio, course hosting, live classes, payments, student records — monthly ₹3,999 se ya yearly ₹6,999 se deti hai. Starter par 10% fee (90% educator ko); har monthly plan par 0% commission (100% educator ko).
-- **3 real paths hain coaching app banane ke — aur teeno ki economics alag hai.** DIY (Flutter/hire developer) = mahino ka kaam aur agency quote par kaafi kharcha. White-label SaaS (Classplus/Teachmint type) = vendor ka plan, aur sales fee, GST, renewal jaise sawaal (Classplus ₹29,999 saal listed karta hai; Teachmint price publish nahi karta). Self-serve LMS (AllCoaching) = monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10% fee per sale.
+- **3 real paths hain coaching app banane ke — aur teeno ki economics alag hai.** DIY (Flutter/hire developer) = mahino ka kaam aur agency quote par kaafi kharcha. White-label SaaS (Classplus/Teachmint type) = vendor ka plan, aur sales fee, GST, renewal jaise sawaal (Classplus ek site par ₹15,999 + GST saal se, doosri par ₹29,999 listed karta hai; Teachmint price publish nahi karta). Self-serve LMS (AllCoaching) = monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10% fee per sale.
 - White-label app ka headline price poora kharcha nahi batata. Signup se pehle likhit me poochhiye: setup fee, sales par fee, GST, renewal price, app add-on aur lock-in.
 - AllCoaching ka signup 6 steps me complete hota hai: Mobile OTP → Name & WhatsApp → Subject → Brand (logo + colors) → Plan choose → Launch. Pehle 7 din free trial hai, card ki zaroorat nahi.
 - **7 infrastructure layers jo har coaching app me chahiye:** live class server, video hosting, payment gateway, student CRM, fee management, marketing/discovery surface, aur GST invoicing. Alag-alag assemble karne par har layer ka alag bill aur maintenance aata hai. AllCoaching ka har plan inme se zyaadatar layers ek saath deta hai.
@@ -266,7 +266,7 @@ Three paths ki side-by-side comparison aakhir me ek table me daalein. Yeh table 
 
 | Cost line | DIY · Flutter / hire dev | White-label SaaS | ★ AllCoaching |
 | --- | --- | --- | --- |
-| Upfront cash outlay | Agency quote par (aksar lakhs me) | Vendor par depend (jaise Classplus ₹29,999/saal listed) | ₹3,999/mahina (0%) ya ₹6,999/saal + 10% |
+| Upfront cash outlay | Agency quote par (aksar lakhs me) | Vendor par depend (jaise Classplus ₹15,999 + GST se, 1 saal) | ₹3,999/mahina (0%) ya ₹6,999/saal + 10% |
 | Year-1 hidden infra cost | Hosting, CDN, gateway alag | Plan me kya hai, likhit me poochhiye | Included |
 | Time to launch | 4–9 months | 3–7 days | Studio kuch clicks me |
 | Discovery / marketing | Aap khud | Aap khud | Aap khud + apni website |
@@ -412,7 +412,7 @@ DIY route me kai mahine lagte hain aur upfront kharcha aapke developer quotes pa
 
 **White-label coaching app (Classplus/Teachmint type) ka real cost kya hota hai?**
 
-Yeh vendor par depend karta hai. Classplus apne pricing page par ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai, par GST, sales par fee aur renewal price nahi likhta; Teachmint price publish nahi karta (24 Oct 2026 ko check). Setup fee, domain, gateway charges, DRM, app build aur renewal likhit me poochhiye.
+Yeh vendor par depend karta hai. Classplus ek site par ₹15,999 + GST se (1 saal; wahin ke FAQ mein ₹19,999) aur doosri par ₹29,999 dikhata hai, par sales par fee nahi likhta; Teachmint price publish nahi karta (Classplus 28 Dec 2026, Teachmint 24 Oct 2026 ko check). Setup fee, domain, gateway charges, DRM, app build aur renewal likhit me poochhiye.
 
 **AllCoaching par signup me kitna time lagta hai?**
 
@@ -436,7 +436,7 @@ AllCoaching par payment seedha aapke apne Razorpay me aata hai, aur instant sett
 
 ## Sources
 
-1. Classplus, pricing page: plan listed at Rs 29,999 for 1 year, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 4 Dec 2026.
+1. Classplus, pricing page: ₹29,999 for 1 year on one site, ₹15,999 + GST on the other, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 2. Razorpay, "Payment Gateway Pricing": standard per-transaction payment gateway fees, [razorpay.com/pricing](https://razorpay.com/pricing/), checked 4 Dec 2026.
 3. GST Council, "GST on Education Services" flyer: training by private coaching institutes is not exempt; education services under heading 9992 at 18% (9% CGST + 9% SGST), [gstcouncil.gov.in (PDF)](https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/GST_Education_Services.pdf), checked 4 Dec 2026.
 4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).

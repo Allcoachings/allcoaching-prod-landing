@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/course-leaked-on-telegram-what-to-do · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 21 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 21 min read
 
 **On this page**
 
@@ -165,6 +165,12 @@ You can complain at your local police station, citing section 63 of the Copyrigh
 - Tell your paying students calmly that the official course is the only one you update, answer doubts on and test.
 - Release new lessons in parts, so a leak loses only what is already out.
 - Fix the delivery gap before the next batch starts.
+
+Question educators ask
+
+### Should I move my course to another platform now?
+
+First stop this leak: report it and close shared logins. Move only if your videos are open Drive files or unlisted links, because those have no student name on them and no DRM. No platform can stop someone filming a screen. To see what a protected player with the student's name would cost for your batch, [put your numbers into the plan page](https://allcoaching.in/my-plan).
 
 ## How do I reduce the next leak?
 

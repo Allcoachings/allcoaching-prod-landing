@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/white-label-coaching-app-development-cost-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 19 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 19 min read
 
 **On this page**
 
@@ -23,7 +23,7 @@ This guide makes the three comparable: every cost line, the Google and Apple fee
 - **Three routes, three cost shapes:** a custom build is quoted by scope, a white-label vendor charges setup and yearly fees, and an academy platform charges a yearly plan plus a fee on sales.
 - **Eight cost lines belong in every budget:** design and build, store accounts, hosting, video and live classes, payments, website and domain, maintenance and marketing.
 - **Store fees are small but fixed:** Google Play charges a US$25 one-time registration fee and Apple's Developer Program costs US$99 a year.
-- **Published app prices vary widely** (checked 24 Oct 2026): Classplus lists ₹29,999 for 1 year, TagMango a ₹74,999 + GST branded-apps setup on top of a plan, and Exly a mobile-app add-on from ₹60,000 a year.
+- **Published app prices vary widely** (checked 24 Oct 2026; Classplus 28 Dec 2026): Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites), TagMango a ₹74,999 + GST branded-apps setup on top of a plan, and Exly a mobile-app add-on from ₹60,000 a year.
 - **Ask for the full year in writing:** renewal price, fee on each sale, GST, which apps are included, whose developer account and how you export your data.
 - **On AllCoaching** every plan includes a website on your own domain and your own Android app; the iOS app is on Growth and Pro, after 30 days (from ₹5,999 a month at 0% commission, or ₹12,999 a year + 7.5% + GST on sales). Starter and Growth monthly (₹3,999 and ₹5,999 a month) also take 0% commission; GST extra, after a 7-day free trial.
 
@@ -31,7 +31,7 @@ This guide makes the three comparable: every cost line, the Google and Apple fee
 
 A coaching app costs what its route costs: a custom build is priced by an agency's scope, a white-label vendor charges a setup fee and a yearly licence or app add-on, and an academy platform includes the app in a yearly plan with a percentage fee on sales. Depending on the product, app-store fees, payment gateway charges and GST can add to any of these, and so does your own marketing.
 
-Published examples: Classplus lists ₹29,999 for one year,[6] TagMango a ₹74,999 + GST branded-apps setup on top of a plan,[7] and Exly a mobile app add-on from ₹60,000 a year.[8] Custom agencies quote by scope, so we do not invent a figure for them.
+Published examples: Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites),[6] TagMango a ₹74,999 + GST branded-apps setup on top of a plan,[7] and Exly a mobile app add-on from ₹60,000 a year.[8] Custom agencies quote by scope, so we do not invent a figure for them.
 
 The useful question is what the first full year and year two will cost. And if you are unsure you need an app at all, read [what an online academy is](https://allcoaching.in/blog/what-is-an-online-academy): the app is one part of it, beside a website, courses and checkout.
 
@@ -138,7 +138,7 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 
 | Vendor | Published price for a branded app | Fee on sales | GST |
 | --- | --- | --- | --- |
-| Classplus[6] | ₹29,999 for 1 year or ₹39,999 for 2 years; plan cards list an Android app and website, iOS not listed | Not stated | Not stated |
+| Classplus[6] | ₹15,999 + GST for 1 year; another of its sites lists ₹29,999 for 1 year or ₹39,999 for 2 years. Branded app and website; iOS is an add-on, price on request | Not stated | + GST on the ₹15,999 plan |
 | TagMango[7] | Branded Apps Stack ₹74,999 one-time setup (Play Store and iOS apps) on top of a plan; Freedom Setup (custom domain) ₹24,999 a year | 10% (Basic) to 3.5% (Advanced); zero on Ultimate, ₹30,000 a month | + GST |
 | Exly[8] | Mobile app (iOS and Android) add-on from ₹60,000 a year; custom website add-on from ₹60,000 a year | 10%, 6% or 3% by plan | Not stated |
 | Learnyst[9] | Branded Android app from Premium (₹14,999 a month); Android and iOS from Business (₹49,999 a month), billed monthly | 0% on subscription plans; 10% on Launcher | + taxes |
@@ -296,7 +296,7 @@ The Android version an app is built for; Google Play raises the minimum over tim
 
 **How much does a white label coaching app cost in India?**
 
-It depends on the route. Checked 24 October 2026: Classplus lists ₹29,999 for 1 year, TagMango a ₹74,999 + GST branded-apps setup on top of a plan, and Exly an app add-on from ₹60,000 a year. AllCoaching includes an Android app in every plan, from ₹3,999 a month at 0% commission (Starter monthly) or ₹6,999 a year + 10% on sales (Starter yearly), + GST.
+It depends on the route. Checked 24 October 2026 (Classplus 28 December 2026): Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites), TagMango a ₹74,999 + GST branded-apps setup on top of a plan, and Exly an app add-on from ₹60,000 a year. AllCoaching includes an Android app in every plan, from ₹3,999 a month at 0% commission (Starter monthly) or ₹6,999 a year + 10% on sales (Starter yearly), + GST.
 
 **How much does it cost to develop a coaching app from scratch in India?**
 
@@ -333,7 +333,7 @@ After a 7-day free trial: ₹3,999, ₹5,999 or ₹7,999 a month at 0% commissio
 3. Apple, "Apple Developer Program enrollment". [developer.apple.com](https://developer.apple.com/support/enrollment/), checked October 2026.
 4. Apple, "App Review Guidelines", guideline 4.2.6. [developer.apple.com](https://developer.apple.com/app-store/review/guidelines/), checked October 2026.
 5. Android Developers, "Meet Google Play's target API level requirement". [developer.android.com](https://developer.android.com/google/play/requirements/target-sdk), checked October 2026.
-6. Classplus, plans page. [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 October 2026.
+6. Classplus, plans page. [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 7. TagMango, pricing. [tagmango.com/pricing](https://tagmango.com/pricing), checked 24 October 2026.
 8. Exly, pricing. [exlyapp.com/pricing](https://exlyapp.com/pricing), checked 24 October 2026.
 9. Learnyst, pricing. [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 24 October 2026.

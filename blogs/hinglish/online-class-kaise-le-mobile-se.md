@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/hinglish/online-class-kaise-le-mobile-se · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 27 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -85,6 +85,12 @@ Phone ko stand par aankh ki height par rakhiye, wired earphone ya clip-on mic la
 ### Pehli class se pehle apne batch ko kya message bhejein?
 
 Apne batch ko ek din pehle ek hi message bhejiye: kaunsa app install karna hai, class ka time, earphone lagana hai, aur mic mute rakhna hai jab tak sawal na ho. Isse class ke pehle 10 minute "sir awaaz nahi aa rahi" me nahi jaate.
+
+Teachers ye bhi poochte hain
+
+### Mobile se padhana seekh gaye, ab apna app kab lun?
+
+Pehle Meet, Zoom ya YouTube Live par ek batch chalaiye. Jab fees ka hisaab, recording aur tests alag-alag jagah bikharne lagein, tab apna app sochiye. [Apna subject, students aur fees yahan bhariye](https://allcoaching.in/my-plan), saal ka kharcha aa jayega. Abhi zaroorat nahi hai to wo bhi likha aayega.
 
 ## Mobile se pehli class padhane ke 7 steps
 

@@ -6,7 +6,7 @@ Source: https://allcoaching.in/answers/classplus-diy-renewal-move-to-own-academy
 
 Short answer
 
-Before you renew, set up your academy on AllCoaching's **yearly Growth plan: ₹12,999 a year plus 7.5% per sale**. The website runs on your own domain, the Android app goes on your own Google Play Console, and the student list sits in your studio. At ₹2.5 lakh of yearly sales (illustrative) it costs about ₹31,749 a year before GST, close to Classplus's listed ₹29,999, whose page does not state GST or any fee per sale.
+Before you renew, set up your academy on AllCoaching's **yearly Growth plan: ₹12,999 a year plus 7.5% per sale**. The website runs on your own domain, the Android app goes on your own Google Play Console, and the student list sits in your studio. At ₹2.5 lakh of yearly sales (illustrative) it costs about ₹31,749 a year before GST, about ₹15,750 more than the ₹15,999 + GST Classplus lists on one of its sites; another lists ₹29,999, and neither states a fee per sale. You pay the difference for owning the app listing, the domain and the student data.
 
 Pick **Yearly Growth** ₹12,999 a year + 7.5% per sale
 
@@ -18,7 +18,7 @@ Prices exclude 18% GST; the yearly per-sale fee is plus GST. Payment-gateway cha
 
 ## When AllCoaching is not the fit
 
-- **Price alone decides, and Classplus's written renewal quote is ₹29,999 all-in.** At ₹2.5 lakh of sales that is lower than any AllCoaching plan; move only if owning the app listing, the domain and the student data matters to you.
+- **Price alone decides, and Classplus's written renewal quote is ₹15,999 + GST, or even ₹29,999 all-in.** At ₹2.5 lakh of sales either is lower than any AllCoaching plan; move only if owning the app listing, the domain and the student data matters to you.
 - **You want a team to set up and run the app for you.** In the studio you upload courses, set prices and publish the app yourself.
 - **Your renewal date is days away and nothing is exported.** Get the student list and payment records from Classplus first; a rushed move loses students.
 - **You cannot give the move a few hours a week in the first month.** Uploading courses, publishing the app and telling students all take your time.
@@ -88,4 +88,4 @@ Questions first? WhatsApp +91 98899 77262 or contact@allcoaching.in
 - [Another situation I teach on YouTube and about 40 students pay me on UPI. Which platform should I use to sell my course?](https://allcoaching.in/answers/youtube-teacher-40-paying-students-which-platform)
 - [Another situation An agency built my coaching app and keeps the Play Store account. Where do I move so the app and students are mine?](https://allcoaching.in/answers/leaving-agency-built-coaching-app)
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 11 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)**, Founder & CEO, AllCoaching · Updated 28 Dec 2026. Plans and prices checked against the studio plan screen. AllCoaching wrote this answer, so it says where another option fits better.

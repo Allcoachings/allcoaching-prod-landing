@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/lms-with-custom-domain-for-coaching-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 36 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 36 min read
 
 **On this page**
 
@@ -140,7 +140,7 @@ Your own domain: add the DNS records shown at your registrar and the academy goe
 
 ### What a custom domain actually costs, platform by platform
 
-Figures below were read from each vendor's own public pricing page in September 2026, except Classplus, which does not publish pricing on its own site — the figure there is from a third-party software listing. **Plans priced in US dollars are billed in dollars**, so the ₹ equivalent moves with the exchange rate; the ranges reflect that. Verify a current quote before deciding — none of this is a substitute for asking.
+Figures below were read from each vendor's own public pricing page in September 2026, except Classplus, which we read again on its own sites on 28 December 2026. **Plans priced in US dollars are billed in dollars**, so the ₹ equivalent moves with the exchange rate; the ranges reflect that. Verify a current quote before deciding — none of this is a substitute for asking.
 
 | Platform | Entry paid plan | Custom domain from | Share of your sales | Note |
 | --- | --- | --- | --- | --- |
@@ -149,7 +149,7 @@ Figures below were read from each vendor's own public pricing page in September 
 | Kajabi | ≈₹15,200–16,300/mo | All plans | None | Domain included, but the floor price is the highest here[4] |
 | Learnyst | ₹3,499/mo | All plans | Stated as 0% | Removing platform branding needs the ₹8,999/mo tier[5] |
 | LearnDash on WordPress | ≈₹22,000–53,000/yr licence | Your own domain by definition | None | Hosting, backups and maintenance are all extra and all yours[6] |
-| Classplus | ₹19,999–31,999/yr listed | Quote-based | Commissions reported in some contracts | No public pricing on the vendor site; listing figures only[7] |
+| Classplus | ₹15,999 + GST for 1 year; ₹29,999 on another of its sites | Website listed; ask about your own domain | Not stated | Its sites show different prices, and they change often; ask which applies[7] |
 | AllCoaching | Monthly ₹3,999 / ₹5,999 / ₹7,999; yearly ₹6,999 / ₹12,999 / ₹24,999 (+ GST) | All plans | 0% commission on monthly plans; 10% / 7.5% / 5% on yearly plans | Keep 100% of every sale on monthly plans |
 
 Two honest readings of that table. First, **a custom domain is not an expensive feature — it is a fence**. It costs the platform almost nothing to provide, which is precisely why it is so often placed on a higher tier: it is one of the few things every serious educator eventually wants. Second, **a percentage fee is not automatically the lowest-cost option**, which is why AllCoaching offers both shapes. Below about ₹4 lakh of yearly sales, yearly Starter (₹6,999 a year plus 10% of sales) usually suits you best, and for anyone who has not yet sold anything it risks the least money. Above that, a monthly plan at 0% commission (from ₹3,999 a month, ₹47,988 a year) usually leaves you more. Do the arithmetic at your own realistic number.
@@ -184,7 +184,7 @@ Route C · Indian LMS and app SaaS
 
 ### ₹20,000 – ₹1,08,000 a year, plus whatever the contract adds
 
-Published Indian plans start around ₹3,499 a month and rise steeply once you want platform branding removed; listed annual plans elsewhere in this bracket run ₹19,999 to ₹31,999. **Ask three questions before signing**: is there a setup fee, is there a share of sales on top of the subscription, and what is the renewal escalation. All three are common and none of them lead the pricing page.
+Published Indian plans start around ₹3,499 a month and rise steeply once you want platform branding removed; listed annual plans elsewhere in this bracket run about ₹15,000 to ₹30,000. **Ask three questions before signing**: is there a setup fee, is there a share of sales on top of the subscription, and what is the renewal escalation. All three are common and none of them lead the pricing page.
 
 Route D · Your own academy on AllCoaching
 
@@ -441,7 +441,7 @@ Included. Every plan, from ₹3,999 a month or ₹6,999 a year, covers the whole
 4. Kajabi — official pricing page, read September 2026. [kajabi.com/pricing](https://kajabi.com/pricing)
 5. Learnyst — official pricing page, read September 2026. [learnyst.com/pricing-cms](https://www.learnyst.com/pricing-cms)
 6. LearnDash — official pricing, read September 2026; WordPress hosting stated as bought separately. [learndash.com](https://www.learndash.com/pricing-and-purchase/)
-7. Techjockey — Classplus pricing listing, read September 2026. Classplus does not publish pricing on its own site. [techjockey.com](https://www.techjockey.com/detail/classplus)
+7. Classplus plan pages, read 28 December 2026. [classplusforcreators.co](https://classplusforcreators.co/) and [classplusapp.com/new-web](https://classplusapp.com/new-web)
 8. Google Search Central — "Site moves with URL changes". [developers.google.com](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**

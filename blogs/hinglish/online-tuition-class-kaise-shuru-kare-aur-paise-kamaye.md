@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/hinglish/online-tuition-class-kaise-shuru-kare-aur-paise-kamaye · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 23 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -125,6 +125,12 @@ Online tuition se paise kamaane ke paanch models hain, aur smart tutor inhe ek k
 | 1-on-1 mentorship | Rs 500-2,000 / hour | High | Premium, serious students |
 
 Sabse scalable model **recorded course** hai, ek baar banao, baar baar becho. Sabse strong relationship **live batch** banata hai. Beginner ke liye best combination: **ek live batch trust ke liye, plus ek recorded course ya notes scalable income ke liye**. AllCoaching par educator monthly plans par 100% aur yearly Starter par 90% revenue rakhta hai, aur payment seedha aapke apne Razorpay account me aata hai.
+
+Teachers ye bhi poochte hain
+
+### Mere paas kam students hain. Kya abhi platform lena chahiye?
+
+Pehle batch ke liye video call aur UPI kaafi hai. Platform tab lijiye jab recording bechni ho, tests lene hon ya fees yaad dilana mushkil ho jaye. [Apne students aur fees yahan bhariye](https://allcoaching.in/my-plan) aur dekhiye ki saal ka kitna kharcha aayega.
 
 ## Fees kitni rakhe, beginner pricing.
 

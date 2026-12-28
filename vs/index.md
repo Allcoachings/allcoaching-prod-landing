@@ -18,7 +18,7 @@ AllCoaching vs
 
 **Classplus**
 
-Lists six prices, from a ₹1,000 a month offer to ₹39,999 for 2 years. AllCoaching's yearly Starter (₹6,999 + 10% per sale) costs less up to about ₹1.3 lakh a year in sales.
+Lists five prices, from a ₹1,000 a month offer to ₹39,999 for 2 years. AllCoaching's yearly Starter (₹6,999 + 10% per sale) costs less up to about ₹90,000 a year in sales.
 
 See the comparison →
 

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/physics-wallah-alternative-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -248,6 +248,12 @@ Do both, carefully. Read your contract, create fresh material, and start with on
 ### Offline coaching owner in a tier-2 or tier-3 city
 
 You already have students and a name locally. Your own academy lets the same students revise, take tests and watch recordings at home. Our [online NEET coaching platform](https://allcoaching.in/blog/online-neet-coaching-platform-for-educators) guide shows how institutes set this up.
+
+Question educators ask
+
+### What would my own academy cost for my batch?
+
+It depends on your students and fee, so do not go by one price. [Put your subject, number of students and fee into the plan page](https://allcoaching.in/my-plan). It adds up the year for each plan and also says when AllCoaching is not the right choice.
 
 ## How to start your own academy while you still teach
 

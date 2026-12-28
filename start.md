@@ -300,12 +300,12 @@ The honest comparison
 
 ## What you pay before you sell anything.
 
-This is the number that decides what a platform costs you in a slow month. Every figure is the vendor's own listed price, from its own pricing page, checked October 2026 (Learnyst on 28 December 2026) — nothing estimated or rounded up. Where a vendor does not state its cut of sales, we say so rather than guess. Confirm a current quote before deciding.
+This is the number that decides what a platform costs you in a slow month. Every figure is the vendor's own listed price, from its own pricing page, checked October 2026 (Classplus and Learnyst on 28 December 2026) — nothing estimated or rounded up. Where a vendor does not state its cut of sales, we say so rather than guess. Confirm a current quote before deciding.
 
 | Platform | Fixed cost per year | Cut of your sales | Zero-commission option |
 | --- | --- | --- | --- |
 | AllCoaching | ₹6,999–₹24,999 or ₹3,999–₹7,999 a month | 10% down to 5% on yearly plans; 0% on monthly plans | Every monthly plan, from ₹3,999 a month (₹47,988 a year) |
-| Classplus | ₹29,999 ₹39,999 for 2 years | Not stated on its pricing page | Not stated |
+| Classplus | ₹15,999 + GST 1 year; ₹29,999 on another of its sites | Not stated on its pricing pages | Not stated |
 | Learnyst | ₹15,000 Launcher plan | 10% on Launcher, 0% on higher plans | Professional, ₹97,188 a year (₹8,099/mo billed annually) |
 | Edmingle | ₹89,988 Core, ₹7,499/mo billed annually | Not stated on its pricing page | Not stated |
 

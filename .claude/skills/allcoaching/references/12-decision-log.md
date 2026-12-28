@@ -218,3 +218,10 @@ Owner asked to optimise the site fully for AI bots and agents. Added: Content-Si
 - Plan page and MCP tool accept nine more subjects: trades, gaming, healing, farming, scripture, parenting, ecommerce, acting, institute.
 - Learnyst Launcher is now ₹15,000 a year + 10% (it was ₹27,000): changed on every page. SuperProfile and Topmate added to `10-competitors.md`.
 - Listings: free only, never paid (owner). G2 approved the listing on 28 December 2026; Capterra, GetApp and Software Advice were requested in the same form and are subject to their check. No paid or invented reviews.
+
+## 2026-12-28 (evening): use the pages that already get readers (owner: "Jo tum kr sakte ho best optimize use kro")
+- Search Console, 28 days: 2.3K clicks, 215K impressions. `/blog/classplus-diy-alternative` had 50,187 impressions and 29 clicks, mostly people looking for the Classplus login. New title and today's prices.
+- Seven most-read pages answer "what next" in the middle and link to `/my-plan`.
+- Classplus changed its price cards twice in one day. Quote "from ₹15,999 + GST" with the FAQ figure and the ₹29,999 page, and use ₹15,999 in sums. AllCoaching costs less only below about ₹90,000 of yearly sales on listed prices; pages say so, and sell on ownership, own Play Console, monthly 0% plans and the free trial, not on price against Classplus.
+- `/my-plan` and the MCP tool recognise a subject inside a phrase ("solar installer training").
+- Search Console: 10 pages requested on 28 December; the list is in `.claude/gsc-daily/indexing-requests.md`.
