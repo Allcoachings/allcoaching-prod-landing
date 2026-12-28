@@ -14,6 +14,206 @@ Newest first
 
 Sell courses · 2026
 
+### Teach Reiki, Meditation or Sound Healing Online in India
+
+Teach reiki, meditation, sound healing or breathwork? How to keep recordings for paid students, what a course page must not claim, and which plan fits you.
+
+By Amit Ratan 27 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Online Quran, Sanskrit & Gita Teachers: Your Own Academy App
+
+Run an online Quran academy or teach Sanskrit or the Gita? Six situations answered: teacher logins, UK and UAE slots, fees not donations, rules and your plan.
+
+By Amit Ratan 26 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Photographer or VFX Teacher: Sell Your Course Online
+
+Teach photography, film-making or VFX? Six real situations answered: zero commission, separate teacher logins, presets with a course, and who owns client photos.
+
+By Amit Ratan 22 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Parenting or Garbh Sanskar Teacher: Sell Your Batch Online
+
+Parenting coach or garbh sanskar teacher? Sell a 5-week or 3-month batch from your own page, show recordings only to enrolled mothers, and avoid unsafe claims.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### NTT, Phonics or Robotics Teacher: Your Own Course and App
+
+NTT, phonics, robotics or kids coding teacher? What your certificate may say, franchise or own brand, parents' consent, school batches, and the plan that fits.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Mushroom, Dairy or Dog Trainer: Sell Your Course Online
+
+Teach mushroom growing, dairy, poultry, gardening or dog training? See which platform fits, whether a ₹299 course pays, and what you must never promise farmers.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Mobile Repair, Electrician or Solar Trainer: Go Online
+
+Teach mobile repairing, electrician work, AC, CCTV, solar or drones? See what to put online, what must stay at the bench, the licence rules and platform cost.
+
+By Amit Ratan 26 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Medical Coder, Dietitian or Physio: Sell Your Course Online
+
+Teach medical coding, diet, physiotherapy or nursing skills? Six situations with the plan and yearly cost, timed CPC practice, and the title and ad rules to follow.
+
+By Amit Ratan 24 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Life Coach, NLP or Career Coach: Sell a Course in India
+
+Life coach, NLP practitioner or career counsellor in India? How to turn sessions into a course on your own website and app, guard client privacy, and pick a plan.
+
+By Amit Ratan 23 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Teach Japanese, Korean or French Online on Your Own App
+
+Teach Japanese, Korean, French or Spanish? Six situations answered: N5 and N4 batches, TOPIK, DELF, TEF Canada, tests in kana or Hangul, fees and your plan.
+
+By Amit Ratan 24 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Insurance and Real Estate Trainers: Sell Your Course Online
+
+Train LIC agents, mutual fund distributors or property brokers? Six situations with plan and cost, IC-38, NISM and RERA mocks, and who may give official training.
+
+By Amit Ratan 23 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Gaming or Game Development Teacher: Your Own Course and App
+
+Teach Unity, Unreal, BGMI, Valorant or streaming? Get your own course and app for ₹8,259 a year with GST + 10% per sale, plus the rules on footage and minors.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### E-commerce or Import Export Trainer: Sell Your Own Course
+
+Teach Amazon, Meesho, dropshipping or export papers? See which platform and plan fit your case, how to teach non-technical students, and the claims to avoid.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Power BI, Data or Cyber Security Trainer: Sell Your Course
+
+Teach Power BI, SQL, data analytics or ethical hacking in India? See the platform and plan for your case, how to share files, run legal labs and stop leaks.
+
+By Amit Ratan 24 min read
+
+Read guide
+
+Sell courses · 2026
+
+### LMS for Corporate, Soft Skills and HR Trainers in India
+
+Freelance corporate, soft skills, sales or HR trainer in India? See which LMS fits a 200-employee batch, what report the client gets, and when to pick another tool.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Computer Institute Software: Fees, Attendance, Online Class
+
+Own a computer institute or typing centre? See what one studio does for fees, attendance and online classes, what stays in your register, and which plan fits.
+
+By Amit Ratan 26 min read
+
+Read guide
+
+Compare · 2026
+
+### Best LMS in India 2026: How AllCoaching Is Different
+
+Best LMS in India for people who teach: a ten-question test for any platform, dated prices for six, and what AllCoaching does differently, with proof and limits.
+
+By Amit Ratan 25 min read
+
+Read guide
+
+Sell courses · 2026
+
+### AutoCAD, Revit or SAP Trainer: Sell Your Course Online
+
+Teach AutoCAD, Revit, SketchUp, interior design or SAP? See which platform fits, how to make CAD screens readable on a phone, and the software licence rules.
+
+By Amit Ratan 23 min read
+
+Read guide
+
+Sell courses · 2026
+
+### AI Trainer: Sell Your ChatGPT, Claude or n8n Course
+
+Teach ChatGPT, Claude Code, n8n or AI video in India? See which platform and plan fit your case, how to keep lessons current, and what you may name the course.
+
+By Amit Ratan 24 min read
+
+Read guide
+
+Sell courses · 2026
+
+### Teach Acting, Voice-Over or Anchoring Online on Your Own App
+
+Acting coach, voice-over artist or anchoring teacher? Six situations answered: a 3-month program, checking audio files, self-tapes, rights, fees and your plan.
+
+By Amit Ratan 26 min read
+
+Read guide
+
+Sell courses · 2026
+
 ### Teach Singing Online in India: Sell Classes on Your Own App
 
 Singing teacher planning paid online classes? What to sell first, how to get clean sound on Zoom, how to handle song copyright, what to charge and which plan fits.

@@ -1,0 +1,8 @@
+{"academy":"Disha Vidya","ini":"DV","domain":"dishavidya.in","c":"#6A3FA0","c2":"#E0A03A","light":"Clients ask.","bold":"Students learn.","chips":["Your own learning academy","Jyotish, vastu, tarot, numbers"],
+"courses":[{"t":"Learn Jyotish","s":"Signs, grahas and houses"},{"t":"Tarot in Four Weeks","s":"78 cards, one clear method"},{"t":"Numerology Basics","s":"Birth, destiny, name numbers"}],
+"lesson":{"t":"The birth number and its lord","i":["What this course does not claim","The birth number and its lord","The destiny number, step by step","Two name charts, one choice","A full reading, with working"]},
+"test":{"q":"A person is born on 23 August 1995. What is the birth number (mulank)?","o":["1","5","7","8"],"a":1},
+"live":{"t":"One chart, start to finish","d":["Two signals disagree here. Now what?","Go back to the order from lesson nine."]},
+"pl":"Teach one level","pb":"at a time","path":[["course","Foundation","Recorded lessons and tables"],["test","Fact tests","Cards, numbers, lords, zones"],["live","Practice batch","Real charts, spreads and plans"],["star","Advanced","A small group, one speciality"]],
+"now":[["cam","Instagram Live"],["chat","WhatsApp group"],["mic","Voice notes"],["pay","UPI screenshots"]],
+"gl":"What your students","gb":"will open again","grid":[["pdf","Tables in one PDF","Lordship, numbers, card meanings"],["course","Ordered lessons","One method, start to finish"],["live","Weekly practice","One chart or spread, live"],["test","Short tests","For facts, not for judgement"],["cert","Certificate","With your academy's name"],["pay","UPI and card","Into your own Razorpay"]]}

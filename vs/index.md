@@ -18,7 +18,7 @@ AllCoaching vs
 
 **Classplus**
 
-Lists five prices, from a ₹1,000 a month offer to ₹39,999 for 2 years. AllCoaching's yearly Starter costs less up to about ₹90,000 a year in sales.
+Lists six prices, from a ₹1,000 a month offer to ₹39,999 for 2 years. AllCoaching's yearly Starter (₹6,999 + 10% per sale) costs less up to about ₹1.3 lakh a year in sales.
 
 See the comparison →
 
@@ -43,6 +43,46 @@ AllCoaching vs
 **AppX**
 
 Publishes no price; you book a demo first. AllCoaching is self-serve, with prices on its website.
+
+See the comparison →
+
+AllCoaching vs
+
+**Learnyst**
+
+Lists ₹15,000 a year + 10% of sales, or ₹8,099 to ₹44,999 a month at 0%, with an own-name Android app from Premium. AllCoaching includes it from ₹6,999 a year + 10%, or ₹3,999 a month at 0%.
+
+See the comparison →
+
+AllCoaching vs
+
+**Edmingle**
+
+Lists ₹7,499, ₹14,999 and ₹29,999 a month billed yearly, with 500 to 2,000 active learners, and is built for training companies. AllCoaching is ₹6,999 a year + 10% of sales, or ₹3,999 a month at 0%, with no student limit.
+
+See the comparison →
+
+AllCoaching vs
+
+**TagMango**
+
+TagMango lists no fixed fee plus 10% on Basic, then ₹5,000 to ₹35,000 a month, with your own domain and app priced separately; AllCoaching includes both from ₹6,999 a year plus 10% per sale, or 0% from ₹3,999 a month, + 18% GST.
+
+See the comparison →
+
+AllCoaching vs
+
+**SuperProfile**
+
+SuperProfile, formerly Cosmofeed, costs ₹4,999 a year with GST plus 5% per sale in India and sells from your link in bio; AllCoaching gives you your own academy and Android app from ₹6,999 a year plus 10% per sale, or 0% from ₹3,999 a month, + 18% GST.
+
+See the comparison →
+
+AllCoaching vs
+
+**Topmate**
+
+Topmate has no monthly fee and takes 10% on your own link or 20% from its marketplace, plus a transaction charge, which suits paid calls; AllCoaching suits full courses from ₹6,999 a year plus 10% per sale, or 0% from ₹3,999 a month, + 18% GST.
 
 See the comparison →
 

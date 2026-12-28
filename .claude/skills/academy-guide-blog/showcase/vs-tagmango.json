@@ -1,0 +1,131 @@
+{
+ "academy": "Shwaas Shala",
+ "ini": "SS",
+ "domain": "shwaasshala.in",
+ "c": "#0E8F6E",
+ "c2": "#34C6A3",
+ "light": "Teach yoga.",
+ "bold": "Own the school.",
+ "chips": [
+  "Your own yoga school",
+  "Asana, breath, practice"
+ ],
+ "courses": [
+  {
+   "t": "Morning Yoga Basics",
+   "s": "21 short lessons"
+  },
+  {
+   "t": "Pranayama Step by Step",
+   "s": "Hindi and English"
+  },
+  {
+   "t": "Yoga Teacher Batch",
+   "s": "Live batch"
+  }
+ ],
+ "lesson": {
+  "t": "Surya Namaskar, slow count",
+  "i": [
+   "Warm up the wrists and hips",
+   "Step back without a jerk",
+   "Match each move to a breath",
+   "Fix a dropping lower back",
+   "A ten-minute daily routine"
+  ]
+ },
+ "test": {
+  "q": "A student feels sharp knee pain in Virabhadrasana II. What do you do first?",
+  "o": [
+   "Hold the pose longer",
+   "Come out and check alignment",
+   "Bend the knee deeper",
+   "Close the eyes"
+  ],
+  "a": 1
+ },
+ "live": {
+  "t": "Alignment class: standing poses",
+  "d": [
+   "My back heel keeps lifting.",
+   "Shorten the stance a little. Show me again."
+  ]
+ },
+ "pl": "One practice,",
+ "pb": "four products",
+ "path": [
+  [
+   "bolt",
+   "Weekend workshop",
+   "One theme, solved live"
+  ],
+  [
+   "course",
+   "Recorded course",
+   "Basics to practise at home"
+  ],
+  [
+   "live",
+   "Morning batch",
+   "Live, with corrections"
+  ],
+  [
+   "cert",
+   "Teacher batch",
+   "Anatomy, sequencing, practice"
+  ]
+ ],
+ "now": [
+  [
+   "people",
+   "Paid community"
+  ],
+  [
+   "live",
+   "Live workshops"
+  ],
+  [
+   "chat",
+   "Chat rooms"
+  ],
+  [
+   "pay",
+   "Memberships"
+  ]
+ ],
+ "gl": "What a yoga course",
+ "gb": "really needs",
+ "grid": [
+  [
+   "course",
+   "Short lessons",
+   "One pose, one correction"
+  ],
+  [
+   "batch",
+   "Fixed batches",
+   "Morning and evening"
+  ],
+  [
+   "live",
+   "Live correction",
+   "See the student move"
+  ],
+  [
+   "test",
+   "Anatomy tests",
+   "For the teacher batch"
+  ],
+  [
+   "lock",
+   "Protected videos",
+   "Student name on screen"
+  ],
+  [
+   "cert",
+   "Certificate",
+   "From your academy"
+  ]
+ ],
+ "vs": "TagMango"
+}

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/cloud-lms-vs-self-hosted-for-coaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 16 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 16 min read
 
 **On this page**
 
@@ -185,7 +185,7 @@ Learnyst focuses on courses, mock tests and live classes; Edmingle calls itself 
 
 Published price
 
-Learnyst Launcher ₹27,000/yr + 10% of sales, or Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees, taxes extra.[5] Edmingle Core ₹7,499/month billed annually, taxes extra; fee on sales not stated.[6]
+Learnyst Launcher ₹15,000/yr + 10% of sales, or Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees, taxes extra.[5] Edmingle Core ₹7,499/month billed annually, taxes extra; fee on sales not stated.[6]
 
 Check
 
@@ -237,10 +237,10 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst | Edmingle |
 | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹27,000 | ₹89,988 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹37,000 | ₹89,988 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹57,000 | ₹89,988 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹77,000 | ₹89,988 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,000 | ₹89,988 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹25,000 | ₹89,988 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹45,000 | ₹89,988 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹65,000 | ₹89,988 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹89,988 |
 
 **The honest reading:** at every sales level in this table, AllCoaching gives the smallest cloud total: yearly Starter (₹6,999 + 10%) at low sales, yearly Growth (₹12,999 + 7.5%) from about ₹2.4 lakh, then Starter monthly at 0% commission, ₹3,999 a month (₹47,988 a year) with no sales limit, from about ₹4.7 lakh. Edmingle Core's flat ₹89,988 (its page does not state a fee on sales) and Learnyst Professional with 0% transaction fees at ₹97,188 are higher. A self-hosted LMS can cost less again in software, but only if you value your own or your developer's time at close to zero. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers.
@@ -356,7 +356,7 @@ Yes. Build the new academy, keep current students on WordPress until their batch
 2. LearnDash pricing (redirects from learndash.com/pricing), [liquidweb.com/software/learndash](https://www.liquidweb.com/software/learndash/#pricing), checked 24 Oct 2026.
 3. AllCoaching features: own domain, own Android app (iOS app on Growth and Pro, after 30 days), unlimited live classes and UPI checkout on every plan, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
-5. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+5. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 6. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**

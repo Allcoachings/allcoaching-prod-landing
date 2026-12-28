@@ -1,0 +1,131 @@
+{
+ "vs": "Learnyst",
+ "academy": "Sankhya Prep",
+ "ini": "SP",
+ "domain": "sankhyaprep.in",
+ "c": "#0E8A6B",
+ "c2": "#2FB8E6",
+ "light": "Crack CAT quant.",
+ "bold": "With your own app.",
+ "chips": [
+  "Your own quant academy",
+  "CAT, XAT and SNAP"
+ ],
+ "courses": [
+  {
+   "t": "CAT Quant Full Course",
+   "s": "Arithmetic to geometry"
+  },
+  {
+   "t": "Arithmetic in 30 Days",
+   "s": "32 lessons"
+  },
+  {
+   "t": "CAT Mock Series",
+   "s": "With rank and percentile"
+  }
+ ],
+ "lesson": {
+  "t": "Time, speed and distance",
+  "i": [
+   "Read the ratio before the numbers",
+   "Two trains, one crossing time",
+   "Average speed is not the average",
+   "Boats: add and subtract the stream",
+   "Ten CAT-level questions"
+  ]
+ },
+ "test": {
+  "q": "A car goes at 40 km/h and returns at 60 km/h. What is its average speed?",
+  "o": [
+   "50 km/h",
+   "48 km/h",
+   "52 km/h",
+   "45 km/h"
+  ],
+  "a": 1
+ },
+ "live": {
+  "t": "Mock review: quant section",
+  "d": [
+   "Why is it not 50?",
+   "Equal distance, so use 2ab by a plus b."
+  ]
+ },
+ "pl": "One path,",
+ "pb": "four products",
+ "path": [
+  [
+   "course",
+   "Topic course",
+   "One chapter, start to finish"
+  ],
+  [
+   "test",
+   "Mock series",
+   "Rank after every mock"
+  ],
+  [
+   "live",
+   "Live batch",
+   "Doubts twice a week"
+  ],
+  [
+   "file",
+   "Formula notes",
+   "PDF for the last month"
+  ]
+ ],
+ "now": [
+  [
+   "test",
+   "Mock tests"
+  ],
+  [
+   "lock",
+   "DRM video"
+  ],
+  [
+   "live",
+   "Live classes"
+  ],
+  [
+   "app",
+   "App on higher plan"
+  ]
+ ],
+ "gl": "What a CAT course",
+ "gb": "really needs",
+ "grid": [
+  [
+   "course",
+   "Topic lessons",
+   "Short, one idea each"
+  ],
+  [
+   "test",
+   "Timed mocks",
+   "Negative marking on"
+  ],
+  [
+   "chart",
+   "Percentile",
+   "See where you stand"
+  ],
+  [
+   "lock",
+   "Protected videos",
+   "Watermark on screen"
+  ],
+  [
+   "live",
+   "Doubt classes",
+   "Twice every week"
+  ],
+  [
+   "file",
+   "Formula PDFs",
+   "For quick revision"
+  ]
+ ]
+}

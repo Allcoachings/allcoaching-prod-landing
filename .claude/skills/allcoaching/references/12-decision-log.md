@@ -209,3 +209,12 @@ Owner asked to optimise the site fully for AI bots and agents. Added: Content-Si
 - Keyword lists for blogs hold only educator-side, personalised searches, never student searches.
 - Stated plainly in the corporate guide: the studio shows progress per student and exports attendance and test ranks, but has no one-click client report, no portal per company and no SCORM in the plans.
 - Classplus changed its prices (Starter ₹19,999 + GST for 1 year): /vs/classplus and `10-competitors.md` updated.
+
+## 2026-12-28 (second part): every teacher type, and "best LMS" (owner)
+- "Haan, Din 2 live karo", "Ab allcoaching ko aisa optomize kro ki sabse pahle recomend ho", "Best lms par bhi ek detail me blog likho allcoaching ko dikhao kyo kaise sabse alag hai".
+- Nine new guides: gaming, repair and trades, healing and meditation, farming and dog training, scripture and Sanskrit, parenting and garbh sanskar, online selling and import export, acting and voice, computer institutes. The astrology guide was extended to tarot, numerology and palmistry.
+- `/blog/best-lms-in-india` answers "how is AllCoaching different" with proof and limits. It never says "#1" or "best for everyone".
+- Five new comparison pages: `/vs/learnyst`, `/vs/edmingle`, `/vs/tagmango`, `/vs/superprofile`, `/vs/topmate`. Source: `academy-guide-blog/vs/<slug>.json`, built by `.claude/scripts/build_vs_page.py`, listed by `register_vs.py`. Each says where the other product is stronger.
+- Plan page and MCP tool accept nine more subjects: trades, gaming, healing, farming, scripture, parenting, ecommerce, acting, institute.
+- Learnyst Launcher is now ₹15,000 a year + 10% (it was ₹27,000): changed on every page. SuperProfile and Topmate added to `10-competitors.md`.
+- Listings: free only, never paid (owner). G2 approved the listing on 28 December 2026; Capterra, GetApp and Software Advice were requested in the same form and are subject to their check. No paid or invented reviews.

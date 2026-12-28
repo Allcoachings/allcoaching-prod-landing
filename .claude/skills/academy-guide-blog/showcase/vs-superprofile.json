@@ -1,0 +1,131 @@
+{
+ "academy": "Rekha Rang Shala",
+ "ini": "RR",
+ "domain": "rekharangshala.in",
+ "c": "#C2410C",
+ "c2": "#F59E0B",
+ "light": "Teach drawing.",
+ "bold": "Own the studio.",
+ "chips": [
+  "Your own art academy",
+  "Sketching, shading, colour"
+ ],
+ "courses": [
+  {
+   "t": "Pencil Sketching Basics",
+   "s": "30 lessons"
+  },
+  {
+   "t": "Portraits in Charcoal",
+   "s": "Hindi, recorded"
+  },
+  {
+   "t": "Entrance Drawing Batch",
+   "s": "Live batch"
+  }
+ ],
+ "lesson": {
+  "t": "Draw a face in three steps",
+  "i": [
+   "Hold the pencil for long lines",
+   "Block the head with two shapes",
+   "Place eyes, nose and mouth",
+   "Shade from light to dark",
+   "Finish one portrait"
+  ]
+ },
+ "test": {
+  "q": "Light falls from the top left. Where is the darkest part of a ball's own shade?",
+  "o": [
+   "Top left",
+   "Lower right",
+   "Exact centre",
+   "All around the edge"
+  ],
+  "a": 1
+ },
+ "live": {
+  "t": "Sketch along: hands and fingers",
+  "d": [
+   "My fingers look too short.",
+   "Compare each one with the palm first."
+  ]
+ },
+ "pl": "One skill,",
+ "pb": "four products",
+ "path": [
+  [
+   "file",
+   "Practice sheets",
+   "A PDF of daily exercises"
+  ],
+  [
+   "course",
+   "Sketching course",
+   "From lines to portraits"
+  ],
+  [
+   "live",
+   "Weekend batch",
+   "Draw together, live"
+  ],
+  [
+   "star",
+   "Entrance batch",
+   "Timed drawing practice"
+  ]
+ ],
+ "now": [
+  [
+   "globe",
+   "Link-in-bio store"
+  ],
+  [
+   "file",
+   "Digital files"
+  ],
+  [
+   "chat",
+   "Instagram Auto-DM"
+  ],
+  [
+   "live",
+   "Webinars"
+  ]
+ ],
+ "gl": "What an art course",
+ "gb": "really needs",
+ "grid": [
+  [
+   "course",
+   "Close-up lessons",
+   "Hand and paper in frame"
+  ],
+  [
+   "file",
+   "Practice sheets",
+   "As a PDF with each module"
+  ],
+  [
+   "live",
+   "Live review",
+   "Hold the page to camera"
+  ],
+  [
+   "batch",
+   "Small batches",
+   "One drawing each week"
+  ],
+  [
+   "lock",
+   "Protected videos",
+   "Student name on screen"
+  ],
+  [
+   "cert",
+   "Certificate",
+   "From your academy"
+  ]
+ ],
+ "vs": "SuperProfile"
+}

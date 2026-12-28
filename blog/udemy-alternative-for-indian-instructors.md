@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/udemy-alternative-for-indian-instructors · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -25,7 +25,7 @@ Udemy is different from the others: it is a marketplace, not software you buy. P
 - **Your own academy gives you your own price, brand and student list;** a marketplace gives you its audience. Many instructors use both.
 - **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission,** so you keep 100% of every sale; Starter is ₹6,999 a year plus a 10% fee on sales. GST extra, 7-day free trial with no card, your own domain and Android app (iOS app on Growth and Pro, after 30 days) on every plan.
 - **Exly Starter charges no yearly fee and 10% commission,** so it costs less than AllCoaching up to about ₹4.8 lakh of sales a year, before its app add-on (from ₹60,000 a year).
-- **Learnyst publishes ₹27,000 a year + 10% (Launcher)** and 0%-fee plans from ₹8,099 a month billed annually; on these prices AllCoaching costs less at every sales level, with Starter monthly at 0% commission for ₹3,999 a month (₹47,988 a year).
+- **Learnyst publishes ₹15,000 a year + 10% (Launcher)** and 0%-fee plans from ₹8,099 a month billed annually; on these prices AllCoaching costs less at every sales level, with Starter monthly at 0% commission for ₹3,999 a month (₹47,988 a year).
 - **You do not have to leave Udemy to start:** launch your academy for Indian students, keep Udemy for global reach, and compare after a few batches.
 
 ## The short answer: keep the reach, own the relationship
@@ -35,7 +35,7 @@ Udemy and your own academy do different jobs. Udemy brings learners who are alre
 | If you | Pick | Why |
 | --- | --- | --- |
 | Your own academy, app and prices, with UPI checkout | **AllCoaching** | Own domain and Android app on every plan; 0% commission monthly from ₹3,999, or ₹6,999/yr + 10% |
-| Your main product is mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plans |
+| Your main product is mock tests | **Learnyst** | Test-series focus; Launcher ₹15,000/yr + 10%, or 0% fee on monthly plans |
 | You also sell sessions and webinars | **Exly** | Starter: no yearly fee + 10%; app add-on from ₹60,000/yr |
 | You have no audience yet, or sell worldwide | **Udemy (keep)** | Global marketplace with its own learners; revenue share set by Udemy's terms |
 
@@ -139,11 +139,11 @@ Courses, mock tests and live classes with content protection and test series; it
 
 Published price
 
-Launcher ₹27,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; higher plans up to ₹49,999/month; taxes extra.[2]
+Launcher ₹15,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; higher plans up to ₹49,999/month; taxes extra.[2]
 
 Free trial
 
-Not stated as a trial; buttons say "Get started for free".
+Listed on the 0% plans, no credit card needed; length not stated.
 
 Check
 
@@ -206,7 +206,7 @@ The table puts the published facts next to each other. "Not verified" means we c
 |  | Udemy | Exly | Learnyst | AllCoaching |
 | --- | --- | --- | --- | --- |
 | What it is | Global course marketplace | Storefront and automation for coaches | Course and test-series platform | Your own academy, built yourself |
-| Cost to you | Not a paid plan; revenue share set by Udemy's terms (not verified) | No yearly fee + 10% (Starter); Pro ₹30,000/yr + 6% | ₹27,000/yr + 10% (Launcher); 0% fee plans from ₹8,099/month billed annually | 0% commission on monthly plans from ₹3,999/mo; or ₹6,999/yr + 10% (Starter yearly) |
+| Cost to you | Not a paid plan; revenue share set by Udemy's terms (not verified) | No yearly fee + 10% (Starter); Pro ₹30,000/yr + 6% | ₹15,000/yr + 10% (Launcher); 0% fee plans from ₹8,099/month billed annually | 0% commission on monthly plans from ₹3,999/mo; or ₹6,999/yr + 10% (Starter yearly) |
 | Who sets the student price | Check Udemy's pricing and promotions rules | You | You | You |
 | Own domain website | Not applicable; courses are listed on Udemy | Custom website add-on from ₹60,000/yr | Ask | Yes, every plan |
 | Own Android app (iOS app on Growth and Pro, after 30 days) | Not applicable (marketplace) | Add-on from ₹60,000/yr | Branded Android from Premium, under Learnyst's developer account | Yes, every plan |
@@ -222,10 +222,10 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Learnyst | Exly |
 | --- | --- | --- | --- |
-| ₹50,000 | ₹11,999 (Starter yearly) | ₹32,000 | ₹5,000 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹37,000 | ₹10,000 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹57,000 | ₹30,000 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹77,000 | ₹50,000 |
+| ₹50,000 | ₹11,999 (Starter yearly) | ₹20,000 | ₹5,000 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹25,000 | ₹10,000 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹45,000 | ₹30,000 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹65,000 | ₹50,000 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹90,000 |
 | ₹15 lakh | ₹47,988 (Starter monthly) | ₹97,188 | ₹1,20,000 |
 
@@ -331,7 +331,7 @@ You can start the 7-day free trial, connect your domain and upload a first cours
 ## Sources
 
 1. Udemy, Instructor Revenue Share support article, [support.udemy.com](https://support.udemy.com/hc/en-us/articles/229605008-Instructor-Revenue-Share), attempted 24 Oct 2026 (returned an access check; content not retrieved). Udemy description from [udemy.com](https://www.udemy.com).
-2. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+2. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 3. Exly pricing, [exlyapp.com/pricing](https://exlyapp.com/pricing), checked 24 Oct 2026.
 4. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing), checked 24 Oct 2026; the page showed non-Indian prices from our connection, so rupee plans are not quoted here.
 5. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).

@@ -1,0 +1,131 @@
+{
+ "vs": "Edmingle",
+ "academy": "Suraksha Skills",
+ "ini": "SS",
+ "domain": "surakshaskills.in",
+ "c": "#D9480F",
+ "c2": "#F2A516",
+ "light": "Teach safety well.",
+ "bold": "Certify your way.",
+ "chips": [
+  "Your own skills academy",
+  "Fire, height and site safety"
+ ],
+ "courses": [
+  {
+   "t": "Site Safety Basics",
+   "s": "In Hindi and English"
+  },
+  {
+   "t": "Work at Height",
+   "s": "18 lessons"
+  },
+  {
+   "t": "Safety Officer Batch",
+   "s": "Live, with certificate"
+  }
+ ],
+ "lesson": {
+  "t": "Check a ladder before you climb",
+  "i": [
+   "Three signs of an unsafe ladder",
+   "The one in four rule",
+   "Three points of contact",
+   "When to use a scaffold instead",
+   "Daily check sheet (PDF)"
+  ]
+ },
+ "test": {
+  "q": "A leaning ladder reaches 4 metres up a wall. How far out should its base be?",
+  "o": [
+   "Half a metre",
+   "1 metre",
+   "2 metres",
+   "3 metres"
+  ],
+  "a": 1
+ },
+ "live": {
+  "t": "Site walk: find five hazards",
+  "d": [
+   "Is the harness hook point correct?",
+   "No. Hook above the shoulder."
+  ]
+ },
+ "pl": "One path,",
+ "pb": "four products",
+ "path": [
+  [
+   "course",
+   "Basics course",
+   "Rules every worker needs"
+  ],
+  [
+   "batch",
+   "Weekend batch",
+   "Live, small groups"
+  ],
+  [
+   "cert",
+   "Certificate",
+   "After the final test"
+  ],
+  [
+   "people",
+   "Company batch",
+   "A separate course for them"
+  ]
+ ],
+ "now": [
+  [
+   "batch",
+   "Batches"
+  ],
+  [
+   "cert",
+   "Certificates"
+  ],
+  [
+   "people",
+   "Branches"
+  ],
+  [
+   "app",
+   "App on higher plan"
+  ]
+ ],
+ "gl": "What a safety course",
+ "gb": "really needs",
+ "grid": [
+  [
+   "course",
+   "Short lessons",
+   "One hazard at a time"
+  ],
+  [
+   "batch",
+   "Batches",
+   "With a timetable"
+  ],
+  [
+   "test",
+   "Final test",
+   "Timed, with solutions"
+  ],
+  [
+   "cert",
+   "Certificate",
+   "With its own ID"
+  ],
+  [
+   "file",
+   "Check sheets",
+   "As PDF"
+  ],
+  [
+   "live",
+   "Live practice",
+   "Questions answered"
+  ]
+ ]
+}

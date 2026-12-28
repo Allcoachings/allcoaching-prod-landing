@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/why-educators-are-leaving-subscription-platforms · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -152,7 +152,7 @@ Courses, mock tests and live classes, with test series; it offers "Features requ
 
 Published price
 
-Launcher ₹27,000/yr + 10% of sales (pay-as-you-sell); Professional ₹8,999/month, or ₹8,099/month billed annually, with 0% transaction fees (fixed fee); taxes extra.[2]
+Launcher ₹15,000/yr + 10% of sales (pay-as-you-sell); Professional ₹8,999/month, or ₹8,099/month billed annually, with 0% transaction fees (fixed fee); taxes extra.[2]
 
 Check
 
@@ -207,11 +207,11 @@ The table puts the published facts next to each other. "Not stated" means the of
 |  | Classplus | Edmingle | Learnyst | Exly | AllCoaching |
 | --- | --- | --- | --- | --- | --- |
 | Model | Fixed fee | Fixed fee | Both | Commission | Monthly at 0%, or yearly + fee |
-| Lowest published price | ₹29,999 a year | ₹7,499 a month, billed annually | ₹27,000 a year (Launcher) | No upfront fee (Starter) | ₹6,999 a year (Starter) |
+| Lowest published price | ₹29,999 a year | ₹7,499 a month, billed annually | ₹15,000 a year (Launcher) | No upfront fee (Starter) | ₹6,999 a year (Starter) |
 | Fee on sales | Not stated | Not stated | 10% on Launcher; 0% on Professional and above | 10% · 6% · 3% | 0% on monthly plans · 10%, 7.5% or 5% on yearly |
 | Taxes | Not stated | Extra | Extra | Not stated | 18% GST extra |
 | Own app | Android app listed; iOS not listed | Branded Android from Prime; iOS from Power | Branded Android from Premium; both from Business | Add-on from ₹60,000 a year | Android on every plan; iOS on Growth and Pro, after 30 days |
-| Free trial | Not mentioned | 7 days | "Get started for free" | Not stated | 7 days, no card |
+| Free trial | Not mentioned | 7 days | Free trial, no card; length not stated | Not stated | 7 days, no card |
 
 For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus) and [AllCoaching vs Teachmint](https://allcoaching.in/vs/teachmint).
 
@@ -223,10 +223,10 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Exly |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹27,000 | ₹0 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹37,000 | ₹10,000 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹57,000 | ₹30,000 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹77,000 | ₹50,000 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹15,000 | ₹0 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹25,000 | ₹10,000 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹45,000 | ₹30,000 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹65,000 | ₹50,000 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹97,188 | ₹90,000 |
 
 **The honest reading:**
@@ -335,7 +335,7 @@ Exly Starter lists no annual upfront fee with a 10% commission, checked 24 Oct 2
 ## Sources
 
 1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
-2. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+2. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 3. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.
 4. Exly pricing, [exlyapp.com/pricing](https://exlyapp.com/pricing), checked 24 Oct 2026.
 5. Teachmint website, [teachmint.com](https://www.teachmint.com/en-us), checked 24 Oct 2026.

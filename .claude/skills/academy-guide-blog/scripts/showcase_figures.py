@@ -5,8 +5,8 @@ Never put a price, plan, seat count or iOS rule in the data: facts_check cannot 
 import io,json,pathlib,subprocess,sys
 from PIL import Image
 S=pathlib.Path(__file__).resolve().parents[1]/"showcase"; ROOT=pathlib.Path(__file__).resolve().parents[4]
-SIZE={"cover":(1600,900),"app":(1220,740),"path":(1220,620),"flow":(1220,640),"grid":(1220,660)}
-a=sys.argv[1:]; slugs=[p.stem for p in S.glob("*.json")] if a[0]=="all" else [a[0]]; kinds=a[1:] or list(SIZE)
+SIZE={"cover":(1600,900),"app":(1220,740),"path":(1220,620),"flow":(1220,640),"grid":(1220,660),"vs":(1200,675)}
+a=sys.argv[1:]; slugs=[p.stem for p in S.glob("*.json")] if a[0]=="all" else [a[0]]; kinds=a[1:] or [k for k in SIZE if k!="vs"]
 jobs=[]
 for s in slugs:
     d=json.loads((S/f"{s}.json").read_text(encoding="utf8")); (ROOT/"assets/blog"/s).mkdir(parents=True,exist_ok=True)

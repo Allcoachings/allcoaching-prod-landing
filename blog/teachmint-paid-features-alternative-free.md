@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/teachmint-paid-features-alternative-free · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -26,7 +26,7 @@ We are AllCoaching, so read this knowing who wrote it. AllCoaching is not free e
 - **On published prices, Exly Starter costs less than AllCoaching up to about ₹4.8 lakh of sales a year,** before add-ons; Exly's own mobile app and custom website are add-ons from ₹60,000 a year each.
 - **Every AllCoaching plan already includes your own domain and your own Android app (iOS app on Growth and Pro, after 30 days),** plus unlimited live classes and UPI checkout.
 - **Free tools are genuinely free** (YouTube, Google Forms, WhatsApp), but they give you no checkout, no academy website and no app of your own.
-- **Edmingle offers a 7-day free start** and Learnyst's buttons say "Get started for free"; both charge once you choose a plan.
+- **Edmingle offers a 7-day free start** and Learnyst lists a free trial on its 0% plans, no credit card needed; both charge once you choose a plan.
 
 ## The short answer: free to start, not free for good
 
@@ -141,7 +141,7 @@ Best for
 
 Coaches building a small paid community who can start on a TagMango address.
 
-### 4. Learnyst: "Get started for free"
+### 4. Learnyst: free trial on 0% plans
 
 Good at
 
@@ -149,11 +149,11 @@ Courses, mock tests and live classes with test series; it pitches "Features requ
 
 Published price
 
-Launcher ₹27,000/yr + 10% of sales ("No monthly fee"); Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; taxes extra.[4]
+Launcher ₹15,000/yr + 10% of sales ("No monthly bill"); Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; taxes extra.[4]
 
 Free to start
 
-Its buttons say "Get started for free"; a trial length is not stated.
+A free trial on the 0% plans, no credit card needed; a trial length is not stated.
 
 Catch
 
@@ -215,9 +215,9 @@ The table puts the published facts next to each other. "Not stated" means the of
 
 |  | Exly | TagMango | Learnyst | AllCoaching |
 | --- | --- | --- | --- | --- |
-| Lowest plan | Starter: no upfront fee | Basic: no fixed fee | ₹27,000 a year (Launcher) | ₹6,999 a year (Starter) |
+| Lowest plan | Starter: no upfront fee | Basic: no fixed fee | ₹15,000 a year (Launcher) | ₹6,999 a year (Starter) |
 | Fee on sales | 10% · 6% · 3% | 10% · 5.5% · 3.5% · 0% | 10% on Launcher; 0% on monthly plans | 0% on monthly plans · 10%, 7.5% or 5% on yearly |
-| Free start | Starter has no upfront fee | Basic has no fixed fee (200 students) | "Get started for free" | 7-day trial, no card |
+| Free start | Starter has no upfront fee | Basic has no fixed fee (200 students) | Free trial, no card; length not stated | 7-day trial, no card |
 | Own domain | Custom website add-on from ₹60,000/yr | Freedom Setup ₹24,999/yr | Ask | Included on every plan |
 | Own Android app (iOS app on Growth and Pro, after 30 days) | Add-on from ₹60,000/yr | ₹74,999 + GST setup | Branded Android from Premium; both from Business | Included on every plan |
 | Taxes | Not stated | + GST | + taxes | 18% GST extra |
@@ -232,10 +232,10 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Learnyst | Classplus |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹0 | ₹27,000 | ₹29,999 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹10,000 | ₹37,000 | ₹29,999 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹30,000 | ₹57,000 | ₹29,999 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹77,000 | ₹29,999 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹0 | ₹15,000 | ₹29,999 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹10,000 | ₹25,000 | ₹29,999 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹30,000 | ₹45,000 | ₹29,999 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹65,000 | ₹29,999 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹90,000 | ₹97,188 | ₹29,999 |
 
 **The honest reading:** if you only need a storefront, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, by at most ₹6,999, because it has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. TagMango Basic takes the same 10% as Exly Starter, within its 200-student cap. Classplus is on the table because many teachers compare it with Teachmint: its listed ₹29,999 a year has no free start on its pricing page, and it is lower than AllCoaching only above about ₹2.3 lakh of sales a year.
@@ -348,7 +348,7 @@ Build your academy during the 7-day trial, keep current students where they are 
 1. Teachmint website, [teachmint.com/en-us](https://www.teachmint.com/en-us), and [teachmint.com/pricing](https://www.teachmint.com/pricing) (redirects to it), checked 24 Oct 2026.
 2. Exly pricing, [exlyapp.com/pricing](https://exlyapp.com/pricing), checked 24 Oct 2026.
 3. TagMango pricing, [tagmango.com/pricing](https://tagmango.com/pricing), checked 24 Oct 2026.
-4. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+4. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 5. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.
 6. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 

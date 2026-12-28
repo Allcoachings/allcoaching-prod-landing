@@ -300,13 +300,13 @@ The honest comparison
 
 ## What you pay before you sell anything.
 
-This is the number that decides what a platform costs you in a slow month. Every figure is the vendor's own listed price, from its own pricing page, checked October 2026 — nothing estimated or rounded up. Where a vendor does not state its cut of sales, we say so rather than guess. Confirm a current quote before deciding.
+This is the number that decides what a platform costs you in a slow month. Every figure is the vendor's own listed price, from its own pricing page, checked October 2026 (Learnyst on 28 December 2026) — nothing estimated or rounded up. Where a vendor does not state its cut of sales, we say so rather than guess. Confirm a current quote before deciding.
 
 | Platform | Fixed cost per year | Cut of your sales | Zero-commission option |
 | --- | --- | --- | --- |
 | AllCoaching | ₹6,999–₹24,999 or ₹3,999–₹7,999 a month | 10% down to 5% on yearly plans; 0% on monthly plans | Every monthly plan, from ₹3,999 a month (₹47,988 a year) |
 | Classplus | ₹29,999 ₹39,999 for 2 years | Not stated on its pricing page | Not stated |
-| Learnyst | ₹27,000 Launcher plan | 10% on Launcher, 0% on higher plans | Professional, ₹97,188 a year (₹8,099/mo billed annually) |
+| Learnyst | ₹15,000 Launcher plan | 10% on Launcher, 0% on higher plans | Professional, ₹97,188 a year (₹8,099/mo billed annually) |
 | Edmingle | ₹89,988 Core, ₹7,499/mo billed annually | Not stated on its pricing page | Not stated |
 
 **Read the last two columns too.** AllCoaching's yearly plans have a low fixed fee, ₹6,999, ₹12,999 or ₹24,999, and take 10% on Starter, 7.5% on Growth and 5% on Pro, plus GST. Monthly plans take 0% commission: Starter ₹3,999, Growth ₹5,999 and Pro ₹7,999 a month. No plan has a sales limit. Below about ₹4 lakh of yearly sales, yearly Starter usually suits you; above that, a monthly plan usually leaves you more. We would rather you know that now than discover it later. [The full platform breakdown is here](https://allcoaching.in/blog/best-lms-for-coaching-institutes-india) if you want the arithmetic.

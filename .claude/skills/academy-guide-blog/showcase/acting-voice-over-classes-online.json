@@ -1,0 +1,130 @@
+{
+ "academy": "Manch Studio",
+ "ini": "MS",
+ "domain": "manchstudio.in",
+ "c": "#B91C1C",
+ "c2": "#6D28D9",
+ "light": "Teach acting.",
+ "bold": "Your own app.",
+ "chips": [
+  "Your own performance academy",
+  "Acting, voice, anchoring"
+ ],
+ "courses": [
+  {
+   "t": "Acting: First Scene",
+   "s": "Twelve weeks, live in pairs"
+  },
+  {
+   "t": "Hindi Voice-Over",
+   "s": "Two recordings a week"
+  },
+  {
+   "t": "Stage Anchoring",
+   "s": "In Hindi, evening batch"
+  }
+ ],
+ "lesson": {
+  "t": "Mark your script: breath and stress",
+  "i": [
+   "Breath out before you speak",
+   "Mark pause, breath and stress",
+   "One verb for every line",
+   "Mic one hand span away",
+   "Self-tape: light, frame, sound"
+  ]
+ },
+ "test": {
+  "q": "Meera wants her brother to stay for dinner. Which one can an actor play?",
+  "o": [
+   "To be sad",
+   "To coax him",
+   "To feel lonely",
+   "To remember childhood"
+  ],
+  "a": 1
+ },
+ "live": {
+  "t": "Scene work: the letter",
+  "d": [
+   "Should I look at the letter first?",
+   "Stop her from opening it. Try again."
+  ]
+ },
+ "pl": "One batch,",
+ "pb": "four steps",
+ "path": [
+  [
+   "globe",
+   "Open workshop",
+   "Everyone tries one exercise"
+  ],
+  [
+   "live",
+   "Live batch",
+   "Small group, scenes in pairs"
+  ],
+  [
+   "star",
+   "Last-day showing",
+   "Scene, samples or a hosted event"
+  ],
+  [
+   "people",
+   "Scene lab",
+   "Old students keep practising"
+  ]
+ ],
+ "now": [
+  [
+   "live",
+   "Zoom links"
+  ],
+  [
+   "mic",
+   "Audio files"
+  ],
+  [
+   "chat",
+   "Instagram messages"
+  ],
+  [
+   "pay",
+   "UPI screenshots"
+  ]
+ ],
+ "gl": "What a",
+ "gb": "stage class needs",
+ "grid": [
+  [
+   "live",
+   "Live scenes",
+   "Two on screen, others listen"
+  ],
+  [
+   "mic",
+   "Voice practice",
+   "Played and corrected in class"
+  ],
+  [
+   "course",
+   "Exercise videos",
+   "Breath, marking, mic, light"
+  ],
+  [
+   "pdf",
+   "Script PDFs",
+   "Large type, ready to mark"
+  ],
+  [
+   "test",
+   "Term tests",
+   "Technique, not talent"
+  ],
+  [
+   "people",
+   "Attendance",
+   "Your scene partner is waiting"
+  ]
+ ]
+}

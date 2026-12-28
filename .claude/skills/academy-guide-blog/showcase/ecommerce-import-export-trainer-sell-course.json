@@ -1,0 +1,130 @@
+{
+ "academy": "Vyapar Shala",
+ "ini": "VS",
+ "domain": "vyaparshala.in",
+ "c": "#C2410C",
+ "c2": "#F2A516",
+ "light": "Teach trade.",
+ "bold": "On your own app.",
+ "chips": [
+  "Your own trade academy",
+  "Online selling, export papers"
+ ],
+ "courses": [
+  {
+   "t": "Profit on 100 Orders",
+   "s": "Costs, returns, payments"
+  },
+  {
+   "t": "Export Papers",
+   "s": "One shipment, ten lessons"
+  },
+  {
+   "t": "Seller Clinic Batch",
+   "s": "Live, every Monday"
+  }
+ ],
+ "lesson": {
+  "t": "What one order really earns after returns",
+  "i": [
+   "Pick a product you can count",
+   "Full cost of one order",
+   "What one order really earns",
+   "Read the payment report",
+   "Reorder, change or stop"
+  ]
+ },
+ "test": {
+  "q": "Invoice says 100 cartons, packing list says 98. What do you do first?",
+  "o": [
+   "Change the list to 100",
+   "Count the goods, then correct",
+   "Send it as it is",
+   "Ask the buyer to accept 98"
+  ],
+  "a": 1
+ },
+ "live": {
+  "t": "Open one seller's cost sheet",
+  "d": [
+   "Orders are up, but no profit.",
+   "Add return cost first. Share your sheet."
+  ]
+ },
+ "pl": "One path,",
+ "pb": "four products",
+ "path": [
+  [
+   "bolt",
+   "Profit clinic",
+   "One seller's real numbers, live"
+  ],
+  [
+   "course",
+   "First course",
+   "One product or one shipment"
+  ],
+  [
+   "live",
+   "Live batch",
+   "A weekly clinic for sellers"
+  ],
+  [
+   "people",
+   "Company batch",
+   "Clerks and staff of one firm"
+  ]
+ ],
+ "now": [
+  [
+   "chat",
+   "Telegram group"
+  ],
+  [
+   "file",
+   "Sheets on Drive"
+  ],
+  [
+   "live",
+   "Zoom classes"
+  ],
+  [
+   "pay",
+   "UPI screenshots"
+  ]
+ ],
+ "gl": "What a trade course",
+ "gb": "really needs",
+ "grid": [
+  [
+   "course",
+   "Short lessons",
+   "One screen or one paper in each"
+  ],
+  [
+   "file",
+   "Cost sheets",
+   "Link inside the module PDF"
+  ],
+  [
+   "test",
+   "Document tests",
+   "Find the mistake in the set"
+  ],
+  [
+   "batch",
+   "Live clinics",
+   "Timetable and attendance"
+  ],
+  [
+   "lock",
+   "Protected videos",
+   "Student name on screen"
+  ],
+  [
+   "cert",
+   "Certificate",
+   "From your academy"
+  ]
+ ]
+}

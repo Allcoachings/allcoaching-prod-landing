@@ -17,7 +17,7 @@ for g in reversed(json.load(open(sys.argv[1],encoding="utf-8"))):
     i=sm.rindex("  <url>",0,sm.index(f"<loc>{S}/{anchor}</loc>"))
     sm=sm[:i]+f'''  <url>
     <loc>{u}</loc>
-    <lastmod>{day}T09:00:00+05:30</lastmod>
+    <lastmod>{d['date_modified']}T09:00:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="{u}" />

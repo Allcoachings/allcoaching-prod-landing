@@ -1,0 +1,131 @@
+{
+ "academy": "Query Chaupal",
+ "ini": "QC",
+ "domain": "querychaupal.in",
+ "c": "#1D4ED8",
+ "c2": "#22B8CF",
+ "light": "Teach SQL.",
+ "bold": "Own the course.",
+ "chips": [
+  "Your own data academy",
+  "SQL, practice, interviews"
+ ],
+ "courses": [
+  {
+   "t": "SQL from Zero",
+   "s": "36 lessons in Hinglish"
+  },
+  {
+   "t": "Interview Queries",
+   "s": "Practice every week"
+  },
+  {
+   "t": "Analyst Weekend Batch",
+   "s": "Live batch"
+  }
+ ],
+ "lesson": {
+  "t": "LEFT JOIN without missing rows",
+  "i": [
+   "Read the question twice",
+   "Pick the table to keep in full",
+   "Join on the right key",
+   "Find rows with no match",
+   "Check the row count"
+  ]
+ },
+ "test": {
+  "q": "You need every customer, even those with no order. Which join starts from customers?",
+  "o": [
+   "INNER JOIN",
+   "LEFT JOIN",
+   "CROSS JOIN",
+   "SELF JOIN"
+  ],
+  "a": 1
+ },
+ "live": {
+  "t": "Mock interview: three queries",
+  "d": [
+   "Why did my count double?",
+   "Two orders match one customer. Check the key."
+  ]
+ },
+ "pl": "One skill,",
+ "pb": "four products",
+ "path": [
+  [
+   "chat",
+   "Paid call",
+   "One person, one problem"
+  ],
+  [
+   "file",
+   "Query guide",
+   "A PDF of solved questions"
+  ],
+  [
+   "course",
+   "Full SQL course",
+   "Basics to window functions"
+  ],
+  [
+   "live",
+   "Weekend batch",
+   "Live practice and tests"
+  ]
+ ],
+ "now": [
+  [
+   "batch",
+   "Booking page"
+  ],
+  [
+   "cam",
+   "One-to-one calls"
+  ],
+  [
+   "chat",
+   "Paid questions"
+  ],
+  [
+   "file",
+   "Digital guides"
+  ]
+ ],
+ "gl": "What an SQL course",
+ "gb": "really needs",
+ "grid": [
+  [
+   "course",
+   "Short lessons",
+   "One query at a time"
+  ],
+  [
+   "file",
+   "Practice sets",
+   "As a PDF with each module"
+  ],
+  [
+   "test",
+   "Query tests",
+   "Predict the output"
+  ],
+  [
+   "batch",
+   "Weekend batches",
+   "For working people"
+  ],
+  [
+   "lock",
+   "Protected videos",
+   "Student name on screen"
+  ],
+  [
+   "cert",
+   "Certificate",
+   "From your academy"
+  ]
+ ],
+ "vs": "Topmate"
+}

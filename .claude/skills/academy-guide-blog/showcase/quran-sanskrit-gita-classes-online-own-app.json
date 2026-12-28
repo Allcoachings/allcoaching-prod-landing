@@ -1,0 +1,130 @@
+{
+ "academy": "Vidya Path",
+ "ini": "VP",
+ "domain": "vidyapath.in",
+ "c": "#0F766E",
+ "c2": "#B45309",
+ "light": "Teach scripture.",
+ "bold": "Your own app.",
+ "chips": [
+  "Your own academy",
+  "Recitation, language, study"
+ ],
+ "courses": [
+  {
+   "t": "Tajweed for Beginners",
+   "s": "Small group, live recitation"
+  },
+  {
+   "t": "Spoken Sanskrit",
+   "s": "Ten weeks, evening batch"
+  },
+  {
+   "t": "Gita, Chapter by Chapter",
+   "s": "Weekly class and recording"
+  }
+ ],
+ "lesson": {
+  "t": "Noon sakinah: four rules, one by one",
+  "i": [
+   "Letters by place of sound",
+   "Short vowels without stretching",
+   "Noon sakinah: four rules",
+   "Where to stop, and why",
+   "Recite a short surah slowly"
+  ]
+ },
+ "test": {
+  "q": "Balakah vidyalayam ___ (boys, plural). Which verb form fits?",
+  "o": [
+   "gacchati",
+   "gacchatah",
+   "gacchanti",
+   "gacchami"
+  ],
+  "a": 2
+ },
+ "live": {
+  "t": "Live recitation: one by one",
+  "d": [
+   "Please hear my line once more.",
+   "Good. Hold the last sound a little longer."
+  ]
+ },
+ "pl": "One text,",
+ "pb": "four steps",
+ "path": [
+  [
+   "globe",
+   "Open class",
+   "Let people hear you teach"
+  ],
+  [
+   "people",
+   "Small group",
+   "Everyone recites, every class"
+  ],
+  [
+   "course",
+   "Weekly recording",
+   "Repeat it before the next class"
+  ],
+  [
+   "star",
+   "Next text",
+   "Same group, one step further"
+  ]
+ ],
+ "now": [
+  [
+   "mic",
+   "Voice notes"
+  ],
+  [
+   "file",
+   "Slot sheet"
+  ],
+  [
+   "live",
+   "Zoom links"
+  ],
+  [
+   "pay",
+   "Fee reminders"
+  ]
+ ],
+ "gl": "What your",
+ "gb": "class needs",
+ "grid": [
+  [
+   "batch",
+   "Small groups",
+   "By level and by teacher"
+  ],
+  [
+   "mic",
+   "Live recitation",
+   "One recites, the others listen"
+  ],
+  [
+   "course",
+   "Recorded lessons",
+   "Your own voice, slow and clear"
+  ],
+  [
+   "test",
+   "Rule tests",
+   "Tajweed and grammar, with reasons"
+  ],
+  [
+   "pdf",
+   "PDF sheets",
+   "Large script, easy to read"
+  ],
+  [
+   "people",
+   "Teacher logins",
+   "A separate login for each one"
+  ]
+ ]
+}

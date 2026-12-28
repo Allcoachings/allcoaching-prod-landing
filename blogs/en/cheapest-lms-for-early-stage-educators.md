@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/cheapest-lms-for-early-stage-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -22,7 +22,7 @@ This guide is for the first year: one course, a handful of students, and money y
 
 - **Start free, then pay:** Thinkific (30 days), Circle (14 days), and AllCoaching (7 days, no card), Kajabi, Teachable and Edmingle (7 days each) let you build before paying.
 - **No upfront fee is not free:** Exly Starter and TagMango Basic take 10% of each sale, so ₹1,000 of sales costs ₹100.
-- **On ₹50,000 of first-year sales,** Exly Starter costs ₹5,000, AllCoaching Starter ₹11,999, Classplus ₹29,999 and Learnyst Launcher ₹32,000 on published prices, before GST.
+- **On ₹50,000 of first-year sales,** Exly Starter costs ₹5,000, AllCoaching Starter ₹11,999, Learnyst Launcher ₹20,000 and Classplus ₹29,999 on published prices, before GST.
 - **Add-ons change the order:** Exly's app add-on starts at ₹60,000 a year and TagMango's custom-domain setup at ₹24,999 + GST a year; AllCoaching includes both domain and app.
 - **Every AllCoaching monthly plan takes 0% commission** (₹3,999, ₹5,999 or ₹7,999 a month), so you keep 100% of every sale with your own brand, domain and app; yearly Starter is ₹6,999 (GST extra) plus 10% only when you sell.
 - **Your lowest-risk first step** is one course and a free demo lesson, shown to ten students before you commit to any plan.
@@ -150,11 +150,11 @@ Community-led coaching where you are happy on TagMango's address at first.
 
 Good at
 
-Courses, mock tests and live classes with test series; it pitches "Features required to market and sell your content online across globe".
+Courses, mock tests and live classes with test series; it pitches "Features required to market and sell your content online".
 
 Before your first sale
 
-Launcher is ₹27,000 a year + taxes ("No monthly fee"); its buttons say "Get started for free", but a trial length is not stated.[4]
+Launcher is ₹15,000 a year + taxes ("No monthly bill"); a free trial is listed on its 0% plans, not on Launcher.[4]
 
 After your first sale
 
@@ -162,7 +162,7 @@ After your first sale
 
 Check
 
-What Launcher includes for apps and your own domain.
+Launcher lists "Custom domain & app"; a branded Android app starts from Premium.
 
 Best for
 
@@ -271,7 +271,7 @@ A free trial is the lowest-risk way to find out whether a platform suits you. Bu
 | Graphy | 14 days | Not confirmed | Rupee plans not confirmed |
 | Teachable | 7 days, plus 30-day guarantee | Not stated | $29/month billed annually + 7.5% (Starter) |
 | Edmingle | 7-day free start | Not stated | ₹7,499/month billed annually + taxes (Core) |
-| Learnyst | "Get started for free"; length not stated | Not stated | ₹27,000/yr + 10% + taxes (Launcher) |
+| Learnyst | On 0% plans, not on Launcher; length not stated | Not needed | ₹15,000/yr + 10% + taxes (Launcher) |
 | Exly | Not stated | Not stated | No upfront fee + 10% (Starter) |
 | TagMango | Not stated ("Book a Call") | Not stated | No fixed fee + 10% + GST (Basic) |
 | Classplus | Not mentioned | Not stated | ₹29,999 for 1 year |
@@ -404,7 +404,7 @@ No. A mobile-friendly website with UPI checkout is enough for a first batch. An 
 1. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 2. Exly pricing, [exlyapp.com/pricing](https://exlyapp.com/pricing), checked 24 Oct 2026.
 3. TagMango pricing, [tagmango.com/pricing](https://tagmango.com/pricing), checked 24 Oct 2026.
-4. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+4. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 5. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
 6. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing), checked 24 Oct 2026; the page showed non-Indian prices from our connection, so rupee plans are not quoted here.
 7. Thinkific pricing, [thinkific.com/pricing](https://www.thinkific.com/pricing/), checked 24 Oct 2026 (US dollars).

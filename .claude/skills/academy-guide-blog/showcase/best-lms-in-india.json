@@ -1,0 +1,8 @@
+{"academy":"Khata Buddhi","ini":"KB","domain":"khatabuddhi.in","c":"#1F5BFF","c2":"#12B5A6","light":"Best LMS in India?","bold":"Run ten checks.","chips":["Your own site and app","Ten questions for any LMS"],"fs":88,
+"courses":[{"t":"GST Returns","s":"Practical batch with tests"},{"t":"Accounts from Zero","s":"32 lessons"},{"t":"Payroll Basics","s":"Live batch"}],
+"lesson":{"t":"Match purchases with the supplier list","i":["Read an invoice line by line","Which entries need extra care","Match purchases with the supplier list","Three mistakes before filing","One full month, start to end"]},
+"test":{"q":"Goods are bought on credit from Meena. Which account is credited?","o":["Purchases account","Cash account","Meena's account","Sales account"],"a":2},
+"live":{"t":"File one sample return together","d":["The two totals do not match. Why?","Check the invoice dates first."]},
+"pl":"From sign-up","pb":"to launch","path":[["ok","Sign up","Name your academy, get a web address"],["course","Add a course","Video, notes, tests or live classes"],["pay","Take payments","Connect your own Razorpay account"],["bolt","Launch","Share the link, then publish the app"]],
+"now":[["chat","WhatsApp group"],["file","Drive links"],["live","Zoom recordings"],["pay","UPI screenshots"]],
+"gl":"Six differences","gb":"you can check","grid":[["app","Your own app","On your own Play Console"],["pay","Your own Razorpay","Students pay straight into it"],["bolt","Set up by you","No sales call and no developer"],["test","Tests with rank","Percentile and negative marking"],["lock","Protected video","DRM and student name on screen"],["file","Your data moves","Export students, ranks and orders"]]}

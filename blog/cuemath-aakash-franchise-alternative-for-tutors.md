@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/cuemath-aakash-franchise-alternative-for-tutors · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 14 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 14 min read
 
 **On this page**
 
@@ -23,7 +23,7 @@ We are AllCoaching, so read this knowing who wrote it. Facts about other compani
 - **Your franchise agreement decides what you can do,** including exit notice, non-compete, territory, and who owns student records and material. Read it before any move, and ask a lawyer if a clause is unclear.
 - **Your own brand means your name, your fees and your student list,** and it also means finding students yourself.
 - **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission**, so you keep 100% of every sale; Starter is ₹6,999 a year plus 10% of sales; GST extra, with a 7-day free trial and no card needed.
-- **Classplus lists ₹29,999 for 1 year and Learnyst ₹27,000 a year + 10% (Launcher);** on published prices AllCoaching costs less than Classplus up to ₹2.3 lakh of sales a year.
+- **Classplus lists ₹29,999 for 1 year and Learnyst ₹15,000 a year + 10% (Launcher);** on published prices AllCoaching costs less than Classplus up to ₹2.3 lakh of sales a year.
 - **Rebuild study material in your own words** rather than reusing franchise material, unless your agreement clearly allows it.
 
 ## The short answer: stay, or build your own brand when your agreement allows
@@ -34,7 +34,7 @@ A franchise tutor has two honest options: stay in the franchise while it works f
 | --- | --- | --- |
 | Your agreement is active and still works for you | **Stay for now** | Read exit, territory and non-compete clauses and plan ahead |
 | You want your own name on a website and app | **AllCoaching** | Own domain and Android app on every plan (iOS on Growth and Pro, after 30 days), 7-day free trial |
-| You run a JEE or NEET centre built on mock tests | **Learnyst** | Test-series focus; Launcher ₹27,000/yr + 10%, or 0% fee on monthly plans |
+| You run a JEE or NEET centre built on mock tests | **Learnyst** | Test-series focus; Launcher ₹15,000/yr + 10%, or 0% fee on monthly plans |
 | You sell above ₹2.3 lakh a year and want a flat price | **Classplus** | Lists ₹29,999 a year; ask about GST and any fee on sales |
 
 If you are mid-agreement, the useful work now is preparation: read the agreement, note the dates, and plan the academy you will open when you are free to.
@@ -136,11 +136,11 @@ Tutors for whom the brand's name and leads are still worth what the agreement co
 
 Good at
 
-Courses, mock tests and live classes with content protection and test series; it offers the "Features required to market and sell your content online across globe".[6]
+Courses, mock tests and live classes with content protection and test series; it offers the "Features required to market and sell your content online".[6]
 
 Published price
 
-Launcher ₹27,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; higher plans up to ₹49,999/month; taxes extra.
+Launcher ₹15,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; higher plans up to ₹49,999/month; taxes extra.
 
 Check
 
@@ -181,11 +181,11 @@ The table sets the published facts next to each other. "Not stated" means the of
 |  | Franchise (Aakash, Cuemath) | Learnyst | Classplus | AllCoaching |
 | --- | --- | --- | --- | --- |
 | Whose brand families see | The franchisor's | Yours | Yours | Yours |
-| Published cost | Not published; see your agreement | ₹27,000 a year + 10% (Launcher) | ₹29,999 a year | ₹6,999 a year + 10% (Starter) |
+| Published cost | Not published; see your agreement | ₹15,000 a year + 10% (Launcher) | ₹29,999 a year | ₹6,999 a year + 10% (Starter) |
 | Fee on sales | Not published | 10% on Launcher; 0% on monthly plans | Not stated | 0% on monthly plans; 10%, 7.5% or 5% on yearly plans, only when you sell |
 | Who finds students | Depends on your agreement | You | You | You, on your own channels |
 | Own app | Not applicable | Branded Android from Premium; Android and iOS from Business, under Learnyst's developer account | Android app listed; iOS not listed | Own Android app (iOS app on Growth and Pro, after 30 days), every plan |
-| Free trial | Not applicable | "Get started for free" | Not mentioned | 7 days, no card |
+| Free trial | Not applicable | Free trial, no card; length not stated | Not mentioned | 7 days, no card |
 
 For a plan-by-plan view of one app builder, see [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus).
 
@@ -197,10 +197,10 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst |
 | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹27,000 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹37,000 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹57,000 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹77,000 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹15,000 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹25,000 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹45,000 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹65,000 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹97,188 |
 
 **The honest reading:** AllCoaching costs less than Classplus on published prices up to ₹2.3 lakh of sales a year; above that, Classplus's flat listed price is lower on paper, if it takes no fee on sales. AllCoaching costs less than Learnyst's Launcher plan at every level shown. At higher sales, compare 0% plans: Learnyst's Professional plan is ₹97,188 a year billed annually, and AllCoaching's monthly plans take 0% commission from ₹3,999 a month (₹47,988 a year), with no sales limit (the iOS app comes on Growth and Pro, after 30 days). Below about ₹4 lakh of yearly sales, a yearly plan usually costs least; above that, a monthly plan at 0% commission usually leaves you more. Run your own numbers in the [plan finder](https://allcoaching.in/pricing#finder).
@@ -309,7 +309,7 @@ You can set up the academy, connect your domain and upload a first course during
 3. Cuemath homepage, [cuemath.com](https://www.cuemath.com/), checked 24 Oct 2026.
 4. Cuemath /teach page, [cuemath.com/teach](https://www.cuemath.com/teach/), checked 24 Oct 2026 (shows the blog, no tutor programme).
 5. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
-6. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+6. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 7. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**

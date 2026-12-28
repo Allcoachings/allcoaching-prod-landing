@@ -1,0 +1,130 @@
+{
+ "academy": "Khel Banao",
+ "ini": "KB",
+ "domain": "khelbanao.in",
+ "c": "#5B2BE0",
+ "c2": "#19C37D",
+ "light": "Teach gaming.",
+ "bold": "On your own app.",
+ "chips": [
+  "Your own game academy",
+  "Unity, Unreal, squad batches"
+ ],
+ "courses": [
+  {
+   "t": "Unity: Your First Game",
+   "s": "In Hindi, ten lessons"
+  },
+  {
+   "t": "Unreal Level Design",
+   "s": "One playable level"
+  },
+  {
+   "t": "Squad Practice Batch",
+   "s": "Live, twice a week"
+  }
+ ],
+ "lesson": {
+  "t": "Move the player at the same speed on every phone",
+  "i": [
+   "Install one fixed Unity version",
+   "A cube that falls and lands",
+   "Same speed on every phone",
+   "Why two objects pass through",
+   "Build it and test on a phone"
+  ]
+ },
+ "test": {
+  "q": "The player runs faster on a new PC than on an old laptop. Why?",
+  "o": [
+   "Less storage on the laptop",
+   "Speed is tied to frame rate",
+   "Too many polygons",
+   "Wrong camera type"
+  ],
+  "a": 1
+ },
+ "live": {
+  "t": "Play and fix a student build",
+  "d": [
+   "My enemy walks through walls.",
+   "Check the collider. Share your screen."
+  ]
+ },
+ "pl": "One path,",
+ "pb": "four products",
+ "path": [
+  [
+   "bolt",
+   "Small-game workshop",
+   "One tiny game finished live"
+  ],
+  [
+   "course",
+   "Full course",
+   "Unity or Unreal, one project"
+  ],
+  [
+   "live",
+   "Live batch",
+   "Weekly build or match review"
+  ],
+  [
+   "people",
+   "Mentoring group",
+   "A few students, deeper review"
+  ]
+ ],
+ "now": [
+  [
+   "cam",
+   "YouTube channel"
+  ],
+  [
+   "chat",
+   "Discord server"
+  ],
+  [
+   "pay",
+   "UPI screenshots"
+  ],
+  [
+   "file",
+   "Drive links"
+  ]
+ ],
+ "gl": "What a gaming course",
+ "gb": "really needs",
+ "grid": [
+  [
+   "course",
+   "Short lessons",
+   "One feature working in each"
+  ],
+  [
+   "file",
+   "Project links",
+   "Placed inside the module PDF"
+  ],
+  [
+   "test",
+   "Reasoning tests",
+   "Why did the game break?"
+  ],
+  [
+   "batch",
+   "Squad batches",
+   "Timetable and attendance"
+  ],
+  [
+   "lock",
+   "Protected videos",
+   "Student name on screen"
+  ],
+  [
+   "cert",
+   "Certificate",
+   "From your academy"
+  ]
+ ]
+}

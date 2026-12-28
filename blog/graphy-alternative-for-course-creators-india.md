@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/graphy-alternative-for-course-creators-india · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -25,7 +25,7 @@ One thing we could not do is quote Graphy's rupee prices. Graphy publishes plans
 - **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission,** so you keep 100% of every sale; Starter is ₹6,999 a year plus 10% on sales; GST extra; 7-day free trial with no card.
 - **Exly's Starter plan has no upfront fee and takes a 10% commission;** its own mobile app (iOS and Android) is an add-on from ₹60,000 a year.
 - **On published prices, Exly Starter costs less than AllCoaching up to about ₹4.8 lakh of sales a year** if you do not need your own app; with Exly's app add-on, AllCoaching costs less at every level we checked.
-- **Learnyst publishes ₹27,000 a year + 10% (Launcher)** and 0%-fee plans from ₹8,099 a month billed annually; TagMango and Kajabi also publish prices, Kajabi in US dollars.
+- **Learnyst publishes ₹15,000 a year + 10% (Launcher)** and 0%-fee plans from ₹8,099 a month billed annually; TagMango and Kajabi also publish prices, Kajabi in US dollars.
 - **You can switch without losing students** by running both platforms side by side until your current batches finish.
 
 ## The short answer: pick by what you need
@@ -36,7 +36,7 @@ There is no single best Graphy alternative for everyone. There is a best fit for
 | --- | --- | --- |
 | You want your own website and app, built yourself | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
 | You sell sessions and digital products to followers | **Exly** | No upfront fee on Starter, 10% commission; own app is an add-on |
-| Your academy is mostly mock tests | **Learnyst** | Launcher ₹27,000/yr + 10%, or 0% fee on subscription plans |
+| Your academy is mostly mock tests | **Learnyst** | Launcher ₹15,000/yr + 10%, or 0% fee on subscription plans |
 | Your students pay in dollars, worldwide | **Kajabi** | USD plans with 0% revenue share and a 7-day trial |
 | Graphy works and your sales are steady | **Graphy (stay)** | Ask for the rupee price and fee per sale in writing |
 
@@ -176,15 +176,15 @@ Coaches running paid communities and cohorts who want automation.
 
 Good at
 
-Courses, mock tests and live classes with DRM content protection and test series; it offers "features required to market and sell your content online across globe".
+Courses, mock tests and live classes with DRM content protection and test series; it offers "features required to market and sell your content online".
 
 Published price
 
-Launcher ₹27,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; Premium and Business up to ₹49,999/month; taxes extra.[4]
+Launcher ₹15,000/yr + 10% of sales; Professional ₹8,999/month (₹8,099/month billed annually) with 0% transaction fees; Premium and Business up to ₹49,999/month; taxes extra.[4]
 
 Free trial
 
-Not stated as a trial; the buttons say "Get started for free".
+Listed on the 0% plans, no credit card needed; length not stated.
 
 Check
 
@@ -224,10 +224,10 @@ The table sets the published facts next to each other. "Not stated" means the of
 
 |  | Exly | TagMango | Learnyst | AllCoaching |
 | --- | --- | --- | --- | --- |
-| Lowest published price | No upfront fee (Starter) | No fixed fee (Basic, up to 200 students) | ₹27,000 a year (Launcher) | ₹6,999 a year (Starter) |
+| Lowest published price | No upfront fee (Starter) | No fixed fee (Basic, up to 200 students) | ₹15,000 a year (Launcher) | ₹6,999 a year (Starter) |
 | Fee on sales | 10% · 6% · 3% commission | 10% · 5.5% · 3.5% · zero (gateway from 1.9%) | 10% on Launcher; 0% on subscription plans | 0% on monthly plans · 10%, 7.5% or 5% on yearly |
 | Taxes | Not stated | + GST | + taxes | GST extra |
-| Free trial | Not stated | Not stated (book a call) | "Get started for free" | 7 days, no card |
+| Free trial | Not stated | Not stated (book a call) | Free trial, no card; length not stated | 7 days, no card |
 | Own domain website | Custom website add-on from ₹60,000 a year | Freedom Setup ₹24,999 a year | Ask | Yes, every plan |
 | Own Android app (iOS app on Growth and Pro, after 30 days) | Add-on from ₹60,000 a year | Branded Apps Stack ₹74,999 + GST, charged once | Branded Android from Premium; Android and iOS from Business, under Learnyst's developer account | Yes, every plan |
 
@@ -241,13 +241,13 @@ Course settings: price, MRP and GST, status and banner for one course.
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Learnyst | TagMango |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹0 | ₹27,000 | ₹24,999 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹10,000 | ₹37,000 | ₹34,999 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹30,000 | ₹57,000 | ₹54,999 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹77,000 | ₹74,999 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹0 | ₹15,000 | ₹24,999 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹10,000 | ₹25,000 | ₹34,999 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹30,000 | ₹45,000 | ₹54,999 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹65,000 | ₹74,999 |
 | ₹10 lakh | ₹47,988 (Starter monthly) | ₹90,000 | ₹97,188 | ₹1,24,999 |
 
-**The honest reading:** if you do not need your own app or domain, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no upfront fee. Add Exly's mobile app add-on (from ₹60,000 a year) and AllCoaching costs less at every level in the table. Learnyst's Launcher plan costs about ₹20,000 a year more than AllCoaching Starter at every sales level; its 0%-fee Professional plan (₹97,188 a year billed annually) costs more than AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year). Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers, and our guide on [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india) to set the course price itself.
+**The honest reading:** if you do not need your own app or domain, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because it has no upfront fee. Add Exly's mobile app add-on (from ₹60,000 a year) and AllCoaching costs less at every level in the table. Learnyst's Launcher plan costs about ₹8,000 a year more than AllCoaching Starter at every sales level; its 0%-fee Professional plan (₹97,188 a year billed annually) costs more than AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year). Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers, and our guide on [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india) to set the course price itself.
 
 Build your own academy. Try it free for 7 days.
 
@@ -353,7 +353,7 @@ Mostly no; finding students stays your job on most platforms. Your own website, 
 1. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing) (redirected to [graphy.com/us/pricing](https://graphy.com/us/pricing/) from our connection), checked 24 Oct 2026; rupee plans not quoted here because they could not be confirmed.
 2. Exly pricing, [exlyapp.com/pricing](https://exlyapp.com/pricing), checked 24 Oct 2026.
 3. TagMango pricing, [tagmango.com/pricing](https://tagmango.com/pricing), checked 24 Oct 2026.
-4. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 27 Nov 2026 (prices shown in ₹ for Indian visitors).
+4. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 5. Kajabi pricing, [kajabi.com/pricing-new](https://www.kajabi.com/pricing-new), checked 24 Oct 2026 (viewed from outside India).
 6. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 

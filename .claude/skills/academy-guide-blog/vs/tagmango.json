@@ -1,0 +1,298 @@
+{
+ "date": "28 December 2026",
+ "iso": "2026-12-28",
+ "slug": "tagmango",
+ "name": "TagMango",
+ "title": "TagMango Pricing 2026: Plans, Fees and Own App Cost",
+ "description": "TagMango pricing checked 28 December 2026: ₹0 plus 10%, or ₹5,000, ₹15,000 and ₹35,000 a month. Own domain and app cost, next to AllCoaching from ₹6,999 a year.",
+ "og_description": "TagMango's four plans, its 10% to 0% commission, own domain and own app add-ons, and when a community tool or your own academy fits you better.",
+ "keywords": [
+  "TagMango pricing",
+  "TagMango alternative",
+  "TagMango vs AllCoaching",
+  "TagMango commission",
+  "TagMango own app price",
+  "TagMango review of plans",
+  "workshop and community platform India"
+ ],
+ "h1": [
+  "TagMango pricing 2026,",
+  "and when an academy fits."
+ ],
+ "sub": "TagMango lists a <strong>Basic plan with no fixed fee and 10% commission</strong>, then ₹5,000, ₹15,000 and ₹35,000 a month. It suits workshops and paid communities. AllCoaching starts at <strong>₹6,999 a year plus 10% per sale</strong>, or ₹3,999 a month at 0%, + 18% GST, and suits courses with batches, tests and your own app.",
+ "pub": [
+  [
+   "Basic · 10% commission",
+   "No fixed fee"
+  ],
+  [
+   "Pro · 5.5%",
+   "₹5,000/mo"
+  ],
+  [
+   "Advanced · 3.5%",
+   "₹15,000/mo"
+  ],
+  [
+   "Ultimate · 0%",
+   "₹35,000/mo"
+  ],
+  [
+   "Freedom Setup, for your own domain",
+   "₹24,999/yr"
+  ],
+  [
+   "Branded Apps, one-time",
+   "₹74,999"
+  ]
+ ],
+ "pub_foot": "Plan and add-on prices are + GST. The 10%, 5.5% and 3.5% include the Indian payment gateway; Ultimate lists a gateway charge from 1.9%. International gateway: 5.5% extra.",
+ "keys": [
+  "<strong>TagMango Basic has no fixed fee and takes 10% of sales</strong>, with a listed limit of 200 students and 20 GB of course media (checked 28 December 2026).",
+  "<strong>Pro, Advanced and Ultimate cost ₹5,000, ₹15,000 and ₹35,000 a month + GST</strong>, with 5.5%, 3.5% and 0% commission.",
+  "<strong>Your own domain and your own app are separate prices on TagMango:</strong> Freedom Setup at ₹24,999 a year and Branded Apps at ₹74,999 one-time, both + GST.",
+  "<strong>AllCoaching includes your own domain and own Android app on every plan:</strong> ₹6,999, ₹12,999 or ₹24,999 a year with a 10%, 7.5% or 5% fee per sale, or 0% on monthly plans from ₹3,999, + 18% GST.",
+  "<strong>With no sales or small sales, TagMango Basic costs less than any AllCoaching plan.</strong> You pay only when someone buys.",
+  "<strong>Pick by what you sell:</strong> TagMango for workshops, memberships and a busy community; AllCoaching for courses with batches, exam-style tests and your own app."
+ ],
+ "calc": {
+  "plans": [
+   [
+    "Basic",
+    0,
+    0.1
+   ],
+   [
+    "Pro, 12 months",
+    60000,
+    0.055
+   ],
+   [
+    "Advanced, 12 months",
+    180000,
+    0.035
+   ],
+   [
+    "Ultimate, 12 months",
+    420000,
+    0
+   ]
+  ],
+  "how": "TagMango total = 12 times its published monthly price + its commission, lowest plan picked for each row. Basic is listed for 200 students, so a larger group may need Pro. Freedom Setup (₹24,999 a year) and Branded Apps (₹74,999 one-time) are not added. TagMango's commission on Basic, Pro and Advanced already includes the Indian payment gateway, while our totals do not. If your gateway charged 2%, TagMango Basic would stay lower than our monthly Starter until about ₹6 lakh of yearly sales, so at ₹5 lakh it could still cost you less."
+ },
+ "compare": [
+  [
+   "Price to start",
+   "No fixed fee on Basic; Pro ₹5,000, Advanced ₹15,000, Ultimate ₹35,000 a month + GST",
+   "₹6,999 · ₹12,999 · ₹24,999 a year, or ₹3,999 · ₹5,999 · ₹7,999 a month, + 18% GST. 7-day free trial, no card",
+   "them"
+  ],
+  [
+   "Fee per sale",
+   "10% · 5.5% · 3.5% · 0% by plan; the first three include the Indian gateway",
+   "10% · 7.5% · 5% on yearly plans; 0% on every monthly plan. Gateway charges are separate",
+   ""
+  ],
+  [
+   "Student limit",
+   "200 on Basic, unlimited from Pro",
+   "Unlimited students on every plan",
+   "us"
+  ],
+  [
+   "Own domain",
+   "With Freedom Setup, ₹24,999 a year + GST",
+   "On every plan; you buy the domain, connecting it is free",
+   "us"
+  ],
+  [
+   "Own app",
+   "Android and iPhone apps for ₹74,999 one-time + GST, with Zoom Meetings for 300 people for 2 years. TagMango says it handles the submissions and that going live takes around 60 days",
+   "Your own Android app on every plan, published on your own Play Console; iPhone app on Growth and Pro, after 30 days on the plan",
+   "us"
+  ],
+  [
+   "Memberships",
+   "Monthly or yearly memberships with tiers, renewals and free trials",
+   "Courses with access expiry and automatic fee reminders; a community is included",
+   "them"
+  ],
+  [
+   "Community and gamification",
+   "Chat rooms on Basic; channels, forums and gamification from Advanced; challenges and habit tracker on Ultimate",
+   "A community for your students. We do not list challenges or a habit tracker",
+   "them"
+  ],
+  [
+   "Live classes",
+   "Run inside the platform, with no separate Zoom subscription needed; the recording goes into your course",
+   "Unlimited classes through YouTube Live or Zoom, plus built-in live room hours by plan",
+   ""
+  ],
+  [
+   "Email and WhatsApp",
+   "Email broadcasts and automations on Basic, 50,000 emails a month on Pro; WhatsApp integration",
+   "WhatsApp plugin, push notifications and fee reminders",
+   "them"
+  ],
+  [
+   "Tests",
+   "Quizzes and assignments are listed. Timer, negative marking, rank and percentile are not listed on the pages we read",
+   "Multiple-choice test series with timer, negative marking, rank, percentile and solutions",
+   "us"
+  ],
+  [
+   "Video protection",
+   "DRM for course videos is listed from Advanced (₹15,000 a month)",
+   "DRM and the student's watermark on every plan",
+   "us"
+  ],
+  [
+   "Payouts",
+   "Earnings collect in a TagMango wallet; you withdraw to your bank",
+   "Straight into your own Razorpay by UPI and card; instant settlement available. Gateway charges are separate",
+   "us"
+  ],
+  [
+   "Your data",
+   "Export learners, content and transaction history at any time",
+   "Export your student list, transactions, test ranks and attendance",
+   ""
+  ]
+ ],
+ "who": [
+  [
+   "I am a life coach in Pune. I sell a ₹499 workshop to about 150 people a year from WhatsApp. Do I need my own app?",
+   "<p><strong>Pick TagMango Basic, not us.</strong> Sales are ₹74,850, so its 10% comes to ₹7,485 with no fixed fee. Our yearly Starter would be ₹14,484 (₹6,999 + 10%), before 18% GST and gateway charges.</p><p>A workshop needs a page, a payment and a reminder. Fill the next workshop first. Think about an app when the same people start buying a full course.</p>"
+  ],
+  [
+   "I teach RAS aspirants in Jaipur. 120 students pay ₹2,500 each, and they want mock tests in an app with my name.",
+   "<p><strong>Pick AllCoaching yearly Growth.</strong> On ₹3,00,000 of fees it costs ₹35,499 (₹12,999 + 7.5%). Yearly Starter is ₹36,999. Both are before 18% GST and gateway charges.</p><p>TagMango Basic would take ₹30,000 with the gateway included, which is less, but its own app is ₹74,999 more, and rank, percentile and negative marking are not listed. For an exam batch, run one full mock with last year's marking scheme before you announce the series.</p>"
+  ],
+  [
+   "I run a wellness community in Bengaluru with daily challenges, points and a habit tracker. Is an LMS better?",
+   "<p><strong>Stay with a community tool such as TagMango.</strong> It lists gamification from Advanced at ₹15,000 a month and challenges with a habit and task tracker on Ultimate at ₹35,000 a month, + GST. We have a community, but we do not list those.</p><p>Before paying for Ultimate, check how many members opened the group in the last seven days. That number tells you if the tracker will be used.</p>"
+  ],
+  [
+   "I train people in digital marketing in Nagpur. 300 students pay ₹2,000 a year, and I want my own domain.",
+   "<p><strong>Pick AllCoaching monthly Starter at 0%.</strong> Twelve months cost ₹47,988 on ₹6,00,000 of fees, before 18% GST and gateway charges, with your domain included.</p><p>TagMango Basic is listed for 200 students, so you would look at Pro: ₹60,000 + 5.5% (₹33,000) = ₹93,000 with the Indian gateway included, and ₹24,999 more for Freedom Setup. Even with a 2% gateway charge added to ours (₹12,000), our total is ₹59,988.</p>"
+  ],
+  [
+   "I am starting spoken English classes in Lucknow. I have 10 students at ₹800 and no idea if it will grow.",
+   "<p><strong>Start on TagMango Basic, or keep WhatsApp and UPI for now.</strong> On ₹8,000 of sales, 10% is ₹800. Our yearly Starter would be ₹7,799 before GST, almost all of your income.</p><p>Teach the first batch, write down the ten mistakes they repeat, and record one short lesson on each. That becomes your course. Come to us when a second batch is paid for.</p>"
+  ],
+  [
+   "I teach NEET Biology in Hyderabad and already sell weekend workshops on TagMango. Where do I put my full course?",
+   "<p><strong>Use both.</strong> Keep the workshops on TagMango Basic, where you pay 10% only on workshop sales. Put the full course on AllCoaching: 80 students at ₹3,000 is ₹2,40,000, which costs ₹30,999 on yearly Growth (₹12,999 + 7.5%), before 18% GST and gateway charges.</p><p>End each workshop with one chapter test, and send the academy link to those who attempt it. They have already shown you they will do the work.</p>"
+  ]
+ ],
+ "asks": [
+  [
+   "Which plan do I need for more than 200 students?",
+   "AllCoaching: student numbers do not decide your plan. Every plan has unlimited students."
+  ],
+  [
+   "Do Branded Apps also need Freedom Setup, and who owns the store account?",
+   "AllCoaching: your own Android app is part of every plan and is published on your own Play Console. Google charges $25 once for that account."
+  ],
+  [
+   "Is GST inside the price you quote?",
+   "AllCoaching: no. 18% GST is added to the plan price and to the fee per sale on yearly plans."
+  ],
+  [
+   "How long does a withdrawal from the wallet take?",
+   "AllCoaching: there is no wallet. Your students pay into your own Razorpay account, where instant settlement is available."
+  ],
+  [
+   "Is the price a sale price, and what is the renewal?",
+   "AllCoaching: the prices on our pricing page are the regular prices."
+  ],
+  [
+   "What happens to my content if I stop paying?",
+   "AllCoaching: your academy stays online until the paid period ends, then you have 30 days to export or come back. After that, uploaded videos are deleted."
+  ]
+ ],
+ "fit_them": [
+  "You sell <strong>workshops, memberships or a paid community</strong>, and courses come second.",
+  "You have <strong>no sales yet</strong> and want no fixed fee: Basic takes 10% only when you sell.",
+  "You want <strong>email broadcasts, affiliates, challenges and gamification</strong> in the same tool.",
+  "You want live sessions inside the platform with no Zoom plan of your own."
+ ],
+ "fit_us": [
+  "You sell <strong>full courses in batches</strong>, with a timetable and attendance.",
+  "Your students need <strong>exam-style tests</strong> with negative marking, rank and percentile.",
+  "You want <strong>your own domain and own Android app</strong> inside the plan price, from ₹6,999 a year plus 10% per sale, + 18% GST.",
+  "You sell above about ₹6 lakh a year and want <strong>0% commission on a monthly plan</strong>."
+ ],
+ "move": {
+  "export": "TagMango says you can export learners, content and transaction history whenever you want. Do it while your plan is active.",
+  "keep": "Bulk-import your student list and share your academy link. Keep TagMango for workshops if it works for you."
+ },
+ "faq": [
+  [
+   "How much does TagMango cost in India in 2026?",
+   "TagMango's pricing page, checked 28 December 2026, lists Basic with no fixed fee and 10% commission, Pro at ₹5,000 a month plus 5.5%, Advanced at ₹15,000 a month plus 3.5%, and Ultimate at ₹35,000 a month with zero commission. Prices are + GST. Your own domain needs Freedom Setup at ₹24,999 a year."
+  ],
+  [
+   "Does TagMango take a cut of every sale?",
+   "Yes, on three of its four plans. Basic takes 10%, Pro 5.5% and Advanced 3.5%, and each includes the Indian payment gateway. Ultimate has zero commission, with a gateway charge from 1.9%. International payments carry a separate 5.5% gateway charge. Its page says variable charges exclude GST."
+  ],
+  [
+   "Can I get my own app with TagMango, and what does it cost?",
+   "Yes. TagMango lists Branded Apps for the Play Store and App Store at ₹74,999 one-time + GST, and says going live takes around 60 days, mostly store review. On AllCoaching your own Android app is part of every plan, from ₹6,999 a year plus 10% per sale; the iPhone app comes on Growth and Pro after 30 days."
+  ],
+  [
+   "What is a good TagMango alternative for a teacher who sells courses and mock tests?",
+   "AllCoaching fits a teacher who needs batches, recorded courses and exam-style tests with negative marking and rank. Yearly Starter is ₹6,999 plus 10% per sale, or monthly Starter is ₹3,999 at 0% commission, + 18% GST. If you mainly sell workshops or a paid community, TagMango is likely the better fit."
+  ],
+  [
+   "How do I move my students from TagMango to my own academy?",
+   "TagMango says you can export learners, content and transaction history at any time. Export first, then build one course on AllCoaching during the 7-day free trial, connect your domain and Razorpay, and bulk-import your student list. Move one course at a time, and keep TagMango open until every student has logged in."
+  ],
+  [
+   "TagMango का चार्ज कितना है और क्या बिना महीने की फीस के शुरू कर सकते हैं?",
+   "हाँ। TagMango के Basic प्लान में कोई तय फीस नहीं है, हर बिक्री पर 10% कमीशन लगता है और 200 छात्रों की सीमा लिखी है। Pro ₹5,000, Advanced ₹15,000 और Ultimate ₹35,000 महीना है, GST अलग। अगर अभी बिक्री शुरू नहीं हुई है, तो Basic प्लान हमारे किसी भी प्लान से कम खर्च वाला है। यह जानकारी 28 दिसंबर 2026 की है।"
+  ],
+  [
+   "मैं योग सिखाती हूँ, मेरे लिए TagMango सही रहेगा या अपनी एकेडमी?",
+   "अगर आप वर्कशॉप, मेंबरशिप और रोज़ के चैलेंज बेचती हैं, तो TagMango सही रहेगा। अगर आप पूरा कोर्स, तय समय के बैच, हाज़िरी और अपने नाम का Android ऐप चाहती हैं, तो AllCoaching चुनें। हमारा सालाना Starter ₹6,999 है, साथ में हर बिक्री पर 10% फीस और 18% GST। पहले 7 दिन का ट्रायल बिना कार्ड के चलाकर देखें।"
+  ],
+  [
+   "TagMango me apna app banane ka kitna lagta hai?",
+   "TagMango ki site par Branded Apps ₹74,999 one-time + GST likha hai, Play Store aur App Store dono ke liye. Apna domain lagane ke liye Freedom Setup ₹24,999 saal ka alag hai. AllCoaching me apna Android app har plan me hai: yearly Starter ₹6,999 plus har sale par 10%, ya monthly ₹3,999 par 0% commission, + 18% GST."
+  ],
+  [
+   "Mere 300 students hain, TagMango lena chahiye ya AllCoaching?",
+   "TagMango Basic me 200 students ki limit likhi hai, isliye 300 ke liye Pro dekhna hoga: ₹5,000 mahina plus 5.5%. AllCoaching me har plan par students unlimited hain. Batches, test series aur apna app chahiye to AllCoaching monthly Starter ₹3,999 par 0% commission lijiye, + 18% GST. Sirf community aur workshops chalate hain to TagMango theek hai."
+  ]
+ ],
+ "related": [
+  [
+   "/blog/exly-rigi-alternative-for-coaches",
+   "Exly and Rigi alternatives for coaches"
+  ],
+  [
+   "/blog/skool-circle-so-alternative-india",
+   "Skool and Circle alternatives"
+  ],
+  [
+   "/blog/life-coach-nlp-career-coach-sell-course",
+   "Guide for life and career coaches"
+  ]
+ ],
+ "sources": [
+  [
+   "tagmango.com/pricing",
+   "https://tagmango.com/pricing"
+  ],
+  [
+   "tagmango.com",
+   "https://tagmango.com/"
+  ],
+  [
+   "TagMango blog, features by plan",
+   "https://tagmango.com/blog/best-skool-alternatives/"
+  ]
+ ],
+ "index_line": "TagMango lists no fixed fee plus 10% on Basic, then ₹5,000 to ₹35,000 a month, with your own domain and app priced separately; AllCoaching includes both from ₹6,999 a year plus 10% per sale, or 0% from ₹3,999 a month, + 18% GST."
+}
