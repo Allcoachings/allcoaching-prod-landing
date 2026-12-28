@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/personal-coaching-app-alternative · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 13 min read
 
 **On this page**
 
@@ -16,13 +16,13 @@ There are four ways to give your students an app of your own: have an agency bui
 
 On AllCoaching, Starter yearly at ₹6,999 + 10% per sale suits sales under about ₹20,000 a month; if you need an iOS app too, Growth yearly at ₹12,999 + 7.5% adds it after 30 days on the plan (prices + GST). If you want custom features coded only for you, an agency build is the better fit.
 
-We are AllCoaching, so read this knowing who wrote it. We are one of the four options. Every other price below comes from the company's own website, with the link and the date we checked it (24 Oct 2026), and we say where another option fits better.
+We are AllCoaching, so read this knowing who wrote it. We are one of the four options. Every other price below comes from the company's own website, with the link and the date we checked it (24 Oct 2026; Classplus 28 Dec 2026), and we say where another option fits better.
 
 ## Key takeaways
 
 - **Four options:** agency-built custom app, app-builder platform, all-in-one academy platform, or WhatsApp and Telegram with no app.
 - **Agency-built apps have no standard price;** quotes depend on scope, and you also pay for updates, hosting and developer accounts.
-- **Classplus lists ₹29,999 for 1 year** with an Android app listed on its plan; iOS is not listed (checked 24 Oct 2026).
+- **Classplus lists from ₹15,999 + GST for 1 year** on one of its sites (its FAQ there says ₹19,999) and ₹29,999 on another, so ask which applies. iOS is an add-on, price on request (checked 28 Dec 2026).
 - **On several platforms a branded app is a higher plan or an add-on:** Learnyst from Premium (₹13,499/month billed annually), Edmingle from Prime, Exly as an add-on from ₹60,000 a year.
 - **AllCoaching includes your own Android app (iOS app on Growth and Pro, after 30 days) and your own domain website on every plan,** with 0% commission on every monthly plan (from ₹3,999 a month), or Starter at ₹6,999 a year plus a 10% fee on sales, GST extra, after a 7-day free trial with no card.
 - **WhatsApp and Telegram cost nothing** and students already use them, but there is no checkout, no course library and no brand of your own.
@@ -36,7 +36,7 @@ Pick by how much you want to build yourself and how much you can spend before yo
 | --- | --- | --- |
 | Own app and website, built and changed by you | **AllCoaching** | Android app (iOS on Growth and Pro, after 30 days) and own domain on every plan, 7-day free trial |
 | A fully custom design, with budget for upkeep | **Agency-built app** | Quoted by scope; get code ownership and maintenance in writing |
-| A vendor-provided app on a flat yearly plan | **App builder** | Classplus lists ₹29,999/yr; AppX quotes after a demo |
+| A vendor-provided app on a flat yearly plan | **App builder** | Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites); AppX quotes after a demo |
 | Testing a first batch at zero cost | **WhatsApp + Telegram** | Free and familiar; no checkout or course library |
 
 Many educators move between these over time: WhatsApp for the first batch, then an app of their own once students are paying.
@@ -51,7 +51,7 @@ We compared the four ways an Indian educator can give students an app, on five t
 4. **What comes built in**: website, payments, live classes, tests, Android and iOS.
 5. **What you own**: your domain, the app listing, and your student data.
 
-**Disclosure:** AllCoaching publishes this guide and is one of the options. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide and is one of the options. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## Why educators look for an alternative to a custom-built app
 
@@ -111,7 +111,7 @@ A branded app on the vendor's technology, set up quickly. Classplus says "Get yo
 
 Published price
 
-Classplus ₹29,999 for 1 year (Android app listed; iOS not listed).[1] AppX: not listed on its website; free demo first.[2] Learnyst: branded Android from Premium, ₹14,999/month (₹13,499/month billed annually), taxes extra.[3] Edmingle: branded Android from Prime, ₹14,999/month billed annually; branded iOS from Power.[4]
+Classplus from ₹15,999 + GST for 1 year, ₹29,999 on another of its sites (Android app listed; iOS is an add-on, price on request).[1] AppX: not listed on its website; free demo first.[2] Learnyst: branded Android from Premium, ₹14,999/month (₹13,499/month billed annually), taxes extra.[3] Edmingle: branded Android from Prime, ₹14,999/month billed annually; branded iOS from Power.[4]
 
 Free trial
 
@@ -143,7 +143,7 @@ Free trial
 
 Check
 
-You build it yourself from templates, so a fully custom design is not the goal; on yearly Starter the 10% fee on sales adds up as you grow (the monthly plans take 0%), and above about ₹2.3 lakh a year Classplus's listed price is lower on paper.
+You build it yourself from templates, so a fully custom design is not the goal; on yearly Starter the 10% fee on sales adds up as you grow (the monthly plans take 0%), and above about ₹90,000 a year Classplus's listed price is lower on paper.
 
 Best for
 
@@ -196,13 +196,13 @@ Course settings: price, MRP and GST, status and banner for one course.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Exly + app | Learnyst Premium |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹60,000 | ₹1,61,988 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹70,000 | ₹1,61,988 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹90,000 | ₹1,61,988 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹1,10,000 | ₹1,61,988 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹1,50,000 | ₹1,61,988 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,999 | ₹60,000 | ₹1,61,988 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹15,999 | ₹70,000 | ₹1,61,988 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹15,999 | ₹90,000 | ₹1,61,988 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹15,999 | ₹1,10,000 | ₹1,61,988 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹15,999 | ₹1,50,000 | ₹1,61,988 |
 
-**The honest reading:** up to about ₹2.3 lakh of sales a year, AllCoaching costs less than Classplus on published prices; above that, Classplus's listed ₹29,999 is lower on paper, though its plan lists an Android app and not iOS. Exly with its app add-on and Learnyst Premium cost more than AllCoaching at every level on the table, and both include features you may value, such as Exly's marketing automation and Learnyst's test series. If you want a branded Android app with 0% commission billed monthly, Learnyst Premium lists ₹14,999 a month (checked 24 Oct 2026), and AllCoaching Starter is ₹3,999 a month.
+**The honest reading:** up to about ₹90,000 of sales a year, AllCoaching costs less than Classplus on published prices; above that, Classplus's ₹15,999 is lower on paper, though its iOS app is an add-on at a price on request. Exly with its app add-on and Learnyst Premium cost more than AllCoaching at every level on the table, and both include features you may value, such as Exly's marketing automation and Learnyst's test series. If you want a branded Android app with 0% commission billed monthly, Learnyst Premium lists ₹14,999 a month (checked 24 Oct 2026), and AllCoaching Starter is ₹3,999 a month. Against the ₹29,999 on Classplus's other site, AllCoaching costs less up to about ₹2.3 lakh a year; Classplus's prices change often, so check which one you are quoted.
 
 For an agency-built app, add the build quote, a yearly maintenance contract, hosting and a separate website, then compare. Our [plan finder](https://allcoaching.in/pricing#finder) does the AllCoaching side for you.
 
@@ -226,7 +226,7 @@ An all-in-one academy gives you your own app and website together. For a NEET bi
 
 ### You run a large institute with steady sales
 
-A flat-price app builder can cost less above about ₹2.3 lakh a year. Ask whose account the app is under and whether iOS is included.
+A flat-price app builder can cost less above about ₹90,000 a year. Ask whose account the app is under and whether iOS is included.
 
 ### You need something no platform does
 
@@ -277,7 +277,7 @@ One app that lists many educators' courses so students can browse and buy from t
 
 **What is the best alternative to a personal coaching app?**
 
-It depends on your stage. An all-in-one academy platform such as AllCoaching gives you your own Android app (iOS app on Growth and Pro, after 30 days) and website with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales; an app builder such as Classplus lists ₹29,999 a year; WhatsApp and Telegram are free for a first batch; an agency-built app suits only unusual needs.
+It depends on your stage. An all-in-one academy platform such as AllCoaching gives you your own Android app (iOS app on Growth and Pro, after 30 days) and website with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales; an app builder such as Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites); WhatsApp and Telegram are free for a first batch; an agency-built app suits only unusual needs.
 
 **Is building a personal coaching app a mistake?**
 
@@ -285,7 +285,7 @@ No. Your own app is a strong asset for a coaching brand. The mistake is owning o
 
 **How much does a personal coaching app cost in India?**
 
-Agency-built apps have no standard price and are quoted by scope. On published prices, Classplus lists ₹29,999 a year with an Android app, Exly's app add-on starts at ₹60,000 a year, and AllCoaching includes Android app (iOS app on Growth and Pro, after 30 days) with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales, GST extra.
+Agency-built apps have no standard price and are quoted by scope. On published prices, Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites) with an Android app, Exly's app add-on starts at ₹60,000 a year, and AllCoaching includes Android app (iOS app on Growth and Pro, after 30 days) with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales, GST extra.
 
 **What is the difference between a white-label app and a marketplace?**
 
@@ -309,7 +309,7 @@ Yes. Build the new academy, keep current students on the old app until their bat
 
 ## Sources
 
-1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 2. AppX website and FAQ, [appx.co.in](https://appx.co.in/), checked 24 Oct 2026.
 3. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 24 Oct 2026 (prices shown in ₹ for Indian visitors).
 4. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.

@@ -38,7 +38,7 @@ Lessons, tests and live classes inside one app that carries your name. Illustrat
 | --- | --- | --- | --- |
 | AllCoaching | ₹6,999 a year + GST (yearly Starter) | 10% + GST | Yes, plus the fee |
 | Graphy | ₹24,999 a year (Launch) | 10%, or ₹10 if higher | No |
-| Classplus | ₹19,999 + GST for 1 year, or ₹26,999 + GST for 3 years paid together (classplusforcreators.co). Another of its pages shows ₹29,999 for 1 year | Not stated | 1 year: no. 3 years: only if you can pay about ₹31,859 at once |
+| Classplus | ₹15,999 + GST for 1 year, so ₹18,879 (classplusforcreators.co; the FAQ there says ₹19,999), or ₹21,999 + GST for 9 years paid together. Another of its sites shows ₹29,999 for 1 year | Not stated | 1 year: no. 9 years: only if you can pay about ₹25,959 at once |
 | Learnyst | ₹13,499 a month + GST, billed annually (Premium) | 0% | No |
 | Exly | Plan, plus app add-on at ₹60,000 a year | 10%, 6% or 3% by plan | No |
 | TagMango | Plan, plus branded apps at ₹74,999 + GST one-time | 10% to 0% by plan | No |

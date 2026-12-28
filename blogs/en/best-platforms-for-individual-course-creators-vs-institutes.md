@@ -22,7 +22,7 @@ We are AllCoaching, so weigh that. Every competitor figure below comes from the 
 
 - **Solo and institute needs differ** in who teaches, what is sold, how students pay and what breaks first; pick for the one you are, and the one you will be in a year.
 - **Solo picks:** Exly (no upfront fee + 10%), Graphy (creators with an audience; rupee prices not confirmed), TagMango (community-led), AllCoaching (own website and app).
-- **Institute picks:** Classplus (₹29,999 a year listed), Edmingle (from ₹7,499 a month billed annually, branches and batches), AppX (done for you, price not listed), AllCoaching (teacher logins in your own academy).
+- **Institute picks:** Classplus (from ₹15,999 + GST for 1 year, ₹29,999 on another of its sites), Edmingle (from ₹7,499 a month billed annually, branches and batches), AppX (done for you, price not listed), AllCoaching (teacher logins in your own academy).
 - **AllCoaching fits both:** 0% commission on every monthly plan (from ₹3,999 a month), or Starter at ₹6,999 a year plus 10% only when you sell, with your own domain, Android app (iOS app on Growth and Pro, after 30 days) and separate teacher logins; GST extra.
 - **Udemy and Unacademy** are places you teach on, not platforms you run; neither gives you your own brand, domain or app.
 - **Signs you are becoming an institute:** a second teacher, batches running in parallel, and parents asking for updates.
@@ -37,7 +37,7 @@ Start from what you are today and what you expect to be in a year. Each row is a
 | Solo coach selling sessions from a checkout page | **Exly** | No upfront fee on Starter, 10% commission; app is an add-on |
 | Creator with a large YouTube or Instagram audience | **Graphy** | Creator-focused; check its rupee plans on graphy.com from India |
 | Institute with many batches or branches | **Edmingle** | Branch management published; from ₹7,499/month billed annually |
-| Institute that wants one flat yearly price | **Classplus** | Lists ₹29,999 a year; ask about GST, fees on sales and iOS |
+| Institute that wants one flat yearly price | **Classplus** | Lists from ₹15,999 + GST for 1 year; ask which price applies, fees on sales and iOS |
 
 ## How we compared platforms for solo educators and institutes
 
@@ -49,7 +49,7 @@ We compared nine platforms educators in India shortlist: AllCoaching, Exly, Grap
 4. **Team features** it publishes: teacher logins, batches, branches.
 5. **How you start**: free trial, no-upfront-fee plan or a demo.
 
-**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## Individual course creator vs coaching institute: what actually differs
 
@@ -200,11 +200,11 @@ A branded teaching app plus website for coaching businesses, with an admin porta
 
 Published price
 
-₹29,999 for 1 year or ₹39,999 for 2 years.[6]
+From ₹15,999 + GST for 1 year on classplusforcreators.co (its FAQ says ₹19,999); ₹29,999 for 1 year or ₹39,999 for 2 years on classplusapp.com/new-web (checked 28 Dec 2026). Prices change often.[6]
 
 Check
 
-GST, any fee on sales, renewal price and an iOS app are not stated on the pricing page.
+A fee on sales is not stated; ask which price applies and what you renew at. iOS is an add-on, price on request.
 
 Best for
 
@@ -278,7 +278,7 @@ The table sets the published facts for the six rupee-priced platforms next to ea
 | Exly | "An all-in-one solution to all things business" | No upfront fee + 10% | Add-on from ₹60,000/yr | Solo |
 | TagMango | Courses, community and automation for coaches | No fixed fee + 10% | ₹74,999 + GST setup | Solo |
 | Learnyst | Courses, mock tests, test series | ₹15,000/yr + 10% | From Premium | Both |
-| Classplus | "Your own brand's teaching app" | ₹29,999/yr | Android listed; iOS not listed | Institutes |
+| Classplus | "Your own brand's teaching app" | ₹15,999 + GST for 1 year; ₹29,999 on another site | Android listed; iOS is an add-on | Institutes |
 | Edmingle | "Purpose-built for professional training and skilling businesses" | ₹7,499/month billed annually | Android from Prime; iOS from Power | Institutes |
 
 For a deeper look at institute software, see [best LMS for coaching institutes in India](https://allcoaching.in/blog/best-lms-for-coaching-institutes-india), and for Classplus plan by plan, [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus).
@@ -291,13 +291,13 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Classplus | Edmingle |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹0 | ₹29,999 | ₹89,988 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹10,000 | ₹29,999 | ₹89,988 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹30,000 | ₹29,999 | ₹89,988 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹29,999 | ₹89,988 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹90,000 | ₹29,999 | ₹89,988 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹0 | ₹15,999 | ₹89,988 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹10,000 | ₹15,999 | ₹89,988 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹30,000 | ₹15,999 | ₹89,988 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹15,999 | ₹89,988 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹90,000 | ₹15,999 | ₹89,988 |
 
-**The honest reading:** for a solo educator selling up to about ₹4.8 lakh a year, Exly Starter costs less than AllCoaching on published prices if you do not need your own app; with Exly's app add-on from ₹60,000 a year, AllCoaching costs less at every level. For an institute selling above about ₹2.3 lakh a year, Classplus's flat listed price is lower on paper than AllCoaching, before any fees Classplus may charge. Edmingle Core, at ₹89,988 a year billed annually, costs more than AllCoaching at every sales level we checked, since AllCoaching's 0% commission monthly plans start at ₹47,988 a year (₹3,999 a month), and it includes branch features a large training business may need.
+**The honest reading:** for a solo educator selling up to about ₹4.8 lakh a year, Exly Starter costs less than AllCoaching on published prices if you do not need your own app; with Exly's app add-on from ₹60,000 a year, AllCoaching costs less at every level. For an institute selling above about ₹90,000 a year, Classplus's flat listed price is lower on paper than AllCoaching, before any fees Classplus may charge. Edmingle Core, at ₹89,988 a year billed annually, costs more than AllCoaching at every sales level we checked, since AllCoaching's 0% commission monthly plans start at ₹47,988 a year (₹3,999 a month), and it includes branch features a large training business may need. Against the ₹29,999 on Classplus's other site, AllCoaching costs less up to about ₹2.3 lakh a year; Classplus's prices change often, so check which one you are quoted.
 
 Build your own academy. Try it free for 7 days.
 
@@ -373,7 +373,7 @@ It depends on what you sell. Exly suits a coach selling from a checkout page wit
 
 **What is the best platform for coaching institutes in India in 2026?**
 
-Classplus suits institutes that want one flat yearly price (₹29,999 listed), Edmingle suits training businesses with batches and branches, AppX suits owners who want a done-for-you setup, and AllCoaching suits institutes that want their own brand with separate teacher logins.
+Classplus suits institutes that want one flat yearly price (from ₹15,999 + GST for 1 year; ₹29,999 on another of its sites), Edmingle suits training businesses with batches and branches, AppX suits owners who want a done-for-you setup, and AllCoaching suits institutes that want their own brand with separate teacher logins.
 
 **What is the difference between an individual course creator and a coaching institute?**
 
@@ -402,7 +402,7 @@ Separate teacher logins, batches, how fees and instalments are handled, who owns
 3. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing), checked 24 Oct 2026; the page showed non-Indian prices from our connection, so rupee plans are not quoted here.
 4. TagMango pricing, [tagmango.com/pricing](https://tagmango.com/pricing), checked 24 Oct 2026.
 5. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
-6. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+6. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 7. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.
 8. AppX website and FAQ, [appx.co.in](https://appx.co.in/), checked 24 Oct 2026.
 9. Teachmint website, [teachmint.com](https://www.teachmint.com), checked 24 Oct 2026.

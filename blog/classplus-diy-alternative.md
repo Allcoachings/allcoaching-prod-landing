@@ -1,10 +1,10 @@
-# Classplus DIY: Login, Price and Own-App Alternative (2026)
+# Classplus DIY 2026: Login, 3 Listed Prices, What You Own
 
-> Classplus DIY login is at classplusapp.com/diy/login (checked 5 Dec 2026). Listed price ₹29,999 a year, what is not stated, and an option from ₹3,999 a month at 0%.
+> Classplus DIY login: classplusapp.com/diy/login. Before you pay, see the three prices Classplus lists (₹29,999, ₹15,999 + GST, ₹1,000 a month) and what to ask.
 
 Source: https://allcoaching.in/blog/classplus-diy-alternative · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -12,7 +12,7 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-Classplus DIY is the self-serve entry point to Classplus: a sign-up and login page at classplusapp.com/diy, headed "Setup your website in couple of clicks", which Classplus's own blog menu labels "Create your own App". Behind it is Classplus's coaching app and website product, which its pricing page lists at ₹29,999 for one year. If you only want to log in, the page is classplusapp.com/diy/login. If you want a self-serve alternative, AllCoaching is the one we make.
+Classplus DIY is the self-serve entry point to Classplus: a sign-up and login page at classplusapp.com/diy, headed "Setup your website in couple of clicks", which Classplus's own blog menu labels "Create your own App". Behind it is Classplus's coaching app and website product, which Classplus lists at ₹29,999 for one year on one page and ₹15,999 + GST on another (read 28 December 2026), so ask which applies to you. If you only want to log in, the page is classplusapp.com/diy/login. If you want a self-serve alternative, AllCoaching is the one we make.
 
 It gives you your own website and domain, your own Android app on your own Play Console account, from ₹6,999 a year plus 10% per sale, or ₹3,999 a month at 0% commission, plus GST, after a 7-day free trial. If you want a team to build and run the app for you, or a platform that markets you to students, it is not the fit.
 
@@ -22,7 +22,7 @@ This guide quotes Classplus's own pages, marks what they leave unstated, and lis
 
 - **Classplus DIY is a sign-up and login page** at classplusapp.com/diy, titled "Classplus | DIY", with the line "Setup your website in couple of clicks" (checked 6 Nov 2026).
 - **Classplus links it as "Create your own App"**; its create-your-own-app page says "Get your own online coaching app in under 60 seconds".
-- **The listed price is ₹29,999 for one year or ₹39,999 for two years** on Classplus's pricing page; the fee per sale, GST and a free trial are not stated there.
+- **There is more than one listed price: ₹15,999 + GST for one year on classplusforcreators.co (its FAQ still says ₹19,999), and ₹29,999 for one year or ₹39,999 for two years** on Classplus's pricing page; the fee per sale, GST and a free trial are not stated there.
 - **Renewal costs the same as the purchase price**, says Classplus's FAQ, and its terms say a subscription cannot be cancelled before it expires and is not refunded if you stop early.
 - **Classplus says the app is "registered in your Coaching’s name"**; whose Google Play developer account it is published on is not stated, so ask in writing.
 - **Before any self-serve app, check five things:** own app or shared app, whose developer account, your own domain, total fees, and how you export students and content.
@@ -77,12 +77,12 @@ Classplus does not say so. Classplus Lite is a separate app on Google Play from 
 
 ## What is the Classplus DIY price?
 
-Classplus's pricing page lists ₹29,999 for one year (against a struck-out ₹34,999) and ₹39,999 for two years (against ₹44,999). Its FAQ says renewal costs the same as the purchase price. The page does not state a fee per sale, GST or a free trial.3 If you are weighing that price against your own academy, see [whether Classplus DIY at ₹29,999 or your own academy costs less at your sales](https://allcoaching.in/answers/classplus-diy-or-own-academy-which-costs-less).
+Classplus lists three prices on three of its own pages (read 28 December 2026): ₹29,999 for one year on classplusapp.com/new-web, ₹15,999 + GST for one year on the price cards of classplusforcreators.co (the FAQ on that page still says ₹19,999), and a limited-time ₹1,000 a month on monthly.classplusapp.com. The ₹29,999 page also lists ₹39,999 for two years. Its FAQ says renewal costs the same as the purchase price. The page does not state a fee per sale, GST or a free trial.3 If you are weighing that price against your own academy, see [whether Classplus DIY at ₹29,999 or your own academy costs less at your sales](https://allcoaching.in/answers/classplus-diy-or-own-academy-which-costs-less).
 
 | Question | What Classplus's page says | Source, checked 6 Nov 2026 |
 | --- | --- | --- |
-| Price for 1 year | ₹29,999 (struck-out ₹34,999) | classplusapp.com/new-web |
-| Price for 2 years | ₹39,999 (struck-out ₹44,999), "Recommended for medium & large coaching centres" | classplusapp.com/new-web |
+| Price for 1 year | ₹29,999 (struck-out ₹39,999), or ₹15,999 + GST on classplusforcreators.co (₹19,999 in its FAQ); read 28 Dec 2026 | classplusapp.com/new-web |
+| Price for 2 years | ₹39,999 (struck-out ₹59,999); read 28 Dec 2026, "Recommended for medium & large coaching centres" | classplusapp.com/new-web |
 | Renewal | "Renewal charges are the same as the purchase price." | classplusapp.com/new-web, FAQ |
 | Fee on each sale | Not stated | classplusapp.com/new-web |
 | GST | Not stated | classplusapp.com/new-web |
@@ -149,7 +149,7 @@ Side by side, the clearest differences are how you pay (a one- or two-year amoun
 | What you check | Classplus (DIY sign-up) | AllCoaching |
 | --- | --- | --- |
 | How you start | Sign up at classplusapp.com/diy with mobile or email; a free demo is also offered | Sign up at studio.allcoaching.in; set it up yourself, no sales call |
-| Listed price | ₹29,999 for 1 year; ₹39,999 for 2 years | Monthly: Starter ₹3,999, Growth ₹5,999, Pro ₹7,999. Yearly: Starter ₹6,999, Growth ₹12,999, Pro ₹24,999 |
+| Listed price | ₹29,999 for 1 year or ₹39,999 for 2 years on one page; ₹15,999 + GST for 1 year on another (28 Dec 2026) | Monthly: Starter ₹3,999, Growth ₹5,999, Pro ₹7,999. Yearly: Starter ₹6,999, Growth ₹12,999, Pro ₹24,999 |
 | Fee on each sale | Not stated | 0% on every monthly plan; 10%, 7.5% or 5% on yearly plans |
 | GST | Not stated | Prices + 18% GST |
 | Free trial | Not stated | 7 days, no card needed |
@@ -257,7 +257,7 @@ Classplus DIY is Classplus's self-serve sign-up and login for its coaching app a
 
 **How much does Classplus DIY cost?**
 
-Classplus's pricing page lists ₹29,999 for one year and ₹39,999 for two years, against struck-out prices of ₹34,999 and ₹44,999, checked on 6 November 2026. The page does not state GST, a fee per sale or a free trial. An older Classplus page shows ₹1,250 a month in an earnings calculator, so ask Classplus which price applies.
+Classplus lists three prices on three of its own pages (read 28 December 2026): ₹29,999 for one year on classplusapp.com/new-web, ₹15,999 + GST for one year on the price cards of classplusforcreators.co (the FAQ on that page still says ₹19,999), and a limited-time ₹1,000 a month on monthly.classplusapp.com. The last does not mention an app. None of them states a fee per sale. Ask Classplus in writing which price applies to your DIY account.
 
 **Does Classplus DIY give me my own app?**
 
@@ -265,7 +265,7 @@ Classplus's FAQ says the app "will be registered in your Coaching’s name and w
 
 **What are Classplus renewal charges?**
 
-Classplus's FAQ says "Renewal charges are the same as the purchase price." On the listed one-year plan that would mean ₹29,999 again for the second year, before any GST, which the page does not state.
+Classplus's FAQ says "Renewal charges are the same as the purchase price." On the one-year plan listed on that page, that would mean ₹29,999 again for the second year. The page does not state GST.
 
 **Can I cancel a Classplus plan before it ends?**
 

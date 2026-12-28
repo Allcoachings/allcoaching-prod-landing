@@ -51,7 +51,7 @@ We looked at what coaching educators usually pay for when they say "paid feature
 4. **Teaching tools**: live classes, recorded courses, tests and notes.
 5. **Payments**: whether students can pay by UPI or card inside your academy.
 
-**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## What Teachmint offers today, and what it costs
 
@@ -232,13 +232,13 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Exly | Learnyst | Classplus |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹0 | ₹15,000 | ₹29,999 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹10,000 | ₹25,000 | ₹29,999 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹30,000 | ₹45,000 | ₹29,999 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹65,000 | ₹29,999 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹90,000 | ₹97,188 | ₹29,999 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹0 | ₹15,000 | ₹15,999 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹10,000 | ₹25,000 | ₹15,999 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹30,000 | ₹45,000 | ₹15,999 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹50,000 | ₹65,000 | ₹15,999 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹90,000 | ₹97,188 | ₹15,999 |
 
-**The honest reading:** if you only need a storefront, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, by at most ₹6,999, because it has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. TagMango Basic takes the same 10% as Exly Starter, within its 200-student cap. Classplus is on the table because many teachers compare it with Teachmint: its listed ₹29,999 a year has no free start on its pricing page, and it is lower than AllCoaching only above about ₹2.3 lakh of sales a year.
+**The honest reading:** if you only need a storefront, Exly's Starter plan costs less than AllCoaching up to about ₹4.8 lakh of sales a year, by at most ₹6,999, because it has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) costs less. TagMango Basic takes the same 10% as Exly Starter, within its 200-student cap. Classplus is on the table because many teachers compare it with Teachmint: its ₹15,999 + GST for 1 year has no free start on its pages, and it is lower than AllCoaching above about ₹90,000 of sales a year. Against the ₹29,999 on Classplus's other site, AllCoaching costs less up to about ₹2.3 lakh a year; Classplus's prices change often, so check which one you are quoted.
 
 The picture changes if you want the features people usually mean by "paid": your own app and your own website. On Exly, those are add-ons from ₹60,000 a year each; on TagMango, a custom domain is ₹24,999 a year and branded apps are a ₹74,999 setup. Every AllCoaching plan already includes both. Learnyst's Launcher costs more than AllCoaching at every level on the table. Run your own numbers in our [plan finder](https://allcoaching.in/pricing#finder).
 

@@ -23,7 +23,7 @@ We are AllCoaching, so read this knowing who wrote it. Facts about other compani
 - **Your franchise agreement decides what you can do,** including exit notice, non-compete, territory, and who owns student records and material. Read it before any move, and ask a lawyer if a clause is unclear.
 - **Your own brand means your name, your fees and your student list,** and it also means finding students yourself.
 - **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission**, so you keep 100% of every sale; Starter is ₹6,999 a year plus 10% of sales; GST extra, with a 7-day free trial and no card needed.
-- **Classplus lists ₹29,999 for 1 year and Learnyst ₹15,000 a year + 10% (Launcher);** on published prices AllCoaching costs less than Classplus up to ₹2.3 lakh of sales a year.
+- **Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites) and Learnyst ₹15,000 a year + 10% (Launcher);** on published prices AllCoaching costs less than Classplus up to ₹90,000 of sales a year.
 - **Rebuild study material in your own words** rather than reusing franchise material, unless your agreement clearly allows it.
 
 ## The short answer: stay, or build your own brand when your agreement allows
@@ -35,7 +35,7 @@ A franchise tutor has two honest options: stay in the franchise while it works f
 | Your agreement is active and still works for you | **Stay for now** | Read exit, territory and non-compete clauses and plan ahead |
 | You want your own name on a website and app | **AllCoaching** | Own domain and Android app on every plan (iOS on Growth and Pro, after 30 days), 7-day free trial |
 | You run a JEE or NEET centre built on mock tests | **Learnyst** | Test-series focus; Launcher ₹15,000/yr + 10%, or 0% fee on monthly plans |
-| You sell above ₹2.3 lakh a year and want a flat price | **Classplus** | Lists ₹29,999 a year; ask about GST and any fee on sales |
+| You sell above ₹90,000 a year and want a flat price | **Classplus** | Lists from ₹15,999 + GST for 1 year; ask which price applies and about any fee on sales |
 
 If you are mid-agreement, the useful work now is preparation: read the agreement, note the dates, and plan the academy you will open when you are free to.
 
@@ -49,7 +49,7 @@ We compared the paths a franchise tutor actually has, using five questions.
 4. **Who finds the students:** the brand's marketing, or you.
 5. **What you need to check** before you move.
 
-**Disclosure:** AllCoaching publishes this guide. Facts about other companies link to their official pages and carry the date we checked them (24 Oct 2026). This is general information, not legal or financial advice; your agreement and a qualified lawyer are the authority on your situation. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. Facts about other companies link to their official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). This is general information, not legal or financial advice; your agreement and a qualified lawyer are the authority on your situation. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## Why franchise tutors consider their own brand
 
@@ -158,7 +158,7 @@ A branded teaching app and website; its page says "Get your own brand's teaching
 
 Published price
 
-₹29,999 for 1 year or ₹39,999 for 2 years (checked 24 Oct 2026).
+From ₹15,999 + GST for 1 year on classplusforcreators.co (its FAQ says ₹19,999); ₹29,999 for 1 year or ₹39,999 for 2 years on classplusapp.com/new-web (checked 28 Dec 2026). Prices change often.
 
 Free trial
 
@@ -166,11 +166,11 @@ Not mentioned on the pricing page.
 
 Check
 
-GST, any fee on sales and the renewal price are not stated; the plan cards list an Android app but not an iOS app.
+No page states a fee on sales; ask which price applies and what you renew at. iOS is an add-on, price on request.
 
 Best for
 
-Established centres selling above about ₹2.3 lakh a year that want a flat yearly price.
+Established centres selling above about ₹90,000 a year that want a flat yearly price.
 
 Your own domain: add the DNS records shown at your registrar and the academy goes live on it.
 
@@ -181,10 +181,10 @@ The table sets the published facts next to each other. "Not stated" means the of
 |  | Franchise (Aakash, Cuemath) | Learnyst | Classplus | AllCoaching |
 | --- | --- | --- | --- | --- |
 | Whose brand families see | The franchisor's | Yours | Yours | Yours |
-| Published cost | Not published; see your agreement | ₹15,000 a year + 10% (Launcher) | ₹29,999 a year | ₹6,999 a year + 10% (Starter) |
+| Published cost | Not published; see your agreement | ₹15,000 a year + 10% (Launcher) | ₹15,999 + GST for 1 year; ₹29,999 on another of its sites | ₹6,999 a year + 10% (Starter) |
 | Fee on sales | Not published | 10% on Launcher; 0% on monthly plans | Not stated | 0% on monthly plans; 10%, 7.5% or 5% on yearly plans, only when you sell |
 | Who finds students | Depends on your agreement | You | You | You, on your own channels |
-| Own app | Not applicable | Branded Android from Premium; Android and iOS from Business, under Learnyst's developer account | Android app listed; iOS not listed | Own Android app (iOS app on Growth and Pro, after 30 days), every plan |
+| Own app | Not applicable | Branded Android from Premium; Android and iOS from Business, under Learnyst's developer account | Android app listed; iOS is an add-on, price on request | Own Android app (iOS app on Growth and Pro, after 30 days), every plan |
 | Free trial | Not applicable | Free trial, no card; length not stated | Not mentioned | 7 days, no card |
 
 For a plan-by-plan view of one app builder, see [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus).
@@ -197,13 +197,13 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst |
 | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹15,000 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹25,000 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹45,000 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹65,000 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹97,188 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,999 | ₹15,000 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹15,999 | ₹25,000 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹15,999 | ₹45,000 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹15,999 | ₹65,000 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹15,999 | ₹97,188 |
 
-**The honest reading:** AllCoaching costs less than Classplus on published prices up to ₹2.3 lakh of sales a year; above that, Classplus's flat listed price is lower on paper, if it takes no fee on sales. AllCoaching costs less than Learnyst's Launcher plan at every level shown. At higher sales, compare 0% plans: Learnyst's Professional plan is ₹97,188 a year billed annually, and AllCoaching's monthly plans take 0% commission from ₹3,999 a month (₹47,988 a year), with no sales limit (the iOS app comes on Growth and Pro, after 30 days). Below about ₹4 lakh of yearly sales, a yearly plan usually costs least; above that, a monthly plan at 0% commission usually leaves you more. Run your own numbers in the [plan finder](https://allcoaching.in/pricing#finder).
+**The honest reading:** AllCoaching costs less than Classplus on published prices up to ₹90,000 of sales a year; above that, Classplus's flat listed price is lower on paper, if it takes no fee on sales. AllCoaching costs less than Learnyst's Launcher plan at every level shown. At higher sales, compare 0% plans: Learnyst's Professional plan is ₹97,188 a year billed annually, and AllCoaching's monthly plans take 0% commission from ₹3,999 a month (₹47,988 a year), with no sales limit (the iOS app comes on Growth and Pro, after 30 days). Below about ₹4 lakh of yearly sales, a yearly plan usually costs least; above that, a monthly plan at 0% commission usually leaves you more. Run your own numbers in the [plan finder](https://allcoaching.in/pricing#finder). Against the ₹29,999 on Classplus's other site, AllCoaching costs less up to about ₹2.3 lakh a year; Classplus's prices change often, so check which one you are quoted.
 
 To set fees for your first independent batch, see [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india).
 
@@ -272,7 +272,7 @@ A percentage a platform keeps from each sale. AllCoaching's is 0% on every month
 
 **Which platform should a Cuemath or Aakash franchise tutor use to start an independent brand?**
 
-Use a platform that gives you your own website and app under your name, once your agreement allows it. AllCoaching offers this with 0% commission on every monthly plan (from ₹3,999 a month), or Starter at ₹6,999 a year plus 10% of sales, with a 7-day free trial. Learnyst suits test-heavy centres and Classplus lists a flat ₹29,999 a year.
+Use a platform that gives you your own website and app under your name, once your agreement allows it. AllCoaching offers this with 0% commission on every monthly plan (from ₹3,999 a month), or Starter at ₹6,999 a year plus 10% of sales, with a 7-day free trial. Learnyst suits test-heavy centres and Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites).
 
 **What do I own when I leave a coaching franchise?**
 
@@ -308,7 +308,7 @@ You can set up the academy, connect your domain and upload a first course during
 2. Aakash franchise page, [aakash.ac.in/franchise](https://www.aakash.ac.in/franchise/), checked 24 Oct 2026 (a 2019 application form, marked closed).
 3. Cuemath homepage, [cuemath.com](https://www.cuemath.com/), checked 24 Oct 2026.
 4. Cuemath /teach page, [cuemath.com/teach](https://www.cuemath.com/teach/), checked 24 Oct 2026 (shows the blog, no tutor programme).
-5. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+5. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 6. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 7. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 

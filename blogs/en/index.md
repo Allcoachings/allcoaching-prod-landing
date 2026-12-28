@@ -544,7 +544,7 @@ Read guide
 
 Payments & selling · 2026
 
-### Classplus DIY: Login, Price and Own-App Alternative (2026)
+### Classplus DIY 2026: Login, 3 Listed Prices, What You Own
 
 Classplus DIY login is at classplusapp.com/diy/login (checked 5 Dec 2026). Listed price ₹29,999 a year, what is not stated, and an option from ₹3,999 a month at 0%.
 

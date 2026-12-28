@@ -260,7 +260,7 @@ Where the device supports DRM, protected video usually shows up black in screen 
 
 **How does AllCoaching compare to Classplus, Graphy, and Teachmint?**
 
-They are separate companies with their own plans: Classplus, for example, lists ₹29,999 for 1 year on its own site (classplusapp.com/new-web, checked 24 October 2026; its fee on sales is not stated). AllCoaching is a **self-serve LMS**: your own website, Android app and domain, built and changed by you. On monthly plans you keep 100% of every sale. Illustrative Year 1 for an educator selling ₹10 lakh: **about ₹56,600 on monthly Starter** (₹3,999 × 12 = ₹47,988 + 18% GST, 0% commission), before payment-gateway charges.
+They are separate companies with their own plans: Classplus, for example, lists from ₹15,999 + GST for 1 year on one of its sites (the FAQ there says ₹19,999) and ₹29,999 on another (checked 28 December 2026; no fee on sales is stated, and the prices change often, so ask which applies). AllCoaching is a **self-serve LMS**: your own website, Android app and domain, built and changed by you. On monthly plans you keep 100% of every sale. Illustrative Year 1 for an educator selling ₹10 lakh: **about ₹56,600 on monthly Starter** (₹3,999 × 12 = ₹47,988 + 18% GST, 0% commission), before payment-gateway charges.
 
 Deep dive · [Classplus vs Graphy vs AllCoaching](https://allcoaching.in/blog/classplus-vs-graphy-vs-allcoaching)
 

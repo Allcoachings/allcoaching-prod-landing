@@ -100,10 +100,10 @@ An annual plan usually costs less over a year than the same plan billed monthly,
 | Edmingle Core | ₹8,999 a month (₹1,07,988 a year) | ₹7,499 a month (₹89,988 a year) | Not stated on the page |
 | TagMango Pro | ₹5,000 a month (₹60,000 a year) | Not recorded in our check | 5.5%, including the Indian gateway |
 | Learnyst Launcher | Not offered | ₹15,000 a year | 10% of sales |
-| Classplus (1 year) | Not listed | ₹29,999 for 1 year | Not stated on the page |
+| Classplus (1 year) | Not listed | ₹15,999 + GST for 1 year; ₹29,999 on another of its sites | Not stated on the page |
 | AllCoaching Starter / Growth / Pro | ₹3,999 / ₹5,999 / ₹7,999 a month (₹47,988 / ₹71,988 / ₹95,988 a year), no lock-in | ₹6,999 / ₹12,999 / ₹24,999 a year | 0% billed monthly; 10% / 7.5% / 5% billed yearly |
 
-Two things to read carefully in a table like this. First, what the plan includes: Learnyst's page lists "Custom domain & app" on Launcher and Professional and a branded Android app from Premium, while every AllCoaching plan includes your own white-label Android app (iOS on Growth and Pro, after 30 days). Second, what the page does not say: Classplus does not state a fee on sales, GST treatment or renewal price on its plan page, so ask before you compare it.
+Two things to read carefully in a table like this. First, what the plan includes: Learnyst's page lists "Custom domain & app" on Launcher and Professional and a branded Android app from Premium, while every AllCoaching plan includes your own white-label Android app (iOS on Growth and Pro, after 30 days). Second, what the page does not say: Classplus shows two different 1-year prices on its own sites and does not state a fee on sales, so ask before you compare it.
 
 AllCoaching's monthly and yearly plans differ in more than billing. The monthly plans take 0% of your sales for a higher plan price, with no sales limit; the yearly plans cost much less up front but take 10%, 7.5% or 5% of each sale. So the lower yearly plan price is not always the lower yearly total, as the next table shows.
 
@@ -309,7 +309,7 @@ GST, payment gateway charges, add-ons such as your own app or domain, marketing 
 1. Reserve Bank of India, "Processing of e-mandates for recurring transactions", circular RBI/2022-23/73, 16 June 2022. [rbi.org.in](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12341), checked October 2026.
 2. Razorpay, "Pricing". [razorpay.com](https://razorpay.com/pricing/), checked October 2026.
 3. India Brand Equity Foundation (IBEF), "Education and Training Industry in India". [ibef.org](https://www.ibef.org/industry/education-sector-india), checked October 2026.
-4. Competitor plan prices: official pricing pages of [Exly pricing](https://exlyapp.com/pricing), [TagMango pricing](https://tagmango.com/pricing), [Learnyst pricing](https://www.learnyst.com/pricing), [Edmingle pricing](https://www.edmingle.com/in/pricing/) and [Classplus](https://classplusapp.com/new-web), checked 24 October 2026 (Learnyst 28 December 2026).
+4. Competitor plan prices: official pricing pages of [Exly pricing](https://exlyapp.com/pricing), [TagMango pricing](https://tagmango.com/pricing), [Learnyst pricing](https://www.learnyst.com/pricing), [Edmingle pricing](https://www.edmingle.com/in/pricing/) and [Classplus](https://classplusapp.com/new-web), checked 24 October 2026 (Learnyst and Classplus 28 December 2026).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**
 

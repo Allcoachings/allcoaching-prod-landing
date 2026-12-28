@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/toppr-extramarks-alternative-for-educators · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 11 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -23,7 +23,7 @@ Toppr's website did not respond when we checked on 24 Oct 2026, and Extramarks l
 - **Teaching for a platform pays you, but the platform owns the brand.** Vedantu, for example, states earning potential of "₹ 25,000+ per month @ 4h/day upto ₹ 75,000+ per month for full time" on its teacher page; that is Vedantu's own claim.
 - **Building your own tuition academy means parents pay you directly** and know your name; the trade-off is that finding students becomes your job.
 - **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission,** or Starter is ₹6,999 a year plus 10% of sales, GST extra, with a 7-day free trial and no card needed.
-- **Classplus lists ₹29,999 for 1 year;** on published prices it costs less than AllCoaching once you sell above ₹2.3 lakh a year, before any fee it may charge.
+- **Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites);** on published prices it costs less than AllCoaching once you sell above ₹90,000 a year, before any fee it may charge.
 - **If you teach in a school,** check your school's and board's rules on private tuition before you sell to its students.
 
 ## The short answer: three paths for a K-12 teacher
@@ -35,7 +35,7 @@ A K-12 teacher who wants to move beyond Toppr or Extramarks has three paths: tea
 | You want your own K-12 tuition brand that parents pay directly | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
 | You want steady pay without marketing yourself | **Teach for a platform** | For example Vedantu; check pay, hours and whether you may teach your own batches |
 | Your school already uses Extramarks | **Keep it in class** | It is a school product; sell your own tuition separately, after checking school rules |
-| You sell above ₹2.3 lakh a year and want a flat price | **Classplus** | Lists ₹29,999 a year; ask about GST and any fee on sales |
+| You sell above ₹90,000 a year and want a flat price | **Classplus** | Lists from ₹15,999 + GST for 1 year; ask which price applies and about any fee on sales |
 
 Many teachers combine paths. They keep a teaching job or platform income and build a small academy of their own on the side, so the new income grows before the old one stops.
 
@@ -49,7 +49,7 @@ We looked at the choices a K-12 teacher in India actually has, not only at softw
 4. **Who sets the fee and the syllabus plan** for your batch.
 5. **Who finds the students:** the platform's sales and marketing, or you.
 
-**Disclosure:** AllCoaching publishes this guide. Facts about other companies link to their official pages and carry the date we checked them (24 Oct 2026). Terms change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. Facts about other companies link to their official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). Terms change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## Why K-12 teachers look beyond Toppr and Extramarks
 
@@ -163,7 +163,7 @@ A branded teaching app and website; its page says "Get your own brand's teaching
 
 Published price
 
-₹29,999 for 1 year or ₹39,999 for 2 years (checked 24 Oct 2026).
+From ₹15,999 + GST for 1 year on classplusforcreators.co (its FAQ says ₹19,999); ₹29,999 for 1 year or ₹39,999 for 2 years on classplusapp.com/new-web (checked 28 Dec 2026). Prices change often.
 
 Free trial
 
@@ -171,11 +171,11 @@ Not mentioned on the pricing page.
 
 Check
 
-GST, any fee on sales and the renewal price are not stated; the plan cards list an Android app but not an iOS app.
+No page states a fee on sales; ask which price applies and what you renew at. iOS is an add-on, price on request.
 
 Best for
 
-Established tutors selling above about ₹2.3 lakh a year who want a flat yearly price.
+Established tutors selling above about ₹90,000 a year who want a flat yearly price.
 
 Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
@@ -186,10 +186,10 @@ The table sets the published facts next to each other. "Not stated" means the of
 |  | Teach for a platform (Vedantu) | Extramarks | Classplus | AllCoaching |
 | --- | --- | --- | --- | --- |
 | How you earn | Paid by the platform | Not an earning route for independent teachers | Students pay you | Students pay you |
-| What you pay | No plan; you apply to teach | Not listed | ₹29,999 a year | ₹6,999 a year + 10% (Starter) |
+| What you pay | No plan; you apply to teach | Not listed | ₹15,999 + GST for 1 year; ₹29,999 on another of its sites | ₹6,999 a year + 10% (Starter) |
 | Whose brand | Vedantu's | Extramarks and your school's | Yours | Yours |
 | Who finds students | The platform | Your school | You | You, on your own channels |
-| Own website and app | No | No | Website and Android app listed; iOS not listed | Own domain and Android app (iOS app on Growth and Pro, after 30 days), every plan |
+| Own website and app | No | No | Website and Android app listed; iOS is an add-on, price on request | Own domain and Android app (iOS app on Growth and Pro, after 30 days), every plan |
 | Free trial | Not applicable | Not stated | Not mentioned | 7 days, no card |
 
 For a plan-by-plan view of one app builder, see [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus). If you are weighing a live-tuition platform, our [Vedantu alternative for online tuition](https://allcoaching.in/blog/vedantu-alternative-for-online-tuition) guide goes deeper.
@@ -202,13 +202,13 @@ Course settings: price, MRP and GST, status and banner for one course.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus |
 | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,999 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹15,999 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹15,999 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹15,999 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹15,999 |
 
-**The honest reading:** a teacher starting out, or selling up to ₹2.3 lakh a year, pays less on AllCoaching's published prices. Above ₹2.3 lakh, Classplus's flat listed price is lower on paper, as long as Classplus confirms it takes no fee on sales. On AllCoaching, above about ₹4 lakh a year a monthly plan at 0% commission usually leaves you more than yearly Starter. AllCoaching's plan finder on the [pricing page](https://allcoaching.in/pricing#finder) shows which plan fits your sales.
+**The honest reading:** a teacher starting out, or selling up to ₹90,000 a year, pays less on AllCoaching's published prices. Above ₹90,000, Classplus's flat listed price is lower on paper, as long as Classplus confirms it takes no fee on sales. On AllCoaching, above about ₹4 lakh a year a monthly plan at 0% commission usually leaves you more than yearly Starter. AllCoaching's plan finder on the [pricing page](https://allcoaching.in/pricing#finder) shows which plan fits your sales. Against the ₹29,999 on Classplus's other site, AllCoaching costs less up to about ₹2.3 lakh a year; Classplus's prices change often, so check which one you are quoted.
 
 To set fees for a chapter-wise course or a monthly batch, see [how to price online courses in India](https://allcoaching.in/blog/how-to-price-online-courses-india). Tuition income is taxable, and GST rules depend on your turnover; our guide to [GST and income tax for online tutors](https://allcoaching.in/blog/online-tutor-gst-income-tax-india) explains the basics.
 
@@ -303,7 +303,7 @@ A percentage a platform keeps from each sale. AllCoaching's is 0% on every month
 
 **What can I use instead of Toppr or Extramarks to sell my courses directly to students?**
 
-A tuition academy under your own name is the main alternative: your own website and app where parents pay you directly. AllCoaching gives you this with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales, with a 7-day free trial. Classplus is another app builder, listing ₹29,999 a year.
+A tuition academy under your own name is the main alternative: your own website and app where parents pay you directly. AllCoaching gives you this with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales, with a 7-day free trial. Classplus is another app builder, listing from ₹15,999 + GST for 1 year (₹29,999 on another of its sites).
 
 **What are Toppr and Extramarks good at?**
 
@@ -339,7 +339,7 @@ You can set up the academy, connect your domain and upload a first chapter-wise 
 2. Extramarks homepage, [extramarks.com](https://www.extramarks.com/), checked 24 Oct 2026.
 3. Vedantu, Become a teacher, [vedantu.com/become-a-teacher](https://www.vedantu.com/become-a-teacher), checked 24 Oct 2026 (earning figures are Vedantu's own claims).
 4. Vedantu homepage, [vedantu.com](https://www.vedantu.com/), checked 24 Oct 2026.
-5. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+5. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 6. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).
 
 **[Amit Ratan](https://allcoaching.in/author/amit-ratan)**

@@ -206,7 +206,7 @@ schema_extra:
       applicationCategory: BusinessApplication
       operatingSystem: Web, Android, iOS
       url: https://classplus.co
-      description: White-label coaching app builder — branded app for institutes; lists ₹29,999 for 1 year and ₹39,999 for 2 years (classplusapp.com/new-web, checked 24 Oct 2026); GST, sales fee and renewal not stated; distribution self-handled.
+      description: White-label coaching app builder — branded app for institutes; lists from ₹15,999 + GST for 1 year on one of its sites and ₹29,999 on another (checked 28 Dec 2026); sales fee not stated; distribution self-handled.
   - '@type': ListItem
     position: 3
     item:
@@ -293,9 +293,9 @@ schema_extra:
     '@id': https://allcoaching.in/blogs/hinglish/teachers-ke-liye-best-coaching-app-2026
 faq:
 - q: Teachers ke liye best coaching app 2026 me kaunsa hai?
-  a: '2026 me "best coaching app" ka jawab feature checklist se nahi, architecture choice se decide hota hai. 5 apps jo Indian teachers seriously consider karte hain: Classplus (white-label app builder, ₹29,999 saal listed), Teachmint (classroom tools, price listed nahi), Graphy (creator platform, rupee plans confirm nahi), Unacademy Educator (Big EdTech, educator terms public nahi), aur AllCoaching (apni academy khud banao: monthly ₹3,999 se 0% commission, ya yearly ₹6,999 + 10%). Solo aur small-institute teachers ke liye AllCoaching structurally fit hai — khud banao, apna brand, 7 din free trial.'
+  a: '2026 me "best coaching app" ka jawab feature checklist se nahi, architecture choice se decide hota hai. 5 apps jo Indian teachers seriously consider karte hain: Classplus (white-label app builder, ₹15,999 + GST saal se listed), Teachmint (classroom tools, price listed nahi), Graphy (creator platform, rupee plans confirm nahi), Unacademy Educator (Big EdTech, educator terms public nahi), aur AllCoaching (apni academy khud banao: monthly ₹3,999 se 0% commission, ya yearly ₹6,999 + 10%). Solo aur small-institute teachers ke liye AllCoaching structurally fit hai — khud banao, apna brand, 7 din free trial.'
 - q: Classplus vs Teachmint vs AllCoaching — kis me main launch karu?
-  a: Classplus aur Teachmint dono white-label app builders hain — aapko app milti hai, students aap khud laate hain. AllCoaching me aap apni academy khud banate ho — app ke saath apni website bhi milti hai. Classplus ₹29,999 saal dikhata hai (GST, sales fee, renewal nahi likhe); Teachmint price publish nahi karta. AllCoaching me monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10%. Agar aapke pass already 500+ existing students hain aur full custom branding chahiye, Classplus/Teachmint justify ho sakta hai. Agar apna brand aur kam fixed kharche se shuru karna hai, AllCoaching structurally fit.
+  a: Classplus aur Teachmint dono white-label app builders hain — aapko app milti hai, students aap khud laate hain. AllCoaching me aap apni academy khud banate ho — app ke saath apni website bhi milti hai. Classplus ek saal ₹15,999 + GST se dikhata hai, doosri site par ₹29,999 (sales fee nahi likhi); Teachmint price publish nahi karta. AllCoaching me monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10%. Agar aapke pass already 500+ existing students hain aur full custom branding chahiye, Classplus/Teachmint justify ho sakta hai. Agar apna brand aur kam fixed kharche se shuru karna hai, AllCoaching structurally fit.
 - q: Graphy app teachers ke liye theek hai ya nahi?
   a: Graphy ek creator platform hai — un creators ke liye jinke paas pehle se audience hai. Indian coaching teachers (NEET, JEE, UPSC, SSC, state board) ke liye Graphy ka fit narrow hai — uske rupee prices 24 Oct 2026 ko confirm nahi ho paaye. Visual content creators ke liye theek hai, traditional Indian coaching teachers ke liye AllCoaching jaisa platform better fit ho sakta hai.
 - q: Unacademy Educator ya Vedantu pe teacher banke join karu?
@@ -322,7 +322,7 @@ faq:
 <p><strong>Key Takeaways</strong> — the entire listicle in six facts:</p>
 <ul>
 <li><strong>"Best coaching app" ka jawab feature list se nahi, architecture choice se decide hota hai.</strong> 5 categories hain — white-label SaaS (Classplus, Teachmint), creator LMS (Graphy), classroom infra (Teachmint dual-role), Big EdTech educator side (Unacademy, Vedantu), aur apni academy platform (AllCoaching). Aapka stage aur distribution problem decide karte hain kis category me jaana hai.</li>
-<li><strong></strong>Classplus aur Teachmint white-label apps hain. Classplus apne pricing page par ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai, par GST, sales par fee aur renewal price nahi likhta; Teachmint price publish nahi karta (dono 24 Oct 2026 ko check). Yeh sab likhit me poochhiye.</li>
+<li><strong></strong>Classplus aur Teachmint white-label apps hain. Classplus ek site par ₹15,999 + GST se (1 saal; wahin ke FAQ mein ₹19,999) aur doosri par ₹29,999 dikhata hai, par sales par fee nahi likhta; Teachmint price publish nahi karta (Classplus 28 Dec 2026, Teachmint 24 Oct 2026 ko check). Yeh sab likhit me poochhiye.</li>
 <li><strong></strong>Graphy creator platform hai, un creators ke liye jinke paas pehle se audience hai. Uske rupee prices 24 Oct 2026 ko confirm nahi ho paaye, isliye India se graphy.com/pricing check kariye.</li>
 <li><strong>Unacademy Educator aur Big EdTech platforms 'partnership' kehkar absorption karte hain.</strong> Aapke students officially platform ke. Educator terms public page par nahi milte. Agar aap leave karein, students aam taur par platform ke saath rehte hain. Top celebrity educators ke liye reach justify, solo/small institute teachers ke liye structural risk.</li>
 <li><strong></strong>AllCoaching ek LMS hai jo aap khud banate ho: monthly plans ₹3,999, ₹5,999 ya ₹7,999 mahina par 0% commission (100% aapka), ya yearly Starter ₹6,999 + sales par 10%. Apna domain, apna Android app (iOS Growth aur Pro par, 30 din ke baad), aur course pages with SEO. Aapke students aapke.</li>
@@ -398,12 +398,12 @@ faq:
 <h2 class="h-chap font-display mt-3">Classplus —<br/><em>white-label app builder.</em></h2>
 <p class="mt-7">Classplus India ke sabse jaane-maane white-label coaching app builders me se ek hai. Core proposition simple hai — aap apna logo, brand colors, aur custom domain dete hain, Classplus aapko Android + iOS app + web dashboard de deta hai apne brand pe.</p>
 <p><strong>Kya theek hai:</strong> Deep customization. App fully aapke brand ke under hota hai — students ko AllCoaching ya Classplus naam dikhata nahi. Multi-batch management, fee installments, recorded video hosting, live classes, test series, custom domain — sab features mature hain. Sales team responsive hai, onboarding process structured hai. Agar aap traditional 500+ student coaching institute hain, Classplus reasonable choice ho sakta hai.</p>
-<p><strong></strong>Kya check karein: saal ka poora kharcha. <a style="text-decoration:none" href="/blog/white-label-coaching-app-development-cost-india">White-label coaching app development cost in India</a> guide me line-by-line breakdown diya hai. Classplus apne pricing page par ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai (classplusapp.com/new-web, 24 Oct 2026 ko check). Us page par GST, sales par fee, renewal price aur iOS app nahi likha, isliye yeh sab signup se pehle likhit me poochhiye.</p>
+<p><strong></strong>Kya check karein: saal ka poora kharcha. <a style="text-decoration:none" href="/blog/white-label-coaching-app-development-cost-india">White-label coaching app development cost in India</a> guide me line-by-line breakdown diya hai. Classplus ek site par ₹15,999 + GST se (1 saal; wahin ke FAQ mein ₹19,999) aur doosri par ₹29,999 dikhata hai (28 Dec 2026 ko check). Sales par fee kahin nahi likhi, iOS add-on hai, aur price aksar badalte hain, isliye lagne wala price, fee aur renewal signup se pehle likhit me poochhiye.</p>
 <p><strong>Distribution problem:</strong> Classplus aapko app deta hai, audience nahi. Aapko apne students self-handle karne hain — paid Meta/Google ads, influencer marketing, content marketing, SEO, ya existing offline student base ko migrate karna. <em>"Mohalla coaching that went digital"</em> manifesto wali line yahi hai — aapka offline trap online hi reproduce hota hai, sirf surface digital ho jaati hai.</p>
 <div class="cost-card">
-<p class="cc-l">Classplus · Published price (24 Oct 2026)</p>
+<p class="cc-l">Classplus · Published price (28 Dec 2026)</p>
 <ul>
-<li>1 saal: ₹29,999 · 2 saal: ₹39,999</li>
+<li>1 saal: ₹15,999 + GST se · doosri site par ₹29,999</li>
 <li>GST: pricing page par nahi likha</li>
 <li>Sales par fee: nahi likha</li>
 <li>Renewal price: nahi likha</li>
@@ -535,7 +535,7 @@ faq:
 </div>
 <div class="cmp-r5">
 <span>Apna app</span>
-<span>Android listed; iOS listed nahi</span>
+<span>Android listed; iOS add-on, price poochhne par</span>
 <span>Nahi likha</span>
 <span>Branded apps; plan check karein</span>
 <span>Platform ka app</span>
@@ -572,7 +572,7 @@ faq:
   <div>
     <p class="step-l">Profile 1</p>
     <h3>Solo educator (1–50 students), pehli baar online launch</h3>
-    <p><strong></strong>Fit: AllCoaching. Reason: 7 din free trial, phir yearly Starter ₹6,999 + 10% (kam sales par sabse kam kharcha) ya monthly ₹3,999 par 0% commission; apni website aur app khud banate ho. Classplus ₹29,999 saal se shuru hota hai. Big EdTech selection process clear karne ka barrier high hai.</p>
+    <p><strong></strong>Fit: AllCoaching. Reason: 7 din free trial, phir yearly Starter ₹6,999 + 10% (kam sales par sabse kam kharcha) ya monthly ₹3,999 par 0% commission; apni website aur app khud banate ho. Classplus ₹15,999 + GST saal se shuru hota hai (doosri site par ₹29,999). Big EdTech selection process clear karne ka barrier high hai.</p>
   </div>
 </div>
 <div class="step-card">
@@ -626,7 +626,7 @@ faq:
 <div class="def">
 <p class="def-l">Story 1 — Prayagraj, NEET Biology</p>
 <h3>Rakesh Sir · 8 saal offline experience · 180 existing students</h3>
-<p>Maan lijiye Rakesh Sir saal me ₹10 lakh ke courses bechte hain (illustrative). Classplus ka listed price ₹29,999 saal hai (sales fee aur GST page par nahi likhe). AllCoaching par Growth monthly ₹71,988 saal (0% commission) ya Starter monthly ₹47,988 saal padta hai; yearly Starter par ₹6,999 + ₹1,00,000 fee = ₹1,06,999. Is sales level par monthly plan yearly se kam padta hai.</p>
+<p>Maan lijiye Rakesh Sir saal me ₹10 lakh ke courses bechte hain (illustrative). Classplus ka listed price ₹15,999 + GST saal hai (doosri site par ₹29,999; sales fee nahi likhi), yaani kaagaz par sabse kam. AllCoaching par Growth monthly ₹71,988 saal (0% commission) ya Starter monthly ₹47,988 saal padta hai; yearly Starter par ₹6,999 + ₹1,00,000 fee = ₹1,06,999. Is sales level par monthly plan yearly se kam padta hai.</p>
 </div>
 <div class="def">
 <p class="def-l">Story 2 — Patna, UPSC GS</p>
@@ -752,11 +752,11 @@ faq:
 <div class="faq mt-8">
 <details>
 <summary>Teachers ke liye best coaching app 2026 me kaunsa hai?</summary>
-<p>2026 me "best coaching app" ka jawab feature checklist se nahi, architecture choice se decide hota hai. 5 apps jo Indian teachers seriously consider karte hain: Classplus (white-label app builder, ₹29,999 saal listed), Teachmint (classroom tools, price listed nahi), Graphy (creator platform, rupee plans confirm nahi), Unacademy Educator (Big EdTech, educator terms public nahi), aur AllCoaching (apni academy khud banao: monthly ₹3,999 se 0% commission, ya yearly ₹6,999 + 10%). Solo aur small-institute teachers ke liye AllCoaching structurally fit hai — khud banao, apna brand, 7 din free trial.</p>
+<p>2026 me "best coaching app" ka jawab feature checklist se nahi, architecture choice se decide hota hai. 5 apps jo Indian teachers seriously consider karte hain: Classplus (white-label app builder, ₹15,999 + GST saal se listed), Teachmint (classroom tools, price listed nahi), Graphy (creator platform, rupee plans confirm nahi), Unacademy Educator (Big EdTech, educator terms public nahi), aur AllCoaching (apni academy khud banao: monthly ₹3,999 se 0% commission, ya yearly ₹6,999 + 10%). Solo aur small-institute teachers ke liye AllCoaching structurally fit hai — khud banao, apna brand, 7 din free trial.</p>
 </details>
 <details>
 <summary>Classplus vs Teachmint vs AllCoaching — kis me main launch karu?</summary>
-<p>Classplus aur Teachmint dono white-label app builders hain — aapko app milti hai, students aap khud laate hain. <strong></strong>AllCoaching me aap apni academy khud banate ho — app ke saath apni website bhi milti hai. Classplus ₹29,999 saal dikhata hai (GST, sales fee, renewal nahi likhe); Teachmint price publish nahi karta. AllCoaching me monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10%. Agar aapke pass already 500+ existing students hain aur full custom branding chahiye, Classplus/Teachmint justify ho sakta hai. Agar apna brand aur kam fixed kharche se shuru karna hai, AllCoaching structurally fit.</p>
+<p>Classplus aur Teachmint dono white-label app builders hain — aapko app milti hai, students aap khud laate hain. <strong></strong>AllCoaching me aap apni academy khud banate ho — app ke saath apni website bhi milti hai. Classplus ek saal ₹15,999 + GST se dikhata hai, doosri site par ₹29,999 (sales fee nahi likhi); Teachmint price publish nahi karta. AllCoaching me monthly ₹3,999 se 0% commission, ya yearly Starter ₹6,999 + 10%. Agar aapke pass already 500+ existing students hain aur full custom branding chahiye, Classplus/Teachmint justify ho sakta hai. Agar apna brand aur kam fixed kharche se shuru karna hai, AllCoaching structurally fit.</p>
 </details>
 <details>
 <summary>Graphy app teachers ke liye theek hai ya nahi?</summary>

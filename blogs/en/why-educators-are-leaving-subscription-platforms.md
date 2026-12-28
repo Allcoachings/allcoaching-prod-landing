@@ -21,11 +21,11 @@ We are AllCoaching: the monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) t
 ## Key takeaways
 
 - **A fixed-fee platform charges the same whether you sell or not;** a pay-as-you-sell platform charges mostly when you sell.
-- **Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years** on its own pricing page (checked 24 Oct 2026); GST, any fee on sales and renewal price are not stated.
+- **Classplus shows more than one 1-year price: from ₹15,999 + GST on one of its sites** (its FAQ there says ₹19,999) and ₹29,999 on another (checked 28 Dec 2026). No page states a fee on sales, and these prices change often, so ask which applies.
 - **Edmingle starts at ₹7,499 a month billed annually** and Learnyst's 0%-fee Professional plan at ₹8,099 a month billed annually; taxes extra on both.
 - **Exly Starter has no upfront fee and takes a 10% commission;** its mobile app and custom website are paid add-ons from ₹60,000 a year each.
 - **AllCoaching is a fixed monthly plan at 0% commission, or a small yearly plan plus a fee:** ₹3,999, ₹5,999 or ₹7,999 a month at 0% commission with no lock-in, or yearly from ₹6,999 + 10% (Starter); GST extra, 7-day free trial with no card.
-- **On published prices, AllCoaching costs less than Classplus up to about ₹2.3 lakh of sales a year;** above that, Classplus's listed price is lower on paper.
+- **On published prices, AllCoaching costs less than Classplus up to about ₹90,000 of sales a year;** above that, Classplus's listed price is lower on paper.
 - **Pay-as-you-sell is not always cheaper.** Check your real sales, then pick the model that costs least at that level.
 
 ## The short answer: match the pricing model to your sales
@@ -35,7 +35,7 @@ A fixed fee suits an educator with steady, high sales. Pay-as-you-sell suits an 
 | If you | Pick | Why |
 | --- | --- | --- |
 | You are new, or your sales come in exam seasons | **AllCoaching** | AllCoaching: 0% commission monthly from ₹3,999, or ₹6,999/yr + 10%; own domain and app included |
-| You sell well above ₹2.3 lakh a year, steadily | **A fixed-fee plan** | Classplus lists ₹29,999 a year; ask about GST and any fee on sales |
+| You sell well above ₹90,000 a year, steadily | **A fixed-fee plan** | Classplus lists from ₹15,999 + GST for 1 year; ask which price applies and about any fee on sales |
 | You want no upfront fee and do not need an app yet | **Pure commission** | Exly Starter: no upfront fee + 10%; app is an add-on |
 | Mostly mock tests, high and steady sales | **Learnyst Professional** | 0% transaction fees, ₹8,099/month billed annually, taxes extra |
 
@@ -50,7 +50,7 @@ We compared platforms Indian educators commonly use or shortlist, grouped by how
 3. **What is extra**: taxes, app, website or other add-ons the page lists.
 4. **What is not stated**, phrased as a question to ask the vendor.
 
-**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## Why educators leave subscription platforms
 
@@ -116,15 +116,15 @@ A branded teaching app and website for coaching businesses; its page says "Get y
 
 Published price
 
-₹29,999 for 1 year and ₹39,999 for 2 years.[1]
+From ₹15,999 + GST for 1 year on classplusforcreators.co (its FAQ says ₹19,999); ₹29,999 for 1 year or ₹39,999 for 2 years on classplusapp.com/new-web (checked 28 Dec 2026). Prices change often.[1]
 
 Check
 
-GST, any fee on sales, the renewal price and iOS app availability are not stated on the pricing page; ask in writing.
+A fee on sales is not stated; ask in writing which price applies and what you renew at. iOS is an add-on, price on request.
 
 Best for
 
-Institutes with steady sales well above ₹2.3 lakh a year that want a flat price.
+Institutes with steady sales well above ₹90,000 a year that want a flat price.
 
 ### 3. Edmingle (fixed fee)
 
@@ -207,10 +207,10 @@ The table puts the published facts next to each other. "Not stated" means the of
 |  | Classplus | Edmingle | Learnyst | Exly | AllCoaching |
 | --- | --- | --- | --- | --- | --- |
 | Model | Fixed fee | Fixed fee | Both | Commission | Monthly at 0%, or yearly + fee |
-| Lowest published price | ₹29,999 a year | ₹7,499 a month, billed annually | ₹15,000 a year (Launcher) | No upfront fee (Starter) | ₹6,999 a year (Starter) |
+| Lowest published price | ₹15,999 + GST for 1 year; ₹29,999 on another of its sites | ₹7,499 a month, billed annually | ₹15,000 a year (Launcher) | No upfront fee (Starter) | ₹6,999 a year (Starter) |
 | Fee on sales | Not stated | Not stated | 10% on Launcher; 0% on Professional and above | 10% · 6% · 3% | 0% on monthly plans · 10%, 7.5% or 5% on yearly |
-| Taxes | Not stated | Extra | Extra | Not stated | 18% GST extra |
-| Own app | Android app listed; iOS not listed | Branded Android from Prime; iOS from Power | Branded Android from Premium; both from Business | Add-on from ₹60,000 a year | Android on every plan; iOS on Growth and Pro, after 30 days |
+| Taxes | Extra on the ₹15,999 plan; not stated for ₹29,999 | Extra | Extra | Not stated | 18% GST extra |
+| Own app | Android app listed; iOS is an add-on, price on request | Branded Android from Prime; iOS from Power | Branded Android from Premium; both from Business | Add-on from ₹60,000 a year | Android on every plan; iOS on Growth and Pro, after 30 days |
 | Free trial | Not mentioned | 7 days | Free trial, no card; length not stated | Not stated | 7 days, no card |
 
 For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus) and [AllCoaching vs Teachmint](https://allcoaching.in/vs/teachmint).
@@ -223,15 +223,15 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Exly |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹15,000 | ₹0 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹25,000 | ₹10,000 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹45,000 | ₹30,000 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹65,000 | ₹50,000 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹97,188 | ₹90,000 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,999 | ₹15,000 | ₹0 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹15,999 | ₹25,000 | ₹10,000 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹15,999 | ₹45,000 | ₹30,000 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹15,999 | ₹65,000 | ₹50,000 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹15,999 | ₹97,188 | ₹90,000 |
 
 **The honest reading:**
 
-- **Against a fixed fee:** AllCoaching costs less than Classplus's listed price up to about ₹2.3 lakh of sales a year. Above that, Classplus is lower on paper, provided it confirms there is no fee on sales.
+- **Against a fixed fee:** AllCoaching costs less than Classplus's listed price up to about ₹90,000 of sales a year. Above that, Classplus is lower on paper, provided it confirms there is no fee on sales.
 - **Against pure commission:** Exly costs less than AllCoaching up to about ₹4.8 lakh of sales a year, because Exly Starter has no upfront fee. Above about ₹4.8 lakh, AllCoaching Starter monthly at 0% commission (₹3,999 a month, ₹47,988 a year) comes out lower. If you need Exly's mobile app add-on (from ₹60,000 a year), AllCoaching costs less at every level in this table.
 - **Against a 0%-fee plan:** Learnyst Professional, billed annually, costs ₹97,188 a year before taxes with 0% transaction fees. AllCoaching's 0% options are the monthly plans: Starter at ₹3,999, Growth at ₹5,999 and Pro at ₹7,999 a month, all with your own Android app and no sales limit (iOS app on Growth and Pro, after 30 days); all before GST.
 
@@ -306,7 +306,7 @@ Mostly because a fixed fee is paid before any sales, and in a slow or seasonal y
 
 **What does a subscription course platform cost in India?**
 
-Published prices vary. Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years. Edmingle starts at ₹7,499 a month billed annually and Learnyst Professional at ₹8,099 a month billed annually, both plus taxes. Teachmint does not list prices. All checked 24 Oct 2026.
+Published prices vary. Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites). Edmingle starts at ₹7,499 a month billed annually and Learnyst Professional at ₹8,099 a month billed annually, both plus taxes. Teachmint does not list prices. All checked 24 Oct 2026, Classplus and Learnyst 28 Dec 2026.
 
 **What is the difference between a subscription platform and pay-as-you-sell?**
 
@@ -314,7 +314,7 @@ A subscription platform charges a fixed fee whether you sell or not. A pay-as-yo
 
 **Is pay-as-you-sell always cheaper than a subscription?**
 
-No. At low sales it is usually cheaper; at high sales a fixed fee can cost less. On published prices, AllCoaching costs less than Classplus up to about ₹2.3 lakh of sales a year, and Classplus is lower on paper above that.
+No. At low sales it is usually cheaper; at high sales a fixed fee can cost less. On published prices, AllCoaching costs less than Classplus up to about ₹90,000 of sales a year, and Classplus is lower on paper above that.
 
 **Is AllCoaching a subscription platform?**
 
@@ -334,7 +334,7 @@ Exly Starter lists no annual upfront fee with a 10% commission, checked 24 Oct 2
 
 ## Sources
 
-1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 2. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 3. Edmingle India pricing, [edmingle.com/in/pricing](https://www.edmingle.com/in/pricing/), checked 24 Oct 2026.
 4. Exly pricing, [exlyapp.com/pricing](https://exlyapp.com/pricing), checked 24 Oct 2026.

@@ -304,7 +304,7 @@ For a deeper comparison of the two main paths, read [own app or marketplace: thr
 | Platform (type) | Lowest listed price | Fee on each sale | Source, checked 28 Dec 2026 |
 | --- | --- | --- | --- |
 | Udemy (marketplace) | No plan fee | Revenue share set by Udemy; its page needs a login, so not quoted | [support.udemy.com](https://support.udemy.com/hc/en-us/articles/229605008-Instructor-Revenue-Share) |
-| Classplus (course-selling app) | ₹19,999 + GST for 1 year; another of its pages lists ₹29,999 | Not stated | [classplusforcreators.co](https://classplusforcreators.co/), [classplusapp.com/new-web](https://classplusapp.com/new-web) |
+| Classplus (course-selling app) | ₹15,999 + GST for 1 year (its FAQ says ₹19,999); another of its sites lists ₹29,999 | Not stated | [classplusforcreators.co](https://classplusforcreators.co/), [classplusapp.com/new-web](https://classplusapp.com/new-web) |
 | Exly (course-selling app) | Starter: no fixed fee; Pro ₹30,000 a year; Premium ₹1,08,000 a year | 10% · 6% · 3% | [exlyapp.com/pricing](https://exlyapp.com/pricing) |
 | AllCoaching (own academy) | Monthly from ₹3,999 a month; yearly from ₹6,999 a year; + 18% GST | 0% on monthly plans · 10%, 7.5% or 5% on yearly | [allcoaching.in/pricing](https://allcoaching.in/pricing) |
 | Learnyst (own academy) | Launcher ₹15,000 a year; Professional ₹8,099 a month billed yearly; + GST | 10% on Launcher; 0% on Professional and above | [learnyst.com/pricing](https://www.learnyst.com/pricing) |
@@ -315,7 +315,7 @@ For a deeper comparison of the two main paths, read [own app or marketplace: thr
 
 ### What the table does not show
 
-- **Classplus** shows different prices on its own sites: ₹19,999 + GST or ₹29,999 for one year. None of them states a fee per sale or a trial.12
+- **Classplus** shows different prices on its own sites: ₹15,999 + GST (its FAQ there says ₹19,999) or ₹29,999 for one year. They change often, so ask which applies. None of them states a fee per sale or a trial.12
 - **Learnyst** lists an own-name Android app from Premium (₹13,499 a month billed yearly), and Android and iOS apps from Business (₹44,999 a month billed yearly).9
 - **TagMango**, another course-selling platform, lists Basic at zero fixed fee and 10% commission, which its page says includes the Indian payment gateway, up to Ultimate at ₹35,000 a month + GST with zero commission.14
 - **Add-ons change the total:** Exly's mobile app starts at ₹60,000 a year11 and Thinkific's branded mobile app is a $199 a month add-on.8
@@ -330,7 +330,7 @@ At ₹2 lakh of course sales a year, a plan with a low fixed fee and a percentag
 | AllCoaching | ₹26,999 (Starter yearly: ₹6,999 + 10%) | ₹47,988 (Starter monthly: 12 × ₹3,999, 0%) |
 | Exly | ₹20,000 (Starter: 10%) | ₹90,000 (Pro: ₹30,000 + 6%) |
 | TagMango | ₹20,000 (Basic: 10%, gateway included) | ₹1,00,000 (Basic: 10%, gateway included) |
-| Classplus | ₹19,999 + any fee per sale (not stated) | ₹19,999 + any fee per sale (not stated) |
+| Classplus | ₹15,999 + any fee per sale (not stated) | ₹15,999 + any fee per sale (not stated) |
 | Edmingle | ₹89,988 (Core: 12 × ₹7,499 billed yearly, 0%) | ₹89,988 |
 | Learnyst | ₹35,000 (Launcher: ₹15,000 + 10%) | ₹97,188 (Professional: 12 × ₹8,099 billed yearly, 0%) |
 | Teachable (US dollars) | $348 + ₹15,000 (Starter: $29 × 12 + 7.5%) | $828 (Builder: $69 × 12, 0% with Teachable Payments) |

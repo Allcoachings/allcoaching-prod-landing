@@ -12,17 +12,17 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**The best Classplus alternative depends on what you want to change: the price you pay before you earn, how much of the app and website you own, or the kind of teaching you do.** For an institute that wants its own website and Android app (iOS app on Growth and Pro, after 30 days), built without a sales call at a published price, AllCoaching is the closest fit, from ₹6,999 a year + 10% per sale on Starter yearly or ₹3,999 a month at 0% commission (plus GST). For a test-heavy exam academy, Learnyst is strong. For a creator selling to an existing audience, Graphy is built for that. And for an institute already selling above about ₹2.3 lakh a year, staying on Classplus can cost less on paper.
+**The best Classplus alternative depends on what you want to change: the price you pay before you earn, how much of the app and website you own, or the kind of teaching you do.** For an institute that wants its own website and Android app (iOS app on Growth and Pro, after 30 days), built without a sales call at a published price, AllCoaching is the closest fit, from ₹6,999 a year + 10% per sale on Starter yearly or ₹3,999 a month at 0% commission (plus GST). For a test-heavy exam academy, Learnyst is strong. For a creator selling to an existing audience, Graphy is built for that. And for an institute already selling above about ₹90,000 a year, staying on Classplus can cost less on paper.
 
 We are AllCoaching, so read this knowing who wrote it. To keep it fair, every competitor price below comes from that company's own website, with the link and the date we checked it, and we say plainly where another platform fits better than ours.
 
-Classplus itself now publishes its prices: ₹29,999 for 1 year and ₹39,999 for 2 years on its pricing page. That page does not state GST, a fee on your sales, or the renewal price. Those are the questions to ask before you compare anything.
+Classplus itself now publishes its prices, but they differ by site: from ₹15,999 + GST for 1 year on one (its FAQ there says ₹19,999), ₹29,999 on another. They change often. No page states a fee on your sales. Ask which price applies, whether there is a fee, and what you renew at before you compare anything.
 
 ## Key takeaways
 
-- **Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years** on its own pricing page (checked 24 Oct 2026); GST, any fee on sales and renewal price are not stated there.
+- **Classplus shows more than one 1-year price: from ₹15,999 + GST on one of its sites** (its FAQ there says ₹19,999) and ₹29,999 on another (checked 28 Dec 2026). No page states a fee on sales, and these prices change often, so ask which applies.
 - **AllCoaching's monthly plans (₹3,999, ₹5,999 or ₹7,999 a month) take 0% commission,** so you keep 100% of every sale; Starter is ₹6,999 a year plus a 10% fee on sales; GST extra, 7-day free trial with no card.
-- **On published prices, AllCoaching costs less up to about ₹2.3 lakh of sales a year;** above that, Classplus's flat listed price is lower on paper, before any fees it may charge.
+- **On published prices, AllCoaching costs less up to about ₹90,000 of sales a year;** above that, Classplus's flat listed price is lower on paper, before any fees it may charge.
 - **Learnyst publishes ₹15,000 a year + 10% (Launcher)** and 0%-fee plans from ₹8,099 a month billed annually; Edmingle starts at ₹7,499 a month billed annually; both add taxes.
 - **Teachmint and AppX do not list prices** on their websites; both start with a demo or a sales conversation.
 - **Every AllCoaching plan includes your own domain and your own Android app (iOS app on Growth and Pro, after 30 days),** built by you in the studio, with unlimited live classes and UPI checkout.
@@ -35,7 +35,7 @@ There is no single best Classplus alternative. There is a best fit for each kind
 | If you | Pick | Why |
 | --- | --- | --- |
 | You want your own website and app, built yourself | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
-| You sell above ₹2.3 lakh a year and want a flat price | **Classplus (stay)** | Classplus lists ₹29,999 a year; ask about GST and any fee on sales |
+| You sell above ₹90,000 a year and want a flat price | **Classplus (stay)** | Classplus lists from ₹15,999 + GST for 1 year; ask which price applies and about any fee on sales |
 | You are a creator selling to your own audience | **Graphy** | Creator-focused course selling; check its rupee plans on graphy.com |
 | Your academy is mostly mock tests | **Learnyst** | Test-series focus; Launcher ₹15,000/yr + 10%, or 0% fee on monthly plans |
 
@@ -51,7 +51,7 @@ We compared six platforms that coaching institutes in India most often shortlist
 4. **How you start**: self-serve sign-up or a demo and sales call.
 5. **Who it is built for**: coaching institutes, test-series academies, creators or training businesses.
 
-**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. Competitor figures link to their official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## Why coaching institutes look for a Classplus alternative
 
@@ -59,11 +59,11 @@ Classplus is an established platform that has helped many institutes get online 
 
 ### 1. Paying a large amount before the first sale
 
-Classplus lists ₹29,999 for one year. For a new or small institute, that is a large cost to commit before students have paid anything. Platforms with a lower yearly price and a percentage on sales move more of the cost to when you are actually earning.
+Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites). For a new or small institute, that is a large cost to commit before students have paid anything. Platforms with a lower yearly price and a percentage on sales move more of the cost to when you are actually earning.
 
 ### 2. Questions the pricing page leaves open
 
-The Classplus pricing page (checked 24 Oct 2026) does not state GST, whether a fee is taken on your sales, or what renewal costs. None of these is unusual on its own, but together they make the true yearly cost hard to compare. Ask for them in writing.
+Classplus's pricing (checked 28 Dec 2026) does not say whether a fee is taken on your sales, and Classplus's sites show different prices for the same one year. Together these make the true yearly cost hard to compare. Ask for both in writing.
 
 Question educators ask
 
@@ -99,7 +99,7 @@ Free trial
 
 Check
 
-The percentage on sales adds up as you grow; above about ₹2.3 lakh a year, a flat-price plan elsewhere can cost less.
+The percentage on sales adds up as you grow; above about ₹90,000 a year, a flat-price plan elsewhere can cost less.
 
 Best for
 
@@ -207,12 +207,12 @@ The table puts the published facts next to each other. "Not stated" means the of
 
 |  | Classplus | Learnyst | Edmingle | AllCoaching |
 | --- | --- | --- | --- | --- |
-| Lowest published price | ₹29,999 a year | ₹15,000 a year (Launcher) | ₹7,499 a month, billed annually (Core) | ₹6,999 a year (Starter) |
+| Lowest published price | ₹15,999 + GST for 1 year; ₹29,999 on another of its sites | ₹15,000 a year (Launcher) | ₹7,499 a month, billed annually (Core) | ₹6,999 a year (Starter) |
 | Fee on sales | Not stated | 10% on Launcher; 0% on monthly plans | Not stated | 0% on monthly plans; 10%, 7.5% or 5% on yearly plans, only when you sell |
-| Taxes | Not stated | Extra | Extra | 18% GST extra |
+| Taxes | Extra on the ₹15,999 plan; not stated for ₹29,999 | Extra | Extra | 18% GST extra |
 | Free trial | Not mentioned | Free trial, no card; length not stated | 7 days | 7 days, no card |
 | Own domain website | Website included; ask about domain | Ask | Yes, from Core | Yes, every plan |
-| Branded Android and iOS app | Android app listed; iOS not listed | Branded Android from Premium; Android and iOS from Business, under Learnyst's developer account | Branded Android from Prime; iOS from Power | Yes, every plan |
+| Branded Android and iOS app | Android app listed; iOS is an add-on, price on request | Branded Android from Premium; Android and iOS from Business, under Learnyst's developer account | Branded Android from Prime; iOS from Power | Yes, every plan |
 
 Graphy, Teachmint and AppX are covered in the option cards above. For the head-to-head with Graphy, see [Classplus vs Graphy vs AllCoaching](https://allcoaching.in/blog/classplus-vs-graphy-vs-allcoaching), and for the plan-by-plan page see [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus).
 
@@ -224,13 +224,13 @@ One order, line by line: what the student paid, each deduction and what is left 
 
 | Your sales in a year | AllCoaching (best plan) | Classplus | Learnyst | Edmingle |
 | --- | --- | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 | ₹15,000 | ₹89,988 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 | ₹25,000 | ₹89,988 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 | ₹45,000 | ₹89,988 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹65,000 | ₹89,988 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 | ₹97,188 | ₹89,988 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,999 | ₹15,000 | ₹89,988 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹15,999 | ₹25,000 | ₹89,988 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹15,999 | ₹45,000 | ₹89,988 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹15,999 | ₹65,000 | ₹89,988 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹15,999 | ₹97,188 | ₹89,988 |
 
-**The honest reading:** if you are starting out or selling up to about ₹2.3 lakh a year, AllCoaching costs less on published prices. Above that, Classplus's flat listed price is lower on paper, provided Classplus confirms there is no fee on sales. Learnyst's Launcher plan costs about ₹8,000 a year more than AllCoaching Starter at every sales level, and its 0%-fee annual plan costs about ₹97,000 a year, against ₹47,988 a year for AllCoaching Starter monthly (₹3,999 a month) at 0% commission. We left Graphy out because we could not confirm its rupee prices. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers.
+**The honest reading:** if you are starting out or selling up to about ₹90,000 a year, AllCoaching costs less on published prices. Above that, Classplus's flat listed price is lower on paper, provided Classplus confirms there is no fee on sales. Learnyst's Launcher plan costs about ₹8,000 a year more than AllCoaching Starter at every sales level, and its 0%-fee annual plan costs about ₹97,000 a year, against ₹47,988 a year for AllCoaching Starter monthly (₹3,999 a month) at 0% commission. We left Graphy out because we could not confirm its rupee prices. Use our [plan finder](https://allcoaching.in/pricing#finder) to run your own numbers. Against the ₹29,999 on Classplus's other site, AllCoaching costs less up to about ₹2.3 lakh a year; Classplus's prices change often, so check which one you are quoted.
 
 Build your own academy. Try it free for 7 days.
 
@@ -299,11 +299,11 @@ Keeping the old and new platforms active at the same time during a switch, so cu
 
 **What is the best Classplus alternative in 2026?**
 
-It depends on your need. AllCoaching fits institutes that want their own website and Android app (iOS app on Growth and Pro, after 30 days) built themselves, with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a fee on sales. Learnyst suits test-heavy academies, Graphy suits creators with an audience, Edmingle suits training businesses, and staying on Classplus can cost less if you sell above about ₹2.3 lakh a year.
+It depends on your need. AllCoaching fits institutes that want their own website and Android app (iOS app on Growth and Pro, after 30 days) built themselves, with 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a fee on sales. Learnyst suits test-heavy academies, Graphy suits creators with an audience, Edmingle suits training businesses, and staying on Classplus can cost less if you sell above about ₹90,000 a year.
 
 **How much does Classplus cost in 2026?**
 
-Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years on its pricing page (classplusapp.com/new-web, checked 24 Oct 2026). The page does not state GST, any fee on sales or the renewal price, so ask for those in writing.
+It depends on the page. classplusforcreators.co shows ₹15,999 + GST for 1 year and ₹21,999 + GST for 9 years, while the FAQ on the same site still says ₹19,999 for 1 year. classplusapp.com/new-web lists ₹29,999 for 1 year and ₹39,999 for 2 years (all checked 28 Dec 2026). No page states a fee on sales, and these prices change often, so ask in writing which price applies to you.
 
 **Is there a Classplus alternative with published pricing?**
 
@@ -311,7 +311,7 @@ Yes. AllCoaching publishes monthly plans at 0% commission (Starter ₹3,999, Gro
 
 **Is AllCoaching cheaper than Classplus?**
 
-On published prices, AllCoaching costs less up to about ₹2.3 lakh of sales a year, because its plans start at ₹6,999 and the fee applies only to sales. Above that, Classplus's flat listed price is lower on paper, before any fees Classplus may charge.
+On published prices, AllCoaching costs less up to about ₹90,000 of sales a year, because its plans start at ₹6,999 and the fee applies only to sales. Above that, Classplus's flat listed price is lower on paper, before any fees Classplus may charge.
 
 **Can I get my own app and domain without Classplus?**
 
@@ -331,7 +331,7 @@ Most alternatives are tools; finding students stays your job. Your own website, 
 
 ## Sources
 
-1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 2. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing), checked 24 Oct 2026; the page showed non-Indian prices from our connection, so rupee plans are not quoted here.
 3. Learnyst pricing, [learnyst.com/pricing](https://www.learnyst.com/pricing), checked 28 Dec 2026 (prices shown in ₹ for Indian visitors).
 4. Teachmint website, [teachmint.com](https://www.teachmint.com), checked 24 Oct 2026.

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/hinglish/appx-classplus-teachmint-kya-hai · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 18 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 18 min read
 
 **On this page**
 
@@ -12,14 +12,14 @@ Start your online academy today. **7 days free.**
 
 [Start free trial](https://studio.allcoaching.in/)
 
-**AppX** (appx.co.in) educators aur YouTubers ke liye unke naam ki website aur app bana kar deta hai; price website par nahi, free demo se baat shuru hoti hai. **Classplus** coaching ke liye branded teaching app aur website deta hai, aur apni site par ₹29,999 ek saal aur ₹39,999 do saal ka plan dikhata hai. **Teachmint** ki website ab Teachmint X naam ka AI classroom device (digital board) bechti hai, schools aur classrooms ke liye, bina listed price. Sab kuch 5 Dec 2026 ko unki official websites se check kiya hai.
+**AppX** (appx.co.in) educators aur YouTubers ke liye unke naam ki website aur app bana kar deta hai; price website par nahi, free demo se baat shuru hoti hai. **Classplus** coaching ke liye branded teaching app aur website deta hai, aur ek site par ₹15,999 + GST se (1 saal; wahin ke FAQ mein ₹19,999) aur doosri par ₹29,999 dikhata hai; poochhiye ki kaunsa lagega. **Teachmint** ki website ab Teachmint X naam ka AI classroom device (digital board) bechti hai, schools aur classrooms ke liye, bina listed price. Sab kuch 5 Dec 2026 ko (Classplus 28 Dec 2026 ko) unki official websites se check kiya hai.
 
 Agar aap educator ho aur apni academy khud banana chahte ho, published price aur bina sales call ke, to AllCoaching chautha raasta hai: 7 din free trial, phir yearly Starter ₹6,999 + 10% per sale, ya monthly ₹3,999 se 0% commission (GST alag). Agar aap chahte ho ki koi team app bana kar chalaye, to AppX jaisa done-for-you model aapko zyada suit karega; school ke liye smart board chahiye to Teachmint. Hum AllCoaching hain, yeh dhyaan mein rakh kar padhiye.
 
 ## Key takeaways
 
 - **AppX ek done-for-you platform hai:** team aapki website aur Android, iOS, desktop app banati hai; website par price nahi, delivery "3-5 days" likhi hai.
-- **Classplus coaching ka app + website plan hai:** ₹29,999 ek saal, ₹39,999 do saal (5 Dec 2026); GST, sales par fee, renewal aur iOS pricing page par nahi likhe.
+- **Classplus coaching ka app + website plan hai:** ek saal ₹15,999 + GST se, doosri site par ₹29,999 (28 Dec 2026). Sales par fee nahi likhi, iOS add-on hai, aur price aksar badalte hain.
 - **Teachmint ab classroom hardware bechta hai:** Teachmint X digital board aur EduAI tools, schools aur classrooms ke liye; koi price listed nahi.
 - **Asal fark model ka hai:** koi aapke liye banata hai, koi listed plan deta hai, koi device bechta hai, aur self-serve academy mein aap khud banate aur badalte ho.
 - **Har demo mein likhit mein poochhiye:** pehle saal ka total, renewal, sales par fee, app kiske developer account par, aur band karne par data export.
@@ -32,7 +32,7 @@ AppX educators ke liye unke naam ka app aur website bana kar deta hai, Classplus
 | Company | Kya hai (unki website ke hisaab se) | Price website par | Shuruaat kaise |
 | --- | --- | --- | --- |
 | AppX | Educators aur YouTubers ke liye unke naam ki website aur Android, iOS aur desktop app, team bana kar deti hai | Nahi likha | Free demo book kariye |
-| Classplus | Coaching ke liye branded teaching app, website, live classes aur online tests | ₹29,999 (1 saal), ₹39,999 (2 saal) | Pricing page se "Pay now" |
+| Classplus | Coaching ke liye branded teaching app, website, live classes aur online tests | ₹15,999 + GST se (1 saal); doosri site par ₹29,999 | "Pay now" ya call book kariye |
 | Teachmint | Teachmint X: AI wala connected classroom device (digital board), schools, colleges aur coaching classrooms ke liye | Nahi likha | "Book a Demo" |
 | AllCoaching (hum) | Apni academy khud banane ka platform: apne domain par website, apna Android app, courses, tests, live classes | Yearly ₹6,999 + 10% se, ya monthly ₹3,999 se 0% commission (GST alag) | Khud signup, 7 din free trial |
 
@@ -81,14 +81,14 @@ Classplus ka pricing page kehta hai: "Get your own brand's teaching app, create 
 
 ### Classplus ka price kitna hai
 
-Do plan dikhte hain: **Classplus Plan - 1 Year ₹29,999** (kata hua ₹34,999) aur **Classplus Plan - 2 Years ₹39,999** (kata hua ₹44,999). Dono mein Android App, Website, Admin Portal, Unlimited Recorded Courses, Unlimited Live Classes, Unlimited Student Enrolments, Unlimited Storage aur "A.I. Powered Leads" listed hain. 1 saal wala "educators & content creators" ke liye aur 2 saal wala "medium & large coaching centres" ke liye recommend kiya gaya hai.
+Price site ke hisaab se alag hain (28 Dec 2026 ko check). **classplusforcreators.co** par Starter ₹15,999 + GST hai, 1 saal ke liye (wahin ke FAQ mein ₹19,999), aur 9 saal ka offer ₹21,999 + GST. **classplusapp.com/new-web** par Grow ₹29,999 (1 saal) aur Enterprise ₹39,999 (2 saal) hai. Branded app aur website dono sites par listed hain. Yeh price aksar badalte hain, isliye likhit mein poochhiye ki aap par kaunsa lagega.
 
 ### Classplus ki website par kya nahi likha
 
-- **GST:** price ke saath GST alag hai ya shamil, nahi likha.
+- **GST:** ₹15,999 wale plan par GST alag likha hai; ₹29,999 wale page par nahi likha.
 - **Sales par fee:** aapki course sales par koi percentage lagta hai ya nahi, nahi likha.
-- **Renewal:** FAQ mein "What are the renewal charges?" sawaal hai, par 5 Dec 2026 ko page par uska jawab nahi dikha.
-- **iOS app:** plan cards par Android App listed hai, iOS nahi.
+- **Renewal:** FAQ ke hisaab se renewal purchase price jitna hi hai; poochhiye ki offer price par ya kate hue price par.
+- **iOS app:** iOS app add-on hai aur uska price poochhne par milta hai.
 - **Free trial:** pricing page par zikr nahi.
 
 Inmein se kuch bhi ajeeb nahi hai; bahut companies yeh sab sales call par batati hain. Bas saal ka asli kharcha jaanne ke liye yeh paanch jawab likhit mein chahiye.
@@ -180,7 +180,7 @@ No card needed · Cancel anytime in the trial · Export your data any time
 | Aapki situation | Dekhiye | Kyun |
 | --- | --- | --- |
 | YouTube par audience hai, app chahiye, par software khud nahi chhuna | AppX | Team banati hai; quote, renewal aur console ka naam likhit mein lijiye |
-| Steady sales wala coaching institute, flat saal ka price pasand | Classplus | ₹29,999 saal listed; GST, sales fee aur renewal poochhiye |
+| Steady sales wala coaching institute, flat saal ka price pasand | Classplus | ₹15,999 + GST se (1 saal), doosri site par ₹29,999; kaunsa price lagega aur sales fee poochhiye |
 | School ya classroom ke liye smart board chahiye | Teachmint | Teachmint X classroom device; demo lijiye |
 | Naya educator, apne naam ki website aur app khud banana hai | AllCoaching yearly Starter | ₹6,999 saal + 10% sirf sale par, 7 din trial pehle |
 | Saal ki sales ₹4-5 lakh se upar, iOS app bhi chahiye | AllCoaching Growth ya Pro monthly | 0% commission, iOS 30 din ke baad, apne accounts par |
@@ -244,11 +244,11 @@ AppX ka demo free hai; website par demo ke button ke saath yahi likha hai. App a
 
 **Classplus kya hai?**
 
-Classplus ek Indian coaching platform hai jo teachers aur institutes ko unke naam ka teaching app aur website deta hai, jahan woh recorded courses bech sakte hain, live classes le sakte hain aur online tests kara sakte hain. Uska plan ₹29,999 ek saal aur ₹39,999 do saal ka listed hai (classplusapp.com/new-web, 5 Dec 2026).
+Classplus ek Indian coaching platform hai jo teachers aur institutes ko unke naam ka teaching app aur website deta hai, jahan woh recorded courses bech sakte hain, live classes le sakte hain aur online tests kara sakte hain. Uske price site ke hisaab se alag hain: classplusforcreators.co par ₹15,999 + GST se ek saal (FAQ mein ₹19,999), aur classplusapp.com/new-web par ₹29,999 ek saal, ₹39,999 do saal (28 Dec 2026).
 
 **Classplus app kya hai?**
 
-Classplus app aam taur par woh branded teaching app hai jo Classplus educator ke naam se banata hai. Classplus ke plan par Android App, Website aur Admin Portal listed hain; iOS app plan cards par listed nahi hai. GST, sales par fee aur renewal price pricing page par nahi likha, isliye inhe likhit mein poochhiye.
+Classplus app aam taur par woh branded teaching app hai jo Classplus educator ke naam se banata hai. Classplus ke plan par branded app aur website listed hain; iOS app add-on hai. Sales par fee kisi page par nahi likhi, isliye fee, lagne wala price aur renewal likhit mein poochhiye.
 
 **Teachmint kya hai?**
 
@@ -256,7 +256,7 @@ Teachmint ki website aaj Teachmint X se lead karti hai, ek AI-powered connected 
 
 **AppX aur Classplus mein kya fark hai?**
 
-AppX done-for-you hai: unki team aapki website aur app banati hai aur price demo ke baad batati hai. Classplus apna saal ka plan website par dikhata hai (₹29,999 ek saal) aur Android app plus website deta hai. Dono mein GST, sales par fee aur renewal likhit mein poochhiye.
+AppX done-for-you hai: unki team aapki website aur app banati hai aur price demo ke baad batati hai. Classplus apna saal ka plan website par dikhata hai (ek saal ₹15,999 + GST se, doosri site par ₹29,999) aur Android app plus website deta hai. Dono mein GST, sales par fee aur renewal likhit mein poochhiye.
 
 **Kya AppX, Classplus ya Teachmint students laakar dete hain?**
 
@@ -268,7 +268,7 @@ AllCoaching par aap apni academy khud banate ho: signup, plan, course upload, do
 
 ## Sources
 
-1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 5 Dec 2026 (prices same as on 24 Oct and 27 Nov 2026).
+1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 2. AppX website aur FAQ, [appx.co.in](https://appx.co.in/), checked 5 Dec 2026. "15,000+ creators" AppX ka apna daava hai.
 3. Teachmint website, [teachmint.com](https://www.teachmint.com/), checked 5 Dec 2026 (teachmint.com, /pricing aur /en-in hamare connection se teachmint.com/en-us par redirect hue).
 4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).

@@ -291,7 +291,7 @@ URL: https://allcoaching.in/answers/hindi-medium-home-tutor-first-online-course
 
 URL: https://allcoaching.in/answers/classplus-diy-renewal-move-to-own-academy
 
-**Short answer:** Before you renew, set up your academy on AllCoaching's yearly Growth plan: ₹12,999 a year plus 7.5% per sale. The website runs on your own domain, the Android app goes on your own Google Play Console, and the student list sits in your studio. At ₹2.5 lakh of yearly sales (illustrative) it costs about ₹31,749 a year before GST, close to Classplus's listed ₹29,999, whose page does not state GST or any fee per sale.
+**Short answer:** Before you renew, set up your academy on AllCoaching's yearly Growth plan: ₹12,999 a year plus 7.5% per sale. The website runs on your own domain, the Android app goes on your own Google Play Console, and the student list sits in your studio. At ₹2.5 lakh of yearly sales (illustrative) it costs about ₹31,749 a year before GST, about ₹15,750 more than the ₹15,999 + GST Classplus lists on one of its sites; another lists ₹29,999, and neither states a fee per sale. You pay the difference for owning the app listing, the domain and the student data.
 
 - **Pick:** Yearly Growth (₹12,999 a year + 7.5% per sale)
 - **Cost at ₹2.5 lakh of sales:** About ₹31,749 a year (Illustrative, before GST)
@@ -299,7 +299,7 @@ URL: https://allcoaching.in/answers/classplus-diy-renewal-move-to-own-academy
 
 **Not the fit when:**
 
-- Price alone decides, and Classplus's written renewal quote is ₹29,999 all-in. At ₹2.5 lakh of sales that is lower than any AllCoaching plan; move only if owning the app listing, the domain and the student data matters to you.
+- Price alone decides, and Classplus's written renewal quote is ₹15,999 + GST, or even ₹29,999 all-in. At ₹2.5 lakh of sales either is lower than any AllCoaching plan; move only if owning the app listing, the domain and the student data matters to you.
 - You want a team to set up and run the app for you. In the studio you upload courses, set prices and publish the app yourself.
 - Your renewal date is days away and nothing is exported. Get the student list and payment records from Classplus first; a rushed move loses students.
 - You cannot give the move a few hours a week in the first month. Uploading courses, publishing the app and telling students all take your time.
@@ -345,30 +345,30 @@ URL: https://allcoaching.in/answers/move-students-from-classplus-app-to-own-app
 
 **How do I stop new students paying on the old app?** Change the purchase link everywhere you share it, in your YouTube description, Instagram bio and WhatsApp groups, so every new admission enrols in your own academy.
 
-## Classplus DIY costs ₹29,999 a year. Is my own academy on AllCoaching cheaper at my sales?
+## Classplus shows me ₹15,999 + GST or ₹29,999 for a year. Is my own academy on AllCoaching cheaper at my sales?
 
 URL: https://allcoaching.in/answers/classplus-diy-or-own-academy-which-costs-less
 
-**Short answer:** Only at lower sales. Below about ₹2.3 lakh of yearly sales, yearly Starter at ₹6,999 plus 10% per sale costs less than Classplus's listed ₹29,999: ₹21,999 at ₹1.5 lakh (illustrative). Above that, Classplus's listed price is lower than every AllCoaching plan, but its page does not state GST, a fee per sale or a trial, so compare against a written quote, not the headline price.
+**Short answer:** Only at low sales. Below about ₹90,000 of yearly sales, yearly Starter at ₹6,999 plus 10% per sale costs less than the ₹15,999 + GST Classplus lists for 1 year: ₹11,999 at ₹50,000 (illustrative). Above that, Classplus is lower on paper than every AllCoaching plan. Its other site lists ₹29,999, where the point is about ₹2.3 lakh. No page states a fee per sale and the prices change often, so compare against a written quote.
 
-- **Sales under ~₹2.3 lakh:** Yearly Starter (₹6,999 a year + 10% per sale)
-- **Sales above ~₹2.3 lakh:** Classplus lists less (Before GST and fees its page leaves out)
-- **Our lowest above ~₹4.1 lakh:** Monthly Starter (₹47,988 a year · 0% commission)
+- **Sales under ~₹90,000:** Yearly Starter (₹6,999 a year + 10% per sale)
+- **Sales above ~₹90,000:** Classplus lists less (₹15,999 + GST; fee per sale not stated)
+- **Our lowest above ~₹4.7 lakh:** Monthly Starter (₹47,988 a year · 0% commission)
 
 **Not the fit when:**
 
-- Your sales are above ₹2.3 lakh and the listed price is all you compare. On listed prices Classplus is lower; AllCoaching makes sense only if your own developer account, your own domain or monthly billing is worth the difference to you.
-- You are happy to pay two years up front. Classplus lists ₹39,999 for 2 years, which works out to ₹19,999.50 a year.
+- Your sales are above ₹90,000 and the listed price is all you compare. On listed prices Classplus is lower; AllCoaching makes sense only if your own developer account, your own domain or monthly billing is worth the difference to you.
+- You are happy to pay for many years up front. Classplus lists a 9-year offer at ₹21,999 + GST, and ₹39,999 for 2 years on its other site.
 - You want the app built and delivered for you. On AllCoaching you set up the academy and publish the app yourself.
 - You need an iPhone app on the lowest plan. Starter, yearly or monthly, has no iOS app; it comes on Growth and Pro, after 30 days.
 
-**Also asked as:** "Classplus DIY ₹29,999 vs AllCoaching, which costs less for my coaching?" · "Is Classplus DIY worth ₹29,999 a year for a small coaching?" · "Classplus DIY 29,999 ka hai, apni academy usse sasti padegi kya?" · "Classplus DIY ₹29,999 साल का है, क्या अपनी अकादमी इससे कम में पड़ेगी?" · "Classplus DIY price compared with my own LMS at ₹3 lakh of sales"
+**Also asked as:** "Classplus DIY ₹15,999 vs AllCoaching, which costs less for my coaching?" · "Is Classplus DIY worth ₹15,999 a year for a small coaching?" · "Classplus 15,999 ya 29,999 ka hai, apni academy usse sasti padegi kya?" · "Classplus DIY ₹15,999 साल का है, क्या अपनी अकादमी इससे कम में पड़ेगी?" · "Classplus DIY price compared with my own LMS at ₹3 lakh of sales"
 
-**What should I ask Classplus in writing?** Ask five things: is ₹29,999 before or after GST; is any fee taken from each student payment; what does the second year cost; is there a free trial; and whose Google Play developer account publishes the app. Then put their numbers into the table.
+**What should I ask Classplus in writing?** Ask five things: which of its listed prices applies to you, and is it before or after GST; is any fee taken from each student payment; what does the second year cost; is there a free trial; and whose Google Play developer account publishes the app. Then put their numbers into the table.
 
-**Is Classplus's 2-year plan better value?** Per year, yes: ₹39,999 for 2 years is ₹19,999.50 a year on the listed price. You pay for both years up front, so check the same unstated items before you commit.
+**Is Classplus's 2-year plan better value?** Not against its lowest listing. ₹39,999 for 2 years on classplusapp.com/new-web is about ₹20,000 a year, more than the ₹15,999 + GST listed for 1 year on classplusforcreators.co. That site also shows a 9-year offer at ₹21,999 + GST. Before you pay for years up front, ask what happens if the price, the plan or your needs change.
 
-**At what sales does yearly Starter stop costing less than ₹29,999?** At about ₹2.3 lakh of yearly sales: ₹6,999 plus 10% of ₹2.3 lakh is ₹29,999. Above that, the 10% fee takes it past Classplus's listed price.
+**At what sales does yearly Starter stop costing less than Classplus?** At about ₹90,000 of yearly sales against the ₹15,999 listing: ₹6,999 plus 10% of ₹90,000 is ₹15,999, both before GST. Against the ₹29,999 listing, it is about ₹2.3 lakh.
 
 **Does AllCoaching add GST?** Yes. All AllCoaching prices are plus 18% GST, and the yearly per-sale fee is plus GST too. Payment-gateway charges are separate.
 

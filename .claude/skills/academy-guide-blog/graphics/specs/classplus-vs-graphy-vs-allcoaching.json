@@ -26,9 +26,9 @@
     "us": true
    },
    {
-    "need": "Established institute selling above ₹2.3 lakh a year",
+    "need": "Established institute selling above ₹90,000 a year",
     "pick": "Classplus",
-    "why": "Lists ₹29,999 a year; ask about GST, fees on sales and renewal",
+    "why": "Lists from ₹15,999 + GST for 1 year; ask about which price applies, fees on sales and renewal",
     "icon": "chart"
    },
    {
@@ -54,9 +54,9 @@
    },
    {
     "name": "Classplus",
-    "price": 29999,
-    "label": "₹29,999/yr",
-    "fee": "Fee on sales, GST and renewal not stated",
+    "price": 15999,
+    "label": "₹15,999 + GST",
+    "fee": "1 year; ₹29,999 on another of its sites; fee on sales not stated",
     "published": true
    },
    {
@@ -77,11 +77,11 @@
     "name": "Classplus",
     "plans": [
      [
-      29999,
+      15999,
       0
      ]
     ],
-    "note": "Classplus: listed 1-year price; fee on sales not stated. Graphy: rupee prices not confirmed"
+    "note": "Classplus: its ₹15,999 + GST 1-year plan, checked 28 Dec 2026; fee on sales not stated. Graphy: rupee prices not confirmed"
    }
   ]
  },

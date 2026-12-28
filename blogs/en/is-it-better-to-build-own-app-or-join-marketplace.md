@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blogs/en/is-it-better-to-build-own-app-or-join-marketplace · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -52,7 +52,7 @@ We compared three paths an Indian educator can take in 2026, using six questions
 5. **Who brings new students**: you, the platform, or both.
 6. **What happens if you leave**: do your students and content come with you?
 
-**Disclosure:** AllCoaching publishes this guide. We sell an academy platform, so we have a view on this question. Competitor figures link to official pages and carry the date we checked them (24 Oct 2026). Where a company does not publish its educator terms, we say so instead of guessing. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. We sell an academy platform, so we have a view on this question. Competitor figures link to official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). Where a company does not publish its educator terms, we say so instead of guessing. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## The three paths, explained in plain words
 
@@ -118,7 +118,7 @@ A branded website and app set up for you. AppX, for example, says "Launch your o
 
 Published price
 
-AppX: not listed on its website (checked 24 Oct 2026); it offers a free personalised demo.[1] Classplus: ₹29,999 for 1 year and ₹39,999 for 2 years; GST, fee on sales and renewal price not stated.[2]
+AppX: not listed on its website (checked 24 Oct 2026); it offers a free personalised demo.[1] Classplus: from ₹15,999 + GST for 1 year on one of its sites (its FAQ there says ₹19,999), ₹29,999 on another; ask which applies. Fee on sales not stated (checked 28 Dec 2026).[2]
 
 Check
 
@@ -172,7 +172,7 @@ The table shows how the paths differ on the things that decide your long-term in
 | --- | --- | --- | --- | --- |
 | Brand students see | Yours | Yours | The platform's | Udemy's |
 | Who sets the price | You | You | Not published | Not published (check Udemy's terms) |
-| What you pay first | ₹3,999 a month at 0% (Starter monthly) or ₹6,999 a year + 10% (Starter yearly), GST extra, after a 7-day trial | Classplus ₹29,999 a year; AppX not listed | Nothing; you are hired or partnered | Publishing is not a paid plan |
+| What you pay first | ₹3,999 a month at 0% (Starter monthly) or ₹6,999 a year + 10% (Starter yearly), GST extra, after a 7-day trial | Classplus from ₹15,999 + GST for 1 year; AppX not listed | Nothing; you are hired or partnered | Publishing is not a paid plan |
 | Fee or share on sales | 0% on monthly plans · 10%, 7.5% or 5% on yearly | Not stated | Not published | Not verified |
 | Who brings students | Mostly you, through your own channels | You | The platform | Udemy's learner base, and you |
 | Own Android app (iOS app on Growth and Pro, after 30 days) | Yes, every plan | Ask (Classplus lists an Android app) | Not in published terms | Not offered |
@@ -187,13 +187,13 @@ Your own Android app: the studio builds it, and you publish it on your own Googl
 
 | Your sales in a year | AllCoaching (best plan) | Classplus |
 | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,999 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹15,999 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹15,999 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹15,999 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹15,999 |
 
-**The honest reading:** on published prices, your own academy on AllCoaching costs less up to about ₹2.3 lakh of sales a year. Above that, Classplus's flat listed price is lower on paper, before any fees it may charge. Teaching for a big platform costs nothing upfront, but you also do not set the price or keep the brand, so the comparison is about control more than rupees. On an AllCoaching monthly plan you pay 0% commission, so your cost stays the same as sales rise; above about ₹4 lakh of sales a year that usually costs less than a yearly plan's fee.
+**The honest reading:** on published prices, your own academy on AllCoaching costs less up to about ₹90,000 of sales a year. Above that, Classplus's flat listed price is lower on paper, before any fees it may charge. Teaching for a big platform costs nothing upfront, but you also do not set the price or keep the brand, so the comparison is about control more than rupees. On an AllCoaching monthly plan you pay 0% commission, so your cost stays the same as sales rise; above about ₹4 lakh of sales a year that usually costs less than a yearly plan's fee. Against the ₹29,999 on Classplus's other site, AllCoaching costs less up to about ₹2.3 lakh a year; Classplus's prices change often, so check which one you are quoted.
 
 Custom apps built by a development agency can cost far more; our guide to [white-label coaching app development cost](https://allcoaching.in/blog/white-label-coaching-app-development-cost-india) explains what goes into that bill.
 
@@ -283,7 +283,7 @@ For most independent educators, build your own academy first and use marketplace
 
 **How much does it cost to build your own coaching app in India?**
 
-On an academy platform, much less than a custom build. AllCoaching takes 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales, with your own domain and Android app (iOS app on Growth and Pro, after 30 days) on every plan. Classplus lists ₹29,999 for one year. AppX does not list prices. A custom agency build costs more and varies by scope.
+On an academy platform, much less than a custom build. AllCoaching takes 0% commission on every monthly plan from ₹3,999 a month, or yearly from ₹6,999 plus a 10% fee on sales, with your own domain and Android app (iOS app on Growth and Pro, after 30 days) on every plan. Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites). AppX does not list prices. A custom agency build costs more and varies by scope.
 
 **What is wrong with only teaching on a marketplace like Udemy or Unacademy?**
 
@@ -312,7 +312,7 @@ Not on day one. A website on your own domain with UPI checkout is enough to star
 ## Sources
 
 1. AppX website and FAQ, [appx.co.in](https://appx.co.in/), checked 24 Oct 2026.
-2. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+2. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 3. Vedantu become-a-teacher page, [vedantu.com/become-a-teacher](https://www.vedantu.com/become-a-teacher), checked 24 Oct 2026 (earnings figures are Vedantu's own claims).
 4. Testbook partner faculty page, [testbook.com/teach](https://testbook.com/teach), checked 24 Oct 2026.
 5. Udemy instructor revenue share page, [support.udemy.com](https://support.udemy.com/hc/en-us/articles/229605008-Instructor-Revenue-Share); returned an access error on 24 Oct 2026, so no percentage is quoted.

@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/classplus-vs-graphy-vs-allcoaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 13 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 13 min read
 
 **On this page**
 
@@ -14,17 +14,17 @@ Start your online academy today. **7 days free.**
 
 Pick Classplus if you want a listed yearly price and your sales are already high, Graphy if you are a creator selling to a large audience you already have, and AllCoaching if you want to build your own website and Android app yourself, without a sales call. On AllCoaching a new educator usually starts on yearly Starter at ₹6,999 a year plus 10% per sale, and switches to the 0% monthly Starter (₹3,999 a month) once sales pass about ₹39,000 a month; GST extra, after a 7-day free trial. AllCoaching is not the fit if you expect the platform to bring students or want someone else to set up and run the academy for you.
 
-We are AllCoaching, so read this knowing who wrote it. Every Classplus and Graphy fact below comes from that company's own website, with the link and the date we checked it (24 Oct 2026).
+We are AllCoaching, so read this knowing who wrote it. Every Classplus and Graphy fact below comes from that company's own website, with the link and the date we checked it (24 Oct 2026; Classplus 28 Dec 2026).
 
 One thing we could not do is compare Graphy's rupee prices: graphy.com/pricing shows prices by country and we could not confirm the Indian plans on 24 Oct 2026. So cost is shown only for Classplus and AllCoaching, which both publish rupee prices.
 
 ## Key takeaways
 
-- **Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years** on classplusapp.com/new-web (checked 24 Oct 2026); GST, any fee on sales and the renewal price are not stated.
+- **Classplus shows more than one 1-year price: from ₹15,999 + GST on one of its sites** (its FAQ there says ₹19,999) and ₹29,999 on another (checked 28 Dec 2026). No page states a fee on sales, and these prices change often, so ask which applies.
 - **Graphy's Indian rupee prices could not be confirmed** on 24 Oct 2026, because its pricing page shows prices by country; check graphy.com/pricing from India.
 - **Graphy offers a 14-day free trial;** Classplus's pricing page does not mention one; AllCoaching gives 7 days free with no card.
 - **AllCoaching publishes 0% commission on every monthly plan (from ₹3,999 a month),** so you keep 100% of every sale, and Starter at ₹6,999 a year plus 10% of sales, GST extra.
-- **On published prices, AllCoaching costs less than Classplus up to about ₹2.3 lakh of sales a year;** above that, Classplus's listed price is lower on paper.
+- **On published prices, AllCoaching costs less than Classplus up to about ₹90,000 of sales a year;** above that, Classplus's listed price is lower on paper.
 - **Every AllCoaching plan includes your own domain and your own Android app (iOS app on Growth and Pro, after 30 days);** on Classplus the plan card lists an Android app, and on Graphy, ask which plan includes which app.
 - **None of the three replaces your own marketing.**
 
@@ -35,7 +35,7 @@ Choose by the kind of teaching business you run, not by the brand name. Each of 
 | If you | Pick | Why |
 | --- | --- | --- |
 | You want your own website and app, built yourself | **AllCoaching** | Own domain and Android app (iOS on Growth and Pro, after 30 days) on every plan, 7-day free trial |
-| Established institute selling above ₹2.3 lakh a year | **Classplus** | Lists ₹29,999 a year; ask about GST, fees on sales and renewal |
+| Established institute selling above ₹90,000 a year | **Classplus** | Lists from ₹15,999 + GST for 1 year; ask which price applies, and about fees on sales and renewal |
 | Creator selling to an audience you already have | **Graphy** | Creator-focused, 14-day trial; check its rupee plans on graphy.com |
 
 If two rows sound like you, the comparison table and the cost section below will usually settle it.
@@ -50,7 +50,7 @@ We read each company's own website on 24 Oct 2026 and compared five things an ed
 4. **What you own**: your domain, your Android app (iOS app on Growth and Pro, after 30 days), your student data.
 5. **How you start and change things**: self-serve or through a sales team.
 
-**Disclosure:** AllCoaching publishes this guide. Classplus and Graphy facts link to their official pages and carry the date we checked them (24 Oct 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
+**Disclosure:** AllCoaching publishes this guide. Classplus and Graphy facts link to their official pages and carry the date we checked them (24 Oct 2026; Classplus 28 Dec 2026). Prices change; check the source before you decide. If you spot an error, write to contact@allcoaching.in and we will correct it.
 
 ## How Classplus, Graphy and AllCoaching differ
 
@@ -58,7 +58,7 @@ The three platforms differ less in features than in who they are built for and h
 
 ### Classplus: a coaching app and website on a yearly plan
 
-Classplus says: "Get your own brand's teaching app, create your own website & sell courses". Its plan lists an Android app, a website, an admin portal, unlimited recorded courses, live classes, student enrolments and storage, and "A.I. Powered Leads".[1] It lists ₹29,999 for one year and ₹39,999 for two.
+Classplus says: "Get your own brand's teaching app, create your own website & sell courses". Its plan lists an Android app, a website, an admin portal, unlimited recorded courses, live classes, student enrolments and storage, and "A.I. Powered Leads".[1] It lists from ₹15,999 + GST for one year on one site and ₹29,999 on another; ask which applies.
 
 ### Graphy: an all-in-one platform for creators and coaches
 
@@ -72,7 +72,7 @@ Question educators ask
 
 ### I am new and have no audience yet. Classplus, Graphy or AllCoaching?
 
-Start with whichever lets you build and test before paying much. Graphy offers a 14-day free trial and AllCoaching a 7-day free trial, and AllCoaching starts at ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% on sales. Classplus's listed ₹29,999 a year is easier to justify once you already have paying students. Whichever you pick, your first students will come from your own YouTube, Instagram and WhatsApp.
+Start with whichever lets you build and test before paying much. Graphy offers a 14-day free trial and AllCoaching a 7-day free trial, and AllCoaching starts at ₹3,999 a month at 0% commission, or ₹6,999 a year plus 10% on sales. Classplus's yearly price (from ₹15,999 + GST, or ₹29,999 on another of its sites) is easier to justify once you already have paying students. Whichever you pick, your first students will come from your own YouTube, Instagram and WhatsApp.
 
 Live classes in the studio: the built-in classroom, YouTube Live or Zoom, each tied to a course.
 
@@ -88,7 +88,7 @@ A branded teaching app plus website for coaching businesses, with unlimited reco
 
 Published price
 
-₹29,999 for 1 year, ₹39,999 for 2 years (checked 24 Oct 2026).[1]
+From ₹15,999 + GST for 1 year on classplusforcreators.co (its FAQ says ₹19,999); ₹29,999 for 1 year or ₹39,999 for 2 years on classplusapp.com/new-web (checked 28 Dec 2026). Prices change often.[1]
 
 Free trial
 
@@ -96,7 +96,7 @@ Not mentioned on the pricing page.
 
 Check
 
-GST, any fee on your sales, the renewal price, and whether an iOS app is included (the plan cards list Android).
+Which price applies, any fee on your sales (none is stated), the renewal price, and the cost of the iOS app, which is an add-on.
 
 Best for
 
@@ -142,7 +142,7 @@ Free trial
 
 Check
 
-The fee on sales adds up as you grow; above about ₹2.3 lakh a year, Classplus's listed price is lower on paper.
+The fee on sales adds up as you grow; above about ₹90,000 a year, Classplus's listed price is lower on paper.
 
 Best for
 
@@ -157,12 +157,12 @@ The table puts the published facts next to each other. "Not stated" means the of
 |  | Classplus | Graphy | AllCoaching |
 | --- | --- | --- | --- |
 | Built for | Coaching businesses | Creators and coaches | Educators and coaching institutes |
-| Rupee price | ₹29,999 for 1 year; ₹39,999 for 2 years | Not confirmed (shown by country) | Monthly at 0%: ₹3,999 · ₹5,999 · ₹7,999 · Yearly: ₹6,999 · ₹12,999 · ₹24,999 |
+| Rupee price | ₹15,999 + GST for 1 year; ₹29,999 on another of its sites | Not confirmed (shown by country) | Monthly at 0%: ₹3,999 · ₹5,999 · ₹7,999 · Yearly: ₹6,999 · ₹12,999 · ₹24,999 |
 | Fee on sales | Not stated | Not confirmed for India | 0% on monthly plans · 10%, 7.5% or 5% on yearly |
-| GST | Not stated | Not stated | 18% GST extra |
+| GST | Extra on the ₹15,999 plan; not stated for ₹29,999 | Not stated | 18% GST extra |
 | Free trial | Not mentioned | 14 days | 7 days, no card |
 | Website | Yes | Website builder | Yes, on your own domain |
-| Apps | Android app listed; iOS not listed | Branded apps; ask which plan | Your own Android app (iOS app on Growth and Pro, after 30 days) on every plan |
+| Apps | Android app listed; iOS is an add-on, price on request | Branded apps; ask which plan | Your own Android app (iOS app on Growth and Pro, after 30 days) on every plan |
 | Student discovery | "A.I. Powered Leads" listed | AI sales agents described | Course pages with SEO |
 
 For plan-by-plan pages, see [AllCoaching vs Classplus](https://allcoaching.in/vs/classplus) and [AllCoaching vs Graphy](https://allcoaching.in/vs/graphy). For more options beyond these three, read our [Classplus alternatives guide](https://allcoaching.in/blog/classplus-alternative-for-coaching-institutes) and [Graphy alternatives guide](https://allcoaching.in/blog/graphy-alternative-for-course-creators-india).
@@ -175,13 +175,13 @@ Course settings: price, MRP and GST, status and banner for one course.
 
 | Your sales in a year | AllCoaching (best plan) | Classplus |
 | --- | --- | --- |
-| No sales yet | ₹6,999 (Starter yearly) | ₹29,999 |
-| ₹1 lakh | ₹16,999 (Starter yearly) | ₹29,999 |
-| ₹3 lakh | ₹35,499 (Growth yearly) | ₹29,999 |
-| ₹5 lakh | ₹47,988 (Starter monthly) | ₹29,999 |
-| ₹10 lakh | ₹47,988 (Starter monthly) | ₹29,999 |
+| No sales yet | ₹6,999 (Starter yearly) | ₹15,999 |
+| ₹1 lakh | ₹16,999 (Starter yearly) | ₹15,999 |
+| ₹3 lakh | ₹35,499 (Growth yearly) | ₹15,999 |
+| ₹5 lakh | ₹47,988 (Starter monthly) | ₹15,999 |
+| ₹10 lakh | ₹47,988 (Starter monthly) | ₹15,999 |
 
-**The honest reading:** up to about ₹2.3 lakh of sales a year, AllCoaching costs less on published prices, because Starter is ₹6,999 and the fee applies only when you sell. Above that, Classplus's ₹29,999 is lower on paper, provided Classplus confirms there is no fee on sales and tells you the renewal price.
+**The honest reading:** up to about ₹90,000 of sales a year, AllCoaching costs less on published prices, because Starter is ₹6,999 and the fee applies only when you sell. Above that, Classplus's ₹15,999 is lower on paper, provided Classplus confirms there is no fee on sales and tells you the renewal price. Against the ₹29,999 on Classplus's other site, AllCoaching costs less up to about ₹2.3 lakh a year; Classplus's prices change often, so check which one you are quoted.
 
 To add Graphy, open [graphy.com/pricing](https://graphy.com/pricing) from India, note the yearly price and per-sale fee of the plan you need, and add them at your sales level the same way. Our [plan finder](https://allcoaching.in/pricing#finder) does the AllCoaching side for you.
 
@@ -209,7 +209,7 @@ You can also use AllCoaching alongside Classplus or Graphy while you test it. No
 
 ### Established coaching institute with steady sales
 
-If you already sell well above ₹2.3 lakh a year and want a flat price, Classplus can cost less on paper. Confirm GST, fees and renewal in writing. Our [best LMS for coaching institutes](https://allcoaching.in/blog/best-lms-for-coaching-institutes-india) guide covers more options at this size.
+If you already sell well above ₹90,000 a year and want a flat price, Classplus can cost less on paper. Confirm GST, fees and renewal in writing. Our [best LMS for coaching institutes](https://allcoaching.in/blog/best-lms-for-coaching-institutes-india) guide covers more options at this size.
 
 ### Creator with a big audience selling digital products
 
@@ -264,11 +264,11 @@ Students finding your course while browsing one app that lists many educators, i
 
 **Which is better, Classplus or Graphy?**
 
-It depends on what you run. Classplus is built for coaching businesses and lists ₹29,999 a year; Graphy is built for creators and coaches selling to their own audience and offers a 14-day free trial. Graphy's rupee prices could not be confirmed on 24 Oct 2026, so check graphy.com/pricing from India.
+It depends on what you run. Classplus is built for coaching businesses and lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites); Graphy is built for creators and coaches selling to their own audience and offers a 14-day free trial. Graphy's rupee prices could not be confirmed on 24 Oct 2026, so check graphy.com/pricing from India.
 
 **Which is better for new teachers, Classplus or AllCoaching?**
 
-For a new teacher, AllCoaching is usually easier to start with: a 7-day free trial with no card, then Starter at ₹6,999 a year plus 10% of sales, or a monthly plan from ₹3,999 a month with 0% commission. Classplus lists ₹29,999 a year, which suits institutes that already have steady sales.
+For a new teacher, AllCoaching is usually easier to start with: a 7-day free trial with no card, then Starter at ₹6,999 a year plus 10% of sales, or a monthly plan from ₹3,999 a month with 0% commission. Classplus lists from ₹15,999 + GST for 1 year (₹29,999 on another of its sites), which suits institutes that already have steady sales.
 
 **How much does Graphy cost in India?**
 
@@ -276,11 +276,11 @@ We could not confirm it. Graphy publishes plans on graphy.com/pricing, but price
 
 **How much does Classplus cost in 2026?**
 
-Classplus lists ₹29,999 for 1 year and ₹39,999 for 2 years on classplusapp.com/new-web (checked 24 Oct 2026). The page does not state GST, any fee on sales or the renewal price.
+It depends on the page. classplusforcreators.co shows ₹15,999 + GST for 1 year and ₹21,999 + GST for 9 years, while the FAQ on the same site still says ₹19,999 for 1 year. classplusapp.com/new-web lists ₹29,999 for 1 year and ₹39,999 for 2 years (all checked 28 Dec 2026). No page states a fee on sales, and these prices change often, so ask in writing which price applies to you.
 
 **Is AllCoaching cheaper than Classplus?**
 
-On published prices, AllCoaching costs less up to about ₹2.3 lakh of sales a year, because plans start at ₹6,999 and the fee applies only to sales. Above that, Classplus's listed price is lower on paper, before any fees it may charge.
+On published prices, AllCoaching costs less up to about ₹90,000 of sales a year, because plans start at ₹6,999 and the fee applies only to sales. Above that, Classplus's listed price is lower on paper, before any fees it may charge.
 
 **Which platform helps educators find students?**
 
@@ -296,7 +296,7 @@ Both. Every plan includes your own domain, your own Android app (iOS app on Grow
 
 ## Sources
 
-1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web), checked 24 Oct 2026.
+1. Classplus pricing page, [classplusapp.com/new-web](https://classplusapp.com/new-web) and [classplusforcreators.co](https://classplusforcreators.co/), checked 28 Dec 2026.
 2. Graphy pricing, [graphy.com/pricing](https://graphy.com/pricing), checked 24 Oct 2026; the page showed non-Indian prices from our connection, so rupee plans are not quoted here.
 3. Spayee website, [spayee.com](https://www.spayee.com/), checked 24 Oct 2026; redirects to graphy.com.
 4. AllCoaching pricing, [allcoaching.in/pricing](https://allcoaching.in/pricing).

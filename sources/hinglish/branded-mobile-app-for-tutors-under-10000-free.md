@@ -198,7 +198,7 @@ schema_extra:
     item:
       '@type': Thing
       name: Classplus
-      description: Lists ₹29,999 for 1 year and ₹39,999 for 2 years (classplusapp.com/new-web, checked 24 Oct 2026); GST, sales fee and renewal price not stated.
+      description: lists from ₹15,999 + GST for 1 year on one of its sites and ₹29,999 on another (checked 28 Dec 2026); sales fee not stated.
   - '@type': ListItem
     position: 2
     item:
@@ -250,7 +250,7 @@ faq:
 - q: AllCoaching paisa kaise kamata hai? Hidden charges hain?
   a: 'Plan fee se, aur yearly plans par sales fee se. Setup fee nahi hai. Prices GST se pehle hain (18% GST alag), aur payment-gateway charges gateway ki rate par alag lagte hain. Illustrative: ₹10 lakh saalana sales par yearly Starter me ₹6,999 + ₹1,00,000 fee lagti hai, jabki Starter monthly ₹47,988 saal (0% commission) padta hai.'
 - q: Classplus ya Teachmint se AllCoaching kaise alag hai?
-  a: Classplus apne pricing page par ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai; GST, sales fee aur renewal nahi likhe. Teachmint price publish nahi karta (dono 24 Oct 2026 ko check). AllCoaching par aap bina sales call khud signup karte ho, prices published hain, monthly plans par 0% commission hai, aur app aapke apne developer account par jaata hai.
+  a: Classplus ek site par ₹15,999 + GST se (1 saal; wahin ke FAQ mein ₹19,999) aur doosri par ₹29,999 dikhata hai; sales fee kahin nahi likhi, aur price aksar badalte hain. Teachmint price publish nahi karta (Classplus 28 Dec 2026, Teachmint 24 Oct 2026 ko check). AllCoaching par aap bina sales call khud signup karte ho, prices published hain, monthly plans par 0% commission hai, aur app aapke apne developer account par jaata hai.
 - q: Hindi-medium tutor ke liye AllCoaching fit hai?
   a: Haan. Aap Hindi, English ya Hinglish me apni academy bana aur padha sakte ho, aur apni website par apni bhasha aur exam saaf likh sakte ho. Students aapke apne channels se aayenge.
 - q: Kya AllCoaching par lock-in hai? Leave karne par data ka kya hota hai?
@@ -272,7 +272,7 @@ faq:
 <ul>
 <li><strong>Fixed fee ₹10,000 se kam me branded app mil sakta hai.</strong> AllCoaching ka yearly Starter ₹6,999/saal (GST alag) hai, sales par 10% fee ke saath, aur usme apna Android app included hai (iOS app Growth aur Pro par, 30 din ke baad).</li>
 <li><strong>Headline price poora kharcha nahi batata.</strong> Sales par fee, GST, renewal price, Google Play ($25 ek baar) aur Apple ($99 saal) developer accounts, aur domain (lagbhag ₹600–1,200 saal) bhi jodiye.</li>
-<li><strong>Competitors ke published prices dekhiye.</strong> Classplus ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai; GST, sales fee aur renewal page par nahi likhe. Teachmint price publish nahi karta (dono 24 Oct 2026 ko check).</li>
+<li><strong>Competitors ke published prices dekhiye.</strong> Classplus ek site par ₹15,999 + GST se (1 saal) aur doosri par ₹29,999 dikhata hai; sales fee kahin nahi likhi, aur price aksar badalte hain. Teachmint price publish nahi karta (Classplus 28 Dec 2026, Teachmint 24 Oct 2026 ko check).</li>
 <li><strong>Sales badhe to monthly plan dekhiye.</strong> Monthly plans ₹3,999, ₹5,999 aur ₹7,999 mahina par 0% commission hain; lagbhag ₹4 lakh saalana sales ke upar monthly plan aksar yearly Starter se zyada bachata hai (illustrative, GST se pehle).</li>
 <li><strong>App students nahi laata.</strong> Students aapke YouTube, WhatsApp, Instagram aur offline batch se aate hain.</li>
 <li><strong>Monthly plan kabhi bhi band kar sakte hain.</strong> Plan band karne par academy paid period ke end me offline hoti hai, aur 30 din tak content aur data export kar sakte hain (ya wapas aa sakte hain).</li>
@@ -294,7 +294,7 @@ faq:
 <p class="kicker">Section 01</p>
 <h2 class="h-chap font-display mt-3">"₹10,000 ke under branded app" —<br/><em>asli question yeh hai.</em></h2>
 <p class="mt-7 drop-cap">"Branded mobile app for tutors under ₹10,000" — yeh search zyada tar solo tutors aur chhote institute owners karte hain. Woh apne naam ka coaching app chahte hain, par budget limited hai. Sahi sawal sirf "₹10,000 se kam kya hai" nahi, balki "saal ka poora kharcha kitna hai, aur app ke saath kya-kya milta hai".</p>
-<p>Iss guide me hum teen cheezein dekhenge. Pehla — headline price ke upar kaun se kharche aate hain, aur signup se pehle kya poochhna hai. Doosra — AllCoaching ka Starter plan kya deta hai aur kya nahi, honestly. Teesra — practical decision framework aur migration playbook. Hum AllCoaching hain, isliye yeh guide padhte waqt yeh yaad rakhiye; competitor figures unke official pages se hain, 24 Oct 2026 ki date ke saath.</p>
+<p>Iss guide me hum teen cheezein dekhenge. Pehla — headline price ke upar kaun se kharche aate hain, aur signup se pehle kya poochhna hai. Doosra — AllCoaching ka Starter plan kya deta hai aur kya nahi, honestly. Teesra — practical decision framework aur migration playbook. Hum AllCoaching hain, isliye yeh guide padhte waqt yeh yaad rakhiye; competitor figures unke official pages se hain, 24 Oct 2026 ki date ke saath (Classplus 28 Dec 2026).</p>
 <div class="def">
 <p class="def-l">Strategic Definition</p>
 <h3>"Under ₹10,000" — Honest Decoding</h3>
@@ -356,7 +356,7 @@ faq:
 </div>
 <div class="cmp-r4">
 <span>Apna app</span>
-<span>Android listed; iOS listed nahi</span>
+<span>Android listed; iOS add-on, price poochhne par</span>
 <span class="cmp-acc">Android har plan; iOS Growth aur Pro, 30 din ke baad</span>
 <span>Nahi likha</span>
 </div>
@@ -374,7 +374,7 @@ faq:
 </div>
 </div>
 </div>
-<p class="mt-7">Sources: classplusapp.com/new-web, teachmint.com, allcoaching.in/pricing, 24 Oct 2026 ko check. Graphy ke rupee prices hum confirm nahi kar paaye, isliye table me nahi hain. Plan-by-plan comparison <a href="/vs/classplus">AllCoaching vs Classplus</a> par hai.</p>
+<p class="mt-7">Sources: classplusapp.com/new-web, teachmint.com, allcoaching.in/pricing, 24 Oct 2026 ko check (Classplus 28 Dec 2026, classplusforcreators.co bhi). Graphy ke rupee prices hum confirm nahi kar paaye, isliye table me nahi hain. Plan-by-plan comparison <a href="/vs/classplus">AllCoaching vs Classplus</a> par hai.</p>
 </section>
 <div class="orn">· · ·</div>
 
@@ -439,7 +439,7 @@ faq:
 <div class="cmd do"><div class="cmd-icon">+</div><div class="cmd-text"><strong>Yearly Starter — agar aap shuru kar rahe hain aur sales ₹4 lakh saal se kam hain</strong>₹6,999/saal + 10% fee per sale, apna Android aur iOS app included. Kam sales par sabse kam fixed kharcha.</div></div>
 <div class="cmd do"><div class="cmd-icon">+</div><div class="cmd-text"><strong>Monthly plan — agar sales ₹4 lakh saal se upar hain</strong>0% commission, ₹3,999 mahina se; kabhi bhi band kar sakte hain (paid mahine ke end tak chalta hai).</div></div>
 <div class="cmd do"><div class="cmd-icon">+</div><div class="cmd-text"><strong>Pro — agar 4K video, zyada storage ya monthly billing par iOS app chahiye</strong>₹7,999 mahina (0%) ya ₹24,999 saal + 5%.</div></div>
-<div class="cmd dont"><div class="cmd-icon">—</div><div class="cmd-text"><strong>Flat-price vendor — agar sales bahut zyada aur steady hai</strong>Jaise Classplus ₹29,999/saal listed karta hai; GST, sales fee aur renewal likhit me confirm kariye.</div></div>
+<div class="cmd dont"><div class="cmd-icon">—</div><div class="cmd-text"><strong>Flat-price vendor — agar sales bahut zyada aur steady hai</strong>Jaise Classplus ₹15,999 + GST se 1 saal listed karta hai (doosri site par ₹29,999); kaunsa price lagega, sales fee aur renewal likhit me confirm kariye.</div></div>
 <div class="cmd dont"><div class="cmd-icon">—</div><div class="cmd-text"><strong>Current platform par rahiye — agar contract beech me hai</strong>Renewal date note kariye; aakhri mahino me AllCoaching par trial chala kar term-end par shift kariye.</div></div>
 </div>
 </section>
@@ -629,7 +629,7 @@ faq:
 
         <details>
           <summary>Classplus ya Teachmint se AllCoaching kaise alag hai?</summary>
-          <p>Classplus apne pricing page par ₹29,999 (1 saal) aur ₹39,999 (2 saal) dikhata hai; GST, sales fee aur renewal nahi likhe. Teachmint price publish nahi karta (dono 24 Oct 2026 ko check). AllCoaching par aap bina sales call khud signup karte ho, prices published hain, monthly plans par 0% commission hai, aur app aapke apne developer account par jaata hai.</p>
+          <p>Classplus ek site par ₹15,999 + GST se (1 saal; wahin ke FAQ mein ₹19,999) aur doosri par ₹29,999 dikhata hai; sales fee kahin nahi likhi, aur price aksar badalte hain. Teachmint price publish nahi karta (Classplus 28 Dec 2026, Teachmint 24 Oct 2026 ko check). AllCoaching par aap bina sales call khud signup karte ho, prices published hain, monthly plans par 0% commission hai, aur app aapke apne developer account par jaata hai.</p>
         </details>
 
         <details>

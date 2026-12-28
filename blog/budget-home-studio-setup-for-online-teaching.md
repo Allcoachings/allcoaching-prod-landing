@@ -4,7 +4,7 @@
 
 Source: https://allcoaching.in/blog/budget-home-studio-setup-for-online-teaching · AllCoaching (https://allcoaching.in) · All pages: https://allcoaching.in/llms.txt
 
-**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 5 Dec 2026 · 15 min read
+**[Amit Ratan](https://allcoaching.in/author/amit-ratan)** Updated 28 Dec 2026 · 15 min read
 
 **On this page**
 
@@ -97,6 +97,12 @@ Question Often Asked
 ### If audio matters more than video, can I really start with just my phone camera and a ₹500 lavalier mic?
 
 Yes. **A simple first setup records on a phone (rear camera, propped on a tripod 1.5m away) + a Boya BY-M1 lavalier mic clipped to their shirt.** Total equipment cost: ₹500–₹800 if the educator already owns a smartphone and a tripod from before. The audio is clear (the lavalier solves echo and distance) and the video is bright enough on phone screens. **Upgrade only once students are paying for what you record at this baseline.**
+
+Question educators ask
+
+### Should I buy equipment or a platform first?
+
+Equipment for one clear lesson first: a mic and a light. Pay for a platform when people are ready to pay you, not before. When you reach that point, [the plan page works out the yearly cost](https://allcoaching.in/my-plan) for your subject, number of students and fee, and says when you do not need one yet.
 
 ## The free software stack.
 
